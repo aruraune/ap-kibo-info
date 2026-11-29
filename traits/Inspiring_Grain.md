@@ -10,24 +10,23 @@ When using a Kibo Special Skill, heals this Kibo and partner for 15% of their Ma
 
 > When using a Kibo Special Skill, heals this Kibo and partner for 15% of their Max HP and increases CRIT Rate by 4% for 5s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **CRI flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): and gain +10% Crit Rate for 5s;*
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invigorating Fruit — When casting a special skill, partner and self recover 25% max HP and gain the "Small" Crit Boost effect.*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510140503`
+  - then applies element `510140502`
+  - then applies element `510140503`
+  - then applies element `510140502`
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 5 s | 400 |
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 
-  element `510140502` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-
-  amount: formula 5 `A`
-
-  Lv1: valueParam `1#400\|2#0`
+  element `510140501` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
 
   </details>
 
@@ -45,6 +44,23 @@ When using a Kibo Special Skill, heals this Kibo and partner for 15% of their Ma
   damage: formula 108 `(target.MAXHP[0]*A)/10000`
 
   Lv1: valueParam `1#1500\|2#0`
+
+  </details>
+
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): and gain +10% Crit Rate for 5s;*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 5 s | 400 |
+
+  <details><summary>raw data</summary>
+
+  element `510140502` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#400\|2#0`
 
   </details>
 

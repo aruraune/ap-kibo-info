@@ -47,6 +47,42 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+  | 2 | none | 35% of ATK[0] of self |
+  | 3 | none | 35% of ATK[0] of self |
+  | 4 | none | 35% of ATK[0] of self |
+  | 5 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50101904` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Explosive Lightning Shot — Skill
 
 id `5070013` · JP 爆裂雷弾 · internal 爆裂雷弹 · element Lightning
@@ -57,6 +93,23 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `507001101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Raga's Charge — Arena Special Skill
 
 id `50002509` · JP ラーガの猛進 · internal 拉加冲锋 · element Lightning
@@ -66,6 +119,32 @@ Grants this Kibo a shield, then cloaks itself in lightning and charges forward, 
 > Gains a shield equal to 5% of Max HP for 10s. Then charges forward wreathed in lightning, dealing Lightning DMG equal to 157% of ATK. Explodes at the end, dealing Lightning DMG equal to 157% of ATK to nearby enemies. Also summons several slow-moving Thunder Balls for 5s. Each deals Lightning DMG equal to 18% of ATK on hit.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Exclusive 1 - Wild Charge Freeze — Freeze on hit*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500025015` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Furious Thunder Charge — Exclusive*
@@ -81,6 +160,19 @@ Grants this Kibo a shield, then cloaks itself in lightning and charges forward, 
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   Lv1: valueParam `1#15700\|2#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (very strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600019` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -130,20 +222,20 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **CRI flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Arena] Ironmane Overlord-Wild Burst-Base crit increase — Crit rate increased by 10%*
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Ironmane Overlord - Wild Burst - triggers when HP below 50% — Gain a shield, extra crit rate increase, and damage reduction increase*
+  - chance roll: formula 211 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<5000/10000,1,0)`
+  - then applies element `510202313`
+  - then applies element `510202314`
+  - then applies element `510202315`
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -0.001 s | 500 |
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 
-  element `510202311` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
-
-  amount: formula 5 `A`
-
-  Lv1: valueParam `1#500\|2#0\|7#10000`
+  element `510202312` (ConfigTTriggerElementParams) · combineType Cover, combineNumber -1, elementType TriggerElement
 
   </details>
 
@@ -171,7 +263,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 500 |
+  | 1 | -1 (as stored) | 500 |
 
   <details><summary>raw data</summary>
 
@@ -188,7 +280,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 500 |
+  | 1 | -1 (as stored) | 500 |
 
   <details><summary>raw data</summary>
 
@@ -197,5 +289,80 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
   amount: formula 5 `A`
 
   Lv1: valueParam `1#500\|2#0\|7#10000`
+
+  </details>
+
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Ironmane Overlord-Wild Burst-Base crit increase — Crit rate increased by 10%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 500 |
+
+  <details><summary>raw data</summary>
+
+  element `510202311` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#500\|2#0\|7#10000`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Charge trigger*
+  - then applies element `510202468`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510202466` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 25 |
+
+  <details><summary>raw data</summary>
+
+  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Charge trigger 2*
+  - then applies element `510202463`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510202467` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Immune to Charge*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `510202468` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>

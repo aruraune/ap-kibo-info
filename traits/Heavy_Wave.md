@@ -10,9 +10,24 @@ Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% fo
 
 > Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% for 5s, up to 7%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Rippling Waves — Each time damage is dealt, increases the whole team's Water and Ice DMG by 0.25%, up to 25%.*
+  - then applies element `510160702`
+  - then applies element `510160702`
+  - then applies element `510160703`
+  - then applies element `510160703`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510160701` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Water-attribute allies' damage increased — 0.7%, max 7%*

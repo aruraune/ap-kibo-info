@@ -28,6 +28,40 @@ Restores HP to all allies and increases their EX Power.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Mokyun - luggage display element (no effect)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 10 s |
+  | 2 | 10 s |
+  | 3 | 10 s |
+  | 4 | 10 s |
+  | 5 | 10 s |
+
+  <details><summary>raw data</summary>
+
+  element `500371005` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Increase overlimit intensity*
 
@@ -157,6 +191,62 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Trigger** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Final] Whirlwind Bomb - Trigger*
+  - condition 5 with param 504062
+  - then applies element `50406201`
+  - then applies element `50406206`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1000 s |
+  | 2 | 1000 s |
+  | 3 | 1000 s |
+  | 4 | 1000 s |
+  | 5 | 1000 s |
+
+  <details><summary>raw data</summary>
+
+  element `50406202` (ConfigTTriggerElementParams) · combineType Block, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Switch Skill Index** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Whirlwind Bullet - switch sub-skill*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `50406201` (ConfigTSwitchSkillIndexElementParams) · combineType Coexist, combineNumber 1, elementType SwitchSkillIndexElement
+
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Clear trigger*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `50406206` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber 1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Whirlwind Bullet - Damage — 35% - Wind attribute - Magic*
 
@@ -183,6 +273,42 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
   Lv4: valueParam `1#940\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#1050\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Clear skill switch*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `50406203` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber 1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -215,6 +341,23 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 
   </details>
 
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
 ## Co-op Attack
 
 ### Mokyun's Strike — Co-op Attack
@@ -236,6 +379,23 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 **Cooldown in battle:** 5 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Lepidelic - Exclusive 1 - Skill screen shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500045029` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
@@ -342,9 +502,23 @@ After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and part
 
 > After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and partner by 9% for 8s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Wind Pressure — After using a skill, self and partner gain small Wind attribute damage increase.*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510132202`
+  - then applies element `510132202`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510132201` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Self and partner gain minor Wind damage increase for 8s;*

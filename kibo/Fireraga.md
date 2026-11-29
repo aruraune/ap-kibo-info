@@ -28,6 +28,42 @@ Charges at enemies for Fire DMG and increases their Break Efficiency Taken.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **WDM_PHYSICAL flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Stance break efficiency increased by 1 — Stance break efficiency increased by [10%], lasting 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 1250 |
+  | 2 | 16 s | 1250 |
+  | 3 | 16 s | 1250 |
+  | 4 | 16 s | 1250 |
+  | 5 | 16 s | 1250 |
+
+  <details><summary>raw data</summary>
+
+  element `540076` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WDM_PHYSICAL, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [In Production] Ultimate - Charge damage — 10%*
 
@@ -54,6 +90,23 @@ Charges at enemies for Fire DMG and increases their Break Efficiency Taken.
   Lv4: valueParam `1#21750\|2#0`
 
   Lv5: valueParam `1#24160\|2#0`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -86,6 +139,112 @@ Charges at enemies for Fire DMG and increases their Break Efficiency Taken.
 
   </details>
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512002` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 ## Skills
 
 ### Flame Pillar Collapse — Skill
@@ -107,6 +266,40 @@ Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars ou
 **Cooldown in battle:** 17 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Spreading Fire Pillar - pillar center burst - damage — 35% - Fire Attribute*
@@ -163,6 +356,23 @@ Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars ou
   Lv4: valueParam `1#1920\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#2130\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -244,6 +454,23 @@ Uses Rock Pillar Thrust, dealing Earth DMG to enemies in range.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ## Co-op Attack
 
 ### Fireraga's Charge — Co-op Attack
@@ -307,6 +534,23 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Fire attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡解密瞬移 — world skill: Support
 
 id `50004505`
@@ -351,6 +595,23 @@ Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Earth attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045009` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡-沟通-地 — slot 508
 
 id `700104`
@@ -389,22 +650,37 @@ Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG e
 
 > Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG equal to 4% of ATK every 1s for 16s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ignite — Special skill damage has a 30% chance to apply Burn.*
+  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>9000,1,0)`
+  - then applies element `14002`
 
-  | Lv | duration |  |
+  | Lv | duration |
   |---|---|
-  | 1 | -0.001 s |  |
+  | 1 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 
   element `510122601` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
 
   Lv1: valueParam `1#0\|2#0`
+
+  </details>
+
+- **Dot Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Dot damage generic burn*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | 16 s | 4% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `14002` (ConfigTDotDamageElementParams) · maxCount -1, combineType Cover, combineNumber 1, snapshot True, exitBattleClear True, elementType DotDamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   </details>
 

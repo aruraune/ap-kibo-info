@@ -16,6 +16,23 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 20% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50400511` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Wind Blade — Skill
 
 id `5040013` · JP 風刃 · internal 风刃 · element Wind
@@ -26,6 +43,23 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50100312` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Great Whirlwind — Arena Special Skill
 
 id `50030505` · JP 大旋風 · internal 大风旋 · element Wind
@@ -35,23 +69,6 @@ Creates a storm field, dealing Wind DMG to enemies inside and inflicting "Armor 
 > Creates a storm field, dealing up to 380% of ATK as Wind DMG and applying 1 stack of "Armor Break" to enemies inside (max 150 stacks, lasts 15s). When the field expires, removes all stacks of "Armor Break" from enemies inside and deals Wind DMG equal to 25% of ATK per 1 stack. "Armor Break": Increases the target's DMG Taken by 1%.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
-
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Kuku exclusive 1 - Wind Play - damage over time — 10%*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 40% of ATK[0] of self |
-
-  <details><summary>raw data</summary>
-
-  element `500305005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#4000\|2#0\|7#10000`
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Kuku exclusive 1 - Wind Play - burst — 10%*
@@ -67,23 +84,6 @@ Creates a storm field, dealing Wind DMG to enemies inside and inflicting "Armor 
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   Lv1: valueParam `1#22000\|2#0\|7#10000`
-
-  </details>
-
-- **WIND_DEFENSE flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Reduce enemy wind resistance — 10%*
-
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -1000 |
-
-  <details><summary>raw data</summary>
-
-  element `500305011` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID WIND_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-
-  amount: formula 5 `A`
-
-  Lv1: valueParam `1#-1000\|2#0\|7#10000`
 
   </details>
 
@@ -104,6 +104,128 @@ Creates a storm field, dealing Wind DMG to enemies inside and inflicting "Armor 
 
   </details>
 
+- **Stack** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Wind attribute resonance — Self*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `750` (ConfigTStackElementParams) · combineType Overlying, combineNumber 5, elementType StackElement, stackTextCount 10
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **SPGETUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Wind attribute resonance — Energy recovery amplification*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 40 |
+
+  <details><summary>raw data</summary>
+
+  element `751` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Kuku exclusive 1 - Wind Play - damage over time — 10%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 40% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500305005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#4000\|2#0\|7#10000`
+
+  </details>
+
+- **SUFFER_DMGDOWN flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): General-stackable vulnerability*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | -10000% of ELEMENT_LAYERS[500518022] of target |
+
+  <details><summary>raw data</summary>
+
+  element `500518022` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 150, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 115 `target.ELEMENT_LAYERS[H]*I`
+
+  </details>
+
+- **WIND_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Reduce enemy wind resistance — 10%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | -1000 |
+
+  <details><summary>raw data</summary>
+
+  element `500305011` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID WIND_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-1000\|2#0\|7#10000`
+
+  </details>
+
 ## Trait — Arena Trait
 
 id `51020306` · JP 特性 · internal 柔软躯体
@@ -119,7 +241,7 @@ Reduces Max HP and increases Kibo Special Skill DMG. Continuously restores this 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -10% |
+  | 1 | -1 (as stored) | -10% |
 
   <details><summary>raw data</summary>
 
@@ -136,7 +258,7 @@ Reduces Max HP and increases Kibo Special Skill DMG. Continuously restores this 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1000 |
+  | 1 | -1 (as stored) | 1000 |
 
   <details><summary>raw data</summary>
 
@@ -145,5 +267,63 @@ Reduces Max HP and increases Kibo Special Skill DMG. Continuously restores this 
   amount: formula 5 `A`
 
   Lv1: valueParam `1#1000\|2#0\|7#10000`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Charge trigger*
+  - then applies element `510202468`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510202466` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 25 |
+
+  <details><summary>raw data</summary>
+
+  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Charge trigger 2*
+  - then applies element `510202463`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510202467` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Immune to Charge*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `510202468` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>

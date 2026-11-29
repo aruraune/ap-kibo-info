@@ -28,6 +28,78 @@ Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rat
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Spinning Slash Damage — 35%*
 
@@ -54,6 +126,40 @@ Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rat
   Lv4: valueParam `1#21960\|2#0\|7#10000`
 
   Lv5: valueParam `1#24400\|2#0\|7#10000`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -115,32 +221,56 @@ Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rat
 
   </details>
 
-- **ATK +%** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Final] Attack Boost*
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (long)*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 6% |
-  | 2 | 16 s | 6% |
-  | 3 | 16 s | 6% |
-  | 4 | 16 s | 6% |
-  | 5 | 16 s | 6% |
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
   <details><summary>raw data</summary>
 
-  element `500070007` (ConfigTChangePropertyElementParams) · combineType Cover, frequency 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `600026` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
-  amount: formula 3 `A/10000`
+  </details>
 
-  Lv1: valueParam `1#600\|2#0\|7#10000`
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
 
-  Lv2: valueParam `1#600\|2#0\|7#10000`
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
-  Lv3: valueParam `1#600\|2#0\|7#10000`
+  <details><summary>raw data</summary>
 
-  Lv4: valueParam `1#600\|2#0\|7#10000`
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
-  Lv5: valueParam `1#600\|2#0\|7#10000`
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Increase Lightning-attribute character overlimit crit rate - trigger*
+  - condition 10 with param 128
+  - then applies element `500070013`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `500070012` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
 
   </details>
 
@@ -170,6 +300,92 @@ Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rat
   Lv4: valueParam `1#9800\|2#1620\|7#10000\|8#150`
 
   Lv5: valueParam `1#11000\|2#1800\|7#10000\|8#150`
+
+  </details>
+
+- **Stack** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Lightning element resonance — Self*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `250` (ConfigTStackElementParams) · combineType Overlying, combineNumber 5, elementType StackElement, stackTextCount 10
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **CRI_DMG flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Lightning element resonance Crit DMG increase*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 40 |
+  | 2 | -1 (as stored) | 40 |
+  | 3 | -1 (as stored) | 40 |
+  | 4 | -1 (as stored) | 40 |
+  | 5 | -1 (as stored) | 40 |
+
+  <details><summary>raw data</summary>
+
+  element `253` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **CRI flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Lightning element resonance Crit Rate increase*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 20 |
+  | 2 | -1 (as stored) | 20 |
+  | 3 | -1 (as stored) | 20 |
+  | 4 | -1 (as stored) | 20 |
+  | 5 | -1 (as stored) | 20 |
+
+  <details><summary>raw data</summary>
+
+  element `252` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Attack Boost*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 6% |
+  | 2 | 16 s | 6% |
+  | 3 | 16 s | 6% |
+  | 4 | 16 s | 6% |
+  | 5 | 16 s | 6% |
+
+  <details><summary>raw data</summary>
+
+  element `500070007` (ConfigTChangePropertyElementParams) · combineType Cover, frequency 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#600\|2#0\|7#10000`
+
+  Lv2: valueParam `1#600\|2#0\|7#10000`
+
+  Lv3: valueParam `1#600\|2#0\|7#10000`
+
+  Lv4: valueParam `1#600\|2#0\|7#10000`
+
+  Lv5: valueParam `1#600\|2#0\|7#10000`
 
   </details>
 
@@ -224,6 +440,23 @@ Throws 1 lightning spear at the enemy, dealing Lightning DMG on hit and sticking
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Lightning Spear - Explosion Damage — 6%*
 
@@ -250,6 +483,133 @@ Throws 1 lightning spear at the enemy, dealing Lightning DMG on hit and sticking
   Lv4: valueParam `1#520\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#580\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Trigger** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Final] Lightning element - universal paralysis - stack count listener*
+  - condition 7 with param 600073
+  - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[600073]>9,10000,0)`
+  - then applies element `600075`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600072` (ConfigTTriggerElementParams) · combineType Block, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Final] Lightning element - universal paralysis buff*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 9.5 s |
+  | 2 | 9.5 s |
+  | 3 | 9.5 s |
+  | 4 | 9.5 s |
+  | 5 | 9.5 s |
+
+  <details><summary>raw data</summary>
+
+  element `600075` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 10, exitBattleClear True, elementType BuffElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Lightning element - universal paralysis buff - trigger*
+  - then applies element `600071`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 9.5 s |
+  | 2 | 9.5 s |
+  | 3 | 9.5 s |
+  | 4 | 9.5 s |
+  | 5 | 9.5 s |
+
+  <details><summary>raw data</summary>
+
+  element `600070` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, exitBattleClear True, elementType TriggerElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Lightning element - universal paralysis - clear stacked layers after trigger*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 11 s |
+  | 2 | 11 s |
+  | 3 | 11 s |
+  | 4 | 11 s |
+  | 5 | 11 s |
+
+  <details><summary>raw data</summary>
+
+  element `600074` (ConfigTImmuneElementParams) · maxCount -1, combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Final] Lightning element - universal paralysis - for stacking*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 30 s |
+  | 2 | 30 s |
+  | 3 | 30 s |
+  | 4 | 30 s |
+  | 5 | 30 s |
+
+  <details><summary>raw data</summary>
+
+  element `600073` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 10, exitBattleClear True, elementType BuffElement
+
+  </details>
+
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Lightning element - universal paralysis buff - interrupt effect*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 8% of ATK[0] of self |
+  | 2 | none | 8% of ATK[0] of self |
+  | 3 | none | 8% of ATK[0] of self |
+  | 4 | none | 8% of ATK[0] of self |
+  | 5 | none | 8% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `600071` (ConfigTDamageElementParams) · combineType Cover, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   </details>
 
@@ -299,6 +659,76 @@ Fires 1 large Thunder Ball that continuously releases small Thunder Balls in fli
   Lv4: valueParam `1#1260\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#1400\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] BFG - Main Ball - Collision Damage — 4.9%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 4.9% of ATK[0] of self |
+  | 2 | none | 4.9% of ATK[0] of self |
+  | 3 | none | 4.9% of ATK[0] of self |
+  | 4 | none | 4.9% of ATK[0] of self |
+  | 5 | none | 4.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `30701401` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -440,6 +870,23 @@ Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Light Attribute Decryption — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045008` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡-沟通-光 — slot 508
 
 id `700108`
@@ -478,8 +925,6 @@ Increases Lightning DMG dealt by Lightning allies by 14%.
 
 > Increases Lightning DMG dealt by Lightning allies by 14%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
@@ -487,7 +932,7 @@ Increases Lightning DMG dealt by Lightning allies by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
@@ -509,9 +954,37 @@ When gaining a Lightning Mark, increases this Kibo's CRIT Rate by 2.4% (max 3 st
 
 > When gaining a Lightning Mark, increases this Kibo's CRIT Rate by 2.4% (max 3 stacks, lasts 20s).
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Fast Charge - main buff*
+  - condition 13 with param 250
+  - then applies element `510162002`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510162003` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **CRI flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Crit rate increased by 10%, lasts 20s, stacks up to 3 times.*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 20 s | 240 |
+
+  <details><summary>raw data</summary>
+
+  element `510162002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 3, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 
 - `510162001`: no config asset
 [other Kibo with this trait](../traits/Quick_Charge.md)

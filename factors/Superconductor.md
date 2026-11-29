@@ -14,7 +14,11 @@ Increases this Kibo's EX Power by 110 and reduces Wood and Lightning DMG Taken b
 
 > Increases this Kibo's EX Power by 110 and reduces Wood and Lightning DMG Taken by 10%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **MASTERY +110** (超限强度) — `skillsub_attrup` `229#110`
+- **WOOD_DEFENSE +1000** (木属性伤害减免) — `skillsub_attrup` `65#1000`
+- **ELEC_DEFENSE +1000** (雷属性伤害减免) — `skillsub_attrup` `68#1000`
 
 ## Kibo that list it
 

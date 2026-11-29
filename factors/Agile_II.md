@@ -14,7 +14,9 @@ Increases this Kibo's CRIT Rate by 10%.
 
 > Increases this Kibo's CRIT Rate by 10%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **CRI +1000** (暴击率) — `skillsub_attrup` `7#1000`
 
 ## Kibo that list it
 

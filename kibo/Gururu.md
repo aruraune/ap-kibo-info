@@ -30,6 +30,54 @@ Deals Dark DMG to nearby enemies, reducing their Movement Speed and increasing t
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Gururu-Dark Resistance Reduction — Dark Element Resistance Down [0.91%], lasts 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | max(-750, -150 − 23.08% of ATK[4] of source) |
+  | 2 | 16 s | max(-900, -150 − 28.85% of ATK[4] of source) |
+  | 3 | 16 s | max(-1130, -150 − 37.69% of ATK[4] of source) |
+  | 4 | 16 s | max(-1350, -150 − 46.15% of ATK[4] of source) |
+  | 5 | 16 s | max(-1500, -150 − 51.92% of ATK[4] of source) |
+
+  <details><summary>raw data</summary>
+
+  element `500213017` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 2085 `F_MAX(B,(source.ATK[4]*A)/10000+H)`
+
+  Lv1: valueParam `1#-2308\|2#-750\|7#10000\|8#-150`
+
+  Lv2: valueParam `1#-2885\|2#-900\|7#10000\|8#-150`
+
+  Lv3: valueParam `1#-3769\|2#-1130\|7#10000\|8#-150`
+
+  Lv4: valueParam `1#-4615\|2#-1350\|7#10000\|8#-150`
+
+  Lv5: valueParam `1#-5192\|2#-1500\|7#10000\|8#-150`
+
+  </details>
+
+- **SPEED_RATIO flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Pet Gururu Gururu Gas Slow*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 5 s | -1000 |
+  | 2 | 5 s | -1000 |
+  | 3 | 5 s | -1000 |
+  | 4 | 5 s | -1000 |
+  | 5 | 5 s | -1000 |
+
+  <details><summary>raw data</summary>
+
+  element `500213006` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 11 `A`
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet Gururu Gurgle Gas Damage — 10%*
 
@@ -56,6 +104,78 @@ Deals Dark DMG to nearby enemies, reducing their Movement Speed and increasing t
   Lv4: valueParam `1#44400\|2#0\|7#10000`
 
   Lv5: valueParam `1#49330\|2#0\|7#10000`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>
 
@@ -117,35 +237,6 @@ Deals Dark DMG to nearby enemies, reducing their Movement Speed and increasing t
 
   </details>
 
-- **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Gururu-Dark Resistance Reduction — Dark Element Resistance Down [0.91%], lasts 16s*
-
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | max(-750, -150 − 23.08% of ATK[4] of source) |
-  | 2 | 16 s | max(-900, -150 − 28.85% of ATK[4] of source) |
-  | 3 | 16 s | max(-1130, -150 − 37.69% of ATK[4] of source) |
-  | 4 | 16 s | max(-1350, -150 − 46.15% of ATK[4] of source) |
-  | 5 | 16 s | max(-1500, -150 − 51.92% of ATK[4] of source) |
-
-  <details><summary>raw data</summary>
-
-  element `500213017` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-
-  amount: formula 2085 `F_MAX(B,(source.ATK[4]*A)/10000+H)`
-
-  Lv1: valueParam `1#-2308\|2#-750\|7#10000\|8#-150`
-
-  Lv2: valueParam `1#-2885\|2#-900\|7#10000\|8#-150`
-
-  Lv3: valueParam `1#-3769\|2#-1130\|7#10000\|8#-150`
-
-  Lv4: valueParam `1#-4615\|2#-1350\|7#10000\|8#-150`
-
-  Lv5: valueParam `1#-5192\|2#-1500\|7#10000\|8#-150`
-
-  </details>
-
 ## Skills
 
 ### Shadow Barrage — Skill
@@ -194,6 +285,23 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
   Lv4: valueParam `1#1310\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#1460\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -320,9 +428,23 @@ After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dea
 
 > After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dealt by 14% for 15s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Dark Matter — After using a special skill, self and partner gain minor Dark damage boost.*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510131202`
+  - then applies element `510131202`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510131201` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Self and partner gain 10% Dark damage boost for 15s.*

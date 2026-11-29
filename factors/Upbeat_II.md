@@ -16,8 +16,6 @@ Increases all allies' ATK by 2%, CRIT Rate by 1.5%, and CRIT DMG by 2%.
 
 > Increases all allies' ATK by 2%, CRIT Rate by 1.5%, and CRIT DMG by 2%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **ATK +%** · re-apply: coexist (共存)
@@ -25,7 +23,7 @@ Increases all allies' ATK by 2%, CRIT Rate by 1.5%, and CRIT DMG by 2%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 2% |
+  | 1 | -1 (as stored) | 2% |
 
   <details><summary>raw data</summary>
 
@@ -42,7 +40,7 @@ Increases all allies' ATK by 2%, CRIT Rate by 1.5%, and CRIT DMG by 2%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 150 |
+  | 1 | -1 (as stored) | 150 |
 
   <details><summary>raw data</summary>
 
@@ -59,7 +57,7 @@ Increases all allies' ATK by 2%, CRIT Rate by 1.5%, and CRIT DMG by 2%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 200 |
+  | 1 | -1 (as stored) | 200 |
 
   <details><summary>raw data</summary>
 

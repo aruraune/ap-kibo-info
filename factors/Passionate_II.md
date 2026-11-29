@@ -14,7 +14,26 @@ Increases this Kibo's Fire DMG by 15%.
 
 > Increases this Kibo's Fire DMG by 15%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **FIRE_SHOOTDMGUP +1500** (火属性伤害增幅) — `skillsub_attrup` `52#1500`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **FIRE_SHOOTDMGUP +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Flame Offensive II — Fire Damage +10%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 100000% |
+
+  <details><summary>raw data</summary>
+
+  element `533044001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 
 ## Kibo that list it
 

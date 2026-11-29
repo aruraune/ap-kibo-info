@@ -14,5 +14,8 @@ Increases this Kibo's Energy Recovery Efficiency by 4% and HP by 1.1%. The Energ
 
 > Increases this Kibo's Energy Recovery Efficiency by 4% and HP by 1.1%. The Energy Recovery Efficiency bonus does not apply in Kibo Duel.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **SPGETUP +400** (能量回复增幅) — `skillsub_attrup` `105#400`
+- **PER_MAXHP +1.1%** (生命上限_百分比) — `skillsub_attrup` `1005#110`
 

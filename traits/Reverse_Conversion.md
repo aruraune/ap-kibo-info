@@ -10,9 +10,22 @@ Taking damage over time increases this Kibo's ATK by 10% for 15s.
 
 > Taking damage over time increases this Kibo's ATK by 10% for 15s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Mysterious Space trigger*
+  - condition 8 with param 312
+  - then applies element `510131401`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510131402` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mystic Space — When gaining a Debuff, Attack increases by 20% for 15s.*

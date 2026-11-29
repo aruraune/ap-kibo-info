@@ -28,32 +28,96 @@ Rains ice pillars ahead, dealing Ice DMG to enemies in range and deploying an ar
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Ice Rhombus Matrix - Ice laser damage — X% - Ice attribute - Magic*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 131.6% of ATK[0] of self |
-  | 2 | none | 157.9% of ATK[0] of self |
-  | 3 | none | 197.3% of ATK[0] of self |
-  | 4 | none | 236.8% of ATK[0] of self |
-  | 5 | none | 263.1% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 
-  element `500871001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
 
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  </details>
 
-  Lv1: valueParam `1#13160\|7#10000`
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  Lv2: valueParam `1#15790\|7#10000`
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
 
-  Lv3: valueParam `1#19730\|7#10000`
+  <details><summary>raw data</summary>
 
-  Lv4: valueParam `1#23680\|7#10000`
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
 
-  Lv5: valueParam `1#26310\|7#10000`
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Stack** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Ice attribute resonance — Self*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `350` (ConfigTStackElementParams) · combineType Overlying, combineNumber 5, elementType StackElement, stackTextCount 10
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **PERPIERCING flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Ice attribute resonance physical defense percentage penetration*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 30 |
+  | 2 | -1 (as stored) | 30 |
+  | 3 | -1 (as stored) | 30 |
+  | 4 | -1 (as stored) | 30 |
+  | 5 | -1 (as stored) | 30 |
+
+  <details><summary>raw data</summary>
+
+  element `352` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
 
   </details>
 
@@ -86,6 +150,52 @@ Rains ice pillars ahead, dealing Ice DMG to enemies in range and deploying an ar
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Ice Rhombus Matrix - Ice laser damage — X% - Ice attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 131.6% of ATK[0] of self |
+  | 2 | none | 157.9% of ATK[0] of self |
+  | 3 | none | 197.3% of ATK[0] of self |
+  | 4 | none | 236.8% of ATK[0] of self |
+  | 5 | none | 263.1% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500871001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#13160\|7#10000`
+
+  Lv2: valueParam `1#15790\|7#10000`
+
+  Lv3: valueParam `1#19730\|7#10000`
+
+  Lv4: valueParam `1#23680\|7#10000`
+
+  Lv5: valueParam `1#26310\|7#10000`
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ice Rhombus Matrix - Ground ice trail explosion AoE damage — X% - Ice attribute - Magic*
 
@@ -112,6 +222,63 @@ Rains ice pillars ahead, dealing Ice DMG to enemies in range and deploying an ar
   Lv4: valueParam `1#153920\|7#10000`
 
   Lv5: valueParam `1#171020\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Super Ice Laser - drone laser damage — 15% - Ice attribute*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 15% of ATK[0] of self |
+  | 2 | none | 15% of ATK[0] of self |
+  | 3 | none | 15% of ATK[0] of self |
+  | 4 | none | 15% of ATK[0] of self |
+  | 5 | none | 15% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500871004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
+
+- **ICE_DEFENSE flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Deprecated] Ice Rhombus Matrix - Ice resistance down — Ice resistance decreased [5% + Overlimit Intensity/100*2%], lasting 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | max(-1500, -500 − 2% of MASTERY[4] of source) |
+  | 2 | 16 s | max(-1500, -500 − 2% of MASTERY[4] of source) |
+  | 3 | 16 s | max(-1500, -500 − 2% of MASTERY[4] of source) |
+  | 4 | 16 s | max(-1500, -500 − 2% of MASTERY[4] of source) |
+  | 5 | 16 s | max(-1500, -500 − 2% of MASTERY[4] of source) |
+
+  <details><summary>raw data</summary>
+
+  element `500871002` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 2081 `F_MAX(B,(source.MASTERY[4]*A)/10000+H)`
+
+  </details>
+
+- **Control** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Deprecated] Ice Rhombus Matrix - Freeze for 2s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 2 s |
+  | 2 | 2 s |
+  | 3 | 2 s |
+  | 4 | 2 s |
+  | 5 | 2 s |
+
+  <details><summary>raw data</summary>
+
+  element `500871003` (ConfigTControlElementParams) · combineType Cover, combineNumber 1, elementType ControlElement
+
+  duration: formula 5 `A` (ms)
 
   </details>
 
@@ -215,6 +382,23 @@ Fires a continuous, long beam at enemies, dealing Ice DMG on hit.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Ice laser screen shake, weak long*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `30307302` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ## Co-op Attack
 
 ### Polar Breath — Co-op Attack
@@ -286,6 +470,23 @@ Ice Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Ice attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡解密瞬移 — world skill: Support
 
 id `50004505`
@@ -301,6 +502,23 @@ id `700106`
 *No in-game name or description: the game has no player text for this skill.*
 
 **Cooldown in battle:** 2 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Ice attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ### 关卡-开心-冰 — world skill: Swift Step
 
@@ -348,9 +566,25 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
 
 > When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases enemy Ice DMG Taken by 0.5% (max 5 stacks, lasts 16s). The increase rises by 0.2% per 100 of this Kibo's base EX Power, up to 2.7%. At 5 stacks, inflicts "Freeze", preventing the enemy from acting for 2s (Cooldown: 30s per enemy).
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Glacier Curse - Trigger*
+  - condition 8 with param 310
+  - condition 8 with param 309
+  - condition 8 with param 311
+  - then applies element `520201028`
+  - then applies element `520201031`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520201027` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **ICE_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Glacier Curse - Ice element resistance down — Ice resistance decreased [5% + Overlimit Intensity/100*2%], lasting 16s*
@@ -369,6 +603,21 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
 
   </details>
 
+- **Control** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Glacier Curse - Freeze for 2s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 2 s |
+
+  <details><summary>raw data</summary>
+
+  element `520201029` (ConfigTControlElementParams) · combineType Cover, combineNumber 1, elementType ControlElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 [other Kibo with this trait](../traits/Might_of_the_Frost_King.md)
 
 ### Dragon Bloodline — Trait
@@ -379,8 +628,6 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
 > Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **ATK +%** · re-apply: overwrite (覆盖)
@@ -388,7 +635,7 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 4.7% |
+  | 1 | -1 (as stored) | 4.7% |
 
   <details><summary>raw data</summary>
 
@@ -405,7 +652,7 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 4.7% |
+  | 1 | -1 (as stored) | 4.7% |
 
   <details><summary>raw data</summary>
 
@@ -422,7 +669,7 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 4.7% |
+  | 1 | -1 (as stored) | 4.7% |
 
   <details><summary>raw data</summary>
 

@@ -14,7 +14,27 @@ Increases this Kibo's ATK by 5.4% and DEF by 3.8%.
 
 > Increases this Kibo's ATK by 5.4% and DEF by 3.8%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **PER_ATK +5.4%** (攻击_百分比) — `skillsub_attrup` `1001#540`
+- **PER_DEF +3.8%** (防御_百分比) — `skillsub_attrup` `1003#380`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): All-Round Offense and Defense II — Attack +1%, Defense +1%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | none | 1% |
+
+  <details><summary>raw data</summary>
+
+  element `533083001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
 
 ## Kibo that list it
 

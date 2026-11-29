@@ -10,9 +10,22 @@ Each time its Kibo Special Skill deals DMG, increases this Kibo's ATK by 0.8% fo
 
 > Each time its Kibo Special Skill deals DMG, increases this Kibo's ATK by 0.8% for 16s. Max 20 stacks.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight Convergence - Trigger 1 — Trigger before ultimate*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `520201004`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520201001` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Starlight Convergence - effect*

@@ -10,9 +10,21 @@ Scoring a critical hit increases Break Efficiency by 30% for 5s.
 
 > Scoring a critical hit increases Break Efficiency by 30% for 5s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Iron Hoof — On crit, own toughness-break efficiency increases by 30%, lasting 5s;*
+  - then applies element `510121802`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510121801` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Own toughness-break efficiency increased by 30% for 5s*

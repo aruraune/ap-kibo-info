@@ -57,90 +57,20 @@ Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 
 
   </details>
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Exclusive 1 - Claw Strike 1 damage — 35%*
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 162.9% of ATK[0] of self |
-  | 2 | none | 195.5% of ATK[0] of self |
-  | 3 | none | 244.3% of ATK[0] of self |
-  | 4 | none | 293.2% of ATK[0] of self |
-  | 5 | none | 325.8% of ATK[0] of self |
-
-  <details><summary>raw data</summary>
-
-  element `500601001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#16290\|2#0\|7#10000`
-
-  Lv2: valueParam `1#19550\|2#0\|7#10000`
-
-  Lv3: valueParam `1#24430\|2#0\|7#10000`
-
-  Lv4: valueParam `1#29320\|2#0\|7#10000`
-
-  Lv5: valueParam `1#32580\|2#0\|7#10000`
-
-  </details>
-
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Exclusive 1 - Claw Strike 2 high knock-up — 35%*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 407.2% of ATK[0] of self |
-  | 2 | none | 488.6% of ATK[0] of self |
-  | 3 | none | 610.8% of ATK[0] of self |
-  | 4 | none | 733% of ATK[0] of self |
-  | 5 | none | 814.4% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
   <details><summary>raw data</summary>
 
-  element `500601002` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#40720\|2#0\|7#10000`
-
-  Lv2: valueParam `1#48860\|2#0\|7#10000`
-
-  Lv3: valueParam `1#61080\|2#0\|7#10000`
-
-  Lv4: valueParam `1#73300\|2#0\|7#10000`
-
-  Lv5: valueParam `1#81440\|2#0\|7#10000`
-
-  </details>
-
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Exclusive 1 - Claw Strike 2 knock-up — 35%*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 108.6% of ATK[0] of self |
-  | 2 | none | 130.3% of ATK[0] of self |
-  | 3 | none | 162.9% of ATK[0] of self |
-  | 4 | none | 195.5% of ATK[0] of self |
-  | 5 | none | 217.2% of ATK[0] of self |
-
-  <details><summary>raw data</summary>
-
-  element `500601003` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#10860\|2#0\|7#10000`
-
-  Lv2: valueParam `1#13030\|2#0\|7#10000`
-
-  Lv3: valueParam `1#16290\|2#0\|7#10000`
-
-  Lv4: valueParam `1#19550\|2#0\|7#10000`
-
-  Lv5: valueParam `1#21720\|2#0\|7#10000`
+  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -173,6 +103,218 @@ Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Dot Damage** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Dot Damage Universal Bleed*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
+  | 2 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
+  | 3 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
+  | 4 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
+  | 5 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
+
+  <details><summary>raw data</summary>
+
+  element `14003` (ConfigTDotDamageElementParams) · maxCount -1, combineType Overlying, combineNumber 3, snapshot True, exitBattleClear True, elementType DotDamageElement
+
+  damage: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
+
+  </details>
+
+- **Stack** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Earth Attribute Resonance - Main Body*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `650` (ConfigTStackElementParams) · combineType Overlying, combineNumber 5, elementType StackElement, stackTextCount 10
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Earth break efficiency increased*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 60 |
+  | 2 | -1 (as stored) | 60 |
+  | 3 | -1 (as stored) | 60 |
+  | 4 | -1 (as stored) | 60 |
+  | 5 | -1 (as stored) | 60 |
+
+  <details><summary>raw data</summary>
+
+  element `654` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Exclusive 1 - Claw Strike 1 damage — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 162.9% of ATK[0] of self |
+  | 2 | none | 195.5% of ATK[0] of self |
+  | 3 | none | 244.3% of ATK[0] of self |
+  | 4 | none | 293.2% of ATK[0] of self |
+  | 5 | none | 325.8% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500601001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#16290\|2#0\|7#10000`
+
+  Lv2: valueParam `1#19550\|2#0\|7#10000`
+
+  Lv3: valueParam `1#24430\|2#0\|7#10000`
+
+  Lv4: valueParam `1#29320\|2#0\|7#10000`
+
+  Lv5: valueParam `1#32580\|2#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Exclusive 1 - Claw Strike 2 high knock-up — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 407.2% of ATK[0] of self |
+  | 2 | none | 488.6% of ATK[0] of self |
+  | 3 | none | 610.8% of ATK[0] of self |
+  | 4 | none | 733% of ATK[0] of self |
+  | 5 | none | 814.4% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500601002` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#40720\|2#0\|7#10000`
+
+  Lv2: valueParam `1#48860\|2#0\|7#10000`
+
+  Lv3: valueParam `1#61080\|2#0\|7#10000`
+
+  Lv4: valueParam `1#73300\|2#0\|7#10000`
+
+  Lv5: valueParam `1#81440\|2#0\|7#10000`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (long)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600026` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Exclusive 1 - Claw Strike 2 knock-up — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 108.6% of ATK[0] of self |
+  | 2 | none | 130.3% of ATK[0] of self |
+  | 3 | none | 162.9% of ATK[0] of self |
+  | 4 | none | 195.5% of ATK[0] of self |
+  | 5 | none | 217.2% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500601003` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#10860\|2#0\|7#10000`
+
+  Lv2: valueParam `1#13030\|2#0\|7#10000`
+
+  Lv3: valueParam `1#16290\|2#0\|7#10000`
+
+  Lv4: valueParam `1#19550\|2#0\|7#10000`
+
+  Lv5: valueParam `1#21720\|2#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (long duration)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600016` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1-roar damage — 35%*
 
@@ -202,6 +344,118 @@ Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 
 
   </details>
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Rock Tenacity Slash - Damage — 35% - Earth Attribute - Physical*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+  | 2 | none | 35% of ATK[0] of self |
+  | 3 | none | 35% of ATK[0] of self |
+  | 4 | none | 35% of ATK[0] of self |
+  | 5 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50701358` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Blazing Charge - Damage — 35% - Fire Attribute - Physical*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+  | 2 | none | 35% of ATK[0] of self |
+  | 3 | none | 35% of ATK[0] of self |
+  | 4 | none | 35% of ATK[0] of self |
+  | 5 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50701313` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Rock Spike Scatter - Damage — 35% - Earth Attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+  | 2 | none | 35% of ATK[0] of self |
+  | 3 | none | 35% of ATK[0] of self |
+  | 4 | none | 35% of ATK[0] of self |
+  | 5 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50701363` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
+
 ## Skills
 
 ### Rock Slab Combo — Skill
@@ -223,35 +477,6 @@ Repeatedly summons slabs of rock that crush enemies from both sides, dealing Ear
 **Cooldown in battle:** 17 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
-
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Stone Slab L3 - Slap damage (Pet) — 35% - Earth Attribute - Magic*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 34.1% of ATK[0] of self |
-  | 2 | none | 40.9% of ATK[0] of self |
-  | 3 | none | 51.1% of ATK[0] of self |
-  | 4 | none | 61.4% of ATK[0] of self |
-  | 5 | none | 68.2% of ATK[0] of self |
-
-  <details><summary>raw data</summary>
-
-  element `50608303` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#3410\|2#10000\|3#0\|7#10000`
-
-  Lv2: valueParam `1#4090\|2#10000\|3#0\|7#10000`
-
-  Lv3: valueParam `1#5110\|2#10000\|3#0\|7#10000`
-
-  Lv4: valueParam `1#6140\|2#10000\|3#0\|7#10000`
-
-  Lv5: valueParam `1#6820\|2#10000\|3#0\|7#10000`
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Stone Slab L3 - Pincer damage (Pet) — 35% - Earth Attribute - Magic*
@@ -279,6 +504,52 @@ Repeatedly summons slabs of rock that crush enemies from both sides, dealing Ear
   Lv4: valueParam `1#4600\|2#10000\|3#0\|7#10000`
 
   Lv5: valueParam `1#5110\|2#10000\|3#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Stone Slab L3 - Slap damage (Pet) — 35% - Earth Attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 34.1% of ATK[0] of self |
+  | 2 | none | 40.9% of ATK[0] of self |
+  | 3 | none | 51.1% of ATK[0] of self |
+  | 4 | none | 61.4% of ATK[0] of self |
+  | 5 | none | 68.2% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50608303` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#3410\|2#10000\|3#0\|7#10000`
+
+  Lv2: valueParam `1#4090\|2#10000\|3#0\|7#10000`
+
+  Lv3: valueParam `1#5110\|2#10000\|3#0\|7#10000`
+
+  Lv4: valueParam `1#6140\|2#10000\|3#0\|7#10000`
+
+  Lv5: valueParam `1#6820\|2#10000\|3#0\|7#10000`
 
   </details>
 
@@ -328,6 +599,23 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
   Lv4: valueParam `1#3930\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#4370\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -382,6 +670,23 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Hit flash white — Character universal Lv1*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `1000` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ## World / fixed-slot skills
 
 ### 地-解密技能 — world skill: Attack
@@ -395,6 +700,23 @@ Earth Puzzle Skill
 > Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Earth attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045009` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ### 关卡解密瞬移 — world skill: Support
 
@@ -458,9 +780,22 @@ When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-e
 
 > When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-elemental DMG equal to 46% of ATK.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Rending Claw — 20% chance on hit to deal additional 10% ATK non-elemental damage*
+  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>8000,1,0)`
+  - then applies element `510120402`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510120401` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 20% chance to deal additional 10% ATK non-elemental damage*

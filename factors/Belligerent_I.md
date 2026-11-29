@@ -14,7 +14,10 @@ Increases this Kibo's CRIT DMG by 8% and HP by 1.2%.
 
 > Increases this Kibo's CRIT DMG by 8% and HP by 1.2%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **CRI_DMG +800** (暴击伤害) — `skillsub_attrup` `8#800`
+- **PER_MAXHP +1.2%** (生命上限_百分比) — `skillsub_attrup` `1005#120`
 
 ## Kibo that list it
 

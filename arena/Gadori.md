@@ -47,6 +47,42 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+  | 2 | none | 35% of ATK[0] of self |
+  | 3 | none | 35% of ATK[0] of self |
+  | 4 | none | 35% of ATK[0] of self |
+  | 5 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50101904` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Stone Throw — Skill
 
 id `5060012` · JP 投石 · internal 投石 · element Earth
@@ -57,6 +93,23 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50600312` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Protective Power — Arena Special Skill
 
 id `50013305` · JP 守護の力 · internal 援护之助 · element Earth
@@ -66,6 +119,49 @@ Grants a shield to allied Kibo in range. If no other allied Kibo are in range, g
 > Shields allied Kibo in the area for 10% of this Kibo's Max HP for 10s. If there are no other allied Kibo in the area, grants self an additional shield equal to 16% of Max HP for 10s.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
 
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Shield — 10% max HP*
@@ -105,6 +201,50 @@ Grants a shield to allied Kibo in range. If no other allied Kibo are in range, g
 
   </details>
 
+- **DEF +%** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Final] Gadori - Apply defense boost to whole team — Defense increased, value based on own defense, lasts 15s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | min(200, 0.00024 × DEF[4] of source)% |
+
+  <details><summary>raw data</summary>
+
+  element `500133009` (ConfigTChangePropertyElementParams) · combineType Block, combineNumber -1, frequency -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 2072 `F_MIN(B,(source.DEF[4]*A)/10000+H)/10000`
+
+  </details>
+
+- **Trigger** · re-apply: mutually exclusive (互斥)
+  *Developer note (machine-translated): Gadori - Shield Trigger — Trigger once*
+  - then applies element `500133007`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 114.514 s |
+
+  <details><summary>raw data</summary>
+
+  element `500133006` (ConfigTTriggerElementParams) · combineType MutuallyExclusive, combineNumber -1, elementType TriggerElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Immune Second-stage Shield*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 3 s |
+
+  <details><summary>raw data</summary>
+
+  element `500133007` (ConfigTImmuneElementParams) · combineType Cover, combineNumber 1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 ## Trait — Arena Trait
 
 id `51020134` · JP 特性 · internal 再生护甲
@@ -120,7 +260,7 @@ Increases the effectiveness of shields this Kibo receives.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 4000 |
+  | 1 | -1 (as stored) | 4000 |
 
   <details><summary>raw data</summary>
 

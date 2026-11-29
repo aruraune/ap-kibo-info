@@ -14,7 +14,10 @@ Increases this Kibo's ATK by 10% and EX Power by 170.
 
 > Increases this Kibo's ATK by 10% and EX Power by 170.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **PER_ATK +10%** (攻击_百分比) — `skillsub_attrup` `1001#1000`
+- **MASTERY +170** (超限强度) — `skillsub_attrup` `229#170`
 
 ## Kibo that list it
 

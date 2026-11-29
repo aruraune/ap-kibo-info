@@ -16,6 +16,23 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 20% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50400511` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Wind Blade — Skill
 
 id `5040013` · JP 風刃 · internal 风刃 · element Wind
@@ -25,6 +42,23 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 > Sends 1 Wind Blade forward, dealing Wind DMG equal to 160% of ATK to enemies in its path.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50100312` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ## Harcha's Charge — Arena Special Skill
 
@@ -53,6 +87,75 @@ Charges forward and rams enemies, dealing Wind DMG on hit.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 ## Trait — Arena Trait
 
 id `51020360` · JP 特性 · internal 吸收
@@ -68,7 +171,7 @@ Reduces this Kibo's Max HP and increases its ATK. Restores its HP when it deals 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 300 |
+  | 1 | -1 (as stored) | 300 |
 
   <details><summary>raw data</summary>
 
@@ -85,7 +188,7 @@ Reduces this Kibo's Max HP and increases its ATK. Restores its HP when it deals 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -10% |
+  | 1 | -1 (as stored) | -10% |
 
   <details><summary>raw data</summary>
 
@@ -102,7 +205,7 @@ Reduces this Kibo's Max HP and increases its ATK. Restores its HP when it deals 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 10% |
+  | 1 | -1 (as stored) | 10% |
 
   <details><summary>raw data</summary>
 

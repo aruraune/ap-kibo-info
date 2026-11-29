@@ -14,5 +14,8 @@ Increases this Kibo's Water and Lightning DMG by 10%.
 
 > Increases this Kibo's Water and Lightning DMG by 10%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **WATER_SHOOTDMGUP +1000** (水属性伤害增幅) — `skillsub_attrup` `57#1000`
+- **ELEC_SHOOTDMGUP +1000** (雷属性伤害增幅) — `skillsub_attrup` `58#1000`
 

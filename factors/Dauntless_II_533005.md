@@ -14,5 +14,24 @@ Increases this Kibo's CRIT DMG by 20%.
 
 > Increases this Kibo's CRIT DMG by 20%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **CRI_DMG +2000** (暴击伤害) — `skillsub_attrup` `8#2000`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Crit DMG II — Crit DMG +20%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 2000 |
+
+  <details><summary>raw data</summary>
+
+  element `533005001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 

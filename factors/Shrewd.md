@@ -14,7 +14,26 @@ Increases this Kibo's DEF Penetration by 21%.
 
 > Increases this Kibo's DEF Penetration by 21%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **PERPIERCING +2100** (防御百分比穿透) — `skillsub_attrup` `29#2100`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **PERPIERCING set to** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): DEF Penetration +15%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | none | 1500 |
+
+  <details><summary>raw data</summary>
+
+  element `533815001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID PERPIERCING, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 
 ## Kibo that list it
 

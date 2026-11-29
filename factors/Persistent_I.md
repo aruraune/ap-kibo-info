@@ -16,9 +16,22 @@ Increases all allies' Healing Received by 1.6%.
 
 > Increases all allies' Healing Received by 1.6%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **SUFFER_HEALUP flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): All allies' healing received increased by 1.6% — Purple*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 160 |
+
+  <details><summary>raw data</summary>
+
+  element `532092006` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Restore 2% max HP*

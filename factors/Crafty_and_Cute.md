@@ -14,9 +14,22 @@ When this Kibo uses its Kibo Special Skill, increases its CRIT Rate by 3.8% for 
 
 > When this Kibo uses its Kibo Special Skill, increases its CRIT Rate by 3.8% for 30s. Max 5 stacks.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Sweetheart Crit — When casting a Kibo skill, Crit increases by 1%, stacking up to 15 times;*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `536005002`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `536005001` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **CRI flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): When casting a Kibo skill, Crit increases by 1%, stacking up to 15 times;*

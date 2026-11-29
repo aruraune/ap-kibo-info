@@ -12,9 +12,22 @@ Increases this Kibo's Kibo Special Skill DMG by 37.5%. Using a Kibo Special Skil
 
 > Increases this Kibo's Kibo Special Skill DMG by 37.5%. Using a Kibo Special Skill consumes 4% of current HP.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Skill damage increased by 15%; casting a skill consumes 4% of current HP*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `533812002`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `533812001` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Consume 4% current HP*
@@ -38,7 +51,7 @@ Increases this Kibo's Kibo Special Skill DMG by 37.5%. Using a Kibo Special Skil
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1500 |
+  | 1 | -1 (as stored) | 1500 |
 
   <details><summary>raw data</summary>
 

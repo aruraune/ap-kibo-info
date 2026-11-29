@@ -16,9 +16,21 @@ After this Kibo deals DMG, increases its ATK by 0.6%, up to 12%, for 16s.
 
 > After this Kibo deals DMG, increases its ATK by 0.6%, up to 12%, for 16s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): ATK - Break Toughness II — After dealing damage, ATK increases by 1.5% for 16s, up to a maximum of 30%*
+  - then applies element `532042002`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `532042001` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, combineNumber -1, elementType TriggerElement
+
+  </details>
 
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): ATK increased by 1.5% for 16s, up to a maximum of 30%*

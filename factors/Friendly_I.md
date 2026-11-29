@@ -14,5 +14,24 @@ Increases this Kibo's Healing Bonus by 10%.
 
 > Increases this Kibo's Healing Bonus by 10%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **SHOOT_HEALUP +1000** (治疗加成) — `skillsub_attrup` `23#1000`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **SHOOT_HEALUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Healing Bonus I — Healing Bonus +5%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 500 |
+
+  <details><summary>raw data</summary>
+
+  element `533073001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 

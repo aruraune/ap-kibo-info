@@ -16,8 +16,6 @@ Increases the CRIT Rate of this Kibo's Kibo Special Skill by 10%.
 
 > Increases the CRIT Rate of this Kibo's Kibo Special Skill by 10%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
@@ -25,7 +23,7 @@ Increases the CRIT Rate of this Kibo's Kibo Special Skill by 10%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1000 |
+  | 1 | -1 (as stored) | 1000 |
 
   <details><summary>raw data</summary>
 

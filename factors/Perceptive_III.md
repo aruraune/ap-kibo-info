@@ -14,7 +14,27 @@ Increases this Kibo's CRIT Rate by 6% and CRIT DMG by 16.6%.
 
 > Increases this Kibo's CRIT Rate by 6% and CRIT DMG by 16.6%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **CRI +600** (暴击率) — `skillsub_attrup` `7#600`
+- **CRI_DMG +1660** (暴击伤害) — `skillsub_attrup` `8#1660`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Crit Enhancement III — Crit +3%, Crit DMG +9%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | none | 300 |
+
+  <details><summary>raw data</summary>
+
+  element `533078001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 
 ## Kibo that list it
 

@@ -28,6 +28,23 @@ Deals Fire DMG to enemies and increases their Fire DMG Taken.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512002` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Ultimate Damage - Explosion — 70%*
 
@@ -86,6 +103,78 @@ Deals Fire DMG to enemies and increases their Fire DMG Taken.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 ## Skills
 
 ### Explosive Fireball — Skill
@@ -107,6 +196,69 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
 **Cooldown in battle:** 17 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Split Mine - Large Fireball Collision damage — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 17% of ATK[0] of self |
+  | 2 | none | 20.5% of ATK[0] of self |
+  | 3 | none | 25.6% of ATK[0] of self |
+  | 4 | none | 30.7% of ATK[0] of self |
+  | 5 | none | 34.1% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50100603` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#1700\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#2050\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#2560\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#3070\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#3410\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Split Mine - Explosion damage — 35%*
@@ -134,6 +286,69 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
   Lv4: valueParam `1#3070\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#3410\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `308111010` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Split Mine - Small Fireball Collision damage — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 21.3% of ATK[0] of self |
+  | 2 | none | 25.6% of ATK[0] of self |
+  | 3 | none | 32% of ATK[0] of self |
+  | 4 | none | 38.3% of ATK[0] of self |
+  | 5 | none | 42.6% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50100604` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#2130\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#2560\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#3200\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#3830\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#4260\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `310467004` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -167,64 +382,6 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Split Mine - Large Fireball Collision damage — 35%*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 17% of ATK[0] of self |
-  | 2 | none | 20.5% of ATK[0] of self |
-  | 3 | none | 25.6% of ATK[0] of self |
-  | 4 | none | 30.7% of ATK[0] of self |
-  | 5 | none | 34.1% of ATK[0] of self |
-
-  <details><summary>raw data</summary>
-
-  element `50100603` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#1700\|2#0\|3#0\|7#10000`
-
-  Lv2: valueParam `1#2050\|2#0\|3#0\|7#10000`
-
-  Lv3: valueParam `1#2560\|2#0\|3#0\|7#10000`
-
-  Lv4: valueParam `1#3070\|2#0\|3#0\|7#10000`
-
-  Lv5: valueParam `1#3410\|2#0\|3#0\|7#10000`
-
-  </details>
-
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Split Mine - Small Fireball Collision damage — 35%*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 21.3% of ATK[0] of self |
-  | 2 | none | 25.6% of ATK[0] of self |
-  | 3 | none | 32% of ATK[0] of self |
-  | 4 | none | 38.3% of ATK[0] of self |
-  | 5 | none | 42.6% of ATK[0] of self |
-
-  <details><summary>raw data</summary>
-
-  element `50100604` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#2130\|2#0\|3#0\|7#10000`
-
-  Lv2: valueParam `1#2560\|2#0\|3#0\|7#10000`
-
-  Lv3: valueParam `1#3200\|2#0\|3#0\|7#10000`
-
-  Lv4: valueParam `1#3830\|2#0\|3#0\|7#10000`
-
-  Lv5: valueParam `1#4260\|2#0\|3#0\|7#10000`
-
-  </details>
-
-- **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Blazing Meteor - damage — 70% - Fire attribute - Magic*
 
   | Lv | duration | damage |
@@ -250,6 +407,23 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
   Lv4: valueParam `1#56640\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#62930\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -299,6 +473,95 @@ Releases 1 rapidly expanding flame shockwave around itself, dealing Fire DMG.
   Lv4: valueParam `1#1310\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#1460\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): A5\|freeze frame\|*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500006073` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `308111020` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Blast Slash - base damage — 35% - Fire Attribute - Physical*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+  | 2 | none | 35% of ATK[0] of self |
+  | 3 | none | 35% of ATK[0] of self |
+  | 4 | none | 35% of ATK[0] of self |
+  | 5 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50101101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Explosive Slash - Additional Explosion — 35% - Fire Attribute - Physical*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+  | 2 | none | 35% of ATK[0] of self |
+  | 3 | none | 35% of ATK[0] of self |
+  | 4 | none | 35% of ATK[0] of self |
+  | 5 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50101102` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
 
   </details>
 
@@ -364,6 +627,23 @@ id `501101` · element Fire Attribute
 Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Fire attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ### 关卡解密瞬移 — world skill: Support
 
@@ -439,20 +719,35 @@ Gaining a Mark restores 1 Energy to this Kibo.
 
 > Gaining a Mark restores 1 Energy to this Kibo.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Soul Burn — When obtaining a mark, own energy increases by 5*
+  - condition 8 with param 41
+  - then applies element `510150202`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510150201` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Restore 5 energy*
 
-  | Lv | duration |  |
-  |---|---|
-  | 1 | none |  |
+  | Lv | duration | cooldown change (SetCoolDown) |
+  |---|---|---|
+  | 1 | none | 100% |
 
   <details><summary>raw data</summary>
 
   element `510150202` (ConfigTSpElementParams) · maxCount -1, combineType Cover, combineNumber -1, exitBattleClear True, elementType SpElement
+
+  cooldown change (SetCoolDown): formula 5 `A`
 
   Lv1: valueParam `1#1\|2#0`
 

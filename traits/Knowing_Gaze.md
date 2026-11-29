@@ -10,9 +10,49 @@ When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect"
 
 > When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect", increasing the DMG of this use of the skill by 20%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Trigger*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510164207`
+  - then applies element `510164205`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510164201` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Super Luck adds triggers to self and partner — Add integration buff at start*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 4 s |
+
+  <details><summary>raw data</summary>
+
+  element `510164207` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, exitBattleClear True, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Super Luck integration buff*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `510164203` (ConfigTBuffElementParams) · combineType Cover, combineNumber 1, exitBattleClear True, elementType BuffElement
+
+  </details>
 
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Super Luck - Light Attribute Damage Boost — Light Attribute Damage Amplification increased by 15%*
@@ -24,6 +64,23 @@ When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect"
   <details><summary>raw data</summary>
 
   element `510164204` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#1500\|2#0`
+
+  </details>
+
+- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Super Luck - Crit Damage Boost — Crit Damage increased by 15%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 1500 |
+
+  <details><summary>raw data</summary>
+
+  element `510164206` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency -1, attributeID CRI_DMG, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -45,23 +102,6 @@ When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect"
   amount: formula 3 `A/10000`
 
   Lv1: valueParam `1#2000\|2#0`
-
-  </details>
-
-- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Super Luck - Crit Damage Boost — Crit Damage increased by 15%*
-
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 1500 |
-
-  <details><summary>raw data</summary>
-
-  element `510164206` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency -1, attributeID CRI_DMG, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-
-  amount: formula 5 `A`
-
-  Lv1: valueParam `1#1500\|2#0`
 
   </details>
 

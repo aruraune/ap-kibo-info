@@ -16,9 +16,38 @@ When this Kibo's HP drops below 50%, restores 4.9% of each ally's Max HP to that
 
 > When this Kibo's HP drops below 50%, restores 4.9% of each ally's Max HP to that ally. Once per battle (1 time).
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Heal - Shared Healing II - Enter Battle Trigger — When own HP is below 50%, all allies recover 20% max HP; (once per battle)*
+  - then applies element `532090001`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `532090003` (ConfigTTriggerElementParams) · maxCount 1, combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Heal - Shared Healing II — When own HP is below 50%, all allies recover 20% max HP; (once per battle)*
+  - chance roll: formula 226 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Y/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<5000/10000,1,0)`
+  - then applies element `532090002`
+  - then applies element `532090002`
+  - then applies element `532090002`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `532090001` (ConfigTTriggerElementParams) · maxCount 1, combineType Cover, exitBattleClear True, elementType TriggerElement
+
+  </details>
 
 - **Damage**
   *Developer note (machine-translated): All team restores 4.9% max HP*
@@ -34,6 +63,20 @@ When this Kibo's HP drops below 50%, restores 4.9% of each ally's Max HP to that
   damage: formula 108 `(target.MAXHP[0]*A)/10000`
 
   Lv1: valueParam `1#490\|2#0`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Heal - Shared Healing II - [Arena Exclusive] Enter Battle Trigger — When own HP is below 50%, all allies recover 20% max HP; (once per battle)*
+  - then applies element `532090001`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `532090004` (ConfigTTriggerElementParams) · maxCount 1, combineType Cover, elementType TriggerElement
 
   </details>
 

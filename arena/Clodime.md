@@ -16,6 +16,23 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 20% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `502001101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Water Bomb — Skill
 
 id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
@@ -25,6 +42,23 @@ Fires a large water ball at enemies, dealing Water DMG.
 > Fires 1 large Water Orb at the enemy, dealing Water DMG equal to 160% of ATK.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Water Attribute) - Damage — 160% - Water Attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `502002101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ## Life-Giving Cotton — Arena Special Skill
 
@@ -37,6 +71,49 @@ Continuously heals allied Kibo in the area and increases their Healing Received.
 **Cooldown in the Kibo Arena:** 12 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Floating Cloud-Periodic Heal + VFX*
@@ -81,6 +158,19 @@ Continuously restores HP to allied Kibo on the field.
 > While on the field, continuously heals on-field allied Kibo. Restores HP equal to 10% of this Kibo's ATK 1 time every 2s.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Area** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Floating Cloud - Slow Healing Aura*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510203991` (ConfigTAreaElementParams) · combineType Cover, elementType Area
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Floating Cloud-Recovery — Restore HP equal to 10% of ATK*

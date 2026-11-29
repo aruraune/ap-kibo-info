@@ -12,8 +12,6 @@ Increases allied Kibo ATK by 9% and DMG Dealt by 12.5%. Does not stack.
 
 > Increases allied Kibo ATK by 9% and DMG Dealt by 12.5%. Does not stack.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **ATK +%** · re-apply: overwrite (覆盖)
@@ -21,7 +19,7 @@ Increases allied Kibo ATK by 9% and DMG Dealt by 12.5%. Does not stack.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1.4% |
+  | 1 | -1 (as stored) | 1.4% |
 
   <details><summary>raw data</summary>
 
@@ -38,7 +36,7 @@ Increases allied Kibo ATK by 9% and DMG Dealt by 12.5%. Does not stack.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 200 |
+  | 1 | -1 (as stored) | 200 |
 
   <details><summary>raw data</summary>
 

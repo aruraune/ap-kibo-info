@@ -16,9 +16,22 @@ At the start of battle, increases all allies' CRIT Rate by 4% for 10s.
 
 > At the start of battle, increases all allies' CRIT Rate by 4% for 10s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Support - Crit Boost II — After battle starts, whole team's Crit +4% for 10s*
+  - then applies element `532072002`
+  - then applies element `532072002`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `532072001` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Whole team crit increases by 4% for 10s*

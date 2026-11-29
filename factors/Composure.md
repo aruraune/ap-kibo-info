@@ -12,7 +12,9 @@ Reduces this Kibo's Kibo Special Skill DMG by 7.5% and increases Break Efficienc
 
 > Reduces this Kibo's Kibo Special Skill DMG by 7.5% and increases Break Efficiency by 250%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **WDM_TAG_HEAVYATTACK +1000** (break效率) — `skillsub_attrup` `222#1000`
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
@@ -21,7 +23,7 @@ Reduces this Kibo's Kibo Special Skill DMG by 7.5% and increases Break Efficienc
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -500 |
+  | 1 | -1 (as stored) | -500 |
 
   <details><summary>raw data</summary>
 
@@ -38,7 +40,7 @@ Reduces this Kibo's Kibo Special Skill DMG by 7.5% and increases Break Efficienc
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1000 |
+  | 1 | -1 (as stored) | 1000 |
 
   <details><summary>raw data</summary>
 

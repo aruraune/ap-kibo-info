@@ -10,9 +10,37 @@ When gaining a Lightning Mark, increases this Kibo's CRIT Rate by 2.4% (max 3 st
 
 > When gaining a Lightning Mark, increases this Kibo's CRIT Rate by 2.4% (max 3 stacks, lasts 20s).
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Fast Charge - main buff*
+  - condition 13 with param 250
+  - then applies element `510162002`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510162003` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **CRI flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Crit rate increased by 10%, lasts 20s, stacks up to 3 times.*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 20 s | 240 |
+
+  <details><summary>raw data</summary>
+
+  element `510162002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 3, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 
 - `510162001`: no config asset
 ## Kibo with this trait

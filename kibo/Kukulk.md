@@ -30,32 +30,20 @@ Continuously pulls in enemies, dealing Wind DMG. On hit, gains "Wind Dance". "Wi
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Kuku exclusive 1 - Wind Play - damage over time — 10%*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 48.7% of ATK[0] of self |
-  | 2 | none | 58.4% of ATK[0] of self |
-  | 3 | none | 73% of ATK[0] of self |
-  | 4 | none | 87.6% of ATK[0] of self |
-  | 5 | none | 97.3% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
 
   <details><summary>raw data</summary>
 
-  element `500306001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#4870\|2#0\|7#10000`
-
-  Lv2: valueParam `1#5840\|2#0\|7#10000`
-
-  Lv3: valueParam `1#7300\|2#0\|7#10000`
-
-  Lv4: valueParam `1#8760\|2#0\|7#10000`
-
-  Lv5: valueParam `1#9730\|2#0\|7#10000`
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
 
   </details>
 
@@ -88,6 +76,131 @@ Continuously pulls in enemies, dealing Wind DMG. On hit, gains "Wind Dance". "Wi
 
   </details>
 
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Kuku Windplay - freeze frame — Freeze*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500306004` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (long duration)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600016` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Trigger*
+  - condition 13 with param 500306001
+  - then applies element `500306010`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 10 s |
+  | 2 | 10 s |
+  | 3 | 10 s |
+  | 4 | 10 s |
+  | 5 | 10 s |
+
+  <details><summary>raw data</summary>
+
+  element `500306009` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Hit grants attack boost*
 
@@ -117,6 +230,52 @@ Continuously pulls in enemies, dealing Wind DMG. On hit, gains "Wind Dance". "Wi
 
   </details>
 
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Kuku exclusive 1 - Wind Play - damage over time — 10%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 48.7% of ATK[0] of self |
+  | 2 | none | 58.4% of ATK[0] of self |
+  | 3 | none | 73% of ATK[0] of self |
+  | 4 | none | 87.6% of ATK[0] of self |
+  | 5 | none | 97.3% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500306001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#4870\|2#0\|7#10000`
+
+  Lv2: valueParam `1#5840\|2#0\|7#10000`
+
+  Lv3: valueParam `1#7300\|2#0\|7#10000`
+
+  Lv4: valueParam `1#8760\|2#0\|7#10000`
+
+  Lv5: valueParam `1#9730\|2#0\|7#10000`
+
+  </details>
+
+- **Displacement** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Kuku exclusive 1 - Windplay continuous pull*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.2 s |
+  | 2 | 0.2 s |
+  | 3 | 0.2 s |
+  | 4 | 0.2 s |
+  | 5 | 0.2 s |
+
+  <details><summary>raw data</summary>
+
+  element `500306002` (ConfigTDisplacementElementParams) · combineType Cover, elementType DisplacementElement
+
+  </details>
+
 ## Skills
 
 ### Whirlwind Array — Skill
@@ -138,35 +297,6 @@ Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing
 **Cooldown in battle:** 26 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
-
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Eye of the Wind God - small tornado damage — 5% Attack*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 12.2% of ATK[0] of self |
-  | 2 | none | 14.7% of ATK[0] of self |
-  | 3 | none | 18.4% of ATK[0] of self |
-  | 4 | none | 22% of ATK[0] of self |
-  | 5 | none | 24.5% of ATK[0] of self |
-
-  <details><summary>raw data</summary>
-
-  element `50403301` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#1220\|2#0\|3#0\|7#10000`
-
-  Lv2: valueParam `1#1470\|2#0\|3#0\|7#10000`
-
-  Lv3: valueParam `1#1840\|2#0\|3#0\|7#10000`
-
-  Lv4: valueParam `1#2200\|2#0\|3#0\|7#10000`
-
-  Lv5: valueParam `1#2450\|2#0\|3#0\|7#10000`
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Eye of the Wind God - large tornado damage — 5% Attack*
@@ -197,6 +327,35 @@ Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing
 
   </details>
 
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Eye of the Wind God - small tornado damage — 5% Attack*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 12.2% of ATK[0] of self |
+  | 2 | none | 14.7% of ATK[0] of self |
+  | 3 | none | 18.4% of ATK[0] of self |
+  | 4 | none | 22% of ATK[0] of self |
+  | 5 | none | 24.5% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50403301` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#1220\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#1470\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#1840\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#2200\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#2450\|2#0\|3#0\|7#10000`
+
+  </details>
+
 ### Water Shot Volley — Skill
 
 id `502011` · JP 連射水弾 · internal 连射水弹 · element Water Attribute
@@ -216,6 +375,23 @@ Fires a Water Orb at enemies, dealing Water DMG.
 **Cooldown in battle:** 4 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Water Bomb L1 - water bomb damage — 35%*
@@ -315,6 +491,47 @@ Dismounts on activation. Gathers a whirlwind that pulls in nearby enemies for 2.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Kuku exclusive 1 - Wind Play - burst — 10%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 45% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500306003` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (long duration)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600016` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] mount skill damage over time — 10%*
 
@@ -329,6 +546,19 @@ Dismounts on activation. Gathers a whirlwind that pulls in nearby enemies for 2.
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   Lv1: valueParam `1#8880\|2#0\|7#10000`
+
+  </details>
+
+- **Displacement** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Mount skill: continuous attraction*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.2 s |
+
+  <details><summary>raw data</summary>
+
+  element `500306012` (ConfigTDisplacementElementParams) · combineType Cover, elementType DisplacementElement
 
   </details>
 
@@ -388,6 +618,23 @@ Water Element Puzzle Skill
 
 **Cooldown in battle:** 4.5 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Water attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045010` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡-沟通-水 — slot 508
 
 id `700102`
@@ -426,20 +673,35 @@ Gaining a Mark restores 1 Energy to this Kibo.
 
 > Gaining a Mark restores 1 Energy to this Kibo.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Soul Burn — When obtaining a mark, own energy increases by 5*
+  - condition 8 with param 41
+  - then applies element `510150202`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510150201` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Restore 5 energy*
 
-  | Lv | duration |  |
-  |---|---|
-  | 1 | none |  |
+  | Lv | duration | cooldown change (SetCoolDown) |
+  |---|---|---|
+  | 1 | none | 100% |
 
   <details><summary>raw data</summary>
 
   element `510150202` (ConfigTSpElementParams) · maxCount -1, combineType Cover, combineNumber -1, exitBattleClear True, elementType SpElement
+
+  cooldown change (SetCoolDown): formula 5 `A`
 
   Lv1: valueParam `1#1\|2#0`
 
@@ -455,7 +717,36 @@ Critical hits inflict "Laceration" on enemies, dealing Non-elemental DMG equal t
 
 > Critical hits inflict "Laceration" on enemies, dealing Non-elemental DMG equal to 2% of ATK every 1s (max 3 stacks, lasts 30s).
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Blade Tail — On crit, apply Bleed to the target, dealing 20% of ATK as non-elemental true damage, lasting 15s, stacking up to 3 times;*
+  - then applies element `14003`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510120601` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Dot Damage** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Dot Damage Universal Bleed*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
+
+  <details><summary>raw data</summary>
+
+  element `14003` (ConfigTDotDamageElementParams) · maxCount -1, combineType Overlying, combineNumber 3, snapshot True, exitBattleClear True, elementType DotDamageElement
+
+  damage: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
+
+  </details>
 
 [other Kibo with this trait](../traits/Steel_Tail.md)
 

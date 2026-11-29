@@ -16,6 +16,23 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 20% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `502001101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Water Bomb — Skill
 
 id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
@@ -25,6 +42,23 @@ Fires a large water ball at enemies, dealing Water DMG.
 > Fires 1 large Water Orb at the enemy, dealing Water DMG equal to 160% of ATK.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Water Attribute) - Damage — 160% - Water Attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `502002101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ## Water Spirit Ripple — Arena Special Skill
 
@@ -36,20 +70,17 @@ Restores HP to allied Kibo on the field, then changes the weather to "Rain". "Ra
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Arena] Rising Spring Surge - Recovery — 52%*
+- **Trigger** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] triggers once every 2s — Restore HP*
+  - then applies element `500003012`
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 43% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | 10 s |
 
   <details><summary>raw data</summary>
 
-  element `500003011` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 101 `(self.ATK[0]*A)/10000`
-
-  Lv1: valueParam `1#4300\|2#0\|7#10000`
+  element `500003010` (ConfigTTriggerElementParams) · combineType Coexist, combineNumber -1, elementType TriggerElement
 
   </details>
 
@@ -70,6 +101,51 @@ Restores HP to allied Kibo on the field, then changes the weather to "Rain". "Ra
 
   </details>
 
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Rising Spring Surge - Recovery — 52%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 43% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500003011` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#4300\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Exclusive - recovery — 10%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 10% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500368008` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  </details>
+
+- **Weather Control** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Weather Control - Rainy*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 30 s |
+
+  <details><summary>raw data</summary>
+
+  element `500004040` (ConfigTWeatherControlElementParams) · combineType Cover, elementType WeatherControlElement
+
+  </details>
+
 ## Trait — Arena Trait
 
 id `51020004` · JP 特性 · internal 治愈水体
@@ -79,6 +155,122 @@ While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the
 > While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the field by 20%. When near defeat, restores 300 Energy to allied Water Kibo. While off-field, restores 25 own Energy per second. At the start of combat, also restores 20 own Energy per second for 10s.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Tidalest - Energy Full - on death trigger — All allied Water Kibo restore 300 energy*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510200043` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Charge trigger*
+  - then applies element `510202468`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510202466` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 25 |
+
+  <details><summary>raw data</summary>
+
+  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Charge trigger 2*
+  - then applies element `510202463`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510202467` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Immune to Charge*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `510202468` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Surprise Attack - (Opening) Restores energy per second while in hand — 30 points per second, lasting 10s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | 20 |
+
+  <details><summary>raw data</summary>
+
+  element `510202464` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Area** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Tidalest - increase Water attribute energy regen*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510200046` (ConfigTAreaElementParams) · combineType Cover, elementType Area
+
+  </details>
+
+- **Sp** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Xilingou - Energy Fullness - death energy regen — Instantly gain 300 energy*
+
+  | Lv | duration | cooldown change (SetCoolDown) |
+  |---|---|---|
+  | 1 | none | 30000% |
+
+  <details><summary>raw data</summary>
+
+  element `510200042` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
+
+  cooldown change (SetCoolDown): formula 5 `A`
+
+  Lv1: valueParam `1#300\|2#0\|7#10000`
+
+  </details>
 
 - **SPGETUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Xilingou - Energy Fullness - increased energy regen effect — Water-type Kibo energy regen efficiency increased by 20%*
@@ -94,20 +286,5 @@ While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the
   amount: formula 5 `A`
 
   Lv1: valueParam `1#2000\|2#0\|7#10000`
-
-  </details>
-
-- **Sp** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Arena] Xilingou - Energy Fullness - death energy regen — Instantly gain 300 energy*
-
-  | Lv | duration |  |
-  |---|---|
-  | 1 | none |  |
-
-  <details><summary>raw data</summary>
-
-  element `510200042` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
-
-  Lv1: valueParam `1#300\|2#0\|7#10000`
 
   </details>

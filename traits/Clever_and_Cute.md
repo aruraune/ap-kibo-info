@@ -10,9 +10,22 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 
 > When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for 16s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): On entry, ATK increased by 30% for 5s.*
+  - then applies element `510151401`
+  - then applies element `510151402`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510151403` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*

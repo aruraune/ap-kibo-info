@@ -14,9 +14,22 @@ When gaining a Lightning Mark, increases this Kibo's ATK by 13.5% for 16s.
 
 > When gaining a Lightning Mark, increases this Kibo's ATK by 13.5% for 16s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Electromagnetic Storm — Lightning damage over-crit +20%*
+  - condition 13 with param 250
+  - then applies element `536016001`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `536016002` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Electromagnetic Storm — Overlimit CRIT of Lightning elemental damage +20%*

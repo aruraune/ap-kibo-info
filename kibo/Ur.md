@@ -28,32 +28,22 @@ Increases this Kibo's DEF Penetration, then roars and charges forward, dealing I
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Ur Charge-Damage — 35%-ice attribute-physical*
+- **PERPIERCING flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Defense penetration +1 — Defense penetration increased by [4%], lasts 16s*
 
-  | Lv | duration | damage |
+  | Lv | duration | amount |
   |---|---|---|
-  | 1 | none | 69.6% of ATK[0] of self |
-  | 2 | none | 83.6% of ATK[0] of self |
-  | 3 | none | 104.4% of ATK[0] of self |
-  | 4 | none | 125.3% of ATK[0] of self |
-  | 5 | none | 139.3% of ATK[0] of self |
+  | 1 | 16 s | 400 |
+  | 2 | 16 s | 400 |
+  | 3 | 16 s | 400 |
+  | 4 | 16 s | 400 |
+  | 5 | 16 s | 400 |
 
   <details><summary>raw data</summary>
 
-  element `500072001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `540085` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 10, attributeID PERPIERCING, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
-  damage: formula 101 `(self.ATK[0]*A)/10000`
-
-  Lv1: valueParam `1#6960\|2#0\|7#10000`
-
-  Lv2: valueParam `1#8360\|2#0\|7#10000`
-
-  Lv3: valueParam `1#10440\|2#0\|7#10000`
-
-  Lv4: valueParam `1#12530\|2#0\|7#10000`
-
-  Lv5: valueParam `1#13930\|2#0\|7#10000`
+  amount: formula 5 `A`
 
   </details>
 
@@ -83,6 +73,160 @@ Increases this Kibo's DEF Penetration, then roars and charges forward, dealing I
   Lv4: valueParam `1#9400\|2#0\|7#10000`
 
   Lv5: valueParam `1#10440\|2#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Ur charge freeze frame — Freeze*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500072010` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Ur Charge-Damage — 35%-ice attribute-physical*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 69.6% of ATK[0] of self |
+  | 2 | none | 83.6% of ATK[0] of self |
+  | 3 | none | 104.4% of ATK[0] of self |
+  | 4 | none | 125.3% of ATK[0] of self |
+  | 5 | none | 139.3% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500072001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#6960\|2#0\|7#10000`
+
+  Lv2: valueParam `1#8360\|2#0\|7#10000`
+
+  Lv3: valueParam `1#10440\|2#0\|7#10000`
+
+  Lv4: valueParam `1#12530\|2#0\|7#10000`
+
+  Lv5: valueParam `1#13930\|2#0\|7#10000`
+
+  </details>
+
+- **Control** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Ur-Freeze Effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 4 s |
+  | 2 | 4 s |
+  | 3 | 4 s |
+  | 4 | 4 s |
+  | 5 | 4 s |
+
+  <details><summary>raw data</summary>
+
+  element `500072011` (ConfigTControlElementParams) · combineType Cover, combineNumber 1, elementType ControlElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>
 
@@ -186,6 +330,23 @@ Fires a continuous, long beam at enemies, dealing Ice DMG on hit.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Ice laser screen shake, weak long*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `30307302` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ## Co-op Attack
 
 ### Ur Slash — Co-op Attack
@@ -237,6 +398,268 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Calamity Fallen special05 remove second-stage trigger*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0 s |
+  | 2 | 0 s |
+  | 3 | 0 s |
+  | 4 | 0 s |
+  | 5 | 0 s |
+
+  <details><summary>raw data</summary>
+
+  element `400075051` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber -1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Trigger** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Final] Calamity Fallen special05 triggers second stage after normal attack hit*
+  - condition 11 with param 1
+  - condition 11 with param 2
+  - condition 11 with param 9
+  - condition 11 with param 10
+  - then applies element `400075806`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 2 s |
+  | 2 | 2 s |
+  | 3 | 2 s |
+  | 4 | 2 s |
+  | 5 | 2 s |
+
+  <details><summary>raw data</summary>
+
+  element `400075049` (ConfigTTriggerElementParams) · combineType Overlying, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Final] Calamity Fallen special05 triggers second stage after normal attack hit — Logic portion*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `400075806` (ConfigTTriggerElementParams) · combineType Overlying, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **InterruptionLevel flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Base stat change — Increase stagger resistance*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 2 s | 99 |
+  | 2 | 2 s | 99 |
+  | 3 | 2 s | 99 |
+  | 4 | 2 s | 99 |
+  | 5 | 2 s | 99 |
+
+  <details><summary>raw data</summary>
+
+  element `400075042` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID InterruptionLevel, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **SUFFER_DMGDOWN flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Base stat change — Damage reduction 90%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 0.5 s | 9000 |
+  | 2 | 0.5 s | 9000 |
+  | 3 | 0.5 s | 9000 |
+  | 4 | 0.5 s | 9000 |
+  | 5 | 0.5 s | 9000 |
+
+  <details><summary>raw data</summary>
+
+  element `400075043` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Freeze frame - block — Freeze frame*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `400075046` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.2 s |
+  | 2 | 0.2 s |
+  | 3 | 0.2 s |
+  | 4 | 0.2 s |
+  | 5 | 0.2 s |
+
+  <details><summary>raw data</summary>
+
+  element `400075041` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber -1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Calamity Fallen special05 remove first-stage trigger*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0 s |
+  | 2 | 0 s |
+  | 3 | 0 s |
+  | 4 | 0 s |
+  | 5 | 0 s |
+
+  <details><summary>raw data</summary>
+
+  element `400075050` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber -1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Trigger** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Final] Calamity Fallen special05 triggers first stage after normal attack hit*
+  - condition 11 with param 1
+  - condition 11 with param 2
+  - condition 11 with param 9
+  - condition 11 with param 10
+  - then applies element `400075805`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 2 s |
+  | 2 | 2 s |
+  | 3 | 2 s |
+  | 4 | 2 s |
+  | 5 | 2 s |
+
+  <details><summary>raw data</summary>
+
+  element `400075045` (ConfigTTriggerElementParams) · combineType Overlying, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Final] Calamity Fallen special05 triggers first stage after normal attack hit — Logic portion*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `400075805` (ConfigTTriggerElementParams) · combineType Overlying, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Calamity Fallen story: remove story-only combo element*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `500072018` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Switch Skill Index** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Story-only combo — Story-only combo*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `500072017` (ConfigTSwitchSkillIndexElementParams) · combineType Cover, exitBattleClear True, elementType SwitchSkillIndexElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Mount Ur Charge-Roar Damage — 35%-ice attribute-physical*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+  | 2 | none | 35% of ATK[0] of self |
+  | 3 | none | 35% of ATK[0] of self |
+  | 4 | none | 35% of ATK[0] of self |
+  | 5 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500072015` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Ur charge freeze frame — Freeze*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500072010` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
+
+  </details>
+
 ## Mounted Skill
 
 ### Luporime Charge — Mounted Skill
@@ -255,23 +678,6 @@ Charges forward quickly, dealing up to {0} of ATK as Ice DMG to enemies and infl
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Control** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Ur-Freeze Effect*
-
-  | Lv | duration |  |
-  |---|---|
-  | 1 | 3 s |  |
-
-  <details><summary>raw data</summary>
-
-  element `500072011` (ConfigTControlElementParams) · combineType Cover, combineNumber 1, elementType ControlElement
-
-  duration: formula 5 `A` (ms)
-
-  Lv1: valueParam `1#3000\|2#0\|7#10000`
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Mount Ur Charge-Roar Damage — 35%-ice attribute-physical*
 
@@ -289,6 +695,58 @@ Charges forward quickly, dealing up to {0} of ATK as Ice DMG to enemies and infl
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512002` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Ur charge freeze frame — Freeze*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500072010` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Mount Ur Charge-Damage — 35%-ice attribute-physical*
 
@@ -303,6 +761,23 @@ Charges forward quickly, dealing up to {0} of ATK as Ice DMG to enemies and infl
   damage: formula 101 `(self.ATK[0]*A)/10000`
 
   Lv1: valueParam `1#7330\|2#0\|7#10000`
+
+  </details>
+
+- **Control** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Ur-Freeze Effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 3 s |
+
+  <details><summary>raw data</summary>
+
+  element `500072011` (ConfigTControlElementParams) · combineType Cover, combineNumber 1, elementType ControlElement
+
+  duration: formula 5 `A` (ms)
+
+  Lv1: valueParam `1#3000\|2#0\|7#10000`
 
   </details>
 
@@ -326,6 +801,23 @@ Ice Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Ice attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡解密瞬移 — world skill: Support
 
 id `50004505`
@@ -341,6 +833,23 @@ id `700106`
 *No in-game name or description: the game has no player text for this skill.*
 
 **Cooldown in battle:** 2 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Ice attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ### 关卡-开心-冰 — world skill: Swift Step
 
@@ -388,8 +897,6 @@ Deals 14% more DMG to targets taking damage over time.
 
 > Deals 14% more DMG to targets taking damage over time.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
@@ -397,7 +904,7 @@ Deals 14% more DMG to targets taking damage over time.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 

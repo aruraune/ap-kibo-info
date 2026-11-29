@@ -57,6 +57,114 @@ Repeatedly attacks enemies, dealing Lightning DMG and increasing this Kibo's CRI
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Gurumonk freeze frame (short) — Freeze*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500130001` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Stack** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Lightning element resonance — Self*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `250` (ConfigTStackElementParams) · combineType Overlying, combineNumber 5, elementType StackElement, stackTextCount 10
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **CRI_DMG flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Lightning element resonance Crit DMG increase*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 40 |
+  | 2 | -1 (as stored) | 40 |
+  | 3 | -1 (as stored) | 40 |
+  | 4 | -1 (as stored) | 40 |
+  | 5 | -1 (as stored) | 40 |
+
+  <details><summary>raw data</summary>
+
+  element `253` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **CRI flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Lightning element resonance Crit Rate increase*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 20 |
+  | 2 | -1 (as stored) | 20 |
+  | 3 | -1 (as stored) | 20 |
+  | 4 | -1 (as stored) | 20 |
+  | 5 | -1 (as stored) | 20 |
+
+  <details><summary>raw data</summary>
+
+  element `252` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ringtail Monkey Claw Strike (strong) — 20%*
 
@@ -86,6 +194,97 @@ Repeatedly attacks enemies, dealing Lightning DMG and increasing this Kibo's CRI
 
   </details>
 
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Ring Shadow Monkey freeze frame (strong) — Freeze*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500130005` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
+
+  </details>
+
+- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [General] - Crit damage increased (small) — Kibo \| Crit damage increased by [4.5%], lasting 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 450 |
+  | 2 | 16 s | 450 |
+  | 3 | 16 s | 450 |
+  | 4 | 16 s | 450 |
+  | 5 | 16 s | 450 |
+
+  <details><summary>raw data</summary>
+
+  element `540014` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 11 `A`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 ## Skills
 
 ### 3x Lightning Bolt — Skill
@@ -107,6 +306,23 @@ Calls down 3 lightning bolts in succession ahead, dealing Lightning DMG to enemi
 **Cooldown in battle:** 10 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Rolling Thunder - damage — 15%*
@@ -137,6 +353,23 @@ Calls down 3 lightning bolts in succession ahead, dealing Lightning DMG to enemi
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ### Electric Shock — Skill
 
 id `507021` · JP 電撃 · internal 电击 · element Lightning
@@ -156,6 +389,23 @@ Releases Chain Lightning, dealing Lightning DMG to 1 enemy and inflicting "Shock
 **Cooldown in battle:** 4 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Link** · re-apply: mutually exclusive (互斥)
+  *Developer note (machine-translated): [Final] Discharge - chain*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.7 s |
+  | 2 | 0.7 s |
+  | 3 | 0.7 s |
+  | 4 | 0.7 s |
+  | 5 | 0.7 s |
+
+  <details><summary>raw data</summary>
+
+  element `50702102` (ConfigTLinkElementParams) · combineType MutuallyExclusive, elementType LinkElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Discharge - current damage — 2%*
@@ -313,7 +563,36 @@ Critical hits inflict "Laceration" on enemies, dealing Non-elemental DMG equal t
 
 > Critical hits inflict "Laceration" on enemies, dealing Non-elemental DMG equal to 2% of ATK every 1s (max 3 stacks, lasts 30s).
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Blade Tail — On crit, apply Bleed to the target, dealing 20% of ATK as non-elemental true damage, lasting 15s, stacking up to 3 times;*
+  - then applies element `14003`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510120601` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Dot Damage** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Dot Damage Universal Bleed*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
+
+  <details><summary>raw data</summary>
+
+  element `14003` (ConfigTDotDamageElementParams) · maxCount -1, combineType Overlying, combineNumber 3, snapshot True, exitBattleClear True, elementType DotDamageElement
+
+  damage: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
+
+  </details>
 
 [other Kibo with this trait](../traits/Steel_Tail.md)
 

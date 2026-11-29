@@ -14,8 +14,6 @@ Reduces this Kibo's ATK by 1.5%.
 
 > Reduces this Kibo's ATK by 1.5%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **ATK +%** · re-apply: coexist (共存)
@@ -23,7 +21,7 @@ Reduces this Kibo's ATK by 1.5%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -1.5% |
+  | 1 | -1 (as stored) | -1.5% |
 
   <details><summary>raw data</summary>
 

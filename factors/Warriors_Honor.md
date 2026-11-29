@@ -14,5 +14,24 @@ Increases this Kibo's Skill Cooldown Efficiency and CRIT Rate by 7.5%.
 
 > Increases this Kibo's Skill Cooldown Efficiency and CRIT Rate by 7.5%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **CRI +750** (暴击率) — `skillsub_attrup` `7#750`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **CD_SKILL +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Agile Colossus — Cooldown reduction and crit rate increased by 25%;*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | -7.5% |
+
+  <details><summary>raw data</summary>
+
+  element `536015001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CD_SKILL, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
 

@@ -30,6 +30,23 @@ Increases its Wind partner's EX Power and deals Wind DMG to enemies.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive 1-Gleaming Phosphor Powder: adds overlimit crit rate based on overlimit intensity — 15%*
 
@@ -59,32 +76,75 @@ Increases its Wind partner's EX Power and deals Wind DMG to enemies.
 
   </details>
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Floating Butterfly-Healing-Special Effect Version — 5% max HP*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 4.7% of MAXHP[0] of self |
-  | 2 | none | 5.5% of MAXHP[0] of self |
-  | 3 | none | 6.3% of MAXHP[0] of self |
-  | 4 | none | 7.1% of MAXHP[0] of self |
-  | 5 | none | 7.8% of MAXHP[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 
-  element `500044008` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
 
-  damage: formula 104 `(self.MAXHP[0]*A)/10000`
+  </details>
 
-  Lv1: valueParam `1#470\|2#0\|7#10000`
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  Lv2: valueParam `1#550\|2#0\|7#10000`
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
 
-  Lv3: valueParam `1#630\|2#0\|7#10000`
+  <details><summary>raw data</summary>
 
-  Lv4: valueParam `1#710\|2#0\|7#10000`
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
 
-  Lv5: valueParam `1#780\|2#0\|7#10000`
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
 
   </details>
 
@@ -114,6 +174,35 @@ Increases its Wind partner's EX Power and deals Wind DMG to enemies.
   Lv4: valueParam `1#223380\|2#0\|7#10000`
 
   Lv5: valueParam `1#248200\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Floating Butterfly-Healing-Special Effect Version — 5% max HP*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 4.7% of MAXHP[0] of self |
+  | 2 | none | 5.5% of MAXHP[0] of self |
+  | 3 | none | 6.3% of MAXHP[0] of self |
+  | 4 | none | 7.1% of MAXHP[0] of self |
+  | 5 | none | 7.8% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500044008` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#470\|2#0\|7#10000`
+
+  Lv2: valueParam `1#550\|2#0\|7#10000`
+
+  Lv3: valueParam `1#630\|2#0\|7#10000`
+
+  Lv4: valueParam `1#710\|2#0\|7#10000`
+
+  Lv5: valueParam `1#780\|2#0\|7#10000`
 
   </details>
 
@@ -188,6 +277,62 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Trigger** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Final] Whirlwind Bomb - Trigger*
+  - condition 5 with param 504062
+  - then applies element `50406201`
+  - then applies element `50406206`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1000 s |
+  | 2 | 1000 s |
+  | 3 | 1000 s |
+  | 4 | 1000 s |
+  | 5 | 1000 s |
+
+  <details><summary>raw data</summary>
+
+  element `50406202` (ConfigTTriggerElementParams) · combineType Block, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Switch Skill Index** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Whirlwind Bullet - switch sub-skill*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `50406201` (ConfigTSwitchSkillIndexElementParams) · combineType Coexist, combineNumber 1, elementType SwitchSkillIndexElement
+
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Clear trigger*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `50406206` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber 1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Whirlwind Bullet - Damage — 35% - Wind attribute - Magic*
 
@@ -214,6 +359,42 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
   Lv4: valueParam `1#940\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#1050\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Clear skill switch*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `50406203` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber 1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -246,6 +427,23 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 
   </details>
 
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
 ## Co-op Attack
 
 ### Halcy's Dance — Co-op Attack
@@ -267,6 +465,23 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 **Cooldown in battle:** 5 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Halcy - Exclusive 1 - Skill Screen Shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500044003` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
@@ -355,6 +570,23 @@ Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Light Attribute Decryption — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045008` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡-沟通-光 — slot 508
 
 id `700108`
@@ -393,9 +625,23 @@ After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7
 
 > After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7% for 30s. Max 6 stacks.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Active Phosphor Powder — After casting a skill, Kibo and partner character ATK increases by 2%, stacking up to 6 times, lasting 30s.*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510160102`
+  - then applies element `510160102`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510160101` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Kibo and partner character attack increased by 2%, stacks up to 6 times, lasts 30s.*

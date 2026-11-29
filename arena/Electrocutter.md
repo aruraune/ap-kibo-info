@@ -16,6 +16,23 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 20% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `507002101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Explosive Lightning Shot — Skill
 
 id `5070013` · JP 爆裂雷弾 · internal 爆裂雷弹 · element Lightning
@@ -25,6 +42,23 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 > Fires 1 Thunder Ball, dealing up to 160% of ATK as Lightning DMG on hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `507001101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ## Thunderstorm Whirlwind — Arena Special Skill
 
@@ -50,6 +84,32 @@ Increases this Kibo's CRIT Rate, then slashes ahead repeatedly, dealing Lightnin
   damage: formula 101 `(self.ATK[0]*A)/10000`
 
   Lv1: valueParam `1#13500\|2#0\|7#10000`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -87,6 +147,32 @@ Increases this Kibo's CRIT Rate, then slashes ahead repeatedly, dealing Lightnin
 
   </details>
 
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (long)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600026` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Chainsaw Mantis - Crit Rate Boost During Exclusive — 15%*
 
@@ -113,6 +199,20 @@ This Kibo gains a shield when it lands a critical hit.
 > Scoring a critical hit grants self a shield equal to 8% of Max HP for 10s.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Chainsaw Mantis - crit trigger — Apply shield to self;*
+  - then applies element `510200702`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510200701` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Chainsaw Mantis - Trait Shield — 2% Max HP*

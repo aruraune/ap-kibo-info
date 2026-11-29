@@ -47,6 +47,42 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+  | 2 | none | 35% of ATK[0] of self |
+  | 3 | none | 35% of ATK[0] of self |
+  | 4 | none | 35% of ATK[0] of self |
+  | 5 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50101904` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Stone Throw — Skill
 
 id `5060012` · JP 投石 · internal 投石 · element Earth
@@ -56,6 +92,23 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 > Throws 1 floating rock at the enemy, dealing Earth DMG equal to 160% of ATK on hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50600312` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ## Scythe Storm — Arena Special Skill
 
@@ -84,6 +137,19 @@ Spins and slashes, dealing Earth DMG to nearby enemies.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Slash damage — 35%*
 
@@ -98,6 +164,19 @@ Spins and slashes, dealing Earth DMG to nearby enemies.
   damage: formula 101 `(self.ATK[0]*A)/10000`
 
   Lv1: valueParam `1#9000\|2#0\|7#10000`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -118,6 +197,32 @@ Spins and slashes, dealing Earth DMG to nearby enemies.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Slash damage — 35%*
 
@@ -132,6 +237,19 @@ Spins and slashes, dealing Earth DMG to nearby enemies.
   damage: formula 101 `(self.ATK[0]*A)/10000`
 
   Lv1: valueParam `1#14000\|2#0\|7#10000`
+
+  </details>
+
+- **Displacement** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Autumn Watcher - knockback*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.25 s |
+
+  <details><summary>raw data</summary>
+
+  element `500470042` (ConfigTDisplacementElementParams) · combineType Cover, elementType DisplacementElement
 
   </details>
 
@@ -150,7 +268,7 @@ Reduces this Kibo's Max HP and increases this Kibo's ATK and CRIT Rate.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -10% |
+  | 1 | -1 (as stored) | -10% |
 
   <details><summary>raw data</summary>
 
@@ -167,7 +285,7 @@ Reduces this Kibo's Max HP and increases this Kibo's ATK and CRIT Rate.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 10% |
+  | 1 | -1 (as stored) | 10% |
 
   <details><summary>raw data</summary>
 
@@ -184,7 +302,7 @@ Reduces this Kibo's Max HP and increases this Kibo's ATK and CRIT Rate.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1000 |
+  | 1 | -1 (as stored) | 1000 |
 
   <details><summary>raw data</summary>
 

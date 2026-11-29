@@ -28,6 +28,23 @@ Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Blazing Flame - Exclusive 1 - Blazing Flame Rush Punch — 70%*
 
@@ -54,6 +71,23 @@ Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
   Lv4: valueParam `1#54600\|2#0\|7#10000`
 
   Lv5: valueParam `1#60670\|2#0\|7#10000`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Flaimo Freeze*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500245009` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
 
   </details>
 
@@ -86,6 +120,40 @@ Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Flaimo - Exclusive 1 - Flame Bull Charge Punch - ATK boost buff*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+  | 2 | 16 s |
+  | 3 | 16 s |
+  | 4 | 16 s |
+  | 5 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `500245019` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+
+  </details>
+
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Flame Ox - Exclusive 1 - Flame Ox Rush Punch - ATK increase — 20% of own ATK +10%*
 
@@ -115,6 +183,61 @@ Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
 
   </details>
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 ## Skills
 
 ### Meteorfall — Skill
@@ -137,32 +260,37 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Floating Cannon - Fire Attribute Floating Cannon Bullet - Damage — 17%-Fire attribute-Magic*
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 8.7% of ATK[0] of self |
-  | 2 | none | 10.5% of ATK[0] of self |
-  | 3 | none | 13.1% of ATK[0] of self |
-  | 4 | none | 15.7% of ATK[0] of self |
-  | 5 | none | 17.5% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
   <details><summary>raw data</summary>
 
-  element `50101401` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
-  damage: formula 101 `(self.ATK[0]*A)/10000`
+  </details>
 
-  Lv1: valueParam `1#870\|2#0\|3#0\|7#10000`
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
 
-  Lv2: valueParam `1#1050\|2#0\|3#0\|7#10000`
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
-  Lv3: valueParam `1#1310\|2#0\|3#0\|7#10000`
+  <details><summary>raw data</summary>
 
-  Lv4: valueParam `1#1570\|2#0\|3#0\|7#10000`
-
-  Lv5: valueParam `1#1750\|2#0\|3#0\|7#10000`
+  element `308111015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -192,6 +320,35 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
   Lv4: valueParam `1#9440\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#10490\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Floating Cannon - Fire Attribute Floating Cannon Bullet - Damage — 17%-Fire attribute-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 8.7% of ATK[0] of self |
+  | 2 | none | 10.5% of ATK[0] of self |
+  | 3 | none | 13.1% of ATK[0] of self |
+  | 4 | none | 15.7% of ATK[0] of self |
+  | 5 | none | 17.5% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50101401` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#870\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#1050\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#1310\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#1570\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#1750\|2#0\|3#0\|7#10000`
 
   </details>
 
@@ -244,6 +401,40 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
   </details>
 
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): A5\|freeze frame\|*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500007068` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `308111020` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ring Flame Burst Impact - large ring damage — 10%*
 
@@ -270,6 +461,61 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
   Lv4: valueParam `1#2830\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#3150\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Flame Charge - Damage — 35% - Fire Attribute - Physical*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+  | 2 | none | 35% of ATK[0] of self |
+  | 3 | none | 35% of ATK[0] of self |
+  | 4 | none | 35% of ATK[0] of self |
+  | 5 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50101201` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Explosive Strike - Additional Explosion — 35% - Fire Attribute - Physical*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+  | 2 | none | 35% of ATK[0] of self |
+  | 3 | none | 35% of ATK[0] of self |
+  | 4 | none | 35% of ATK[0] of self |
+  | 5 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50101202` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
 
   </details>
 
@@ -336,6 +582,23 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Fire attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡解密瞬移 — world skill: Support
 
 id `50004505`
@@ -398,8 +661,6 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
 > Increases this Kibo's All Elemental DMG dealt by 14%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
@@ -407,7 +668,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
@@ -424,7 +685,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
@@ -441,7 +702,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
@@ -458,7 +719,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
@@ -475,7 +736,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
@@ -492,7 +753,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
@@ -509,28 +770,11 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
   element `510122107` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-
-  amount: formula 5 `A`
-
-  Lv1: valueParam `1#1400\|2#0`
-
-  </details>
-
-- **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
-
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -0.001 s | 1400 |
-
-  <details><summary>raw data</summary>
-
-  element `510122108` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -543,11 +787,28 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
   element `510122109` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DARK_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#1400\|2#0`
+
+  </details>
+
+- **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 1400 |
+
+  <details><summary>raw data</summary>
+
+  element `510122108` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -560,7 +821,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 

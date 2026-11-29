@@ -14,7 +14,26 @@ Increases this Kibo's ATK by 14.3%.
 
 > Increases this Kibo's ATK by 14.3%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **PER_ATK +14.3%** (攻击_百分比) — `skillsub_attrup` `1001#1430`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Frenzy III — ATK +15%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 15% |
+
+  <details><summary>raw data</summary>
+
+  element `533036001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
 
 ## Kibo that list it
 

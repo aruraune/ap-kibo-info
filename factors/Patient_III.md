@@ -14,9 +14,22 @@ Each time this Kibo uses a Skill, increases its Healing Bonus by 5.3% for 10s. M
 
 > Each time this Kibo uses a Skill, increases its Healing Bonus by 5.3% for 10s. Max 5 stacks.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Heal - Accumulated Healing III — Each time a skill is used, healing effect +10%, stacks 5 times, lasts 10s;*
+  - condition 11 with param 13
+  - then applies element `532100002`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `532100001` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **SHOOT_HEALUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Each time a skill is used, healing effect +10%, stacks 5 times, lasts 10s;*

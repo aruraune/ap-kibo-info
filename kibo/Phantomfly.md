@@ -30,6 +30,145 @@ Increases its Wind partner's EX Power and grants the party 1 Wind Mark. Then att
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Phantomfly - Exclusive 2 - Butterfly Dance Wind Screen Shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500185004` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **MASTERY +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Phantomfly - Exclusive 1 - Dream Dust: adds Overlimit crit based on Overlimit Intensity — 15%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | min(13.5, 2.7 + 0.0072 × MASTERY[4] of source)% |
+  | 2 | 16 s | min(16.2, 2.7 + 0.009 × MASTERY[4] of source)% |
+  | 3 | 16 s | min(20.3, 2.7 + 0.011733 × MASTERY[4] of source)% |
+  | 4 | 16 s | min(24.3, 2.7 + 0.0144 × MASTERY[4] of source)% |
+  | 5 | 16 s | min(27, 2.7 + 0.0162 × MASTERY[4] of source)% |
+
+  <details><summary>raw data</summary>
+
+  element `500185021` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 2071 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)/10000`
+
+  Lv1: valueParam `1#7200\|2#1350\|7#10000\|8#270`
+
+  Lv2: valueParam `1#9000\|2#1620\|7#10000\|8#270`
+
+  Lv3: valueParam `1#11733\|2#2030\|7#10000\|8#270`
+
+  Lv4: valueParam `1#14400\|2#2430\|7#10000\|8#270`
+
+  Lv5: valueParam `1#16200\|2#2700\|7#10000\|8#270`
+
+  </details>
+
+- **Stack** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Wind attribute resonance — Self*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `750` (ConfigTStackElementParams) · combineType Overlying, combineNumber 5, elementType StackElement, stackTextCount 10
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **SPGETUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Wind attribute resonance — Energy recovery amplification*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 40 |
+  | 2 | -1 (as stored) | 40 |
+  | 3 | -1 (as stored) | 40 |
+  | 4 | -1 (as stored) | 40 |
+  | 5 | -1 (as stored) | 40 |
+
+  <details><summary>raw data</summary>
+
+  element `751` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Phantomfly - Exclusive 2 - Butterfly Dance Wind damage — 35%*
 
@@ -88,35 +227,6 @@ Increases its Wind partner's EX Power and grants the party 1 Wind Mark. Then att
 
   </details>
 
-- **MASTERY +%** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Phantomfly - Exclusive 1 - Dream Dust: adds Overlimit crit based on Overlimit Intensity — 15%*
-
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | min(13.5, 2.7 + 0.0072 × MASTERY[4] of source)% |
-  | 2 | 16 s | min(16.2, 2.7 + 0.009 × MASTERY[4] of source)% |
-  | 3 | 16 s | min(20.3, 2.7 + 0.011733 × MASTERY[4] of source)% |
-  | 4 | 16 s | min(24.3, 2.7 + 0.0144 × MASTERY[4] of source)% |
-  | 5 | 16 s | min(27, 2.7 + 0.0162 × MASTERY[4] of source)% |
-
-  <details><summary>raw data</summary>
-
-  element `500185021` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
-
-  amount: formula 2071 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)/10000`
-
-  Lv1: valueParam `1#7200\|2#1350\|7#10000\|8#270`
-
-  Lv2: valueParam `1#9000\|2#1620\|7#10000\|8#270`
-
-  Lv3: valueParam `1#11733\|2#2030\|7#10000\|8#270`
-
-  Lv4: valueParam `1#14400\|2#2430\|7#10000\|8#270`
-
-  Lv5: valueParam `1#16200\|2#2700\|7#10000\|8#270`
-
-  </details>
-
 ## Skills
 
 ### Whirlwind Array — Skill
@@ -138,35 +248,6 @@ Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing
 **Cooldown in battle:** 26 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
-
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Eye of the Wind God - small tornado damage — 5% Attack*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 12.2% of ATK[0] of self |
-  | 2 | none | 14.7% of ATK[0] of self |
-  | 3 | none | 18.4% of ATK[0] of self |
-  | 4 | none | 22% of ATK[0] of self |
-  | 5 | none | 24.5% of ATK[0] of self |
-
-  <details><summary>raw data</summary>
-
-  element `50403301` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#1220\|2#0\|3#0\|7#10000`
-
-  Lv2: valueParam `1#1470\|2#0\|3#0\|7#10000`
-
-  Lv3: valueParam `1#1840\|2#0\|3#0\|7#10000`
-
-  Lv4: valueParam `1#2200\|2#0\|3#0\|7#10000`
-
-  Lv5: valueParam `1#2450\|2#0\|3#0\|7#10000`
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Eye of the Wind God - large tornado damage — 5% Attack*
@@ -194,6 +275,35 @@ Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing
   Lv4: valueParam `1#1650\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#1840\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Eye of the Wind God - small tornado damage — 5% Attack*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 12.2% of ATK[0] of self |
+  | 2 | none | 14.7% of ATK[0] of self |
+  | 3 | none | 18.4% of ATK[0] of self |
+  | 4 | none | 22% of ATK[0] of self |
+  | 5 | none | 24.5% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50403301` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#1220\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#1470\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#1840\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#2200\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#2450\|2#0\|3#0\|7#10000`
 
   </details>
 
@@ -309,12 +419,27 @@ Passive: While mounted, increases this Kibo's Movement Speed by 5% every 10s. Ma
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Trigger** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Final] Butterfly Shadow Tracking - Trigger*
+  - then applies element `500185016`
+  - then applies element `500185023`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `500185015` (ConfigTTriggerElementParams) · combineType Block, combineNumber 1, elementType TriggerElement
+
+  </details>
+
 - **SPEED_RATIO flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Mount] - Attribute change - speed up*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 500 |
+  | 1 | -1 (as stored) | 500 |
 
   <details><summary>raw data</summary>
 
@@ -323,6 +448,48 @@ Passive: While mounted, increases this Kibo's Movement Speed by 5% every 10s. Ma
   amount: formula 5 `A`
 
   Lv1: valueParam `1#500\|2#0\|7#10000`
+
+  </details>
+
+- **Buff** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Mount] Speed-up buff effect — Effect playback only, no logic*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 5 s |
+
+  <details><summary>raw data</summary>
+
+  element `500216016` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 5, elementType BuffElement
+
+  </details>
+
+- **Trigger** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Mount] Effect playback trigger*
+  - then applies element `500216018`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 5 s |
+
+  <details><summary>raw data</summary>
+
+  element `500216017` (ConfigTTriggerElementParams) · combineType Coexist, combineNumber -1, elementType TriggerElement
+
+  </details>
+
+- **SPEED_RATIO flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Mount] - Leoburn - Effect playback*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 0.81 s | 0 |
+
+  <details><summary>raw data</summary>
+
+  element `500216018` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 999, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
 
   </details>
 
@@ -384,6 +551,23 @@ Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Light Attribute Decryption — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045008` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡-沟通-光 — slot 508
 
 id `700108`
@@ -422,9 +606,23 @@ After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7
 
 > After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7% for 30s. Max 6 stacks.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Active Phosphor Powder — After casting a skill, Kibo and partner character ATK increases by 2%, stacking up to 6 times, lasting 30s.*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510160102`
+  - then applies element `510160102`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510160101` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Kibo and partner character attack increased by 2%, stacks up to 6 times, lasts 30s.*
@@ -453,9 +651,22 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 
 > When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for 16s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): On entry, ATK increased by 30% for 5s.*
+  - then applies element `510151401`
+  - then applies element `510151402`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510151403` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*

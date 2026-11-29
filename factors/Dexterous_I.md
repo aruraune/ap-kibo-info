@@ -14,5 +14,20 @@ Increases this Kibo's Kibo Skill Cooldown Efficiency by 8.4%.
 
 > Increases this Kibo's Kibo Skill Cooldown Efficiency by 8.4%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **CD_SKILL +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Cooldown Reduction I — Kibo skill cooldown reduction +1%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | -8.4% |
+
+  <details><summary>raw data</summary>
+
+  element `533040001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CD_SKILL, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
 

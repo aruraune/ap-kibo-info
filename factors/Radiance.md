@@ -14,5 +14,7 @@ Increases this Kibo's Light DMG by 20%.
 
 > Increases this Kibo's Light DMG by 20%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **LIGHT_SHOOTDMGUP +2000** (光属性伤害增幅) — `skillsub_attrup` `59#2000`
 

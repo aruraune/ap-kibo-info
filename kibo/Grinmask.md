@@ -28,61 +28,54 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Grinmask Flame Breath - base damage — 35% - Dark attribute - Magic*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 140.8% of ATK[0] of self |
-  | 2 | none | 169% of ATK[0] of self |
-  | 3 | none | 211.3% of ATK[0] of self |
-  | 4 | none | 253.5% of ATK[0] of self |
-  | 5 | none | 281.7% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
 
   <details><summary>raw data</summary>
 
-  element `500319001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#14080\|2#0`
-
-  Lv2: valueParam `1#16900\|2#0`
-
-  Lv3: valueParam `1#21130\|2#0`
-
-  Lv4: valueParam `1#25350\|2#0`
-
-  Lv5: valueParam `1#28170\|2#0`
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
 
   </details>
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Grinmask Fire Ring - first explosion — 10%*
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 174% of ATK[0] of self |
-  | 2 | none | 208.8% of ATK[0] of self |
-  | 3 | none | 261% of ATK[0] of self |
-  | 4 | none | 313.2% of ATK[0] of self |
-  | 5 | none | 348% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
   <details><summary>raw data</summary>
 
-  element `500319003` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  </details>
 
-  Lv1: valueParam `1#17400\|2#0`
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Grinmask Buff*
 
-  Lv2: valueParam `1#20880\|2#0`
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+  | 2 | 16 s |
+  | 3 | 16 s |
+  | 4 | 16 s |
+  | 5 | 16 s |
 
-  Lv3: valueParam `1#26100\|2#0`
+  <details><summary>raw data</summary>
 
-  Lv4: valueParam `1#31320\|2#0`
-
-  Lv5: valueParam `1#34800\|2#0`
+  element `500319004` (ConfigTBuffElementParams) · maxCount 9999, combineType Cover, combineNumber 1, elementType BuffElement
 
   </details>
 
@@ -115,6 +108,153 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 
   </details>
 
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Grinmask Flame Breath - base damage — 35% - Dark attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 140.8% of ATK[0] of self |
+  | 2 | none | 169% of ATK[0] of self |
+  | 3 | none | 211.3% of ATK[0] of self |
+  | 4 | none | 253.5% of ATK[0] of self |
+  | 5 | none | 281.7% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500319001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#14080\|2#0`
+
+  Lv2: valueParam `1#16900\|2#0`
+
+  Lv3: valueParam `1#21130\|2#0`
+
+  Lv4: valueParam `1#25350\|2#0`
+
+  Lv5: valueParam `1#28170\|2#0`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Grinmask Fire Ring - first explosion — 10%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 174% of ATK[0] of self |
+  | 2 | none | 208.8% of ATK[0] of self |
+  | 3 | none | 261% of ATK[0] of self |
+  | 4 | none | 313.2% of ATK[0] of self |
+  | 5 | none | 348% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500319003` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#17400\|2#0`
+
+  Lv2: valueParam `1#20880\|2#0`
+
+  Lv3: valueParam `1#26100\|2#0`
+
+  Lv4: valueParam `1#31320\|2#0`
+
+  Lv5: valueParam `1#34800\|2#0`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 ## Skills
 
 ### Dark Star — Skill
@@ -136,6 +276,23 @@ Fires 2 dark stars at the enemy, dealing Dark DMG.
 **Cooldown in battle:** 1 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon - dark floating cannon star bullet - damage — 17%-Dark element-Magic*
@@ -269,6 +426,23 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Fire attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡-沟通-火 — slot 508
 
 id `700101`
@@ -307,9 +481,23 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
 
 > Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark and Fire DMG enemies take by 0.4% for 10s. Max 10 stacks.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Darkflame Erosion — Attacks gradually increase own attack and reduce enemy dark/fire resistance*
+  - then applies element `510160902`
+  - then applies element `510160903`
+  - then applies element `510160904`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510160901` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Attack increased by 1%, stacks 10 times*

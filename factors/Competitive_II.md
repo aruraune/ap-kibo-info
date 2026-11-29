@@ -14,7 +14,26 @@ Increases this Kibo's ATK by 200.
 
 > Increases this Kibo's ATK by 200.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **EXTRA_ATK +200** (攻击_额外值) — `skillsub_attrup` `2001#200`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **ATK flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Fighter II — Attack +200*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 200 |
+
+  <details><summary>raw data</summary>
+
+  element `533011001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 
 ## Kibo that list it
 

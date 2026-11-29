@@ -28,6 +28,339 @@ Gathers flames and attacks enemies for Fire DMG. Grants "Bond" to all allies. "B
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Bond - [Bond] buff*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+  | 2 | 16 s |
+  | 3 | 16 s |
+  | 4 | 16 s |
+  | 5 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174004` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 9, elementType BuffElement
+
+  </details>
+
+- **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Bond - [Bond] Effect - Fire Attribute Damage Increase — 0.3% + (0.18% per 100 own Tuning Strength), up to 3%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | min(300, 30 + 18% of MASTERY[4] of source) |
+  | 2 | -1 (as stored) | min(300, 30 + 18% of MASTERY[4] of source) |
+  | 3 | -1 (as stored) | min(300, 30 + 18% of MASTERY[4] of source) |
+  | 4 | -1 (as stored) | min(300, 30 + 18% of MASTERY[4] of source) |
+  | 5 | -1 (as stored) | min(300, 30 + 18% of MASTERY[4] of source) |
+
+  <details><summary>raw data</summary>
+
+  element `520174002` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 9, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 2061 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Bond - detect stack count trigger - greater than 0 stacks*
+  - condition 7 with param 520174004
+  - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[520174004]>0,10000,0)`
+  - then applies element `520174009`
+  - then applies element `520174006`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520174005` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Bond - [Bond] buff display (1-3 stacks)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+  | 2 | 16 s |
+  | 3 | 16 s |
+  | 4 | 16 s |
+  | 5 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174009` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Bond - detect stack count trigger - greater than 3 stacks*
+  - condition 7 with param 520174004
+  - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[520174004]>3,10000,0)`
+  - then applies element `520174010`
+  - then applies element `520174007`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+  | 2 | 16 s |
+  | 3 | 16 s |
+  | 4 | 16 s |
+  | 5 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174006` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Bond - [Bond] buff display (4-6 stacks)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+  | 2 | 16 s |
+  | 3 | 16 s |
+  | 4 | 16 s |
+  | 5 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174010` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Bond - remove buff display (1-3 stacks)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174015` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Bond - detect stack count trigger - greater than 6 stacks*
+  - condition 13 with param 520174004
+  - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[520174004]>6,10000,0)`
+  - then applies element `520174011`
+  - then applies element `520174008`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+  | 2 | 16 s |
+  | 3 | 16 s |
+  | 4 | 16 s |
+  | 5 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174007` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Bond - [Bond] buff display (7-9 stacks)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+  | 2 | 16 s |
+  | 3 | 16 s |
+  | 4 | 16 s |
+  | 5 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174011` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Bond - remove buff display (4-6 stacks)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174016` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Bond - detect stack count trigger - 9 stacks*
+  - condition 7 with param 520174004
+  - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[520174004]>8,10000,0)`
+  - then applies element `520174012`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+  | 2 | 16 s |
+  | 3 | 16 s |
+  | 4 | 16 s |
+  | 5 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174008` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Bond - [Bond Formed] buff*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+  | 2 | 16 s |
+  | 3 | 16 s |
+  | 4 | 16 s |
+  | 5 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174012` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+
+  </details>
+
+- **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Bond - [Bond Formed!] Effect - Fire Attribute Damage Increase — 5%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 500 |
+  | 2 | -1 (as stored) | 500 |
+  | 3 | -1 (as stored) | 500 |
+  | 4 | -1 (as stored) | 500 |
+  | 5 | -1 (as stored) | 500 |
+
+  <details><summary>raw data</summary>
+
+  element `520174003` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
 
@@ -78,6 +411,23 @@ Launches a small homing Fireball that deals Fire DMG.
 **Cooldown in battle:** 4 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Small Fireball Triple - damage — 35% - fire attribute - magic*
@@ -137,6 +487,60 @@ Launches a small homing Fireball that deals Fire DMG.
 
   </details>
 
+- **Buff** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Final] Flame Scatter - Burn buff*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 6 s |
+  | 2 | 6 s |
+  | 3 | 6 s |
+  | 4 | 6 s |
+  | 5 | 6 s |
+
+  <details><summary>raw data</summary>
+
+  element `51000117` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 3, elementType BuffElement
+
+  </details>
+
+- **Trigger** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Final] Flame Scatter - Burn - Damage Trigger — Triggers every 0.5s*
+  - then applies element `51000108`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 6 s |
+  | 2 | 6 s |
+  | 3 | 6 s |
+  | 4 | 6 s |
+  | 5 | 6 s |
+
+  <details><summary>raw data</summary>
+
+  element `51000109` (ConfigTTriggerElementParams) · combineType Overlying, combineNumber 3, exitBattleClear True, elementType TriggerElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 10% of ATK[0] of self |
+  | 2 | none | 10% of ATK[0] of self |
+  | 3 | none | 10% of ATK[0] of self |
+  | 4 | none | 10% of ATK[0] of self |
+  | 5 | none | 10% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `51000108` (ConfigTDamageElementParams) · combineType Coexist, combineNumber 1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
+
 ### Wind Drill — Skill
 
 id `504081` · JP ウィンドドリル · internal 风钻 · element Wind
@@ -183,6 +587,23 @@ Sends 1 spiral of wind ahead, dealing Wind DMG to each enemy in its path.
   Lv4: valueParam `1#3930\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#4370\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Wind Drill freeze frame (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `50408102` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -237,6 +658,23 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ## World / fixed-slot skills
 
 ### 火-解密技能 — world skill: Attack
@@ -248,6 +686,23 @@ id `501101` · element Fire Attribute
 Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Fire attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ### 关卡解密瞬移 — world skill: Support
 
@@ -331,7 +786,275 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 
 > Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1 stack, plus 0.2% for every 100 base EX Power the inflicter has. The bonus per 1 stack is capped at 3% and lasts 16s. At 9 stacks, grants "Interwoven Bonds", increasing Fire DMG dealt by an additional 5%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Bond - Trigger — After casting ultimate or normal skill, stack 1 layer of [Bond]*
+  - condition 11 with param 13
+  - condition 11 with param 15
+  - then applies element `520174004`
+  - then applies element `520174004`
+  - then applies element `520174005`
+  - then applies element `520174005`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520174001` (ConfigTTriggerElementParams) · combineType Cover, combineNumber -1, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Bond - [Bond] buff*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174004` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 9, elementType BuffElement
+
+  </details>
+
+- **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Bond - [Bond] Effect - Fire Attribute Damage Increase — 0.3% + (0.18% per 100 own Tuning Strength), up to 3%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | min(300, 30 + 18% of MASTERY[4] of source) |
+
+  <details><summary>raw data</summary>
+
+  element `520174002` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 9, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 2061 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Bond - detect stack count trigger - greater than 0 stacks*
+  - condition 7 with param 520174004
+  - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[520174004]>0,10000,0)`
+  - then applies element `520174009`
+  - then applies element `520174006`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520174005` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Bond - [Bond] buff display (1-3 stacks)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174009` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Bond - detect stack count trigger - greater than 3 stacks*
+  - condition 7 with param 520174004
+  - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[520174004]>3,10000,0)`
+  - then applies element `520174010`
+  - then applies element `520174007`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174006` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Bond - [Bond] buff display (4-6 stacks)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174010` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Bond - remove buff display (1-3 stacks)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174015` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Bond - detect stack count trigger - greater than 6 stacks*
+  - condition 13 with param 520174004
+  - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[520174004]>6,10000,0)`
+  - then applies element `520174011`
+  - then applies element `520174008`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174007` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Bond - [Bond] buff display (7-9 stacks)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174011` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Bond - remove buff display (4-6 stacks)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174016` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Bond - detect stack count trigger - 9 stacks*
+  - condition 7 with param 520174004
+  - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[520174004]>8,10000,0)`
+  - then applies element `520174012`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174008` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Bond - [Bond Formed] buff*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174012` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+
+  </details>
+
+- **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Bond - [Bond Formed!] Effect - Fire Attribute Damage Increase — 5%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 500 |
+
+  <details><summary>raw data</summary>
+
+  element `520174003` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Bond - Trigger (Visual) — After casting ultimate or normal skill, add trigger depending on situation*
+  - then applies element `520174005`
+  - then applies element `520174005`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520174013` (ConfigTTriggerElementParams) · combineType Cover, combineNumber -1, exitBattleClear True, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Bond - Bond Formed Tail Visual Trigger - Qinghua Cub Fox*
+  - condition 13 with param 520174012
+  - then applies element `520174023`
+  - then applies element `520174027`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520174020` (ConfigTTriggerElementParams) · combineType Cover, combineNumber -1, exitBattleClear True, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Bond - [Bond Formed] Tail Visual - Qinghua Cub Fox*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174023` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+
+  </details>
+
+- **Switch Skill Index** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Bond - Bond Formed Switch Ultimate Sub-skill - Qinghua Cub Fox — Switch to enhanced form*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `520174027` (ConfigTSwitchSkillIndexElementParams) · combineType Cover, elementType SwitchSkillIndexElement
+
+  </details>
 
 [other Kibo with this trait](../traits/Interwoven_Bonds.md)
 

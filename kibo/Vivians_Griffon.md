@@ -64,6 +64,23 @@ Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Light Attribute Decryption — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045008` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡-沟通-光 — slot 508
 
 id `700108`
@@ -89,5 +106,36 @@ id `500102`
 ### Passive Skill - Energy Recovery — Trait
 
 id `10900260` · JP パッシブスキル - エネルギー回復 · internal 被动技能 - 能量回复 · element Light
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Passive energy recovery 1 — Triggers every 0.1s, +0.055 points, full recovery in 181s*
+  - then applies element `1300`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `1301` (ConfigTTriggerElementParams) · combineType Cover, combineNumber -1, elementType TriggerElement
+
+  </details>
+
+- **Sp** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Charge per second, 0.55 sp — Triggers every 0.1s, +0.055 energy, full recovery in 181s*
+
+  | Lv | duration | cooldown change (SetCoolDown) |
+  |---|---|---|
+  | 1 | none | 1.39% |
+
+  <details><summary>raw data</summary>
+
+  element `1300` (ConfigTSpElementParams) · combineType Cover, combineNumber -1, exitBattleClear True, elementType SpElement
+
+  cooldown change (SetCoolDown): formula 3 `A/10000`
+
+  </details>
 
 [other Kibo with this trait](../traits/Passive_Skill_-_Energy_Recovery.md)

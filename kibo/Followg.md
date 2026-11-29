@@ -57,6 +57,23 @@ Repeatedly attacks enemies ahead, dealing Dark DMG and increasing the Dark DMG t
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Mist Ball Frog-Dark element resistance reduction 2 — Dark element resistance reduced by [1.82%] for 16s*
 
@@ -86,6 +103,78 @@ Repeatedly attacks enemies ahead, dealing Dark DMG and increasing the Dark DMG t
 
   </details>
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 ## Skills
 
 ### Ghostfire Barrage — Skill
@@ -108,32 +197,55 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Multi Will-o'-Wisp - Damage — 35% - Dark attribute - Magic*
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (very weak)*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 3.5% of ATK[0] of self |
-  | 2 | none | 4.2% of ATK[0] of self |
-  | 3 | none | 5.2% of ATK[0] of self |
-  | 4 | none | 6.3% of ATK[0] of self |
-  | 5 | none | 7% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
   <details><summary>raw data</summary>
 
-  element `509002146` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `600051` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  </details>
 
-  Lv1: valueParam `1#350\|2#0\|3#0\|7#10000`
+- **Buff** · re-apply: block (阻挡)
+  *Developer note (machine-translated): Curse - (Pet) Multi Ghostfire - apply buff — For 6s, deal damage every second, then deal high damage at the end*
 
-  Lv2: valueParam `1#420\|2#0\|3#0\|7#10000`
+  | Lv | duration |
+  |---|---|
+  | 1 | 6 s |
+  | 2 | 6 s |
+  | 3 | 6 s |
+  | 4 | 6 s |
+  | 5 | 6 s |
 
-  Lv3: valueParam `1#520\|2#0\|3#0\|7#10000`
+  <details><summary>raw data</summary>
 
-  Lv4: valueParam `1#630\|2#0\|3#0\|7#10000`
+  element `509002152` (ConfigTBuffElementParams) · combineType Block, combineNumber 1, elementType BuffElement
 
-  Lv5: valueParam `1#700\|2#0\|3#0\|7#10000`
+  </details>
+
+- **Trigger** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Curse - (Pet) Multi Ghostfire - trigger — Triggers once every 1s for 6s, dealing extra damage at the end*
+  - then applies element `509002155`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 6 s |
+  | 2 | 6 s |
+  | 3 | 6 s |
+  | 4 | 6 s |
+  | 5 | 6 s |
+
+  <details><summary>raw data</summary>
+
+  element `509002153` (ConfigTTriggerElementParams) · combineType Coexist, combineNumber 1, elementType TriggerElement
 
   </details>
 
@@ -196,15 +308,44 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
   </details>
 
 - **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Multi Will-o'-Wisp - Damage — 35% - Dark attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 3.5% of ATK[0] of self |
+  | 2 | none | 4.2% of ATK[0] of self |
+  | 3 | none | 5.2% of ATK[0] of self |
+  | 4 | none | 6.3% of ATK[0] of self |
+  | 5 | none | 7% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `509002146` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#350\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#420\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#520\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#630\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#700\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Pet] Cabbird - Ultimate instant - Horizontal Slash — 14%*
 
-  | Lv | duration |  |
+  | Lv | duration |
   |---|---|
-  | 1 | none |  |
-  | 2 | none |  |
-  | 3 | none |  |
-  | 4 | none |  |
-  | 5 | none |  |
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
   <details><summary>raw data</summary>
 
@@ -241,6 +382,23 @@ Charges briefly and fires 1 Dark Bouncer forward, dealing Dark DMG to enemies hi
 **Cooldown in battle:** 8 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon-Dark attribute bouncing bullet-Damage — 17%-Dark element-Magic*
@@ -334,6 +492,21 @@ Charges up, then leaps high.
 
 **Cooldown in battle:** 12 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
 ## World / fixed-slot skills
 
 ### 暗-解密技能 — world skill: Attack
@@ -406,9 +579,37 @@ Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental
 
 > Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental DMG equal to 4% of this Kibo's ATK every 2s and, after 10s, deals 1 additional instance of DMG equal to 12% of this Kibo's ATK. Lasts 10s. Only 1 instance of this effect can be active at a time.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Strong acid body fluid — When dealing damage, 30% chance to apply Corrosion to the target, reducing the target's toughness by 100% of your own toughness-break value per second, lasting 10s, stackable up to 5 layers.*
+  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>7000,1,0)`
+  - then applies element `14004`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510131901` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Dot Damage** · re-apply: block (阻挡)
+  *Developer note (machine-translated): Dot damage generic curse*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | 10 s | 4% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `14004` (ConfigTDotDamageElementParams) · combineType Block, combineNumber 1, snapshot True, exitBattleClear True, elementType DotDamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
 
 - **BREAK_VALUE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Reduce target's toughness by 100% of own toughness-break value per second*

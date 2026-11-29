@@ -10,16 +10,44 @@ Increases this Kibo's DEF by 18%. When taking DMG, has a 10% chance to inflict "
 
 > Increases this Kibo's DEF by 18%. When taking DMG, has a 10% chance to inflict "Burn" on enemies, dealing Fire DMG equal to 4% of ATK every 1s for 16s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Burning Shell — Defense increased by 30%, when taking damage, chance to apply Burn to target*
+  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>9000,1,0)`
+  - then applies element `14002`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510110201` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Dot Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Dot damage generic burn*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | 16 s | 4% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `14002` (ConfigTDotDamageElementParams) · maxCount -1, combineType Cover, combineNumber 1, snapshot True, exitBattleClear True, elementType DotDamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
 
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Defense +30%*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 18% |
+  | 1 | -1 (as stored) | 18% |
 
   <details><summary>raw data</summary>
 

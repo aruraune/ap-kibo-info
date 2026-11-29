@@ -30,32 +30,174 @@ Deals Dark DMG to nearby enemies, restores this Kibo's HP, and inflicts "Lacerat
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Damage** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Final] Lifesteal damage - First hit*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 144.8% of ATK[0] of self |
-  | 2 | none | 173.7% of ATK[0] of self |
-  | 3 | none | 217.2% of ATK[0] of self |
-  | 4 | none | 260.6% of ATK[0] of self |
-  | 5 | none | 289.6% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 
-  element `500575000` (ConfigTDamageElementParams) · maxCount -1, combineType Cover, elementType DamageElement
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Freeze Frame** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Large Freeze Frame*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500574000` (ConfigTFreezeFrameElementParams) · combineType Cover, elementType FreezeFrameElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Burst Major Damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 325.8% of ATK[0] of self |
+  | 2 | none | 390.9% of ATK[0] of self |
+  | 3 | none | 488.6% of ATK[0] of self |
+  | 4 | none | 586.4% of ATK[0] of self |
+  | 5 | none | 651.5% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500575006` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-  Lv1: valueParam `1#14480\|2#0\|7#10000`
+  Lv1: valueParam `1#32580\|2#0\|7#10000`
 
-  Lv2: valueParam `1#17370\|2#0\|7#10000`
+  Lv2: valueParam `1#39090\|2#0\|7#10000`
 
-  Lv3: valueParam `1#21720\|2#0\|7#10000`
+  Lv3: valueParam `1#48860\|2#0\|7#10000`
 
-  Lv4: valueParam `1#26060\|2#0\|7#10000`
+  Lv4: valueParam `1#58640\|2#0\|7#10000`
 
-  Lv5: valueParam `1#28960\|2#0\|7#10000`
+  Lv5: valueParam `1#65150\|2#0\|7#10000`
+
+  </details>
+
+- **Dot Damage** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Dot Damage Universal Bleed*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
+  | 2 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
+  | 3 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
+  | 4 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
+  | 5 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
+
+  <details><summary>raw data</summary>
+
+  element `14003` (ConfigTDotDamageElementParams) · maxCount -1, combineType Overlying, combineNumber 3, snapshot True, exitBattleClear True, elementType DotDamageElement
+
+  damage: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Niybat - Skill Screen Shake (Large)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500575003` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -88,32 +230,49 @@ Deals Dark DMG to nearby enemies, restores this Kibo's HP, and inflicts "Lacerat
 
   </details>
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Burst Major Damage*
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Lifesteal damage - First hit*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 325.8% of ATK[0] of self |
-  | 2 | none | 390.9% of ATK[0] of self |
-  | 3 | none | 488.6% of ATK[0] of self |
-  | 4 | none | 586.4% of ATK[0] of self |
-  | 5 | none | 651.5% of ATK[0] of self |
+  | 1 | none | 144.8% of ATK[0] of self |
+  | 2 | none | 173.7% of ATK[0] of self |
+  | 3 | none | 217.2% of ATK[0] of self |
+  | 4 | none | 260.6% of ATK[0] of self |
+  | 5 | none | 289.6% of ATK[0] of self |
 
   <details><summary>raw data</summary>
 
-  element `500575006` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `500575000` (ConfigTDamageElementParams) · maxCount -1, combineType Cover, elementType DamageElement
 
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-  Lv1: valueParam `1#32580\|2#0\|7#10000`
+  Lv1: valueParam `1#14480\|2#0\|7#10000`
 
-  Lv2: valueParam `1#39090\|2#0\|7#10000`
+  Lv2: valueParam `1#17370\|2#0\|7#10000`
 
-  Lv3: valueParam `1#48860\|2#0\|7#10000`
+  Lv3: valueParam `1#21720\|2#0\|7#10000`
 
-  Lv4: valueParam `1#58640\|2#0\|7#10000`
+  Lv4: valueParam `1#26060\|2#0\|7#10000`
 
-  Lv5: valueParam `1#65150\|2#0\|7#10000`
+  Lv5: valueParam `1#28960\|2#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Niybat Skill Screen Shake (Small)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500575002` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -187,6 +346,23 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 **Cooldown in battle:** 8 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Dark Soul Shadow Burst Formation - Damage — 35% - Dark attribute - Magic*
@@ -360,8 +536,6 @@ Grants this Kibo 7% Lifesteal.
 
 > Grants this Kibo 7% Lifesteal.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **LEECH flat +** · re-apply: overwrite (覆盖)
@@ -369,7 +543,7 @@ Grants this Kibo 7% Lifesteal.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 
@@ -391,9 +565,22 @@ When attacking an enemy affected by "Laceration", increases this Kibo's CRIT DMG
 
 > When attacking an enemy affected by "Laceration", increases this Kibo's CRIT DMG by 22%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): When attacking a bleeding target, crit damage increases by 22%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 2200 |
+
+  <details><summary>raw data</summary>
+
+  element `510161501` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 
 - `510161502`: no config asset
 [other Kibo with this trait](../traits/Shadow_Dance.md)

@@ -47,6 +47,42 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+  | 2 | none | 35% of ATK[0] of self |
+  | 3 | none | 35% of ATK[0] of self |
+  | 4 | none | 35% of ATK[0] of self |
+  | 5 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50101904` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Stone Throw — Skill
 
 id `5060012` · JP 投石 · internal 投石 · element Earth
@@ -57,6 +93,23 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50600312` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Heavy Ground-Shaking Strike — Arena Special Skill
 
 id `50046806` · JP 地揺れの重撃 · internal 震袭连踏 · element Earth
@@ -66,6 +119,49 @@ Fires a shockwave at enemies, repeatedly dealing Earth DMG and increasing this K
 > Stomps the ground and sends 1 homing shockwave at the target, dealing up to 504% of ATK as Earth DMG. The shockwave can explode up to 3 times. Each 1 enemy hit by a blast increases own DEF by 6% (lasts 20s, max 5 stacks).
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Stack** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Earth Attribute Resonance - Main Body*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `500468007` (ConfigTStackElementParams) · combineType Overlying, combineNumber 5, elementType StackElement, stackTextCount 10
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Earth break efficiency increased*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 595 |
+
+  <details><summary>raw data</summary>
+
+  element `500468008` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Heavylo Stomp - Damage — 189% - Earth - Physical*
@@ -101,6 +197,32 @@ Fires a shockwave at enemies, repeatedly dealing Earth DMG and increasing this K
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ## Trait — Arena Trait
 
 id `510200468` · JP 特性 · internal 大地能量
@@ -111,16 +233,32 @@ When taking DMG, restores Energy to allied Kibo on the field.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Heavy Rock Hoof - triggered on taking damage — All allied Kibo restore 50 energy*
+  - then applies element `510468023`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510468024` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Heavylo Hoof - Energy restored when taking damage — Immediately gain 50 energy*
 
-  | Lv | duration |  |
-  |---|---|
-  | 1 | none |  |
+  | Lv | duration | cooldown change (SetCoolDown) |
+  |---|---|---|
+  | 1 | none | 6500% |
 
   <details><summary>raw data</summary>
 
   element `510468023` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
+
+  cooldown change (SetCoolDown): formula 5 `A`
 
   Lv1: valueParam `1#65\|2#0\|7#10000`
 

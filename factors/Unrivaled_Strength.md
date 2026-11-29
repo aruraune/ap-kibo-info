@@ -14,9 +14,21 @@ Each time this Kibo deals DMG, increases its Break Efficiency by an additional 3
 
 > Each time this Kibo deals DMG, increases its Break Efficiency by an additional 3% for 10s. Max 5 stacks.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Ice Shatter — Each time damage is dealt, stack 10% break; stacks up to 5 times;*
+  - then applies element `536027002`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `536027001` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Each time damage is dealt, stack 3% break; max 5 stacks;*

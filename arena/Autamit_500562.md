@@ -47,6 +47,42 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+  | 2 | none | 35% of ATK[0] of self |
+  | 3 | none | 35% of ATK[0] of self |
+  | 4 | none | 35% of ATK[0] of self |
+  | 5 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50101904` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Stone Throw — Skill
 
 id `5060012` · JP 投石 · internal 投石 · element Earth
@@ -56,6 +92,23 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 > Throws 1 floating rock at the enemy, dealing Earth DMG equal to 160% of ATK on hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50600312` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ## Scythe Storm — Arena Special Skill
 
@@ -76,6 +129,40 @@ Deals Earth DMG to nearby enemies and increases the Earth DMG they take.
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 6 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Slash damage — 35%*
@@ -103,6 +190,42 @@ Deals Earth DMG to nearby enemies and increases the Earth DMG they take.
   Lv4: valueParam `1#29320\|2#0\|7#10000`
 
   Lv5: valueParam `1#32580\|2#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **EARTH_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Earth element resistance -1 — Earth element resistance reduced by [4.5%], lasting 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | -450 |
+  | 2 | 16 s | -450 |
+  | 3 | 16 s | -450 |
+  | 4 | 16 s | -450 |
+  | 5 | 16 s | -450 |
+
+  <details><summary>raw data</summary>
+
+  element `540060` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID EARTH_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
 
   </details>
 
@@ -135,32 +258,20 @@ Deals Earth DMG to nearby enemies and increases the Earth DMG they take.
 
   </details>
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Slash damage — 35%*
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 162.9% of ATK[0] of self |
-  | 2 | none | 195.5% of ATK[0] of self |
-  | 3 | none | 244.3% of ATK[0] of self |
-  | 4 | none | 293.2% of ATK[0] of self |
-  | 5 | none | 325.8% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
   <details><summary>raw data</summary>
 
-  element `500470028` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 101 `(self.ATK[0]*A)/10000`
-
-  Lv1: valueParam `1#16290\|2#0\|7#10000`
-
-  Lv2: valueParam `1#19550\|2#0\|7#10000`
-
-  Lv3: valueParam `1#24430\|2#0\|7#10000`
-
-  Lv4: valueParam `1#29320\|2#0\|7#10000`
-
-  Lv5: valueParam `1#32580\|2#0\|7#10000`
+  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -190,6 +301,124 @@ Deals Earth DMG to nearby enemies and increases the Earth DMG they take.
   Lv4: valueParam `1#58640\|2#0\|7#10000`
 
   Lv5: valueParam `1#65150\|2#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Slash damage — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 162.9% of ATK[0] of self |
+  | 2 | none | 195.5% of ATK[0] of self |
+  | 3 | none | 244.3% of ATK[0] of self |
+  | 4 | none | 293.2% of ATK[0] of self |
+  | 5 | none | 325.8% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500470028` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#16290\|2#0\|7#10000`
+
+  Lv2: valueParam `1#19550\|2#0\|7#10000`
+
+  Lv3: valueParam `1#24430\|2#0\|7#10000`
+
+  Lv4: valueParam `1#29320\|2#0\|7#10000`
+
+  Lv5: valueParam `1#32580\|2#0\|7#10000`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>
 
@@ -237,7 +466,7 @@ Reduces this Kibo's Max HP and increases this Kibo's ATK and CRIT Rate.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -10% |
+  | 1 | -1 (as stored) | -10% |
 
   <details><summary>raw data</summary>
 
@@ -254,7 +483,7 @@ Reduces this Kibo's Max HP and increases this Kibo's ATK and CRIT Rate.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 10% |
+  | 1 | -1 (as stored) | 10% |
 
   <details><summary>raw data</summary>
 
@@ -271,7 +500,7 @@ Reduces this Kibo's Max HP and increases this Kibo's ATK and CRIT Rate.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1000 |
+  | 1 | -1 (as stored) | 1000 |
 
   <details><summary>raw data</summary>
 

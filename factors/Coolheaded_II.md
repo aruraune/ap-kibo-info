@@ -14,5 +14,24 @@ Increases this Kibo's Ice DMG by 15%.
 
 > Increases this Kibo's Ice DMG by 15%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **ICE_SHOOTDMGUP +1500** (冰属性伤害增幅) — `skillsub_attrup` `56#1500`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **ICE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Frost Assault II — Ice damage +10%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 1000 |
+
+  <details><summary>raw data</summary>
+
+  element `533008001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 

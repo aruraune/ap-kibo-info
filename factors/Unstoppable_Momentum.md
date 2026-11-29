@@ -14,7 +14,9 @@ Increases this Kibo's DEF Penetration by 17%.
 
 > Increases this Kibo's DEF Penetration by 17%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **PERPIERCING +1700** (防御百分比穿透) — `skillsub_attrup` `29#1700`
 
 ## Kibo that list it
 

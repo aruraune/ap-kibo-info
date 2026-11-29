@@ -28,6 +28,95 @@ Rams enemies and creates an electric field, dealing Lightning DMG. Consumes 1 Li
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Exclusive 1 - Discharge - Electric Shock*
 
@@ -57,61 +146,143 @@ Rams enemies and creates an electric field, dealing Lightning DMG. Consumes 1 Li
 
   </details>
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Exclusive 1 - Discharge - Ball Lightning*
+- **Displacement** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Exclusive 1 - Discharge - pull*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 61.1% of ATK[0] of self |
-  | 2 | none | 73.3% of ATK[0] of self |
-  | 3 | none | 91.6% of ATK[0] of self |
-  | 4 | none | 109.9% of ATK[0] of self |
-  | 5 | none | 122.2% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.2 s |
+  | 2 | 0.2 s |
+  | 3 | 0.2 s |
+  | 4 | 0.2 s |
+  | 5 | 0.2 s |
 
   <details><summary>raw data</summary>
 
-  element `500249001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `500249007` (ConfigTDisplacementElementParams) · maxCount -1, combineType Cover, combineNumber -1, elementType DisplacementElement
 
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  </details>
 
-  Lv1: valueParam `1#6110\|2#0\|7#10000`
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
 
-  Lv2: valueParam `1#7330\|2#0\|7#10000`
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
-  Lv3: valueParam `1#9160\|2#0\|7#10000`
+  <details><summary>raw data</summary>
 
-  Lv4: valueParam `1#10990\|2#0\|7#10000`
+  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
-  Lv5: valueParam `1#12220\|2#0\|7#10000`
+  </details>
+
+- **Consume Pack** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Exclusive 1 - Discharge - mark consumption*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500249018` (ConfigTConsumePackElementParams) · combineType Cover, elementType ConsumePackElement
+
+  </details>
+
+- **Buff** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Lightning-attribute overdrive*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `299` (ConfigTBuffElementParams) · combineType Coexist, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Exclusive 1 - Discharge - Current*
+  *Developer note (machine-translated): Lightning-attribute overdrive damage*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 122.2% of ATK[0] of self |
-  | 2 | none | 146.6% of ATK[0] of self |
-  | 3 | none | 183.2% of ATK[0] of self |
-  | 4 | none | 219.9% of ATK[0] of self |
-  | 5 | none | 244.3% of ATK[0] of self |
+  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
+  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
+  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
+  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
+  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
 
   <details><summary>raw data</summary>
 
-  element `500249002` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `296` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  damage: formula 107205 `source.CONSUME_PACK_ELEMENT_COUNT [M]*source.ATK[0]*A/10000`
 
-  Lv1: valueParam `1#12220\|2#0\|7#10000`
+  </details>
 
-  Lv2: valueParam `1#14660\|2#0\|7#10000`
+- **Trigger** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Lightning-attribute overdrive*
 
-  Lv3: valueParam `1#18320\|2#0\|7#10000`
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
 
-  Lv4: valueParam `1#21990\|2#0\|7#10000`
+  <details><summary>raw data</summary>
 
-  Lv5: valueParam `1#24430\|2#0\|7#10000`
+  element `294` (ConfigTTriggerElementParams) · combineType Coexist, elementType TriggerElement
+
+  </details>
+
+- **PERPIERCING flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Lightning-attribute overdrive defense percentage penetration*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
+  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
+  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
+  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
+  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
+
+  <details><summary>raw data</summary>
+
+  element `293` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -170,6 +341,81 @@ Rams enemies and creates an electric field, dealing Lightning DMG. Consumes 1 Li
   Lv4: valueParam `1#29320\|2#0\|7#10000`
 
   Lv5: valueParam `1#32580\|2#0\|7#10000`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (long)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600026` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Exclusive 1 - Discharge - Ball Lightning*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 61.1% of ATK[0] of self |
+  | 2 | none | 73.3% of ATK[0] of self |
+  | 3 | none | 91.6% of ATK[0] of self |
+  | 4 | none | 109.9% of ATK[0] of self |
+  | 5 | none | 122.2% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500249001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#6110\|2#0\|7#10000`
+
+  Lv2: valueParam `1#7330\|2#0\|7#10000`
+
+  Lv3: valueParam `1#9160\|2#0\|7#10000`
+
+  Lv4: valueParam `1#10990\|2#0\|7#10000`
+
+  Lv5: valueParam `1#12220\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Exclusive 1 - Discharge - Current*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 122.2% of ATK[0] of self |
+  | 2 | none | 146.6% of ATK[0] of self |
+  | 3 | none | 183.2% of ATK[0] of self |
+  | 4 | none | 219.9% of ATK[0] of self |
+  | 5 | none | 244.3% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500249002` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#12220\|2#0\|7#10000`
+
+  Lv2: valueParam `1#14660\|2#0\|7#10000`
+
+  Lv3: valueParam `1#18320\|2#0\|7#10000`
+
+  Lv4: valueParam `1#21990\|2#0\|7#10000`
+
+  Lv5: valueParam `1#24430\|2#0\|7#10000`
 
   </details>
 
@@ -273,6 +519,79 @@ Launches small Thunder Balls in quick succession over 2 volleys, dealing Lightni
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Trigger** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Count Trigger*
+  - condition 5 with param 507082
+  - then applies element `50708202`
+  - then applies element `50708203`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1000 s |
+  | 2 | 1000 s |
+  | 3 | 1000 s |
+  | 4 | 1000 s |
+  | 5 | 1000 s |
+
+  <details><summary>raw data</summary>
+
+  element `50708201` (ConfigTTriggerElementParams) · combineType Block, combineNumber 1, exitBattleClear True, elementType TriggerElement
+
+  </details>
+
+- **Switch Skill Index** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Switch Sub-skill*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `50708202` (ConfigTSwitchSkillIndexElementParams) · combineType Coexist, combineNumber 1, exitBattleClear True, elementType SwitchSkillIndexElement
+
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Clear Trigger*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `50708203` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber 1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Drone - Electric Rapid Fire - Small Bullet Damage — 7%*
 
@@ -299,6 +618,25 @@ Launches small Thunder Balls in quick succession over 2 volleys, dealing Lightni
   Lv4: valueParam `1#1050\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#1170\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Clear Skill Switch*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `50708204` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber 1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>
 
@@ -429,8 +767,6 @@ Increases DMG dealt by its Kibo Skills by 80%.
 
 > Increases DMG dealt by its Kibo Skills by 80%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
@@ -438,7 +774,7 @@ Increases DMG dealt by its Kibo Skills by 80%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 8000 |
+  | 1 | -1 (as stored) | 8000 |
 
   <details><summary>raw data</summary>
 

@@ -28,6 +28,61 @@ Rolls into the enemy, dealing Fire DMG and increasing Break Efficiency against t
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Charge damage — 15%*
 
@@ -54,6 +109,42 @@ Rolls into the enemy, dealing Fire DMG and increasing Break Efficiency against t
   Lv4: valueParam `1#49420\|2#0`
 
   Lv5: valueParam `1#54910\|2#0`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **WDM_PHYSICAL flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Stance break efficiency increased by 3 — Stance break efficiency increased by [20%], lasting 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 2500 |
+  | 2 | 16 s | 2500 |
+  | 3 | 16 s | 2500 |
+  | 4 | 16 s | 2500 |
+  | 5 | 16 s | 2500 |
+
+  <details><summary>raw data</summary>
+
+  element `540078` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WDM_PHYSICAL, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
 
   </details>
 
@@ -86,6 +177,91 @@ Rolls into the enemy, dealing Fire DMG and increasing Break Efficiency against t
 
   </details>
 
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (long)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500814007` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512002` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (very strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600019` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ## Skills
 
 ### Meteor Burst — Skill
@@ -107,6 +283,129 @@ Rains meteors near enemies in succession. On landing, they roll forward, then ex
 **Cooldown in battle:** 26 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `308111015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Propelled meteor - Landing explosion damage — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 24.5% of ATK[0] of self |
+  | 2 | none | 29.4% of ATK[0] of self |
+  | 3 | none | 36.7% of ATK[0] of self |
+  | 4 | none | 44.1% of ATK[0] of self |
+  | 5 | none | 48.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50101607` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#2450\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#2940\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#3670\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#4410\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#4890\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Rolling meteor - Collision damage — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 30.6% of ATK[0] of self |
+  | 2 | none | 36.7% of ATK[0] of self |
+  | 3 | none | 45.9% of ATK[0] of self |
+  | 4 | none | 55.1% of ATK[0] of self |
+  | 5 | none | 61.2% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50101606` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#3060\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#3670\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#4590\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#5510\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#6120\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Dot Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Dot damage generic burn*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | 16 s | 4% of ATK[0] of self |
+  | 2 | 16 s | 4% of ATK[0] of self |
+  | 3 | 16 s | 4% of ATK[0] of self |
+  | 4 | 16 s | 4% of ATK[0] of self |
+  | 5 | 16 s | 4% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `14002` (ConfigTDotDamageElementParams) · maxCount -1, combineType Cover, combineNumber 1, snapshot True, exitBattleClear True, elementType DotDamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Rolling meteor - Explosion damage — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 36.7% of ATK[0] of self |
+  | 2 | none | 44.1% of ATK[0] of self |
+  | 3 | none | 55.1% of ATK[0] of self |
+  | 4 | none | 66.1% of ATK[0] of self |
+  | 5 | none | 73.4% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50101605` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#3670\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#4410\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#5510\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#6610\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#7340\|2#0\|3#0\|7#10000`
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating turret high-toss main projectile — 70% - Fire attribute - Magic*
@@ -166,93 +465,6 @@ Rains meteors near enemies in succession. On landing, they roll forward, then ex
 
   </details>
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Rolling meteor - Explosion damage — 35%*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 36.7% of ATK[0] of self |
-  | 2 | none | 44.1% of ATK[0] of self |
-  | 3 | none | 55.1% of ATK[0] of self |
-  | 4 | none | 66.1% of ATK[0] of self |
-  | 5 | none | 73.4% of ATK[0] of self |
-
-  <details><summary>raw data</summary>
-
-  element `50101605` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#3670\|2#0\|3#0\|7#10000`
-
-  Lv2: valueParam `1#4410\|2#0\|3#0\|7#10000`
-
-  Lv3: valueParam `1#5510\|2#0\|3#0\|7#10000`
-
-  Lv4: valueParam `1#6610\|2#0\|3#0\|7#10000`
-
-  Lv5: valueParam `1#7340\|2#0\|3#0\|7#10000`
-
-  </details>
-
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Rolling meteor - Collision damage — 35%*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 30.6% of ATK[0] of self |
-  | 2 | none | 36.7% of ATK[0] of self |
-  | 3 | none | 45.9% of ATK[0] of self |
-  | 4 | none | 55.1% of ATK[0] of self |
-  | 5 | none | 61.2% of ATK[0] of self |
-
-  <details><summary>raw data</summary>
-
-  element `50101606` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#3060\|2#0\|3#0\|7#10000`
-
-  Lv2: valueParam `1#3670\|2#0\|3#0\|7#10000`
-
-  Lv3: valueParam `1#4590\|2#0\|3#0\|7#10000`
-
-  Lv4: valueParam `1#5510\|2#0\|3#0\|7#10000`
-
-  Lv5: valueParam `1#6120\|2#0\|3#0\|7#10000`
-
-  </details>
-
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Propelled meteor - Landing explosion damage — 35%*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 24.5% of ATK[0] of self |
-  | 2 | none | 29.4% of ATK[0] of self |
-  | 3 | none | 36.7% of ATK[0] of self |
-  | 4 | none | 44.1% of ATK[0] of self |
-  | 5 | none | 48.9% of ATK[0] of self |
-
-  <details><summary>raw data</summary>
-
-  element `50101607` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#2450\|2#0\|3#0\|7#10000`
-
-  Lv2: valueParam `1#2940\|2#0\|3#0\|7#10000`
-
-  Lv3: valueParam `1#3670\|2#0\|3#0\|7#10000`
-
-  Lv4: valueParam `1#4410\|2#0\|3#0\|7#10000`
-
-  Lv5: valueParam `1#4890\|2#0\|3#0\|7#10000`
-
-  </details>
-
 ### Flame Pillar Jet — Skill
 
 id `501021` · JP 火柱噴射 · internal 火柱喷射 · element Fire Attribute
@@ -272,6 +484,40 @@ Raises 1 Flame Pillar at the target location, dealing Fire DMG.
 **Cooldown in battle:** 4 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Fire pillar center burst - Damage — 35% - Fire Attribute*
@@ -365,6 +611,23 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Fire attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡解密瞬移 — world skill: Support
 
 id `50004505`
@@ -409,6 +672,23 @@ Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Earth attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045009` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡-沟通-地 — slot 508
 
 id `700104`
@@ -447,22 +727,37 @@ Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG e
 
 > Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG equal to 4% of ATK every 1s for 16s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ignite — Special skill damage has a 30% chance to apply Burn.*
+  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>9000,1,0)`
+  - then applies element `14002`
 
-  | Lv | duration |  |
+  | Lv | duration |
   |---|---|
-  | 1 | -0.001 s |  |
+  | 1 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 
   element `510122601` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
 
   Lv1: valueParam `1#0\|2#0`
+
+  </details>
+
+- **Dot Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Dot damage generic burn*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | 16 s | 4% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `14002` (ConfigTDotDamageElementParams) · maxCount -1, combineType Cover, combineNumber 1, snapshot True, exitBattleClear True, elementType DotDamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   </details>
 

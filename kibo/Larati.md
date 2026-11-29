@@ -28,6 +28,114 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Exclusive - trigger element*
+  - then applies element `600017`
+  - then applies element `500819001`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 15.5 s |
+  | 2 | 15.5 s |
+  | 3 | 15.5 s |
+  | 4 | 15.5 s |
+  | 5 | 15.5 s |
+
+  <details><summary>raw data</summary>
+
+  element `500819000` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Exclusive - Intermittent Lightning Strike damage — 15%*
 
@@ -108,6 +216,79 @@ Launches small Thunder Balls in quick succession over 2 volleys, dealing Lightni
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Trigger** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Count Trigger*
+  - condition 5 with param 507082
+  - then applies element `50708202`
+  - then applies element `50708203`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1000 s |
+  | 2 | 1000 s |
+  | 3 | 1000 s |
+  | 4 | 1000 s |
+  | 5 | 1000 s |
+
+  <details><summary>raw data</summary>
+
+  element `50708201` (ConfigTTriggerElementParams) · combineType Block, combineNumber 1, exitBattleClear True, elementType TriggerElement
+
+  </details>
+
+- **Switch Skill Index** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Switch Sub-skill*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `50708202` (ConfigTSwitchSkillIndexElementParams) · combineType Coexist, combineNumber 1, exitBattleClear True, elementType SwitchSkillIndexElement
+
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Clear Trigger*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `50708203` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber 1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Drone - Electric Rapid Fire - Small Bullet Damage — 7%*
 
@@ -134,6 +315,25 @@ Launches small Thunder Balls in quick succession over 2 volleys, dealing Lightni
   Lv4: valueParam `1#1050\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#1170\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Clear Skill Switch*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `50708204` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber 1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>
 
@@ -264,9 +464,23 @@ After using a Kibo Special Skill, increases Lightning allies' CRIT DMG by 22% fo
 
 > After using a Kibo Special Skill, increases Lightning allies' CRIT DMG by 22% for 16s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): After casting a special skill, all Electric-attribute allies in the team gain +15% crit damage for 16s;*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510151602`
+  - then applies element `510151602`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510151603` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All Electric-attribute allies' Crit DMG increased by 15%*

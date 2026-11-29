@@ -28,6 +28,23 @@ Increases this Kibo's Break Efficiency and charges forward, dealing Lightning DM
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Charge damage — 70%*
 
@@ -57,6 +74,114 @@ Increases this Kibo's Break Efficiency and charges forward, dealing Lightning DM
 
   </details>
 
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Wind-Cutting Eagle Freeze*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500296001` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Break efficiency up 1 — Break efficiency up by [25.0%] for 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 1250 |
+  | 2 | 16 s | 1250 |
+  | 3 | 16 s | 1250 |
+  | 4 | 16 s | 1250 |
+  | 5 | 16 s | 1250 |
+
+  <details><summary>raw data</summary>
+
+  element `540070` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 - **WDM_PHYSICAL +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Stance break efficiency increased — 40%*
 
@@ -75,14 +200,6 @@ Increases this Kibo's Break Efficiency and charges forward, dealing Lightning DM
   amount: formula 3 `A/10000`
 
   Lv1: valueParam `1#3500\|2#0\|7#10000`
-
-  Lv2: valueParam ``
-
-  Lv3: valueParam ``
-
-  Lv4: valueParam ``
-
-  Lv5: valueParam ``
 
   </details>
 
@@ -137,6 +254,23 @@ Charges forward, dealing Lightning DMG to enemies in the area.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ### Thunderstorm — Skill
 
 id `507043` · JP サンダーストーム · internal 雷电风暴 · element Lightning
@@ -156,6 +290,23 @@ Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enem
 **Cooldown in battle:** 17 s · starts on cooldown for 8 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Thunderstorm - damage — 15%*
@@ -255,6 +406,45 @@ Fires a Lightning Orb toward the target, dealing up to {0} of ATK as Lightning D
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Lightning Damage 15% — 15%*
 
@@ -272,6 +462,19 @@ Fires a Lightning Orb toward the target, dealing up to {0} of ATK as Lightning D
 
   </details>
 
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Generic Freeze\|2F — 2-frame Freeze*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `101005009` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
 ### Air Combat - Normal Attack — slot 752
 
 id `50029612` · JP 空中戦-通常攻撃 · internal 空战-普攻 · element Dark
@@ -280,6 +483,23 @@ Normal Attack
 
 **Cooldown in battle:** 0.8 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Pamora Aerial Combat - Exclusive Damage - Normal Shot — 70%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 100 |
+
+  <details><summary>raw data</summary>
+
+  element `500296101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 5 `A`
+
+  </details>
+
 ### Air Combat - Charged Shot — slot 753
 
 id `50029613` · JP 空中戦-チャージ射撃 · internal 空战-蓄能射击 · element Dark
@@ -287,6 +507,23 @@ id `50029613` · JP 空中戦-チャージ射撃 · internal 空战-蓄能射击
 Charged Shot
 
 **Cooldown in battle:** 1 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Pamora Aerial Combat - Exclusive Damage — 70%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 1000 |
+
+  <details><summary>raw data</summary>
+
+  element `500296102` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 5 `A`
+
+  </details>
 
 ### Air Combat - Melee Ambush — slot 754
 
@@ -303,6 +540,23 @@ id `50029615` · JP 加速 · internal 加速 · element Dark
 Accelerate
 
 **Cooldown in battle:** 0.8 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **SPEED_RATIO flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Aerial Combat - Speed Up*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 5000 |
+
+  <details><summary>raw data</summary>
+
+  element `500296105` (ConfigTChangePropertyElementParams) · combineType Cover, frequency 99, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 
 ### Roll Left — slot 756
 
@@ -432,8 +686,6 @@ Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
 > Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
@@ -441,7 +693,7 @@ Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 550 |
+  | 1 | -1 (as stored) | 550 |
 
   <details><summary>raw data</summary>
 
@@ -458,7 +710,7 @@ Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1300 |
+  | 1 | -1 (as stored) | 1300 |
 
   <details><summary>raw data</summary>
 

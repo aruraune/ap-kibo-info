@@ -14,9 +14,23 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
 
 > When using a Kibo Special Skill or Kibo Skill, has a 30% chance to increase own EX Power by 55% and CRIT DMG by 55% for 10s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): When casting a skill, 10% chance to increase own Overlimit Intensity and Crit Damage by 10% for 10s*
+  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>9000,1,0)`
+  - then applies element `533824002`
+  - then applies element `533824003`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `533824001` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Transcendence intensity increases by 10% for 10s*

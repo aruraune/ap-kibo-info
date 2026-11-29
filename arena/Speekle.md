@@ -16,6 +16,23 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 20% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `501001103` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Light Orb Follow-Up — Skill
 
 id `5080013` · JP 光体追撃 · internal 光体追击 · element Light
@@ -25,6 +42,23 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 > Focuses radiant energy and fires a homing orb at enemies, dealing up to 160% of ATK as Light DMG on hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `508005101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ## Speekle's Dance — Arena Special Skill
 
@@ -55,6 +89,20 @@ Continuously restores HP to allied Kibo in the area. When the effect ends, resto
 
   </details>
 
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Exclusive 1 - Lowest HP ally recovery trigger*
+  - then applies element `500367004`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500367005` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Final Recovery — 20%*
 
@@ -82,20 +130,90 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Arena] Sparklefly - Healing - The lower the HP, the higher the healing received*
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Charge trigger*
+  - then applies element `510202468`
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 0.001 s | `F_MIN(5000,(target.MAXHP[0]-target.CURRENT_HEALTH)/target.MAXHP[0]*6667)` |
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 
-  element `510203672` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID SUFFER_HEALUP, calculateType Extra, checkType Away, elementType ChangePropertyElement
+  element `510202466` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
 
-  amount: formula 241 `F_MIN(B,(target.MAXHP[0]-target.CURRENT_HEALTH)/target.MAXHP[0]*A)`
+  </details>
 
-  Lv1: valueParam `1#6667\|2#5000\|7#10000`
+- **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 25 |
+
+  <details><summary>raw data</summary>
+
+  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Charge trigger 2*
+  - then applies element `510202463`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510202467` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Immune to Charge*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `510202468` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Jingjingying - Add trigger on entry*
+  - then applies element `510203676`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510203674` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Jingjingying - HP recovery trigger*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510203675`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510203676` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
 
   </details>
 
@@ -113,5 +231,35 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
   damage: formula 101 `(self.ATK[0]*A)/10000`
 
   Lv1: valueParam `1#1500\|2#0\|7#10000`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Jingjingying - Remove trigger on exit*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510203677` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Sparklefly - Healing - The lower the HP, the higher the healing received*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 0.001 s | `F_MIN(5000,(target.MAXHP[0]-target.CURRENT_HEALTH)/target.MAXHP[0]*6667)` |
+
+  <details><summary>raw data</summary>
+
+  element `510203672` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID SUFFER_HEALUP, calculateType Extra, checkType Away, elementType ChangePropertyElement
+
+  amount: formula 241 `F_MIN(B,(target.MAXHP[0]-target.CURRENT_HEALTH)/target.MAXHP[0]*A)`
+
+  Lv1: valueParam `1#6667\|2#5000\|7#10000`
 
   </details>

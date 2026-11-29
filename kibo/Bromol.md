@@ -28,34 +28,57 @@ Increases this Kibo's Break Efficiency and attacks enemies, dealing Earth DMG. O
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Shield** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Shield — Shield equal to 5% Max HP*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration | shield |
-  |---|---|---|
-  | 1 | 0 s | 1.6% of MAXHP[0] of target |
-  | 2 | 0 s | 1.9% of MAXHP[0] of target |
-  | 3 | 0 s | 2.2% of MAXHP[0] of target |
-  | 4 | 0 s | 2.4% of MAXHP[0] of target |
-  | 5 | 0 s | 2.7% of MAXHP[0] of target |
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
 
   <details><summary>raw data</summary>
 
-  element `500137000` (ConfigTShieldElementParams) · combineType Cover, combineNumber -1, elementType ShieldElement
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
 
-  shield: formula 108 `(target.MAXHP[0]*A)/10000`
+  </details>
 
-  duration: formula 12 `B` (ms)
+- **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): break efficiency increased by 3 — break efficiency increased by [50.0%], lasting 16s*
 
-  Lv1: valueParam `1#160\|2#0\|7#10000`
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 2500 |
+  | 2 | 16 s | 2500 |
+  | 3 | 16 s | 2500 |
+  | 4 | 16 s | 2500 |
+  | 5 | 16 s | 2500 |
 
-  Lv2: valueParam `1#190\|2#0\|7#10000`
+  <details><summary>raw data</summary>
 
-  Lv3: valueParam `1#220\|2#0\|7#10000`
+  element `540071` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
-  Lv4: valueParam `1#240\|2#0\|7#10000`
+  amount: formula 5 `A`
 
-  Lv5: valueParam `1#270\|2#0\|7#10000`
+  </details>
+
+- **Trigger** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Trigger second-stage skill*
+  - condition 5 with param 50013701
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `500137002` (ConfigTTriggerElementParams) · maxCount 9999, combineType Coexist, combineNumber -1, elementType TriggerElement
 
   </details>
 
@@ -88,6 +111,40 @@ Increases this Kibo's Break Efficiency and attacks enemies, dealing Earth DMG. O
 
   </details>
 
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): 1-hit ram damage — Damage*
 
@@ -117,61 +174,58 @@ Increases this Kibo's Break Efficiency and attacks enemies, dealing Earth DMG. O
 
   </details>
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): 1-hit ram damage - multi-hit hit1 — Damage*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 51.6% of ATK[0] of self |
-  | 2 | none | 61.9% of ATK[0] of self |
-  | 3 | none | 77.3% of ATK[0] of self |
-  | 4 | none | 92.8% of ATK[0] of self |
-  | 5 | none | 103.1% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 
-  element `500137006` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#5160\|2#0\|7#10000`
-
-  Lv2: valueParam `1#6190\|2#0\|7#10000`
-
-  Lv3: valueParam `1#7730\|2#0\|7#10000`
-
-  Lv4: valueParam `1#9280\|2#0\|7#10000`
-
-  Lv5: valueParam `1#10310\|2#0\|7#10000`
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): 1-hit ram damage - multi-hit hit2 — Damage*
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 77.3% of ATK[0] of self |
-  | 2 | none | 92.8% of ATK[0] of self |
-  | 3 | none | 116% of ATK[0] of self |
-  | 4 | none | 139.2% of ATK[0] of self |
-  | 5 | none | 154.7% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
 
   <details><summary>raw data</summary>
 
-  element `500137007` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
 
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  duration: formula 5 `A` (ms)
 
-  Lv1: valueParam `1#7730\|2#0\|7#10000`
+  </details>
 
-  Lv2: valueParam `1#9280\|2#0\|7#10000`
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  Lv3: valueParam `1#11600\|2#0\|7#10000`
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
 
-  Lv4: valueParam `1#13920\|2#0\|7#10000`
+  <details><summary>raw data</summary>
 
-  Lv5: valueParam `1#15470\|2#0\|7#10000`
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>
 
@@ -201,6 +255,40 @@ Increases this Kibo's Break Efficiency and attacks enemies, dealing Earth DMG. O
   Lv4: valueParam `1#9280\|2#0\|7#10000`
 
   Lv5: valueParam `1#10310\|2#0\|7#10000`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (long)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600026` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -247,6 +335,133 @@ Increases this Kibo's Break Efficiency and attacks enemies, dealing Earth DMG. O
   <details><summary>raw data</summary>
 
   element `500137013` (ConfigTDamageElementParams) · maxCount 9999, combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#7730\|2#0\|7#10000`
+
+  Lv2: valueParam `1#9280\|2#0\|7#10000`
+
+  Lv3: valueParam `1#11600\|2#0\|7#10000`
+
+  Lv4: valueParam `1#13920\|2#0\|7#10000`
+
+  Lv5: valueParam `1#15470\|2#0\|7#10000`
+
+  </details>
+
+- **Stack** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Earth Attribute Resonance - Main Body*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `650` (ConfigTStackElementParams) · combineType Overlying, combineNumber 5, elementType StackElement, stackTextCount 10
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Earth break efficiency increased*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 60 |
+  | 2 | -1 (as stored) | 60 |
+  | 3 | -1 (as stored) | 60 |
+  | 4 | -1 (as stored) | 60 |
+  | 5 | -1 (as stored) | 60 |
+
+  <details><summary>raw data</summary>
+
+  element `654` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Shield** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Shield — Shield equal to 5% Max HP*
+
+  | Lv | duration | shield |
+  |---|---|---|
+  | 1 | 0 s | 1.6% of MAXHP[0] of target |
+  | 2 | 0 s | 1.9% of MAXHP[0] of target |
+  | 3 | 0 s | 2.2% of MAXHP[0] of target |
+  | 4 | 0 s | 2.4% of MAXHP[0] of target |
+  | 5 | 0 s | 2.7% of MAXHP[0] of target |
+
+  <details><summary>raw data</summary>
+
+  element `500137000` (ConfigTShieldElementParams) · combineType Cover, combineNumber -1, elementType ShieldElement
+
+  shield: formula 108 `(target.MAXHP[0]*A)/10000`
+
+  duration: formula 12 `B` (ms)
+
+  Lv1: valueParam `1#160\|2#0\|7#10000`
+
+  Lv2: valueParam `1#190\|2#0\|7#10000`
+
+  Lv3: valueParam `1#220\|2#0\|7#10000`
+
+  Lv4: valueParam `1#240\|2#0\|7#10000`
+
+  Lv5: valueParam `1#270\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): 1-hit ram damage - multi-hit hit1 — Damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 51.6% of ATK[0] of self |
+  | 2 | none | 61.9% of ATK[0] of self |
+  | 3 | none | 77.3% of ATK[0] of self |
+  | 4 | none | 92.8% of ATK[0] of self |
+  | 5 | none | 103.1% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500137006` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#5160\|2#0\|7#10000`
+
+  Lv2: valueParam `1#6190\|2#0\|7#10000`
+
+  Lv3: valueParam `1#7730\|2#0\|7#10000`
+
+  Lv4: valueParam `1#9280\|2#0\|7#10000`
+
+  Lv5: valueParam `1#10310\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): 1-hit ram damage - multi-hit hit2 — Damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 77.3% of ATK[0] of self |
+  | 2 | none | 92.8% of ATK[0] of self |
+  | 3 | none | 116% of ATK[0] of self |
+  | 4 | none | 139.2% of ATK[0] of self |
+  | 5 | none | 154.7% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500137007` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
@@ -391,6 +606,23 @@ Rolls forward and rams enemies, dealing Earth DMG in the area.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ## Co-op Attack
 
 ### Bromol's body hit — Co-op Attack
@@ -442,6 +674,23 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Universal Combo screen shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600011` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ## World / fixed-slot skills
 
 ### 地-解密技能 — world skill: Attack
@@ -455,6 +704,23 @@ Earth Puzzle Skill
 > Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Earth attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045009` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ### 关卡解密瞬移 — world skill: Support
 
@@ -518,16 +784,27 @@ Increases Earth allies' ATK by 30% of this Kibo's base DEF.
 
 > Increases Earth allies' ATK by 30% of this Kibo's base DEF.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Trigger*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510130902` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **ATK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 5101309*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 30% of DEF[4] of self |
+  | 1 | -1 (as stored) | 30% of DEF[4] of self |
 
   <details><summary>raw data</summary>
 

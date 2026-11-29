@@ -57,32 +57,20 @@ Attacks, dealing Lightning DMG to nearby enemies.
 
   </details>
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Raikaumo - Exclusive 1 - Thunderfall Power bullet damage — 35%*
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Raikaumo ultimate freeze — Freeze*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 399.1% of ATK[0] of self |
-  | 2 | none | 478.9% of ATK[0] of self |
-  | 3 | none | 598.6% of ATK[0] of self |
-  | 4 | none | 718.3% of ATK[0] of self |
-  | 5 | none | 798.1% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
   <details><summary>raw data</summary>
 
-  element `500082002` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#39910\|2#0\|7#10000`
-
-  Lv2: valueParam `1#47890\|2#0\|7#10000`
-
-  Lv3: valueParam `1#59860\|2#0\|7#10000`
-
-  Lv4: valueParam `1#71830\|2#0\|7#10000`
-
-  Lv5: valueParam `1#79810\|2#0\|7#10000`
+  element `500082005` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
 
   </details>
 
@@ -115,6 +103,124 @@ Attacks, dealing Lightning DMG to nearby enemies.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (very strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600019` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Raikaumo - Exclusive 1 - Thunderfall Power bullet damage — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 399.1% of ATK[0] of self |
+  | 2 | none | 478.9% of ATK[0] of self |
+  | 3 | none | 598.6% of ATK[0] of self |
+  | 4 | none | 718.3% of ATK[0] of self |
+  | 5 | none | 798.1% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500082002` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#39910\|2#0\|7#10000`
+
+  Lv2: valueParam `1#47890\|2#0\|7#10000`
+
+  Lv3: valueParam `1#59860\|2#0\|7#10000`
+
+  Lv4: valueParam `1#71830\|2#0\|7#10000`
+
+  Lv5: valueParam `1#79810\|2#0\|7#10000`
+
+  </details>
+
 ## Skills
 
 ### Thunderstorm — Skill
@@ -136,6 +242,23 @@ Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enem
 **Cooldown in battle:** 17 s · starts on cooldown for 8 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Thunderstorm - damage — 15%*
@@ -185,6 +308,23 @@ Fires 3 parallel lightning beams, dealing Lightning DMG to enemies hit.
 **Cooldown in battle:** 10 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Skill Pool-Parallel Circuit-Damage — 5%*
@@ -266,6 +406,23 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Raikaumo screen shake — Ultimate screen shake X 14 ~0.8*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500082004` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ## Mounted Skill
 
 ### Thunderous Stomp — Mounted Skill
@@ -284,6 +441,58 @@ Stomps the ground hard, dealing up to {0} of ATK as Lightning DMG to nearby enem
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512002` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Mount] Skill Screen Shake (Strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500082013` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (long)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600026` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Mount] Thunder Crown Dig Strike - Damage*
 
@@ -298,6 +507,21 @@ Stomps the ground hard, dealing up to {0} of ATK as Lightning DMG to nearby enem
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   Lv1: valueParam `1#27150\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Mount] Raikaumo Quake Strike - damage to gatherables*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 200 |
+
+  <details><summary>raw data</summary>
+
+  element `500082015` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 5 `A`
 
   </details>
 
@@ -359,6 +583,23 @@ Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Earth attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045009` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡-沟通-地 — slot 508
 
 id `700104`
@@ -397,8 +638,6 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
 > Increases this Kibo's All Elemental DMG dealt by 14%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
@@ -406,7 +645,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
@@ -423,7 +662,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
@@ -440,7 +679,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
@@ -457,7 +696,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
@@ -474,7 +713,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
@@ -491,7 +730,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
@@ -508,28 +747,11 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
   element `510122107` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-
-  amount: formula 5 `A`
-
-  Lv1: valueParam `1#1400\|2#0`
-
-  </details>
-
-- **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
-
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -0.001 s | 1400 |
-
-  <details><summary>raw data</summary>
-
-  element `510122108` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -542,11 +764,28 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
   element `510122109` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DARK_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#1400\|2#0`
+
+  </details>
+
+- **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 1400 |
+
+  <details><summary>raw data</summary>
+
+  element `510122108` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -559,7 +798,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 

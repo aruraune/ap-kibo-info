@@ -14,7 +14,27 @@ Increases this Kibo's ATK by 4% and HP by 1%.
 
 > Increases this Kibo's ATK by 4% and HP by 1%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **PER_ATK +4%** (攻击_百分比) — `skillsub_attrup` `1001#400`
+- **PER_MAXHP +1%** (生命上限_百分比) — `skillsub_attrup` `1005#100`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **WDM_TAG_HEAVYATTACK set to** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Break I — Toughness Break +5%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | none | 500 |
+
+  <details><summary>raw data</summary>
+
+  element `533055001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WDM_TAG_HEAVYATTACK, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 
 ## Kibo that list it
 

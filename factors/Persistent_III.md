@@ -14,16 +14,32 @@ Increases all allies' Healing Received by 3.2%.
 
 > Increases all allies' Healing Received by 3.2%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **SUFFER_HEALUP flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): All allies' healing received increased by 3.2% — Purple*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 320 |
+
+  <details><summary>raw data</summary>
+
+  element `532094006` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Heal-Revive III — When HP is below 30%, on-field units gain 1 buff of continuous healing, lasts 5s, restore 3% max HP per second*
+  - chance roll: formula 226 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Y/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<3000/10000,1,0)`
+  - then applies element `532094002`
+  - then applies element `532094004`
 
-  | Lv | duration |  |
+  | Lv | duration |
   |---|---|
-  | 1 | -0.001 s |  |
+  | 1 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 

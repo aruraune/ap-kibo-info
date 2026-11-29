@@ -10,8 +10,6 @@ Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and par
 
 > Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and partner by 13%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
@@ -19,7 +17,7 @@ Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and par
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -1000 |
+  | 1 | -1 (as stored) | -1000 |
 
   <details><summary>raw data</summary>
 
@@ -36,7 +34,7 @@ Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and par
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 13% |
+  | 1 | -1 (as stored) | 13% |
 
   <details><summary>raw data</summary>
 

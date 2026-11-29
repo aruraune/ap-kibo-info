@@ -10,8 +10,6 @@ Increases CRIT DMG by 32% when dealing DMG to Broken enemies.
 
 > Increases CRIT DMG by 32% when dealing DMG to Broken enemies.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
@@ -19,7 +17,7 @@ Increases CRIT DMG by 32% when dealing DMG to Broken enemies.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 3200 |
+  | 1 | -1 (as stored) | 3200 |
 
   <details><summary>raw data</summary>
 

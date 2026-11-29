@@ -14,8 +14,6 @@ While a weather effect is active, increases this Kibo's ATK by 20%. This bonus e
 
 > While a weather effect is active, increases this Kibo's ATK by 20%. This bonus ends when the weather effect ends.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **ATK +%** · re-apply: overwrite (覆盖)

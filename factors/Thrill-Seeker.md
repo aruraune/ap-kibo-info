@@ -14,7 +14,10 @@ Reduces this Kibo's DEF by 4.2% and increases DMG dealt by 25%.
 
 > Reduces this Kibo's DEF by 4.2% and increases DMG dealt by 25%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **PER_DEF +-4.2%** (防御_百分比) — `skillsub_attrup` `1003#-420`
+- **SHOOT_DMGUP +2500** (伤害增幅) — `skillsub_attrup` `21#2500`
 
 ## Kibo that list it
 

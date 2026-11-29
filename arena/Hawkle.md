@@ -16,6 +16,23 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 20% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50400511` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Wind Blade — Skill
 
 id `5040013` · JP 風刃 · internal 风刃 · element Wind
@@ -25,6 +42,23 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 > Sends 1 Wind Blade forward, dealing Wind DMG equal to 160% of ATK to enemies in its path.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50100312` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ## Breeze Blade — Arena Special Skill
 
@@ -53,6 +87,62 @@ Charges forward quickly, dealing Wind DMG to enemies hit.
 
   </details>
 
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Hawkle Freeze*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500064011` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 ## Trait — Arena Trait
 
 id `51020065` · JP 特性 · internal 风羽
@@ -63,12 +153,89 @@ After an allied Kibo uses a Special Skill, increases this Kibo's next Special Sk
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Hawkle - Trigger to clear DMG bonus after self casts skill*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510200657`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510200655` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Hawkle - Immune to skill DMG increase*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `510200657` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Arena] Windcutter Hawk - Skill damage increased*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 1500 |
+
+  <details><summary>raw data</summary>
+
+  element `510200656` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#1500\|2#0\|7#10000`
+
+  </details>
+
+- **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 25 |
+
+  <details><summary>raw data</summary>
+
+  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Hawkle - Trigger for next skill DMG increase after ally casts skill*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510200656`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510200654` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): HP decreased*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -8% |
+  | 1 | -1 (as stored) | -8% |
 
   <details><summary>raw data</summary>
 
@@ -85,7 +252,7 @@ After an allied Kibo uses a Special Skill, increases this Kibo's next Special Sk
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 30% |
+  | 1 | -1 (as stored) | 30% |
 
   <details><summary>raw data</summary>
 
@@ -94,22 +261,5 @@ After an allied Kibo uses a Special Skill, increases this Kibo's next Special Sk
   amount: formula 3 `A/10000`
 
   Lv1: valueParam `1#3000\|2#0\|7#10000`
-
-  </details>
-
-- **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
-  *Developer note (machine-translated): [Arena] Windcutter Hawk - Skill damage increased*
-
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -0.001 s | 1500 |
-
-  <details><summary>raw data</summary>
-
-  element `510200656` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
-
-  amount: formula 5 `A`
-
-  Lv1: valueParam `1#1500\|2#0\|7#10000`
 
   </details>

@@ -10,9 +10,24 @@ Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, 
 
 > Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, lasts 30s).
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Charging Crystal — Each time a Kibo skill is used, increase Overlimit Intensity by 2.5%, up to a maximum of 25%.*
+  - condition 11 with param 13
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510130402`
+  - then applies element `510130402`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510130401` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **MASTERY +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Increases ultra-limit crit strength by 2.5%, up to a maximum of 25%*

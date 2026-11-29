@@ -16,9 +16,23 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 3
 
 > After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 3% and EX CRIT Rate by 2% for 10s. Does not stack.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Support - Transcend I — After using a skill, whole team's Overlimit Intensity +3%, Overlimit Crit +2%, lasts 10s, does not stack*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `532083002`
+  - then applies element `532083003`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `532083001` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team overlimit intensity increased by 3%, lasting 10s*

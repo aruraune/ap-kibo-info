@@ -59,6 +59,23 @@ Attacks in a cone, dealing Water DMG to enemies. Consumes 1 Water Mark to deal E
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flyly Water Surge Finishing Explosion*
 
@@ -88,6 +105,95 @@ Attacks in a cone, dealing Water DMG to enemies. Consumes 1 Water Mark to deal E
 
   </details>
 
+- **Freeze Frame** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Freeze frame*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500068004` (ConfigTFreezeFrameElementParams) · combineType Cover, elementType FreezeFrameElement
+
+  </details>
+
+- **Consume Pack** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Staray resonance echo consumption*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500068015` (ConfigTConsumePackElementParams) · combineType Cover, elementType ConsumePackElement
+
+  </details>
+
+- **Buff** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Water attribute overdrive*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `899` (ConfigTBuffElementParams) · combineType Coexist, elementType BuffElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Water Resonance Overlimit damage — Water Resonance Overlimit damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [850]*source.ATK[0]*4000/10000` |
+  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [850]*source.ATK[0]*4000/10000` |
+  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [850]*source.ATK[0]*4000/10000` |
+  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [850]*source.ATK[0]*4000/10000` |
+  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [850]*source.ATK[0]*4000/10000` |
+
+  <details><summary>raw data</summary>
+
+  element `897` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 107205 `source.CONSUME_PACK_ELEMENT_COUNT [M]*source.ATK[0]*A/10000`
+
+  </details>
+
+- **DEF +%** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Water Resonance — Water Resonance defense reduction*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [850]*-50/10000` |
+  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [850]*-50/10000` |
+  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [850]*-50/10000` |
+  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [850]*-50/10000` |
+  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [850]*-50/10000` |
+
+  <details><summary>raw data</summary>
+
+  element `898` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 107203 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I/10000`
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Staray Water Surge continuous attack long knock-up*
 
@@ -114,6 +220,95 @@ Attacks in a cone, dealing Water DMG to enemies. Consumes 1 Water Mark to deal E
   Lv4: valueParam `1#29320\|2#0\|7#10000`
 
   Lv5: valueParam `1#32580\|2#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (long duration)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600016` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>
 
@@ -168,6 +363,25 @@ Continuously fires a powerful jet of water forward, dealing Water DMG and increa
 
   </details>
 
+- **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Water element resistance down 2 — Water element resistance down [9.00%], lasts 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | -900 |
+  | 2 | 16 s | -900 |
+  | 3 | 16 s | -900 |
+  | 4 | 16 s | -900 |
+  | 5 | 16 s | -900 |
+
+  <details><summary>raw data</summary>
+
+  element `540053` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
 ### Bubble — Skill
 
 id `502091` · JP バブル · internal 水泡 · element Water Attribute
@@ -217,6 +431,25 @@ Fires small bubbles at enemies, dealing Water DMG and reducing enemy ATK.
 
   </details>
 
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Physical ATK down 1 — Physical ATK down by [2.50%] for 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | -2.5% |
+  | 2 | 16 s | -2.5% |
+  | 3 | 16 s | -2.5% |
+  | 4 | 16 s | -2.5% |
+  | 5 | 16 s | -2.5% |
+
+  <details><summary>raw data</summary>
+
+  element `540042` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
+
 ## Co-op Attack
 
 ### Star Tail — Co-op Attack
@@ -238,6 +471,40 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 **Cooldown in battle:** 5 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet combo attack freeze frame*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600010` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Universal Combo screen shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600011` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet Staray combo skill (break) damage — 10%*
@@ -286,6 +553,19 @@ Fires Water Pillars ahead in succession, dealing {0} of ATK as Water DMG per 1 p
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Staray mount skill Water Surge*
 
@@ -303,6 +583,19 @@ Fires Water Pillars ahead in succession, dealing {0} of ATK as Water DMG per 1 p
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ## World / fixed-slot skills
 
 ### Water - Puzzle Skill — world skill: Attack
@@ -314,6 +607,23 @@ Water Element Puzzle Skill
 > Water Element Puzzle Skill
 
 **Cooldown in battle:** 4.5 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Water attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045010` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ### 关卡解密瞬移 — world skill: Support
 
@@ -377,8 +687,6 @@ Increases this Kibo's Water DMG by 14%.
 
 > Increases this Kibo's Water DMG by 14%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
@@ -386,7 +694,7 @@ Increases this Kibo's Water DMG by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 

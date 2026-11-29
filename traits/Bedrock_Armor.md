@@ -10,16 +10,27 @@ Increases Earth allies' ATK by 30% of this Kibo's base DEF.
 
 > Increases Earth allies' ATK by 30% of this Kibo's base DEF.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Trigger*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510130902` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **ATK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 5101309*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 30% of DEF[4] of self |
+  | 1 | -1 (as stored) | 30% of DEF[4] of self |
 
   <details><summary>raw data</summary>
 

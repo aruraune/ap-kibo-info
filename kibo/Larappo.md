@@ -28,6 +28,25 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Exclusive - trigger element*
+  - then applies element `500820001`
+  - then applies element `600014`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16.5 s |
+  | 2 | 16.5 s |
+  | 3 | 16.5 s |
+  | 4 | 16.5 s |
+  | 5 | 16.5 s |
+
+  <details><summary>raw data</summary>
+
+  element `500820000` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Exclusive - Intermittent Lightning Strike damage — 15%*
 
@@ -54,6 +73,23 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
   Lv4: valueParam `1#69770\|2#0`
 
   Lv5: valueParam `1#77520\|2#0`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -86,6 +122,78 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
 
   </details>
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 ## Skills
 
 ### 3x Lightning Bolt — Skill
@@ -107,6 +215,23 @@ Calls down 3 lightning bolts in succession ahead, dealing Lightning DMG to enemi
 **Cooldown in battle:** 10 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Rolling Thunder - damage — 15%*
@@ -137,6 +262,23 @@ Calls down 3 lightning bolts in succession ahead, dealing Lightning DMG to enemi
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ### Electric Lightning Spear — Skill
 
 id `507052` · JP 射電の雷槍 · internal 射电雷矛 · element Lightning
@@ -156,6 +298,23 @@ Throws 1 lightning spear at enemies. It deals Lightning DMG on hit and sticks in
 **Cooldown in battle:** 14 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Binding Beacon - Downward Thrust damage — 5%*
@@ -183,6 +342,23 @@ Throws 1 lightning spear at enemies. It deals Lightning DMG on hit and sticks in
   Lv4: valueParam `1#940\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#1050\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Link** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Binding javelin - chain*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.5 s |
+  | 2 | 0.5 s |
+  | 3 | 0.5 s |
+  | 4 | 0.5 s |
+  | 5 | 0.5 s |
+
+  <details><summary>raw data</summary>
+
+  element `50705202` (ConfigTLinkElementParams) · combineType Coexist, elementType LinkElement
 
   </details>
 
@@ -284,6 +460,19 @@ Calls down lightning, dealing {0} of ATK as Lightning DMG to enemies.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Thunder Slash - damage — 35% - Lightning Attribute - Physical*
 
@@ -298,6 +487,32 @@ Calls down lightning, dealing {0} of ATK as Lightning DMG to enemies.
   damage: formula 101 `(self.ATK[0]*A)/10000`
 
   Lv1: valueParam `1#20360\|2#0\|7#10000`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Generic freeze\|4F — 4-frame freeze*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500820006` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500820007` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -377,9 +592,23 @@ After using a Kibo Special Skill, increases Lightning allies' CRIT DMG by 22% fo
 
 > After using a Kibo Special Skill, increases Lightning allies' CRIT DMG by 22% for 16s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): After casting a special skill, all Electric-attribute allies in the team gain +15% crit damage for 16s;*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510151602`
+  - then applies element `510151602`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510151603` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All Electric-attribute allies' Crit DMG increased by 15%*

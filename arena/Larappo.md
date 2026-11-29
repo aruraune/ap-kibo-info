@@ -16,6 +16,23 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 20% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `507002101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Explosive Lightning Shot — Skill
 
 id `5070013` · JP 爆裂雷弾 · internal 爆裂雷弹 · element Lightning
@@ -26,6 +43,23 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `507001101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Larappo's Seed — Arena Special Skill
 
 id `50082005` · JP ララッポの種 · internal 强电种子 · element Lightning
@@ -35,6 +69,20 @@ Deals continuous Lightning DMG to enemies and inflicts "Shock". "Shock": Taking 
 > Fires thundercloud seeds that stick to enemies. Deals Lightning DMG equal to 94% of ATK 1 time every 4s, up to 5 times. Also inflicts "Shock" for 6s. "Shock": Taking a Lightning critical hit calls down 1 lightning bolt, dealing Lightning DMG equal to 3% of the target's Max HP.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Exclusive - trigger element*
+  - then applies element `500820004`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16.5 s |
+
+  <details><summary>raw data</summary>
+
+  element `500820003` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Exclusive - Intermittent Lightning Strike damage — 15%*
@@ -53,6 +101,92 @@ Deals continuous Lightning DMG to enemies and inflicts "Shock". "Shock": Taking 
 
   </details>
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Electric-attribute generic - electrified state*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 6 s |
+
+  <details><summary>raw data</summary>
+
+  element `500175024` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Electric-attribute generic - triggered when taking an Electric-attribute crit while electrified — Trigger lightning*
+  - condition 8 with param 37
+  - then applies element `500175026`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 6 s |
+
+  <details><summary>raw data</summary>
+
+  element `500175025` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Electric-attribute generic - electrified triggers lightning damage — 3% max HP*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 3% of MAXHP[0] of target |
+
+  <details><summary>raw data</summary>
+
+  element `500175026` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 108 `(target.MAXHP[0]*A)/10000`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 ## Trait — Arena Trait
 
 id `5102820` · JP 特性 · internal 静电
@@ -63,12 +197,25 @@ While on-field, increases Lightning DMG Taken by all enemies on the field.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Area** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Nebula Io - aura increasing enemy damage taken*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510282003` (ConfigTAreaElementParams) · combineType Cover, elementType Area
+
+  </details>
+
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Reduce enemy Lightning Resistance*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -2000 |
+  | 1 | -1 (as stored) | -2000 |
 
   <details><summary>raw data</summary>
 

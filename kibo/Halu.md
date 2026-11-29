@@ -30,32 +30,92 @@ Attacks enemies for Wind DMG.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **CRI flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Exclusive 1-Butterfly Phosphor Powder: adds crit — 8%*
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 8 |
-  | 2 | 15 s | 8 |
-  | 3 | 15 s | 8 |
-  | 4 | 15 s | 8 |
-  | 5 | 15 s | 8 |
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
   <details><summary>raw data</summary>
 
-  element `500043001` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
-  amount: formula 230 `(self.CRI[0]*B)/10000+H`
+  </details>
 
-  Lv1: valueParam `1#350\|2#0\|7#10000`
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
 
-  Lv2: valueParam `1#410\|2#0\|7#10000`
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
 
-  Lv3: valueParam `1#470\|2#0\|7#10000`
+  <details><summary>raw data</summary>
 
-  Lv4: valueParam `1#530\|2#0\|7#10000`
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
 
-  Lv5: valueParam `1#590\|2#0\|7#10000`
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
 
   </details>
 
@@ -85,6 +145,124 @@ Attacks enemies for Wind DMG.
   Lv4: valueParam `1#219890\|2#0\|7#10000`
 
   Lv5: valueParam `1#244320\|2#0\|7#10000`
+
+  </details>
+
+- **Consume Pack** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Phantomfly - deals Overlimit damage if Wind Tuning is present — 1*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500185024` (ConfigTConsumePackElementParams) · combineType Coexist, elementType ConsumePackElement
+
+  </details>
+
+- **Buff** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Anemo overdrive — 1*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `799` (ConfigTBuffElementParams) · combineType Coexist, elementType BuffElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Anemo overdrive damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
+  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
+  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
+  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
+  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
+
+  <details><summary>raw data</summary>
+
+  element `796` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 107205 `source.CONSUME_PACK_ELEMENT_COUNT [M]*source.ATK[0]*A/10000`
+
+  </details>
+
+- **Trigger** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Anemo overdrive energy recovery trigger*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `794` (ConfigTTriggerElementParams) · combineType Coexist, elementType TriggerElement
+
+  </details>
+
+- **Sp** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Anemo overdrive energy recovery*
+
+  | Lv | duration | cooldown change (SetCoolDown) |
+  |---|---|---|
+  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
+  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
+  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
+  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
+  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
+
+  <details><summary>raw data</summary>
+
+  element `793` (ConfigTSpElementParams) · combineType Coexist, elementType SpElement
+
+  cooldown change (SetCoolDown): formula 107203 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I/10000`
+
+  </details>
+
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Exclusive 1-Butterfly Phosphor Powder: adds crit — 8%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | 8 |
+  | 2 | 15 s | 8 |
+  | 3 | 15 s | 8 |
+  | 4 | 15 s | 8 |
+  | 5 | 15 s | 8 |
+
+  <details><summary>raw data</summary>
+
+  element `500043001` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 230 `(self.CRI[0]*B)/10000+H`
+
+  Lv1: valueParam `1#350\|2#0\|7#10000`
+
+  Lv2: valueParam `1#410\|2#0\|7#10000`
+
+  Lv3: valueParam `1#470\|2#0\|7#10000`
+
+  Lv4: valueParam `1#530\|2#0\|7#10000`
+
+  Lv5: valueParam `1#590\|2#0\|7#10000`
 
   </details>
 
@@ -210,6 +388,23 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Halu - Exclusive 1 - Skill Screen Shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500043003` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
@@ -305,6 +500,23 @@ Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Light Attribute Decryption — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045008` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡-沟通-光 — slot 508
 
 id `700108`
@@ -343,9 +555,23 @@ After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7
 
 > After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7% for 30s. Max 6 stacks.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Active Phosphor Powder — After casting a skill, Kibo and partner character ATK increases by 2%, stacking up to 6 times, lasting 30s.*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510160102`
+  - then applies element `510160102`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510160101` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Kibo and partner character attack increased by 2%, stacks up to 6 times, lasts 30s.*

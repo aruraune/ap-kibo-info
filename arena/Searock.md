@@ -16,6 +16,23 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 20% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `502001101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Water Bomb — Skill
 
 id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
@@ -25,6 +42,23 @@ Fires a large water ball at enemies, dealing Water DMG.
 > Fires 1 large Water Orb at the enemy, dealing Water DMG equal to 160% of ATK.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Water Attribute) - Damage — 160% - Water Attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `502002101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ## Stream Attack — Arena Special Skill
 
@@ -56,9 +90,9 @@ Attacks enemies for Water DMG and inflicts Taunt.
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Searock Taunt — 6s*
 
-  | Lv | duration |  |
+  | Lv | duration |
   |---|---|
-  | 1 | 6 s |  |
+  | 1 | 6 s |
 
   <details><summary>raw data</summary>
 
@@ -80,6 +114,22 @@ When dealing DMG while "Soaked", consumes "Soaked" to shield allied Kibo on the 
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Searock - attack trigger — Attack consumes Wet to apply shield*
+  - condition 7 with param 500004036
+  - then applies element `510200985`
+  - then applies element `510200984`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510200981` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Shield — 5% shield*
 
@@ -96,5 +146,46 @@ When dealing DMG while "Soaked", consumes "Soaked" to shield allied Kibo on the 
   duration: formula 12 `B` (ms)
 
   Lv1: valueParam `1#1000\|2#10000\|7#10000`
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Water Rock Guard - consume Wet state*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `510200984` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Wet state*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `500004036` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Searock - hit trigger — Apply Wet to nearby enemies*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510200982` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
 
   </details>

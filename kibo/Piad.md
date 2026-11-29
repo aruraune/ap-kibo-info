@@ -28,33 +28,6 @@ Restores HP to all allies and Energy to Wind allies. Also grants all allies 1 Wi
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Sp** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Final] Exclusive 1-Energy gain*
-
-  | Lv | duration |  |
-  |---|---|
-  | 1 | none |  |
-  | 2 | none |  |
-  | 3 | none |  |
-  | 4 | none |  |
-  | 5 | none |  |
-
-  <details><summary>raw data</summary>
-
-  element `500368000` (ConfigTSpElementParams) · combineType Cover, combineNumber 1, elementType SpElement
-
-  Lv1: valueParam `1#6000\|2#0\|7#10000`
-
-  Lv2: valueParam `1#7000\|2#0\|7#10000`
-
-  Lv3: valueParam `1#8000\|2#0\|7#10000`
-
-  Lv4: valueParam `1#9000\|2#0\|7#10000`
-
-  Lv5: valueParam `1#10000\|2#0\|7#10000`
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive-Recovery — 10%*
 
@@ -81,6 +54,162 @@ Restores HP to all allies and Energy to Wind allies. Also grants all allies 1 Wi
   Lv4: valueParam `1#160\|2#0\|7#10000`
 
   Lv5: valueParam `1#180\|2#0\|7#10000`
+
+  </details>
+
+- **Sp** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Exclusive 1-Energy gain*
+
+  | Lv | duration | cooldown change (SetCoolDown) |
+  |---|---|---|
+  | 1 | none | 60% |
+  | 2 | none | 70% |
+  | 3 | none | 80% |
+  | 4 | none | 90% |
+  | 5 | none | 100% |
+
+  <details><summary>raw data</summary>
+
+  element `500368000` (ConfigTSpElementParams) · combineType Cover, combineNumber 1, elementType SpElement
+
+  cooldown change (SetCoolDown): formula 3 `A/10000`
+
+  Lv1: valueParam `1#6000\|2#0\|7#10000`
+
+  Lv2: valueParam `1#7000\|2#0\|7#10000`
+
+  Lv3: valueParam `1#8000\|2#0\|7#10000`
+
+  Lv4: valueParam `1#9000\|2#0\|7#10000`
+
+  Lv5: valueParam `1#10000\|2#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Stack** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Wind attribute resonance — Self*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `750` (ConfigTStackElementParams) · combineType Overlying, combineNumber 5, elementType StackElement, stackTextCount 10
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **SPGETUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Wind attribute resonance — Energy recovery amplification*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 40 |
+  | 2 | -1 (as stored) | 40 |
+  | 3 | -1 (as stored) | 40 |
+  | 4 | -1 (as stored) | 40 |
+  | 5 | -1 (as stored) | 40 |
+
+  <details><summary>raw data</summary>
+
+  element `751` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
 
   </details>
 
@@ -155,6 +284,62 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Trigger** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Final] Whirlwind Bomb - Trigger*
+  - condition 5 with param 504062
+  - then applies element `50406201`
+  - then applies element `50406206`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1000 s |
+  | 2 | 1000 s |
+  | 3 | 1000 s |
+  | 4 | 1000 s |
+  | 5 | 1000 s |
+
+  <details><summary>raw data</summary>
+
+  element `50406202` (ConfigTTriggerElementParams) · combineType Block, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Switch Skill Index** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Whirlwind Bullet - switch sub-skill*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `50406201` (ConfigTSwitchSkillIndexElementParams) · combineType Coexist, combineNumber 1, elementType SwitchSkillIndexElement
+
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Clear trigger*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `50406206` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber 1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Whirlwind Bullet - Damage — 35% - Wind attribute - Magic*
 
@@ -184,6 +369,42 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 
   </details>
 
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Clear skill switch*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `50406203` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber 1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Whirlwind Bullet - Explosion Damage — 17%-Wind attribute-Magic*
 
@@ -210,6 +431,23 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
   Lv4: valueParam `1#4250\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#4720\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -261,6 +499,23 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
   Lv4: valueParam `1#55250\|2#0\|7#10000`
 
   Lv5: valueParam `1#65290\|2#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet Combined Attack Skill (Break) Screen Shake — Screen shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500368005` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -360,9 +615,23 @@ After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (ma
 
 > After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (max 2 stacks, lasts 24s).
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Performer — After using a special skill, all units on the field gain a small attack increase and a small defense decrease for 15s.*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510131302`
+  - then applies element `510131302`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510131301` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **ATK +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Allied units gain ATK increased by 10%*

@@ -30,6 +30,87 @@ Increases this Kibo's ATK and that of its Earth partner, then slams the target a
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [buff effect] Detect character attributes*
+  - condition 9 with param 33
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500042225` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [buff effect] Blood-Cost Heavy Hammer Attack Enhancement*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+  | 2 | 16 s |
+  | 3 | 16 s |
+  | 4 | 16 s |
+  | 5 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `500042223` (ConfigTBuffElementParams) · maxCount 9999, combineType Cover, combineNumber 1, frequency 1, elementType BuffElement
+
+  </details>
+
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Buff Effect] Boiling Blood Hammer ATK Boost - Attribute Change*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | min(7.5, 1.5 + 0.002308 × ATK[4] of source)% |
+  | 2 | -1 (as stored) | min(9, 1.5 + 0.002885 × ATK[4] of source)% |
+  | 3 | -1 (as stored) | min(11.3, 1.5 + 0.003769 × ATK[4] of source)% |
+  | 4 | -1 (as stored) | min(13.5, 1.5 + 0.004615 × ATK[4] of source)% |
+  | 5 | -1 (as stored) | min(15, 1.5 + 0.005192 × ATK[4] of source)% |
+
+  <details><summary>raw data</summary>
+
+  element `500042224` (ConfigTChangePropertyElementParams) · maxCount 99999, combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 2075 `F_MIN(B,(source.ATK[4]*A)/10000+H)/10000`
+
+  Lv1: valueParam `1#2308\|2#750\|7#10000\|8#150`
+
+  Lv2: valueParam `1#2885\|2#900\|7#10000\|8#150`
+
+  Lv3: valueParam `1#3769\|2#1130\|7#10000\|8#150`
+
+  Lv4: valueParam `1#4615\|2#1350\|7#10000\|8#150`
+
+  Lv5: valueParam `1#5192\|2#1500\|7#10000\|8#150`
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 2 - Boiling Blood Hammer Damage — 70%*
 
@@ -59,32 +140,75 @@ Increases this Kibo's ATK and that of its Earth partner, then slams the target a
 
   </details>
 
-- **ATK +%** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Buff Effect] Boiling Blood Hammer ATK Boost - Attribute Change*
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -0.001 s | min(7.5, 1.5 + 0.002308 × ATK[4] of source)% |
-  | 2 | -0.001 s | min(9, 1.5 + 0.002885 × ATK[4] of source)% |
-  | 3 | -0.001 s | min(11.3, 1.5 + 0.003769 × ATK[4] of source)% |
-  | 4 | -0.001 s | min(13.5, 1.5 + 0.004615 × ATK[4] of source)% |
-  | 5 | -0.001 s | min(15, 1.5 + 0.005192 × ATK[4] of source)% |
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
   <details><summary>raw data</summary>
 
-  element `500042224` (ConfigTChangePropertyElementParams) · maxCount 99999, combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
-  amount: formula 2075 `F_MIN(B,(source.ATK[4]*A)/10000+H)/10000`
+  </details>
 
-  Lv1: valueParam `1#2308\|2#750\|7#10000\|8#150`
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
 
-  Lv2: valueParam `1#2885\|2#900\|7#10000\|8#150`
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
 
-  Lv3: valueParam `1#3769\|2#1130\|7#10000\|8#150`
+  <details><summary>raw data</summary>
 
-  Lv4: valueParam `1#4615\|2#1350\|7#10000\|8#150`
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
 
-  Lv5: valueParam `1#5192\|2#1500\|7#10000\|8#150`
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>
 
@@ -109,6 +233,23 @@ Fires several rock spikes in a cone ahead, dealing Earth DMG.
 **Cooldown in battle:** 8 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Rock Spike Scatter - Damage — 35% - Earth Attribute - Magic*
@@ -158,6 +299,23 @@ Spreads successive Rock Pillar Thrusts in a cone ahead, dealing Earth DMG to ene
 **Cooldown in battle:** 17 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Earth Spike L3 - Damage (Pet) — 35% - Earth Attribute - Magic*
@@ -257,6 +415,19 @@ Releases a shockwave ahead, dealing up to {0} of ATK as Earth DMG to enemies. De
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512002` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Mount] Horned Lizard - Response Skill — 70%*
 
@@ -274,6 +445,19 @@ Releases a shockwave ahead, dealing up to {0} of ATK as Earth DMG to enemies. De
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Mount Temporary] Tri-horn Lizard - Exclusive 1 - Bloodburn Hammer Screen Shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500042213` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ## World / fixed-slot skills
 
 ### 地-解密技能 — world skill: Attack
@@ -287,6 +471,23 @@ Earth Puzzle Skill
 > Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Earth attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045009` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ### 关卡解密瞬移 — world skill: Support
 
@@ -350,8 +551,6 @@ Increases this Kibo's ATK by 15% when attacking a Broken enemy.
 
 > Increases this Kibo's ATK by 15% when attacking a Broken enemy.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **ATK +%** · re-apply: overwrite (覆盖)
@@ -359,7 +558,7 @@ Increases this Kibo's ATK by 15% when attacking a Broken enemy.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 15% |
+  | 1 | -1 (as stored) | 15% |
 
   <details><summary>raw data</summary>
 
@@ -381,8 +580,6 @@ Increases this Kibo's ATK by 10% when dealing DMG to a boss.
 
 > Increases this Kibo's ATK by 10% when dealing DMG to a boss.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **ATK +%** · re-apply: overwrite (覆盖)
@@ -390,7 +587,7 @@ Increases this Kibo's ATK by 10% when dealing DMG to a boss.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 10% |
+  | 1 | -1 (as stored) | 10% |
 
   <details><summary>raw data</summary>
 

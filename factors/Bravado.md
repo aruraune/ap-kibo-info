@@ -14,8 +14,6 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 
 > Reduces this Kibo's All Elemental DMG by 2.5%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: coexist (共存)
@@ -23,7 +21,7 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -250 |
+  | 1 | -1 (as stored) | -250 |
 
   <details><summary>raw data</summary>
 
@@ -40,7 +38,7 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -250 |
+  | 1 | -1 (as stored) | -250 |
 
   <details><summary>raw data</summary>
 
@@ -57,7 +55,7 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -250 |
+  | 1 | -1 (as stored) | -250 |
 
   <details><summary>raw data</summary>
 
@@ -74,7 +72,7 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -250 |
+  | 1 | -1 (as stored) | -250 |
 
   <details><summary>raw data</summary>
 
@@ -91,7 +89,7 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -250 |
+  | 1 | -1 (as stored) | -250 |
 
   <details><summary>raw data</summary>
 
@@ -108,7 +106,7 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -250 |
+  | 1 | -1 (as stored) | -250 |
 
   <details><summary>raw data</summary>
 
@@ -125,7 +123,7 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -250 |
+  | 1 | -1 (as stored) | -250 |
 
   <details><summary>raw data</summary>
 
@@ -142,7 +140,7 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -250 |
+  | 1 | -1 (as stored) | -250 |
 
   <details><summary>raw data</summary>
 
@@ -159,7 +157,7 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -250 |
+  | 1 | -1 (as stored) | -250 |
 
   <details><summary>raw data</summary>
 
@@ -176,7 +174,7 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -250 |
+  | 1 | -1 (as stored) | -250 |
 
   <details><summary>raw data</summary>
 

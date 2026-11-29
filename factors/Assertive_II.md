@@ -14,5 +14,25 @@ Increases this Kibo's ATK by 4.5% and CRIT DMG by 13.2%.
 
 > Increases this Kibo's ATK by 4.5% and CRIT DMG by 13.2%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **CRI_DMG +1320** (暴击伤害) — `skillsub_attrup` `8#1320`
+- **PER_ATK +4.5%** (攻击_百分比) — `skillsub_attrup` `1001#450`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Attack & Crit Boost II — Crit DMG +10%, ATK +1%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 1% |
+
+  <details><summary>raw data</summary>
+
+  element `533080001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
 

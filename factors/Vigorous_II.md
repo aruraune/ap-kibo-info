@@ -14,7 +14,10 @@ Increases this Kibo's ATK by 110 and HP by 300.
 
 > Increases this Kibo's ATK by 110 and HP by 300.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **EXTRA_ATK +110** (攻击_额外值) — `skillsub_attrup` `2001#110`
+- **EXTRA_MAXHP +300** (生命上限_额外值) — `skillsub_attrup` `2005#300`
 
 ## Kibo that list it
 

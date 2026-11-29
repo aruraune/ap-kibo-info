@@ -16,33 +16,14 @@ Increases the CRIT Rate of this Kibo's Kibo Special Skill by 5% and its CRIT DMG
 
 > Increases the CRIT Rate of this Kibo's Kibo Special Skill by 5% and its CRIT DMG by 11.3%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
-
-- **CRI flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): ATK - Break Edge I — [Class Factor] Crit rate of skill damage increased by 4%*
-
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -0.001 s | 500 |
-
-  <details><summary>raw data</summary>
-
-  element `532047001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 6, frequency -1, frequencyType CauseDmgCount, attributeID CRI, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
-
-  amount: formula 5 `A`
-
-  Lv1: valueParam `1#500\|2#0`
-
-  </details>
 
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK - Break Edge I — [Class Factor] Skill Damage's Crit DMG increases by 20%*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1130 |
+  | 1 | -1 (as stored) | 1130 |
 
   <details><summary>raw data</summary>
 
@@ -51,6 +32,23 @@ Increases the CRIT Rate of this Kibo's Kibo Special Skill by 5% and its CRIT DMG
   amount: formula 5 `A`
 
   Lv1: valueParam `1#1130\|2#0`
+
+  </details>
+
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): ATK - Break Edge I — [Class Factor] Crit rate of skill damage increased by 4%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 500 |
+
+  <details><summary>raw data</summary>
+
+  element `532047001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 6, frequency -1, frequencyType CauseDmgCount, attributeID CRI, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#500\|2#0`
 
   </details>
 

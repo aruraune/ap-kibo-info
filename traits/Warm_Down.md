@@ -10,8 +10,6 @@ Increases DMG dealt by its Kibo Skills by 80%.
 
 > Increases DMG dealt by its Kibo Skills by 80%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
@@ -19,7 +17,7 @@ Increases DMG dealt by its Kibo Skills by 80%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 8000 |
+  | 1 | -1 (as stored) | 8000 |
 
   <details><summary>raw data</summary>
 

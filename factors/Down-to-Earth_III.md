@@ -14,7 +14,9 @@ Increases this Kibo's HP by 1000.
 
 > Increases this Kibo's HP by 1000.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **EXTRA_MAXHP +1000** (生命上限_额外值) — `skillsub_attrup` `2005#1000`
 
 ## Kibo that list it
 

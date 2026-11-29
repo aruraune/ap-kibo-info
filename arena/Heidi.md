@@ -16,6 +16,23 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 20% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50400511` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Light Orb Follow-Up — Skill
 
 id `5080013` · JP 光体追撃 · internal 光体追击 · element Light
@@ -25,6 +42,23 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 > Focuses radiant energy and fires a homing orb at enemies, dealing up to 160% of ATK as Light DMG on hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `508005101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ## Wing Attack — Arena Special Skill
 
@@ -39,15 +73,30 @@ Fires feathers ahead, dealing Wind DMG and restoring this Kibo's Energy.
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Wingriff - ultimate energy recovery*
 
-  | Lv | duration |  |
-  |---|---|
-  | 1 | none |  |
+  | Lv | duration | cooldown change (SetCoolDown) |
+  |---|---|---|
+  | 1 | none | 10000% |
 
   <details><summary>raw data</summary>
 
   element `500056012` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
 
+  cooldown change (SetCoolDown): formula 5 `A`
+
   Lv1: valueParam `1#100\|2#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -71,13 +120,15 @@ Fires feathers ahead, dealing Wind DMG and restoring this Kibo's Energy.
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Heidi Snowflower - Ultimate energy restore*
 
-  | Lv | duration |  |
-  |---|---|
-  | 1 | none |  |
+  | Lv | duration | cooldown change (SetCoolDown) |
+  |---|---|---|
+  | 1 | none | 10000% |
 
   <details><summary>raw data</summary>
 
   element `500544005` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
+
+  cooldown change (SetCoolDown): formula 5 `A`
 
   Lv1: valueParam `1#100\|2#0\|7#10000`
 
@@ -93,12 +144,29 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Windwing Griffin - Relentless Gale - buff trigger*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510200561`
+  - then applies element `510200570`
+  - then applies element `510200562`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510200563` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Wingriff - Relentless Gale - skill damage increase*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 150 |
+  | 1 | -1 (as stored) | 150 |
 
   <details><summary>raw data</summary>
 
@@ -110,18 +178,127 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
 
   </details>
 
+- **Sp** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Windwing Griffon - Ceaseless Gale - Skill energy regen (actual increase)*
+
+  | Lv | duration | cooldown change (SetCoolDown) |
+  |---|---|---|
+  | 1 | none | 1000 × ELEMENT_LAYERS[510200562] of target% |
+
+  <details><summary>raw data</summary>
+
+  element `510200570` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
+
+  cooldown change (SetCoolDown): formula 115 `target.ELEMENT_LAYERS[H]*I`
+
+  Lv1: valueParam `1#10\|2#0\|7#10000`
+
+  </details>
+
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Wingriff - Relentless Gale - skill energy recovery increase (stacks only)*
 
-  | Lv | duration |  |
+  | Lv | duration |
   |---|---|
-  | 1 | -0.001 s |  |
+  | 1 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 
   element `510200562` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 20, elementType BuffElement
 
   Lv1: valueParam `1#300\|2#0\|7#10000`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Windwing Griffin - Relentless Gale - tornado trigger *1*
+  - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[510200562]>4,10000,0)`
+  - chance roll: formula 1008 `IF(self.ELEMENT_LAYERS[L]<M,G,0)` → `IF(self.ELEMENT_LAYERS[510200562]<10,10000,0)`
+  - condition 13 with param 500056012
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510200568` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Windwing Griffin - Relentless Gale - buff max-stack trigger*
+  - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[510200562]>19,10000,0)`
+  - condition 13 with param 510200562
+  - then applies element `510200560`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510200569` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Windwing Griffin - Relentless Gale - buff max-stack effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510200560` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Windwing Griffin - Relentless Gale - tornado trigger *2*
+  - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[510200562]>9,10000,0)`
+  - condition 13 with param 500056012
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510200565` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Windwing Griffin - Relentless Gale - 20-stack defense penetration trigger*
+  - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[510200562]>14,10000,0)`
+  - then applies element `510200567`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510200566` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **PERPIERCING flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Wingriff - Relentless Gale - defense penetration*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 2000 |
+
+  <details><summary>raw data</summary>
+
+  element `510200567` (ConfigTChangePropertyElementParams) · combineType Cover, frequency 1, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#2000\|2#0\|7#10000`
 
   </details>
 
@@ -139,37 +316,5 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   Lv1: valueParam `1#4000\|2#0\|7#10000`
-
-  </details>
-
-- **PERPIERCING flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Arena] Wingriff - Relentless Gale - defense penetration*
-
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -0.001 s | 2000 |
-
-  <details><summary>raw data</summary>
-
-  element `510200567` (ConfigTChangePropertyElementParams) · combineType Cover, frequency 1, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
-
-  amount: formula 5 `A`
-
-  Lv1: valueParam `1#2000\|2#0\|7#10000`
-
-  </details>
-
-- **Sp** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Arena] Windwing Griffon - Ceaseless Gale - Skill energy regen (actual increase)*
-
-  | Lv | duration |  |
-  |---|---|
-  | 1 | none |  |
-
-  <details><summary>raw data</summary>
-
-  element `510200570` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
-
-  Lv1: valueParam `1#10\|2#0\|7#10000`
 
   </details>

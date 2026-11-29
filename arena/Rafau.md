@@ -16,6 +16,23 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 20% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `507002101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Explosive Lightning Shot — Skill
 
 id `5070013` · JP 爆裂雷弾 · internal 爆裂雷弹 · element Lightning
@@ -25,6 +42,23 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 > Fires 1 Thunder Ball, dealing up to 160% of ATK as Lightning DMG on hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `507001101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ## Call Lightning — Arena Special Skill
 
@@ -36,20 +70,29 @@ Calls down lightning on the target, dealing Lightning DMG.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Arena] Damage taken increased 1 — Damage taken increased by [2.05%], lasts 16s*
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 1500 |
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
 
   <details><summary>raw data</summary>
 
-  element `500167003` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
-  amount: formula 5 `A`
+  </details>
 
-  Lv1: valueParam `1#1500\|2#0\|7#10000`
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -70,6 +113,23 @@ Calls down lightning on the target, dealing Lightning DMG.
 
   </details>
 
+- **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Damage taken increased 1 — Damage taken increased by [2.05%], lasts 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 1500 |
+
+  <details><summary>raw data</summary>
+
+  element `500167003` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#1500\|2#0\|7#10000`
+
+  </details>
+
 ## Trait — Arena Trait
 
 id `5102168` · JP 特性 · internal 霆羽
@@ -79,6 +139,21 @@ On first deployment, increases own CRIT Rate and CRIT DMG.
 > On first deployment, increases own CRIT Rate by 10% and CRIT DMG by 20% for 15s.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Thunderfeather Beast trait trigger*
+  - then applies element `510216802`
+  - then applies element `510216803`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510216804` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Crit increase 15%*

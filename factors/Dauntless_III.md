@@ -14,33 +14,14 @@ Increases the CRIT Rate of this Kibo's Kibo Special Skill by 10% and its CRIT DM
 
 > Increases the CRIT Rate of this Kibo's Kibo Special Skill by 10% and its CRIT DMG by 22.7%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
-
-- **CRI flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): ATK - Break Edge III — [Class Factor] Skill Damage's Crit increases by 8%*
-
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -0.001 s | 1000 |
-
-  <details><summary>raw data</summary>
-
-  element `532049001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 6, frequency -1, frequencyType CauseDmgCount, attributeID CRI, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
-
-  amount: formula 5 `A`
-
-  Lv1: valueParam `1#1000\|2#0`
-
-  </details>
 
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK - Break Edge III — [Class Factor] Skill Damage's Crit DMG increases by 60%*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 2270 |
+  | 1 | -1 (as stored) | 2270 |
 
   <details><summary>raw data</summary>
 
@@ -49,6 +30,23 @@ Increases the CRIT Rate of this Kibo's Kibo Special Skill by 10% and its CRIT DM
   amount: formula 5 `A`
 
   Lv1: valueParam `1#2270\|2#0`
+
+  </details>
+
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): ATK - Break Edge III — [Class Factor] Skill Damage's Crit increases by 8%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 1000 |
+
+  <details><summary>raw data</summary>
+
+  element `532049001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 6, frequency -1, frequencyType CauseDmgCount, attributeID CRI, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#1000\|2#0`
 
   </details>
 

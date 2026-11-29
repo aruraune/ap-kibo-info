@@ -28,32 +28,92 @@ Summons a field that increases DEF and Healing Received for allies inside.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **SUFFER_HEALUP flat +** · re-apply: block (阻挡)
-  *Developer note (machine-translated): Kaea - healing received buff 1 — Healing received increased [10%], lasting 4s*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 4 s | 29250 |
-  | 2 | 4 s | 1000 |
-  | 3 | 4 s | 1000 |
-  | 4 | 4 s | 1000 |
-  | 5 | 4 s | 1000 |
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
 
   <details><summary>raw data</summary>
 
-  element `500752006` (ConfigTChangePropertyElementParams) · combineType Block, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
 
-  amount: formula 5 `A`
+  </details>
 
-  Lv1: valueParam `1#29250\|2#2700\|7#10000\|8#360`
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
 
-  Lv2: valueParam ``
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
 
-  Lv3: valueParam ``
+  <details><summary>raw data</summary>
 
-  Lv4: valueParam ``
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
 
-  Lv5: valueParam ``
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Kaea - Healing received bonus, defense bonus*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 2 s |
+  | 2 | 2 s |
+  | 3 | 2 s |
+  | 4 | 2 s |
+  | 5 | 2 s |
+
+  <details><summary>raw data</summary>
+
+  element `500752004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
 
   </details>
 
@@ -83,6 +143,63 @@ Summons a field that increases DEF and Healing Received for allies inside.
   Lv4: valueParam `1#36000\|2#3240\|7#10000\|8#360`
 
   Lv5: valueParam `1#40500\|2#3600\|7#10000\|8#360`
+
+  </details>
+
+- **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Healing received bonus increased by 1 — Healing bonus increased by [4%], lasts 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 400 |
+  | 2 | 16 s | 400 |
+  | 3 | 16 s | 400 |
+  | 4 | 16 s | 400 |
+  | 5 | 16 s | 400 |
+
+  <details><summary>raw data</summary>
+
+  element `540079` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Kaea - Healing received bonus, defense bonus shield visual (no effect)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 3 s |
+  | 2 | 3 s |
+  | 3 | 3 s |
+  | 4 | 3 s |
+  | 5 | 3 s |
+
+  <details><summary>raw data</summary>
+
+  element `500752007` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **SUFFER_HEALUP flat +** · re-apply: block (阻挡)
+  *Developer note (machine-translated): Kaea - healing received buff 1 — Healing received increased [10%], lasting 4s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 4 s | 29250 |
+  | 2 | 4 s | 1000 |
+  | 3 | 4 s | 1000 |
+  | 4 | 4 s | 1000 |
+  | 5 | 4 s | 1000 |
+
+  <details><summary>raw data</summary>
+
+  element `500752006` (ConfigTChangePropertyElementParams) · combineType Block, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#29250\|2#2700\|7#10000\|8#360`
 
   </details>
 
@@ -237,6 +354,23 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Universal Combo screen shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600011` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
@@ -284,6 +418,75 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Incre
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: block (阻挡)
+  *Developer note (machine-translated): Mount Kaea - Healing received bonus, defense bonus*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 4 s |
+
+  <details><summary>raw data</summary>
+
+  element `500752014` (ConfigTBuffElementParams) · combineType Block, elementType BuffElement
+
+  </details>
+
 - **SUFFER_HEALUP flat +** · re-apply: block (阻挡)
   *Developer note (machine-translated): Kaea - healing received buff 1 — Healing received increased [10%], lasting 4s*
 
@@ -318,6 +521,19 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Incre
 
   </details>
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Kaea - Healing received bonus, defense bonus shield visual (no effect)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 3 s |
+
+  <details><summary>raw data</summary>
+
+  element `500752007` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
 ## World / fixed-slot skills
 
 ### Water - Puzzle Skill — world skill: Attack
@@ -329,6 +545,23 @@ Water Element Puzzle Skill
 > Water Element Puzzle Skill
 
 **Cooldown in battle:** 4.5 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Water attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045010` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ### 关卡解密瞬移 — world skill: Support
 
@@ -392,16 +625,30 @@ After using a Kibo Special Skill, increases Water DMG dealt by all allies by 2.9
 
 > After using a Kibo Special Skill, increases Water DMG dealt by all allies by 2.9%, up to 29%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Wet weather — After using a special skill, the whole team's Water-type damage increases by 2%, up to a maximum of 20%.*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510130802`
+  - then applies element `510130802`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510130801` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **WATER_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): All-team water attribute damage increased by 2%, up to a maximum of 20%*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 290 |
+  | 1 | -1 (as stored) | 290 |
 
   <details><summary>raw data</summary>
 

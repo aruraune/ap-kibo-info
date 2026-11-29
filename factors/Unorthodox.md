@@ -14,20 +14,40 @@ Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% c
 
 > Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% chance to immediately reset the Kibo Skill cooldown.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **PER_ATK +11%** (攻击_百分比) — `skillsub_attrup` `1001#1100`
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: coexist (共存)
+  *Developer note (machine-translated): After casting a special skill, 3% chance to immediately reset the Kibo skill cooldown*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → always passes (Z = 0)
+  - then applies element `533810002`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `533810001` (ConfigTTriggerElementParams) · combineType Coexist, combineNumber -1, elementType TriggerElement
+
+  </details>
 
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor effect - character ultimate - remaining cooldown % - X — Flash*
 
-  | Lv | duration |  |
-  |---|---|
-  | 1 | none |  |
+  | Lv | duration | cooldown change (SetCoolDown) |
+  |---|---|---|
+  | 1 | none | -100% |
 
   <details><summary>raw data</summary>
 
   element `533810002` (ConfigTSpElementParams) · maxCount -1, combineType Cover, elementType SpElement
+
+  cooldown change (SetCoolDown): formula 3 `A/10000`
 
   Lv1: valueParam `1#-10000\|2#0`
 

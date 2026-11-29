@@ -14,5 +14,8 @@ Increases this Kibo's ATK by 18% and reduces DEF by 4.2%.
 
 > Increases this Kibo's ATK by 18% and reduces DEF by 4.2%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **PER_ATK +18%** (攻击_百分比) — `skillsub_attrup` `1001#1800`
+- **PER_DEF +-4.2%** (防御_百分比) — `skillsub_attrup` `1003#-420`
 

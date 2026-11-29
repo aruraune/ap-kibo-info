@@ -47,6 +47,42 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+  | 2 | none | 35% of ATK[0] of self |
+  | 3 | none | 35% of ATK[0] of self |
+  | 4 | none | 35% of ATK[0] of self |
+  | 5 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50101904` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Stone Throw — Skill
 
 id `5060012` · JP 投石 · internal 投石 · element Earth
@@ -56,6 +92,23 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 > Throws 1 floating rock at the enemy, dealing Earth DMG equal to 160% of ATK on hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50600312` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ## Rock Armor Charge — Arena Special Skill
 
@@ -67,20 +120,46 @@ Rams forward, dealing Earth DMG to enemies and shielding allied Kibo on the fiel
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Arena] Roccolo Exclusive 2 - damage — 70%*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 312% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 
-  element `500051043` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
 
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  </details>
 
-  Lv1: valueParam `1#31200\|2#0\|7#10000`
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>
 
@@ -103,6 +182,23 @@ Rams forward, dealing Earth DMG to enemies and shielding allied Kibo on the fiel
 
   </details>
 
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Roccolo Exclusive 2 - damage — 70%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 312% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500051043` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#31200\|2#0\|7#10000`
+
+  </details>
+
 ## Trait — Arena Trait
 
 id `51020053` · JP 特性 · internal 坚甲
@@ -113,29 +209,12 @@ Increases this Kibo's DEF and shield effectiveness.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **SHOOT_SHIELDUP flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Drill Lizard - Passive — Apply shield amplification 60%*
-
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -0.001 s | 2500 |
-
-  <details><summary>raw data</summary>
-
-  element `51020034` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SHOOT_SHIELDUP, calculateType Extra, elementType ChangePropertyElement
-
-  amount: formula 5 `A`
-
-  Lv1: valueParam `1#2500\|2#0\|7#10000`
-
-  </details>
-
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Drill Lizard - Passive — Defense +26%*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 15% |
+  | 1 | -1 (as stored) | 15% |
 
   <details><summary>raw data</summary>
 
@@ -144,5 +223,22 @@ Increases this Kibo's DEF and shield effectiveness.
   amount: formula 3 `A/10000`
 
   Lv1: valueParam `1#1500\|2#0\|7#10000`
+
+  </details>
+
+- **SHOOT_SHIELDUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Drill Lizard - Passive — Apply shield amplification 60%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 2500 |
+
+  <details><summary>raw data</summary>
+
+  element `51020034` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SHOOT_SHIELDUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#2500\|2#0\|7#10000`
 
   </details>

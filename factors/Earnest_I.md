@@ -14,5 +14,25 @@ Increases this Kibo's EX CRIT Rate by 2.5% and ATK by 3.6%.
 
 > Increases this Kibo's EX CRIT Rate by 2.5% and ATK by 3.6%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **MASTERY_INC +250** (超限会心率) — `skillsub_attrup` `231#250`
+- **PER_ATK +3.6%** (攻击_百分比) — `skillsub_attrup` `1001#360`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **MASTERY_INC set to** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Tuning ATK Boost I — Tuning Sync +10%, ATK +3%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | none | 0.15 |
+
+  <details><summary>raw data</summary>
+
+  element `533100001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID MASTERY_INC, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
 

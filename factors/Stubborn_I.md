@@ -14,7 +14,27 @@ Increases this Kibo's ATK by 75 and DEF by 20.
 
 > Increases this Kibo's ATK by 75 and DEF by 20.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **EXTRA_ATK +75** (攻击_额外值) — `skillsub_attrup` `2001#75`
+- **EXTRA_DEF +20** (防御_额外值) — `skillsub_attrup` `2003#20`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **BREAK_VALUE set to** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Toughness Defense Boost I — Break +30, Defense +50*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | none | 30 |
+
+  <details><summary>raw data</summary>
+
+  element `533091001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID BREAK_VALUE, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 
 ## Kibo that list it
 

@@ -14,8 +14,6 @@ While holding a Fire Mark, increases this Kibo's CRIT Rate by 7%. While holding 
 
 > While holding a Fire Mark, increases this Kibo's CRIT Rate by 7%. While holding an Ice Mark, increases this Kibo's ATK by 7%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
@@ -23,7 +21,7 @@ While holding a Fire Mark, increases this Kibo's CRIT Rate by 7%. While holding 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 500 |
+  | 1 | -1 (as stored) | 500 |
 
   <details><summary>raw data</summary>
 
@@ -40,7 +38,7 @@ While holding a Fire Mark, increases this Kibo's CRIT Rate by 7%. While holding 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 5% |
+  | 1 | -1 (as stored) | 5% |
 
   <details><summary>raw data</summary>
 

@@ -14,5 +14,24 @@ Increases this Kibo's Energy recovery rate by 12.6%. This Factor has no effect i
 
 > Increases this Kibo's Energy recovery rate by 12.6%. This Factor has no effect in Kibo Duel.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **SPGETUP +1260** (能量回复增幅) — `skillsub_attrup` `105#1260`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **SPGETUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Energy Regen II — Energy Regen +15%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 1500 |
+
+  <details><summary>raw data</summary>
+
+  element `533029001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 

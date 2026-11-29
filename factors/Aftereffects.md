@@ -14,8 +14,6 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 
 > After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: coexist (共存)

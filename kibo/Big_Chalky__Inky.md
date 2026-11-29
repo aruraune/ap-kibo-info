@@ -28,6 +28,78 @@ Deals Dark DMG to enemies multiple times and reduces their ATK.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Big Chalky & Inky damage*
 
@@ -54,6 +126,25 @@ Deals Dark DMG to enemies multiple times and reduces their ATK.
   Lv4: valueParam `1#39540\|2#0\|7#10000`
 
   Lv5: valueParam `1#43930\|2#0\|7#10000`
+
+  </details>
+
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Physical ATK down 1 — Physical ATK down by [2.50%] for 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | -2.5% |
+  | 2 | 16 s | -2.5% |
+  | 3 | 16 s | -2.5% |
+  | 4 | 16 s | -2.5% |
+  | 5 | 16 s | -2.5% |
+
+  <details><summary>raw data</summary>
+
+  element `540042` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
 
   </details>
 
@@ -108,6 +199,23 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ### Ghostfire Orb — Skill
 
 id `509017` · JP 幽火の玉 · internal 鬼火 · element Dark
@@ -127,6 +235,23 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
 **Cooldown in battle:** 3 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (very weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600051` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Will-o'-Wisp - damage — 35% - Dark attribute - Magic*
@@ -154,6 +279,41 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
   Lv4: valueParam `1#390\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#440\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Buff** · re-apply: block (阻挡)
+  *Developer note (machine-translated): Curse - (Pet) Will-o'-Wisp - attach buff — For 6s, deal damage every second, then deal high damage at the end*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 6 s |
+  | 2 | 6 s |
+  | 3 | 6 s |
+  | 4 | 6 s |
+  | 5 | 6 s |
+
+  <details><summary>raw data</summary>
+
+  element `509002148` (ConfigTBuffElementParams) · combineType Block, combineNumber 1, elementType BuffElement
+
+  </details>
+
+- **Trigger** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Curse - (Pet) Will-o'-Wisp - trigger — Triggers once every 1s for 6s, dealing extra damage at the end*
+  - then applies element `509002151`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 6 s |
+  | 2 | 6 s |
+  | 3 | 6 s |
+  | 4 | 6 s |
+  | 5 | 6 s |
+
+  <details><summary>raw data</summary>
+
+  element `509002149` (ConfigTTriggerElementParams) · combineType Coexist, combineNumber 1, elementType TriggerElement
 
   </details>
 
@@ -338,9 +498,23 @@ After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dea
 
 > After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dealt by 14% for 15s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Dark Matter — After using a special skill, self and partner gain minor Dark damage boost.*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510131202`
+  - then applies element `510131202`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510131201` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Self and partner gain 10% Dark damage boost for 15s.*

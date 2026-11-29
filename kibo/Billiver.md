@@ -28,6 +28,23 @@ Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple t
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Master Billiver - Exclusive 2 - Torrent Combo - first two hits*
 
@@ -115,6 +132,80 @@ Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple t
 
   </details>
 
+- **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Break efficiency up 1 — Break efficiency up by [25.0%] for 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 1250 |
+  | 2 | 16 s | 1250 |
+  | 3 | 16 s | 1250 |
+  | 4 | 16 s | 1250 |
+  | 5 | 16 s | 1250 |
+
+  <details><summary>raw data</summary>
+
+  element `540070` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 ## Skills
 
 ### Rapid Water Shots — Skill
@@ -136,6 +227,23 @@ Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 **Cooldown in battle:** 10 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Water Bomb L2 - Water Bomb Damage — 35%*
@@ -215,6 +323,25 @@ Fires small bubbles at enemies, dealing Water DMG and reducing enemy ATK.
 
   </details>
 
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Physical ATK down 1 — Physical ATK down by [2.50%] for 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | -2.5% |
+  | 2 | 16 s | -2.5% |
+  | 3 | 16 s | -2.5% |
+  | 4 | 16 s | -2.5% |
+  | 5 | 16 s | -2.5% |
+
+  <details><summary>raw data</summary>
+
+  element `540042` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
+
 ## Co-op Attack
 
 ### Billiver's Water Jet — Co-op Attack
@@ -278,6 +405,23 @@ Water Element Puzzle Skill
 
 **Cooldown in battle:** 4.5 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Water attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045010` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡解密瞬移 — world skill: Support
 
 id `50004505`
@@ -340,7 +484,53 @@ Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% fo
 
 > Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% for 16s. Max 5 stacks.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): For each Water mark, ATK and break increase by 10%*
+  - condition 13 with param 850
+  - then applies element `510151202`
+  - then applies element `510151203`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510151201` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **ATK +%** · re-apply: stack (叠加)
+  *Developer note (machine-translated): ATK up 10%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 1% |
+
+  <details><summary>raw data</summary>
+
+  element `510151202` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
+
+- **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Break efficiency up 10%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 300 |
+
+  <details><summary>raw data</summary>
+
+  element `510151203` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 
 [other Kibo with this trait](../traits/Gift_for_Water.md)
 

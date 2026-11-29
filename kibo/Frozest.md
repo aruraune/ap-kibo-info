@@ -57,6 +57,135 @@ Attacks enemies for Ice DMG and increases their Ice DMG Taken. Also grants all a
 
   </details>
 
+- **ICE_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Ice element resistance decreased by 1 — Ice element resistance decreased by [4.5%] for 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | -450 |
+  | 2 | 16 s | -450 |
+  | 3 | 16 s | -450 |
+  | 4 | 16 s | -450 |
+  | 5 | 16 s | -450 |
+
+  <details><summary>raw data</summary>
+
+  element `540054` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ICE_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Stack** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Ice attribute resonance — Self*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `350` (ConfigTStackElementParams) · combineType Overlying, combineNumber 5, elementType StackElement, stackTextCount 10
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **PERPIERCING flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Ice attribute resonance physical defense percentage penetration*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 30 |
+  | 2 | -1 (as stored) | 30 |
+  | 3 | -1 (as stored) | 30 |
+  | 4 | -1 (as stored) | 30 |
+  | 5 | -1 (as stored) | 30 |
+
+  <details><summary>raw data</summary>
+
+  element `352` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 ## Skills
 
 ### Ice Crystal Barrage — Skill
@@ -79,6 +208,79 @@ Rapidly fires several small Ice Pillars. After 2 attacks, the next attack fires 
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Trigger** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Testing] L2 version - Ice Drone - trigger*
+  - condition 5 with param 503122
+  - then applies element `50312304`
+  - then applies element `50312303`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1000 s |
+  | 2 | 1000 s |
+  | 3 | 1000 s |
+  | 4 | 1000 s |
+  | 5 | 1000 s |
+
+  <details><summary>raw data</summary>
+
+  element `50312201` (ConfigTTriggerElementParams) · combineType Block, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Testing] Ice Drone - clear trigger*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `50312304` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber 1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Switch Skill Index** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Testing] Ice Drone - switch sub-skill*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `50312303` (ConfigTSwitchSkillIndexElementParams) · combineType Block, combineNumber 1, elementType SwitchSkillIndexElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ice Cone Floating Cannon L2 - Small Ice Cone - Damage*
 
@@ -93,6 +295,54 @@ Rapidly fires several small Ice Pillars. After 2 attacks, the next attack fires 
   <details><summary>raw data</summary>
 
   element `50312202` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#520\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#630\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#790\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#940\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#1050\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Testing] L2 version - Ice Drone - clear skill switch*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `50312207` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber 1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] L2 Version - Ice Cone Floating Cannon - Scattered Small Ice Crystals*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 5.2% of ATK[0] of self |
+  | 2 | none | 6.3% of ATK[0] of self |
+  | 3 | none | 7.9% of ATK[0] of self |
+  | 4 | none | 9.4% of ATK[0] of self |
+  | 5 | none | 10.5% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50312204` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
@@ -137,32 +387,315 @@ Rapidly fires several small Ice Pillars. After 2 attacks, the next attack fires 
 
   </details>
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] L2 Version - Ice Cone Floating Cannon - Scattered Small Ice Crystals*
+- **Displacement** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Testing] L3 Drone - Ice Crystal Bullet - pull test*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 5.2% of ATK[0] of self |
-  | 2 | none | 6.3% of ATK[0] of self |
-  | 3 | none | 7.9% of ATK[0] of self |
-  | 4 | none | 9.4% of ATK[0] of self |
-  | 5 | none | 10.5% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.15 s |
+  | 2 | 0.15 s |
+  | 3 | 0.15 s |
+  | 4 | 0.15 s |
+  | 5 | 0.15 s |
 
   <details><summary>raw data</summary>
 
-  element `50312204` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `50312309` (ConfigTDisplacementElementParams) · combineType Cover, elementType DisplacementElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Ice Drone L3 - direct hit damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 7% of ATK[0] of self |
+  | 2 | none | 7% of ATK[0] of self |
+  | 3 | none | 7% of ATK[0] of self |
+  | 4 | none | 7% of ATK[0] of self |
+  | 5 | none | 7% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50312302` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-  Lv1: valueParam `1#520\|2#0\|3#0\|7#10000`
+  </details>
 
-  Lv2: valueParam `1#630\|2#0\|3#0\|7#10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Ice Spike Drone L3 - explosion damage — 70%-Ice Attribute*
 
-  Lv3: valueParam `1#790\|2#0\|3#0\|7#10000`
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 70% of ATK[0] of self |
+  | 2 | none | 70% of ATK[0] of self |
+  | 3 | none | 70% of ATK[0] of self |
+  | 4 | none | 70% of ATK[0] of self |
+  | 5 | none | 70% of ATK[0] of self |
 
-  Lv4: valueParam `1#940\|2#0\|3#0\|7#10000`
+  <details><summary>raw data</summary>
 
-  Lv5: valueParam `1#1050\|2#0\|3#0\|7#10000`
+  element `50312311` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Ice Attribute Generic - Trigger on detecting Freeze ailment accumulation stacks*
+  - condition 7 with param 50300001
+  - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[50300001]>9,10000,0)`
+  - then applies element `50300003`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `50300002` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: mutually exclusive (互斥)
+  *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze buff - 3s - has floating text — Encapsulate buff icon, Freeze ailment cleanse, Freeze control effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 3 s |
+  | 2 | 3 s |
+  | 3 | 3 s |
+  | 4 | 3 s |
+  | 5 | 3 s |
+
+  <details><summary>raw data</summary>
+
+  element `50300003` (ConfigTBuffElementParams) · maxCount -1, combineType MutuallyExclusive, combineNumber 1, elementType BuffElement
+
+  </details>
+
+- **Control** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze effect - 3s (has floating text)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 3 s |
+  | 2 | 3 s |
+  | 3 | 3 s |
+  | 4 | 3 s |
+  | 5 | 3 s |
+
+  <details><summary>raw data</summary>
+
+  element `50300012` (ConfigTControlElementParams) · combineType Block, combineNumber 1, elementType ControlElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Ice Attribute Generic - Cleanse all + immunity to Freeze ailment accumulation*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 4 s |
+  | 2 | 4 s |
+  | 3 | 4 s |
+  | 4 | 4 s |
+  | 5 | 4 s |
+
+  <details><summary>raw data</summary>
+
+  element `50300004` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze ailment accumulation*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 10 s |
+  | 2 | 10 s |
+  | 3 | 10 s |
+  | 4 | 10 s |
+  | 5 | 10 s |
+
+  <details><summary>raw data</summary>
+
+  element `50300001` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 10, elementType BuffElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Ice Spike Drone L3 - follow-up ice spear - multi-shot side ice spear damage — 70%-Ice Attribute*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 70% of ATK[0] of self |
+  | 2 | none | 70% of ATK[0] of self |
+  | 3 | none | 70% of ATK[0] of self |
+  | 4 | none | 70% of ATK[0] of self |
+  | 5 | none | 70% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50312313` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Ice Spike Drone L3 - follow-up ice spear - finisher ice spear damage — 70%-Ice Attribute*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 70% of ATK[0] of self |
+  | 2 | none | 70% of ATK[0] of self |
+  | 3 | none | 70% of ATK[0] of self |
+  | 4 | none | 70% of ATK[0] of self |
+  | 5 | none | 70% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50312314` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Drone - Ice Crystal Scatter - damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 7% of ATK[0] of self |
+  | 2 | none | 7% of ATK[0] of self |
+  | 3 | none | 7% of ATK[0] of self |
+  | 4 | none | 7% of ATK[0] of self |
+  | 5 | none | 7% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50301001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Ice Spear hit - First shot direct damage — 70% - Ice element - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 70% of ATK[0] of self |
+  | 2 | none | 70% of ATK[0] of self |
+  | 3 | none | 70% of ATK[0] of self |
+  | 4 | none | 70% of ATK[0] of self |
+  | 5 | none | 70% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50302204` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Ice Spear hit explosion damage — 70% - Ice element - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 70% of ATK[0] of self |
+  | 2 | none | 70% of ATK[0] of self |
+  | 3 | none | 70% of ATK[0] of self |
+  | 4 | none | 70% of ATK[0] of self |
+  | 5 | none | 70% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50302201` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Great Ice Spear hit explosion damage — 70% - Ice element - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 70% of ATK[0] of self |
+  | 2 | none | 70% of ATK[0] of self |
+  | 3 | none | 70% of ATK[0] of self |
+  | 4 | none | 70% of ATK[0] of self |
+  | 5 | none | 70% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50302203` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   </details>
 
@@ -185,6 +718,97 @@ Summons 1 Ice Pillar nearby that fires a beam at enemies. When the beam hits, su
 **Cooldown in battle:** 6 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Winter Spear Strike - damage — 70% - Ice element - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 70% of ATK[0] of self |
+  | 2 | none | 70% of ATK[0] of self |
+  | 3 | none | 70% of ATK[0] of self |
+  | 4 | none | 70% of ATK[0] of self |
+  | 5 | none | 70% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50701374` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Winter Spear Strike - defense reduction buff - buff element — All elements under a buff element are removed when the buff element is removed.*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 10 s |
+  | 2 | 10 s |
+  | 3 | 10 s |
+  | 4 | 10 s |
+  | 5 | 10 s |
+
+  <details><summary>raw data</summary>
+
+  element `50701375` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+
+  </details>
+
+- **DEF +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Winter Spear Strike - physical defense decrease — Physical defense decrease*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | -3% |
+  | 2 | 10 s | -3% |
+  | 3 | 10 s | -3% |
+  | 4 | 10 s | -3% |
+  | 5 | 10 s | -3% |
+
+  <details><summary>raw data</summary>
+
+  element `50701376` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, frequency 1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
+
+- **MDEF +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Winter Spear Strike - magic defense decrease — Magic defense decrease*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | -3% |
+  | 2 | 10 s | -3% |
+  | 3 | 10 s | -3% |
+  | 4 | 10 s | -3% |
+  | 5 | 10 s | -3% |
+
+  <details><summary>raw data</summary>
+
+  element `50701377` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, frequency 1, attributeID MDEF, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ice Laser Floating Cannon - L2 - Large Laser Direct Hit*
@@ -309,6 +933,23 @@ Ice Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Ice attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡解密瞬移 — world skill: Support
 
 id `50004505`
@@ -324,6 +965,23 @@ id `700106`
 *No in-game name or description: the game has no player text for this skill.*
 
 **Cooldown in battle:** 2 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Ice attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ### 关卡-开心-冰 — world skill: Swift Step
 
@@ -371,8 +1029,6 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
 
 > Increases this Kibo's and partner Energy recovery rate by 12%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **SPGETUP flat +** · re-apply: overwrite (覆盖)
@@ -380,7 +1036,7 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1200 |
+  | 1 | -1 (as stored) | 1200 |
 
   <details><summary>raw data</summary>
 
@@ -389,6 +1045,21 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
   amount: formula 5 `A`
 
   Lv1: valueParam `1#1200\|2#0`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Trigger*
+  - then applies element `510130201`
+  - then applies element `510130201`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510130202` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
 
   </details>
 

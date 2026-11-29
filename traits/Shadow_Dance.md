@@ -10,9 +10,22 @@ When attacking an enemy affected by "Laceration", increases this Kibo's CRIT DMG
 
 > When attacking an enemy affected by "Laceration", increases this Kibo's CRIT DMG by 22%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): When attacking a bleeding target, crit damage increases by 22%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 2200 |
+
+  <details><summary>raw data</summary>
+
+  element `510161501` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 
 - `510161502`: no config asset
 ## Kibo with this trait

@@ -30,6 +30,23 @@ Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Scarleck - Exclusive 2 - Blazing Dragon Tornado Charge Damage — 35%*
 
@@ -59,6 +76,116 @@ Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Stack** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Fire Attribute Resonance — Self*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `150` (ConfigTStackElementParams) · combineType Overlying, combineNumber 5, elementType StackElement, stackTextCount 10
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **ATK +%** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Fire Resonance ATK boost ATK boost — ATK boost*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 0.5% |
+  | 2 | -1 (as stored) | 0.5% |
+  | 3 | -1 (as stored) | 0.5% |
+  | 4 | -1 (as stored) | 0.5% |
+  | 5 | -1 (as stored) | 0.5% |
+
+  <details><summary>raw data</summary>
+
+  element `151` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 ## Skills
 
 ### Homing Fireball — Skill
@@ -80,6 +207,23 @@ Launches a small homing Fireball that deals Fire DMG.
 **Cooldown in battle:** 4 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Small Fireball Triple - damage — 35% - fire attribute - magic*
@@ -139,6 +283,60 @@ Launches a small homing Fireball that deals Fire DMG.
 
   </details>
 
+- **Buff** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Final] Flame Scatter - Burn buff*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 6 s |
+  | 2 | 6 s |
+  | 3 | 6 s |
+  | 4 | 6 s |
+  | 5 | 6 s |
+
+  <details><summary>raw data</summary>
+
+  element `51000117` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 3, elementType BuffElement
+
+  </details>
+
+- **Trigger** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Final] Flame Scatter - Burn - Damage Trigger — Triggers every 0.5s*
+  - then applies element `51000108`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 6 s |
+  | 2 | 6 s |
+  | 3 | 6 s |
+  | 4 | 6 s |
+  | 5 | 6 s |
+
+  <details><summary>raw data</summary>
+
+  element `51000109` (ConfigTTriggerElementParams) · combineType Overlying, combineNumber 3, exitBattleClear True, elementType TriggerElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 10% of ATK[0] of self |
+  | 2 | none | 10% of ATK[0] of self |
+  | 3 | none | 10% of ATK[0] of self |
+  | 4 | none | 10% of ATK[0] of self |
+  | 5 | none | 10% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `51000108` (ConfigTDamageElementParams) · combineType Coexist, combineNumber 1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
+
 ## Co-op Attack
 
 ### Peachy's Shot — Co-op Attack
@@ -160,6 +358,23 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 **Cooldown in battle:** 5 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet combo attack freeze frame*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600010` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Spark missing pet combined attack skill — Damage base*
@@ -201,6 +416,23 @@ id `501101` · element Fire Attribute
 Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Fire attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ### 关卡解密瞬移 — world skill: Support
 
@@ -264,8 +496,6 @@ Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
 > Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
@@ -273,7 +503,7 @@ Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 550 |
+  | 1 | -1 (as stored) | 550 |
 
   <details><summary>raw data</summary>
 
@@ -290,7 +520,7 @@ Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1300 |
+  | 1 | -1 (as stored) | 1300 |
 
   <details><summary>raw data</summary>
 

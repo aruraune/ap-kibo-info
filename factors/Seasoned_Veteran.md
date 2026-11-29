@@ -12,9 +12,23 @@ When this Kibo uses a Skill, increases its partner's CRIT DMG by 10% for 10s. Ma
 
 > When this Kibo uses a Skill, increases its partner's CRIT DMG by 10% for 10s. Max 5 stacks.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Using a skill grants the character Crit DMG +1.2% for 10s, stacking up to 5 times — Flash*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - condition 11 with param 13
+  - then applies element `533820002`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `533820001` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, combineNumber -1, elementType TriggerElement
+
+  </details>
 
 - **CRI_DMG flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Character crit damage +1.2%, lasts 10s, stacks up to 5 times — Flash*

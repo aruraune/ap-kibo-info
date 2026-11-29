@@ -12,5 +12,24 @@ Increases this Kibo's ATK by 9% and Skill Cooldown Efficiency by 10%.
 
 > Increases this Kibo's ATK by 9% and Skill Cooldown Efficiency by 10%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **PER_ATK +9%** (攻击_百分比) — `skillsub_attrup` `1001#900`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **CD_SKILL +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Attack +5%, Cooldown Reduction +5%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | -10% |
+
+  <details><summary>raw data</summary>
+
+  element `533816001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CD_SKILL, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
 

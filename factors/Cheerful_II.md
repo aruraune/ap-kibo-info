@@ -14,7 +14,26 @@ Increases this Kibo's Lightning DMG by 15%.
 
 > Increases this Kibo's Lightning DMG by 15%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **ELEC_SHOOTDMGUP +1500** (雷属性伤害增幅) — `skillsub_attrup` `58#1500`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Lightning Offensive II — Lightning DMG +10%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 1000 |
+
+  <details><summary>raw data</summary>
+
+  element `533038001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 
 ## Kibo that list it
 

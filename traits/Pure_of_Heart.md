@@ -10,7 +10,9 @@ Increases this Kibo's Water DMG by 20%.
 
 > Increases this Kibo's Water DMG by 20%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **WATER_SHOOTDMGUP +2000** (水属性伤害增幅) — `skillsub_attrup` `57#2000`
 
 ## Kibo with this trait
 

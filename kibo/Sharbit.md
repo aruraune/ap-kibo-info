@@ -28,32 +28,149 @@ Increases Ice allies' Break Efficiency, then repeatedly deals Ice DMG to enemies
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Sharbit - Exclusive 1 - Lament of Winter - Damage — Damage base*
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Sharbit - Exclusive 1 - Lament of Winter screen shake 1 — Y-8 frames*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 57.7% of ATK[0] of self |
-  | 2 | none | 69.3% of ATK[0] of self |
-  | 3 | none | 86.6% of ATK[0] of self |
-  | 4 | none | 103.9% of ATK[0] of self |
-  | 5 | none | 115.4% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
   <details><summary>raw data</summary>
 
-  element `500081024` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `500081041` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  </details>
 
-  Lv1: valueParam `1#5770\|2#0\|7#10000`
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
 
-  Lv2: valueParam `1#6930\|2#0\|7#10000`
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
 
-  Lv3: valueParam `1#8660\|2#0\|7#10000`
+  <details><summary>raw data</summary>
 
-  Lv4: valueParam `1#10390\|2#0\|7#10000`
+  element `512002` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
 
-  Lv5: valueParam `1#11540\|2#0\|7#10000`
+  </details>
+
+- **Stack** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Ice attribute resonance — Self*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `350` (ConfigTStackElementParams) · combineType Overlying, combineNumber 5, elementType StackElement, stackTextCount 10
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **PERPIERCING flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Ice attribute resonance physical defense percentage penetration*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 30 |
+  | 2 | -1 (as stored) | 30 |
+  | 3 | -1 (as stored) | 30 |
+  | 4 | -1 (as stored) | 30 |
+  | 5 | -1 (as stored) | 30 |
+
+  <details><summary>raw data</summary>
+
+  element `352` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): break efficiency increased by 3 — break efficiency increased by [50.0%], lasting 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 2500 |
+  | 2 | 16 s | 2500 |
+  | 3 | 16 s | 2500 |
+  | 4 | 16 s | 2500 |
+  | 5 | 16 s | 2500 |
+
+  <details><summary>raw data</summary>
+
+  element `540071` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
 
   </details>
 
@@ -71,6 +188,52 @@ Increases Ice allies' Break Efficiency, then repeatedly deals Ice DMG to enemies
   <details><summary>raw data</summary>
 
   element `500081036` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#5770\|2#0\|7#10000`
+
+  Lv2: valueParam `1#6930\|2#0\|7#10000`
+
+  Lv3: valueParam `1#8660\|2#0\|7#10000`
+
+  Lv4: valueParam `1#10390\|2#0\|7#10000`
+
+  Lv5: valueParam `1#11540\|2#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Sharbit - Exclusive 1 - Lament of Winter screen shake 2 - damage screen shake — Y-8 frames*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500081037` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Sharbit - Exclusive 1 - Lament of Winter - Damage — Damage base*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 57.7% of ATK[0] of self |
+  | 2 | none | 69.3% of ATK[0] of self |
+  | 3 | none | 86.6% of ATK[0] of self |
+  | 4 | none | 103.9% of ATK[0] of self |
+  | 5 | none | 115.4% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500081024` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
@@ -138,35 +301,6 @@ Launches 1 Giant Snowball at the enemy. It rolls straight along the ground and g
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **Damage** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Final] Big Snowball Weak Detonation Damage — 15%*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10.5% of ATK[0] of self |
-  | 2 | none | 12.6% of ATK[0] of self |
-  | 3 | none | 15.7% of ATK[0] of self |
-  | 4 | none | 18.9% of ATK[0] of self |
-  | 5 | none | 21% of ATK[0] of self |
-
-  <details><summary>raw data</summary>
-
-  element `50304201` (ConfigTDamageElementParams) · combineType Cover, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#1050\|2#0\|3#0\|7#10000`
-
-  Lv2: valueParam `1#1260\|2#0\|3#0\|7#10000`
-
-  Lv3: valueParam `1#1570\|2#0\|3#0\|7#10000`
-
-  Lv4: valueParam `1#1890\|2#0\|3#0\|7#10000`
-
-  Lv5: valueParam `1#2100\|2#0\|3#0\|7#10000`
-
-  </details>
-
-- **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Big Snowball Strong Detonation Damage — 25%*
 
   | Lv | duration | damage |
@@ -195,6 +329,52 @@ Launches 1 Giant Snowball at the enemy. It rolls straight along the ground and g
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Big Snowball Weak Detonation Damage — 15%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 10.5% of ATK[0] of self |
+  | 2 | none | 12.6% of ATK[0] of self |
+  | 3 | none | 15.7% of ATK[0] of self |
+  | 4 | none | 18.9% of ATK[0] of self |
+  | 5 | none | 21% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50304201` (ConfigTDamageElementParams) · combineType Cover, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#1050\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#1260\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#1570\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#1890\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#2100\|2#0\|3#0\|7#10000`
+
+  </details>
+
 ### Bursting Ice Spear — Skill
 
 id `503013` · JP 爆裂氷槍 · internal 爆裂冰矛 · element Ice
@@ -214,6 +394,52 @@ Conjures a shower of ice spears above the target location. They explode on landi
 **Cooldown in battle:** 16 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Ice Spear hit - First shot direct damage — 70% - Ice element - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 12.8% of ATK[0] of self |
+  | 2 | none | 15.3% of ATK[0] of self |
+  | 3 | none | 19.2% of ATK[0] of self |
+  | 4 | none | 23% of ATK[0] of self |
+  | 5 | none | 25.6% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50302204` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#1280\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#1530\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#1920\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#2300\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#2560\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ice Spear hit explosion damage — 70% - Ice element - Magic*
@@ -241,6 +467,98 @@ Conjures a shower of ice spears above the target location. They explode on landi
   Lv4: valueParam `1#1530\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#1700\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Ice Attribute Generic - Trigger on detecting Freeze ailment accumulation stacks*
+  - condition 7 with param 50300001
+  - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[50300001]>9,10000,0)`
+  - then applies element `50300003`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `50300002` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: mutually exclusive (互斥)
+  *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze buff - 3s - has floating text — Encapsulate buff icon, Freeze ailment cleanse, Freeze control effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 3 s |
+  | 2 | 3 s |
+  | 3 | 3 s |
+  | 4 | 3 s |
+  | 5 | 3 s |
+
+  <details><summary>raw data</summary>
+
+  element `50300003` (ConfigTBuffElementParams) · maxCount -1, combineType MutuallyExclusive, combineNumber 1, elementType BuffElement
+
+  </details>
+
+- **Control** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze effect - 3s (has floating text)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 3 s |
+  | 2 | 3 s |
+  | 3 | 3 s |
+  | 4 | 3 s |
+  | 5 | 3 s |
+
+  <details><summary>raw data</summary>
+
+  element `50300012` (ConfigTControlElementParams) · combineType Block, combineNumber 1, elementType ControlElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Ice Attribute Generic - Cleanse all + immunity to Freeze ailment accumulation*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 4 s |
+  | 2 | 4 s |
+  | 3 | 4 s |
+  | 4 | 4 s |
+  | 5 | 4 s |
+
+  <details><summary>raw data</summary>
+
+  element `50300004` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze ailment accumulation*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 10 s |
+  | 2 | 10 s |
+  | 3 | 10 s |
+  | 4 | 10 s |
+  | 5 | 10 s |
+
+  <details><summary>raw data</summary>
+
+  element `50300001` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 10, elementType BuffElement
 
   </details>
 
@@ -273,32 +591,20 @@ Conjures a shower of ice spears above the target location. They explode on landi
 
   </details>
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Ice Spear hit - First shot direct damage — 70% - Ice element - Magic*
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 12.8% of ATK[0] of self |
-  | 2 | none | 15.3% of ATK[0] of self |
-  | 3 | none | 19.2% of ATK[0] of self |
-  | 4 | none | 23% of ATK[0] of self |
-  | 5 | none | 25.6% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
   <details><summary>raw data</summary>
 
-  element `50302204` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#1280\|2#0\|3#0\|7#10000`
-
-  Lv2: valueParam `1#1530\|2#0\|3#0\|7#10000`
-
-  Lv3: valueParam `1#1920\|2#0\|3#0\|7#10000`
-
-  Lv4: valueParam `1#2300\|2#0\|3#0\|7#10000`
-
-  Lv5: valueParam `1#2560\|2#0\|3#0\|7#10000`
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -353,6 +659,42 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Sharbit - Exclusive 1 - Lament of Winter - First hit damage - High launch — Damage base*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | ATK[0] of self |
+  | 2 | none | ATK[0] of self |
+  | 3 | none | ATK[0] of self |
+  | 4 | none | ATK[0] of self |
+  | 5 | none | ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500081036` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Sharbit - Exclusive 1 - Lament of Winter screen shake 2 - damage screen shake — Y-8 frames*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500081037` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ## World / fixed-slot skills
 
 ### 冰-解密技能 — world skill: Attack
@@ -366,6 +708,23 @@ Ice Puzzle Skill
 > Ice Puzzle Skill
 
 **Cooldown in battle:** 4 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Ice attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ### 关卡解密瞬移 — world skill: Support
 
@@ -382,6 +741,23 @@ id `700106`
 *No in-game name or description: the game has no player text for this skill.*
 
 **Cooldown in battle:** 2 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Ice attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ### 关卡-开心-冰 — world skill: Swift Step
 
@@ -429,9 +805,22 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 
 > When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for 16s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): On entry, ATK increased by 30% for 5s.*
+  - then applies element `510151401`
+  - then applies element `510151402`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510151403` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*
@@ -477,8 +866,6 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
 > Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All Elemental DMG dealt by 7%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **NORMAL_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
@@ -486,7 +873,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 
@@ -503,7 +890,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 
@@ -520,7 +907,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 
@@ -537,7 +924,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 
@@ -554,7 +941,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 
@@ -571,7 +958,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 
@@ -588,7 +975,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 
@@ -605,7 +992,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 
@@ -622,7 +1009,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 
@@ -639,7 +1026,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 
@@ -656,7 +1043,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 
@@ -673,7 +1060,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 
@@ -690,7 +1077,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 
@@ -707,7 +1094,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 
@@ -724,7 +1111,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 
@@ -741,7 +1128,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 
@@ -758,7 +1145,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 
@@ -775,7 +1162,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 
@@ -792,7 +1179,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 
@@ -809,7 +1196,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 700 |
+  | 1 | -1 (as stored) | 700 |
 
   <details><summary>raw data</summary>
 

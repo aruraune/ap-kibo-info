@@ -28,6 +28,131 @@ Attacks enemies for Wind DMG and increases this Kibo's and partner CRIT Rate. Af
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Wingriff - Holy Light enhancement*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 30 s |
+  | 2 | 30 s |
+  | 3 | 30 s |
+  | 4 | 30 s |
+  | 5 | 30 s |
+
+  <details><summary>raw data</summary>
+
+  element `500056002` (ConfigTBuffElementParams) · combineType Cover, combineNumber 1, elementType BuffElement
+
+  </details>
+
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Crit rate up 3 — Crit rate up [5%], lasts 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 500 |
+  | 2 | 16 s | 500 |
+  | 3 | 16 s | 500 |
+  | 4 | 16 s | 500 |
+  | 5 | 16 s | 500 |
+
+  <details><summary>raw data</summary>
+
+  element `540013` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 11 `A`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wing Attack - bullet damage — Wind attribute damage*
 
@@ -138,35 +263,6 @@ Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Eye of the Wind God - small tornado damage — 5% Attack*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 12.2% of ATK[0] of self |
-  | 2 | none | 14.7% of ATK[0] of self |
-  | 3 | none | 18.4% of ATK[0] of self |
-  | 4 | none | 22% of ATK[0] of self |
-  | 5 | none | 24.5% of ATK[0] of self |
-
-  <details><summary>raw data</summary>
-
-  element `50403301` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#1220\|2#0\|3#0\|7#10000`
-
-  Lv2: valueParam `1#1470\|2#0\|3#0\|7#10000`
-
-  Lv3: valueParam `1#1840\|2#0\|3#0\|7#10000`
-
-  Lv4: valueParam `1#2200\|2#0\|3#0\|7#10000`
-
-  Lv5: valueParam `1#2450\|2#0\|3#0\|7#10000`
-
-  </details>
-
-- **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Eye of the Wind God - large tornado damage — 5% Attack*
 
   | Lv | duration | damage |
@@ -192,6 +288,35 @@ Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing
   Lv4: valueParam `1#1650\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#1840\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Eye of the Wind God - small tornado damage — 5% Attack*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 12.2% of ATK[0] of self |
+  | 2 | none | 14.7% of ATK[0] of self |
+  | 3 | none | 18.4% of ATK[0] of self |
+  | 4 | none | 22% of ATK[0] of self |
+  | 5 | none | 24.5% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50403301` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#1220\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#1470\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#1840\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#2200\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#2450\|2#0\|3#0\|7#10000`
 
   </details>
 
@@ -241,6 +366,40 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
   Lv4: valueParam `1#3930\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#4370\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Wind Drill freeze frame (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `50408102` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -295,6 +454,23 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ## Mounted Skill
 
 ### Thousand-Feather Gale — Mounted Skill
@@ -312,6 +488,62 @@ Fires a barrage of feathers forward, dealing {0} of ATK as Wind DMG per 1 feathe
 **Cooldown in battle:** 18 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Consume Pack** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Consume 1 stack of Wind Attunement to trigger Overlimit intensity increase Large — Wind*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500056004` (ConfigTConsumePackElementParams) · combineType Coexist, combineNumber -1, elementType ConsumePackElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Mount] Wing Attack - Bullet Damage — Wind attribute damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 32.6% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500056011` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#3260\|2#0\|7#10000`
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Mount] Wing Attack - Storm Damage — Wind attribute damage*
@@ -331,19 +563,47 @@ Fires a barrage of feathers forward, dealing {0} of ATK as Wind DMG per 1 feathe
   </details>
 
 - **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Mount] Wing Attack - Bullet Damage — Wind attribute damage*
+  *Developer note (machine-translated): [Final] Wing Attack - bullet damage — Wind attribute damage*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 32.6% of ATK[0] of self |
+  | 1 | none | 35% of ATK[0] of self |
 
   <details><summary>raw data</summary>
 
-  element `500056011` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `500056000` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-  Lv1: valueParam `1#3260\|2#0\|7#10000`
+  </details>
+
+- **WIND_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Wind element resistance decreased 2 — Wind resistance decreased by [9.0%], lasting 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | -900 |
+
+  <details><summary>raw data</summary>
+
+  element `540057` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WIND_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Wing Attack - Storm damage — Wind attribute damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500056001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   </details>
 
@@ -405,6 +665,23 @@ Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Light Attribute Decryption — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045008` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡-沟通-光 — slot 508
 
 id `700108`
@@ -443,9 +720,21 @@ When using a Kibo Special Skill, increases this Kibo's DEF Penetration by 18% fo
 
 > When using a Kibo Special Skill, increases this Kibo's DEF Penetration by 18% for 16s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Sky Lord — When using a skill, increase own defense penetration by 30%, lasting 16s*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510161701` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - `510161704`: no config asset
 [other Kibo with this trait](../traits/Lord_of_the_Skies.md)
@@ -458,9 +747,23 @@ After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and part
 
 > After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and partner by 9% for 8s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Wind Pressure — After using a skill, self and partner gain small Wind attribute damage increase.*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510132202`
+  - then applies element `510132202`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510132201` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Self and partner gain minor Wind damage increase for 8s;*

@@ -14,7 +14,9 @@ Increases this Kibo's DEF by 10%.
 
 > Increases this Kibo's DEF by 10%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **PER_DEF +10%** (防御_百分比) — `skillsub_attrup` `1003#1000`
 
 ## Kibo that list it
 

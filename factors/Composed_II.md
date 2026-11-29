@@ -14,7 +14,26 @@ Increases this Kibo's Earth DMG by 15%.
 
 > Increases this Kibo's Earth DMG by 15%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **EARTH_SHOOTDMGUP +1500** (地属性伤害增幅) — `skillsub_attrup` `54#1500`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **EARTH_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Rock Assault II — Earth damage +10%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 1000 |
+
+  <details><summary>raw data</summary>
+
+  element `533050001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 
 ## Kibo that list it
 

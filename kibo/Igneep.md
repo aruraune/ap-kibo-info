@@ -30,6 +30,23 @@ Attacks enemies and triggers an explosion, dealing Fire DMG. Consumes 1 Fire Mar
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Igneep - exclusive 1 - flame stomp first hit — 70%*
 
@@ -59,6 +76,205 @@ Attacks enemies and triggers an explosion, dealing Fire DMG. Consumes 1 Fire Mar
 
   </details>
 
+- **Consume Pack** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Consume 1 stack of Fire Tuning — 1*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500038007` (ConfigTConsumePackElementParams) · combineType Coexist, elementType ConsumePackElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): After trigger, grant pet Overlimit Intensity*
+  - then applies element `540072`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `500038009` (ConfigTTriggerElementParams) · combineType Cover, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **MASTERY +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Tuning Intensity (fixed value) increased by 1 — Tuning Intensity increased by [4.5%], lasts 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 4.5% |
+  | 2 | 16 s | 4.5% |
+  | 3 | 16 s | 4.5% |
+  | 4 | 16 s | 4.5% |
+  | 5 | 16 s | 4.5% |
+
+  <details><summary>raw data</summary>
+
+  element `540072` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
+
+- **Buff** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Fire attribute overdrive*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `199` (ConfigTBuffElementParams) · combineType Coexist, elementType BuffElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Fire resonance overlimit damage — Fire resonance overlimit damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*4000/10000` |
+  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*4000/10000` |
+  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*4000/10000` |
+  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*4000/10000` |
+  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*4000/10000` |
+
+  <details><summary>raw data</summary>
+
+  element `196` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 107205 `source.CONSUME_PACK_ELEMENT_COUNT [M]*source.ATK[0]*A/10000`
+
+  </details>
+
+- **Trigger** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Fire attribute resonance DoT damage lasts 6s — Triggers once every 1s*
+  - then applies element `197`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 6.1 s |
+  | 2 | 6.1 s |
+  | 3 | 6.1 s |
+  | 4 | 6.1 s |
+  | 5 | 6.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `198` (ConfigTTriggerElementParams) · combineType Coexist, combineNumber 1, exitBattleClear True, elementType TriggerElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Fire attribute echo — 100 stacks DoT damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*1000/10000` |
+  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*1000/10000` |
+  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*1000/10000` |
+  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*1000/10000` |
+  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*1000/10000` |
+
+  <details><summary>raw data</summary>
+
+  element `197` (ConfigTDamageElementParams) · combineType Coexist, combineNumber 5, elementType DamageElement
+
+  damage: formula 107205 `source.CONSUME_PACK_ELEMENT_COUNT [M]*source.ATK[0]*A/10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Igneep - Exclusive 1 - Flame Stomp screen shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500038006` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Igneep - Exclusive 1 - Flame Stomp second hit knock-up — 70%*
 
@@ -85,6 +301,23 @@ Attacks enemies and triggers an explosion, dealing Fire DMG. Consumes 1 Fire Mar
   Lv4: valueParam `1#87530\|2#0\|7#10000`
 
   Lv5: valueParam `1#97250\|2#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Igneep - Exclusive 1 - Flame Stomp screen shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500038002` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -139,6 +372,23 @@ Launches a blazing Fireball at enemies, dealing Fire DMG.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Bomb - Damage — 70% - Fire attribute - Magic*
 
@@ -165,6 +415,40 @@ Launches a blazing Fireball at enemies, dealing Fire DMG.
   Lv4: valueParam `1#15730\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#17480\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -214,6 +498,23 @@ Rams forward, dealing Fire DMG to enemies in the area.
   Lv4: valueParam `1#7080\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#7870\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -280,6 +581,23 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Fire attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡解密瞬移 — world skill: Support
 
 id `50004505`
@@ -328,6 +646,38 @@ id `500102`
 
 id `5102046` · JP 特性 · internal 不稳定态-爆炸
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Unstable State Explosion - self-destruct damage — 200%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 800% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `51000105` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Unstable State Explosion - self-destruct damage - self — 200%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 200% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `51000106` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  </details>
+
 ## Helper skills
 
 ### 宠物大招瞬移 — helper (blink)
@@ -346,8 +696,6 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
 > Increases this Kibo's All Elemental DMG dealt by 14%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
@@ -355,7 +703,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
@@ -372,7 +720,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
@@ -389,7 +737,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
@@ -406,7 +754,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
@@ -423,7 +771,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
@@ -440,7 +788,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
@@ -457,28 +805,11 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
   element `510122107` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-
-  amount: formula 5 `A`
-
-  Lv1: valueParam `1#1400\|2#0`
-
-  </details>
-
-- **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
-
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -0.001 s | 1400 |
-
-  <details><summary>raw data</summary>
-
-  element `510122108` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -491,11 +822,28 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 
   element `510122109` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DARK_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#1400\|2#0`
+
+  </details>
+
+- **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 1400 |
+
+  <details><summary>raw data</summary>
+
+  element `510122108` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -508,7 +856,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1400 |
+  | 1 | -1 (as stored) | 1400 |
 
   <details><summary>raw data</summary>
 

@@ -16,6 +16,23 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Ice Spike - Damage — 20% - Ice Attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 20% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `503001101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Ice Spear — Skill
 
 id `5030013` · JP 氷の槍 · internal 冰矛 · element Ice
@@ -25,6 +42,23 @@ Fires an Ice Spear at enemies, dealing Ice DMG on hit.
 > Fires 1 ice spear at enemies, dealing Ice DMG equal to 160% of ATK on hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Ice Attribute) - Damage — 160% - Ice Attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50300311` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ## Ice Sprite Chill — Arena Special Skill
 
@@ -53,12 +87,27 @@ Creates a field of frost, dealing Ice DMG to enemies and inflicting "Freeze". "F
 
   </details>
 
+- **Control** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze effect - 3s (has floating text)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 3 s |
+
+  <details><summary>raw data</summary>
+
+  element `50300012` (ConfigTControlElementParams) · combineType Block, combineNumber 1, elementType ControlElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Frozest - freeze effect 1s*
 
-  | Lv | duration |  |
+  | Lv | duration |
   |---|---|
-  | 1 | 2 s |  |
+  | 1 | 2 s |
 
   <details><summary>raw data</summary>
 
@@ -80,6 +129,107 @@ While on-field, increases the Energy Recovery Efficiency of allied Ice Kibo on t
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Frostling - energy fill - death trigger — All allied Ice Kibo recover 300 energy*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510201165` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Charge trigger*
+  - then applies element `510202468`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510202466` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 25 |
+
+  <details><summary>raw data</summary>
+
+  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Charge trigger 2*
+  - then applies element `510202463`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510202467` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Immune to Charge*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `510202468` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Area** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Frostling - increase Ice attribute energy recovery*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510201167` (ConfigTAreaElementParams) · combineType Cover, elementType Area
+
+  </details>
+
+- **Sp** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Frozest - Energy Fullness - Death energy recovery — Immediately gain 232 energy*
+
+  | Lv | duration | cooldown change (SetCoolDown) |
+  |---|---|---|
+  | 1 | none | 30000% |
+
+  <details><summary>raw data</summary>
+
+  element `510201166` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
+
+  cooldown change (SetCoolDown): formula 5 `A`
+
+  Lv1: valueParam `1#300\|2#0\|7#10000`
+
+  </details>
+
 - **SPGETUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Frozest - Energy Fullness - Added energy recovery effect — Energy recovery efficiency increased 20%*
 
@@ -94,20 +244,5 @@ While on-field, increases the Energy Recovery Efficiency of allied Ice Kibo on t
   amount: formula 5 `A`
 
   Lv1: valueParam `1#2000\|2#0\|7#10000`
-
-  </details>
-
-- **Sp** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Arena] Frozest - Energy Fullness - Death energy recovery — Immediately gain 232 energy*
-
-  | Lv | duration |  |
-  |---|---|
-  | 1 | none |  |
-
-  <details><summary>raw data</summary>
-
-  element `510201166` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
-
-  Lv1: valueParam `1#300\|2#0\|7#10000`
 
   </details>

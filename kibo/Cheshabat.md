@@ -28,32 +28,66 @@ Releases a sound wave that deals Dark DMG to enemies and increases Dark allies' 
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Exclusive 1 Surging Sound Wave continuous attack L*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 6.3% of ATK[0] of self |
-  | 2 | none | 7.6% of ATK[0] of self |
-  | 3 | none | 9.5% of ATK[0] of self |
-  | 4 | none | 11.4% of ATK[0] of self |
-  | 5 | none | 12.6% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
 
   <details><summary>raw data</summary>
 
-  element `500181001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Exclusive 1 Surging Sound Wave finisher first hit*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 25.8% of ATK[0] of self |
+  | 2 | none | 31% of ATK[0] of self |
+  | 3 | none | 38.7% of ATK[0] of self |
+  | 4 | none | 46.4% of ATK[0] of self |
+  | 5 | none | 51.6% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500181006` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-  Lv1: valueParam `1#630\|2#0\|7#10000`
+  Lv1: valueParam `1#2580\|2#0\|7#10000`
 
-  Lv2: valueParam `1#760\|2#0\|7#10000`
+  Lv2: valueParam `1#3100\|2#0\|7#10000`
 
-  Lv3: valueParam `1#950\|2#0\|7#10000`
+  Lv3: valueParam `1#3870\|2#0\|7#10000`
 
-  Lv4: valueParam `1#1140\|2#0\|7#10000`
+  Lv4: valueParam `1#4640\|2#0\|7#10000`
 
-  Lv5: valueParam `1#1260\|2#0\|7#10000`
+  Lv5: valueParam `1#5160\|2#0\|7#10000`
+
+  </details>
+
+- **Freeze Frame** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Freeze frame*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500181003` (ConfigTFreezeFrameElementParams) · combineType Cover, elementType FreezeFrameElement
 
   </details>
 
@@ -86,6 +120,88 @@ Releases a sound wave that deals Dark DMG to enemies and increases Dark allies' 
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (long duration)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600016` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500181004` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Exclusive 1 Surging Sound Wave continuous attack L*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 6.3% of ATK[0] of self |
+  | 2 | none | 7.6% of ATK[0] of self |
+  | 3 | none | 9.5% of ATK[0] of self |
+  | 4 | none | 11.4% of ATK[0] of self |
+  | 5 | none | 12.6% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500181001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#630\|2#0\|7#10000`
+
+  Lv2: valueParam `1#760\|2#0\|7#10000`
+
+  Lv3: valueParam `1#950\|2#0\|7#10000`
+
+  Lv4: valueParam `1#1140\|2#0\|7#10000`
+
+  Lv5: valueParam `1#1260\|2#0\|7#10000`
+
+  </details>
+
+- **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Dark element resistance down 2 — Dark element resistance down [9.00%], lasts 16 seconds*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | -900 |
+  | 2 | 16 s | -900 |
+  | 3 | 16 s | -900 |
+  | 4 | 16 s | -900 |
+  | 5 | 16 s | -900 |
+
+  <details><summary>raw data</summary>
+
+  element `540067` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID DARK_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1 Surging Sound Wave continuous attack R*
 
@@ -115,32 +231,96 @@ Releases a sound wave that deals Dark DMG to enemies and increases Dark allies' 
 
   </details>
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Exclusive 1 Surging Sound Wave finisher first hit*
+- **Stack** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Dark attribute resonance — Self*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 25.8% of ATK[0] of self |
-  | 2 | none | 31% of ATK[0] of self |
-  | 3 | none | 38.7% of ATK[0] of self |
-  | 4 | none | 46.4% of ATK[0] of self |
-  | 5 | none | 51.6% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
 
   <details><summary>raw data</summary>
 
-  element `500181006` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `450` (ConfigTStackElementParams) · combineType Overlying, combineNumber 5, elementType StackElement, stackTextCount 10
 
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  duration: formula 5 `A` (ms)
 
-  Lv1: valueParam `1#2580\|2#0\|7#10000`
+  </details>
 
-  Lv2: valueParam `1#3100\|2#0\|7#10000`
+- **None flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): All-attribute damage bonus*
 
-  Lv3: valueParam `1#3870\|2#0\|7#10000`
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 200 |
+  | 2 | -1 (as stored) | 200 |
+  | 3 | -1 (as stored) | 200 |
+  | 4 | -1 (as stored) | 200 |
+  | 5 | -1 (as stored) | 200 |
 
-  Lv4: valueParam `1#4640\|2#0\|7#10000`
+  <details><summary>raw data</summary>
 
-  Lv5: valueParam `1#5160\|2#0\|7#10000`
+  element `452` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>
 
@@ -195,6 +375,23 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (very weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600051` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Will-o'-Wisp - damage — 35% - Dark attribute - Magic*
 
@@ -221,6 +418,41 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
   Lv4: valueParam `1#390\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#440\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Buff** · re-apply: block (阻挡)
+  *Developer note (machine-translated): Curse - (Pet) Will-o'-Wisp - attach buff — For 6s, deal damage every second, then deal high damage at the end*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 6 s |
+  | 2 | 6 s |
+  | 3 | 6 s |
+  | 4 | 6 s |
+  | 5 | 6 s |
+
+  <details><summary>raw data</summary>
+
+  element `509002148` (ConfigTBuffElementParams) · combineType Block, combineNumber 1, elementType BuffElement
+
+  </details>
+
+- **Trigger** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Curse - (Pet) Will-o'-Wisp - trigger — Triggers once every 1s for 6s, dealing extra damage at the end*
+  - then applies element `509002151`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 6 s |
+  | 2 | 6 s |
+  | 3 | 6 s |
+  | 4 | 6 s |
+  | 5 | 6 s |
+
+  <details><summary>raw data</summary>
+
+  element `509002149` (ConfigTTriggerElementParams) · combineType Coexist, combineNumber 1, elementType TriggerElement
 
   </details>
 
@@ -302,32 +534,20 @@ Fires 1 large shadow ball at enemies, dealing Dark DMG. Then creates a shadow vo
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Giant Dark Orb explosion - knockback — 35% - Dark attribute - Magic*
+- **Displacement** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Giant Dark Orb attraction*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 34.1% of ATK[0] of self |
-  | 2 | none | 40.9% of ATK[0] of self |
-  | 3 | none | 51.1% of ATK[0] of self |
-  | 4 | none | 61.4% of ATK[0] of self |
-  | 5 | none | 68.2% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.22 s |
+  | 2 | 0.22 s |
+  | 3 | 0.22 s |
+  | 4 | 0.22 s |
+  | 5 | 0.22 s |
 
   <details><summary>raw data</summary>
 
-  element `50900803` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#3410\|2#0\|3#0\|7#10000`
-
-  Lv2: valueParam `1#4090\|2#0\|3#0\|7#10000`
-
-  Lv3: valueParam `1#5110\|2#0\|3#0\|7#10000`
-
-  Lv4: valueParam `1#6140\|2#0\|3#0\|7#10000`
-
-  Lv5: valueParam `1#6820\|2#0\|3#0\|7#10000`
+  element `50900801` (ConfigTDisplacementElementParams) · maxCount -1, combineType Cover, elementType DisplacementElement
 
   </details>
 
@@ -360,6 +580,69 @@ Fires 1 large shadow ball at enemies, dealing Dark DMG. Then creates a shadow vo
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (extremely strong and extremely long)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600021` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Giant Dark Orb explosion - knockback — 35% - Dark attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 34.1% of ATK[0] of self |
+  | 2 | none | 40.9% of ATK[0] of self |
+  | 3 | none | 51.1% of ATK[0] of self |
+  | 4 | none | 61.4% of ATK[0] of self |
+  | 5 | none | 68.2% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50900803` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#3410\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#4090\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#5110\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#6140\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#6820\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (long)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600026` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
 ## Co-op Attack
 
 ### Cheshabat's Shadow — Co-op Attack
@@ -381,6 +664,40 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 **Cooldown in battle:** 5 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet combo attack freeze frame*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600010` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Universal Combo screen shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600011` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet Smiling Bat combo skill (break) damage — 10%*
@@ -429,6 +746,45 @@ Sweeps the area ahead with sound waves, dealing up to {0} of ATK as Dark DMG to 
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Normal attack\|freeze frame\|2f — Freeze frame*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `101003054` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Mount mining skill*
 
@@ -443,6 +799,32 @@ Sweeps the area ahead with sound waves, dealing up to {0} of ATK as Dark DMG to 
   damage: formula 101 `(self.ATK[0]*A)/10000`
 
   Lv1: valueParam `1#30540\|2#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Ultimate\|hit1 screen shake\|Z-axis — Screen shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `107003069` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Normal attack 4 freeze frame — 5 frames*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `101004015` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -518,9 +900,37 @@ Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental
 
 > Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental DMG equal to 4% of this Kibo's ATK every 2s and, after 10s, deals 1 additional instance of DMG equal to 12% of this Kibo's ATK. Lasts 10s. Only 1 instance of this effect can be active at a time.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Strong acid body fluid — When dealing damage, 30% chance to apply Corrosion to the target, reducing the target's toughness by 100% of your own toughness-break value per second, lasting 10s, stackable up to 5 layers.*
+  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>7000,1,0)`
+  - then applies element `14004`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510131901` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Dot Damage** · re-apply: block (阻挡)
+  *Developer note (machine-translated): Dot damage generic curse*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | 10 s | 4% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `14004` (ConfigTDotDamageElementParams) · combineType Block, combineNumber 1, snapshot True, exitBattleClear True, elementType DotDamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
 
 - **BREAK_VALUE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Reduce target's toughness by 100% of own toughness-break value per second*

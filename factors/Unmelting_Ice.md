@@ -14,5 +14,8 @@ Increases this Kibo's Ice and Earth DMG by 20%.
 
 > Increases this Kibo's Ice and Earth DMG by 20%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **ICE_SHOOTDMGUP +2000** (冰属性伤害增幅) — `skillsub_attrup` `56#2000`
+- **EARTH_SHOOTDMGUP +2000** (地属性伤害增幅) — `skillsub_attrup` `54#2000`
 

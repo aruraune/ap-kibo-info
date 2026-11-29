@@ -16,6 +16,23 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Ice Spike - Damage — 20% - Ice Attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 20% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `503001101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Ice Spear — Skill
 
 id `5030013` · JP 氷の槍 · internal 冰矛 · element Ice
@@ -25,6 +42,23 @@ Fires an Ice Spear at enemies, dealing Ice DMG on hit.
 > Fires 1 ice spear at enemies, dealing Ice DMG equal to 160% of ATK on hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Ice Attribute) - Damage — 160% - Ice Attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50300311` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ## Rhythm of Snow — Arena Special Skill
 
@@ -50,6 +84,19 @@ Rains 7 ice spears on the target in succession, dealing Ice DMG.
   damage: formula 101 `(self.ATK[0]*A)/10000`
 
   Lv1: valueParam `1#7800\|2#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Sharbit - Exclusive 1 - Lament of Winter screen shake 2 - damage screen shake — Y-8 frames*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500081037` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -80,12 +127,42 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Sharbit - trigger on attacking frozen target (ultimate trigger)*
+  - condition 12 with param 50300012
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510200816`
+  - then applies element `510200815`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510200811` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Arena] Sharbit - trait - Ice Shatter Buff — Each stack increases ice element damage by 2% + DEF penetration by 2%*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510200816` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 99, elementType BuffElement
+
+  </details>
+
 - **ICE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Own Ice element DMG increased by 2%*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 200 |
+  | 1 | -1 (as stored) | 200 |
 
   <details><summary>raw data</summary>
 
@@ -102,7 +179,7 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 200 |
+  | 1 | -1 (as stored) | 200 |
 
   <details><summary>raw data</summary>
 
@@ -128,5 +205,51 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
   damage: formula 108 `(target.MAXHP[0]*A)/10000`
 
   Lv1: valueParam `1#200\|2#0\|7#10000`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Sharbit - trigger on attacking frozen target (skill trigger)*
+  - condition 12 with param 50300012
+  - condition 11 with param 13
+  - then applies element `510200816`
+  - then applies element `510200815`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510200818` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Sharbit - stacks reach 50 — Visual*
+  - condition 7 with param 510200816
+  - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[510200816]>49,10000,0)`
+  - then applies element `510200810`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510200819` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Sharbit - passive full 50 stacks visual*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510200810` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
 
   </details>

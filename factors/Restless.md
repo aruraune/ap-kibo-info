@@ -14,7 +14,22 @@ Increases Skill Cooldown Efficiency by 21%.
 
 > Increases Skill Cooldown Efficiency by 21%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **CD_SKILL flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Factor Effect-Cooldown Reduction — Flash*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | -0.21 |
+
+  <details><summary>raw data</summary>
+
+  element `533823001` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID CD_SKILL, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
 
 ## Kibo that list it
 

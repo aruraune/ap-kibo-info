@@ -14,5 +14,10 @@ Increases this Kibo's ATK by 6%, DEF by 1.5%, HP by 1.5%, and Break Efficiency b
 
 > Increases this Kibo's ATK by 6%, DEF by 1.5%, HP by 1.5%, and Break Efficiency by 6%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **PER_ATK +6%** (攻击_百分比) — `skillsub_attrup` `1001#600`
+- **PER_DEF +1.5%** (防御_百分比) — `skillsub_attrup` `1003#150`
+- **WDM_TAG_HEAVYATTACK +600** (break效率) — `skillsub_attrup` `222#600`
+- **PER_MAXHP +1.5%** (生命上限_百分比) — `skillsub_attrup` `1005#150`
 

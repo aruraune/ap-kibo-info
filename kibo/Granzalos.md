@@ -28,32 +28,20 @@ Attacks enemies for Earth DMG and Taunts them. Also increases all allies' DEF.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **DEF +%** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Final] Granzalos - Apply DEF increase to whole team — DEF increased, value based on own HP, lasts 16s*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | min(18, 3.6 + 0.000411 × MAXHP[4] of source)% |
-  | 2 | 16 s | min(21.6, 3.6 + 0.000514 × MAXHP[4] of source)% |
-  | 3 | 16 s | min(27, 3.6 + 0.000669 × MAXHP[4] of source)% |
-  | 4 | 16 s | min(32.4, 3.6 + 0.000823 × MAXHP[4] of source)% |
-  | 5 | 16 s | min(36, 3.6 + 0.000926 × MAXHP[4] of source)% |
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
 
   <details><summary>raw data</summary>
 
-  element `500053001` (ConfigTChangePropertyElementParams) · combineType Cover, frequency 1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
-
-  amount: formula 2073 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)/10000`
-
-  Lv1: valueParam `1#411\|2#1800\|7#10000\|8#360`
-
-  Lv2: valueParam `1#514\|2#2160\|7#10000\|8#360`
-
-  Lv3: valueParam `1#669\|2#2700\|7#10000\|8#360`
-
-  Lv4: valueParam `1#823\|2#3240\|7#10000\|8#360`
-
-  Lv5: valueParam `1#926\|2#3600\|7#10000\|8#360`
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
 
   </details>
 
@@ -83,6 +71,160 @@ Attacks enemies for Earth DMG and Taunts them. Also increases all allies' DEF.
   Lv4: valueParam `1#47040\|2#0\|7#10000`
 
   Lv5: valueParam `1#52270\|2#0\|7#10000`
+
+  </details>
+
+- **Freeze Frame** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Drill Mountain Lizard - Exclusive 2 - Freeze Frame - 10 frames*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500053035` (ConfigTFreezeFrameElementParams) · combineType Cover, elementType FreezeFrameElement
+
+  </details>
+
+- **Displacement** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Displacement - Push Away*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.3 s |
+  | 2 | 0.3 s |
+  | 3 | 0.3 s |
+  | 4 | 0.3 s |
+  | 5 | 0.3 s |
+
+  <details><summary>raw data</summary>
+
+  element `500053036` (ConfigTDisplacementElementParams) · combineType Cover, combineNumber -1, elementType DisplacementElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Drill Mountain Lizard - Exclusive 2 - Earthquake Wave Small Screen Shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500053033` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **DEF +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Granzalos - Apply DEF increase to whole team — DEF increased, value based on own HP, lasts 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | min(18, 3.6 + 0.000411 × MAXHP[4] of source)% |
+  | 2 | 16 s | min(21.6, 3.6 + 0.000514 × MAXHP[4] of source)% |
+  | 3 | 16 s | min(27, 3.6 + 0.000669 × MAXHP[4] of source)% |
+  | 4 | 16 s | min(32.4, 3.6 + 0.000823 × MAXHP[4] of source)% |
+  | 5 | 16 s | min(36, 3.6 + 0.000926 × MAXHP[4] of source)% |
+
+  <details><summary>raw data</summary>
+
+  element `500053001` (ConfigTChangePropertyElementParams) · combineType Cover, frequency 1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 2073 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)/10000`
+
+  Lv1: valueParam `1#411\|2#1800\|7#10000\|8#360`
+
+  Lv2: valueParam `1#514\|2#2160\|7#10000\|8#360`
+
+  Lv3: valueParam `1#669\|2#2700\|7#10000\|8#360`
+
+  Lv4: valueParam `1#823\|2#3240\|7#10000\|8#360`
+
+  Lv5: valueParam `1#926\|2#3600\|7#10000\|8#360`
+
+  </details>
+
+- **Control** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Taunt enemies — Taunt enemies within range for 8s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 8 s |
+  | 2 | 8 s |
+  | 3 | 8 s |
+  | 4 | 8 s |
+  | 5 | 8 s |
+
+  <details><summary>raw data</summary>
+
+  element `500053047` (ConfigTControlElementParams) · combineType Cover, combineNumber -1, elementType ControlElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>
 
@@ -137,6 +279,23 @@ Summons a rock slab to strike enemies, dealing Earth DMG on hit.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ### Rock Pillar Array — Skill
 
 id `506033` · JP 岩柱陣列 · internal 地刺阵列 · element Earth
@@ -156,6 +315,23 @@ Spreads successive Rock Pillar Thrusts in a cone ahead, dealing Earth DMG to ene
 **Cooldown in battle:** 17 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Earth Spike L3 - Damage (Pet) — 35% - Earth Attribute - Magic*
@@ -255,20 +431,16 @@ Sends a shockwave forward, dealing up to {0} of ATK as Earth DMG to enemies. Dea
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Exclusive 2 - Gathering Damage Small — 70%*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 4.1% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
 
   <details><summary>raw data</summary>
 
-  element `500053042` (ConfigTDamageElementParams) · maxCount -1, combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 101 `(self.ATK[0]*A)/10000`
-
-  Lv1: valueParam `1#410\|2#0\|7#10000`
+  element `512002` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
 
   </details>
 
@@ -289,6 +461,49 @@ Sends a shockwave forward, dealing up to {0} of ATK as Earth DMG to enemies. Dea
 
   </details>
 
+- **Freeze Frame** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Drill Mountain Lizard - Mount - Freeze Frame - 3 frames*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500053046` (ConfigTFreezeFrameElementParams) · combineType Cover, elementType FreezeFrameElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Exclusive 2 - Gathering Damage Small — 70%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 4.1% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500053042` (ConfigTDamageElementParams) · maxCount -1, combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#410\|2#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Drill Mountain Lizard - Exclusive 2 - Earthquake Wave Small Screen Shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500053033` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ## World / fixed-slot skills
 
 ### 地-解密技能 — world skill: Attack
@@ -302,6 +517,23 @@ Earth Puzzle Skill
 > Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Earth attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045009` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ### 关卡解密瞬移 — world skill: Support
 
@@ -365,16 +597,28 @@ While above 80% HP, reduces DMG Taken by 60%.
 
 > While above 80% HP, reduces DMG Taken by 60%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Layered Keratin — When HP is above 80%, Damage Reduction increased by 200%.*
+  - chance roll: formula 222 `IF(self.CURRENT_HEALTH/self.MAXHP[0]>Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]>8000/10000,1,0)`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510110902` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Layered Keratin — When HP is above 80%, Damage Reduction increased by 200%.*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 6000 |
+  | 1 | -1 (as stored) | 6000 |
 
   <details><summary>raw data</summary>
 
@@ -383,6 +627,51 @@ While above 80% HP, reduces DMG Taken by 60%.
   amount: formula 5 `A`
 
   Lv1: valueParam `1#6000\|2#0`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Buff Repeat Add Tool — When HP is above 80%, Damage Reduction increased by 200%.*
+  - chance roll: formula 222 `IF(self.CURRENT_HEALTH/self.MAXHP[0]>Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]>8000/10000,1,0)`
+  - then applies element `510110901`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510110905` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Buff Remove Tool — When HP is above 80%, Damage Reduction increased by 200%.*
+  - chance roll: formula 211 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<8000/10000,1,0)`
+  - then applies element `510110904`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510110903` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): When HP is above 80%, damage reduction increased by 200%.*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `510110904` (ConfigTImmuneElementParams) · maxCount -1, combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>
 

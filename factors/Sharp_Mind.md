@@ -14,9 +14,29 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 
 > When dealing DMG, increases the enemy's All Elemental DMG Taken by 25% for 10s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Misfortune — On attack, applies All Elemental RES Down 1%.*
+  - then applies element `533817002`
+  - then applies element `533817004`
+  - then applies element `533817005`
+  - then applies element `533817006`
+  - then applies element `533817007`
+  - then applies element `533817008`
+  - then applies element `533817009`
+  - then applies element `533817010`
+  - then applies element `533817011`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `533817001` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **NORMAL_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
@@ -35,7 +55,6 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 
   </details>
 
-- `533817003`: no config asset
 - **WIND_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
@@ -172,6 +191,7 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 
   </details>
 
+- `533817003`: no config asset
 ## Kibo that list it
 
 - [Almaro](../kibo/Almaro.md) — shiny factor pool

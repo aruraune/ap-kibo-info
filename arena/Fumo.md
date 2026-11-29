@@ -16,6 +16,23 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 20% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50400511` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Wind Blade — Skill
 
 id `5040013` · JP 風刃 · internal 风刃 · element Wind
@@ -25,6 +42,23 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 > Sends 1 Wind Blade forward, dealing Wind DMG equal to 160% of ATK to enemies in its path.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50100312` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ## Fumo's Fluffy Bud — Arena Special Skill
 
@@ -36,16 +70,76 @@ Continuously restores Energy to allied Kibo in range. Allies below 50% Energy re
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Immunity Buff — Immune to the energy element of its own ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 10 s |
+
+  <details><summary>raw data</summary>
+
+  element `500123009` (ConfigTImmuneElementParams) · combineType Cover, exitBattleClear True, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Energy recovery*
 
-  | Lv | duration |  |
-  |---|---|
-  | 1 | none |  |
+  | Lv | duration | cooldown change (SetCoolDown) |
+  |---|---|---|
+  | 1 | none | 3400% |
 
   <details><summary>raw data</summary>
 
   element `500123005` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
+
+  cooldown change (SetCoolDown): formula 5 `A`
 
   Lv1: valueParam `1#34\|2#0\|7#10000`
 
@@ -54,15 +148,45 @@ Continuously restores Energy to allied Kibo in range. Allies below 50% Energy re
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Low-energy extra energy recovery*
 
-  | Lv | duration |  |
-  |---|---|
-  | 1 | none |  |
+  | Lv | duration | cooldown change (SetCoolDown) |
+  |---|---|---|
+  | 1 | none | 800% |
 
   <details><summary>raw data</summary>
 
   element `500123006` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
 
+  cooldown change (SetCoolDown): formula 5 `A`
+
   Lv1: valueParam `1#8\|2#0\|7#10000`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Fulief wind damage bonus stacking display buff*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `500123007` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Low Energy Extra Energy Recovery Trigger*
+  - chance roll: formula 264 `IF(self.CURRENT_ENERGY<self.MAXSP[0]*Z/10000,1,0)` → `IF(self.CURRENT_ENERGY<self.MAXSP[0]*5000/10000,1,0)`
+  - then applies element `500123006`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `500123008` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
 
   </details>
 
@@ -76,17 +200,106 @@ While on-field, continuously restores Energy to the nearest allied Kibo. While o
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Charge trigger*
+  - then applies element `510202468`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510202466` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 25 |
+
+  <details><summary>raw data</summary>
+
+  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Charge trigger 2*
+  - then applies element `510202463`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510202467` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Immune to Charge*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `510202468` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Lanyin Flower - Weak Recharge - Trigger*
+  - then applies element `510201252`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510201251` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Lanhua - weak compensation - energy recovery*
 
-  | Lv | duration |  |
-  |---|---|
-  | 1 | none |  |
+  | Lv | duration | cooldown change (SetCoolDown) |
+  |---|---|---|
+  | 1 | none | 10000% |
 
   <details><summary>raw data</summary>
 
   element `510201252` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
 
+  cooldown change (SetCoolDown): formula 5 `A`
+
   Lv1: valueParam `1#100\|2#0\|7#10000`
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Lanyin Flower - Weak Recharge - Exclude Self*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 10000 s |
+
+  <details><summary>raw data</summary>
+
+  element `510201253` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>

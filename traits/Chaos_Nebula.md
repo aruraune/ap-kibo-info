@@ -10,22 +10,35 @@ After using a Kibo Special Skill, has a 20% chance to inflict a random effect fr
 
 > After using a Kibo Special Skill, has a 20% chance to inflict a random effect from "Poison", "Laceration", "Freeze", and "Paralysis".
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Chaos Nebula — After casting a special skill, there is a 20% chance to randomly apply 1 of the following effects: Poison, Burn, Bleed, Freeze, Paralysis.*
+  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>8000,1,0)`
+  - then applies element `510160402`
 
-  | Lv | duration |  |
+  | Lv | duration |
   |---|---|
-  | 1 | -0.001 s |  |
+  | 1 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 
   element `510160401` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
 
   Lv1: valueParam `1#0\|2#0`
+
+  </details>
+
+- **Conditional Selection** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Select Element*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1.0 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510160402` (ConfigTConditionalSelectionElementParams) · maxCount -1, combineType Cover, elementType ConditionalSelectionElement
 
   </details>
 

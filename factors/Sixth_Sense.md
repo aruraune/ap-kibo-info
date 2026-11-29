@@ -12,17 +12,14 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
 > Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG. Does not stack.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `533807001`: no config asset
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Amplification +20% - Non-Elemental*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1200 |
+  | 1 | -1 (as stored) | 1200 |
 
   <details><summary>raw data</summary>
 
@@ -39,7 +36,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1200 |
+  | 1 | -1 (as stored) | 1200 |
 
   <details><summary>raw data</summary>
 
@@ -56,7 +53,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1200 |
+  | 1 | -1 (as stored) | 1200 |
 
   <details><summary>raw data</summary>
 
@@ -73,7 +70,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1200 |
+  | 1 | -1 (as stored) | 1200 |
 
   <details><summary>raw data</summary>
 
@@ -90,7 +87,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1200 |
+  | 1 | -1 (as stored) | 1200 |
 
   <details><summary>raw data</summary>
 
@@ -107,7 +104,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1200 |
+  | 1 | -1 (as stored) | 1200 |
 
   <details><summary>raw data</summary>
 
@@ -124,7 +121,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1200 |
+  | 1 | -1 (as stored) | 1200 |
 
   <details><summary>raw data</summary>
 
@@ -141,7 +138,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1200 |
+  | 1 | -1 (as stored) | 1200 |
 
   <details><summary>raw data</summary>
 
@@ -158,7 +155,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 550 |
+  | 1 | -1 (as stored) | 550 |
 
   <details><summary>raw data</summary>
 
@@ -175,7 +172,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 550 |
+  | 1 | -1 (as stored) | 550 |
 
   <details><summary>raw data</summary>
 
@@ -192,7 +189,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 550 |
+  | 1 | -1 (as stored) | 550 |
 
   <details><summary>raw data</summary>
 
@@ -209,7 +206,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 550 |
+  | 1 | -1 (as stored) | 550 |
 
   <details><summary>raw data</summary>
 
@@ -226,7 +223,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 550 |
+  | 1 | -1 (as stored) | 550 |
 
   <details><summary>raw data</summary>
 
@@ -243,7 +240,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 550 |
+  | 1 | -1 (as stored) | 550 |
 
   <details><summary>raw data</summary>
 
@@ -260,7 +257,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 550 |
+  | 1 | -1 (as stored) | 550 |
 
   <details><summary>raw data</summary>
 
@@ -277,7 +274,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 550 |
+  | 1 | -1 (as stored) | 550 |
 
   <details><summary>raw data</summary>
 
@@ -294,7 +291,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 550 |
+  | 1 | -1 (as stored) | 550 |
 
   <details><summary>raw data</summary>
 
@@ -311,7 +308,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 550 |
+  | 1 | -1 (as stored) | 550 |
 
   <details><summary>raw data</summary>
 
@@ -328,7 +325,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 550 |
+  | 1 | -1 (as stored) | 550 |
 
   <details><summary>raw data</summary>
 
@@ -340,3 +337,4 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
   </details>
 
+- `533807001`: no config asset

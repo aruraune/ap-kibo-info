@@ -14,7 +14,26 @@ Increases this Kibo's Wind DMG by 20%.
 
 > Increases this Kibo's Wind DMG by 20%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **WIND_SHOOTDMGUP +2000** (风属性伤害增幅) — `skillsub_attrup` `53#2000`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Gale Assault III — Wind attribute damage +15%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 1500 |
+
+  <details><summary>raw data</summary>
+
+  element `533033001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 
 ## Kibo that list it
 

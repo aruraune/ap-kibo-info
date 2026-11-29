@@ -14,9 +14,22 @@ Every 8s, this Kibo and its partner each restore 4% of their own Max HP.
 
 > Every 8s, restores 15.5% of Max HP to self and partner, based on their respective Max HP.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Restore 1.2% HP for self and character every 8s*
+  - then applies element `533803002`
+  - then applies element `533803002`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `533803001` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, combineNumber -1, elementType TriggerElement
+
+  </details>
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Restore 1.2% HP for self and character every 8s*

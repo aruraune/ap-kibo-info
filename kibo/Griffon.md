@@ -28,32 +28,94 @@ Attacks enemies, dealing Wind DMG and increasing CRIT Rate for this Kibo and par
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Ultimate — 700*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 188.9% of ATK[0] of self |
-  | 2 | none | 226.7% of ATK[0] of self |
-  | 3 | none | 283.4% of ATK[0] of self |
-  | 4 | none | 340% of ATK[0] of self |
-  | 5 | none | 377.8% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 
-  element `500055009` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
 
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  </details>
 
-  Lv1: valueParam `1#18890\|2#0\|7#10000`
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  Lv2: valueParam `1#22670\|2#0\|7#10000`
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
 
-  Lv3: valueParam `1#28340\|2#0\|7#10000`
+  <details><summary>raw data</summary>
 
-  Lv4: valueParam `1#34000\|2#0\|7#10000`
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
 
-  Lv5: valueParam `1#37780\|2#0\|7#10000`
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Crit rate increased by 1 — Crit rate increased by [2.5%], lasts 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 250 |
+  | 2 | 16 s | 250 |
+  | 3 | 16 s | 250 |
+  | 4 | 16 s | 250 |
+  | 5 | 16 s | 250 |
+
+  <details><summary>raw data</summary>
+
+  element `540012` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 11 `A`
 
   </details>
 
@@ -71,6 +133,71 @@ Attacks enemies, dealing Wind DMG and increasing CRIT Rate for this Kibo and par
   <details><summary>raw data</summary>
 
   element `500055011` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#18890\|2#0\|7#10000`
+
+  Lv2: valueParam `1#22670\|2#0\|7#10000`
+
+  Lv3: valueParam `1#28340\|2#0\|7#10000`
+
+  Lv4: valueParam `1#34000\|2#0\|7#10000`
+
+  Lv5: valueParam `1#37780\|2#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **WIND_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Wind element resistance decreased by 1 — Wind element resistance decreased by [4.5%], lasting 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | -450 |
+  | 2 | 16 s | -450 |
+  | 3 | 16 s | -450 |
+  | 4 | 16 s | -450 |
+  | 5 | 16 s | -450 |
+
+  <details><summary>raw data</summary>
+
+  element `540056` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WIND_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Ultimate — 700*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 188.9% of ATK[0] of self |
+  | 2 | none | 226.7% of ATK[0] of self |
+  | 3 | none | 283.4% of ATK[0] of self |
+  | 4 | none | 340% of ATK[0] of self |
+  | 5 | none | 377.8% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500055009` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
@@ -136,6 +263,25 @@ Summons 3 tornadoes that circle around self, dealing Wind DMG to enemies.
 **Cooldown in battle:** 17 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Wind Tornado - Persistent - Damage — 17%-Wind attribute-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 17% of ATK[0] of self |
+  | 2 | none | 17% of ATK[0] of self |
+  | 3 | none | 17% of ATK[0] of self |
+  | 4 | none | 17% of ATK[0] of self |
+  | 5 | none | 17% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50701307` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Triple Tornado-Damage — 17%-Wind attribute-Magic*
@@ -215,6 +361,40 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Wind Drill freeze frame (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `50408102` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
 ## Co-op Attack
 
 ### Piercing Feather — Co-op Attack
@@ -236,35 +416,6 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 **Cooldown in battle:** 5 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
-
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Skill — 240*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 108% of ATK[0] of self |
-  | 2 | none | 110% of ATK[0] of self |
-  | 3 | none | 113% of ATK[0] of self |
-  | 4 | none | 115% of ATK[0] of self |
-  | 5 | none | 117% of ATK[0] of self |
-
-  <details><summary>raw data</summary>
-
-  element `500055008` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#10800\|2#0\|7#10000`
-
-  Lv2: valueParam `1#11000\|2#0\|7#10000`
-
-  Lv3: valueParam `1#11300\|2#0\|7#10000`
-
-  Lv4: valueParam `1#11500\|2#0\|7#10000`
-
-  Lv5: valueParam `1#11700\|2#0\|7#10000`
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive - Little Griffon break — 20%*
@@ -292,6 +443,52 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
   Lv4: valueParam `1#55250\|2#0\|7#10000`
 
   Lv5: valueParam `1#65290\|2#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Universal Combo screen shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600011` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Skill — 240*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 108% of ATK[0] of self |
+  | 2 | none | 110% of ATK[0] of self |
+  | 3 | none | 113% of ATK[0] of self |
+  | 4 | none | 115% of ATK[0] of self |
+  | 5 | none | 117% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500055008` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#10800\|2#0\|7#10000`
+
+  Lv2: valueParam `1#11000\|2#0\|7#10000`
+
+  Lv3: valueParam `1#11300\|2#0\|7#10000`
+
+  Lv4: valueParam `1#11500\|2#0\|7#10000`
+
+  Lv5: valueParam `1#11700\|2#0\|7#10000`
 
   </details>
 
@@ -353,6 +550,23 @@ Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Light Attribute Decryption — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045008` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡-沟通-光 — slot 508
 
 id `700108`
@@ -391,9 +605,21 @@ When using a Kibo Special Skill, increases this Kibo's DEF Penetration by 18% fo
 
 > When using a Kibo Special Skill, increases this Kibo's DEF Penetration by 18% for 16s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Sky Lord — When using a skill, increase own defense penetration by 30%, lasting 16s*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510161701` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - `510161704`: no config asset
 [other Kibo with this trait](../traits/Lord_of_the_Skies.md)

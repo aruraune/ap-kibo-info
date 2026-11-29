@@ -14,20 +14,34 @@ This Kibo gains 8 Energy every 20s.
 
 > This Kibo gains 8 Energy every 20s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Support - Energy Focus III — Every 20s, gain 10 energy*
+  - then applies element `532079002`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `532079001` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Gain 10 energy*
 
-  | Lv | duration |  |
-  |---|---|
-  | 1 | none |  |
+  | Lv | duration | cooldown change (SetCoolDown) |
+  |---|---|---|
+  | 1 | none | 800% |
 
   <details><summary>raw data</summary>
 
   element `532079002` (ConfigTSpElementParams) · maxCount -1, combineType Cover, elementType SpElement
+
+  cooldown change (SetCoolDown): formula 5 `A`
 
   Lv1: valueParam `1#8\|2#0`
 

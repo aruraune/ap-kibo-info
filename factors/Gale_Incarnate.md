@@ -14,5 +14,7 @@ Increases this Kibo's Wind DMG by 20%.
 
 > Increases this Kibo's Wind DMG by 20%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **WIND_SHOOTDMGUP +2000** (风属性伤害增幅) — `skillsub_attrup` `53#2000`
 

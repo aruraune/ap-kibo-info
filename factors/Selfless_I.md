@@ -16,8 +16,6 @@ Reduces this Kibo's CRIT Rate and EX CRIT Rate by 2% and increases all allies' B
 
 > Reduces this Kibo's CRIT Rate and EX CRIT Rate by 2% and increases all allies' Break Efficiency by 3%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
@@ -25,7 +23,7 @@ Reduces this Kibo's CRIT Rate and EX CRIT Rate by 2% and increases all allies' B
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -200 |
+  | 1 | -1 (as stored) | -200 |
 
   <details><summary>raw data</summary>
 
@@ -42,7 +40,7 @@ Reduces this Kibo's CRIT Rate and EX CRIT Rate by 2% and increases all allies' B
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -200 |
+  | 1 | -1 (as stored) | -200 |
 
   <details><summary>raw data</summary>
 
@@ -59,7 +57,7 @@ Reduces this Kibo's CRIT Rate and EX CRIT Rate by 2% and increases all allies' B
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 300 |
+  | 1 | -1 (as stored) | 300 |
 
   <details><summary>raw data</summary>
 

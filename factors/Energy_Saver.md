@@ -14,8 +14,6 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 
 > After defeating an enemy, reduces All Elemental DMG by 2.5%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)

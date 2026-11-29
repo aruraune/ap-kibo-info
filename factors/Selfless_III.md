@@ -14,16 +14,44 @@ Reduces this Kibo's CRIT Rate and EX CRIT Rate by 2% and increases all allies' B
 
 > Reduces this Kibo's CRIT Rate and EX CRIT Rate by 2% and increases all allies' Break Efficiency by 6%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Crit rate -5%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | -200 |
+
+  <details><summary>raw data</summary>
+
+  element `532065001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **MASTERY_INC flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Overlimit crit -5%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | -200 |
+
+  <details><summary>raw data</summary>
+
+  element `532065002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 5, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): All team break efficiency +10%*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 600 |
+  | 1 | -1 (as stored) | 600 |
 
   <details><summary>raw data</summary>
 

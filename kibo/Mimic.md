@@ -28,6 +28,78 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mist - Damage — 5%*
 
@@ -57,32 +129,22 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 
   </details>
 
-- **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Final] Mimic Mist - Dark Resist Down*
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Mist - stack trigger — 5 - stun*
+  - condition 2 with param 500602011
+  - then applies element `500602019`
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | max(-750, -150 − 23.08% of ATK[4] of source) |
-  | 2 | 10 s | max(-900, -150 − 28.85% of ATK[4] of source) |
-  | 3 | 10 s | max(-1130, -150 − 37.69% of ATK[4] of source) |
-  | 4 | 10 s | max(-1350, -150 − 46.15% of ATK[4] of source) |
-  | 5 | 10 s | max(-1500, -150 − 51.92% of ATK[4] of source) |
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.3 s |
+  | 2 | 0.3 s |
+  | 3 | 0.3 s |
+  | 4 | 0.3 s |
+  | 5 | 0.3 s |
 
   <details><summary>raw data</summary>
 
-  element `500602018` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-
-  amount: formula 2085 `F_MAX(B,(source.ATK[4]*A)/10000+H)`
-
-  Lv1: valueParam `1#-2308\|2#-750\|7#10000\|8#-150`
-
-  Lv2: valueParam `1#-2885\|2#-900\|7#10000\|8#-150`
-
-  Lv3: valueParam `1#-3769\|2#-1130\|7#10000\|8#-150`
-
-  Lv4: valueParam `1#-4615\|2#-1350\|7#10000\|8#-150`
-
-  Lv5: valueParam `1#-5192\|2#-1500\|7#10000\|8#-150`
+  element `500602013` (ConfigTTriggerElementParams) · combineType Cover, combineNumber 1, elementType TriggerElement
 
   </details>
 
@@ -115,6 +177,225 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 
   </details>
 
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Mist - stack trigger — 4-5 stacks*
+  - condition 2 with param 500602010
+  - then applies element `500602011`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.3 s |
+  | 2 | 0.3 s |
+  | 3 | 0.3 s |
+  | 4 | 0.3 s |
+  | 5 | 0.3 s |
+
+  <details><summary>raw data</summary>
+
+  element `500602014` (ConfigTTriggerElementParams) · combineType Cover, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Mist - 5-stack mark*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.6 s |
+  | 2 | 0.6 s |
+  | 3 | 0.6 s |
+  | 4 | 0.6 s |
+  | 5 | 0.6 s |
+
+  <details><summary>raw data</summary>
+
+  element `500602011` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber -1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Mist - 4-stack mark*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.6 s |
+  | 2 | 0.6 s |
+  | 3 | 0.6 s |
+  | 4 | 0.6 s |
+  | 5 | 0.6 s |
+
+  <details><summary>raw data</summary>
+
+  element `500602010` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber -1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Mist - 3-stack mark*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.6 s |
+  | 2 | 0.6 s |
+  | 3 | 0.6 s |
+  | 4 | 0.6 s |
+  | 5 | 0.6 s |
+
+  <details><summary>raw data</summary>
+
+  element `500602009` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber -1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Mist - 2-stack mark*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.6 s |
+  | 2 | 0.6 s |
+  | 3 | 0.6 s |
+  | 4 | 0.6 s |
+  | 5 | 0.6 s |
+
+  <details><summary>raw data</summary>
+
+  element `500602008` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber -1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Mist - 1-stack mark*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.6 s |
+  | 2 | 0.6 s |
+  | 3 | 0.6 s |
+  | 4 | 0.6 s |
+  | 5 | 0.6 s |
+
+  <details><summary>raw data</summary>
+
+  element `500602007` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber -1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Mist - stack trigger — 3-4 stacks*
+  - condition 2 with param 500602009
+  - then applies element `500602010`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.3 s |
+  | 2 | 0.3 s |
+  | 3 | 0.3 s |
+  | 4 | 0.3 s |
+  | 5 | 0.3 s |
+
+  <details><summary>raw data</summary>
+
+  element `500602015` (ConfigTTriggerElementParams) · combineType Cover, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Mist - stack trigger — 2-3 stacks*
+  - condition 2 with param 500602008
+  - then applies element `500602009`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.3 s |
+  | 2 | 0.3 s |
+  | 3 | 0.3 s |
+  | 4 | 0.3 s |
+  | 5 | 0.3 s |
+
+  <details><summary>raw data</summary>
+
+  element `500602016` (ConfigTTriggerElementParams) · combineType Cover, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Mist - stack trigger — 1-2 stacks*
+  - condition 2 with param 500602007
+  - then applies element `500602008`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.3 s |
+  | 2 | 0.3 s |
+  | 3 | 0.3 s |
+  | 4 | 0.3 s |
+  | 5 | 0.3 s |
+
+  <details><summary>raw data</summary>
+
+  element `500602017` (ConfigTTriggerElementParams) · combineType Cover, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Mist - stack trigger — 0-1 stacks*
+  - condition 2 with param 500602036
+  - then applies element `500602007`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.3 s |
+  | 2 | 0.3 s |
+  | 3 | 0.3 s |
+  | 4 | 0.3 s |
+  | 5 | 0.3 s |
+
+  <details><summary>raw data</summary>
+
+  element `500602004` (ConfigTTriggerElementParams) · combineType Cover, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Mimic Mist - Dark Resist Down*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | max(-750, -150 − 23.08% of ATK[4] of source) |
+  | 2 | 10 s | max(-900, -150 − 28.85% of ATK[4] of source) |
+  | 3 | 10 s | max(-1130, -150 − 37.69% of ATK[4] of source) |
+  | 4 | 10 s | max(-1350, -150 − 46.15% of ATK[4] of source) |
+  | 5 | 10 s | max(-1500, -150 − 51.92% of ATK[4] of source) |
+
+  <details><summary>raw data</summary>
+
+  element `500602018` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 2085 `F_MAX(B,(source.ATK[4]*A)/10000+H)`
+
+  Lv1: valueParam `1#-2308\|2#-750\|7#10000\|8#-150`
+
+  Lv2: valueParam `1#-2885\|2#-900\|7#10000\|8#-150`
+
+  Lv3: valueParam `1#-3769\|2#-1130\|7#10000\|8#-150`
+
+  Lv4: valueParam `1#-4615\|2#-1350\|7#10000\|8#-150`
+
+  Lv5: valueParam `1#-5192\|2#-1500\|7#10000\|8#-150`
+
+  </details>
+
 - **Dot Damage** · re-apply: stack (叠加)
   *Developer note (machine-translated): Gloomy Mist - Poison*
 
@@ -144,6 +425,25 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 
   </details>
 
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Mist - 0-stack mark*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.6 s |
+  | 2 | 0.6 s |
+  | 3 | 0.6 s |
+  | 4 | 0.6 s |
+  | 5 | 0.6 s |
+
+  <details><summary>raw data</summary>
+
+  element `500602036` (ConfigTImmuneElementParams) · combineType Cover, combineNumber -1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 ## Skills
 
 ### Ghostfire Barrage — Skill
@@ -166,32 +466,55 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Multi Will-o'-Wisp - Damage — 35% - Dark attribute - Magic*
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (very weak)*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 3.5% of ATK[0] of self |
-  | 2 | none | 4.2% of ATK[0] of self |
-  | 3 | none | 5.2% of ATK[0] of self |
-  | 4 | none | 6.3% of ATK[0] of self |
-  | 5 | none | 7% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
   <details><summary>raw data</summary>
 
-  element `509002146` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `600051` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  </details>
 
-  Lv1: valueParam `1#350\|2#0\|3#0\|7#10000`
+- **Buff** · re-apply: block (阻挡)
+  *Developer note (machine-translated): Curse - (Pet) Multi Ghostfire - apply buff — For 6s, deal damage every second, then deal high damage at the end*
 
-  Lv2: valueParam `1#420\|2#0\|3#0\|7#10000`
+  | Lv | duration |
+  |---|---|
+  | 1 | 6 s |
+  | 2 | 6 s |
+  | 3 | 6 s |
+  | 4 | 6 s |
+  | 5 | 6 s |
 
-  Lv3: valueParam `1#520\|2#0\|3#0\|7#10000`
+  <details><summary>raw data</summary>
 
-  Lv4: valueParam `1#630\|2#0\|3#0\|7#10000`
+  element `509002152` (ConfigTBuffElementParams) · combineType Block, combineNumber 1, elementType BuffElement
 
-  Lv5: valueParam `1#700\|2#0\|3#0\|7#10000`
+  </details>
+
+- **Trigger** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Curse - (Pet) Multi Ghostfire - trigger — Triggers once every 1s for 6s, dealing extra damage at the end*
+  - then applies element `509002155`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 6 s |
+  | 2 | 6 s |
+  | 3 | 6 s |
+  | 4 | 6 s |
+  | 5 | 6 s |
+
+  <details><summary>raw data</summary>
+
+  element `509002153` (ConfigTTriggerElementParams) · combineType Coexist, combineNumber 1, elementType TriggerElement
 
   </details>
 
@@ -254,15 +577,44 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
   </details>
 
 - **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Multi Will-o'-Wisp - Damage — 35% - Dark attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 3.5% of ATK[0] of self |
+  | 2 | none | 4.2% of ATK[0] of self |
+  | 3 | none | 5.2% of ATK[0] of self |
+  | 4 | none | 6.3% of ATK[0] of self |
+  | 5 | none | 7% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `509002146` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#350\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#420\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#520\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#630\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#700\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Pet] Cabbird - Ultimate instant - Horizontal Slash — 14%*
 
-  | Lv | duration |  |
+  | Lv | duration |
   |---|---|
-  | 1 | none |  |
-  | 2 | none |  |
-  | 3 | none |  |
-  | 4 | none |  |
-  | 5 | none |  |
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
   <details><summary>raw data</summary>
 
@@ -326,6 +678,23 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
   Lv4: valueParam `1#1310\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#1460\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -452,9 +821,22 @@ Taking damage over time increases this Kibo's ATK by 10% for 15s.
 
 > Taking damage over time increases this Kibo's ATK by 10% for 15s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Mysterious Space trigger*
+  - condition 8 with param 312
+  - then applies element `510131401`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510131402` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mystic Space — When gaining a Debuff, Attack increases by 20% for 15s.*

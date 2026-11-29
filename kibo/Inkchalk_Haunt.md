@@ -28,6 +28,78 @@ Deals Dark DMG to nearby enemies multiple times and increases all allies' CRIT D
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Inkchalk Haunt damage*
 
@@ -57,32 +129,20 @@ Deals Dark DMG to nearby enemies multiple times and increases all allies' CRIT D
 
   </details>
 
-- **Damage** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Final] Inkchalk Haunt - Exclusive skill final hit damage*
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 16% of ATK[0] of self |
-  | 2 | none | 19.2% of ATK[0] of self |
-  | 3 | none | 24% of ATK[0] of self |
-  | 4 | none | 28.8% of ATK[0] of self |
-  | 5 | none | 32% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
   <details><summary>raw data</summary>
 
-  element `500558001` (ConfigTDamageElementParams) · maxCount -1, combineType Cover, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#1600\|2#0\|7#10000`
-
-  Lv2: valueParam `1#1920\|2#0\|7#10000`
-
-  Lv3: valueParam `1#2400\|2#0\|7#10000`
-
-  Lv4: valueParam `1#2880\|2#0\|7#10000`
-
-  Lv5: valueParam `1#3200\|2#0\|7#10000`
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -115,6 +175,90 @@ Deals Dark DMG to nearby enemies multiple times and increases all allies' CRIT D
 
   </details>
 
+- **Stack** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Dark attribute resonance — Self*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `450` (ConfigTStackElementParams) · combineType Overlying, combineNumber 5, elementType StackElement, stackTextCount 10
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **None flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): All-attribute damage bonus*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 200 |
+  | 2 | -1 (as stored) | 200 |
+  | 3 | -1 (as stored) | 200 |
+  | 4 | -1 (as stored) | 200 |
+  | 5 | -1 (as stored) | 200 |
+
+  <details><summary>raw data</summary>
+
+  element `452` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Inkchalk Haunt - Exclusive skill final hit damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 16% of ATK[0] of self |
+  | 2 | none | 19.2% of ATK[0] of self |
+  | 3 | none | 24% of ATK[0] of self |
+  | 4 | none | 28.8% of ATK[0] of self |
+  | 5 | none | 32% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500558001` (ConfigTDamageElementParams) · maxCount -1, combineType Cover, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#1600\|2#0\|7#10000`
+
+  Lv2: valueParam `1#1920\|2#0\|7#10000`
+
+  Lv3: valueParam `1#2400\|2#0\|7#10000`
+
+  Lv4: valueParam `1#2880\|2#0\|7#10000`
+
+  Lv5: valueParam `1#3200\|2#0\|7#10000`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
 ## Skills
 
 ### Shadow Blast — Skill
@@ -137,32 +281,20 @@ Fires 1 large shadow ball at enemies, dealing Dark DMG. Then creates a shadow vo
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Giant Dark Orb explosion - knockback — 35% - Dark attribute - Magic*
+- **Displacement** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Giant Dark Orb attraction*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 34.1% of ATK[0] of self |
-  | 2 | none | 40.9% of ATK[0] of self |
-  | 3 | none | 51.1% of ATK[0] of self |
-  | 4 | none | 61.4% of ATK[0] of self |
-  | 5 | none | 68.2% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.22 s |
+  | 2 | 0.22 s |
+  | 3 | 0.22 s |
+  | 4 | 0.22 s |
+  | 5 | 0.22 s |
 
   <details><summary>raw data</summary>
 
-  element `50900803` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#3410\|2#0\|3#0\|7#10000`
-
-  Lv2: valueParam `1#4090\|2#0\|3#0\|7#10000`
-
-  Lv3: valueParam `1#5110\|2#0\|3#0\|7#10000`
-
-  Lv4: valueParam `1#6140\|2#0\|3#0\|7#10000`
-
-  Lv5: valueParam `1#6820\|2#0\|3#0\|7#10000`
+  element `50900801` (ConfigTDisplacementElementParams) · maxCount -1, combineType Cover, elementType DisplacementElement
 
   </details>
 
@@ -195,6 +327,69 @@ Fires 1 large shadow ball at enemies, dealing Dark DMG. Then creates a shadow vo
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (extremely strong and extremely long)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600021` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Giant Dark Orb explosion - knockback — 35% - Dark attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 34.1% of ATK[0] of self |
+  | 2 | none | 40.9% of ATK[0] of self |
+  | 3 | none | 51.1% of ATK[0] of self |
+  | 4 | none | 61.4% of ATK[0] of self |
+  | 5 | none | 68.2% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50900803` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#3410\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#4090\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#5110\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#6140\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#6820\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (long)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600026` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
 ### Shadow Might — Skill
 
 id `509002` · JP 暗影の巨力 · internal 暗影巨力 · element Dark
@@ -214,6 +409,23 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 **Cooldown in battle:** 8 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Dark Soul Shadow Burst Formation - Damage — 35% - Dark attribute - Magic*
@@ -367,8 +579,6 @@ Increases all allies' CRIT Rate by 9.5%.
 
 > Increases all allies' CRIT Rate by 9.5%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
@@ -376,7 +586,7 @@ Increases all allies' CRIT Rate by 9.5%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 950 |
+  | 1 | -1 (as stored) | 950 |
 
   <details><summary>raw data</summary>
 

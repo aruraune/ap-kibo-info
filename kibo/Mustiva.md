@@ -28,61 +28,20 @@ Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple t
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Master Billiver - Exclusive 2 - Torrent Combo - ground slam damage*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 175.7% of ATK[0] of self |
-  | 2 | none | 210.9% of ATK[0] of self |
-  | 3 | none | 263.6% of ATK[0] of self |
-  | 4 | none | 316.3% of ATK[0] of self |
-  | 5 | none | 351.4% of ATK[0] of self |
-
-  <details><summary>raw data</summary>
-
-  element `500263004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#17570\|2#0\|7#10000`
-
-  Lv2: valueParam `1#21090\|2#0\|7#10000`
-
-  Lv3: valueParam `1#26360\|2#0\|7#10000`
-
-  Lv4: valueParam `1#31630\|2#0\|7#10000`
-
-  Lv5: valueParam `1#35140\|2#0\|7#10000`
-
-  </details>
-
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Master Billiver - Exclusive 2 - Torrent Combo final hit damage*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 234.3% of ATK[0] of self |
-  | 2 | none | 281.1% of ATK[0] of self |
-  | 3 | none | 351.4% of ATK[0] of self |
-  | 4 | none | 421.7% of ATK[0] of self |
-  | 5 | none | 468.6% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
 
   <details><summary>raw data</summary>
 
-  element `500263012` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#23430\|2#0\|7#10000`
-
-  Lv2: valueParam `1#28110\|2#0\|7#10000`
-
-  Lv3: valueParam `1#35140\|2#0\|7#10000`
-
-  Lv4: valueParam `1#42170\|2#0\|7#10000`
-
-  Lv5: valueParam `1#46860\|2#0\|7#10000`
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
 
   </details>
 
@@ -115,6 +74,240 @@ Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple t
 
   </details>
 
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Master Waver - Exclusive 1 - Torrent Combo - freeze frame — Freeze*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500263014` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Master Waver - Exclusive 2 screen shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500263015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Master Waver - Exclusive 1 - Torrent Combo - freeze frame — Freeze*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500263018` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Master Waver - Exclusive 2 screen shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500263017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Master Billiver - Exclusive 2 - Torrent Combo - ground slam damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 175.7% of ATK[0] of self |
+  | 2 | none | 210.9% of ATK[0] of self |
+  | 3 | none | 263.6% of ATK[0] of self |
+  | 4 | none | 316.3% of ATK[0] of self |
+  | 5 | none | 351.4% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500263004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#17570\|2#0\|7#10000`
+
+  Lv2: valueParam `1#21090\|2#0\|7#10000`
+
+  Lv3: valueParam `1#26360\|2#0\|7#10000`
+
+  Lv4: valueParam `1#31630\|2#0\|7#10000`
+
+  Lv5: valueParam `1#35140\|2#0\|7#10000`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Master Waver - Exclusive 1 - Torrent Combo - freeze frame — Freeze*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500263019` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Master Waver - Exclusive 2 screen shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500263016` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Master Billiver - Exclusive 2 - Torrent Combo final hit damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 234.3% of ATK[0] of self |
+  | 2 | none | 281.1% of ATK[0] of self |
+  | 3 | none | 351.4% of ATK[0] of self |
+  | 4 | none | 421.7% of ATK[0] of self |
+  | 5 | none | 468.6% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500263012` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#23430\|2#0\|7#10000`
+
+  Lv2: valueParam `1#28110\|2#0\|7#10000`
+
+  Lv3: valueParam `1#35140\|2#0\|7#10000`
+
+  Lv4: valueParam `1#42170\|2#0\|7#10000`
+
+  Lv5: valueParam `1#46860\|2#0\|7#10000`
+
+  </details>
+
+- **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): break efficiency increased by 3 — break efficiency increased by [50.0%], lasting 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 2500 |
+  | 2 | 16 s | 2500 |
+  | 3 | 16 s | 2500 |
+  | 4 | 16 s | 2500 |
+  | 5 | 16 s | 2500 |
+
+  <details><summary>raw data</summary>
+
+  element `540071` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 ## Skills
 
 ### Torrent of Water Shots — Skill
@@ -136,6 +329,23 @@ Fires a rapid barrage of small water balls at enemies, followed by a large water
 **Cooldown in battle:** 17 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Water Bomb L3 - small water bomb damage — 35%*
@@ -214,6 +424,25 @@ Spawns several bubbles near enemies for a short time. They explode on hit, deali
 **Cooldown in battle:** 17 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Physical attack decreased by 2 — Physical attack decreased by [5.0%] for 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | -5% |
+  | 2 | 16 s | -5% |
+  | 3 | 16 s | -5% |
+  | 4 | 16 s | -5% |
+  | 5 | 16 s | -5% |
+
+  <details><summary>raw data</summary>
+
+  element `540043` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Bubble Mine L3 - damage — 35%*
@@ -295,6 +524,23 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Master Bever - Exclusive 2 - Torrent Combo Screen Shake — Ultimate screen shake X 14 ~0.8*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500263005` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ## Mounted Skill
 
 ### Azure Tide's Balm — Mounted Skill
@@ -309,20 +555,16 @@ Harnesses the flow of water, increasing this Kibo's Movement Speed by 10% and un
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **PER_SPEED_SWIM flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Mount] - Mustiva - swim speed additionally increased — Swim speed additionally increased by 20%*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 1000 |
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
 
   <details><summary>raw data</summary>
 
-  element `500263034` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID PER_SPEED_SWIM, calculateType Extra, elementType ChangePropertyElement
-
-  amount: formula 5 `A`
-
-  Lv1: valueParam `1#1000\|2#0\|7#10000`
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
 
   </details>
 
@@ -343,6 +585,65 @@ Harnesses the flow of water, increasing this Kibo's Movement Speed by 10% and un
 
   </details>
 
+- **Buff** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Mount] Beaver Master - Speed Buff VFX — Effect playback only, no logic*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `500263035` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 5, elementType BuffElement
+
+  </details>
+
+- **Trigger** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Mount] Beaver Master - VFX Playback Trigger*
+  - then applies element `500263037`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `500263036` (ConfigTTriggerElementParams) · combineType Coexist, combineNumber -1, elementType TriggerElement
+
+  </details>
+
+- **SPEED_RATIO flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Mount] Beaver Master - VFX Playback*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 0.81 s | 0 |
+
+  <details><summary>raw data</summary>
+
+  element `500263037` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 999, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **PER_SPEED_SWIM flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Mount] - Mustiva - swim speed additionally increased — Swim speed additionally increased by 20%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | 1000 |
+
+  <details><summary>raw data</summary>
+
+  element `500263034` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID PER_SPEED_SWIM, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#1000\|2#0\|7#10000`
+
+  </details>
+
 ## World / fixed-slot skills
 
 ### Water - Puzzle Skill — world skill: Attack
@@ -354,6 +655,23 @@ Water Element Puzzle Skill
 > Water Element Puzzle Skill
 
 **Cooldown in battle:** 4.5 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Water attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045010` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ### 关卡解密瞬移 — world skill: Support
 
@@ -417,7 +735,53 @@ Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% fo
 
 > Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% for 16s. Max 5 stacks.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): For each Water mark, ATK and break increase by 10%*
+  - condition 13 with param 850
+  - then applies element `510151202`
+  - then applies element `510151203`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510151201` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **ATK +%** · re-apply: stack (叠加)
+  *Developer note (machine-translated): ATK up 10%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 1% |
+
+  <details><summary>raw data</summary>
+
+  element `510151202` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
+
+- **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Break efficiency up 10%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 300 |
+
+  <details><summary>raw data</summary>
+
+  element `510151203` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 
 [other Kibo with this trait](../traits/Gift_for_Water.md)
 

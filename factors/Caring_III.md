@@ -14,9 +14,22 @@ When this Kibo heals with its Kibo Special Skill, increases its Healing Bonus by
 
 > When this Kibo heals with its Kibo Special Skill, increases its Healing Bonus by 20%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Heal - Overflow III — When a skill heals, additionally heal for 1.2x% of the healing effect*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `532088001`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `532088002` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **SHOOT_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Heal - Overflow III — [Class Factor] When a skill heals, additionally apply 1.2x% healing effect;*

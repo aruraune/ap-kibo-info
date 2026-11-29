@@ -10,8 +10,6 @@ Increases this Kibo's DEF Penetration by 12%.
 
 > Increases this Kibo's DEF Penetration by 12%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
@@ -19,7 +17,7 @@ Increases this Kibo's DEF Penetration by 12%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1200 |
+  | 1 | -1 (as stored) | 1200 |
 
   <details><summary>raw data</summary>
 

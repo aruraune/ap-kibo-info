@@ -10,24 +10,20 @@ At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus d
 
 > At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus drops by 18% after each use of the Kibo Special Skill, up to 3 times.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Exclusive skill damage increased by 60%*
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Attack reduction trigger*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `520169004`
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -0.001 s | 5400 |
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 
-  element `520169002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 1, attributeID SHOOT_DMGUP, calculateType Extra, checkType Away, exitBattleClear True, elementType ChangePropertyElement
-
-  amount: formula 5 `A`
-
-  Lv1: valueParam `1#5400\|2#0`
+  element `520169003` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
 
   </details>
 
@@ -36,7 +32,7 @@ At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus d
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -1800 |
+  | 1 | -1 (as stored) | -1800 |
 
   <details><summary>raw data</summary>
 
@@ -45,6 +41,23 @@ At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus d
   amount: formula 5 `A`
 
   Lv1: valueParam `1#-1800\|2#0`
+
+  </details>
+
+- **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Exclusive skill damage increased by 60%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 5400 |
+
+  <details><summary>raw data</summary>
+
+  element `520169002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 1, attributeID SHOOT_DMGUP, calculateType Extra, checkType Away, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#5400\|2#0`
 
   </details>
 

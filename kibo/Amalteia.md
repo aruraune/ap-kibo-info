@@ -28,16 +28,33 @@ Increases Water and Light DMG dealt by all allies and restores their HP.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Buff Wrapper — Light DMG Bonus + Water DMG Bonus + Healing*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 16 s |
+  | 2 | 16 s |
+  | 3 | 16 s |
+  | 4 | 16 s |
+  | 5 | 16 s |
+
+  <details><summary>raw data</summary>
+
+  element `500364010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Water damage bonus increase — Max HP%+C*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | min(1350, 270 + 3.09% of MAXHP[4] of source) |
-  | 2 | -0.001 s | min(1620, 270 + 3.86% of MAXHP[4] of source) |
-  | 3 | -0.001 s | min(2030, 270 + 5.03% of MAXHP[4] of source) |
-  | 4 | -0.001 s | min(2430, 270 + 6.17% of MAXHP[4] of source) |
-  | 5 | -0.001 s | min(2700, 270 + 6.94% of MAXHP[4] of source) |
+  | 1 | -1 (as stored) | min(1350, 270 + 3.09% of MAXHP[4] of source) |
+  | 2 | -1 (as stored) | min(1620, 270 + 3.86% of MAXHP[4] of source) |
+  | 3 | -1 (as stored) | min(2030, 270 + 5.03% of MAXHP[4] of source) |
+  | 4 | -1 (as stored) | min(2430, 270 + 6.17% of MAXHP[4] of source) |
+  | 5 | -1 (as stored) | min(2700, 270 + 6.94% of MAXHP[4] of source) |
 
   <details><summary>raw data</summary>
 
@@ -62,11 +79,11 @@ Increases Water and Light DMG dealt by all allies and restores their HP.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | min(1350, 270 + 3.09% of MAXHP[4] of source) |
-  | 2 | -0.001 s | min(1620, 270 + 3.86% of MAXHP[4] of source) |
-  | 3 | -0.001 s | min(2030, 270 + 5.03% of MAXHP[4] of source) |
-  | 4 | -0.001 s | min(2430, 270 + 6.17% of MAXHP[4] of source) |
-  | 5 | -0.001 s | min(2700, 270 + 6.94% of MAXHP[4] of source) |
+  | 1 | -1 (as stored) | min(1350, 270 + 3.09% of MAXHP[4] of source) |
+  | 2 | -1 (as stored) | min(1620, 270 + 3.86% of MAXHP[4] of source) |
+  | 3 | -1 (as stored) | min(2030, 270 + 5.03% of MAXHP[4] of source) |
+  | 4 | -1 (as stored) | min(2430, 270 + 6.17% of MAXHP[4] of source) |
+  | 5 | -1 (as stored) | min(2700, 270 + 6.94% of MAXHP[4] of source) |
 
   <details><summary>raw data</summary>
 
@@ -112,6 +129,78 @@ Increases Water and Light DMG dealt by all allies and restores their HP.
   Lv4: valueParam `1#630\|2#0\|8#1\|9#1`
 
   Lv5: valueParam `1#700\|2#0\|8#1\|9#1`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>
 
@@ -278,6 +367,23 @@ Water Element Puzzle Skill
 
 **Cooldown in battle:** 4.5 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Water attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045010` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡解密瞬移 — world skill: Support
 
 id `50004505`
@@ -322,6 +428,23 @@ Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Light Attribute Decryption — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045008` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡-沟通-光 — slot 508
 
 id `700108`
@@ -360,16 +483,14 @@ All allies become immune to "Laceration" and "Poison".
 
 > All allies become immune to "Laceration" and "Poison".
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ancient Bloodline — All allies immune to bleed and poison effects.*
 
-  | Lv | duration |  |
+  | Lv | duration |
   |---|---|
-  | 1 | -0.001 s |  |
+  | 1 | -0.001 s |
 
   <details><summary>raw data</summary>
 
@@ -391,9 +512,24 @@ Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% fo
 
 > Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% for 5s, up to 7%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Rippling Waves — Each time damage is dealt, increases the whole team's Water and Ice DMG by 0.25%, up to 25%.*
+  - then applies element `510160702`
+  - then applies element `510160702`
+  - then applies element `510160703`
+  - then applies element `510160703`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510160701` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Water-attribute allies' damage increased — 0.7%, max 7%*

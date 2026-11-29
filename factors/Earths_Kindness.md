@@ -14,8 +14,6 @@ Increases all allies' Healing Received by 20%. Does not stack.
 
 > Increases all allies' Healing Received by 20%. Does not stack.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
@@ -23,7 +21,7 @@ Increases all allies' Healing Received by 20%. Does not stack.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 2000 |
+  | 1 | -1 (as stored) | 2000 |
 
   <details><summary>raw data</summary>
 

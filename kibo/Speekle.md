@@ -28,6 +28,42 @@ Shields and heals all allies, and grants them 1 Light Mark.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Stack** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Light Attribute Resonance — Self*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `950` (ConfigTStackElementParams) · combineType Overlying, combineNumber 5, elementType StackElement, stackTextCount 10
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Exclusive 1 - Recovery — 10%*
 
@@ -54,6 +90,37 @@ Shields and heals all allies, and grants them 1 Light Mark.
   Lv4: valueParam `1#50\|2#0\|7#10000`
 
   Lv5: valueParam `1#60\|2#0\|7#10000`
+
+  </details>
+
+- **Shield** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Exclusive - shield*
+
+  | Lv | duration | shield |
+  |---|---|---|
+  | 1 | 10 s | 5% of MAXHP[0] of self |
+  | 2 | 10 s | 5% of MAXHP[0] of self |
+  | 3 | 10 s | 5% of MAXHP[0] of self |
+  | 4 | 10 s | 5% of MAXHP[0] of self |
+  | 5 | 10 s | 5% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500367006` (ConfigTShieldElementParams) · combineType Cover, elementType ShieldElement
+
+  shield: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  duration: formula 12 `B` (ms)
+
+  Lv1: valueParam `1#500\|2#10000\|7#10000`
+
+  Lv2: valueParam `1#500\|2#10000\|7#10000`
+
+  Lv3: valueParam `1#500\|2#10000\|7#10000`
+
+  Lv4: valueParam `1#500\|2#10000\|7#10000`
+
+  Lv5: valueParam `1#500\|2#10000\|7#10000`
 
   </details>
 
@@ -86,34 +153,58 @@ Shields and heals all allies, and grants them 1 Light Mark.
 
   </details>
 
-- **Shield** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Final] Exclusive - shield*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration | shield |
-  |---|---|---|
-  | 1 | 10 s | 5% of MAXHP[0] of self |
-  | 2 | 10 s | 5% of MAXHP[0] of self |
-  | 3 | 10 s | 5% of MAXHP[0] of self |
-  | 4 | 10 s | 5% of MAXHP[0] of self |
-  | 5 | 10 s | 5% of MAXHP[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 
-  element `500367006` (ConfigTShieldElementParams) · combineType Cover, elementType ShieldElement
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
 
-  shield: formula 104 `(self.MAXHP[0]*A)/10000`
+  </details>
 
-  duration: formula 12 `B` (ms)
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  Lv1: valueParam `1#500\|2#10000\|7#10000`
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
 
-  Lv2: valueParam `1#500\|2#10000\|7#10000`
+  <details><summary>raw data</summary>
 
-  Lv3: valueParam `1#500\|2#10000\|7#10000`
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
 
-  Lv4: valueParam `1#500\|2#10000\|7#10000`
+  duration: formula 5 `A` (ms)
 
-  Lv5: valueParam `1#500\|2#10000\|7#10000`
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>
 
@@ -187,6 +278,40 @@ Rains down a dense barrage of beams, dealing Light DMG.
 **Cooldown in battle:** 17 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Light attribute] - freeze frame - 2f — [Final]*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `308051002` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Light Attribute] - Screen shake - Medium*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `30806302` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final Version] - Piercing Laser - laser hit*
@@ -268,6 +393,23 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Hit flash white — Character universal Lv1*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `1000` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ## World / fixed-slot skills
 
 ### 光-解密技能 — world skill: Attack
@@ -281,6 +423,23 @@ Light Puzzle Skill
 > Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Light Attribute Decryption — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045008` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ### 关卡解密瞬移 — world skill: Support
 
@@ -344,9 +503,23 @@ After using a Kibo Special Skill, restores HP equal to 27% of this Kibo's ATK to
 
 > After using a Kibo Special Skill, restores HP equal to 27% of this Kibo's ATK to all allies.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Spreading Nectar — After casting a special skill, restore HP to the whole team equal to 20% of own ATK.*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510140302`
+  - then applies element `510140302`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510140301` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Restore HP to all allies equal to 20% of own Attack*

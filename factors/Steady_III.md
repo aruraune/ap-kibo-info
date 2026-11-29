@@ -14,9 +14,22 @@ Every 10s, increases this Kibo's ATK and DEF by 10% each for 5s.
 
 > Every 10s, increases this Kibo's ATK and DEF by 10% each for 5s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Break - Charge III — [Class Factor] Every 3 times damage is dealt, the next damage's break efficiency increases by 25%*
+  - then applies element `532064002`
+  - then applies element `532064003`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `532064001` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, combineNumber -1, elementType TriggerElement
+
+  </details>
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack increases by 10%, lasts 5s*

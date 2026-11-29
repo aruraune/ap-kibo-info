@@ -12,16 +12,14 @@ Increases allied Kibo's CRIT Rate by 8% and CRIT DMG by 20%. Does not stack.
 
 > Increases allied Kibo's CRIT Rate by 8% and CRIT DMG by 20%. Does not stack.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team Kibo crit rate +3.6%, crit damage +7.2%, non-stackable*
 
-  | Lv | duration |  |
+  | Lv | duration |
   |---|---|
-  | 1 | -0.001 s |  |
+  | 1 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 
@@ -36,7 +34,7 @@ Increases allied Kibo's CRIT Rate by 8% and CRIT DMG by 20%. Does not stack.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 720 |
+  | 1 | -1 (as stored) | 720 |
 
   <details><summary>raw data</summary>
 
@@ -45,6 +43,21 @@ Increases allied Kibo's CRIT Rate by 8% and CRIT DMG by 20%. Does not stack.
   amount: formula 5 `A`
 
   Lv1: valueParam `1#720\|2#0`
+
+  </details>
+
+- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Crit DMG +7.2% — Flash*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 720 |
+
+  <details><summary>raw data</summary>
+
+  element `533806003` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
 
   </details>
 

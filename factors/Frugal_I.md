@@ -16,20 +16,35 @@ After using a Kibo Skill, restores 0.6% of this Kibo's Max Energy.
 
 > After using a Kibo Skill, restores 0.6% of this Kibo's Max Energy.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Support - Energy Regen I — After using a Kibo skill, restore 1% of own max energy*
+  - condition 11 with param 13
+  - then applies element `532068002`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `532068001` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Restore 1% of max energy*
 
-  | Lv | duration |  |
-  |---|---|
-  | 1 | none |  |
+  | Lv | duration | cooldown change (SetCoolDown) |
+  |---|---|---|
+  | 1 | none | 0.6 × MAXSP[0] of self% |
 
   <details><summary>raw data</summary>
 
   element `532068002` (ConfigTSpElementParams) · maxCount -1, combineType Cover, elementType SpElement
+
+  cooldown change (SetCoolDown): formula 266 `(self.MAXSP[0]*A)/10000`
 
   Lv1: valueParam `1#60\|2#0`
 

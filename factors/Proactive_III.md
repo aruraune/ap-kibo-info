@@ -14,9 +14,21 @@ Every 10 times this Kibo deals DMG, increases its ATK by 17.5% for 8s. Does not 
 
 > Every 10 times this Kibo deals DMG, increases its ATK by 17.5% for 8s. Does not stack.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): After triggering Break, ATK increases by 40%, lasts until the end of battle, does not stack*
+  - then applies element `532061002`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `532061001` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack +40%, lasts until the end of battle*

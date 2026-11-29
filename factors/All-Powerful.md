@@ -14,7 +14,28 @@ Increases this Kibo's All Elemental DMG by 12.5% and reduces All Elemental DMG t
 
 > Increases this Kibo's All Elemental DMG by 12.5% and reduces All Elemental DMG taken by 12.5%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **NORMAL_SHOOTDMGUP +1250** (无属性伤害增幅) — `skillsub_attrup` `51#1250`
+- **FIRE_SHOOTDMGUP +1250** (火属性伤害增幅) — `skillsub_attrup` `52#1250`
+- **WIND_SHOOTDMGUP +1250** (风属性伤害增幅) — `skillsub_attrup` `53#1250`
+- **EARTH_SHOOTDMGUP +1250** (地属性伤害增幅) — `skillsub_attrup` `54#1250`
+- **WOOD_SHOOTDMGUP +1250** (木属性伤害增幅) — `skillsub_attrup` `55#1250`
+- **ICE_SHOOTDMGUP +1250** (冰属性伤害增幅) — `skillsub_attrup` `56#1250`
+- **WATER_SHOOTDMGUP +1250** (水属性伤害增幅) — `skillsub_attrup` `57#1250`
+- **ELEC_SHOOTDMGUP +1250** (雷属性伤害增幅) — `skillsub_attrup` `58#1250`
+- **LIGHT_SHOOTDMGUP +1250** (光属性伤害增幅) — `skillsub_attrup` `59#1250`
+- **DARK_SHOOTDMGUP +1250** (暗属性伤害增幅) — `skillsub_attrup` `60#1250`
+- **NORMAL_DEFENSE +1250** (无属性伤害减免) — `skillsub_attrup` `61#1250`
+- **FIRE_DEFENSE +1250** (火属性伤害减免) — `skillsub_attrup` `62#1250`
+- **WIND_DEFENSE +1250** (风属性伤害减免) — `skillsub_attrup` `63#1250`
+- **EARTH_DEFENSE +1250** (地属性伤害减免) — `skillsub_attrup` `64#1250`
+- **WOOD_DEFENSE +1250** (木属性伤害减免) — `skillsub_attrup` `65#1250`
+- **ICE_DEFENSE +1250** (冰属性伤害减免) — `skillsub_attrup` `66#1250`
+- **WATER_DEFENSE +1250** (水属性伤害减免) — `skillsub_attrup` `67#1250`
+- **ELEC_DEFENSE +1250** (雷属性伤害减免) — `skillsub_attrup` `68#1250`
+- **LIGHT_DEFENSE +1250** (光属性伤害减免) — `skillsub_attrup` `69#1250`
+- **DARK_DEFENSE +1250** (暗属性伤害减免) — `skillsub_attrup` `70#1250`
 
 ## Kibo that list it
 

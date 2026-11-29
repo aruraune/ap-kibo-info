@@ -14,5 +14,24 @@ Reduces this Kibo's DMG Taken by 4.2%.
 
 > Reduces this Kibo's DMG Taken by 4.2%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **SUFFER_DMGDOWN +420** (受伤减免) — `skillsub_attrup` `22#420`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **SUFFER_DMGDOWN set to** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Damage Reduction I — Damage Reduction +10%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 1000 |
+
+  <details><summary>raw data</summary>
+
+  element `533025001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SUFFER_DMGDOWN, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 

@@ -30,90 +30,92 @@ Attacks enemies repeatedly, dealing Dark DMG. Also increases Dark allies' ATK an
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet Nebulion Nebula Barrage damage — 20%*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle Gamepad Vibration - Pet - break Startup — L3, 0.5s*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 77.3% of ATK[0] of self |
-  | 2 | none | 92.7% of ATK[0] of self |
-  | 3 | none | 115.9% of ATK[0] of self |
-  | 4 | none | 139.1% of ATK[0] of self |
-  | 5 | none | 154.6% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
 
   <details><summary>raw data</summary>
 
-  element `500220002` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#7730\|2#0\|7#10000`
-
-  Lv2: valueParam `1#9270\|2#0\|7#10000`
-
-  Lv3: valueParam `1#11590\|2#0\|7#10000`
-
-  Lv4: valueParam `1#13910\|2#0\|7#10000`
-
-  Lv5: valueParam `1#15460\|2#0\|7#10000`
+  element `512003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
 
   </details>
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet Nebulion Nebula Barrage black hole final explosion — 40%*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 386.4% of ATK[0] of self |
-  | 2 | none | 463.7% of ATK[0] of self |
-  | 3 | none | 579.6% of ATK[0] of self |
-  | 4 | none | 695.6% of ATK[0] of self |
-  | 5 | none | 772.9% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
 
   <details><summary>raw data</summary>
 
-  element `500220004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#38640\|2#0\|7#10000`
-
-  Lv2: valueParam `1#46370\|2#0\|7#10000`
-
-  Lv3: valueParam `1#57960\|2#0\|7#10000`
-
-  Lv4: valueParam `1#69560\|2#0\|7#10000`
-
-  Lv5: valueParam `1#77290\|2#0\|7#10000`
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
 
   </details>
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet Nebulion Nebula Barrage black hole collision continuous damage — 5%*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 85.9% of ATK[0] of self |
-  | 2 | none | 103% of ATK[0] of self |
-  | 3 | none | 128.8% of ATK[0] of self |
-  | 4 | none | 154.6% of ATK[0] of self |
-  | 5 | none | 171.7% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 
-  element `500220006` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
 
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  </details>
 
-  Lv1: valueParam `1#8590\|2#0\|7#10000`
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  Lv2: valueParam `1#10300\|2#0\|7#10000`
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
 
-  Lv3: valueParam `1#12880\|2#0\|7#10000`
+  <details><summary>raw data</summary>
 
-  Lv4: valueParam `1#15460\|2#0\|7#10000`
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
 
-  Lv5: valueParam `1#17170\|2#0\|7#10000`
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>
 
@@ -146,6 +148,146 @@ Attacks enemies repeatedly, dealing Dark DMG. Also increases Dark allies' ATK an
 
   </details>
 
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet Nebulion Nebula Barrage damage — 20%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 77.3% of ATK[0] of self |
+  | 2 | none | 92.7% of ATK[0] of self |
+  | 3 | none | 115.9% of ATK[0] of self |
+  | 4 | none | 139.1% of ATK[0] of self |
+  | 5 | none | 154.6% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500220002` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#7730\|2#0\|7#10000`
+
+  Lv2: valueParam `1#9270\|2#0\|7#10000`
+
+  Lv3: valueParam `1#11590\|2#0\|7#10000`
+
+  Lv4: valueParam `1#13910\|2#0\|7#10000`
+
+  Lv5: valueParam `1#15460\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet Nebulion Nebula Barrage black hole collision continuous damage — 5%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 85.9% of ATK[0] of self |
+  | 2 | none | 103% of ATK[0] of self |
+  | 3 | none | 128.8% of ATK[0] of self |
+  | 4 | none | 154.6% of ATK[0] of self |
+  | 5 | none | 171.7% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500220006` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#8590\|2#0\|7#10000`
+
+  Lv2: valueParam `1#10300\|2#0\|7#10000`
+
+  Lv3: valueParam `1#12880\|2#0\|7#10000`
+
+  Lv4: valueParam `1#15460\|2#0\|7#10000`
+
+  Lv5: valueParam `1#17170\|2#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Nebulion Black Hole Small Screen Shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500220007` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **DARK_DEFENSE flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Dark Resistance Reduction*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 12 s | -80 |
+  | 2 | 12 s | -80 |
+  | 3 | 12 s | -80 |
+  | 4 | 12 s | -80 |
+  | 5 | 12 s | -80 |
+
+  <details><summary>raw data</summary>
+
+  element `500220026` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 10, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet Nebulion Nebula Barrage black hole final explosion — 40%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 386.4% of ATK[0] of self |
+  | 2 | none | 463.7% of ATK[0] of self |
+  | 3 | none | 579.6% of ATK[0] of self |
+  | 4 | none | 695.6% of ATK[0] of self |
+  | 5 | none | 772.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500220004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#38640\|2#0\|7#10000`
+
+  Lv2: valueParam `1#46370\|2#0\|7#10000`
+
+  Lv3: valueParam `1#57960\|2#0\|7#10000`
+
+  Lv4: valueParam `1#69560\|2#0\|7#10000`
+
+  Lv5: valueParam `1#77290\|2#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Nebulion Black Hole Screen Shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500220005` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ## Skills
 
 ### Darkness Laser — Skill
@@ -167,6 +309,23 @@ Fires a Dark Laser ahead, dealing continuous Dark DMG.
 **Cooldown in battle:** 30 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon - dark-attribute floating cannon laser bullet - damage — 2130% - dark attribute - magic*
@@ -217,6 +376,98 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Gathering Stars - What Trigger on Hit*
+  - condition 2 with param 509002304
+  - then applies element `509002303`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.5 s |
+  | 2 | 0.5 s |
+  | 3 | 0.5 s |
+  | 4 | 0.5 s |
+  | 5 | 0.5 s |
+
+  <details><summary>raw data</summary>
+
+  element `509002308` (ConfigTTriggerElementParams) · combineType Cover, combineNumber 1, exitBattleClear True, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Final] Gathering Stars - Trigger - Shadow Gate*
+  - condition 5 with param 509023
+  - then applies element `509002302`
+  - then applies element `509002301`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1000 s |
+  | 2 | 1000 s |
+  | 3 | 1000 s |
+  | 4 | 1000 s |
+  | 5 | 1000 s |
+
+  <details><summary>raw data</summary>
+
+  element `509002303` (ConfigTTriggerElementParams) · combineType Block, combineNumber 1, exitBattleClear True, elementType TriggerElement
+
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Gathering Stars - Clear Trigger - Shadow Gate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `509002302` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber 1, exitBattleClear True, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Switch Skill Index** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Final] Gathering Stars - Switch Sub-skill - Shadow Gate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `509002301` (ConfigTSwitchSkillIndexElementParams) · combineType Block, combineNumber 1, elementType SwitchSkillIndexElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon - Dark Attribute Floating Cannon Cluster Stars Converge Bullet - Damage — 17%-Dark element-Magic*
 
@@ -246,32 +497,95 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 
   </details>
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Dark Attribute Floating Cannon Cluster Stars Converge Small Derivation Large Bullet Damage — 35% - Dark attribute - Magic*
+- **Switch Skill Index** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Final] Gathering Stars - Switch Sub-skill - Basic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 34.1% of ATK[0] of self |
-  | 2 | none | 40.9% of ATK[0] of self |
-  | 3 | none | 51.1% of ATK[0] of self |
-  | 4 | none | 61.4% of ATK[0] of self |
-  | 5 | none | 68.2% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 
-  element `50902506` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `509002307` (ConfigTSwitchSkillIndexElementParams) · combineType Block, combineNumber 1, exitBattleClear True, elementType SwitchSkillIndexElement
 
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  </details>
 
-  Lv1: valueParam `1#3410\|2#0\|3#0\|7#10000`
+- **Trigger** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Final] Gathering Stars - Trigger - Charging Dark Star*
+  - condition 5 with param 509023
+  - then applies element `509002305`
+  - then applies element `509002306`
 
-  Lv2: valueParam `1#4090\|2#0\|3#0\|7#10000`
+  | Lv | duration |
+  |---|---|
+  | 1 | 1000 s |
+  | 2 | 1000 s |
+  | 3 | 1000 s |
+  | 4 | 1000 s |
+  | 5 | 1000 s |
 
-  Lv3: valueParam `1#5110\|2#0\|3#0\|7#10000`
+  <details><summary>raw data</summary>
 
-  Lv4: valueParam `1#6140\|2#0\|3#0\|7#10000`
+  element `509002304` (ConfigTTriggerElementParams) · combineType Block, combineNumber 1, exitBattleClear True, elementType TriggerElement
 
-  Lv5: valueParam `1#6820\|2#0\|3#0\|7#10000`
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Gathering Stars - Clear Trigger - Charging Dark Star*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `509002305` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber 1, exitBattleClear True, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Switch Skill Index** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Final] Gathering Stars - Switch Sub-skill - Charging Dark Star*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `509002306` (ConfigTSwitchSkillIndexElementParams) · combineType Block, combineNumber 1, exitBattleClear True, elementType SwitchSkillIndexElement
+
+  </details>
+
+- **Immune** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Gathering Stars - Clear Switch Sub-skill*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `509002310` (ConfigTImmuneElementParams) · combineType Coexist, combineNumber 1, exitBattleClear True, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>
 
@@ -305,60 +619,48 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
   </details>
 
 - **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Floating Cannon - Stars Converge - Roller Bullet 1 - Damage*
+  *Developer note (machine-translated): [Final] Dark Attribute Floating Cannon Cluster Stars Converge Small Derivation Large Bullet Damage — 35% - Dark attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 8.5% of ATK[0] of self |
-  | 2 | none | 10.2% of ATK[0] of self |
-  | 3 | none | 12.8% of ATK[0] of self |
-  | 4 | none | 15.3% of ATK[0] of self |
-  | 5 | none | 17% of ATK[0] of self |
+  | 1 | none | 34.1% of ATK[0] of self |
+  | 2 | none | 40.9% of ATK[0] of self |
+  | 3 | none | 51.1% of ATK[0] of self |
+  | 4 | none | 61.4% of ATK[0] of self |
+  | 5 | none | 68.2% of ATK[0] of self |
 
   <details><summary>raw data</summary>
 
-  element `509002312` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `50902506` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-  Lv1: valueParam `1#850\|2#0\|3#0\|7#10000`
+  Lv1: valueParam `1#3410\|2#0\|3#0\|7#10000`
 
-  Lv2: valueParam `1#1020\|2#0\|3#0\|7#10000`
+  Lv2: valueParam `1#4090\|2#0\|3#0\|7#10000`
 
-  Lv3: valueParam `1#1280\|2#0\|3#0\|7#10000`
+  Lv3: valueParam `1#5110\|2#0\|3#0\|7#10000`
 
-  Lv4: valueParam `1#1530\|2#0\|3#0\|7#10000`
+  Lv4: valueParam `1#6140\|2#0\|3#0\|7#10000`
 
-  Lv5: valueParam `1#1700\|2#0\|3#0\|7#10000`
+  Lv5: valueParam `1#6820\|2#0\|3#0\|7#10000`
 
   </details>
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Stars Converge - Roller Bullet 2 - Damage*
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 12.8% of ATK[0] of self |
-  | 2 | none | 15.3% of ATK[0] of self |
-  | 3 | none | 19.2% of ATK[0] of self |
-  | 4 | none | 23% of ATK[0] of self |
-  | 5 | none | 25.6% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
   <details><summary>raw data</summary>
 
-  element `509002313` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#1280\|2#0\|3#0\|7#10000`
-
-  Lv2: valueParam `1#1530\|2#0\|3#0\|7#10000`
-
-  Lv3: valueParam `1#1920\|2#0\|3#0\|7#10000`
-
-  Lv4: valueParam `1#2300\|2#0\|3#0\|7#10000`
-
-  Lv5: valueParam `1#2560\|2#0\|3#0\|7#10000`
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -446,6 +748,64 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
   Lv4: valueParam `1#4600\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#5110\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Floating Cannon - Stars Converge - Roller Bullet 1 - Damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 8.5% of ATK[0] of self |
+  | 2 | none | 10.2% of ATK[0] of self |
+  | 3 | none | 12.8% of ATK[0] of self |
+  | 4 | none | 15.3% of ATK[0] of self |
+  | 5 | none | 17% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `509002312` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#850\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#1020\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#1280\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#1530\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#1700\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Stars Converge - Roller Bullet 2 - Damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 12.8% of ATK[0] of self |
+  | 2 | none | 15.3% of ATK[0] of self |
+  | 3 | none | 19.2% of ATK[0] of self |
+  | 4 | none | 23% of ATK[0] of self |
+  | 5 | none | 25.6% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `509002313` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#1280\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#1530\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#1920\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#2300\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#2560\|2#0\|3#0\|7#10000`
 
   </details>
 
@@ -592,22 +952,35 @@ After using a Kibo Special Skill, has a 20% chance to inflict a random effect fr
 
 > After using a Kibo Special Skill, has a 20% chance to inflict a random effect from "Poison", "Laceration", "Freeze", and "Paralysis".
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Chaos Nebula — After casting a special skill, there is a 20% chance to randomly apply 1 of the following effects: Poison, Burn, Bleed, Freeze, Paralysis.*
+  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>8000,1,0)`
+  - then applies element `510160402`
 
-  | Lv | duration |  |
+  | Lv | duration |
   |---|---|
-  | 1 | -0.001 s |  |
+  | 1 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 
   element `510160401` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
 
   Lv1: valueParam `1#0\|2#0`
+
+  </details>
+
+- **Conditional Selection** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Select Element*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1.0 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510160402` (ConfigTConditionalSelectionElementParams) · maxCount -1, combineType Cover, elementType ConditionalSelectionElement
 
   </details>
 
@@ -621,9 +994,23 @@ After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dea
 
 > After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dealt by 14% for 15s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Dark Matter — After using a special skill, self and partner gain minor Dark damage boost.*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510131202`
+  - then applies element `510131202`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510131201` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Self and partner gain 10% Dark damage boost for 15s.*

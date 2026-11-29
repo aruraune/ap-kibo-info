@@ -14,9 +14,22 @@ Increases the Wind DMG of this Kibo and its partner by 20%.
 
 > Increases the Wind DMG of this Kibo and its partner by 20%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Increases the Wind attribute and movement speed of self and partner*
+  - then applies element `536017001`
+  - then applies element `536017001`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `536017003` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wind Spirit Haste — Wind damage of self and partner +10%*

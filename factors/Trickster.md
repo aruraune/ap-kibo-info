@@ -14,9 +14,22 @@ When this Kibo deals DMG, has a 5% chance to reduce enemy DEF by 17% for 10s.
 
 > When this Kibo deals DMG, has a 5% chance to reduce enemy DEF by 17% for 10s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Nourish — When dealing damage, 5% chance to apply Defense Down to the target;*
+  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>9500,1,0)`
+  - then applies element `536003002`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `536003001` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Defense decreases by 10%, lasts 10s*

@@ -16,6 +16,36 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Flying Leaf - damage — 20% - Wood attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 20% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `505001201` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Energy Shot — Skill
 
 id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
@@ -25,6 +55,51 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 > Fires 1 Energy Shot that homes in on enemies and deals Wood DMG equal to 160% of ATK.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50500312` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Energy Orb Rework - damage — 12.5% - Wood attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 12.5% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50513101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 ## Scattershot — slot 3
 
@@ -40,6 +115,19 @@ For a short time, attacks continuously fire seeds at enemies, dealing Wood DMG o
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Scattering Thorns - Bullet Damage — 77%-Wood element-Magic*
 
@@ -54,6 +142,21 @@ For a short time, attacks continuously fire seeds at enemies, dealing Wood DMG o
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   Lv1: valueParam `1#3900\|2#0\|7#10000`
+
+  </details>
+
+- **SUFFER_DMGDOWN flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): General-stackable vulnerability*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | -10000% of ELEMENT_LAYERS[500518022] of target |
+
+  <details><summary>raw data</summary>
+
+  element `500518022` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 150, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 115 `target.ELEMENT_LAYERS[H]*I`
 
   </details>
 
@@ -67,6 +170,32 @@ For a short time, attacks continuously fire seeds at enemies. On hit, deals Wood
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Trigger** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Mark element — No effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 9 s |
+
+  <details><summary>raw data</summary>
+
+  element `500516015` (ConfigTTriggerElementParams) · combineType Coexist, combineNumber -1, elementType TriggerElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Scattering Thorns - Bullet Damage — 77%-Wood element-Magic*
 
@@ -84,6 +213,21 @@ For a short time, attacks continuously fire seeds at enemies. On hit, deals Wood
 
   </details>
 
+- **SUFFER_DMGDOWN flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): General-stackable vulnerability*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | -10000% of ELEMENT_LAYERS[500518022] of target |
+
+  <details><summary>raw data</summary>
+
+  element `500518022` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 150, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 115 `target.ELEMENT_LAYERS[H]*I`
+
+  </details>
+
 ## Trait — Arena Trait
 
 id `51020518` · JP 特性 · internal 森浮浮特性
@@ -94,12 +238,67 @@ Increases this Kibo's ATK based on its distance to the nearest enemy.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Area** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Forest Float - Check nearby hostile targets - 1*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510205184` (ConfigTAreaElementParams) · combineType Cover, elementType Area
+
+  </details>
+
+- **Area** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Forest Float - Check nearby hostile targets - 2*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510205185` (ConfigTAreaElementParams) · combineType Cover, elementType Area
+
+  </details>
+
+- **Area** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Forest Float - Check nearby hostile targets - 3*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510205186` (ConfigTAreaElementParams) · combineType Cover, elementType Area
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Forest Float - Trigger own passive attack boost*
+  - then applies element `510205181`
+  - then applies element `510205182`
+  - then applies element `510205183`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510205171` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK increase when far from enemies-1 — ATK increased by 10%*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 10% |
+  | 1 | -1 (as stored) | 10% |
 
   <details><summary>raw data</summary>
 
@@ -116,7 +315,7 @@ Increases this Kibo's ATK based on its distance to the nearest enemy.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 10% |
+  | 1 | -1 (as stored) | 10% |
 
   <details><summary>raw data</summary>
 
@@ -133,7 +332,7 @@ Increases this Kibo's ATK based on its distance to the nearest enemy.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 10% |
+  | 1 | -1 (as stored) | 10% |
 
   <details><summary>raw data</summary>
 

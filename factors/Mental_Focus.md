@@ -12,5 +12,8 @@ Reduces this Kibo's Movement Speed by 20% and increases this Kibo's CRIT Rate by
 
 > Reduces this Kibo's Movement Speed by 20% and increases this Kibo's CRIT Rate by 17%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **WALK_SPEED_WORLD +-2000** (战斗外走路速度) — `skillsub_attrup` `35#-2000`
+- **CRI +2400** (暴击率) — `skillsub_attrup` `7#2400`
 

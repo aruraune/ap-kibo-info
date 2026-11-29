@@ -14,7 +14,11 @@ Increases this Kibo's HP by 3%, CRIT Rate by 8%, and EX Power by 300.
 
 > Increases this Kibo's HP by 3%, CRIT Rate by 8%, and EX Power by 300.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **PER_MAXHP +3%** (生命上限_百分比) — `skillsub_attrup` `1005#300`
+- **CRI +800** (暴击率) — `skillsub_attrup` `7#800`
+- **MASTERY +300** (超限强度) — `skillsub_attrup` `229#300`
 
 ## Kibo that list it
 

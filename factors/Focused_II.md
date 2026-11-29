@@ -16,9 +16,22 @@ After gaining a Mark, increases this Kibo's EX DMG by 23.4% for 15s. Does not st
 
 > After gaining a Mark, increases this Kibo's EX DMG by 23.4% for 15s. Does not stack.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): ATK - Harmonic Burst II — After gaining a mark, Overlimit DMG Bonus increases by 45% for 15s, cannot stack*
+  - condition 8 with param 41
+  - then applies element `532054002`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `532054001` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 532054 - Overlimit intensity increased*

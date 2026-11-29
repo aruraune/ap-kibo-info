@@ -14,7 +14,27 @@ Increases this Kibo's EX Power by 200 and CRIT Rate by 4.5%.
 
 > Increases this Kibo's EX Power by 200 and CRIT Rate by 4.5%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **MASTERY +200** (超限强度) — `skillsub_attrup` `229#200`
+- **CRI +450** (暴击率) — `skillsub_attrup` `7#450`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **MASTERY set to** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Tuning Crit Boost II — Tuning Intensity +2%, Crit +2%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | none | 0.02 |
+
+  <details><summary>raw data</summary>
+
+  element `533098001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID MASTERY, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
 
 ## Kibo that list it
 

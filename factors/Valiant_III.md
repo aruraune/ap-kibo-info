@@ -14,7 +14,28 @@ Increases this Kibo's ATK and CRIT Rate by 2.4% each, and CRIT DMG by 2.4%.
 
 > Increases this Kibo's ATK and CRIT Rate by 2.4% each, and CRIT DMG by 2.4%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **PER_ATK +2.4%** (攻击_百分比) — `skillsub_attrup` `1001#240`
+- **CRI +240** (暴击率) — `skillsub_attrup` `7#240`
+- **CRI_DMG +240** (暴击伤害) — `skillsub_attrup` `8#240`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **BREAK_VALUE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Break III — Break +30*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 30 |
+
+  <details><summary>raw data</summary>
+
+  element `533054001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID BREAK_VALUE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
 
 ## Kibo that list it
 

@@ -26,6 +26,129 @@ Creates a Bountiful Field that continuously heals all allies and increases their
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Area** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Goddess of Harvest] - Golden Domain*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 7.6 s |
+  | 2 | 7.6 s |
+  | 3 | 7.6 s |
+  | 4 | 7.6 s |
+  | 5 | 7.6 s |
+
+  <details><summary>raw data</summary>
+
+  element `500537001` (ConfigTAreaElementParams) · combineType Cover, elementType Area
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: block (阻挡)
+  *Developer note (machine-translated): Goddess of Harvest - Domain BUFF - Kibo effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `500537007` (ConfigTBuffElementParams) · combineType Block, combineNumber -1, elementType BuffElement
+
+  </details>
+
 - **Damage** · re-apply: block (阻挡)
   *Developer note (machine-translated): Goddess of Harvest - domain healing*
 
@@ -60,11 +183,11 @@ Creates a Bountiful Field that continuously heals all allies and increases their
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | min(7.5, 1.5 + 0.000171 × MAXHP[4] of source)% |
-  | 2 | -0.001 s | min(9, 1.5 + 0.000214 × MAXHP[4] of source)% |
-  | 3 | -0.001 s | min(11.3, 1.5 + 0.00028 × MAXHP[4] of source)% |
-  | 4 | -0.001 s | min(13.5, 1.5 + 0.000343 × MAXHP[4] of source)% |
-  | 5 | -0.001 s | min(15, 1.5 + 0.000386 × MAXHP[4] of source)% |
+  | 1 | -1 (as stored) | min(7.5, 1.5 + 0.000171 × MAXHP[4] of source)% |
+  | 2 | -1 (as stored) | min(9, 1.5 + 0.000214 × MAXHP[4] of source)% |
+  | 3 | -1 (as stored) | min(11.3, 1.5 + 0.00028 × MAXHP[4] of source)% |
+  | 4 | -1 (as stored) | min(13.5, 1.5 + 0.000343 × MAXHP[4] of source)% |
+  | 5 | -1 (as stored) | min(15, 1.5 + 0.000386 × MAXHP[4] of source)% |
 
   <details><summary>raw data</summary>
 
@@ -89,11 +212,11 @@ Creates a Bountiful Field that continuously heals all allies and increases their
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | min(18, 3.6 + 0.000411 × MAXHP[4] of source)% |
-  | 2 | -0.001 s | min(21.6, 3.6 + 0.000514 × MAXHP[4] of source)% |
-  | 3 | -0.001 s | min(27, 3.6 + 0.000669 × MAXHP[4] of source)% |
-  | 4 | -0.001 s | min(32.4, 3.6 + 0.000823 × MAXHP[4] of source)% |
-  | 5 | -0.001 s | min(36, 3.6 + 0.000926 × MAXHP[4] of source)% |
+  | 1 | -1 (as stored) | min(18, 3.6 + 0.000411 × MAXHP[4] of source)% |
+  | 2 | -1 (as stored) | min(21.6, 3.6 + 0.000514 × MAXHP[4] of source)% |
+  | 3 | -1 (as stored) | min(27, 3.6 + 0.000669 × MAXHP[4] of source)% |
+  | 4 | -1 (as stored) | min(32.4, 3.6 + 0.000823 × MAXHP[4] of source)% |
+  | 5 | -1 (as stored) | min(36, 3.6 + 0.000926 × MAXHP[4] of source)% |
 
   <details><summary>raw data</summary>
 
@@ -164,6 +287,23 @@ Fires a series of wind blades at the target, dealing Wind DMG.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ### Shadow Might — Skill
 
 id `509002` · JP 暗影の巨力 · internal 暗影巨力 · element Dark
@@ -183,6 +323,23 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 **Cooldown in battle:** 8 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Dark Soul Shadow Burst Formation - Damage — 35% - Dark attribute - Magic*
@@ -318,6 +475,23 @@ Ice Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Ice attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡-沟通-冰 — slot 508
 
 id `700106`
@@ -325,6 +499,23 @@ id `700106`
 *No in-game name or description: the game has no player text for this skill.*
 
 **Cooldown in battle:** 2 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Ice attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ### 宠物近战攻击通用瞬移技能 — slot 602
 
@@ -356,9 +547,23 @@ After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dea
 
 > After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dealt by 14% for 15s.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Dark Matter — After using a special skill, self and partner gain minor Dark damage boost.*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `510131202`
+  - then applies element `510131202`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510131201` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Self and partner gain 10% Dark damage boost for 15s.*

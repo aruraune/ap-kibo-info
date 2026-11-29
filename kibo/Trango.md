@@ -30,34 +30,49 @@ Deals Light DMG to nearby enemies and increases all allies' ATK. Also grants all
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Shield** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Trango - Echoing Trample - shield effect*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Taurick Echo buff*
 
-  | Lv | duration | shield |
-  |---|---|---|
-  | 1 | 10 s | 2.7% of MAXHP[0] of self |
-  | 2 | 10 s | 3.1% of MAXHP[0] of self |
-  | 3 | 10 s | 3.5% of MAXHP[0] of self |
-  | 4 | 10 s | 4% of MAXHP[0] of self |
-  | 5 | 10 s | 4.4% of MAXHP[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | 10 s |
+  | 2 | 10 s |
+  | 3 | 10 s |
+  | 4 | 10 s |
+  | 5 | 10 s |
 
   <details><summary>raw data</summary>
 
-  element `500206002` (ConfigTShieldElementParams) · combineType Cover, elementType ShieldElement
+  element `500206001` (ConfigTBuffElementParams) · combineType Cover, combineNumber 1, elementType BuffElement
 
-  shield: formula 104 `(self.MAXHP[0]*A)/10000`
+  </details>
 
-  duration: formula 12 `B` (ms)
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Trango - Echoing Trample - ATK increase based on own max HP — 8s*
 
-  Lv1: valueParam `1#270\|2#10000\|7#10000`
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | min(4.5, 0.9 + 0.000103 × MAXHP[4] of source)% |
+  | 2 | 8 s | min(5.4, 0.9 + 0.000129 × MAXHP[4] of source)% |
+  | 3 | 8 s | min(6.8, 0.9 + 0.000169 × MAXHP[4] of source)% |
+  | 4 | 8 s | min(8.1, 0.9 + 0.000206 × MAXHP[4] of source)% |
+  | 5 | 8 s | min(9, 0.9 + 0.000231 × MAXHP[4] of source)% |
 
-  Lv2: valueParam `1#310\|2#10000\|7#10000`
+  <details><summary>raw data</summary>
 
-  Lv3: valueParam `1#350\|2#10000\|7#10000`
+  element `500206013` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, checkType Away, elementType ChangePropertyElement
 
-  Lv4: valueParam `1#400\|2#10000\|7#10000`
+  amount: formula 2073 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)/10000`
 
-  Lv5: valueParam `1#440\|2#10000\|7#10000`
+  Lv1: valueParam `1#103\|2#450\|7#10000\|8#90`
+
+  Lv2: valueParam `1#129\|2#540\|7#10000\|8#90`
+
+  Lv3: valueParam `1#169\|2#680\|7#10000\|8#90`
+
+  Lv4: valueParam `1#206\|2#810\|7#10000\|8#90`
+
+  Lv5: valueParam `1#231\|2#900\|7#10000\|8#90`
 
   </details>
 
@@ -90,6 +105,145 @@ Deals Light DMG to nearby enemies and increases all allies' ATK. Also grants all
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Taurick Echo - screen shake — Ultimate screen shake X 14 ~0.8*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500206005` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Stack** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Light Attribute Resonance — Self*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `950` (ConfigTStackElementParams) · combineType Overlying, combineNumber 5, elementType StackElement, stackTextCount 10
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512002` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Shield** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Trango - Echoing Trample - shield effect*
+
+  | Lv | duration | shield |
+  |---|---|---|
+  | 1 | 10 s | 2.7% of MAXHP[0] of self |
+  | 2 | 10 s | 3.1% of MAXHP[0] of self |
+  | 3 | 10 s | 3.5% of MAXHP[0] of self |
+  | 4 | 10 s | 4% of MAXHP[0] of self |
+  | 5 | 10 s | 4.4% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500206002` (ConfigTShieldElementParams) · combineType Cover, elementType ShieldElement
+
+  shield: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  duration: formula 12 `B` (ms)
+
+  Lv1: valueParam `1#270\|2#10000\|7#10000`
+
+  Lv2: valueParam `1#310\|2#10000\|7#10000`
+
+  Lv3: valueParam `1#350\|2#10000\|7#10000`
+
+  Lv4: valueParam `1#400\|2#10000\|7#10000`
+
+  Lv5: valueParam `1#440\|2#10000\|7#10000`
+
+  </details>
+
 - **ATK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trango - Echoing Trample - damage boost effect — Effect is 1% of Trango's ATK +100*
 
@@ -116,35 +270,6 @@ Deals Light DMG to nearby enemies and increases all allies' ATK. Also grants all
   Lv4: valueParam `1#190\|2#0\|7#10000`
 
   Lv5: valueParam `1#210\|2#0\|7#10000`
-
-  </details>
-
-- **ATK +%** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Trango - Echoing Trample - ATK increase based on own max HP — 8s*
-
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | min(4.5, 0.9 + 0.000103 × MAXHP[4] of source)% |
-  | 2 | 8 s | min(5.4, 0.9 + 0.000129 × MAXHP[4] of source)% |
-  | 3 | 8 s | min(6.8, 0.9 + 0.000169 × MAXHP[4] of source)% |
-  | 4 | 8 s | min(8.1, 0.9 + 0.000206 × MAXHP[4] of source)% |
-  | 5 | 8 s | min(9, 0.9 + 0.000231 × MAXHP[4] of source)% |
-
-  <details><summary>raw data</summary>
-
-  element `500206013` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, checkType Away, elementType ChangePropertyElement
-
-  amount: formula 2073 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)/10000`
-
-  Lv1: valueParam `1#103\|2#450\|7#10000\|8#90`
-
-  Lv2: valueParam `1#129\|2#540\|7#10000\|8#90`
-
-  Lv3: valueParam `1#169\|2#680\|7#10000\|8#90`
-
-  Lv4: valueParam `1#206\|2#810\|7#10000\|8#90`
-
-  Lv5: valueParam `1#231\|2#900\|7#10000\|8#90`
 
   </details>
 
@@ -219,6 +344,23 @@ Fires a Piercing Laser at enemies, dealing Light DMG.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Light attribute] - freeze frame - 2f — [Final]*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `308051002` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] - pet damage - laser*
 
@@ -245,6 +387,25 @@ Fires a Piercing Laser at enemies, dealing Light DMG.
   Lv4: valueParam `1#3930\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#4370\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final Version] - Piercing Laser - laser hit*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 17% of ATK[0] of self |
+  | 2 | none | 17% of ATK[0] of self |
+  | 3 | none | 17% of ATK[0] of self |
+  | 4 | none | 17% of ATK[0] of self |
+  | 5 | none | 17% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `308051001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
 
   </details>
 
@@ -299,6 +460,23 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Hit flash white — Character universal Lv1*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `1000` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ## Mounted Skill
 
 ### Energy Saver — Mounted Skill
@@ -308,8 +486,6 @@ id `50020606` · JP 省エネ体質 · internal 驮驮龙-坐骑技能 · elemen
 Passive: Moving consumes no Fullness. Dashing consumes less Fullness.
 
 > Passive: Moving consumes no Fullness. Dashing consumes less Fullness.
-
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
 ## World / fixed-slot skills
 
@@ -324,6 +500,23 @@ Light Puzzle Skill
 > Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Light Attribute Decryption — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045008` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ### 关卡解密瞬移 — world skill: Support
 
@@ -387,8 +580,6 @@ Increases all allies' Light EX DMG by 22%.
 
 > Increases all allies' Light EX DMG by 22%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **MASTERY +%** · re-apply: overwrite (覆盖)
@@ -396,7 +587,7 @@ Increases all allies' Light EX DMG by 22%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 22% |
+  | 1 | -1 (as stored) | 22% |
 
   <details><summary>raw data</summary>
 

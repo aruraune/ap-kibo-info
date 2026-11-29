@@ -16,9 +16,23 @@ When this Kibo uses its Kibo Special Skill, restores 1% of each ally's Max HP to
 
 > When this Kibo uses its Kibo Special Skill, restores 1% of each ally's Max HP to that ally.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Heal - Final Healing I — When using ultimate, restore 1% max HP to the whole team*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `532101002`
+  - then applies element `532101002`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `532101001` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  </details>
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Restore 1% Max HP to all allies*

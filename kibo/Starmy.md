@@ -28,32 +28,344 @@ Fires starlight shots, dealing Light DMG to enemies. Consumes 1 Light Mark to de
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Starmy exclusive skill damage (small) — 70%*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 40.7% of ATK[0] of self |
-  | 2 | none | 48.9% of ATK[0] of self |
-  | 3 | none | 61.1% of ATK[0] of self |
-  | 4 | none | 73.3% of ATK[0] of self |
-  | 5 | none | 81.4% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
 
   <details><summary>raw data</summary>
 
-  element `500118002` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
 
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  </details>
 
-  Lv1: valueParam `1#4070\|2#0\|7#10000`
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 1 — Hang bell effect*
 
-  Lv2: valueParam `1#4890\|2#0\|7#10000`
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
 
-  Lv3: valueParam `1#6110\|2#0\|7#10000`
+  <details><summary>raw data</summary>
 
-  Lv4: valueParam `1#7330\|2#0\|7#10000`
+  element `520173028` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
 
-  Lv5: valueParam `1#8140\|2#0\|7#10000`
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 1 — Attach tail effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173029` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - clear all marks — Dispel Charge 2 and Charge 3*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.3 s |
+  | 2 | 0.3 s |
+  | 3 | 0.3 s |
+  | 4 | 0.3 s |
+  | 5 | 0.3 s |
+
+  <details><summary>raw data</summary>
+
+  element `520173034` (ConfigTImmuneElementParams) · combineType Cover, combineNumber -1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 2 — Attach tail effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173031` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 2 — Hang bell effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173030` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 3 — Hang bell effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173032` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 3 — Attach tail effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173033` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Self trigger 1 — Apply Charge 2 to self 20s after entering combat*
+  - then applies element `520173027`
+  - then applies element `520173030`
+  - then applies element `520173031`
+  - then applies element `500118007`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173007` (ConfigTTriggerElementParams) · combineType Cover, combineNumber -1, elementType TriggerElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Clear effect — Charge 2 dispels Charge 1*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.3 s |
+  | 2 | 0.3 s |
+  | 3 | 0.3 s |
+  | 4 | 0.3 s |
+  | 5 | 0.3 s |
+
+  <details><summary>raw data</summary>
+
+  element `520173027` (ConfigTImmuneElementParams) · combineType Cover, combineNumber -1, exitBattleClear True, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 1 — Attach trail effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173026` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+
+  </details>
+
+- **Switch Skill Index** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Exclusive skill switches to tier 2 — Permanent*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `500118007` (ConfigTSwitchSkillIndexElementParams) · combineType Cover, elementType SwitchSkillIndexElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Self trigger 2 — Apply Charge 3 to self 40s after entering combat*
+  - then applies element `520173032`
+  - then applies element `520173012`
+  - then applies element `520173033`
+  - then applies element `500118008`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173008` (ConfigTTriggerElementParams) · combineType Cover, combineNumber -1, elementType TriggerElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Clear effect — Charge 3 dispels Charge 2*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.3 s |
+  | 2 | 0.3 s |
+  | 3 | 0.3 s |
+  | 4 | 0.3 s |
+  | 5 | 0.3 s |
+
+  <details><summary>raw data</summary>
+
+  element `520173012` (ConfigTImmuneElementParams) · combineType Cover, combineNumber -1, exitBattleClear True, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Switch Skill Index** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Exclusive skill switches to tier 3 — Permanent*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `500118008` (ConfigTSwitchSkillIndexElementParams) · combineType Cover, elementType SwitchSkillIndexElement
+
+  </details>
+
+- **Switch Skill Index** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Exclusive skill switches to tier 1 — Permanent*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `500118009` (ConfigTSwitchSkillIndexElementParams) · combineType Cover, elementType SwitchSkillIndexElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>
 
@@ -86,6 +398,162 @@ Fires starlight shots, dealing Light DMG to enemies. Consumes 1 Light Mark to de
 
   </details>
 
+- **Consume Pack** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Consume 1 stack of Light Tuning — 1*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500118012` (ConfigTConsumePackElementParams) · combineType Coexist, elementType ConsumePackElement
+
+  </details>
+
+- **Buff** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Light attribute overdrive*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `999` (ConfigTBuffElementParams) · combineType Coexist, elementType BuffElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Light resonance overdrive trigger damage — 1hit*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
+  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
+  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
+  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
+  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
+
+  <details><summary>raw data</summary>
+
+  element `997` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 107205 `source.CONSUME_PACK_ELEMENT_COUNT [M]*source.ATK[0]*A/10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Light resonance overdrive trigger damage — True damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
+  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
+  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
+  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
+  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
+
+  <details><summary>raw data</summary>
+
+  element `996` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 107205 `source.CONSUME_PACK_ELEMENT_COUNT [M]*source.ATK[0]*A/10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Starmy exclusive skill damage (small) — 70%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 40.7% of ATK[0] of self |
+  | 2 | none | 48.9% of ATK[0] of self |
+  | 3 | none | 61.1% of ATK[0] of self |
+  | 4 | none | 73.3% of ATK[0] of self |
+  | 5 | none | 81.4% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500118002` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#4070\|2#0\|7#10000`
+
+  Lv2: valueParam `1#4890\|2#0\|7#10000`
+
+  Lv3: valueParam `1#6110\|2#0\|7#10000`
+
+  Lv4: valueParam `1#7330\|2#0\|7#10000`
+
+  Lv5: valueParam `1#8140\|2#0\|7#10000`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starmy exclusive skill trigger 1 — Self trigger*
+  - condition 2 with param 520173030
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.3 s |
+  | 2 | 0.3 s |
+  | 3 | 0.3 s |
+  | 4 | 0.3 s |
+  | 5 | 0.3 s |
+
+  <details><summary>raw data</summary>
+
+  element `500118004` (ConfigTTriggerElementParams) · combineType Cover, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starmy exclusive skill trigger 2 — Self trigger*
+  - condition 2 with param 520173032
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.3 s |
+  | 2 | 0.3 s |
+  | 3 | 0.3 s |
+  | 4 | 0.3 s |
+  | 5 | 0.3 s |
+
+  <details><summary>raw data</summary>
+
+  element `500118005` (ConfigTTriggerElementParams) · combineType Cover, combineNumber 1, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starmy exclusive skill trigger 3 — Self trigger*
+  - condition 2 with param 520173030
+  - condition 2 with param 520173032
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.3 s |
+  | 2 | 0.3 s |
+  | 3 | 0.3 s |
+  | 4 | 0.3 s |
+  | 5 | 0.3 s |
+
+  <details><summary>raw data</summary>
+
+  element `500118006` (ConfigTTriggerElementParams) · combineType Cover, combineNumber 1, elementType TriggerElement
+
+  </details>
+
 ## Skills
 
 ### Celestial Light Rain — Skill
@@ -107,6 +575,40 @@ Rains down a dense barrage of beams, dealing Light DMG.
 **Cooldown in battle:** 17 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Light attribute] - freeze frame - 2f — [Final]*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `308051002` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Light Attribute] - Screen shake - Medium*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `30806302` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final Version] - Piercing Laser - laser hit*
@@ -186,6 +688,23 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 
   </details>
 
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Light energy orb - \|freeze frame\| 2f — Freeze frame*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `308011002` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
 ## Co-op Attack
 
 ### Starmy's Claw Strike — Co-op Attack
@@ -237,6 +756,368 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 1 — Hang bell effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173028` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 1 — Attach tail effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173029` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - clear all marks — Dispel Charge 2 and Charge 3*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.3 s |
+  | 2 | 0.3 s |
+  | 3 | 0.3 s |
+  | 4 | 0.3 s |
+  | 5 | 0.3 s |
+
+  <details><summary>raw data</summary>
+
+  element `520173034` (ConfigTImmuneElementParams) · combineType Cover, combineNumber -1, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 2 — Attach tail effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173031` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 2 — Hang bell effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173030` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 3 — Hang bell effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173032` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 3 — Attach tail effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173033` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Self trigger 1 — Apply Charge 2 to self 20s after entering combat*
+  - then applies element `520173027`
+  - then applies element `520173030`
+  - then applies element `520173031`
+  - then applies element `500118007`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173007` (ConfigTTriggerElementParams) · combineType Cover, combineNumber -1, elementType TriggerElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Clear effect — Charge 2 dispels Charge 1*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.3 s |
+  | 2 | 0.3 s |
+  | 3 | 0.3 s |
+  | 4 | 0.3 s |
+  | 5 | 0.3 s |
+
+  <details><summary>raw data</summary>
+
+  element `520173027` (ConfigTImmuneElementParams) · combineType Cover, combineNumber -1, exitBattleClear True, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 1 — Attach trail effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173026` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+
+  </details>
+
+- **Switch Skill Index** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Exclusive skill switches to tier 2 — Permanent*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `500118007` (ConfigTSwitchSkillIndexElementParams) · combineType Cover, elementType SwitchSkillIndexElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Self trigger 2 — Apply Charge 3 to self 40s after entering combat*
+  - then applies element `520173032`
+  - then applies element `520173012`
+  - then applies element `520173033`
+  - then applies element `500118008`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173008` (ConfigTTriggerElementParams) · combineType Cover, combineNumber -1, elementType TriggerElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Clear effect — Charge 3 dispels Charge 2*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.3 s |
+  | 2 | 0.3 s |
+  | 3 | 0.3 s |
+  | 4 | 0.3 s |
+  | 5 | 0.3 s |
+
+  <details><summary>raw data</summary>
+
+  element `520173012` (ConfigTImmuneElementParams) · combineType Cover, combineNumber -1, exitBattleClear True, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Switch Skill Index** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Exclusive skill switches to tier 3 — Permanent*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `500118008` (ConfigTSwitchSkillIndexElementParams) · combineType Cover, elementType SwitchSkillIndexElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Starmy exclusive skill damage (large) — 70%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 70% of ATK[0] of self |
+  | 2 | none | 70% of ATK[0] of self |
+  | 3 | none | 70% of ATK[0] of self |
+  | 4 | none | 70% of ATK[0] of self |
+  | 5 | none | 70% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500118003` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
+
+- **Consume Pack** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Consume 1 stack of Light Tuning — 1*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500118012` (ConfigTConsumePackElementParams) · combineType Coexist, elementType ConsumePackElement
+
+  </details>
+
+- **Buff** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Light attribute overdrive*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `999` (ConfigTBuffElementParams) · combineType Coexist, elementType BuffElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Light resonance overdrive trigger damage — 1hit*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
+  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
+  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
+  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
+  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
+
+  <details><summary>raw data</summary>
+
+  element `997` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 107205 `source.CONSUME_PACK_ELEMENT_COUNT [M]*source.ATK[0]*A/10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Light resonance overdrive trigger damage — True damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
+  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
+  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
+  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
+  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
+
+  <details><summary>raw data</summary>
+
+  element `996` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 107205 `source.CONSUME_PACK_ELEMENT_COUNT [M]*source.ATK[0]*A/10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Starmy exclusive skill damage (small) — 70%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 70% of ATK[0] of self |
+  | 2 | none | 70% of ATK[0] of self |
+  | 3 | none | 70% of ATK[0] of self |
+  | 4 | none | 70% of ATK[0] of self |
+  | 5 | none | 70% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500118002` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
+
 ## World / fixed-slot skills
 
 ### 光-解密技能 — world skill: Attack
@@ -250,6 +1131,23 @@ Light Puzzle Skill
 > Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Light Attribute Decryption — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045008` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ### 关卡解密瞬移 — world skill: Support
 
@@ -313,7 +1211,201 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 
 > Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starlight" adds 6 starlight shots when using a Kibo Special Skill. After using the skill, removes all "Starlight" stacks.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Encapsulation — Contains 5 buffs*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173006` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Self trigger 1 — Apply Charge 2 to self 20s after entering combat*
+  - then applies element `520173027`
+  - then applies element `520173030`
+  - then applies element `520173031`
+  - then applies element `500118007`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173007` (ConfigTTriggerElementParams) · combineType Cover, combineNumber -1, elementType TriggerElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Clear effect — Charge 2 dispels Charge 1*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.3 s |
+
+  <details><summary>raw data</summary>
+
+  element `520173027` (ConfigTImmuneElementParams) · combineType Cover, combineNumber -1, exitBattleClear True, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 1 — Attach trail effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173026` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 1 — Hang bell effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173028` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 1 — Attach tail effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173029` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 2 — Hang bell effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173030` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 2 — Attach tail effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173031` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Switch Skill Index** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Exclusive skill switches to tier 2 — Permanent*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `500118007` (ConfigTSwitchSkillIndexElementParams) · combineType Cover, elementType SwitchSkillIndexElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Self trigger 2 — Apply Charge 3 to self 40s after entering combat*
+  - then applies element `520173032`
+  - then applies element `520173012`
+  - then applies element `520173033`
+  - then applies element `500118008`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173008` (ConfigTTriggerElementParams) · combineType Cover, combineNumber -1, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 3 — Hang bell effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173032` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Clear effect — Charge 3 dispels Charge 2*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.3 s |
+
+  <details><summary>raw data</summary>
+
+  element `520173012` (ConfigTImmuneElementParams) · combineType Cover, combineNumber -1, exitBattleClear True, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Starlight - Charge 3 — Attach tail effect*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520173033` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Switch Skill Index** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Exclusive skill switches to tier 3 — Permanent*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `500118008` (ConfigTSwitchSkillIndexElementParams) · combineType Cover, elementType SwitchSkillIndexElement
+
+  </details>
 
 [other Kibo with this trait](../traits/Starlight_520173.md)
 

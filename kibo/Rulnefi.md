@@ -28,6 +28,218 @@ Plays a melody of lightning, increasing Lightning DMG dealt by other allies. Als
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Immune to own attack buff*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 10.1 s |
+  | 2 | 10.1 s |
+  | 3 | 10.1 s |
+  | 4 | 10.1 s |
+  | 5 | 10.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `500166005` (ConfigTImmuneElementParams) · combineType Cover, combineNumber 1, exitBattleClear True, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Attack buff persistent effect loop playback*
+  - then applies element `500166007`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 10 s |
+  | 2 | 10 s |
+  | 3 | 10 s |
+  | 4 | 10 s |
+  | 5 | 10 s |
+
+  <details><summary>raw data</summary>
+
+  element `500166006` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Attack buff persistent display buff*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `500166007` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **ELEC_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Increase lightning-type damage bonus — Exclusive 1*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 150 + 40% of MASTERY[4] of source |
+  | 2 | 16 s | 150 + 50% of MASTERY[4] of source |
+  | 3 | 16 s | 150 + 65.33% of MASTERY[4] of source |
+  | 4 | 16 s | 150 + 80% of MASTERY[4] of source |
+  | 5 | 16 s | 150 + 90% of MASTERY[4] of source |
+
+  <details><summary>raw data</summary>
+
+  element `500166010` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 2051 `(source.MASTERY[4]*A)/10000+H`
+
+  Lv1: valueParam `1#4000\|2#750\|7#10000\|8#150`
+
+  Lv2: valueParam `1#5000\|2#900\|7#10000\|8#150`
+
+  Lv3: valueParam `1#6533\|2#1130\|7#10000\|8#150`
+
+  Lv4: valueParam `1#8000\|2#1350\|7#10000\|8#150`
+
+  Lv5: valueParam `1#9000\|2#1500\|7#10000\|8#150`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Stack** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Lightning element resonance — Self*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `250` (ConfigTStackElementParams) · combineType Overlying, combineNumber 5, elementType StackElement, stackTextCount 10
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **CRI_DMG flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Lightning element resonance Crit DMG increase*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 40 |
+  | 2 | -1 (as stored) | 40 |
+  | 3 | -1 (as stored) | 40 |
+  | 4 | -1 (as stored) | 40 |
+  | 5 | -1 (as stored) | 40 |
+
+  <details><summary>raw data</summary>
+
+  element `253` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **CRI flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Lightning element resonance Crit Rate increase*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 20 |
+  | 2 | -1 (as stored) | 20 |
+  | 3 | -1 (as stored) | 20 |
+  | 4 | -1 (as stored) | 20 |
+  | 5 | -1 (as stored) | 20 |
+
+  <details><summary>raw data</summary>
+
+  element `252` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
 - **CRI_DMG +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Increase crit damage — Exclusive 1*
 
@@ -86,35 +298,6 @@ Plays a melody of lightning, increasing Lightning DMG dealt by other allies. Als
 
   </details>
 
-- **ELEC_SHOOTDMGUP flat +** · re-apply: stack (叠加)
-  *Developer note (machine-translated): Increase lightning-type damage bonus — Exclusive 1*
-
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 150 + 40% of MASTERY[4] of source |
-  | 2 | 16 s | 150 + 50% of MASTERY[4] of source |
-  | 3 | 16 s | 150 + 65.33% of MASTERY[4] of source |
-  | 4 | 16 s | 150 + 80% of MASTERY[4] of source |
-  | 5 | 16 s | 150 + 90% of MASTERY[4] of source |
-
-  <details><summary>raw data</summary>
-
-  element `500166010` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-
-  amount: formula 2051 `(source.MASTERY[4]*A)/10000+H`
-
-  Lv1: valueParam `1#4000\|2#750\|7#10000\|8#150`
-
-  Lv2: valueParam `1#5000\|2#900\|7#10000\|8#150`
-
-  Lv3: valueParam `1#6533\|2#1130\|7#10000\|8#150`
-
-  Lv4: valueParam `1#8000\|2#1350\|7#10000\|8#150`
-
-  Lv5: valueParam `1#9000\|2#1500\|7#10000\|8#150`
-
-  </details>
-
 ## Skills
 
 ### Lightning Orb Volley — Skill
@@ -136,6 +319,23 @@ Fires a series of small Thunder Balls, dealing Lightning DMG to enemies.
 **Cooldown in battle:** 1 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon - Electric Shot - Damage — 7%*
@@ -342,8 +542,6 @@ Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and par
 
 > Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and partner by 13%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
@@ -351,7 +549,7 @@ Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and par
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -1000 |
+  | 1 | -1 (as stored) | -1000 |
 
   <details><summary>raw data</summary>
 
@@ -368,7 +566,7 @@ Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and par
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 13% |
+  | 1 | -1 (as stored) | 13% |
 
   <details><summary>raw data</summary>
 

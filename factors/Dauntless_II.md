@@ -16,33 +16,14 @@ Increases this Kibo's Kibo Special Skill CRIT Rate by 8% and CRIT DMG by 17%.
 
 > Increases this Kibo's Kibo Special Skill CRIT Rate by 8% and CRIT DMG by 17%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
-
-- **CRI flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): ATK - Break Edge II — [Class Factor] Skill Damage's Crit increases by 6%*
-
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -0.001 s | 800 |
-
-  <details><summary>raw data</summary>
-
-  element `532048001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 6, frequency -1, frequencyType CauseDmgCount, attributeID CRI, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
-
-  amount: formula 5 `A`
-
-  Lv1: valueParam `1#800\|2#0`
-
-  </details>
 
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK - Break Edge II — [Class Factor] Skill Damage's Crit DMG increases by 40%*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1700 |
+  | 1 | -1 (as stored) | 1700 |
 
   <details><summary>raw data</summary>
 
@@ -51,6 +32,23 @@ Increases this Kibo's Kibo Special Skill CRIT Rate by 8% and CRIT DMG by 17%.
   amount: formula 5 `A`
 
   Lv1: valueParam `1#1700\|2#0`
+
+  </details>
+
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): ATK - Break Edge II — [Class Factor] Skill Damage's Crit increases by 6%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 800 |
+
+  <details><summary>raw data</summary>
+
+  element `532048001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 6, frequency -1, frequencyType CauseDmgCount, attributeID CRI, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#800\|2#0`
 
   </details>
 

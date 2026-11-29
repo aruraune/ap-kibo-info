@@ -10,8 +10,6 @@ Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
 > Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
@@ -19,7 +17,7 @@ Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 550 |
+  | 1 | -1 (as stored) | 550 |
 
   <details><summary>raw data</summary>
 
@@ -36,7 +34,7 @@ Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1300 |
+  | 1 | -1 (as stored) | 1300 |
 
   <details><summary>raw data</summary>
 

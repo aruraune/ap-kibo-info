@@ -14,7 +14,37 @@ Increases this Kibo's Skill Cooldown Efficiency by 10% and Energy Recovery Effic
 
 > Increases this Kibo's Skill Cooldown Efficiency by 10% and Energy Recovery Efficiency by 11%. The Energy Recovery Efficiency bonus does not apply in Kibo Duel.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **SPGETUP flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Energy recovery increased — Purple*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 1100 |
+
+  <details><summary>raw data</summary>
+
+  element `533809002` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **CD_SKILL flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Cooldown reduction +2.6% — Purple*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | -0.1 |
+
+  <details><summary>raw data</summary>
+
+  element `533809001` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID CD_SKILL, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
 
 ## Kibo that list it
 

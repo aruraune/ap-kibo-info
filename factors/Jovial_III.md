@@ -14,8 +14,6 @@ When an enemy becomes Broken, increases this Kibo's EX DMG by 100%.
 
 > When an enemy becomes Broken, increases this Kibo's EX DMG by 100%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **MASTERY +%** · re-apply: overwrite (覆盖)
@@ -23,7 +21,7 @@ When an enemy becomes Broken, increases this Kibo's EX DMG by 100%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 100% |
+  | 1 | -1 (as stored) | 100% |
 
   <details><summary>raw data</summary>
 

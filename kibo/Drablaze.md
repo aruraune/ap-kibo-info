@@ -28,6 +28,166 @@ Increases CRIT Rate and CRIT DMG for this Kibo and Fire partner. Then repeatedly
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512002` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Ground Slam Long Knockback damage — 5% Attack*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 135.7% of ATK[0] of self |
+  | 2 | none | 162.9% of ATK[0] of self |
+  | 3 | none | 203.6% of ATK[0] of self |
+  | 4 | none | 244.3% of ATK[0] of self |
+  | 5 | none | 271.5% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500766032` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#13570\|2#0`
+
+  Lv2: valueParam `1#16290\|2#0`
+
+  Lv3: valueParam `1#20360\|2#0`
+
+  Lv4: valueParam `1#24430\|2#0`
+
+  Lv5: valueParam `1#27150\|2#0`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Freeze Frame - 8/4 — 8-frame freeze/4 follow-up frames*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500766043` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Ground Slam Long Knockback damage — 5% Attack*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 67.9% of ATK[0] of self |
+  | 2 | none | 81.4% of ATK[0] of self |
+  | 3 | none | 101.8% of ATK[0] of self |
+  | 4 | none | 122.2% of ATK[0] of self |
+  | 5 | none | 135.7% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500766040` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#6790\|2#0`
+
+  Lv2: valueParam `1#8140\|2#0`
+
+  Lv3: valueParam `1#10180\|2#0`
+
+  Lv4: valueParam `1#12220\|2#0`
+
+  Lv5: valueParam `1#13570\|2#0`
+
+  </details>
+
+- **Fx** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Exclusive] - Ground slam screen shake — Y-axis*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500766031` (ConfigTFxElementParams) · combineType Cover, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Fx** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Exclusive] - Ground slam screen shake — Y-axis*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500766039` (ConfigTFxElementParams) · combineType Cover, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Fx** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Exclusive] - Ground slam screen shake — Y-axis*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500766037` (ConfigTFxElementParams) · combineType Cover, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Flamethrower damage — 5% Attack*
 
@@ -57,6 +217,23 @@ Increases CRIT Rate and CRIT DMG for this Kibo and Fire partner. Then repeatedly
 
   </details>
 
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Flamethrower freeze frames — 2 frames*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500766015` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Flamethrower damage — 5% Attack*
 
@@ -83,6 +260,23 @@ Increases CRIT Rate and CRIT DMG for this Kibo and Fire partner. Then repeatedly
   Lv4: valueParam `1#12220\|2#0`
 
   Lv5: valueParam `1#13570\|2#0`
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Flamethrower freeze frames — 2 frames*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500766022` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -116,6 +310,35 @@ Increases CRIT Rate and CRIT DMG for this Kibo and Fire partner. Then repeatedly
   </details>
 
 - **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Spray damage (multi-hit) — 5% Attack*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 27.1% of ATK[0] of self |
+  | 2 | none | 32.6% of ATK[0] of self |
+  | 3 | none | 40.7% of ATK[0] of self |
+  | 4 | none | 48.9% of ATK[0] of self |
+  | 5 | none | 54.3% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500766042` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#2710\|2#0`
+
+  Lv2: valueParam `1#3260\|2#0`
+
+  Lv3: valueParam `1#4070\|2#0`
+
+  Lv4: valueParam `1#4890\|2#0`
+
+  Lv5: valueParam `1#5430\|2#0`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Explosion - Damage — 70%*
 
   | Lv | duration | damage |
@@ -144,61 +367,20 @@ Increases CRIT Rate and CRIT DMG for this Kibo and Fire partner. Then repeatedly
 
   </details>
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Ground Slam Long Knockback damage — 5% Attack*
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Freeze Frame - 8/4 — 8-frame freeze/4 follow-up frames*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 135.7% of ATK[0] of self |
-  | 2 | none | 162.9% of ATK[0] of self |
-  | 3 | none | 203.6% of ATK[0] of self |
-  | 4 | none | 244.3% of ATK[0] of self |
-  | 5 | none | 271.5% of ATK[0] of self |
-
-  <details><summary>raw data</summary>
-
-  element `500766032` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#13570\|2#0`
-
-  Lv2: valueParam `1#16290\|2#0`
-
-  Lv3: valueParam `1#20360\|2#0`
-
-  Lv4: valueParam `1#24430\|2#0`
-
-  Lv5: valueParam `1#27150\|2#0`
-
-  </details>
-
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Ground Slam Long Knockback damage — 5% Attack*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 67.9% of ATK[0] of self |
-  | 2 | none | 81.4% of ATK[0] of self |
-  | 3 | none | 101.8% of ATK[0] of self |
-  | 4 | none | 122.2% of ATK[0] of self |
-  | 5 | none | 135.7% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
   <details><summary>raw data</summary>
 
-  element `500766040` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#6790\|2#0`
-
-  Lv2: valueParam `1#8140\|2#0`
-
-  Lv3: valueParam `1#10180\|2#0`
-
-  Lv4: valueParam `1#12220\|2#0`
-
-  Lv5: valueParam `1#13570\|2#0`
+  element `500766025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -231,61 +413,155 @@ Increases CRIT Rate and CRIT DMG for this Kibo and Fire partner. Then repeatedly
 
   </details>
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Spray damage (multi-hit) — 5% Attack*
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 27.1% of ATK[0] of self |
-  | 2 | none | 32.6% of ATK[0] of self |
-  | 3 | none | 40.7% of ATK[0] of self |
-  | 4 | none | 48.9% of ATK[0] of self |
-  | 5 | none | 54.3% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
   <details><summary>raw data</summary>
 
-  element `500766042` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `500766026` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  </details>
 
-  Lv1: valueParam `1#2710\|2#0`
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
 
-  Lv2: valueParam `1#3260\|2#0`
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
-  Lv3: valueParam `1#4070\|2#0`
+  <details><summary>raw data</summary>
 
-  Lv4: valueParam `1#4890\|2#0`
+  element `500766027` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
-  Lv5: valueParam `1#5430\|2#0`
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500766028` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500766029` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `500766044` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `500262014` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `500262015` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
 
   </details>
 
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Crit Damage increased by 15%*
+  *Developer note (machine-translated): Exclusive Crit Damage increase — Crit Damage increase*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 15 s | 3886 |
-  | 2 | 15 s | 4800 |
-  | 3 | 15 s | 6171 |
-  | 4 | 15 s | 7543 |
-  | 5 | 15 s | 8457 |
+  | 1 | 16 s | 1500 |
+  | 2 | 16 s | 1800 |
+  | 3 | 16 s | 2250 |
+  | 4 | 16 s | 2700 |
+  | 5 | 16 s | 3000 |
 
   <details><summary>raw data</summary>
 
-  element `500766059` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `500766066` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
-  amount: formula 5 `A`
+  amount: formula 11 `A`
 
-  Lv1: valueParam `1#3886\|2#3200\|7#10000\|8#480\|9#480`
+  Lv1: valueParam `1#1500`
 
-  Lv2: valueParam `1#4800\|2#3840\|7#10000\|8#480\|9#480`
+  Lv2: valueParam `1#1800`
 
-  Lv3: valueParam `1#6171\|2#4800\|7#10000\|8#480\|9#480`
+  Lv3: valueParam `1#2250`
 
-  Lv4: valueParam `1#7543\|2#5760\|7#10000\|8#480\|9#480`
+  Lv4: valueParam `1#2700`
 
-  Lv5: valueParam `1#8457\|2#6400\|7#10000\|8#480\|9#480`
+  Lv5: valueParam `1#3000`
 
   </details>
 
@@ -319,31 +595,31 @@ Increases CRIT Rate and CRIT DMG for this Kibo and Fire partner. Then repeatedly
   </details>
 
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Exclusive Crit Damage increase — Crit Damage increase*
+  *Developer note (machine-translated): Crit Damage increased by 15%*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | 1500 |
-  | 2 | 16 s | 1800 |
-  | 3 | 16 s | 2250 |
-  | 4 | 16 s | 2700 |
-  | 5 | 16 s | 3000 |
+  | 1 | 15 s | 3886 |
+  | 2 | 15 s | 4800 |
+  | 3 | 15 s | 6171 |
+  | 4 | 15 s | 7543 |
+  | 5 | 15 s | 8457 |
 
   <details><summary>raw data</summary>
 
-  element `500766066` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `500766059` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
-  amount: formula 11 `A`
+  amount: formula 5 `A`
 
-  Lv1: valueParam `1#1500`
+  Lv1: valueParam `1#3886\|2#3200\|7#10000\|8#480\|9#480`
 
-  Lv2: valueParam `1#1800`
+  Lv2: valueParam `1#4800\|2#3840\|7#10000\|8#480\|9#480`
 
-  Lv3: valueParam `1#2250`
+  Lv3: valueParam `1#6171\|2#4800\|7#10000\|8#480\|9#480`
 
-  Lv4: valueParam `1#2700`
+  Lv4: valueParam `1#7543\|2#5760\|7#10000\|8#480\|9#480`
 
-  Lv5: valueParam `1#3000`
+  Lv5: valueParam `1#8457\|2#6400\|7#10000\|8#480\|9#480`
 
   </details>
 
@@ -369,32 +645,20 @@ Rains multiple meteors near the target location, dealing Fire DMG.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Fire Attribute Floating Cannon Flamethrower - Damage — 7%-Fire Attribute-Physical*
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 65.6% of ATK[0] of self |
-  | 2 | none | 78.7% of ATK[0] of self |
-  | 3 | none | 98.3% of ATK[0] of self |
-  | 4 | none | 118% of ATK[0] of self |
-  | 5 | none | 131.1% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
   <details><summary>raw data</summary>
 
-  element `50101501` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 101 `(self.ATK[0]*A)/10000`
-
-  Lv1: valueParam `1#6560\|2#0\|3#0\|7#10000`
-
-  Lv2: valueParam `1#7870\|2#0\|3#0\|7#10000`
-
-  Lv3: valueParam `1#9830\|2#0\|3#0\|7#10000`
-
-  Lv4: valueParam `1#11800\|2#0\|3#0\|7#10000`
-
-  Lv5: valueParam `1#13110\|2#0\|3#0\|7#10000`
+  element `308111015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -427,6 +691,35 @@ Rains multiple meteors near the target location, dealing Fire DMG.
 
   </details>
 
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Fire Attribute Floating Cannon Flamethrower - Damage — 7%-Fire Attribute-Physical*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 65.6% of ATK[0] of self |
+  | 2 | none | 78.7% of ATK[0] of self |
+  | 3 | none | 98.3% of ATK[0] of self |
+  | 4 | none | 118% of ATK[0] of self |
+  | 5 | none | 131.1% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50101501` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#6560\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#7870\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#9830\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#11800\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#13110\|2#0\|3#0\|7#10000`
+
+  </details>
+
 ### Spreading Flame Pillars — Skill
 
 id `501026` · JP 火柱拡散 · internal 扩散火柱 · element Fire Attribute
@@ -446,6 +739,40 @@ Raises 1 Flame Pillar at the target location, then spreads a few Flame Pillars a
 **Cooldown in battle:** 10 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Spreading Fire Pillar (Small) Fire Pillar Center Burst - Damage — 35% - Fire Attribute*
@@ -505,6 +832,23 @@ Raises 1 Flame Pillar at the target location, then spreads a few Flame Pillars a
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Spreading Fire Pillar (Small) Small Fire Pillar Center Burst - Damage — 35% - Fire Attribute*
 
@@ -556,6 +900,40 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Pet] Fire Dragon Combo - Freeze frames — 4-frame freeze*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500766011` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Pet] Fire Dragon - Combo screen shake — 14 ~0.8*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500766012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Pet] Spirit Dragon - Combo Skill (Break) Damage — 10%*
 
@@ -603,6 +981,19 @@ Breathes fire forward, dealing up to {0} of ATK as Fire DMG to enemies.
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Mount Skill — 10%-Fire Attribute-Magic*
 
@@ -620,6 +1011,49 @@ Breathes fire forward, dealing up to {0} of ATK as Fire DMG to enemies.
 
   </details>
 
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final][Damage] Thunder - Electric Orb Damage - 15%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `55060102` (ConfigTDamageElementParams) · maxCount 9999, combineType Cover, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50701312` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## World / fixed-slot skills
 
 ### 火-解密技能 — world skill: Attack
@@ -631,6 +1065,23 @@ id `501101` · element Fire Attribute
 Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Fire attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ### 关卡解密瞬移 — world skill: Support
 
@@ -694,24 +1145,20 @@ At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus d
 
 > At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus drops by 18% after each use of the Kibo Special Skill, up to 3 times.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Exclusive skill damage increased by 60%*
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Attack reduction trigger*
+  - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
+  - then applies element `520169004`
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -0.001 s | 5400 |
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
 
   <details><summary>raw data</summary>
 
-  element `520169002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 1, attributeID SHOOT_DMGUP, calculateType Extra, checkType Away, exitBattleClear True, elementType ChangePropertyElement
-
-  amount: formula 5 `A`
-
-  Lv1: valueParam `1#5400\|2#0`
+  element `520169003` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
 
   </details>
 
@@ -720,7 +1167,7 @@ At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus d
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -1800 |
+  | 1 | -1 (as stored) | -1800 |
 
   <details><summary>raw data</summary>
 
@@ -729,6 +1176,23 @@ At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus d
   amount: formula 5 `A`
 
   Lv1: valueParam `1#-1800\|2#0`
+
+  </details>
+
+- **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Exclusive skill damage increased by 60%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 5400 |
+
+  <details><summary>raw data</summary>
+
+  element `520169002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 1, attributeID SHOOT_DMGUP, calculateType Extra, checkType Away, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#5400\|2#0`
 
   </details>
 
@@ -742,8 +1206,6 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
 > Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **ATK +%** · re-apply: overwrite (覆盖)
@@ -751,7 +1213,7 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 4.7% |
+  | 1 | -1 (as stored) | 4.7% |
 
   <details><summary>raw data</summary>
 
@@ -768,7 +1230,7 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 4.7% |
+  | 1 | -1 (as stored) | 4.7% |
 
   <details><summary>raw data</summary>
 
@@ -785,7 +1247,7 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 4.7% |
+  | 1 | -1 (as stored) | 4.7% |
 
   <details><summary>raw data</summary>
 

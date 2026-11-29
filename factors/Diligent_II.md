@@ -14,7 +14,26 @@ Increases this Kibo's DEF by 7.5%.
 
 > Increases this Kibo's DEF by 7.5%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
+**Stat bonus**
+
+- **PER_DEF +7.5%** (防御_百分比) — `skillsub_attrup` `1003#750`
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **DEF +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Stalwart II — DEF +10%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -1 (as stored) | 10% |
+
+  <details><summary>raw data</summary>
+
+  element `533017001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
 
 ## Kibo that list it
 

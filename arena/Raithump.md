@@ -16,6 +16,23 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 20% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `507002101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ## Explosive Lightning Shot — Skill
 
 id `5070013` · JP 爆裂雷弾 · internal 爆裂雷弹 · element Lightning
@@ -25,6 +42,23 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 > Fires 1 Thunder Ball, dealing up to 160% of ATK as Lightning DMG on hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `507001101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
 
 ## Raithump's Thunderclap — Arena Special Skill
 
@@ -53,6 +87,19 @@ Slams the ground, dealing Lightning DMG to enemies and granting this Kibo a shie
 
   </details>
 
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Raithump Exclusive - self shield — 10% max HP*
 
@@ -69,6 +116,19 @@ Slams the ground, dealing Lightning DMG to enemies and granting this Kibo a shie
   duration: formula 12 `B` (ms)
 
   Lv1: valueParam `1#1000\|2#10000\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill screen shake (very strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600019` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -104,7 +164,7 @@ Increases this Kibo's Max HP. Increases this Kibo's CRIT Rate each time it takes
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 10% |
+  | 1 | -1 (as stored) | 10% |
 
   <details><summary>raw data</summary>
 
@@ -113,6 +173,20 @@ Increases this Kibo's Max HP. Increases this Kibo's CRIT Rate each time it takes
   amount: formula 3 `A/10000`
 
   Lv1: valueParam `1#1000\|2#0\|7#10000`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Raikaumo - on hit trigger — Each stack adds 2% crit*
+  - then applies element `510200823`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `510200822` (ConfigTTriggerElementParams) · combineType Cover, combineNumber -1, elementType TriggerElement
 
   </details>
 
@@ -138,7 +212,7 @@ Increases this Kibo's Max HP. Increases this Kibo's CRIT Rate each time it takes
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 400 |
+  | 1 | -1 (as stored) | 400 |
 
   <details><summary>raw data</summary>
 

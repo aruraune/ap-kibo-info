@@ -12,9 +12,36 @@ Every 10s, randomly applies a debuff to enemies for 16s: DEF -480, ATK -260, or 
 
 > Every 10s, randomly applies a debuff to enemies for 16s: DEF -480, ATK -260, or All Elemental DMG Taken +10%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Mischief — Every 10s, randomly apply one debuff to the target: Defense -70; Attack -200; All-Type Damage Reduction -1.0%*
+  - then applies element `533802005`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+
+  <details><summary>raw data</summary>
+
+  element `533802001` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Conditional Selection** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Random trigger*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 10 s |
+
+  <details><summary>raw data</summary>
+
+  element `533802005` (ConfigTConditionalSelectionElementParams) · combineType Coexist, exitBattleClear True, elementType ConditionalSelectionElement
+
+  Lv1: valueParam `1#-100\|2#0`
+
+  </details>
 
 - **DEF flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Physical defense - 70*
@@ -47,21 +74,6 @@ Every 10s, randomly applies a debuff to enemies for 16s: DEF -480, ATK -260, or 
   amount: formula 5 `A`
 
   Lv1: valueParam `1#-200\|2#0`
-
-  </details>
-
-- **Conditional Selection** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Random trigger*
-
-  | Lv | duration |  |
-  |---|---|
-  | 1 | 10 s |  |
-
-  <details><summary>raw data</summary>
-
-  element `533802005` (ConfigTConditionalSelectionElementParams) · combineType Coexist, exitBattleClear True, elementType ConditionalSelectionElement
-
-  Lv1: valueParam `1#-100\|2#0`
 
   </details>
 

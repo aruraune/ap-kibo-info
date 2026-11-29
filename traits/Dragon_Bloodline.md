@@ -10,8 +10,6 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
 > Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **ATK +%** · re-apply: overwrite (覆盖)
@@ -19,7 +17,7 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 4.7% |
+  | 1 | -1 (as stored) | 4.7% |
 
   <details><summary>raw data</summary>
 
@@ -36,7 +34,7 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 4.7% |
+  | 1 | -1 (as stored) | 4.7% |
 
   <details><summary>raw data</summary>
 
@@ -53,7 +51,7 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 4.7% |
+  | 1 | -1 (as stored) | 4.7% |
 
   <details><summary>raw data</summary>
 

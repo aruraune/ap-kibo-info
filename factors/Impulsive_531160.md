@@ -12,8 +12,6 @@ Reduces DEF by 45.
 
 > Reduces DEF by 45.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **MDEF flat +** · re-apply: coexist (共存)
@@ -21,7 +19,7 @@ Reduces DEF by 45.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | -45 |
+  | 1 | -1 (as stored) | -45 |
 
   <details><summary>raw data</summary>
 

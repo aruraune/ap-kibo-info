@@ -28,6 +28,40 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Exclusive 1 - Combo - 1/4 - Base Damage — 10%*
 
@@ -54,93 +88,6 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
   Lv4: valueParam `1#11280\|2#0`
 
   Lv5: valueParam `1#12530\|2#0`
-
-  </details>
-
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Exclusive 1 - Combo Small Finisher - 2/4 - Base Damage — 10%*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 162.9% of ATK[0] of self |
-  | 2 | none | 195.5% of ATK[0] of self |
-  | 3 | none | 244.3% of ATK[0] of self |
-  | 4 | none | 293.2% of ATK[0] of self |
-  | 5 | none | 325.8% of ATK[0] of self |
-
-  <details><summary>raw data</summary>
-
-  element `500816001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 101 `(self.ATK[0]*A)/10000`
-
-  Lv1: valueParam `1#16290\|2#0`
-
-  Lv2: valueParam `1#19550\|2#0`
-
-  Lv3: valueParam `1#24430\|2#0`
-
-  Lv4: valueParam `1#29320\|2#0`
-
-  Lv5: valueParam `1#32580\|2#0`
-
-  </details>
-
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Exclusive 1 - Combo - 3/4 - Slam 1st Hit - Launch — 25%*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 162.9% of ATK[0] of self |
-  | 2 | none | 195.5% of ATK[0] of self |
-  | 3 | none | 244.3% of ATK[0] of self |
-  | 4 | none | 293.2% of ATK[0] of self |
-  | 5 | none | 325.8% of ATK[0] of self |
-
-  <details><summary>raw data</summary>
-
-  element `500816002` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 101 `(self.ATK[0]*A)/10000`
-
-  Lv1: valueParam `1#16290\|2#0`
-
-  Lv2: valueParam `1#19550\|2#0`
-
-  Lv3: valueParam `1#24430\|2#0`
-
-  Lv4: valueParam `1#29320\|2#0`
-
-  Lv5: valueParam `1#32580\|2#0`
-
-  </details>
-
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Exclusive 1 - Combo - 4/4 - Slam 1st Hit Long Launch - Settle by Lost HP — MIN(35%,70%*Enemy's Lost HP)*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | min(244.3% of ATK[0] of self, -16% of CURRENT_HEALTH of target + 16% of MAXHP[0] of target) |
-  | 2 | none | min(293.2% of ATK[0] of self, -20% of CURRENT_HEALTH of target + 20% of MAXHP[0] of target) |
-  | 3 | none | min(366.5% of ATK[0] of self, -24% of CURRENT_HEALTH of target + 24% of MAXHP[0] of target) |
-  | 4 | none | min(439.8% of ATK[0] of self, -28% of CURRENT_HEALTH of target + 28% of MAXHP[0] of target) |
-  | 5 | none | min(488.6% of ATK[0] of self, -32% of CURRENT_HEALTH of target + 32% of MAXHP[0] of target) |
-
-  <details><summary>raw data</summary>
-
-  element `500816003` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 50081601 `F_MIN((self.ATK[0]*B)/10000,(target.MAXHP[0]-target.CURRENT_HEALTH)*A/10000)`
-
-  Lv1: valueParam `1#1600\|2#24430`
-
-  Lv2: valueParam `1#2000\|2#29320`
-
-  Lv3: valueParam `1#2400\|2#36650`
-
-  Lv4: valueParam `1#2800\|2#43980`
-
-  Lv5: valueParam `1#3200\|2#48860`
 
   </details>
 
@@ -173,6 +120,69 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 
   </details>
 
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Exclusive 1 - Combo Small Finisher - 2/4 - Base Damage — 10%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 162.9% of ATK[0] of self |
+  | 2 | none | 195.5% of ATK[0] of self |
+  | 3 | none | 244.3% of ATK[0] of self |
+  | 4 | none | 293.2% of ATK[0] of self |
+  | 5 | none | 325.8% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500816001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#16290\|2#0`
+
+  Lv2: valueParam `1#19550\|2#0`
+
+  Lv3: valueParam `1#24430\|2#0`
+
+  Lv4: valueParam `1#29320\|2#0`
+
+  Lv5: valueParam `1#32580\|2#0`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Exclusive 1 - Combo - 3_1/4 - Slam 1st Hit - Launch Farther — 25%*
 
@@ -199,6 +209,430 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
   Lv4: valueParam `1#21990\|2#0`
 
   Lv5: valueParam `1#24430\|2#0`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 1 s |
+  | 2 | 1 s |
+  | 3 | 1 s |
+  | 4 | 1 s |
+  | 5 | 1 s |
+
+  <details><summary>raw data</summary>
+
+  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Exclusive 1 - Combo - 3/4 - Slam 1st Hit - Launch — 25%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 162.9% of ATK[0] of self |
+  | 2 | none | 195.5% of ATK[0] of self |
+  | 3 | none | 244.3% of ATK[0] of self |
+  | 4 | none | 293.2% of ATK[0] of self |
+  | 5 | none | 325.8% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500816002` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#16290\|2#0`
+
+  Lv2: valueParam `1#19550\|2#0`
+
+  Lv3: valueParam `1#24430\|2#0`
+
+  Lv4: valueParam `1#29320\|2#0`
+
+  Lv5: valueParam `1#32580\|2#0`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Exclusive 1 - Combo - 4/4 - Slam 1st Hit Long Launch - Settle by Lost HP — MIN(35%,70%*Enemy's Lost HP)*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | min(244.3% of ATK[0] of self, -16% of CURRENT_HEALTH of target + 16% of MAXHP[0] of target) |
+  | 2 | none | min(293.2% of ATK[0] of self, -20% of CURRENT_HEALTH of target + 20% of MAXHP[0] of target) |
+  | 3 | none | min(366.5% of ATK[0] of self, -24% of CURRENT_HEALTH of target + 24% of MAXHP[0] of target) |
+  | 4 | none | min(439.8% of ATK[0] of self, -28% of CURRENT_HEALTH of target + 28% of MAXHP[0] of target) |
+  | 5 | none | min(488.6% of ATK[0] of self, -32% of CURRENT_HEALTH of target + 32% of MAXHP[0] of target) |
+
+  <details><summary>raw data</summary>
+
+  element `500816003` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 50081601 `F_MIN((self.ATK[0]*B)/10000,(target.MAXHP[0]-target.CURRENT_HEALTH)*A/10000)`
+
+  Lv1: valueParam `1#1600\|2#24430`
+
+  Lv2: valueParam `1#2000\|2#29320`
+
+  Lv3: valueParam `1#2400\|2#36650`
+
+  Lv4: valueParam `1#2800\|2#43980`
+
+  Lv5: valueParam `1#3200\|2#48860`
+
+  </details>
+
+- **Consume Pack** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Dark Mark consumption*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500815003` (ConfigTConsumePackElementParams) · combineType Cover, elementType ConsumePackElement
+
+  </details>
+
+- **Buff** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Dark attribute overdrive*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.1 s |
+  | 2 | 0.1 s |
+  | 3 | 0.1 s |
+  | 4 | 0.1 s |
+  | 5 | 0.1 s |
+
+  <details><summary>raw data</summary>
+
+  element `499` (ConfigTBuffElementParams) · combineType Coexist, elementType BuffElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Dark resonance overlimit damage — Dark resonance overlimit damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [450]*source.ATK[0]*4000/10000` |
+  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [450]*source.ATK[0]*4000/10000` |
+  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [450]*source.ATK[0]*4000/10000` |
+  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [450]*source.ATK[0]*4000/10000` |
+  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [450]*source.ATK[0]*4000/10000` |
+
+  <details><summary>raw data</summary>
+
+  element `498` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 107205 `source.CONSUME_PACK_ELEMENT_COUNT [M]*source.ATK[0]*A/10000`
+
+  </details>
+
+- **FIRE_DEFENSE flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Dark attribute echo — Level 1 - Fire attribute damage reduction decreased*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+
+  <details><summary>raw data</summary>
+
+  element `421` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID FIRE_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
+
+  </details>
+
+- **WATER_DEFENSE flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Dark attribute echo — Level 1 - Water attribute damage reduction decreased*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+
+  <details><summary>raw data</summary>
+
+  element `422` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID WATER_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
+
+  </details>
+
+- **ICE_DEFENSE flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Dark attribute echo — Level 1 - Ice attribute damage reduction decreased*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+
+  <details><summary>raw data</summary>
+
+  element `423` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID ICE_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
+
+  </details>
+
+- **WIND_DEFENSE flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Dark attribute echo — Lv.1 - Wind resistance reduction decreased*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+
+  <details><summary>raw data</summary>
+
+  element `424` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID WIND_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
+
+  </details>
+
+- **WOOD_DEFENSE flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Dark attribute echo — Lv.1 - Wood resistance reduction decreased*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+
+  <details><summary>raw data</summary>
+
+  element `425` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID WOOD_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
+
+  </details>
+
+- **EARTH_DEFENSE flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Dark attribute echo — Lv.1 - Earth resistance reduction decreased*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+
+  <details><summary>raw data</summary>
+
+  element `426` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID EARTH_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
+
+  </details>
+
+- **ELEC_DEFENSE flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Dark attribute echo — Lv.1 - Thunder resistance reduction decreased*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+
+  <details><summary>raw data</summary>
+
+  element `427` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID ELEC_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
+
+  </details>
+
+- **LIGHT_DEFENSE flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Dark attribute echo — Lv.1 - Light resistance reduction decreased*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+
+  <details><summary>raw data</summary>
+
+  element `428` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID LIGHT_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
+
+  </details>
+
+- **DARK_DEFENSE flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Dark attribute echo — Lv.1 - Dark resistance reduction decreased*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+
+  <details><summary>raw data</summary>
+
+  element `429` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID DARK_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
+
+  </details>
+
+- **NORMAL_DEFENSE flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Non-attribute Echo — Lv.1 - Non-attribute resistance reduction decreased*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+
+  <details><summary>raw data</summary>
+
+  element `430` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID NORMAL_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Invincible during pet ultimate*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+  | 2 | -1 (as stored) |
+  | 3 | -1 (as stored) |
+  | 4 | -1 (as stored) |
+  | 5 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -0.001 s |
+  | 2 | -0.001 s |
+  | 3 | -0.001 s |
+  | 4 | -0.001 s |
+  | 5 | -0.001 s |
+
+  <details><summary>raw data</summary>
+
+  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (long)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600026` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -253,6 +687,23 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
   </details>
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 ### Shadow Blast — Skill
 
 id `509005` · JP 暗影爆破 · internal 暗影爆破 · element Dark
@@ -272,6 +723,69 @@ Fires 1 large shadow ball at enemies, dealing Dark DMG. Then creates a shadow vo
 **Cooldown in battle:** 16 s
 
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Displacement** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Giant Dark Orb attraction*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 0.22 s |
+  | 2 | 0.22 s |
+  | 3 | 0.22 s |
+  | 4 | 0.22 s |
+  | 5 | 0.22 s |
+
+  <details><summary>raw data</summary>
+
+  element `50900801` (ConfigTDisplacementElementParams) · maxCount -1, combineType Cover, elementType DisplacementElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Giant Dark Orb - pull knockback — 5%-dark attribute-magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 51.1% of ATK[0] of self |
+  | 2 | none | 61.4% of ATK[0] of self |
+  | 3 | none | 76.7% of ATK[0] of self |
+  | 4 | none | 92% of ATK[0] of self |
+  | 5 | none | 102.3% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50900804` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#5110\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#6140\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#7670\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#9200\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#10230\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet generic skill screen shake (extremely strong and extremely long)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `600021` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Giant Dark Orb explosion - knockback — 35% - Dark attribute - Magic*
@@ -302,32 +816,20 @@ Fires 1 large shadow ball at enemies, dealing Dark DMG. Then creates a shadow vo
 
   </details>
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Giant Dark Orb - pull knockback — 5%-dark attribute-magic*
+- **Freeze Frame** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet universal skill Freeze (long)*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 51.1% of ATK[0] of self |
-  | 2 | none | 61.4% of ATK[0] of self |
-  | 3 | none | 76.7% of ATK[0] of self |
-  | 4 | none | 92% of ATK[0] of self |
-  | 5 | none | 102.3% of ATK[0] of self |
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
 
   <details><summary>raw data</summary>
 
-  element `50900804` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#5110\|2#0\|3#0\|7#10000`
-
-  Lv2: valueParam `1#6140\|2#0\|3#0\|7#10000`
-
-  Lv3: valueParam `1#7670\|2#0\|3#0\|7#10000`
-
-  Lv4: valueParam `1#9200\|2#0\|3#0\|7#10000`
-
-  Lv5: valueParam `1#10230\|2#0\|3#0\|7#10000`
+  element `600026` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -436,6 +938,23 @@ Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
 
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Earth attribute puzzle — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500045009` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  </details>
+
 ### 关卡-沟通-地 — slot 508
 
 id `700104`
@@ -474,8 +993,6 @@ Increases this Kibo's DEF Penetration by 12%.
 
 > Increases this Kibo's DEF Penetration by 12%.
 
-**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
-
 **Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
@@ -483,7 +1000,7 @@ Increases this Kibo's DEF Penetration by 12%.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s | 1200 |
+  | 1 | -1 (as stored) | 1200 |
 
   <details><summary>raw data</summary>
 
