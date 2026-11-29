@@ -2,17 +2,17 @@
 
 [← factors](README.md)
 
-JP 慎重・優良 · id `533026` · rarity 4 · type Survivability · innate type 2 · grade score 384
+JP 慎重・優良 · id `533026` · rarity 4 · type Survivability
+
+In general factor pools (`pet_dnapool`): pool 1000: weight 100 of 20000 (0.50%), pool 1001: weight 100 of 19200 (0.52%), pool 1002: weight 100 of 19900 (0.50%)
 
 ## Cautious II
 
-id `533026` · JP 慎重・優良 · internal (CN) 谨慎·优良
+id `533026` · JP 慎重・優良 · internal 谨慎·优良
 
 Reduces this Kibo's DMG Taken by 6.3%.
 
 > Reduces this Kibo's DMG Taken by 6.3%.
 
-**Cooldown: — (passive)**
-
-**Logic** — logic type (6 = passive): 6 · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 

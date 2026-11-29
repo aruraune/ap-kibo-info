@@ -4,24 +4,24 @@
 
 ## Lord of the Skies
 
-id `5101617` · JP 天空の領主 · internal (CN) 天空领主
+id `5101617` · JP 天空の領主 · internal 天空领主
 
 When using a Kibo Special Skill, increases this Kibo's DEF Penetration by 18% for 16s.
 
 > When using a Kibo Special Skill, increases this Kibo's DEF Penetration by 18% for 16s.
 
-**Cooldown: — (passive) · Duration (text): 16 s**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510161704` | ? | (no config asset) |  |  | `1#1800\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `510161704` | `1#1800\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Kibo with this trait
 
-- [Griffa](../kibo/Griffa.md) — Trait
-- [Griffon](../kibo/Griffon.md) — Trait
-- [Wingriff](../kibo/Wingriff.md) — Trait
+- [Griffa](../kibo/Griffa.md) — fixed trait
+- [Griffon](../kibo/Griffon.md) — fixed trait
+- [Wingriff](../kibo/Wingriff.md) — fixed trait

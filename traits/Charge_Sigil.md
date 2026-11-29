@@ -4,27 +4,27 @@
 
 ## Charge Sigil
 
-id `5101502` · JP チャージの紋様 · internal (CN) 聚能花纹
+id `5101502` · JP チャージの紋様 · internal 聚能花纹
 
 Gaining a Mark restores 1 Energy to this Kibo.
 
 > Gaining a Mark restores 1 Energy to this Kibo.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510150202` | Sp | 回复5点能量 | n/a | maxCount -1, combineType Cover, combineNumber -1, exitBattleClear True, elementType SpElement | `1#1\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `510150202` | `1#1\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Kibo with this trait
 
-- [Kuku](../kibo/Kuku.md) — Trait
-- [Kukul](../kibo/Kukul.md) — Trait
-- [Kukulk](../kibo/Kukulk.md) — Trait
-- [Pepperbird](../kibo/Pepperbird.md) — Trait
-- [Pepperling](../kibo/Pepperling.md) — Trait
-- [Velvet](../kibo/Velvet.md) — Trait
+- [Kuku](../kibo/Kuku.md) — fixed trait
+- [Kukul](../kibo/Kukul.md) — fixed trait
+- [Kukulk](../kibo/Kukulk.md) — fixed trait
+- [Pepperbird](../kibo/Pepperbird.md) — fixed trait
+- [Pepperling](../kibo/Pepperling.md) — fixed trait
+- [Velvet](../kibo/Velvet.md) — fixed trait

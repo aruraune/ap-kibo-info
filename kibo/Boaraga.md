@@ -1,371 +1,285 @@
 # Boaraga
 
-JP ボアラーガ · pet id `500025` · unit `200169` · element Lightning, Earth · tier (petrare) 5 · race Unique, Beast · role Support
+JP ボアラーガ · id `500025` · element Lightning, Earth · tier 5 · race Unique, Beast · role Support
 
 Variant name: Variant Boaraga
 
 > An omnivorous Kibo found all over the world. Its round body, odd horn at the front of its head, and distinctive mane down its back give Boaraga a rowdy look.
 
-[← index](../README.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Boaraga.md)
 
 ## Special Skill
 
 ### Raga's Charge — Special Skill
 
-id `50002504` · JP ラーガの猛進 · internal (CN) 拉加冲锋 · element Lightning
+id `50002504` · JP ラーガの猛進 · internal 拉加冲锋 · element Lightning
 
-*Special Skill*  
 Charges forward continuously, dealing Lightning DMG to enemies and increasing all allies' Lightning DMG.
 
 > Cloaks itself in lightning and rushes forward, dealing up to {0} of ATK as Lightning DMG to enemies. Increases all allies' Lightning DMG by {1}, plus {2} for every 100 base EX Power this Kibo has, up to {3}, for 16s.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
+| Lv | {0} | {1} | {2} | {3} |
 |---|---|---|---|---|
-| 1 | 1159.8%\|2.1%\|0.6%\|10.5% | 265 | 0 | 0 |
-| 2 | 1391.4%\|2.1%\|0.7%\|12.6% | 265 | 0 | 0 |
-| 3 | 1739.4%\|2.1%\|0.9%\|15.8% | 265 | 0 | 0 |
-| 4 | 2087.4%\|2.1%\|1.1%\|18.9% | 265 | 0 | 0 |
-| 5 | 2319.6%\|2.1%\|1.3%\|21% | 265 | 0 | 0 |
+| 1 | 1159.8% | 2.1% | 0.6% | 10.5% |
+| 2 | 1391.4% | 2.1% | 0.7% | 12.6% |
+| 3 | 1739.4% | 2.1% | 0.9% | 15.8% |
+| 4 | 2087.4% | 2.1% | 1.1% | 18.9% |
+| 5 | 2319.6% | 2.1% | 1.3% | 21% |
 
-**Cooldown: Kibo 6 s / base 18 s / Kibo Arena 3 s / mounted 8 s · SP 100/100 · Duration (text): 16 s**
+**Cooldown in battle:** 18 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 6 s · CD: 18 s · Kibo vs. CD: 3 s · mount CD: 8 s · SP cost: 100 · Kibo SP max: 100 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `400061024` | ? | (no config asset) |  |  | `1#19330\|2#0\|7#10000` | `1#23190\|2#0\|7#10000` | `1#28990\|2#0\|7#10000` | `1#34790\|2#0\|7#10000` | `1#38660\|2#0\|7#10000` |
+| `500025006` | Damage | 狂雷冲锋 (专属) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#19330\|2#0\|7#10000` | `1#23190\|2#0\|7#10000` | `1#28990\|2#0\|7#10000` | `1#34790\|2#0\|7#10000` | `1#38660\|2#0\|7#10000` |
+| `500025022` | ChangeProperty | 【正式】专属1-雷伤提高（超限） | 16 s | combineType Cover, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#5600\|2#1050\|7#10000\|8#210` | `1#7000\|2#1260\|7#10000\|8#210` | `1#9133\|2#1580\|7#10000\|8#210` | `1#11200\|2#1890\|7#10000\|8#210` | `1#12600\|2#2100\|7#10000\|8#210` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `400061024` | `1#19330\|2#0\|7#10000` | `1#23190\|2#0\|7#10000` | `1#28990\|2#0\|7#10000` | `1#34790\|2#0\|7#10000` | `1#38660\|2#0\|7#10000` |
-| `500025006` | `1#19330\|2#0\|7#10000` | `1#23190\|2#0\|7#10000` | `1#28990\|2#0\|7#10000` | `1#34790\|2#0\|7#10000` | `1#38660\|2#0\|7#10000` |
-| `500025022` | `1#5600\|2#1050\|7#10000\|8#210` | `1#7000\|2#1260\|7#10000\|8#210` | `1#9133\|2#1580\|7#10000\|8#210` | `1#11200\|2#1890\|7#10000\|8#210` | `1#12600\|2#2100\|7#10000\|8#210` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Skills
 
 ### Triple Lightning Beam — Skill
 
-id `507032` · JP 三重雷光 · internal (CN) 三重雷束 · element Lightning
+id `507032` · JP 三重雷光 · internal 三重雷束 · element Lightning
 
-*Skill*  
 Fires 3 parallel lightning beams, dealing Lightning DMG to enemies hit.
 
 > Fires 3 parallel lightning beams, dealing {0} of ATK as Lightning DMG per 1 beam that hits an enemy.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 52.4% | 45 | 0 | 0 |
-| 2 | 63% | 45 | 0 | 0 |
-| 3 | 78.6% | 45 | 0 | 0 |
-| 4 | 94.4% | 45 | 0 | 0 |
-| 5 | 104.8% | 45 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 52.4% |
+| 2 | 63% |
+| 3 | 78.6% |
+| 4 | 94.4% |
+| 5 | 104.8% |
 
-**Cooldown: Kibo 10 s / base 10 s / Kibo Arena 10 s / mounted 10 s · GCD 2 s**
+**Cooldown in battle:** 10 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 10 s · CD: 10 s · Kibo vs. CD: 10 s · mount CD: 10 s · self CD: 4 s · public CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `50703201` | Damage | 【正式】技能池-并联电路-伤害 (5%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#2620\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` | `1#3930\|2#0\|3#0\|7#10000` | `1#4720\|2#0\|3#0\|7#10000` | `1#5240\|2#0\|3#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `50703201` | `1#2620\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` | `1#3930\|2#0\|3#0\|7#10000` | `1#4720\|2#0\|3#0\|7#10000` | `1#5240\|2#0\|3#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ### 3x Lightning Bolt — Skill
 
-id `507042` · JP 3連落雷 · internal (CN) 滚滚落雷 · element Lightning
+id `507042` · JP 3連落雷 · internal 滚滚落雷 · element Lightning
 
-*Skill*  
 Calls down 3 lightning bolts in succession ahead, dealing Lightning DMG to enemies in range per 1 bolt.
 
 > Calls down 3 lightning bolts in succession ahead, dealing up to {0} of ATK as Lightning DMG to enemies in range per 1 bolt.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 52.4% | 45 | 0 | 0 |
-| 2 | 63% | 45 | 0 | 0 |
-| 3 | 78.6% | 45 | 0 | 0 |
-| 4 | 94.4% | 45 | 0 | 0 |
-| 5 | 104.8% | 45 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 52.4% |
+| 2 | 63% |
+| 3 | 78.6% |
+| 4 | 94.4% |
+| 5 | 104.8% |
 
-**Cooldown: Kibo 10 s / base 10 s / Kibo Arena 10 s / mounted 10 s · GCD 2 s**
+**Cooldown in battle:** 10 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 10 s · CD: 10 s · Kibo vs. CD: 10 s · mount CD: 10 s · self CD: 4 s · public CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `50704201` | Damage | 【正式】滚滚落雷-伤害 (15%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#2620\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` | `1#3930\|2#0\|3#0\|7#10000` | `1#4720\|2#0\|3#0\|7#10000` | `1#5240\|2#0\|3#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `50704201` | `1#2620\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` | `1#3930\|2#0\|3#0\|7#10000` | `1#4720\|2#0\|3#0\|7#10000` | `1#5240\|2#0\|3#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Co-op Attack
 
 ### Boaraga's Fierce Strike — Co-op Attack
 
-id `50002515` · JP ボアラーガ猛撃 · internal (CN) 加拉猛击 · element Lightning
+id `50002515` · JP ボアラーガ猛撃 · internal 加拉猛击 · element Lightning
 
-*Co-op Attack*  
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 > Rams the enemy, dealing {0} of ATK as Lightning DMG and heavy damage to its Posture Gauge.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 251.1% | 10 | 0 | 0 |
-| 2 | 351.6% | 10 | 0 | 0 |
-| 3 | 452% | 10 | 0 | 0 |
-| 4 | 552.5% | 10 | 0 | 0 |
-| 5 | 652.9% | 10 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 251.1% |
+| 2 | 351.6% |
+| 3 | 452% |
+| 4 | 552.5% |
+| 5 | 652.9% |
 
-**Cooldown: Kibo 2.5 s / base 5 s / Kibo Arena 5 s / mounted 2.5 s · GCD 6 s**
+**Cooldown in battle:** 5 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2.5 s · CD: 5 s · Kibo vs. CD: 5 s · mount CD: 2.5 s · self CD: 5 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 15 · cast priority: 3
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500025013` | Damage | 宠物野猪合击技能（击破break）伤害 | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500025013` | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Mounted Skill
 
 ### Earthshaker — Mounted Skill
 
-id `50002507` · JP 地鳴らし · internal (CN) 宠物坐骑技能 · element Earth
+id `50002507` · JP 地鳴らし · internal 宠物坐骑技能 · element Earth
 
-*Mounted Skill*  
 Sends a shockwave forward, dealing up to {0} of ATK as Earth DMG to enemies in the area. Deals 3600 DMG to minerals.
 
-> Sends a shockwave forward, dealing up to **407.1%** of ATK as Earth DMG to enemies in the area. Deals 3600 DMG to minerals.
+> Sends a shockwave forward, dealing up to {0} of ATK as Earth DMG to enemies in the area. Deals 3600 DMG to minerals.
 
-**Cooldown: Kibo 4 s / base 5 s / Kibo Arena 7.5 s / mounted 5 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 4 s · CD: 5 s · Kibo vs. CD: 7.5 s · mount CD: 5 s · self CD: 2 s · GCD: 2 s · target type: 1 · lock range: 20.0 · skill tag: 13 · pet logic tag: 504 · cast priority: 4
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 |
+| Lv | {0} |
 |---|---|
-| `500025019` | `1#13570\|2#0\|7#10000` |
+| 1 | 407.1% |
 
-## Helper skills
+**Cooldown in battle:** 5 s
 
-### 宠物大招瞬移 — Blink (helper)
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-id `50002503` · internal (CN) 宠物大招瞬移
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `500025019` | Damage | 【坐骑】拉加掘地 | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#13570\|2#0\|7#10000` |
 
-**Cooldown: none · GCD 6 s**
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-**Logic** — logic type (6 = passive): 0 · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
-
-## Fixed-slot / world skills
+## World / fixed-slot skills
 
 ### 转身 — slot 401
 
-id `50002505` · internal (CN) 转身
+id `50002505`
 
-**Cooldown: Kibo 0.05 s / base 0.1 s / Kibo Arena 0.1 s / mounted 0.05 s · GCD 6 s**
+*No in-game name or description: the game has no player text for this skill.*
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 0.05 s · CD: 0.1 s · Kibo vs. CD: 0.1 s · mount CD: 0.05 s · GCD: 6 s · target type: 3 · lock range: 20.0 · cast priority: 1
+**Cooldown in battle:** 0.1 s
 
-### 2177982210770176 — World skill: Attack
+### 雷-解密技能 — world skill: Attack
 
-id `507101` · JP 2177982210770176 · internal (CN) 雷-解密技能 · element Lightning
+id `507101` · element Lightning
 
-*Skill*  
+*No in-game name or description: the game has no player text for this skill.*
+
 Lightning Puzzle Skill
 
 > Lightning Puzzle Skill
 
-**Cooldown: Kibo 1.25 s / base 2.5 s / Kibo Arena 2.5 s / mounted 2.5 s · GCD 2 s**
+**Cooldown in battle:** 2.5 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1.25 s · CD: 2.5 s · Kibo vs. CD: 2.5 s · mount CD: 2.5 s · self CD: 2 s · GCD: 2 s · target type: 1 · lock range: 20.0 · skill tag: 107 · cast priority: 2
+### 关卡解密瞬移 — world skill: Support
 
-### 关卡解密瞬移 — World skill: Support
+id `50004505`
 
-id `50004505` · internal (CN) 关卡解密瞬移
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 0.005 s / base 0.01 s / Kibo Arena 0.01 s / mounted 0.005 s · GCD 6 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 0.005 s · CD: 0.01 s · Kibo vs. CD: 0.01 s · mount CD: 0.005 s · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
+**Cooldown in battle:** 0.01 s
 
 ### 拉加野猪-家园摸摸 — slot 50206
 
-id `50002516` · internal (CN) 拉加野猪-家园摸摸
+id `50002516`
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 1 s · GCD 6 s**
+*No in-game name or description: the game has no player text for this skill.*
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 1 s · self CD: 5 s · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
+**Cooldown in battle:** 2 s
 
-### 3006928078767360 — World skill: Mining
+### 关卡-沟通-雷 — world skill: Mining
 
-id `700105` · JP 3006928078767360 · internal (CN) 关卡-沟通-雷
+id `700105`
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+*No in-game name or description: the game has no player text for this skill.*
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 107 · cast priority: 2
+**Cooldown in battle:** 2 s
 
-### 3007357575496960 — World skill: Swift Step
+### 关卡-开心-雷 — world skill: Swift Step
 
-id `700205` · JP 3007357575496960 · internal (CN) 关卡-开心-雷
+id `700205`
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+*No in-game name or description: the game has no player text for this skill.*
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 107 · cast priority: 2
+**Cooldown in battle:** 2 s
 
-### 3007787072226560 — slot 506
+### 关卡-伤心-雷 — slot 506
 
-id `700305` · JP 3007787072226560 · internal (CN) 关卡-伤心-雷
+id `700305`
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+*No in-game name or description: the game has no player text for this skill.*
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 107 · cast priority: 2
+**Cooldown in battle:** 2 s
 
-### 2174073790530816 — slot 507
+### 地-解密技能 — slot 507
 
-id `506191` · JP 2174073790530816 · internal (CN) 地-解密技能 · element Earth
+id `506191` · element Earth
 
-*Skill*  
+*No in-game name or description: the game has no player text for this skill.*
+
 Earth Puzzle Skill
 
 > Earth Puzzle Skill
 
-**Cooldown: Kibo 1.25 s / base 2.5 s / Kibo Arena 2.5 s / mounted 2.5 s · GCD 2 s**
+**Cooldown in battle:** 2.5 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1.25 s · CD: 2.5 s · Kibo vs. CD: 2.5 s · mount CD: 2.5 s · self CD: 2 s · GCD: 2 s · target type: 1 · lock range: 20.0 · skill tag: 103 · cast priority: 2
+### 关卡-沟通-地 — slot 508
 
-### 3006923783800064 — slot 508
+id `700104`
 
-id `700104` · JP 3006923783800064 · internal (CN) 关卡-沟通-地
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 103 · cast priority: 2
+### 宠物近战攻击通用瞬移技能 — slot 602
 
-### 2147917439698176 — Fixed slot 602
+id `500101`
 
-id `500101` · JP 2147917439698176 · internal (CN) 宠物近战攻击通用瞬移技能
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: none**
+### 宠物通用瞬移技能-行为树黑板传送 — slot 604
 
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+id `500102`
 
-### 2147921734665472 — Fixed slot 604
+*No in-game name or description: the game has no player text for this skill.*
 
-id `500102` · JP 2147921734665472 · internal (CN) 宠物通用瞬移技能-行为树黑板传送
+## Helper skills
 
-**Cooldown: none**
+### 宠物大招瞬移 — helper (blink)
 
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+id `50002503`
 
-## Kibo Arena skills
+*No in-game name or description: the game has no player text for this skill.*
 
-### Rock Spike — Skill
+## Traits (fixed for this Kibo)
 
-id `5060011` · JP 岩錐 · internal (CN) 岩锥 · element Earth
+### Elemental Horns — Trait
 
-*Skill*  
-Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
-
-> Fires 3 stone spikes forward in succession, dealing Earth DMG equal to 20% of ATK per 1 spike to enemies hit.
-
-**Cooldown: Kibo 1 s / base 3 s / Kibo Arena 3 s / mounted 3 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 3 s · Kibo vs. CD: 3 s · mount CD: 3 s · self CD: 2 s · public CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `506001101` | `1#2000\|2#0\|3#0\|7#10000` | `1#2000\|2#0\|3#0\|7#10000` | `1#2000\|2#0\|3#0\|7#10000` | `1#2000\|2#0\|3#0\|7#10000` | `1#2000\|2#0\|3#0\|7#10000` |
-
-### Explosive Lightning Shot — Skill
-
-id `5070013` · JP 爆裂雷弾 · internal (CN) 爆裂雷弹 · element Lightning
-
-*Skill*  
-Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
-
-> Fires 1 Thunder Ball, dealing up to 160% of ATK as Lightning DMG on hit.
-
-**Cooldown: Kibo 8 s / base 8 s / Kibo Arena 8 s / mounted 8 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 8 s · Kibo vs. CD: 8 s · mount CD: 8 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 110.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 3
-
-### Raga's Charge — Arena Special
-
-id `50002509` · JP ラーガの猛進 · internal (CN) 拉加冲锋 · element Lightning
-
-*Special Skill*  
-Grants this Kibo a shield, then cloaks itself in lightning and charges forward, dealing Lightning DMG to enemies. It explodes at the end of the charge, dealing Lightning DMG to nearby enemies. Also summons several slow-moving Lightning Orbs that deal Lightning DMG on hit.
-
-> Gains a shield equal to 5% of Max HP for 10s. Then charges forward wreathed in lightning, dealing Lightning DMG equal to 157% of ATK. Explodes at the end, dealing Lightning DMG equal to 157% of ATK to nearby enemies. Also summons several slow-moving Thunder Balls for 5s. Each deals Lightning DMG equal to 18% of ATK on hit.
-
-**Cooldown: base 18 s / mounted 8 s · SP 100/510 · Duration (text): 5 s, 10 s**
-
-**Logic** — logic type (6 = passive): 0 · CD: 18 s · mount CD: 8 s · SP cost: 100 · Kibo SP max: 510 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 |
-|---|---|
-| `500025025` | `1#15700\|2#0\|7#10000` |
-| `500025026` | `1#500\|2#10000\|7#10000` |
-| `500025027` | `1#1800\|2#0\|7#10000` |
-
-## Traits
-
-### Elemental Horns — Trait (fixed)
-
-id `5101221` · JP 元素の角 · internal (CN) 元素之角
+id `5101221` · JP 元素の角 · internal 元素之角
 
 Increases this Kibo's All Elemental DMG dealt by 14%.
 
 > Increases this Kibo's All Elemental DMG dealt by 14%.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510122101` | ChangeProperty | 元素角 (全元素伤害提升20%；) | -0.001 s | maxCount -1, combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#1400\|2#0` |
+| `510122102` | ChangeProperty | 元素角 (全元素伤害提升20%；) | -0.001 s | maxCount -1, combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#1400\|2#0` |
+| `510122103` | ChangeProperty | 元素角 (全元素伤害提升20%；) | -0.001 s | maxCount -1, combineType Cover, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#1400\|2#0` |
+| `510122104` | ChangeProperty | 元素角 (全元素伤害提升20%；) | -0.001 s | maxCount -1, combineType Cover, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#1400\|2#0` |
+| `510122105` | ChangeProperty | 元素角 (全元素伤害提升20%；) | -0.001 s | maxCount -1, combineType Cover, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#1400\|2#0` |
+| `510122106` | ChangeProperty | 元素角 (全元素伤害提升20%；) | -0.001 s | maxCount -1, combineType Cover, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#1400\|2#0` |
+| `510122107` | ChangeProperty | 元素角 (全元素伤害提升20%；) | -0.001 s | maxCount -1, combineType Cover, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#1400\|2#0` |
+| `510122108` | ChangeProperty | 元素角 (全元素伤害提升20%；) | -0.001 s | maxCount -1, combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#1400\|2#0` |
+| `510122109` | ChangeProperty | 元素角 (全元素伤害提升20%；) | -0.001 s | maxCount -1, combineType Cover, attributeID DARK_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#1400\|2#0` |
+| `510122110` | ChangeProperty | 元素角 (全元素伤害提升20%；) | -0.001 s | maxCount -1, combineType Cover, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#1400\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `510122101` | `1#1400\|2#0` |
-| `510122102` | `1#1400\|2#0` |
-| `510122103` | `1#1400\|2#0` |
-| `510122104` | `1#1400\|2#0` |
-| `510122105` | `1#1400\|2#0` |
-| `510122106` | `1#1400\|2#0` |
-| `510122107` | `1#1400\|2#0` |
-| `510122108` | `1#1400\|2#0` |
-| `510122109` | `1#1400\|2#0` |
-| `510122110` | `1#1400\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-[trait page / other Kibo with it](../traits/Elemental_Horns.md)
+[other Kibo with this trait](../traits/Elemental_Horns.md)
 
-### Trait — Arena Trait (fixed)
+## Factors listed for this Kibo
 
-id `51020231` · JP 特性 · internal (CN) 静电表皮
-
-*Trait*  
-Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shield, increases this Kibo's CRIT Rate further, and reduces DMG taken. Continuously restores this Kibo's Energy while off-field.
-
-> Increases own CRIT Rate by 5%. The first time own HP drops below 50%, gains a shield equal to 10% of Max HP for 10s. Also gains another 5% CRIT Rate and takes 5% less DMG. While off-field, restores 25 own Energy per second.
-
-**Cooldown: — (passive) · Duration (text): 10 s**
-
-**Logic** — logic type (6 = passive): 6 · GCD: 6 s · target type: 3 · lock range: 20.0 · validity condition: 3 · cast priority: 4
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 |
-|---|---|
-| `510202311` | `1#500\|2#0\|7#10000` |
-| `510202313` | `1#1000\|2#10000\|7#10000` |
-| `510202314` | `1#500\|2#0\|7#10000` |
-| `510202315` | `1#500\|2#0\|7#10000` |
-
-[trait page / other Kibo with it](../traits/Trait_51020231.md)
-
-## Factors
+*From the `pet` table. Factors can also come from mutation; see [all factors](../factors/README.md).*
 
 - Shiny factor pool: [Quick and Decisive](../factors/Quick_and_Decisive.md) (`533809`)
 - Shiny factor pool: [Sharp Mind](../factors/Sharp_Mind.md) (`533817`)
@@ -390,9 +304,9 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - Recommended: [Formidable I](../factors/Formidable_I.md) (`533034`)
 - Recommended: [Formidable II](../factors/Formidable_II.md) (`533035`)
 - Recommended: [Formidable III](../factors/Formidable_III.md) (`533036`)
-- Recommended: [Compassionate I](../factors/Compassionate_I.md) (`533082`)
-- Recommended: [Compassionate II](../factors/Compassionate_II.md) (`533083`)
-- Recommended: [Compassionate III](../factors/Compassionate_III.md) (`533084`)
+- Recommended: [Gentle I](../factors/Gentle_I_533082.md) (`533082`)
+- Recommended: [Gentle II](../factors/Gentle_II_533083.md) (`533083`)
+- Recommended: [Gentle III](../factors/Gentle_III_533084.md) (`533084`)
 - Recommended: [Vigorous I](../factors/Vigorous_I.md) (`533085`)
 - Recommended: [Vigorous II](../factors/Vigorous_II.md) (`533086`)
 - Recommended: [Vigorous III](../factors/Vigorous_III.md) (`533087`)
@@ -402,12 +316,3 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - Recommended: [Insightful I](../factors/Insightful_I.md) (`533097`)
 - Recommended: [Insightful II](../factors/Insightful_II.md) (`533098`)
 - Recommended: [Insightful III](../factors/Insightful_III.md) (`533099`)
-
-## Skill level unlocks (pet_skill)
-
-| pet Lv | skill Lv |
-|---|---|
-| 21 | 2 |
-| 41 | 3 |
-| 61 | 4 |
-| 81 | 5 |

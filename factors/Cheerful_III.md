@@ -2,48 +2,48 @@
 
 [← factors](README.md)
 
-JP 陽気・卓越 · id `533039` · rarity 5 · type Damage Boost · innate type 2 · grade score 512
+JP 陽気・卓越 · id `533039` · rarity 5 · type Damage Boost
+
+In general factor pools (`pet_dnapool`): pool 1000: weight 100 of 20000 (0.50%), pool 1001: weight 100 of 19200 (0.52%), pool 1002: weight 100 of 19900 (0.50%)
 
 ## Cheerful III
 
-id `533039` · JP 陽気・卓越 · internal (CN) 爽朗·卓越
+id `533039` · JP 陽気・卓越 · internal 爽朗·卓越
 
 Increases this Kibo's Lightning DMG by 20%.
 
 > Increases this Kibo's Lightning DMG by 20%.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+## Kibo that list it
 
-## Kibo that can have it
-
-- [Azaley](../kibo/Azaley.md) — Recommended
-- [Ballmou](../kibo/Ballmou.md) — Recommended
-- [Boaraga](../kibo/Boaraga.md) — Recommended
-- [Chonoko](../kibo/Chonoko.md) — Recommended
-- [Electrily](../kibo/Electrily.md) — Recommended
-- [Electrocutter](../kibo/Electrocutter.md) — Recommended
-- [Flufous](../kibo/Flufous.md) — Recommended
-- [Frau](../kibo/Frau.md) — Recommended
-- [Frogremi](../kibo/Frogremi.md) — Recommended
-- [Frogure](../kibo/Frogure.md) — Recommended
-- [Gurumonk](../kibo/Gurumonk.md) — Recommended
-- [Homey](../kibo/Homey.md) — Recommended
-- [King Raga](../kibo/King_Raga.md) — Recommended
-- [Larappo](../kibo/Larappo.md) — Recommended
-- [Larati](../kibo/Larati.md) — Recommended
-- [Nebulion](../kibo/Nebulion.md) — Recommended
-- [Pamora](../kibo/Pamora.md) — Recommended
-- [Piad](../kibo/Piad.md) — Recommended
-- [Radiva](../kibo/Radiva.md) — Recommended
-- [Rafau](../kibo/Rafau.md) — Recommended
-- [Raikaumo](../kibo/Raikaumo.md) — Recommended
-- [Raithump](../kibo/Raithump.md) — Recommended
-- [Reemo](../kibo/Reemo.md) — Recommended
-- [Rulief](../kibo/Rulief.md) — Recommended
-- [Rulnefi](../kibo/Rulnefi.md) — Recommended
-- [Thundel](../kibo/Thundel.md) — Recommended
-- [Thundy](../kibo/Thundy.md) — Recommended
-- [Voltest](../kibo/Voltest.md) — Recommended
-- [Waokey](../kibo/Waokey.md) — Recommended
+- [Azaley](../kibo/Azaley.md) — recommended
+- [Ballmou](../kibo/Ballmou.md) — recommended
+- [Boaraga](../kibo/Boaraga.md) — recommended
+- [Chonoko](../kibo/Chonoko.md) — recommended
+- [Electrily](../kibo/Electrily.md) — recommended
+- [Electrocutter](../kibo/Electrocutter.md) — recommended
+- [Flufous](../kibo/Flufous.md) — recommended
+- [Frau](../kibo/Frau.md) — recommended
+- [Frogremi](../kibo/Frogremi.md) — recommended
+- [Frogure](../kibo/Frogure.md) — recommended
+- [Gurumonk](../kibo/Gurumonk.md) — recommended
+- [Homey](../kibo/Homey.md) — recommended
+- [King Raga](../kibo/King_Raga.md) — recommended
+- [Larappo](../kibo/Larappo.md) — recommended
+- [Larati](../kibo/Larati.md) — recommended
+- [Nebulion](../kibo/Nebulion.md) — recommended
+- [Pamora](../kibo/Pamora.md) — recommended
+- [Piad](../kibo/Piad.md) — recommended
+- [Radiva](../kibo/Radiva.md) — recommended
+- [Rafau](../kibo/Rafau.md) — recommended
+- [Raikaumo](../kibo/Raikaumo.md) — recommended
+- [Raithump](../kibo/Raithump.md) — recommended
+- [Reemo](../kibo/Reemo.md) — recommended
+- [Rulief](../kibo/Rulief.md) — recommended
+- [Rulnefi](../kibo/Rulnefi.md) — recommended
+- [Thundel](../kibo/Thundel.md) — recommended
+- [Thundy](../kibo/Thundy.md) — recommended
+- [Voltest](../kibo/Voltest.md) — recommended
+- [Waokey](../kibo/Waokey.md) — recommended

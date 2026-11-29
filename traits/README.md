@@ -1,10 +1,11 @@
-# Traits (特性)
+# Traits
 
 [← index](../README.md)
 
+Traits are fixed per Kibo (no Kibo has a random trait list in this build).
+
 | Trait | id | Kibo |
 |---|---|---|
-| [2147960389371136](2147960389371136.md) | `500111` | Tushan Xiaoyu |
 | [520038](520038.md) | `520038` | Broken-Fang King-Raga |
 | [520058](520058.md) | `520058` | Berserk Cabbird |
 | [520062](520062.md) | `520062` | Autamit |
@@ -179,3 +180,4 @@
 | [Wild Bite](Wild_Bite.md) | `5101210` | Batty, Dur, Harcha, Niybat, Shadiva, Vespervamp |
 | [Wild Fangs](Wild_Fangs.md) | `5101211` | Chiko, Galtigar, Teaga |
 | [Wind Pressure](Wind_Pressure.md) | `5101322` | Heidi, Mokyun, Wingriff |
+| [锁血](锁血.md) | `500111` | Tushan Xiaoyu |

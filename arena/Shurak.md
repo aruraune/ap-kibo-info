@@ -1,0 +1,61 @@
+# Shurak — Kibo Arena
+
+JP シュラーク · id `500353` · element Wind · tier 4 · race Unique, Feather · role One Hit
+
+[← Shurak](../kibo/Shurak.md) · [arena index](README.md)
+
+*Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
+
+## Wind Shot — Skill
+
+id `5040012` · JP 風弾 · internal 风弹 · element Wind
+
+Fires 3 Breeze Shots, dealing Wind DMG to enemies.
+
+> Fires 3 Breeze Shots at enemies, dealing Wind DMG equal to 20% of ATK per 1 shot.
+
+**Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
+
+## Wind Blade — Skill
+
+id `5040013` · JP 風刃 · internal 风刃 · element Wind
+
+Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
+
+> Sends 1 Wind Blade forward, dealing Wind DMG equal to 160% of ATK to enemies in its path.
+
+**Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+## Whirlwind Charge — Arena Special Skill
+
+id `50035304` · JP 旋風突撃 · internal 旋风突击 · element Wind
+
+Charges forward quickly, dealing Wind DMG to enemies hit.
+
+> Rushes forward across the field, dealing Wind DMG equal to 606% of ATK to enemies.
+
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `500353004` | Damage | 【擂台】冲锋伤害 (70%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#60600\|2#0\|7#10000` |
+
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+
+## Trait — Arena Trait
+
+id `51020065` · JP 特性 · internal 风羽
+
+After an allied Kibo uses a Special Skill, increases this Kibo's next Special Skill DMG. Continuously restores this Kibo's Energy while off-field.
+
+> After an allied Kibo uses a Special Skill, increases this Kibo's next Special Skill DMG by 15%. Stacks up to 3 times and resets after this Kibo uses a Special Skill. While off-field, restores 25 own Energy per second.
+
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510200651` | ChangeProperty | 生命值下降 | -0.001 s | combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement | `1#-800\|2#0\|7#10000` |
+| `510200652` | ChangeProperty | 攻击力上升 | -0.001 s | combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement | `1#3000\|2#0\|7#10000` |
+| `510200656` | ChangeProperty | 【擂台】风剪鹰-特技伤害提升 | -0.001 s | combineType Overlying, combineNumber 3, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement | `1#1500\|2#0\|7#10000` |
+
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*

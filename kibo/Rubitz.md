@@ -1,309 +1,231 @@
 # Rubitz
 
-JP ルビッツ · pet id `500138` · unit `200207` · element Fire Attribute, Earth · tier (petrare) 4 · race Unique, Molt · role Support
+JP ルビッツ · id `500138` · element Fire Attribute, Earth · tier 4 · race Unique, Molt · role Support
 
 > A very shy Kibo. Slow to react, Rubitz rarely attack. When they sense danger, they curl up inside their hard shell. Their habit of eating gemstones has long been a headache for miners.
 
-[← index](../README.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Rubitz.md)
 
 ## Special Skill
 
 ### Gem Shot — Special Skill
 
-id `50013801` · JP 宝石弾 · internal (CN) 宝石飞射 · element Fire Attribute
+id `50013801` · JP 宝石弾 · internal 宝石飞射 · element Fire Attribute
 
-*Special Skill*  
 Attacks enemies for Fire DMG and increases Fire allies' EX Power.
 
 > Throws 3 gemstone shards ahead, dealing {0} of ATK as Fire DMG per 1 shard. Also increases Fire allies' EX Power by {1} for 16s. The bonus increases by {2} per 1000 of this Kibo's base Max HP, up to {3}.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
+| Lv | {0} | {1} | {2} | {3} |
 |---|---|---|---|---|
-| 1 | 313.2%\|1.5%\|0.2%\|7.5% | 210 | 0 | 0 |
-| 2 | 375.8%\|1.5%\|0.2%\|9% | 210 | 0 | 0 |
-| 3 | 469.8%\|1.5%\|0.3%\|11.3% | 210 | 0 | 0 |
-| 4 | 563.7%\|1.5%\|0.3%\|13.5% | 210 | 0 | 0 |
-| 5 | 626.4%\|1.5%\|0.4%\|15% | 210 | 0 | 0 |
+| 1 | 313.2% | 1.5% | 0.2% | 7.5% |
+| 2 | 375.8% | 1.5% | 0.2% | 9% |
+| 3 | 469.8% | 1.5% | 0.3% | 11.3% |
+| 4 | 563.7% | 1.5% | 0.3% | 13.5% |
+| 5 | 626.4% | 1.5% | 0.4% | 15% |
 
-**Cooldown: Kibo 8 s / base 24 s / Kibo Arena 3 s / mounted 12 s · SP 100/100 · Duration (text): 16 s**
+**Cooldown in battle:** 24 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 24 s · Kibo vs. CD: 3 s · mount CD: 12 s · SP cost: 100 · Kibo SP max: 100 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500138007` | Damage | 红宝虫-专属1-爆炸伤害 (35%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#31320\|2#0\|7#10000` | `1#37580\|2#0\|7#10000` | `1#46980\|2#0\|7#10000` | `1#56370\|2#0\|7#10000` | `1#62640\|2#0\|7#10000` |
+| `500138008` | ChangeProperty | 【正式】增加超限强度（百分比生命值） | 16 s | combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement | `1#171\|2#750\|7#10000\|8#150` | `1#214\|2#900\|7#10000\|8#150` | `1#280\|2#1130\|7#10000\|8#150` | `1#343\|2#1350\|7#10000\|8#150` | `1#386\|2#1500\|7#10000\|8#150` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500138007` | `1#31320\|2#0\|7#10000` | `1#37580\|2#0\|7#10000` | `1#46980\|2#0\|7#10000` | `1#56370\|2#0\|7#10000` | `1#62640\|2#0\|7#10000` |
-| `500138008` | `1#171\|2#750\|7#10000\|8#150` | `1#214\|2#900\|7#10000\|8#150` | `1#280\|2#1130\|7#10000\|8#150` | `1#343\|2#1350\|7#10000\|8#150` | `1#386\|2#1500\|7#10000\|8#150` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Skills
 
 ### Sweeping Flames — Skill
 
-id `501041` · JP 火炎掃射 · internal (CN) 火焰扫射 · element Fire Attribute
+id `501041` · JP 火炎掃射 · internal 火焰扫射 · element Fire Attribute
 
-*Skill*  
 Sweeps flames back and forth across a rectangular area ahead, dealing Fire DMG.
 
 > Sweeps flames back and forth across a rectangular area ahead, dealing {0} of ATK as Fire DMG per 1 pass.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 1.8% | 15 | 0 | 0 |
-| 2 | 2.2% | 15 | 0 | 0 |
-| 3 | 2.7% | 15 | 0 | 0 |
-| 4 | 3.3% | 15 | 0 | 0 |
-| 5 | 3.6% | 15 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 1.8% |
+| 2 | 2.2% |
+| 3 | 2.7% |
+| 4 | 3.3% |
+| 5 | 3.6% |
 
-**Cooldown: Kibo 7 s / base 4 s / Kibo Arena 15 s / mounted 4 s · GCD 2 s**
+**Cooldown in battle:** 4 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 7 s · CD: 4 s · Kibo vs. CD: 15 s · mount CD: 4 s · self CD: 3 s · public CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `50104101` | Damage | 【正式】火焰吐息-基础伤害 (35%-火属性-物理) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#180\|2#0\|3#0\|7#10000` | `1#220\|2#0\|3#0\|7#10000` | `1#270\|2#0\|3#0\|7#10000` | `1#330\|2#0\|3#0\|7#10000` | `1#360\|2#0\|3#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `50104101` | `1#180\|2#0\|3#0\|7#10000` | `1#220\|2#0\|3#0\|7#10000` | `1#270\|2#0\|3#0\|7#10000` | `1#330\|2#0\|3#0\|7#10000` | `1#360\|2#0\|3#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ### Rockfall — Skill
 
-id `506021` · JP 落石 · internal (CN) 落石 · element Earth
+id `506021` · JP 落石 · internal 落石 · element Earth
 
-*Skill*  
 Summons falling rocks above the target location, dealing Earth DMG to enemies.
 
 > Summons a boulder above the target location. It explodes on landing, dealing {0} of ATK as Earth DMG to enemies in range.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 21.9%\|0%\|0% | 15 | 0 | 0 |
-| 2 | 26.2%\|0%\|0% | 15 | 0 | 0 |
-| 3 | 32.8%\|0%\|0% | 15 | 0 | 0 |
-| 4 | 39.3%\|0%\|0% | 15 | 0 | 0 |
-| 5 | 43.7%\|0%\|0% | 15 | 0 | 0 |
+| Lv | {0} | {1} | {2} |
+|---|---|---|---|
+| 1 | 21.9% | 0% | 0% |
+| 2 | 26.2% | 0% | 0% |
+| 3 | 32.8% | 0% | 0% |
+| 4 | 39.3% | 0% | 0% |
+| 5 | 43.7% | 0% | 0% |
 
-**Cooldown: Kibo 1 s / base 4 s / Kibo Arena 6 s / mounted 3 s · GCD 2 s**
+**Cooldown in battle:** 4 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 4 s · Kibo vs. CD: 6 s · mount CD: 3 s · self CD: 4 s · public CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 1
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `50602101` | Damage | 【正式】落石L1-伤害 (35%-地属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#2190\|2#0\|3#0\|7#10000` | `1#2620\|2#0\|3#0\|7#10000` | `1#3280\|2#0\|3#0\|7#10000` | `1#3930\|2#0\|3#0\|7#10000` | `1#4370\|2#0\|3#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `50602101` | `1#2190\|2#0\|3#0\|7#10000` | `1#2620\|2#0\|3#0\|7#10000` | `1#3280\|2#0\|3#0\|7#10000` | `1#3930\|2#0\|3#0\|7#10000` | `1#4370\|2#0\|3#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Co-op Attack
 
 ### Rubitz hit his body! — Co-op Attack
 
-id `50013804` · JP ルビッツの体当たり · internal (CN) 红宝撞击 · element Fire Attribute
+id `50013804` · JP ルビッツの体当たり · internal 红宝撞击 · element Fire Attribute
 
-*Co-op Attack*  
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 > Rams enemies, dealing {0} of ATK as Fire DMG and heavy damage to their Posture Gauge.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 251.1% | 10 | 0 | 0 |
-| 2 | 351.6% | 10 | 0 | 0 |
-| 3 | 452% | 10 | 0 | 0 |
-| 4 | 552.5% | 10 | 0 | 0 |
-| 5 | 652.9% | 10 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 251.1% |
+| 2 | 351.6% |
+| 3 | 452% |
+| 4 | 552.5% |
+| 5 | 652.9% |
 
-**Cooldown: Kibo 2.5 s / base 5 s / Kibo Arena 5 s / mounted 2.5 s · GCD 6 s**
+**Cooldown in battle:** 5 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2.5 s · CD: 5 s · Kibo vs. CD: 5 s · mount CD: 2.5 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 15 · cast priority: 3
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500138001` | Damage | 宠物合击技能伤害 + 击破break条 (单次触发，对目标造成[类型]伤害) | n/a | combineType Cover, combineNumber -1, elementType DamageElement | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500138001` | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-## Helper skills
+## World / fixed-slot skills
 
-### 宠物大招瞬移 — Blink (helper)
+### 火-解密技能 — world skill: Attack
 
-id `50013803` · internal (CN) 宠物大招瞬移
+id `501101` · element Fire Attribute
 
-**Cooldown: none · GCD 6 s**
+*No in-game name or description: the game has no player text for this skill.*
 
-**Logic** — logic type (6 = passive): 0 · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
-
-## Fixed-slot / world skills
-
-### 2152212406994176 — World skill: Attack
-
-id `501101` · JP 2152212406994176 · internal (CN) 火-解密技能 · element Fire Attribute
-
-*Skill*  
 Fire Puzzle Skill
 
-**Cooldown: Kibo 2 s / base 4 s / Kibo Arena 4 s / mounted 4 s · GCD 2 s**
+**Cooldown in battle:** 4 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2 s · CD: 4 s · Kibo vs. CD: 4 s · mount CD: 4 s · self CD: 2 s · GCD: 2 s · target type: 1 · lock range: 20.0 · skill tag: 101 · cast priority: 2
+### 关卡解密瞬移 — world skill: Support
 
-### 关卡解密瞬移 — World skill: Support
+id `50004505`
 
-id `50004505` · internal (CN) 关卡解密瞬移
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 0.005 s / base 0.01 s / Kibo Arena 0.01 s / mounted 0.005 s · GCD 6 s**
+**Cooldown in battle:** 0.01 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 0.005 s · CD: 0.01 s · Kibo vs. CD: 0.01 s · mount CD: 0.005 s · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
+### 关卡-沟通-火 — world skill: Mining
 
-### 3006910898898176 — World skill: Mining
+id `700101`
 
-id `700101` · JP 3006910898898176 · internal (CN) 关卡-沟通-火
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 101 · cast priority: 2
+### 关卡-开心-火 — world skill: Swift Step
 
-### 3007340395627776 — World skill: Swift Step
+id `700201`
 
-id `700201` · JP 3007340395627776 · internal (CN) 关卡-开心-火
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 101 · cast priority: 2
+### 关卡-伤心-火 — slot 506
 
-### 3007769892357376 — slot 506
+id `700301`
 
-id `700301` · JP 3007769892357376 · internal (CN) 关卡-伤心-火
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 101 · cast priority: 2
+### 地-解密技能 — slot 507
 
-### 2174073790530816 — slot 507
+id `506191` · element Earth
 
-id `506191` · JP 2174073790530816 · internal (CN) 地-解密技能 · element Earth
+*No in-game name or description: the game has no player text for this skill.*
 
-*Skill*  
 Earth Puzzle Skill
 
 > Earth Puzzle Skill
 
-**Cooldown: Kibo 1.25 s / base 2.5 s / Kibo Arena 2.5 s / mounted 2.5 s · GCD 2 s**
+**Cooldown in battle:** 2.5 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1.25 s · CD: 2.5 s · Kibo vs. CD: 2.5 s · mount CD: 2.5 s · self CD: 2 s · GCD: 2 s · target type: 1 · lock range: 20.0 · skill tag: 103 · cast priority: 2
+### 关卡-沟通-地 — slot 508
 
-### 3006923783800064 — slot 508
+id `700104`
 
-id `700104` · JP 3006923783800064 · internal (CN) 关卡-沟通-地
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 103 · cast priority: 2
+### 宠物近战攻击通用瞬移技能 — slot 602
 
-### 2147917439698176 — Fixed slot 602
+id `500101`
 
-id `500101` · JP 2147917439698176 · internal (CN) 宠物近战攻击通用瞬移技能
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: none**
+### 宠物通用瞬移技能-行为树黑板传送 — slot 604
 
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+id `500102`
 
-### 2147921734665472 — Fixed slot 604
+*No in-game name or description: the game has no player text for this skill.*
 
-id `500102` · JP 2147921734665472 · internal (CN) 宠物通用瞬移技能-行为树黑板传送
+## Helper skills
 
-**Cooldown: none**
+### 宠物大招瞬移 — helper (blink)
 
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+id `50013803`
 
-## Kibo Arena skills
+*No in-game name or description: the game has no player text for this skill.*
 
-### Fireball — Skill
+## Traits (fixed for this Kibo)
 
-id `5010012` · JP ファイアボール · internal (CN) 火球 · element Fire Attribute
+### Charge Crystal — Trait
 
-*Skill*  
-Launches a small homing Fireball that deals Fire DMG.
-
-> Fires 3 small homing Fireballs, dealing Fire DMG equal to 20% of ATK per 1 Fireball.
-
-**Cooldown: Kibo 1 s / base 3 s / Kibo Arena 3 s / mounted 3 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 3 s · Kibo vs. CD: 3 s · mount CD: 3 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
-
-### Stone Throw — Skill
-
-id `5060012` · JP 投石 · internal (CN) 投石 · element Earth
-
-*Skill*  
-Throws floating rocks, dealing Earth DMG to enemies hit.
-
-> Throws 1 floating rock at the enemy, dealing Earth DMG equal to 160% of ATK on hit.
-
-**Cooldown: Kibo 8 s / base 8 s / Kibo Arena 8 s / mounted 5 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 8 s · Kibo vs. CD: 8 s · mount CD: 5 s · self CD: 2 s · public CD: 2 s · GCD: 2 s · Kibo SP per attack: 110.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
-
-### Gem Shot — Arena Special
-
-id `50013805` · JP 宝石弾 · internal (CN) 宝石飞射 · element Fire Attribute
-
-*Special Skill*  
-Fires gemstone shards ahead, dealing Fire DMG.
-
-> Fires 3 ruby shards ahead, dealing Fire DMG equal to 34% of ATK per 1 shard.
-
-**Cooldown: base 24 s / mounted 12 s · SP 100/600**
-
-**Logic** — logic type (6 = passive): 0 · CD: 24 s · mount CD: 12 s · SP cost: 100 · Kibo SP max: 600 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 |
-|---|---|
-| `500138011` | `1#3400\|2#0\|7#10000` |
-
-## Traits
-
-### Charge Crystal — Trait (fixed)
-
-id `5101304` · JP チャージ結晶 · internal (CN) 蓄能结晶
+id `5101304` · JP チャージ結晶 · internal 蓄能结晶
 
 Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, lasts 30s).
 
 > Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, lasts 30s).
 
-**Cooldown: — (passive) · Duration (text): 30 s**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510130402` | ChangeProperty | 提高2.5%超限会心强度，最多提高25% | 30 s | maxCount -1, combineType Overlying, combineNumber 10, attributeID MASTERY, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement | `1#130\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `510130402` | `1#130\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-[trait page / other Kibo with it](../traits/Charge_Crystal.md)
+[other Kibo with this trait](../traits/Charge_Crystal.md)
 
-### Trait — Arena Trait (fixed)
+## Factors listed for this Kibo
 
-id `51020140` · JP 特性 · internal (CN) 宝石身躯
-
-*Trait*  
-Each time it takes DMG, reduces its subsequent DMG Taken. Can stack.
-
-> Each time it takes DMG, reduces subsequent DMG Taken by 0.5% (max 50 stacks).
-
-**Cooldown: — (passive)**
-
-**Logic** — logic type (6 = passive): 6 · GCD: 6 s · target type: 3 · lock range: 20.0 · validity condition: 3 · cast priority: 4
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 |
-|---|---|
-| `510201401` | `1#50\|2#0\|7#10000` |
-
-[trait page / other Kibo with it](../traits/Trait_51020140.md)
-
-## Factors
+*From the `pet` table. Factors can also come from mutation; see [all factors](../factors/README.md).*
 
 - Shiny factor pool: [Quick and Decisive](../factors/Quick_and_Decisive.md) (`533809`)
 - Shiny factor pool: [Sharp Mind](../factors/Sharp_Mind.md) (`533817`)
@@ -331,15 +253,6 @@ Each time it takes DMG, reduces its subsequent DMG Taken. Can stack.
 - Recommended: [Commanding I](../factors/Commanding_I.md) (`533013`)
 - Recommended: [Commanding II](../factors/Commanding_II.md) (`533014`)
 - Recommended: [Commanding III](../factors/Commanding_III.md) (`533015`)
-- Recommended: [Enterprising I](../factors/Enterprising_I.md) (`533016`)
-- Recommended: [Enterprising II](../factors/Enterprising_II.md) (`533017`)
-- Recommended: [Enterprising III](../factors/Enterprising_III.md) (`533018`)
-
-## Skill level unlocks (pet_skill)
-
-| pet Lv | skill Lv |
-|---|---|
-| 21 | 2 |
-| 41 | 3 |
-| 61 | 4 |
-| 81 | 5 |
+- Recommended: [Diligent I](../factors/Diligent_I.md) (`533016`)
+- Recommended: [Diligent II](../factors/Diligent_II.md) (`533017`)
+- Recommended: [Diligent III](../factors/Diligent_III.md) (`533018`)

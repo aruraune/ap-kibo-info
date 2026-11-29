@@ -2,59 +2,61 @@
 
 [← factors](README.md)
 
-JP 猛烈・普通 · id `532050` · rarity 3 · type Damage Boost · innate type 1 · grade score 257
+JP 猛烈・普通 · id `532050` · rarity 3 · type Damage Boost
 
 Mutates into: [Fierce II](Fierce_II.md)
 
+In general factor pools (`pet_dnapool`): pool 1000: weight 100 of 20000 (0.50%), pool 1001: weight 100 of 19200 (0.52%), pool 1002: weight 100 of 19900 (0.50%)
+
 ## Fierce I
 
-id `532050` · JP 猛烈・普通 · internal (CN) 凌厉·普通
+id `532050` · JP 猛烈・普通 · internal 凌厉·普通
 
 When this Kibo uses its Kibo Special Skill, increases its ATK by 10% for 8s.
 
 > When this Kibo uses its Kibo Special Skill, increases its ATK by 10% for 8s.
 
-**Cooldown: — (passive) · Duration (text): 8 s**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `532050002` | ChangeProperty | 攻击提高15%，持续8秒 | 8 s | maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement | `1#1000\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `532050002` | `1#1000\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-## Kibo that can have it
+## Kibo that list it
 
-- [Autamit](../kibo/Autamit.md) — Innate factor pool
-- [Bomark](../kibo/Bomark.md) — Innate factor pool
-- [Breios](../kibo/Breios.md) — Innate factor pool
-- [Chiko](../kibo/Chiko.md) — Innate factor pool
-- [Flamme](../kibo/Flamme.md) — Innate factor pool
-- [Flyly](../kibo/Flyly.md) — Innate factor pool
-- [Frozest](../kibo/Frozest.md) — Innate factor pool
-- [Galtigar](../kibo/Galtigar.md) — Innate factor pool
-- [Icel](../kibo/Icel.md) — Innate factor pool
-- [Icy](../kibo/Icy.md) — Innate factor pool
-- [Igneep](../kibo/Igneep.md) — Innate factor pool
-- [Leoburn](../kibo/Leoburn.md) — Innate factor pool
-- [Maefon](../kibo/Maefon.md) — Innate factor pool
-- [Maelshark](../kibo/Maelshark.md) — Innate factor pool
-- [Maewolf](../kibo/Maewolf.md) — Innate factor pool
-- [Melareed](../kibo/Melareed.md) — Innate factor pool
-- [Mephi](../kibo/Mephi.md) — Innate factor pool
-- [Monya](../kibo/Monya.md) — Innate factor pool
-- [Pepperbird](../kibo/Pepperbird.md) — Innate factor pool
-- [Pepperling](../kibo/Pepperling.md) — Innate factor pool
-- [Pyonru](../kibo/Pyonru.md) — Innate factor pool
-- [Rageshark](../kibo/Rageshark.md) — Innate factor pool
-- [Raikaumo](../kibo/Raikaumo.md) — Innate factor pool
-- [Raithump](../kibo/Raithump.md) — Innate factor pool
-- [Scareclaw](../kibo/Scareclaw.md) — Innate factor pool
-- [Schnelf](../kibo/Schnelf.md) — Innate factor pool
-- [Staray](../kibo/Staray.md) — Innate factor pool
-- [Sweega](../kibo/Sweega.md) — Innate factor pool
-- [Teaga](../kibo/Teaga.md) — Innate factor pool
-- [Thundel](../kibo/Thundel.md) — Innate factor pool
-- [Thundy](../kibo/Thundy.md) — Innate factor pool
-- [Voltest](../kibo/Voltest.md) — Innate factor pool
+- [Autamit](../kibo/Autamit.md) — innate factor pool
+- [Bomark](../kibo/Bomark.md) — innate factor pool
+- [Breios](../kibo/Breios.md) — innate factor pool
+- [Chiko](../kibo/Chiko.md) — innate factor pool
+- [Flamme](../kibo/Flamme.md) — innate factor pool
+- [Flyly](../kibo/Flyly.md) — innate factor pool
+- [Frozest](../kibo/Frozest.md) — innate factor pool
+- [Galtigar](../kibo/Galtigar.md) — innate factor pool
+- [Icel](../kibo/Icel.md) — innate factor pool
+- [Icy](../kibo/Icy.md) — innate factor pool
+- [Igneep](../kibo/Igneep.md) — innate factor pool
+- [Leoburn](../kibo/Leoburn.md) — innate factor pool
+- [Maefon](../kibo/Maefon.md) — innate factor pool
+- [Maelshark](../kibo/Maelshark.md) — innate factor pool
+- [Maewolf](../kibo/Maewolf.md) — innate factor pool
+- [Melareed](../kibo/Melareed.md) — innate factor pool
+- [Mephi](../kibo/Mephi.md) — innate factor pool
+- [Monya](../kibo/Monya.md) — innate factor pool
+- [Pepperbird](../kibo/Pepperbird.md) — innate factor pool
+- [Pepperling](../kibo/Pepperling.md) — innate factor pool
+- [Pyonru](../kibo/Pyonru.md) — innate factor pool
+- [Rageshark](../kibo/Rageshark.md) — innate factor pool
+- [Raikaumo](../kibo/Raikaumo.md) — innate factor pool
+- [Raithump](../kibo/Raithump.md) — innate factor pool
+- [Scareclaw](../kibo/Scareclaw.md) — innate factor pool
+- [Schnelf](../kibo/Schnelf.md) — innate factor pool
+- [Staray](../kibo/Staray.md) — innate factor pool
+- [Sweega](../kibo/Sweega.md) — innate factor pool
+- [Teaga](../kibo/Teaga.md) — innate factor pool
+- [Thundel](../kibo/Thundel.md) — innate factor pool
+- [Thundy](../kibo/Thundy.md) — innate factor pool
+- [Voltest](../kibo/Voltest.md) — innate factor pool

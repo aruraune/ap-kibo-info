@@ -2,39 +2,39 @@
 
 [← factors](README.md)
 
-JP 誠実・優良 · id `533020` · rarity 4 · type Damage Boost · innate type 2 · grade score 384
+JP 誠実・優良 · id `533020` · rarity 4 · type Damage Boost
+
+In general factor pools (`pet_dnapool`): pool 1000: weight 100 of 20000 (0.50%), pool 1001: weight 100 of 19200 (0.52%), pool 1002: weight 100 of 19900 (0.50%)
 
 ## Sincere II
 
-id `533020` · JP 誠実・優良 · internal (CN) 正直·优良
+id `533020` · JP 誠実・優良 · internal 正直·优良
 
 Increases this Kibo's Light DMG by 15%.
 
 > Increases this Kibo's Light DMG by 15%.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+## Kibo that list it
 
-## Kibo that can have it
-
-- [Amalteia](../kibo/Amalteia.md) — Recommended
-- [Downybrinny](../kibo/Downybrinny.md) — Recommended
-- [Electrily](../kibo/Electrily.md) — Recommended
-- [Electrocutter](../kibo/Electrocutter.md) — Recommended
-- [Fiar](../kibo/Fiar.md) — Recommended
-- [Griffa](../kibo/Griffa.md) — Recommended
-- [Griffon](../kibo/Griffon.md) — Recommended
-- [Halcy](../kibo/Halcy.md) — Recommended
-- [Halu](../kibo/Halu.md) — Recommended
-- [Heidi](../kibo/Heidi.md) — Recommended
-- [Kirami](../kibo/Kirami.md) — Recommended
-- [Lepidelic](../kibo/Lepidelic.md) — Recommended
-- [Melomey](../kibo/Melomey.md) — Recommended
-- [Phantomfly](../kibo/Phantomfly.md) — Recommended
-- [Picarin](../kibo/Picarin.md) — Recommended
-- [Royle](../kibo/Royle.md) — Recommended
-- [Speekle](../kibo/Speekle.md) — Recommended
-- [Starmy](../kibo/Starmy.md) — Recommended
-- [Trango](../kibo/Trango.md) — Recommended
-- [Wingriff](../kibo/Wingriff.md) — Recommended
+- [Amalteia](../kibo/Amalteia.md) — recommended
+- [Downybrinny](../kibo/Downybrinny.md) — recommended
+- [Electrily](../kibo/Electrily.md) — recommended
+- [Electrocutter](../kibo/Electrocutter.md) — recommended
+- [Fiar](../kibo/Fiar.md) — recommended
+- [Griffa](../kibo/Griffa.md) — recommended
+- [Griffon](../kibo/Griffon.md) — recommended
+- [Halcy](../kibo/Halcy.md) — recommended
+- [Halu](../kibo/Halu.md) — recommended
+- [Heidi](../kibo/Heidi.md) — recommended
+- [Kirami](../kibo/Kirami.md) — recommended
+- [Lepidelic](../kibo/Lepidelic.md) — recommended
+- [Melomey](../kibo/Melomey.md) — recommended
+- [Phantomfly](../kibo/Phantomfly.md) — recommended
+- [Picarin](../kibo/Picarin.md) — recommended
+- [Royle](../kibo/Royle.md) — recommended
+- [Speekle](../kibo/Speekle.md) — recommended
+- [Starmy](../kibo/Starmy.md) — recommended
+- [Trango](../kibo/Trango.md) — recommended
+- [Wingriff](../kibo/Wingriff.md) — recommended

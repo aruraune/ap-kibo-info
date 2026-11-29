@@ -2,59 +2,59 @@
 
 [← factors](README.md)
 
-JP 泰然・普通 · id `533049` · rarity 3 · type Damage Boost · innate type 2 · grade score 257
+JP 泰然・普通 · id `533049` · rarity 3 · type Damage Boost
+
+In general factor pools (`pet_dnapool`): pool 1000: weight 100 of 20000 (0.50%), pool 1001: weight 100 of 19200 (0.52%), pool 1002: weight 100 of 19900 (0.50%)
 
 ## Composed I
 
-id `533049` · JP 泰然・普通 · internal (CN) 沉稳·普通
+id `533049` · JP 泰然・普通 · internal 沉稳·普通
 
 Increases this Kibo's Earth DMG by 10%.
 
 > Increases this Kibo's Earth DMG by 10%.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+## Kibo that list it
 
-## Kibo that can have it
-
-- [Airo](../kibo/Airo.md) — Recommended
-- [Almaro](../kibo/Almaro.md) — Recommended
-- [Autamit](../kibo/Autamit.md) — Recommended
-- [Boaraga](../kibo/Boaraga.md) — Recommended
-- [Bromol](../kibo/Bromol.md) — Recommended
-- [Bron](../kibo/Bron.md) — Recommended
-- [Chofuko](../kibo/Chofuko.md) — Recommended
-- [Chonoko](../kibo/Chonoko.md) — Recommended
-- [Cobaltag](../kibo/Cobaltag.md) — Recommended
-- [Crimzol](../kibo/Crimzol.md) — Recommended
-- [Dur](../kibo/Dur.md) — Recommended
-- [Fearclaw](../kibo/Fearclaw.md) — Recommended
-- [Fireraga](../kibo/Fireraga.md) — Recommended
-- [Flame Raga](../kibo/Flame_Raga.md) — Recommended
-- [Gadori](../kibo/Gadori.md) — Recommended
-- [Gayak](../kibo/Gayak.md) — Recommended
-- [Giganshaula](../kibo/Giganshaula.md) — Recommended
-- [Grago](../kibo/Grago.md) — Recommended
-- [Graintarg](../kibo/Graintarg.md) — Recommended
-- [Grainy](../kibo/Grainy.md) — Recommended
-- [Granzalos](../kibo/Granzalos.md) — Recommended
-- [Grenard](../kibo/Grenard.md) — Recommended
-- [Heavylo](../kibo/Heavylo.md) — Recommended
-- [King Raga](../kibo/King_Raga.md) — Recommended
-- [Maefon](../kibo/Maefon.md) — Recommended
-- [Maewolf](../kibo/Maewolf.md) — Recommended
-- [Magmalos](../kibo/Magmalos.md) — Recommended
-- [Mephi](../kibo/Mephi.md) — Recommended
-- [Nightmit](../kibo/Nightmit.md) — Recommended
-- [Ponylo](../kibo/Ponylo.md) — Recommended
-- [Raikaumo](../kibo/Raikaumo.md) — Recommended
-- [Raithump](../kibo/Raithump.md) — Recommended
-- [Roccolo](../kibo/Roccolo.md) — Recommended
-- [Rubeetle](../kibo/Rubeetle.md) — Recommended
-- [Rubitz](../kibo/Rubitz.md) — Recommended
-- [Sapitz](../kibo/Sapitz.md) — Recommended
-- [Sapphiras](../kibo/Sapphiras.md) — Recommended
-- [Scareclaw](../kibo/Scareclaw.md) — Recommended
-- [Senzaro](../kibo/Senzaro.md) — Recommended
-- [Trimanda](../kibo/Trimanda.md) — Recommended
+- [Airo](../kibo/Airo.md) — recommended
+- [Almaro](../kibo/Almaro.md) — recommended
+- [Autamit](../kibo/Autamit.md) — recommended
+- [Boaraga](../kibo/Boaraga.md) — recommended
+- [Bromol](../kibo/Bromol.md) — recommended
+- [Bron](../kibo/Bron.md) — recommended
+- [Chofuko](../kibo/Chofuko.md) — recommended
+- [Chonoko](../kibo/Chonoko.md) — recommended
+- [Cobaltag](../kibo/Cobaltag.md) — recommended
+- [Crimzol](../kibo/Crimzol.md) — recommended
+- [Dur](../kibo/Dur.md) — recommended
+- [Fearclaw](../kibo/Fearclaw.md) — recommended
+- [Fireraga](../kibo/Fireraga.md) — recommended
+- [Flame Raga](../kibo/Flame_Raga.md) — recommended
+- [Gadori](../kibo/Gadori.md) — recommended
+- [Gayak](../kibo/Gayak.md) — recommended
+- [Giganshaula](../kibo/Giganshaula.md) — recommended
+- [Grago](../kibo/Grago.md) — recommended
+- [Graintarg](../kibo/Graintarg.md) — recommended
+- [Grainy](../kibo/Grainy.md) — recommended
+- [Granzalos](../kibo/Granzalos.md) — recommended
+- [Grenard](../kibo/Grenard.md) — recommended
+- [Heavylo](../kibo/Heavylo.md) — recommended
+- [King Raga](../kibo/King_Raga.md) — recommended
+- [Maefon](../kibo/Maefon.md) — recommended
+- [Maewolf](../kibo/Maewolf.md) — recommended
+- [Magmalos](../kibo/Magmalos.md) — recommended
+- [Mephi](../kibo/Mephi.md) — recommended
+- [Nightmit](../kibo/Nightmit.md) — recommended
+- [Ponylo](../kibo/Ponylo.md) — recommended
+- [Raikaumo](../kibo/Raikaumo.md) — recommended
+- [Raithump](../kibo/Raithump.md) — recommended
+- [Roccolo](../kibo/Roccolo.md) — recommended
+- [Rubeetle](../kibo/Rubeetle.md) — recommended
+- [Rubitz](../kibo/Rubitz.md) — recommended
+- [Sapitz](../kibo/Sapitz.md) — recommended
+- [Sapphiras](../kibo/Sapphiras.md) — recommended
+- [Scareclaw](../kibo/Scareclaw.md) — recommended
+- [Senzaro](../kibo/Senzaro.md) — recommended
+- [Trimanda](../kibo/Trimanda.md) — recommended

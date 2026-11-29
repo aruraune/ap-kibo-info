@@ -1,311 +1,229 @@
 # Bomark
 
-JP ボマーク · pet id `500293` · unit `220370` · element Water Attribute, Fire Attribute · tier (petrare) 5 · race Unique, Scale · role Attack
+JP ボマーク · id `500293` · element Water Attribute, Fire Attribute · tier 5 · race Unique, Scale · role Attack
 
 > Bomark are ill-tempered and gang up on boats for fun. If one trips or takes a hard knock, the energy inside it becomes unstable and sets off an explosion. A Bomark barely gets a scratch from the blast, but any Kibo nearby is likely to get caught in it.
 
-[← index](../README.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Bomark.md)
 
 ## Special Skill
 
 ### Bomark's Dive — Special Skill
 
-id `50029301` · JP ボマークの潜行 · internal (CN) 潜行爆鲨 · element Water Attribute
+id `50029301` · JP ボマークの潜行 · internal 潜行爆鲨 · element Water Attribute
 
-*Special Skill*  
 Attacks enemies, dealing Water DMG and granting all allies 1 Water Mark. While "High Heat" is active, deals Fire DMG instead. "Charged Burn": Own CRIT Rate increases some time after the start of battle. It rises further after gaining "High Heat".
 
 > Swims toward enemies, then leaps and rams them, dealing up to {0} of ATK as Water DMG. Grants all allies 1 Water Mark. While "High Heat" is active, deals up to {1} of ATK as Fire DMG instead. "Charged Burn": 20s after combat starts, gains "Low Heat", increasing CRIT Rate by {2}. At 40s, gains "High Heat", increasing CRIT Rate by {3}.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
+| Lv | {0} | {1} | {2} | {3} |
 |---|---|---|---|---|
-| 1 | 814.5%\|814.5%\|5%\|10% | 140 | 0 | 0 |
-| 2 | 977.4%\|977.4%\|5%\|10% | 140 | 0 | 0 |
-| 3 | 1221.6%\|1221.6%\|5%\|10% | 140 | 0 | 0 |
-| 4 | 1465.8%\|1465.8%\|5%\|10% | 140 | 0 | 0 |
-| 5 | 1628.7%\|1628.7%\|5%\|10% | 140 | 0 | 0 |
+| 1 | 814.5% | 814.5% | 5% | 10% |
+| 2 | 977.4% | 977.4% | 5% | 10% |
+| 3 | 1221.6% | 1221.6% | 5% | 10% |
+| 4 | 1465.8% | 1465.8% | 5% | 10% |
+| 5 | 1628.7% | 1628.7% | 5% | 10% |
 
-**Cooldown: Kibo 6 s / base 16 s / Kibo Arena 3 s / mounted 8 s · SP 100/100 · Duration (text): 20 s, 40 s**
+**Cooldown in battle:** 16 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 6 s · CD: 16 s · Kibo vs. CD: 3 s · mount CD: 8 s · SP cost: 100 · Kibo SP max: 100 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500293103` | Damage | 【正式】专属1-潜行爆弹-水 (70%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#27150\|2#0\|7#10000` | `1#32580\|2#0\|7#10000` | `1#40720\|2#0\|7#10000` | `1#48860\|2#0\|7#10000` | `1#54290\|2#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500293103` | `1#27150\|2#0\|7#10000` | `1#32580\|2#0\|7#10000` | `1#40720\|2#0\|7#10000` | `1#48860\|2#0\|7#10000` | `1#54290\|2#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Skills
 
 ### Water Bomb — Skill
 
-id `502012` · JP 水爆弾 · internal (CN) 水爆弹 · element Water Attribute
+id `502012` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
 
-*Skill*  
 Fires a large water ball at enemies, dealing Water DMG.
 
 > Fires 1 large water ball at enemies, dealing {0} of ATK as Water DMG.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 52.4%\|0%\|0% | 45 | 0 | 0 |
-| 2 | 62.9%\|0%\|0% | 45 | 0 | 0 |
-| 3 | 78.7%\|0%\|0% | 45 | 0 | 0 |
-| 4 | 94.4%\|0%\|0% | 45 | 0 | 0 |
-| 5 | 104.9%\|0%\|0% | 45 | 0 | 0 |
+| Lv | {0} | {1} | {2} |
+|---|---|---|---|
+| 1 | 52.4% | 0% | 0% |
+| 2 | 62.9% | 0% | 0% |
+| 3 | 78.7% | 0% | 0% |
+| 4 | 94.4% | 0% | 0% |
+| 5 | 104.9% | 0% | 0% |
 
-**Cooldown: Kibo 4 s / base 10 s / Kibo Arena 15 s / mounted 10 s · GCD 2 s**
+**Cooldown in battle:** 10 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 4 s · CD: 10 s · Kibo vs. CD: 15 s · mount CD: 10 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `50201201` | Damage | 【正式】水弹L2-水球伤害 (70%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#5240\|2#0\|3#0\|7#10000` | `1#6290\|2#0\|3#0\|7#10000` | `1#7870\|2#0\|3#0\|7#10000` | `1#9440\|2#0\|3#0\|7#10000` | `1#10490\|2#0\|3#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `50201201` | `1#5240\|2#0\|3#0\|7#10000` | `1#6290\|2#0\|3#0\|7#10000` | `1#7870\|2#0\|3#0\|7#10000` | `1#9440\|2#0\|3#0\|7#10000` | `1#10490\|2#0\|3#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ### Bubble — Skill
 
-id `502091` · JP バブル · internal (CN) 水泡 · element Water Attribute
+id `502091` · JP バブル · internal 水泡 · element Water Attribute
 
-*Skill*  
 Fires small bubbles at enemies, dealing Water DMG and reducing enemy ATK.
 
 > Fires 3 small bubbles that drift slowly toward the enemy. Deals {0} of ATK as Water DMG per 1 bubble. Inflicts "ATK Down (S)" on enemies, reducing their ATK by {1} for 16s.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 4.4%\|2.5%\|0% | 15 | 0 | 0 |
-| 2 | 5.3%\|2.5%\|0% | 15 | 0 | 0 |
-| 3 | 6.6%\|2.5%\|0% | 15 | 0 | 0 |
-| 4 | 8%\|2.5%\|0% | 15 | 0 | 0 |
-| 5 | 8.9%\|2.5%\|0% | 15 | 0 | 0 |
+| Lv | {0} | {1} | {2} |
+|---|---|---|---|
+| 1 | 4.4% | 2.5% | 0% |
+| 2 | 5.3% | 2.5% | 0% |
+| 3 | 6.6% | 2.5% | 0% |
+| 4 | 8% | 2.5% | 0% |
+| 5 | 8.9% | 2.5% | 0% |
 
-**Cooldown: Kibo 4 s / base 4 s / Kibo Arena 6 s / mounted 4 s · GCD 2 s · Duration (text): 16 s**
+**Cooldown in battle:** 4 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 4 s · CD: 4 s · Kibo vs. CD: 6 s · mount CD: 4 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `50209101` | Damage | 【正式】水泡L1-泡泡伤害 (17%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#440\|2#0\|3#0\|7#10000` | `1#530\|2#0\|3#0\|7#10000` | `1#660\|2#0\|3#0\|7#10000` | `1#800\|2#0\|3#0\|7#10000` | `1#890\|2#0\|3#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `50209101` | `1#440\|2#0\|3#0\|7#10000` | `1#530\|2#0\|3#0\|7#10000` | `1#660\|2#0\|3#0\|7#10000` | `1#800\|2#0\|3#0\|7#10000` | `1#890\|2#0\|3#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Co-op Attack
 
 ### Bomark's Torrent — Co-op Attack
 
-id `50029304` · JP ボマークの激流 · internal (CN) 爆鲨激流 · element Water Attribute
+id `50029304` · JP ボマークの激流 · internal 爆鲨激流 · element Water Attribute
 
-*Co-op Attack*  
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 > Fires a Water Pillar at enemies, dealing {0} of ATK as Water DMG and heavy damage to their Posture Gauges.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 251.1% | 10 | 0 | 0 |
-| 2 | 351.6% | 10 | 0 | 0 |
-| 3 | 452% | 10 | 0 | 0 |
-| 4 | 552.5% | 10 | 0 | 0 |
-| 5 | 652.9% | 10 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 251.1% |
+| 2 | 351.6% |
+| 3 | 452% |
+| 4 | 552.5% |
+| 5 | 652.9% |
 
-**Cooldown: Kibo 2.5 s / base 5 s / Kibo Arena 5 s / mounted 2.5 s · GCD 6 s**
+**Cooldown in battle:** 5 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2.5 s · CD: 5 s · Kibo vs. CD: 5 s · mount CD: 2.5 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 15 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500293401` | Damage | 宠物合击技能伤害 + 击破break条 (单次触发，对目标造成[类型]伤害) | n/a | combineType Cover, combineNumber -1, elementType DamageElement | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500293401` | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-## Helper skills
+## World / fixed-slot skills
 
-### 宠物大招瞬移 — Blink (helper)
+### Water - Puzzle Skill — world skill: Attack
 
-id `50029303` · internal (CN) 宠物大招瞬移
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
 
-**Cooldown: none · GCD 6 s**
-
-**Logic** — logic type (6 = passive): 0 · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
-
-## Fixed-slot / world skills
-
-### Water - Puzzle Skill — World skill: Attack
-
-id `502101` · JP 水 - 謎解きスキル · internal (CN) 水-解密技能 · element Water Attribute
-
-*Skill*  
 Water Element Puzzle Skill
 
 > Water Element Puzzle Skill
 
-**Cooldown: Kibo 2.25 s / base 4.5 s / Kibo Arena 4.5 s / mounted 4.5 s · GCD 2 s**
+**Cooldown in battle:** 4.5 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2.25 s · CD: 4.5 s · Kibo vs. CD: 4.5 s · mount CD: 4.5 s · self CD: 2 s · GCD: 2 s · target type: 1 · lock range: 20.0 · skill tag: 106 · cast priority: 2
+### 关卡解密瞬移 — world skill: Support
 
-### 关卡解密瞬移 — World skill: Support
+id `50004505`
 
-id `50004505` · internal (CN) 关卡解密瞬移
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 0.005 s / base 0.01 s / Kibo Arena 0.01 s / mounted 0.005 s · GCD 6 s**
+**Cooldown in battle:** 0.01 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 0.005 s · CD: 0.01 s · Kibo vs. CD: 0.01 s · mount CD: 0.005 s · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
+### 关卡-沟通-水 — world skill: Mining
 
-### 3006915193865472 — World skill: Mining
+id `700102`
 
-id `700102` · JP 3006915193865472 · internal (CN) 关卡-沟通-水
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 106 · cast priority: 2
+### 关卡-开心-水 — world skill: Swift Step
 
-### 3007344690595072 — World skill: Swift Step
+id `700202`
 
-id `700202` · JP 3007344690595072 · internal (CN) 关卡-开心-水
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 106 · cast priority: 2
+### 关卡-伤心-水 — slot 506
 
-### 3007774187324672 — slot 506
+id `700302`
 
-id `700302` · JP 3007774187324672 · internal (CN) 关卡-伤心-水
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 106 · cast priority: 2
+### 火-解密技能 — slot 507
 
-### 2152212406994176 — slot 507
+id `501101` · element Fire Attribute
 
-id `501101` · JP 2152212406994176 · internal (CN) 火-解密技能 · element Fire Attribute
+*No in-game name or description: the game has no player text for this skill.*
 
-*Skill*  
 Fire Puzzle Skill
 
-**Cooldown: Kibo 2 s / base 4 s / Kibo Arena 4 s / mounted 4 s · GCD 2 s**
+**Cooldown in battle:** 4 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2 s · CD: 4 s · Kibo vs. CD: 4 s · mount CD: 4 s · self CD: 2 s · GCD: 2 s · target type: 1 · lock range: 20.0 · skill tag: 101 · cast priority: 2
+### 关卡-沟通-火 — slot 508
 
-### 3006910898898176 — slot 508
+id `700101`
 
-id `700101` · JP 3006910898898176 · internal (CN) 关卡-沟通-火
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 101 · cast priority: 2
+### 宠物近战攻击通用瞬移技能 — slot 602
 
-### 2147917439698176 — Fixed slot 602
+id `500101`
 
-id `500101` · JP 2147917439698176 · internal (CN) 宠物近战攻击通用瞬移技能
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: none**
+### 宠物通用瞬移技能-行为树黑板传送 — slot 604
 
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+id `500102`
 
-### 2147921734665472 — Fixed slot 604
+*No in-game name or description: the game has no player text for this skill.*
 
-id `500102` · JP 2147921734665472 · internal (CN) 宠物通用瞬移技能-行为树黑板传送
+## Helper skills
 
-**Cooldown: none**
+### 宠物大招瞬移 — helper (blink)
 
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+id `50029303`
 
-## Kibo Arena skills
+*No in-game name or description: the game has no player text for this skill.*
 
-### Water Shot — Skill
+## Traits (fixed for this Kibo)
 
-id `5020012` · JP 水弾 · internal (CN) 水弹 · element Water Attribute
+### Charged Burn — Trait
 
-*Skill*  
-Fires a Water Orb at enemies, dealing Water DMG.
-
-> Fires 3 water balls at enemies, dealing Water DMG equal to 20% of ATK per 1 ball.
-
-**Cooldown: Kibo 1 s / base 3 s / Kibo Arena 3 s / mounted 3 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 3 s · Kibo vs. CD: 3 s · mount CD: 3 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
-
-### Explosive Fireball — Skill
-
-id `5010013` · JP 爆裂火球 · internal (CN) 爆裂火球 · element Fire Attribute
-
-*Skill*  
-Fires a large Fireball at enemies, dealing Fire DMG.
-
-> Fires 1 large Fireball at enemies, dealing Fire DMG equal to 160% of ATK.
-
-**Cooldown: Kibo 8 s / base 8 s / Kibo Arena 8 s / mounted 5 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 8 s · Kibo vs. CD: 8 s · mount CD: 5 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 110.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 3
-
-### Bomark's Dive — Arena Special
-
-id `50029310` · JP ボマークの潜行 · internal (CN) 潜行爆鲨 · element Water Attribute
-
-*Special Skill*  
-Swims forward and rams enemies, dealing Water DMG. For a short time afterward, dealing DMG to an enemy affected by "Damp" removes the effect and deals additional Water DMG. "Damp": A shared Water effect. Some Kibo can use it to trigger other powerful effects.
-
-> Swims forward just above the ground, then leaps out and slams into enemies, dealing up to 204% of ATK as Water DMG. For a short time afterward, dealing DMG to an enemy afflicted with "Soaked" removes "Soaked" and deals additional Water DMG equal to 70% of ATK. "Soaked": A common Water effect. Some Kibo can use it to trigger more powerful effects.
-
-**Cooldown: base 18 s / mounted 8 s · SP 100/470**
-
-**Logic** — logic type (6 = passive): 0 · CD: 18 s · mount CD: 8 s · SP cost: 100 · Kibo SP max: 470 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 |
-|---|---|
-| `500293405` | `1#20400\|2#0\|7#10000` |
-| `500293408` | `1#7000\|2#0\|7#10000` |
-
-## Traits
-
-### Charged Burn — Trait (fixed)
-
-id `520168` · JP チャージ燃焼 · internal (CN) 蓄力燃烧
+id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
 
 20s after combat starts, gains "Low Heat", increasing CRIT Rate by 5%. At 40s, gains "High Heat", raising that CRIT Rate bonus to 10%.
 
 > 20s after combat starts, gains "Low Heat", increasing CRIT Rate by 5%. At 40s, gains "High Heat", raising that CRIT Rate bonus to 10%.
 
-**Cooldown: — (passive) · Duration (text): 20 s, 40 s**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `520168003` | ChangeProperty | 缓慢燃烧-效果1 (暴击率增加) | -0.001 s | combineType Cover, combineNumber 1, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#500\|2#0` |
+| `520168005` | ChangeProperty | 缓慢燃烧-效果2 (暴击率增加) | -0.001 s | combineType Cover, combineNumber 1, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#1000\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `520168003` | `1#500\|2#0` |
-| `520168005` | `1#1000\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-[trait page / other Kibo with it](../traits/Charged_Burn.md)
+[other Kibo with this trait](../traits/Charged_Burn.md)
 
-### Trait — Arena Trait (fixed)
+## Factors listed for this Kibo
 
-id `510200295` · JP 特性 · internal (CN) 水火不容
-
-*Trait*  
-Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously restores this Kibo's Energy while off-field.
-
-> Each use of a Kibo Special Skill increases own ATK by 5% (max 10 stacks, lasts 15s). While waiting to deploy, restores 25 own Energy per second.
-
-**Cooldown: — (passive) · Duration (text): 15 s**
-
-**Logic** — logic type (6 = passive): 6 · GCD: 6 s · target type: 3 · lock range: 20.0 · validity condition: 3 · cast priority: 4
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 |
-|---|---|
-| `101003229` | `1#16000\|2#0\|7#10000` |
-| `510200297` | `1#500\|2#0\|7#10000` |
-
-[trait page / other Kibo with it](../traits/Trait_510200295.md)
-
-## Factors
+*From the `pet` table. Factors can also come from mutation; see [all factors](../factors/README.md).*
 
 - Shiny factor pool: [All-Powerful](../factors/All-Powerful.md) (`533821`)
 - Shiny factor pool: [Shrewd](../factors/Shrewd.md) (`533815`)
@@ -337,18 +255,9 @@ Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously
 - Recommended: [Formidable I](../factors/Formidable_I.md) (`533034`)
 - Recommended: [Formidable II](../factors/Formidable_II.md) (`533035`)
 - Recommended: [Formidable III](../factors/Formidable_III.md) (`533036`)
-- Recommended: [Compassionate I](../factors/Compassionate_I.md) (`533082`)
-- Recommended: [Compassionate II](../factors/Compassionate_II.md) (`533083`)
-- Recommended: [Compassionate III](../factors/Compassionate_III.md) (`533084`)
+- Recommended: [Gentle I](../factors/Gentle_I_533082.md) (`533082`)
+- Recommended: [Gentle II](../factors/Gentle_II_533083.md) (`533083`)
+- Recommended: [Gentle III](../factors/Gentle_III_533084.md) (`533084`)
 - Recommended: [Vigorous I](../factors/Vigorous_I.md) (`533085`)
 - Recommended: [Vigorous II](../factors/Vigorous_II.md) (`533086`)
 - Recommended: [Vigorous III](../factors/Vigorous_III.md) (`533087`)
-
-## Skill level unlocks (pet_skill)
-
-| pet Lv | skill Lv |
-|---|---|
-| 21 | 2 |
-| 41 | 3 |
-| 61 | 4 |
-| 81 | 5 |

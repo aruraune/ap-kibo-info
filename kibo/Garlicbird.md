@@ -1,284 +1,201 @@
 # Garlicbird
 
-JP 蒜鳥 · pet id `500897` · unit `220583` · element Wood Attribute · tier (petrare) 3 · race Unique, Feather · role One Hit
+JP 蒜鳥 · id `500897` · element Wood Attribute · tier 3 · race Unique, Feather · role One Hit
 
 > Garlicbird's body is springy, and its feathers are soft and fluffy. Even a light touch makes it shed plenty of pungent feather dust, so it's good at driving enemies away. Garlicbird is quite short-tempered and bounces around in anger at the smallest slight. It's forgetful, though, and soon has no idea what upset it. Then something else catches its interest.
 
-[← index](../README.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Garlicbird.md)
 
 ## Special Skill
 
 ### Soaked in Flavor — Special Skill
 
-id `50089701` · JP 味しみしみ · internal (CN) 蒜鸟-宠物大招 · element Wood Attribute
+id `50089701` · JP 味しみしみ · internal 蒜鸟-宠物大招 · element Wood Attribute
 
-*Special Skill*  
 Leaps in anger 3 times. Each landing deals Wood DMG to enemies in the area and leaves acrid smoke. Enemies that touch the smoke take more DMG, and allies gain Break Efficiency.
 
 > Leaps in anger 3 times. Each of the first 2 landings deals {0} of ATK as Wood DMG to enemies in the area. The 3rd deals {1} of ATK as Wood DMG and leaves acrid smoke for 5s. Increases DMG taken by enemies touching the smoke by {2} and increases allies' Break Efficiency by {3}. For every 100 base Break Value this Kibo has, its own Break Efficiency increases by an additional {4}, up to {5}.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 83.1%\|110.8%\|2%\|7.5%\|2.5%\|37.5% | 210 | 0 | 0 |
-| 2 | 99.7%\|132.9%\|2%\|7.5%\|3.1%\|45% | 210 | 0 | 0 |
-| 3 | 124.6%\|166.1%\|2%\|7.5%\|4.1%\|56.3% | 210 | 0 | 0 |
-| 4 | 149.5%\|199.4%\|2%\|7.5%\|5%\|67.5% | 210 | 0 | 0 |
-| 5 | 166.1%\|221.5%\|2%\|7.5%\|5.6%\|75% | 210 | 0 | 0 |
+| Lv | {0} | {1} | {2} | {3} | {4} | {5} |
+|---|---|---|---|---|---|---|
+| 1 | 83.1% | 110.8% | 2% | 7.5% | 2.5% | 37.5% |
+| 2 | 99.7% | 132.9% | 2% | 7.5% | 3.1% | 45% |
+| 3 | 124.6% | 166.1% | 2% | 7.5% | 4.1% | 56.3% |
+| 4 | 149.5% | 199.4% | 2% | 7.5% | 5% | 67.5% |
+| 5 | 166.1% | 221.5% | 2% | 7.5% | 5.6% | 75% |
 
-**Cooldown: Kibo 8 s / base 18 s / Kibo Arena 3 s / mounted 12 s · SP 100/100 · Duration (text): 5 s**
+**Cooldown in battle:** 18 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 18 s · Kibo vs. CD: 3 s · mount CD: 12 s · SP cost: 100 · Kibo SP max: 100 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500897000` | Damage | 【正式】蒜鸟-大招-一二段 (17%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#8310\|2#0` | `1#9970\|2#0` | `1#12460\|2#0` | `1#14950\|2#0` | `1#16610\|2#0` |
+| `500897002` | Damage | 【正式】蒜鸟-大招-三段 (17%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#11080\|2#0` | `1#13290\|2#0` | `1#16610\|2#0` | `1#19940\|2#0` | `1#22150\|2#0` |
+| `500897005` | ChangeProperty | 【正式】蒜鸟-刺激性气体-易伤 | 1 s | combineType Overlying, combineNumber 1, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement | `1#-200\|2#0\|7#10000` | `1#-200\|2#0\|7#10000` | `1#-200\|2#0\|7#10000` | `1#-200\|2#0\|7#10000` | `1#-200\|2#0\|7#10000` |
+| `500897006` | ChangeProperty | 【正式】蒜鸟-刺激性气体-强化破韧 | 1 s | combineType Overlying, combineNumber 1, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement | `1#25000\|2#3750\|7#10000\|8#750` | `1#31250\|2#4500\|7#10000\|8#750` | `1#40667\|2#5630\|7#10000\|8#750` | `1#50000\|2#6750\|7#10000\|8#750` | `1#56250\|2#7500\|7#10000\|8#750` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500897000` | `1#8310\|2#0` | `1#9970\|2#0` | `1#12460\|2#0` | `1#14950\|2#0` | `1#16610\|2#0` |
-| `500897002` | `1#11080\|2#0` | `1#13290\|2#0` | `1#16610\|2#0` | `1#19940\|2#0` | `1#22150\|2#0` |
-| `500897005` | `1#-200\|2#0\|7#10000` | `1#-200\|2#0\|7#10000` | `1#-200\|2#0\|7#10000` | `1#-200\|2#0\|7#10000` | `1#-200\|2#0\|7#10000` |
-| `500897006` | `1#25000\|2#3750\|7#10000\|8#750` | `1#31250\|2#4500\|7#10000\|8#750` | `1#40667\|2#5630\|7#10000\|8#750` | `1#50000\|2#6750\|7#10000\|8#750` | `1#56250\|2#7500\|7#10000\|8#750` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Skills
 
 ### 3x Leaf Blade — Skill
 
-id `505061` · JP 3連葉刃 · internal (CN) 多重飞叶 · element Wood Attribute
+id `505061` · JP 3連葉刃 · internal 多重飞叶 · element Wood Attribute
 
-*Skill*  
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 > Fires 3 flying blades at enemies, dealing {0} of ATK as Wood DMG per 1 blade.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 7.3% | 15 | 0 | 0 |
-| 2 | 8.7% | 15 | 0 | 0 |
-| 3 | 10.9% | 15 | 0 | 0 |
-| 4 | 13.1% | 15 | 0 | 0 |
-| 5 | 14.6% | 15 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 7.3% |
+| 2 | 8.7% |
+| 3 | 10.9% |
+| 4 | 13.1% |
+| 5 | 14.6% |
 
-**Cooldown: Kibo 6 s / base 4 s / Kibo Arena 12 s / mounted 4 s · GCD 2 s**
+**Cooldown in battle:** 4 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 6 s · CD: 4 s · Kibo vs. CD: 12 s · mount CD: 4 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 1
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `50506101` | Damage | 【正式】飞叶穿梭-伤害 (-木属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#730\|2#0\|3#0\|7#10000` | `1#870\|2#0\|3#0\|7#10000` | `1#1090\|2#0\|3#0\|7#10000` | `1#1310\|2#0\|3#0\|7#10000` | `1#1460\|2#0\|3#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `50506101` | `1#730\|2#0\|3#0\|7#10000` | `1#870\|2#0\|3#0\|7#10000` | `1#1090\|2#0\|3#0\|7#10000` | `1#1310\|2#0\|3#0\|7#10000` | `1#1460\|2#0\|3#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Co-op Attack
 
 ### Garlic, Garlic — Co-op Attack
 
-id `50089702` · JP 大蒜、大蒜 · internal (CN) 蒜鸟-合击技能 · element Wood Attribute
+id `50089702` · JP 大蒜、大蒜 · internal 蒜鸟-合击技能 · element Wood Attribute
 
-*Co-op Attack*  
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 > Delivers a powerful headbutt ahead, dealing {0} of ATK as Wood DMG and heavy damage to enemy Posture Gauge.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 251.1% | 10 | 0 | 0 |
-| 2 | 351.6% | 10 | 0 | 0 |
-| 3 | 452% | 10 | 0 | 0 |
-| 4 | 552.5% | 10 | 0 | 0 |
-| 5 | 652.9% | 10 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 251.1% |
+| 2 | 351.6% |
+| 3 | 452% |
+| 4 | 552.5% |
+| 5 | 652.9% |
 
-**Cooldown: Kibo 2.5 s / base 5 s / Kibo Arena 5 s / mounted 2.5 s · GCD 6 s**
+**Cooldown in battle:** 5 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2.5 s · CD: 5 s · Kibo vs. CD: 5 s · mount CD: 2.5 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 15 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500897001` | Damage | 宠物合击技能伤害 + 击破break条 (单次触发，对目标造成[类型]伤害) | n/a | combineType Cover, combineNumber -1, elementType DamageElement | `1#25110\|2#0` | `1#35160\|2#0` | `1#45200\|2#0` | `1#55250\|2#0` | `1#65290\|2#0` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500897001` | `1#25110\|2#0` | `1#35160\|2#0` | `1#45200\|2#0` | `1#55250\|2#0` | `1#65290\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Mounted Skill
 
 ### Heli-Bird — Mounted Skill
 
-id `50002408` · JP ヘリバード · internal (CN) 紧急爬升 · element Wood Attribute
+id `50002408` · JP ヘリバード · internal 紧急爬升 · element Wood Attribute
 
-*Mounted Skill*  
 Beats its wings hard to rise straight up.
 
 > Beats its wings hard to rise straight up.
 
-**Cooldown: Kibo 4 s / base 16 s / Kibo Arena 24 s / mounted 16 s · GCD 2 s**
+**Cooldown in battle:** 16 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 4 s · CD: 16 s · Kibo vs. CD: 24 s · mount CD: 16 s · self CD: 2 s · GCD: 2 s · target type: 1 · lock range: 20.0 · skill tag: 13 · pet logic tag: 505 · cast priority: 4
+## World / fixed-slot skills
 
-## Helper skills
+### 木-解密技能 — world skill: Attack
 
-### 蒜鸟-瞬移 — Blink (helper)
+id `505101` · element Wood Attribute
 
-id `50089703` · internal (CN) 蒜鸟-瞬移
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: none · GCD 6 s**
-
-**Logic** — logic type (6 = passive): 0 · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
-
-## Fixed-slot / world skills
-
-### 2169392276178176 — World skill: Attack
-
-id `505101` · JP 2169392276178176 · internal (CN) 木-解密技能 · element Wood Attribute
-
-*Skill*  
 Wood Puzzle Skill
 
 > Wood Puzzle Skill
 
-**Cooldown: Kibo 2 s / base 4 s / Kibo Arena 4 s / mounted 4 s · GCD 2 s**
+**Cooldown in battle:** 4 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2 s · CD: 4 s · Kibo vs. CD: 4 s · mount CD: 4 s · self CD: 2 s · GCD: 2 s · target type: 2 · lock range: 20.0 · skill tag: 104 · cast priority: 2
+### 关卡解密瞬移 — world skill: Support
 
-### 关卡解密瞬移 — World skill: Support
+id `50004505`
 
-id `50004505` · internal (CN) 关卡解密瞬移
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 0.005 s / base 0.01 s / Kibo Arena 0.01 s / mounted 0.005 s · GCD 6 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 0.005 s · CD: 0.01 s · Kibo vs. CD: 0.01 s · mount CD: 0.005 s · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
+**Cooldown in battle:** 0.01 s
 
 ### 菜鸡-摸摸 — slot 50206
 
-id `50002414` · internal (CN) 菜鸡-摸摸
+id `50002414`
 
-**Cooldown: Kibo 0.05 s / base 0.1 s / Kibo Arena 0.1 s / mounted 0.05 s · GCD 6 s**
+*No in-game name or description: the game has no player text for this skill.*
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 0.05 s · CD: 0.1 s · Kibo vs. CD: 0.1 s · mount CD: 0.05 s · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 4
+**Cooldown in battle:** 0.1 s
 
-### 3006936668701952 — World skill: Mining
+### 关卡-沟通-木 — world skill: Mining
 
-id `700107` · JP 3006936668701952 · internal (CN) 关卡-沟通-木
+id `700107`
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+*No in-game name or description: the game has no player text for this skill.*
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 104 · cast priority: 2
+**Cooldown in battle:** 2 s
 
-### 3007366165431552 — World skill: Swift Step
+### 关卡-开心-木 — world skill: Swift Step
 
-id `700207` · JP 3007366165431552 · internal (CN) 关卡-开心-木
+id `700207`
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+*No in-game name or description: the game has no player text for this skill.*
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 104 · cast priority: 2
+**Cooldown in battle:** 2 s
 
-### 3007795662161152 — slot 506
+### 关卡-伤心-木 — slot 506
 
-id `700307` · JP 3007795662161152 · internal (CN) 关卡-伤心-木
+id `700307`
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+*No in-game name or description: the game has no player text for this skill.*
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 104 · cast priority: 2
+**Cooldown in battle:** 2 s
 
-### 2147917439698176 — Fixed slot 602
+### 宠物近战攻击通用瞬移技能 — slot 602
 
-id `500101` · JP 2147917439698176 · internal (CN) 宠物近战攻击通用瞬移技能
+id `500101`
 
-**Cooldown: none**
+*No in-game name or description: the game has no player text for this skill.*
 
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+### 宠物通用瞬移技能-行为树黑板传送 — slot 604
 
-### 2147921734665472 — Fixed slot 604
+id `500102`
 
-id `500102` · JP 2147921734665472 · internal (CN) 宠物通用瞬移技能-行为树黑板传送
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: none**
+## Helper skills
 
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+### 蒜鸟-瞬移 — helper (blink)
 
-## Kibo Arena skills
+id `50089703`
 
-### Flying Blade — Skill
+*No in-game name or description: the game has no player text for this skill.*
 
-id `5050013` · JP 飛刃 · internal (CN) 飞叶 · element Wood Attribute
+## Traits (fixed for this Kibo)
 
-*Skill*  
-Fires 3 flying blades at enemies, dealing Wood DMG on hit.
+### Plant Toxin — Trait
 
-> Fires 3 leaves at enemies, dealing Wood DMG equal to 20% of ATK per 1 leaf that hits.
-
-**Cooldown: Kibo 1 s / base 3 s / Kibo Arena 3 s / mounted 3 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 3 s · Kibo vs. CD: 3 s · mount CD: 3 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
-
-### Energy Shot — Skill
-
-id `5050014` · JP エネルギー弾 · internal (CN) 能量弹 · element Wood Attribute
-
-*Skill*  
-Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
-
-> Fires 1 Energy Shot that homes in on enemies and deals Wood DMG equal to 160% of ATK.
-
-**Cooldown: Kibo 8 s / base 8 s / Kibo Arena 8 s / mounted 5 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 8 s · Kibo vs. CD: 8 s · mount CD: 5 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 110.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 3
-
-### Soaked in Flavor — Arena Special
-
-id `50089710` · JP 味しみしみ · internal (CN) 【擂台】蒜鸟-宠物大招 · element Wood Attribute
-
-*Special Skill*  
-Leaps and slams the ground 3 times in succession. Each hit deals Wood DMG and leaves acrid smoke. Enemies that touch the smoke take more Wood DMG.
-
-> Leaps and slams into the ground 3 times. Each slam deals Wood DMG equal to 456% of ATK to enemies hit and leaves an irritating mist. Enemies that touch the mist take 20% more Wood DMG.
-
-**Cooldown: base 18 s / mounted 12 s · SP 100/560**
-
-**Logic** — logic type (6 = passive): 0 · CD: 18 s · mount CD: 12 s · SP cost: 100 · Kibo SP max: 560 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 |
-|---|---|
-| `500897007` | `1#13700\|2#0` |
-| `500897008` | `1#18200\|2#0` |
-| `500897009` | `1#-2000\|2#0\|7#10000` |
-
-## Traits
-
-### Plant Toxin — Trait (fixed)
-
-id `5101515` · JP 植物の毒素 · internal (CN) 植物毒素
+id `5101515` · JP 植物の毒素 · internal 植物毒素
 
 When dealing Wood DMG, has a 15% chance to inflict "Poison" on enemies (max 9 stacks, lasts 30s). Deals DMG equal to 0.4% of this Kibo's ATK every 1s. This DMG has 100% DEF Penetration.
 
 > When dealing Wood DMG, has a 15% chance to inflict "Poison" on enemies (max 9 stacks, lasts 30s). Deals DMG equal to 0.4% of this Kibo's ATK every 1s. This DMG has 100% DEF Penetration.
 
-**Cooldown: — (passive) · Duration (text): 1 s, 30 s**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+[other Kibo with this trait](../traits/Plant_Toxin.md)
 
-[trait page / other Kibo with it](../traits/Plant_Toxin.md)
+## Factors listed for this Kibo
 
-### Trait — Arena Trait (fixed)
-
-id `51020897` · JP 特性 · internal (CN) 蒜绒-部署支援
-
-*Trait*  
-While on-field, periodically restores Deployment Cost.
-
-> While on-field, restores 1 Deployment Cost every 15s.
-
-**Cooldown: — (passive) · Duration (text): 15 s**
-
-**Logic** — logic type (6 = passive): 6 · GCD: 6 s · target type: 3 · lock range: 20.0 · validity condition: 3 · cast priority: 4
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 |
-|---|---|
-| `510208972` | `1#2000\|2#0\|7#10000` |
-
-[trait page / other Kibo with it](../traits/Trait_51020897.md)
-
-## Factors
+*From the `pet` table. Factors can also come from mutation; see [all factors](../factors/README.md).*
 
 - Shiny factor pool: [Quick and Decisive](../factors/Quick_and_Decisive.md) (`533809`)
 - Shiny factor pool: [Shrewd](../factors/Shrewd.md) (`533815`)
@@ -307,18 +224,9 @@ While on-field, periodically restores Deployment Cost.
 - Recommended: [Formidable I](../factors/Formidable_I.md) (`533034`)
 - Recommended: [Formidable II](../factors/Formidable_II.md) (`533035`)
 - Recommended: [Formidable III](../factors/Formidable_III.md) (`533036`)
-- Recommended: [Compassionate I](../factors/Compassionate_I.md) (`533082`)
-- Recommended: [Compassionate II](../factors/Compassionate_II.md) (`533083`)
-- Recommended: [Compassionate III](../factors/Compassionate_III.md) (`533084`)
+- Recommended: [Gentle I](../factors/Gentle_I_533082.md) (`533082`)
+- Recommended: [Gentle II](../factors/Gentle_II_533083.md) (`533083`)
+- Recommended: [Gentle III](../factors/Gentle_III_533084.md) (`533084`)
 - Recommended: [Vigorous I](../factors/Vigorous_I.md) (`533085`)
 - Recommended: [Vigorous II](../factors/Vigorous_II.md) (`533086`)
 - Recommended: [Vigorous III](../factors/Vigorous_III.md) (`533087`)
-
-## Skill level unlocks (pet_skill)
-
-| pet Lv | skill Lv |
-|---|---|
-| 21 | 2 |
-| 41 | 3 |
-| 61 | 4 |
-| 81 | 5 |

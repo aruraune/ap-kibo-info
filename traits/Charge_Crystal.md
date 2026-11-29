@@ -4,27 +4,27 @@
 
 ## Charge Crystal
 
-id `5101304` · JP チャージ結晶 · internal (CN) 蓄能结晶
+id `5101304` · JP チャージ結晶 · internal 蓄能结晶
 
 Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, lasts 30s).
 
 > Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, lasts 30s).
 
-**Cooldown: — (passive) · Duration (text): 30 s**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510130402` | ChangeProperty | 提高2.5%超限会心强度，最多提高25% | 30 s | maxCount -1, combineType Overlying, combineNumber 10, attributeID MASTERY, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement | `1#130\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `510130402` | `1#130\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Kibo with this trait
 
-- [Cobaltag](../kibo/Cobaltag.md) — Trait
-- [Crimzol](../kibo/Crimzol.md) — Trait
-- [Rubeetle](../kibo/Rubeetle.md) — Trait
-- [Rubitz](../kibo/Rubitz.md) — Trait
-- [Sapitz](../kibo/Sapitz.md) — Trait
-- [Sapphiras](../kibo/Sapphiras.md) — Trait
+- [Cobaltag](../kibo/Cobaltag.md) — fixed trait
+- [Crimzol](../kibo/Crimzol.md) — fixed trait
+- [Rubeetle](../kibo/Rubeetle.md) — fixed trait
+- [Rubitz](../kibo/Rubitz.md) — fixed trait
+- [Sapitz](../kibo/Sapitz.md) — fixed trait
+- [Sapphiras](../kibo/Sapphiras.md) — fixed trait

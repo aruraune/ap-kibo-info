@@ -2,51 +2,51 @@
 
 [← factors](README.md)
 
-JP 健やか・普通 · id `533058` · rarity 3 · type Damage Boost · innate type 2 · grade score 257
+JP 壮健・普通 · id `533058` · rarity 3 · type Damage Boost
+
+In general factor pools (`pet_dnapool`): pool 1000: weight 100 of 20000 (0.50%), pool 1001: weight 100 of 19200 (0.52%), pool 1002: weight 100 of 19900 (0.50%)
 
 ## Healthy I
 
-id `533058` · JP 健やか・普通 · internal (CN) 茁壮·普通
+id `533058` · JP 壮健・普通 · internal 茁壮·普通
 
 Increases this Kibo's Wood DMG by 10%.
 
 > Increases this Kibo's Wood DMG by 10%.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+## Kibo that list it
 
-## Kibo that can have it
-
-- [Azudran](../kibo/Azudran.md) — Recommended
-- [Birdling](../kibo/Birdling.md) — Recommended
-- [Birdling](../kibo/Birdling_500297.md) — Recommended
-- [Browdy](../kibo/Browdy.md) — Recommended
-- [Cabbird](../kibo/Cabbird.md) — Recommended
-- [Cabbird](../kibo/Cabbird_500298.md) — Recommended
-- [Camereus](../kibo/Camereus.md) — Recommended
-- [Flattail](../kibo/Flattail.md) — Recommended
-- [Foley](../kibo/Foley.md) — Recommended
-- [Foundy](../kibo/Foundy.md) — Recommended
-- [Garlicbird](../kibo/Garlicbird.md) — Recommended
-- [Garlicfluff](../kibo/Garlicfluff.md) — Recommended
-- [Graintarg](../kibo/Graintarg.md) — Recommended
-- [Grainy](../kibo/Grainy.md) — Recommended
-- [Grenard](../kibo/Grenard.md) — Recommended
-- [Kinoka](../kibo/Kinoka.md) — Recommended
-- [Kronek](../kibo/Kronek.md) — Recommended
-- [Lazaduna](../kibo/Lazaduna.md) — Recommended
-- [Lazulin](../kibo/Lazulin.md) — Recommended
-- [Leafo](../kibo/Leafo.md) — Recommended
-- [Lindy](../kibo/Lindy.md) — Recommended
-- [Popoty](../kibo/Popoty.md) — Recommended
-- [Reidos](../kibo/Reidos.md) — Recommended
-- [Seresha](../kibo/Seresha.md) — Recommended
-- [Tsulief](../kibo/Tsulief.md) — Recommended
-- [Tsumo](../kibo/Tsumo.md) — Recommended
-- [Tsurnefi](../kibo/Tsurnefi.md) — Recommended
-- [Udda](../kibo/Udda.md) — Recommended
-- [Vindest](../kibo/Vindest.md) — Recommended
-- [Whoappo](../kibo/Whoappo.md) — Recommended
-- [Woodel](../kibo/Woodel.md) — Recommended
-- [Woody](../kibo/Woody.md) — Recommended
+- [Azudran](../kibo/Azudran.md) — recommended
+- [Birdling](../kibo/Birdling.md) — recommended
+- [Birdling](../kibo/Birdling_500297.md) — recommended
+- [Browdy](../kibo/Browdy.md) — recommended
+- [Cabbird](../kibo/Cabbird.md) — recommended
+- [Cabbird](../kibo/Cabbird_500298.md) — recommended
+- [Camereus](../kibo/Camereus.md) — recommended
+- [Flattail](../kibo/Flattail.md) — recommended
+- [Foley](../kibo/Foley.md) — recommended
+- [Foundy](../kibo/Foundy.md) — recommended
+- [Garlicbird](../kibo/Garlicbird.md) — recommended
+- [Garlicfluff](../kibo/Garlicfluff.md) — recommended
+- [Graintarg](../kibo/Graintarg.md) — recommended
+- [Grainy](../kibo/Grainy.md) — recommended
+- [Grenard](../kibo/Grenard.md) — recommended
+- [Kinoka](../kibo/Kinoka.md) — recommended
+- [Kronek](../kibo/Kronek.md) — recommended
+- [Lazaduna](../kibo/Lazaduna.md) — recommended
+- [Lazulin](../kibo/Lazulin.md) — recommended
+- [Leafo](../kibo/Leafo.md) — recommended
+- [Lindy](../kibo/Lindy.md) — recommended
+- [Popoty](../kibo/Popoty.md) — recommended
+- [Reidos](../kibo/Reidos.md) — recommended
+- [Seresha](../kibo/Seresha.md) — recommended
+- [Tsulief](../kibo/Tsulief.md) — recommended
+- [Tsumo](../kibo/Tsumo.md) — recommended
+- [Tsurnefi](../kibo/Tsurnefi.md) — recommended
+- [Udda](../kibo/Udda.md) — recommended
+- [Vindest](../kibo/Vindest.md) — recommended
+- [Whoappo](../kibo/Whoappo.md) — recommended
+- [Woodel](../kibo/Woodel.md) — recommended
+- [Woody](../kibo/Woody.md) — recommended

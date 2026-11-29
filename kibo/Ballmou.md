@@ -1,294 +1,215 @@
 # Ballmou
 
-JP ボールモウ · pet id `500248` · unit `220423` · element Lightning · tier (petrare) 4 · race Unique, Beast · role Attack
+JP ボールモウ · id `500248` · element Lightning · tier 4 · race Unique, Beast · role Attack
 
 > Lively and mischievous, Ballmou love to play tricks. Their developed ears give them sharp hearing, letting them pinpoint the number and position of enemies even in the dark. They get ahead of their prey, lie in ambush or take cover, and wait for the right moment to strike. They're natural hunters.
 
-[← index](../README.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Ballmou.md)
 
 ## Special Skill
 
 ### High-Voltage Discharge — Special Skill
 
-id `50024801` · JP 高圧放電 · internal (CN) 高压放电 · element Lightning
+id `50024801` · JP 高圧放電 · internal 高压放电 · element Lightning
 
-*Special Skill*  
 Rams enemies for Lightning DMG. Consumes 1 Lightning Mark to deal EX DMG 1 time.
 
 > Charges the enemy and unleashes a burst of lightning, dealing up to {0} of ATK as Lightning DMG. Consumes 1 Lightning Mark to deal EX DMG 1 time.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 1628.6% | 280 | 0 | 0 |
-| 2 | 1954.4% | 280 | 0 | 0 |
-| 3 | 2443% | 280 | 0 | 0 |
-| 4 | 2932.2% | 280 | 0 | 0 |
-| 5 | 3257.9% | 280 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 1628.6% |
+| 2 | 1954.4% |
+| 3 | 2443% |
+| 4 | 2932.2% |
+| 5 | 3257.9% |
 
-**Cooldown: Kibo 6 s / base 24 s / Kibo Arena 3 s / mounted 12 s · SP 100/100**
+**Cooldown in battle:** 24 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 6 s · CD: 24 s · Kibo vs. CD: 3 s · mount CD: 12 s · SP cost: 100 · Kibo SP max: 100 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500248000` | Damage | 专属1-放电-冲击 | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#19000\|2#0\|7#10000` | `1#22800\|2#0\|7#10000` | `1#28500\|2#0\|7#10000` | `1#34210\|2#0\|7#10000` | `1#38010\|2#0\|7#10000` |
+| `500248001` | ChangeProperty | 专属1-放电-雷易伤debuff | 12 s | combineType Cover, combineNumber 1, frequency -1, attributeID ELEC_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-410\|2#0\|7#10000` | `1#-410\|2#0\|7#10000` | `1#-410\|2#0\|7#10000` | `1#-410\|2#0\|7#10000` | `1#-410\|2#0\|7#10000` |
+| `500248003` | Damage | 专属1-放电-雷dot | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#13030\|2#0\|7#10000` | `1#13030\|2#0\|7#10000` | `1#13030\|2#0\|7#10000` | `1#13030\|2#0\|7#10000` | `1#13030\|2#0\|7#10000` |
+| `500248007` | Damage | 专属1-放电-最终冲击 | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#48860\|2#0\|7#10000` | `1#58640\|2#0\|7#10000` | `1#73300\|2#0\|7#10000` | `1#87960\|2#0\|7#10000` | `1#97730\|2#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500248000` | `1#19000\|2#0\|7#10000` | `1#22800\|2#0\|7#10000` | `1#28500\|2#0\|7#10000` | `1#34210\|2#0\|7#10000` | `1#38010\|2#0\|7#10000` |
-| `500248001` | `1#-410\|2#0\|7#10000` | `1#-410\|2#0\|7#10000` | `1#-410\|2#0\|7#10000` | `1#-410\|2#0\|7#10000` | `1#-410\|2#0\|7#10000` |
-| `500248003` | `1#13030\|2#0\|7#10000` | `1#13030\|2#0\|7#10000` | `1#13030\|2#0\|7#10000` | `1#13030\|2#0\|7#10000` | `1#13030\|2#0\|7#10000` |
-| `500248007` | `1#48860\|2#0\|7#10000` | `1#58640\|2#0\|7#10000` | `1#73300\|2#0\|7#10000` | `1#87960\|2#0\|7#10000` | `1#97730\|2#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Skills
 
 ### Lightning Swarm — Skill
 
-id `507114` · JP 稲妻の群れ · internal (CN) 闪电集群 · element Lightning
+id `507114` · JP 稲妻の群れ · internal 闪电集群 · element Lightning
 
-*Skill*  
 Unleashes several bursts of Chain Lightning in succession, dealing Lightning DMG to enemies.
 
 > Unleashes 8 bursts of Chain Lightning in succession, dealing {0} of ATK as Lightning DMG to enemies hit every 0.15s.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 14.4% | 135 | 0 | 0 |
-| 2 | 17.3% | 135 | 0 | 0 |
-| 3 | 21.6% | 135 | 0 | 0 |
-| 4 | 25.9% | 135 | 0 | 0 |
-| 5 | 28.8% | 135 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 14.4% |
+| 2 | 17.3% |
+| 3 | 21.6% |
+| 4 | 25.9% |
+| 5 | 28.8% |
 
-**Cooldown: Kibo 6 s / base 6 s / Kibo Arena 6 s / mounted 6 s · Duration (text): 0.15 s**
+**Cooldown in battle:** 6 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 6 s · CD: 6 s · Kibo vs. CD: 6 s · mount CD: 6 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · pet logic tag: 80 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `50711401` | Damage | 【正式】一字连弩-闪电链伤害 (3%) | n/a | combineType Cover, combineNumber -1, elementType DamageElement | `1#1440\|2#0\|3#0\|7#10000` | `1#1730\|2#0\|3#0\|7#10000` | `1#2160\|2#0\|3#0\|7#10000` | `1#2590\|2#0\|3#0\|7#10000` | `1#2880\|2#0\|3#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `50711401` | `1#1440\|2#0\|3#0\|7#10000` | `1#1730\|2#0\|3#0\|7#10000` | `1#2160\|2#0\|3#0\|7#10000` | `1#2590\|2#0\|3#0\|7#10000` | `1#2880\|2#0\|3#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ### Lightning Orb Volley — Skill
 
-id `507081` · JP 雷球連発 · internal (CN) 雷球连射 · element Lightning
+id `507081` · JP 雷球連発 · internal 雷球连射 · element Lightning
 
-*Skill*  
 Fires a series of small Thunder Balls, dealing Lightning DMG to enemies.
 
 > Fires 4 small Thunder Balls in succession. Each 1 deals {0} of ATK as Lightning DMG to enemies.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 5.5% | 15 | 0 | 0 |
-| 2 | 6.6% | 15 | 0 | 0 |
-| 3 | 8.2% | 15 | 0 | 0 |
-| 4 | 9.8% | 15 | 0 | 0 |
-| 5 | 10.9% | 15 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 5.5% |
+| 2 | 6.6% |
+| 3 | 8.2% |
+| 4 | 9.8% |
+| 5 | 10.9% |
 
-**Cooldown: Kibo 1 s / base 1 s / Kibo Arena 1 s / mounted 1 s**
+**Cooldown in battle:** 1 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 1 s · Kibo vs. CD: 1 s · mount CD: 1 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · pet logic tag: 10 · cast priority: 1
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `50708101` | Damage | 【正式】浮游炮-电能射击-伤害 (7%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#550\|2#0\|3#0\|7#10000` | `1#660\|2#0\|3#0\|7#10000` | `1#820\|2#0\|3#0\|7#10000` | `1#980\|2#0\|3#0\|7#10000` | `1#1090\|2#0\|3#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `50708101` | `1#550\|2#0\|3#0\|7#10000` | `1#660\|2#0\|3#0\|7#10000` | `1#820\|2#0\|3#0\|7#10000` | `1#980\|2#0\|3#0\|7#10000` | `1#1090\|2#0\|3#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Co-op Attack
 
 ### Ballmou's Sweep — Co-op Attack
 
-id `50024804` · JP ボールモウのなぎ払い · internal (CN) 飞鼠挥击 · element Lightning
+id `50024804` · JP ボールモウのなぎ払い · internal 飞鼠挥击 · element Lightning
 
-*Co-op Attack*  
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 > Punches the enemy, dealing {0} of ATK as Lightning DMG and heavy damage to its Posture Gauge.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 251.1% | 10 | 0 | 0 |
-| 2 | 351.6% | 10 | 0 | 0 |
-| 3 | 452% | 10 | 0 | 0 |
-| 4 | 552.5% | 10 | 0 | 0 |
-| 5 | 652.9% | 10 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 251.1% |
+| 2 | 351.6% |
+| 3 | 452% |
+| 4 | 552.5% |
+| 5 | 652.9% |
 
-**Cooldown: Kibo 2.5 s / base 5 s / Kibo Arena 5 s / mounted 2.5 s · GCD 6 s**
+**Cooldown in battle:** 5 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2.5 s · CD: 5 s · Kibo vs. CD: 5 s · mount CD: 2.5 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 15 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500248004` | Damage | 宠物合击技能伤害 + 击破break条 (单次触发，对目标造成[类型]伤害) | n/a | combineType Cover, combineNumber -1, elementType DamageElement | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500248004` | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-## Helper skills
+## World / fixed-slot skills
 
-### 宠物大招瞬移 — Blink (helper)
+### 雷-解密技能 — world skill: Attack
 
-id `50024803` · internal (CN) 宠物大招瞬移 · element Lightning
+id `507101` · element Lightning
 
-**Cooldown: none · GCD 6 s**
+*No in-game name or description: the game has no player text for this skill.*
 
-**Logic** — logic type (6 = passive): 0 · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
-
-## Fixed-slot / world skills
-
-### 2177982210770176 — World skill: Attack
-
-id `507101` · JP 2177982210770176 · internal (CN) 雷-解密技能 · element Lightning
-
-*Skill*  
 Lightning Puzzle Skill
 
 > Lightning Puzzle Skill
 
-**Cooldown: Kibo 1.25 s / base 2.5 s / Kibo Arena 2.5 s / mounted 2.5 s · GCD 2 s**
+**Cooldown in battle:** 2.5 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1.25 s · CD: 2.5 s · Kibo vs. CD: 2.5 s · mount CD: 2.5 s · self CD: 2 s · GCD: 2 s · target type: 1 · lock range: 20.0 · skill tag: 107 · cast priority: 2
+### 关卡解密瞬移 — world skill: Support
 
-### 关卡解密瞬移 — World skill: Support
+id `50004505`
 
-id `50004505` · internal (CN) 关卡解密瞬移
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 0.005 s / base 0.01 s / Kibo Arena 0.01 s / mounted 0.005 s · GCD 6 s**
+**Cooldown in battle:** 0.01 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 0.005 s · CD: 0.01 s · Kibo vs. CD: 0.01 s · mount CD: 0.005 s · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
+### 关卡-沟通-雷 — world skill: Mining
 
-### 3006928078767360 — World skill: Mining
+id `700105`
 
-id `700105` · JP 3006928078767360 · internal (CN) 关卡-沟通-雷
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 107 · cast priority: 2
+### 关卡-开心-雷 — world skill: Swift Step
 
-### 3007357575496960 — World skill: Swift Step
+id `700205`
 
-id `700205` · JP 3007357575496960 · internal (CN) 关卡-开心-雷
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 107 · cast priority: 2
+### 关卡-伤心-雷 — slot 506
 
-### 3007787072226560 — slot 506
+id `700305`
 
-id `700305` · JP 3007787072226560 · internal (CN) 关卡-伤心-雷
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 107 · cast priority: 2
+### 宠物近战攻击通用瞬移技能 — slot 602
 
-### 2147917439698176 — Fixed slot 602
+id `500101`
 
-id `500101` · JP 2147917439698176 · internal (CN) 宠物近战攻击通用瞬移技能
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: none**
+### 宠物通用瞬移技能-行为树黑板传送 — slot 604
 
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+id `500102`
 
-### 2147921734665472 — Fixed slot 604
+*No in-game name or description: the game has no player text for this skill.*
 
-id `500102` · JP 2147921734665472 · internal (CN) 宠物通用瞬移技能-行为树黑板传送
+## Helper skills
 
-**Cooldown: none**
+### 宠物大招瞬移 — helper (blink)
 
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+id `50024803` · element Lightning
 
-## Kibo Arena skills
+*No in-game name or description: the game has no player text for this skill.*
 
-### Lightning Shot — Skill
+## Traits (fixed for this Kibo)
 
-id `5070012` · JP 雷弾 · internal (CN) 雷弹 · element Lightning
+### Warm Down — Trait
 
-*Skill*  
-Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
-
-> Rapidly fires 3 small Lightning Orbs, each dealing Lightning DMG equal to 20% of ATK to enemies.
-
-**Cooldown: Kibo 1 s / base 3 s / Kibo Arena 3 s / mounted 3 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 3 s · Kibo vs. CD: 3 s · mount CD: 3 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
-
-### Explosive Lightning Shot — Skill
-
-id `5070013` · JP 爆裂雷弾 · internal (CN) 爆裂雷弹 · element Lightning
-
-*Skill*  
-Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
-
-> Fires 1 Thunder Ball, dealing up to 160% of ATK as Lightning DMG on hit.
-
-**Cooldown: Kibo 8 s / base 8 s / Kibo Arena 8 s / mounted 8 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 8 s · Kibo vs. CD: 8 s · mount CD: 8 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 110.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 3
-
-### High-Voltage Discharge — Arena Special
-
-id `50024805` · JP 高圧放電 · internal (CN) 高压放电 · element Lightning
-
-*Special Skill*  
-Rams enemies and releases a field of lightning, dealing Lightning DMG.
-
-> Charges enemies and releases lightning energy, dealing up to 442% of ATK as Lightning DMG to enemies.
-
-**Cooldown: base 24 s / mounted 12 s · SP 100/470**
-
-**Logic** — logic type (6 = passive): 0 · CD: 24 s · mount CD: 12 s · SP cost: 100 · Kibo SP max: 470 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 |
-|---|---|
-| `500248010` | `1#12200\|2#0\|7#10000` |
-| `500248011` | `1#19800\|2#0\|7#10000` |
-| `500248012` | `1#9240\|2#0\|7#10000` |
-
-## Traits
-
-### Warm Down — Trait (fixed)
-
-id `5101213` · JP 温かい綿毛 · internal (CN) 温暖绒毛
+id `5101213` · JP 温かい綿毛 · internal 温暖绒毛
 
 Increases DMG dealt by its Kibo Skills by 80%.
 
 > Increases DMG dealt by its Kibo Skills by 80%.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510121301` | ChangeProperty | 凝光绒羽 (奇波技能（非特技）伤害提高50%。) | -0.001 s | maxCount -1, combineType Cover, frequency 999999, frequencyType CauseDmgCount, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement | `1#8000\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `510121301` | `1#8000\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-[trait page / other Kibo with it](../traits/Warm_Down.md)
+[other Kibo with this trait](../traits/Warm_Down.md)
 
-### Trait — Arena Trait (fixed)
+## Factors listed for this Kibo
 
-id `5102249` · JP 特性 · internal (CN) 雷翼
-
-*Trait*  
-Dealing DMG to enemies increases the Lightning DMG they take.
-
-> Dealing DMG to an enemy increases the Lightning DMG that enemy takes by 20% for 10s.
-
-**Cooldown: — (passive) · Duration (text): 10 s**
-
-**Logic** — logic type (6 = passive): 6 · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 |
-|---|---|
-| `510224902` | `1#-2000\|2#0\|7#10000` |
-
-[trait page / other Kibo with it](../traits/Trait_5102249.md)
-
-## Factors
+*From the `pet` table. Factors can also come from mutation; see [all factors](../factors/README.md).*
 
 - Shiny factor pool: [All-Powerful](../factors/All-Powerful.md) (`533821`)
 - Shiny factor pool: [Shrewd](../factors/Shrewd.md) (`533815`)
@@ -311,9 +232,9 @@ Dealing DMG to enemies increases the Lightning DMG they take.
 - Recommended: [Formidable I](../factors/Formidable_I.md) (`533034`)
 - Recommended: [Formidable II](../factors/Formidable_II.md) (`533035`)
 - Recommended: [Formidable III](../factors/Formidable_III.md) (`533036`)
-- Recommended: [Compassionate I](../factors/Compassionate_I.md) (`533082`)
-- Recommended: [Compassionate II](../factors/Compassionate_II.md) (`533083`)
-- Recommended: [Compassionate III](../factors/Compassionate_III.md) (`533084`)
+- Recommended: [Gentle I](../factors/Gentle_I_533082.md) (`533082`)
+- Recommended: [Gentle II](../factors/Gentle_II_533083.md) (`533083`)
+- Recommended: [Gentle III](../factors/Gentle_III_533084.md) (`533084`)
 - Recommended: [Vigorous I](../factors/Vigorous_I.md) (`533085`)
 - Recommended: [Vigorous II](../factors/Vigorous_II.md) (`533086`)
 - Recommended: [Vigorous III](../factors/Vigorous_III.md) (`533087`)
@@ -323,12 +244,3 @@ Dealing DMG to enemies increases the Lightning DMG they take.
 - Recommended: [Insightful I](../factors/Insightful_I.md) (`533097`)
 - Recommended: [Insightful II](../factors/Insightful_II.md) (`533098`)
 - Recommended: [Insightful III](../factors/Insightful_III.md) (`533099`)
-
-## Skill level unlocks (pet_skill)
-
-| pet Lv | skill Lv |
-|---|---|
-| 21 | 2 |
-| 41 | 3 |
-| 61 | 4 |
-| 81 | 5 |

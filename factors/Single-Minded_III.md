@@ -2,59 +2,59 @@
 
 [← factors](README.md)
 
-JP 執着・卓越 · id `533069` · rarity 5 · type Damage Boost · innate type 2 · grade score 512
+JP 執着・卓越 · id `533069` · rarity 5 · type Damage Boost
+
+In general factor pools (`pet_dnapool`): pool 1000: weight 100 of 20000 (0.50%), pool 1001: weight 100 of 19200 (0.52%), pool 1002: weight 100 of 19900 (0.50%)
 
 ## Single-Minded III
 
-id `533069` · JP 執着・卓越 · internal (CN) 执著·卓越
+id `533069` · JP 執着・卓越 · internal 执著·卓越
 
 Increases this Kibo's EX Power by 300.
 
 > Increases this Kibo's EX Power by 300.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+## Kibo that list it
 
-## Kibo that can have it
-
-- [Ballmou](../kibo/Ballmou.md) — Recommended
-- [Bluebloom Kit](../kibo/Bluebloom_Kit.md) — Recommended
-- [Boaraga](../kibo/Boaraga.md) — Recommended
-- [Breios](../kibo/Breios.md) — Recommended
-- [Chonoko](../kibo/Chonoko.md) — Recommended
-- [Drablaze](../kibo/Drablaze.md) — Recommended
-- [Draforg](../kibo/Draforg.md) — Recommended
-- [Draphy](../kibo/Draphy.md) — Recommended
-- [Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) — Recommended
-- [Electrocutter](../kibo/Electrocutter.md) — Recommended
-- [Fearclaw](../kibo/Fearclaw.md) — Recommended
-- [Fifi](../kibo/Fifi.md) — Recommended
-- [Firel](../kibo/Firel.md) — Recommended
-- [Flamme](../kibo/Flamme.md) — Recommended
-- [Flufous](../kibo/Flufous.md) — Recommended
-- [Flyly](../kibo/Flyly.md) — Recommended
-- [Frau](../kibo/Frau.md) — Recommended
-- [Fulief](../kibo/Fulief.md) — Recommended
-- [Fumo](../kibo/Fumo.md) — Recommended
-- [Furnefi](../kibo/Furnefi.md) — Recommended
-- [Great Wolf Ur](../kibo/Great_Wolf_Ur.md) — Recommended
-- [Great Wolf Ur](../kibo/Great_Wolf_Ur_501018.md) — Recommended
-- [Griffa](../kibo/Griffa.md) — Recommended
-- [Griffon](../kibo/Griffon.md) — Recommended
-- [Harcha](../kibo/Harcha.md) — Recommended
-- [Igneep](../kibo/Igneep.md) — Recommended
-- [Ignest](../kibo/Ignest.md) — Recommended
-- [King Raga](../kibo/King_Raga.md) — Recommended
-- [Kirami](../kibo/Kirami.md) — Recommended
-- [Mokyun](../kibo/Mokyun.md) — Recommended
-- [Nightmit](../kibo/Nightmit.md) — Recommended
-- [Pyonru](../kibo/Pyonru.md) — Recommended
-- [Reemo](../kibo/Reemo.md) — Recommended
-- [Rulief](../kibo/Rulief.md) — Recommended
-- [Rulnefi](../kibo/Rulnefi.md) — Recommended
-- [Salamand](../kibo/Salamand.md) — Recommended
-- [Silkbloom Spiritfox](../kibo/Silkbloom_Spiritfox.md) — Recommended
-- [Staray](../kibo/Staray.md) — Recommended
-- [Starmy](../kibo/Starmy.md) — Recommended
-- [Wingriff](../kibo/Wingriff.md) — Recommended
+- [Ballmou](../kibo/Ballmou.md) — recommended
+- [Bluebloom Kit](../kibo/Bluebloom_Kit.md) — recommended
+- [Boaraga](../kibo/Boaraga.md) — recommended
+- [Breios](../kibo/Breios.md) — recommended
+- [Chonoko](../kibo/Chonoko.md) — recommended
+- [Drablaze](../kibo/Drablaze.md) — recommended
+- [Draforg](../kibo/Draforg.md) — recommended
+- [Draphy](../kibo/Draphy.md) — recommended
+- [Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) — recommended
+- [Electrocutter](../kibo/Electrocutter.md) — recommended
+- [Fearclaw](../kibo/Fearclaw.md) — recommended
+- [Fifi](../kibo/Fifi.md) — recommended
+- [Firel](../kibo/Firel.md) — recommended
+- [Flamme](../kibo/Flamme.md) — recommended
+- [Flufous](../kibo/Flufous.md) — recommended
+- [Flyly](../kibo/Flyly.md) — recommended
+- [Frau](../kibo/Frau.md) — recommended
+- [Fulief](../kibo/Fulief.md) — recommended
+- [Fumo](../kibo/Fumo.md) — recommended
+- [Furnefi](../kibo/Furnefi.md) — recommended
+- [Great Wolf Ur](../kibo/Great_Wolf_Ur.md) — recommended
+- [Great Wolf Ur](../kibo/Great_Wolf_Ur_501018.md) — recommended
+- [Griffa](../kibo/Griffa.md) — recommended
+- [Griffon](../kibo/Griffon.md) — recommended
+- [Harcha](../kibo/Harcha.md) — recommended
+- [Igneep](../kibo/Igneep.md) — recommended
+- [Ignest](../kibo/Ignest.md) — recommended
+- [King Raga](../kibo/King_Raga.md) — recommended
+- [Kirami](../kibo/Kirami.md) — recommended
+- [Mokyun](../kibo/Mokyun.md) — recommended
+- [Nightmit](../kibo/Nightmit.md) — recommended
+- [Pyonru](../kibo/Pyonru.md) — recommended
+- [Reemo](../kibo/Reemo.md) — recommended
+- [Rulief](../kibo/Rulief.md) — recommended
+- [Rulnefi](../kibo/Rulnefi.md) — recommended
+- [Salamand](../kibo/Salamand.md) — recommended
+- [Silkbloom Spiritfox](../kibo/Silkbloom_Spiritfox.md) — recommended
+- [Staray](../kibo/Staray.md) — recommended
+- [Starmy](../kibo/Starmy.md) — recommended
+- [Wingriff](../kibo/Wingriff.md) — recommended

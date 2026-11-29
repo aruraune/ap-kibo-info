@@ -2,23 +2,23 @@
 
 [← factors](README.md)
 
-JP 破竹の勢い · id `536026` · rarity 5 · type Special Effects · innate type 1 · grade score 512
+JP 破竹の勢い · id `536026` · rarity 5 · type Special Effects
+
+In general factor pools (`pet_dnapool`): pool 1000: weight 100 of 20000 (0.50%), pool 1001: weight 100 of 19200 (0.52%), pool 1002: weight 100 of 19900 (0.50%)
 
 ## Unstoppable Momentum
 
-id `536026` · JP 破竹の勢い · internal (CN) 锐不可当
+id `536026` · JP 破竹の勢い · internal 锐不可当
 
 Increases this Kibo's DEF Penetration by 17%.
 
 > Increases this Kibo's DEF Penetration by 17%.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+## Kibo that list it
 
-## Kibo that can have it
-
-- [Halcy](../kibo/Halcy.md) — Innate factor pool
-- [Halu](../kibo/Halu.md) — Innate factor pool
-- [Lepidelic](../kibo/Lepidelic.md) — Innate factor pool
-- [Phantomfly](../kibo/Phantomfly.md) — Innate factor pool
+- [Halcy](../kibo/Halcy.md) — innate factor pool
+- [Halu](../kibo/Halu.md) — innate factor pool
+- [Lepidelic](../kibo/Lepidelic.md) — innate factor pool
+- [Phantomfly](../kibo/Phantomfly.md) — innate factor pool

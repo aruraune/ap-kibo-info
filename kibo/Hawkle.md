@@ -1,295 +1,216 @@
 # Hawkle
 
-JP ホークル · pet id `500064` · unit `220226` · element Wind · tier (petrare) 4 · race Unique, Feather · role One Hit
+JP ホークル · id `500064` · element Wind · tier 4 · race Unique, Feather · role One Hit
 
 > Hawkle's feathers are wonderfully fluffy. Its forked tail and crest are particularly sensitive to changes in air currents. As it beats its wings to take off, these "sensors" tell it which way the wind is blowing and help it keep its balance.
 
-[← index](../README.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Hawkle.md)
 
 ## Special Skill
 
 ### Breeze Blade — Special Skill
 
-id `50006401` · JP 柔風の飛刃 · internal (CN) 柔风飞刃 · element Wind
+id `50006401` · JP 柔風の飛刃 · internal 柔风飞刃 · element Wind
 
-*Special Skill*  
 Increases this Kibo's Break Efficiency, then charges forward, dealing Wind DMG to enemies.
 
 > Charges up and gains "Break Efficiency Up (S)", increasing Break Efficiency by {0} for 16s. Then rushes forward, dealing {1} of own ATK as Wind DMG.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 12.5%\|1159.9% | 210 | 0 | 0 |
-| 2 | 12.5%\|1391.9% | 210 | 0 | 0 |
-| 3 | 12.5%\|1739.9% | 210 | 0 | 0 |
-| 4 | 12.5%\|2087.8% | 210 | 0 | 0 |
-| 5 | 12.5%\|2319.8% | 210 | 0 | 0 |
+| Lv | {0} | {1} |
+|---|---|---|
+| 1 | 12.5% | 1159.9% |
+| 2 | 12.5% | 1391.9% |
+| 3 | 12.5% | 1739.9% |
+| 4 | 12.5% | 2087.8% |
+| 5 | 12.5% | 2319.8% |
 
-**Cooldown: Kibo 8 s / base 24 s / Kibo Arena 3 s / mounted 12 s · SP 100/100 · Duration (text): 16 s**
+**Cooldown in battle:** 24 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 24 s · Kibo vs. CD: 3 s · mount CD: 12 s · SP cost: 100 · Kibo SP max: 100 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500064010` | Damage | 冲锋伤害 (70%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#115990\|2#0\|7#10000` | `1#139190\|2#0\|7#10000` | `1#173990\|2#0\|7#10000` | `1#208780\|2#0\|7#10000` | `1#231980\|2#0\|7#10000` |
+| `500064013` | ChangeProperty | 架势击破效率增加 (20%) | 16 s | combineType Cover, attributeID WDM_PHYSICAL, calculateType Percentage, elementType ChangePropertyElement | `1#3500\|2#0\|7#10000` | `1#4200\|2#0\|7#10000` | `1#5250\|2#0\|7#10000` | `1#6300\|2#0\|7#10000` | `1#7000\|2#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500064010` | `1#115990\|2#0\|7#10000` | `1#139190\|2#0\|7#10000` | `1#173990\|2#0\|7#10000` | `1#208780\|2#0\|7#10000` | `1#231980\|2#0\|7#10000` |
-| `500064013` | `1#3500\|2#0\|7#10000` | `1#4200\|2#0\|7#10000` | `1#5250\|2#0\|7#10000` | `1#6300\|2#0\|7#10000` | `1#7000\|2#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Skills
 
 ### Cyclone — Skill
 
-id `504051` · JP 気旋 · internal (CN) 气旋 · element Wind
+id `504051` · JP 気旋 · internal 气旋 · element Wind
 
-*Skill*  
 Summons 1 cyclone, dealing Wind DMG to enemies.
 
 > Summons 1 cyclone at the target location, dealing {0} of ATK as Wind DMG per 1 hit to enemies.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 7.3%\|0%\|0% | 15 | 0 | 0 |
-| 2 | 8.7%\|0%\|0% | 15 | 0 | 0 |
-| 3 | 10.9%\|0%\|0% | 15 | 0 | 0 |
-| 4 | 13.1%\|0%\|0% | 15 | 0 | 0 |
-| 5 | 14.6%\|0%\|0% | 15 | 0 | 0 |
+| Lv | {0} | {1} | {2} |
+|---|---|---|---|
+| 1 | 7.3% | 0% | 0% |
+| 2 | 8.7% | 0% | 0% |
+| 3 | 10.9% | 0% | 0% |
+| 4 | 13.1% | 0% | 0% |
+| 5 | 14.6% | 0% | 0% |
 
-**Cooldown: Kibo 4 s / base 4 s / Kibo Arena 6 s / mounted 8 s · GCD 2 s**
+**Cooldown in battle:** 4 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 4 s · CD: 4 s · Kibo vs. CD: 6 s · mount CD: 8 s · self CD: 4 s · public CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `50405101` | Damage | 【正式】气旋-伤害 (17%-风属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#730\|2#0\|3#0\|7#10000` | `1#870\|2#0\|3#0\|7#10000` | `1#1090\|2#0\|3#0\|7#10000` | `1#1310\|2#0\|3#0\|7#10000` | `1#1460\|2#0\|3#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `50405101` | `1#730\|2#0\|3#0\|7#10000` | `1#870\|2#0\|3#0\|7#10000` | `1#1090\|2#0\|3#0\|7#10000` | `1#1310\|2#0\|3#0\|7#10000` | `1#1460\|2#0\|3#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ### 3x Wind Blade — Skill
 
-id `504072` · JP 3連風刃 · internal (CN) 三连风刃 · element Wind
+id `504072` · JP 3連風刃 · internal 三连风刃 · element Wind
 
-*Skill*  
 Launches 3 successive wind blades forward, dealing Wind DMG to enemies.
 
 > Fires 3 wind blades ahead in succession, dealing up to {0} of ATK as Wind DMG to enemies in their path.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 52.4%\|0%\|0% | 45 | 0 | 0 |
-| 2 | 63%\|0%\|0% | 45 | 0 | 0 |
-| 3 | 78.7%\|0%\|0% | 45 | 0 | 0 |
-| 4 | 94.4%\|0%\|0% | 45 | 0 | 0 |
-| 5 | 105%\|0%\|0% | 45 | 0 | 0 |
+| Lv | {0} | {1} | {2} |
+|---|---|---|---|
+| 1 | 52.4% | 0% | 0% |
+| 2 | 63% | 0% | 0% |
+| 3 | 78.7% | 0% | 0% |
+| 4 | 94.4% | 0% | 0% |
+| 5 | 105% | 0% | 0% |
 
-**Cooldown: Kibo 1.25 s / base 10 s / Kibo Arena 2.5 s / mounted 2.5 s · GCD 2 s**
+**Cooldown in battle:** 10 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1.25 s · CD: 10 s · Kibo vs. CD: 2.5 s · mount CD: 2.5 s · self CD: 10 s · public CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `50407201` | Damage | 【正式】风刃-伤害 (35%-风属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1570\|2#0\|3#0\|7#10000` | `1#1890\|2#0\|3#0\|7#10000` | `1#2360\|2#0\|3#0\|7#10000` | `1#2830\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` |
+| `50407202` | Damage | 【正式】风刃-伤害 (35%-风属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1570\|2#0\|3#0\|7#10000` | `1#1890\|2#0\|3#0\|7#10000` | `1#2360\|2#0\|3#0\|7#10000` | `1#2830\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` |
+| `50407203` | Damage | 【正式】风刃-伤害 (35%-风属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#2100\|2#0\|3#0\|7#10000` | `1#2520\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` | `1#3780\|2#0\|3#0\|7#10000` | `1#4200\|2#0\|3#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `50407201` | `1#1570\|2#0\|3#0\|7#10000` | `1#1890\|2#0\|3#0\|7#10000` | `1#2360\|2#0\|3#0\|7#10000` | `1#2830\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` |
-| `50407202` | `1#1570\|2#0\|3#0\|7#10000` | `1#1890\|2#0\|3#0\|7#10000` | `1#2360\|2#0\|3#0\|7#10000` | `1#2830\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` |
-| `50407203` | `1#2100\|2#0\|3#0\|7#10000` | `1#2520\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` | `1#3780\|2#0\|3#0\|7#10000` | `1#4200\|2#0\|3#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Co-op Attack
 
 ### Hawkle's Assault — Co-op Attack
 
-id `50006404` · JP ホークルの突撃 · internal (CN) 柔风突击 · element Wind
+id `50006404` · JP ホークルの突撃 · internal 柔风突击 · element Wind
 
-*Co-op Attack*  
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 > Attacks the enemy, dealing {0} of ATK as Wind DMG and heavy damage to its Posture Gauge.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 251.1% | 10 | 0 | 0 |
-| 2 | 351.6% | 10 | 0 | 0 |
-| 3 | 452% | 10 | 0 | 0 |
-| 4 | 552.5% | 10 | 0 | 0 |
-| 5 | 652.9% | 10 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 251.1% |
+| 2 | 351.6% |
+| 3 | 452% |
+| 4 | 552.5% |
+| 5 | 652.9% |
 
-**Cooldown: Kibo 2.5 s / base 5 s / Kibo Arena 5 s / mounted 2.5 s · GCD 6 s**
+**Cooldown in battle:** 5 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2.5 s · CD: 5 s · Kibo vs. CD: 5 s · mount CD: 2.5 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 15 · cast priority: 3
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500064008` | Damage | 宠物合击技能伤害 + 击破break条 (单次触发，对目标造成[类型]伤害) | n/a | combineType Cover, combineNumber -1, elementType DamageElement | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500064008` | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-## Helper skills
+## World / fixed-slot skills
 
-### 宠物大招瞬移 — Blink (helper)
+### 风-解密技能 — world skill: Attack
 
-id `50006403` · internal (CN) 宠物大招瞬移
+id `504101` · element Wind
 
-**Cooldown: none · GCD 6 s**
+*No in-game name or description: the game has no player text for this skill.*
 
-**Logic** — logic type (6 = passive): 0 · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
-
-## Fixed-slot / world skills
-
-### 2165097308882176 — World skill: Attack
-
-id `504101` · JP 2165097308882176 · internal (CN) 风-解密技能 · element Wind
-
-*Skill*  
 Wind Puzzle Skill
 
 > Wind Puzzle Skill
 
-**Cooldown: Kibo 1.25 s / base 2.5 s / Kibo Arena 2.5 s / mounted 2.5 s · GCD 2 s**
+**Cooldown in battle:** 2.5 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1.25 s · CD: 2.5 s · Kibo vs. CD: 2.5 s · mount CD: 2.5 s · self CD: 2 s · GCD: 2 s · target type: 1 · lock range: 20.0 · skill tag: 102 · cast priority: 2
+### 关卡解密瞬移 — world skill: Support
 
-### 关卡解密瞬移 — World skill: Support
+id `50004505`
 
-id `50004505` · internal (CN) 关卡解密瞬移
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 0.005 s / base 0.01 s / Kibo Arena 0.01 s / mounted 0.005 s · GCD 6 s**
+**Cooldown in battle:** 0.01 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 0.005 s · CD: 0.01 s · Kibo vs. CD: 0.01 s · mount CD: 0.005 s · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
+### 关卡-沟通-风 — world skill: Mining
 
-### 3006919488832768 — World skill: Mining
+id `700103`
 
-id `700103` · JP 3006919488832768 · internal (CN) 关卡-沟通-风
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 102 · cast priority: 2
+### 关卡-开心-风 — world skill: Swift Step
 
-### 3007348985562368 — World skill: Swift Step
+id `700203`
 
-id `700203` · JP 3007348985562368 · internal (CN) 关卡-开心-风
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 102 · cast priority: 2
+### 关卡-伤心-风 — slot 506
 
-### 3007778482291968 — slot 506
+id `700303`
 
-id `700303` · JP 3007778482291968 · internal (CN) 关卡-伤心-风
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 102 · cast priority: 2
+### 宠物近战攻击通用瞬移技能 — slot 602
 
-### 2147917439698176 — Fixed slot 602
+id `500101`
 
-id `500101` · JP 2147917439698176 · internal (CN) 宠物近战攻击通用瞬移技能
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: none**
+### 宠物通用瞬移技能-行为树黑板传送 — slot 604
 
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+id `500102`
 
-### 2147921734665472 — Fixed slot 604
+*No in-game name or description: the game has no player text for this skill.*
 
-id `500102` · JP 2147921734665472 · internal (CN) 宠物通用瞬移技能-行为树黑板传送
+## Helper skills
 
-**Cooldown: none**
+### 宠物大招瞬移 — helper (blink)
 
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+id `50006403`
 
-## Kibo Arena skills
+*No in-game name or description: the game has no player text for this skill.*
 
-### Wind Shot — Skill
+## Traits (fixed for this Kibo)
 
-id `5040012` · JP 風弾 · internal (CN) 风弹 · element Wind
+### Hawk Eyes — Trait
 
-*Skill*  
-Fires 3 Breeze Shots, dealing Wind DMG to enemies.
-
-> Fires 3 Breeze Shots at enemies, dealing Wind DMG equal to 20% of ATK per 1 shot.
-
-**Cooldown: Kibo 1 s / base 5 s / Kibo Arena 3 s / mounted 5 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 5 s · Kibo vs. CD: 3 s · mount CD: 5 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
-
-### Wind Blade — Skill
-
-id `5040013` · JP 風刃 · internal (CN) 风刃 · element Wind
-
-*Skill*  
-Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
-
-> Sends 1 Wind Blade forward, dealing Wind DMG equal to 160% of ATK to enemies in its path.
-
-**Cooldown: Kibo 8 s / base 8 s / Kibo Arena 8 s / mounted 8 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 8 s · Kibo vs. CD: 8 s · mount CD: 8 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 110.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 3
-
-### Breeze Blade — Arena Special
-
-id `50006405` · JP 柔風の飛刃 · internal (CN) 柔风飞刃 · element Wind
-
-*Special Skill*  
-Charges forward quickly, dealing Wind DMG to enemies hit.
-
-> Rushes forward across the battlefield, dealing Wind DMG equal to 543% of ATK to enemies.
-
-**Cooldown: base 24 s / mounted 12 s · SP 100/470**
-
-**Logic** — logic type (6 = passive): 0 · CD: 24 s · mount CD: 12 s · SP cost: 100 · Kibo SP max: 470 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 |
-|---|---|
-| `500064014` | `1#54300\|2#0\|7#10000` |
-
-## Traits
-
-### Hawk Eyes — Trait (fixed)
-
-id `5101220` · JP 鷹の眼 · internal (CN) 鹰眼
+id `5101220` · JP 鷹の眼 · internal 鹰眼
 
 Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
 > Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510122001` | ChangeProperty | 鹰眼 (自身暴击率提升25%，破韧效率提高25%) | -0.001 s | maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement | `1#550\|2#0` |
+| `510122002` | ChangeProperty | 鹰眼 (自身暴击率提升25%，破韧效率提高25%) | -0.001 s | maxCount -1, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement | `1#1300\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `510122001` | `1#550\|2#0` |
-| `510122002` | `1#1300\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-[trait page / other Kibo with it](../traits/Hawk_Eyes.md)
+[other Kibo with this trait](../traits/Hawk_Eyes.md)
 
-### Trait — Arena Trait (fixed)
+## Factors listed for this Kibo
 
-id `51020065` · JP 特性 · internal (CN) 风羽
-
-*Trait*  
-After an allied Kibo uses a Special Skill, increases this Kibo's next Special Skill DMG. Continuously restores this Kibo's Energy while off-field.
-
-> After an allied Kibo uses a Special Skill, increases this Kibo's next Special Skill DMG by 15%. Stacks up to 3 times and resets after this Kibo uses a Special Skill. While off-field, restores 25 own Energy per second.
-
-**Cooldown: — (passive)**
-
-**Logic** — logic type (6 = passive): 6 · GCD: 6 s · target type: 3 · lock range: 20.0 · validity condition: 3 · cast priority: 4
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 |
-|---|---|
-| `510200651` | `1#-800\|2#0\|7#10000` |
-| `510200652` | `1#3000\|2#0\|7#10000` |
-| `510200656` | `1#1500\|2#0\|7#10000` |
-
-[trait page / other Kibo with it](../traits/Trait_51020065.md)
-
-## Factors
+*From the `pet` table. Factors can also come from mutation; see [all factors](../factors/README.md).*
 
 - Shiny factor pool: [Quick and Decisive](../factors/Quick_and_Decisive.md) (`533809`)
 - Shiny factor pool: [Shrewd](../factors/Shrewd.md) (`533815`)
@@ -303,27 +224,18 @@ After an allied Kibo uses a Special Skill, increases this Kibo's next Special Sk
 - Innate factor pool: [Dauntless I](../factors/Dauntless_I.md) (`532047`)
 - Innate factor pool: [Dauntless II](../factors/Dauntless_II.md) (`532048`)
 - Innate factor pool: [Dauntless III](../factors/Dauntless_III.md) (`532049`)
-- Recommended: [Unruffled I](../factors/Unruffled_I.md) (`533031`)
-- Recommended: [Unruffled II](../factors/Unruffled_II.md) (`533032`)
-- Recommended: [Unruffled III](../factors/Unruffled_III.md) (`533033`)
-- Recommended: [Spirited I](../factors/Spirited_I.md) (`533052`)
-- Recommended: [Spirited II](../factors/Spirited_II.md) (`533053`)
-- Recommended: [Spirited III](../factors/Spirited_III.md) (`533054`)
-- Recommended: [Steadfast I](../factors/Steadfast_I.md) (`533055`)
-- Recommended: [Steadfast II](../factors/Steadfast_II.md) (`533056`)
-- Recommended: [Steadfast III](../factors/Steadfast_III.md) (`533057`)
+- Recommended: [Witty I](../factors/Witty_I.md) (`533031`)
+- Recommended: [Witty II](../factors/Witty_II.md) (`533032`)
+- Recommended: [Witty III](../factors/Witty_III.md) (`533033`)
+- Recommended: [Valiant I](../factors/Valiant_I.md) (`533052`)
+- Recommended: [Valiant II](../factors/Valiant_II.md) (`533053`)
+- Recommended: [Valiant III](../factors/Valiant_III.md) (`533054`)
+- Recommended: [Indomitable I](../factors/Indomitable_I_533055.md) (`533055`)
+- Recommended: [Indomitable II](../factors/Indomitable_II_533056.md) (`533056`)
+- Recommended: [Indomitable III](../factors/Indomitable_III_533057.md) (`533057`)
 - Recommended: [Stubborn I](../factors/Stubborn_I.md) (`533091`)
 - Recommended: [Stubborn II](../factors/Stubborn_II.md) (`533092`)
 - Recommended: [Stubborn III](../factors/Stubborn_III.md) (`533093`)
 - Recommended: [Belligerent I](../factors/Belligerent_I.md) (`533094`)
 - Recommended: [Belligerent II](../factors/Belligerent_II.md) (`533095`)
 - Recommended: [Belligerent III](../factors/Belligerent_III.md) (`533096`)
-
-## Skill level unlocks (pet_skill)
-
-| pet Lv | skill Lv |
-|---|---|
-| 21 | 2 |
-| 41 | 3 |
-| 61 | 4 |
-| 81 | 5 |

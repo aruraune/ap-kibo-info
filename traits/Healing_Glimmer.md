@@ -4,24 +4,24 @@
 
 ## Healing Glimmer
 
-id `5101403` · JP 癒しの微光 · internal (CN) 治愈微光
+id `5101403` · JP 癒しの微光 · internal 治愈微光
 
 After using a Kibo Special Skill, restores HP equal to 27% of this Kibo's ATK to all allies.
 
 > After using a Kibo Special Skill, restores HP equal to 27% of this Kibo's ATK to all allies.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510140302` | Damage | 恢复全队20%自身攻击力的生命值 | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#2700\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `510140302` | `1#2700\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Kibo with this trait
 
-- [Fiar](../kibo/Fiar.md) — Trait
-- [Picarin](../kibo/Picarin.md) — Trait
-- [Speekle](../kibo/Speekle.md) — Trait
+- [Fiar](../kibo/Fiar.md) — fixed trait
+- [Picarin](../kibo/Picarin.md) — fixed trait
+- [Speekle](../kibo/Speekle.md) — fixed trait

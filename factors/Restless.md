@@ -2,122 +2,122 @@
 
 [← factors](README.md)
 
-JP 焦燥 · id `533823` · rarity 6 · type Damage Boost · innate type 2 · grade score 639
+JP 焦燥 · id `533823` · rarity 6 · type Damage Boost
+
+In general factor pools (`pet_dnapool`): pool 1000: weight 100 of 20000 (0.50%), pool 1001: weight 0 of 19200 (0.00%), pool 1002: weight 0 of 19900 (0.00%)
 
 ## Restless
 
-id `533823` · JP 焦燥 · internal (CN) 心急如焚
+id `533823` · JP 焦燥 · internal 心急如焚
 
 Increases Skill Cooldown Efficiency by 21%.
 
 > Increases Skill Cooldown Efficiency by 21%.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+## Kibo that list it
 
-## Kibo that can have it
-
-- [Almaro](../kibo/Almaro.md) — Shiny factor pool
-- [Amalteia](../kibo/Amalteia.md) — Shiny factor pool
-- [Azudran](../kibo/Azudran.md) — Shiny factor pool
-- [Big Chalky & Inky](../kibo/Big_Chalky__Inky.md) — Shiny factor pool
-- [Billiver](../kibo/Billiver.md) — Shiny factor pool
-- [Bluda](../kibo/Bluda.md) — Shiny factor pool
-- [Blue Signa](../kibo/Blue_Signa.md) — Shiny factor pool
-- [Bluebloom Kit](../kibo/Bluebloom_Kit.md) — Shiny factor pool
-- [Boaraga](../kibo/Boaraga.md) — Shiny factor pool
-- [Bromol](../kibo/Bromol.md) — Shiny factor pool
-- [Bron](../kibo/Bron.md) — Shiny factor pool
-- [Browdy](../kibo/Browdy.md) — Shiny factor pool
-- [Bunbun](../kibo/Bunbun.md) — Shiny factor pool
-- [Camereus](../kibo/Camereus.md) — Shiny factor pool
-- [Cheeky](../kibo/Cheeky.md) — Shiny factor pool
-- [Cheshabat](../kibo/Cheshabat.md) — Shiny factor pool
-- [Chofuko](../kibo/Chofuko.md) — Shiny factor pool
-- [Chonoko](../kibo/Chonoko.md) — Shiny factor pool
-- [Cobaltag](../kibo/Cobaltag.md) — Shiny factor pool
-- [Crimzol](../kibo/Crimzol.md) — Shiny factor pool
-- [Didi](../kibo/Didi.md) — Shiny factor pool
-- [Downybrinny](../kibo/Downybrinny.md) — Shiny factor pool
-- [Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) — Shiny factor pool
-- [Drogeco](../kibo/Drogeco.md) — Shiny factor pool
-- [Fidro](../kibo/Fidro.md) — Shiny factor pool
-- [Fifi](../kibo/Fifi.md) — Shiny factor pool
-- [Firel](../kibo/Firel.md) — Shiny factor pool
-- [Fireraga](../kibo/Fireraga.md) — Shiny factor pool
-- [Firock](../kibo/Firock.md) — Shiny factor pool
-- [Flame Raga](../kibo/Flame_Raga.md) — Shiny factor pool
-- [Flattail](../kibo/Flattail.md) — Shiny factor pool
-- [Followg](../kibo/Followg.md) — Shiny factor pool
-- [Foundy](../kibo/Foundy.md) — Shiny factor pool
-- [Frogremi](../kibo/Frogremi.md) — Shiny factor pool
-- [Frogure](../kibo/Frogure.md) — Shiny factor pool
-- [Fulief](../kibo/Fulief.md) — Shiny factor pool
-- [Fumo](../kibo/Fumo.md) — Shiny factor pool
-- [Furnefi](../kibo/Furnefi.md) — Shiny factor pool
-- [Gadori](../kibo/Gadori.md) — Shiny factor pool
-- [Garlicbird](../kibo/Garlicbird.md) — Shiny factor pool
-- [Garlicfluff](../kibo/Garlicfluff.md) — Shiny factor pool
-- [Gayak](../kibo/Gayak.md) — Shiny factor pool
-- [Grago](../kibo/Grago.md) — Shiny factor pool
-- [Granzalos](../kibo/Granzalos.md) — Shiny factor pool
-- [Gururu](../kibo/Gururu.md) — Shiny factor pool
-- [Hawkle](../kibo/Hawkle.md) — Shiny factor pool
-- [Heavylo](../kibo/Heavylo.md) — Shiny factor pool
-- [Heidi](../kibo/Heidi.md) — Shiny factor pool
-- [Hellmask](../kibo/Hellmask.md) — Shiny factor pool
-- [Ignest](../kibo/Ignest.md) — Shiny factor pool
-- [Inkchalk Haunt](../kibo/Inkchalk_Haunt.md) — Shiny factor pool
-- [Inky & Chalky](../kibo/Inky__Chalky.md) — Shiny factor pool
-- [Jadeion](../kibo/Jadeion.md) — Shiny factor pool
-- [Kaea](../kibo/Kaea.md) — Shiny factor pool
-- [King Raga](../kibo/King_Raga.md) — Shiny factor pool
-- [Kinoka](../kibo/Kinoka.md) — Shiny factor pool
-- [Kronek](../kibo/Kronek.md) — Shiny factor pool
-- [Larappo](../kibo/Larappo.md) — Shiny factor pool
-- [Larati](../kibo/Larati.md) — Shiny factor pool
-- [Lazaduna](../kibo/Lazaduna.md) — Shiny factor pool
-- [Lazulin](../kibo/Lazulin.md) — Shiny factor pool
-- [Leafo](../kibo/Leafo.md) — Shiny factor pool
-- [Magmalos](../kibo/Magmalos.md) — Shiny factor pool
-- [Mimic](../kibo/Mimic.md) — Shiny factor pool
-- [Mokyun](../kibo/Mokyun.md) — Shiny factor pool
-- [Mustiva](../kibo/Mustiva.md) — Shiny factor pool
-- [Nebulion](../kibo/Nebulion.md) — Shiny factor pool
-- [Nyahoo](../kibo/Nyahoo.md) — Shiny factor pool
-- [Owlnighter](../kibo/Owlnighter.md) — Shiny factor pool
-- [Pamora](../kibo/Pamora.md) — Shiny factor pool
-- [Pepperbird](../kibo/Pepperbird.md) — Shiny factor pool
-- [Pepperling](../kibo/Pepperling.md) — Shiny factor pool
-- [Piad](../kibo/Piad.md) — Shiny factor pool
-- [Ponylo](../kibo/Ponylo.md) — Shiny factor pool
-- [Radiva](../kibo/Radiva.md) — Shiny factor pool
-- [Rafau](../kibo/Rafau.md) — Shiny factor pool
-- [Reemo](../kibo/Reemo.md) — Shiny factor pool
-- [Reidos](../kibo/Reidos.md) — Shiny factor pool
-- [Roccolo](../kibo/Roccolo.md) — Shiny factor pool
-- [Rubeetle](../kibo/Rubeetle.md) — Shiny factor pool
-- [Rubitz](../kibo/Rubitz.md) — Shiny factor pool
-- [Rulief](../kibo/Rulief.md) — Shiny factor pool
-- [Rulnefi](../kibo/Rulnefi.md) — Shiny factor pool
-- [Sapitz](../kibo/Sapitz.md) — Shiny factor pool
-- [Sapphiras](../kibo/Sapphiras.md) — Shiny factor pool
-- [Seadro](../kibo/Seadro.md) — Shiny factor pool
-- [Searock](../kibo/Searock.md) — Shiny factor pool
-- [Senzaro](../kibo/Senzaro.md) — Shiny factor pool
-- [Sharbit](../kibo/Sharbit.md) — Shiny factor pool
-- [Shurak](../kibo/Shurak.md) — Shiny factor pool
-- [Silkbloom Spiritfox](../kibo/Silkbloom_Spiritfox.md) — Shiny factor pool
-- [Skyhawk](../kibo/Skyhawk.md) — Shiny factor pool
-- [Snowbow](../kibo/Snowbow.md) — Shiny factor pool
-- [Snowmy](../kibo/Snowmy.md) — Shiny factor pool
-- [Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md) — Shiny factor pool
-- [Tempest](../kibo/Tempest.md) — Shiny factor pool
-- [Titterbat](../kibo/Titterbat.md) — Shiny factor pool
-- [Trango](../kibo/Trango.md) — Shiny factor pool
-- [Waver](../kibo/Waver.md) — Shiny factor pool
-- [Windel](../kibo/Windel.md) — Shiny factor pool
-- [Windy](../kibo/Windy.md) — Shiny factor pool
-- [Yellow Albi](../kibo/Yellow_Albi.md) — Shiny factor pool
-- [Yellowda](../kibo/Yellowda.md) — Shiny factor pool
+- [Almaro](../kibo/Almaro.md) — shiny factor pool
+- [Amalteia](../kibo/Amalteia.md) — shiny factor pool
+- [Azudran](../kibo/Azudran.md) — shiny factor pool
+- [Big Chalky & Inky](../kibo/Big_Chalky__Inky.md) — shiny factor pool
+- [Billiver](../kibo/Billiver.md) — shiny factor pool
+- [Bluda](../kibo/Bluda.md) — shiny factor pool
+- [Blue Signa](../kibo/Blue_Signa.md) — shiny factor pool
+- [Bluebloom Kit](../kibo/Bluebloom_Kit.md) — shiny factor pool
+- [Boaraga](../kibo/Boaraga.md) — shiny factor pool
+- [Bromol](../kibo/Bromol.md) — shiny factor pool
+- [Bron](../kibo/Bron.md) — shiny factor pool
+- [Browdy](../kibo/Browdy.md) — shiny factor pool
+- [Bunbun](../kibo/Bunbun.md) — shiny factor pool
+- [Camereus](../kibo/Camereus.md) — shiny factor pool
+- [Cheeky](../kibo/Cheeky.md) — shiny factor pool
+- [Cheshabat](../kibo/Cheshabat.md) — shiny factor pool
+- [Chofuko](../kibo/Chofuko.md) — shiny factor pool
+- [Chonoko](../kibo/Chonoko.md) — shiny factor pool
+- [Cobaltag](../kibo/Cobaltag.md) — shiny factor pool
+- [Crimzol](../kibo/Crimzol.md) — shiny factor pool
+- [Didi](../kibo/Didi.md) — shiny factor pool
+- [Downybrinny](../kibo/Downybrinny.md) — shiny factor pool
+- [Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) — shiny factor pool
+- [Drogeco](../kibo/Drogeco.md) — shiny factor pool
+- [Fidro](../kibo/Fidro.md) — shiny factor pool
+- [Fifi](../kibo/Fifi.md) — shiny factor pool
+- [Firel](../kibo/Firel.md) — shiny factor pool
+- [Fireraga](../kibo/Fireraga.md) — shiny factor pool
+- [Firock](../kibo/Firock.md) — shiny factor pool
+- [Flame Raga](../kibo/Flame_Raga.md) — shiny factor pool
+- [Flattail](../kibo/Flattail.md) — shiny factor pool
+- [Followg](../kibo/Followg.md) — shiny factor pool
+- [Foundy](../kibo/Foundy.md) — shiny factor pool
+- [Frogremi](../kibo/Frogremi.md) — shiny factor pool
+- [Frogure](../kibo/Frogure.md) — shiny factor pool
+- [Fulief](../kibo/Fulief.md) — shiny factor pool
+- [Fumo](../kibo/Fumo.md) — shiny factor pool
+- [Furnefi](../kibo/Furnefi.md) — shiny factor pool
+- [Gadori](../kibo/Gadori.md) — shiny factor pool
+- [Garlicbird](../kibo/Garlicbird.md) — shiny factor pool
+- [Garlicfluff](../kibo/Garlicfluff.md) — shiny factor pool
+- [Gayak](../kibo/Gayak.md) — shiny factor pool
+- [Grago](../kibo/Grago.md) — shiny factor pool
+- [Granzalos](../kibo/Granzalos.md) — shiny factor pool
+- [Gururu](../kibo/Gururu.md) — shiny factor pool
+- [Hawkle](../kibo/Hawkle.md) — shiny factor pool
+- [Heavylo](../kibo/Heavylo.md) — shiny factor pool
+- [Heidi](../kibo/Heidi.md) — shiny factor pool
+- [Hellmask](../kibo/Hellmask.md) — shiny factor pool
+- [Ignest](../kibo/Ignest.md) — shiny factor pool
+- [Inkchalk Haunt](../kibo/Inkchalk_Haunt.md) — shiny factor pool
+- [Inky & Chalky](../kibo/Inky__Chalky.md) — shiny factor pool
+- [Jadeion](../kibo/Jadeion.md) — shiny factor pool
+- [Kaea](../kibo/Kaea.md) — shiny factor pool
+- [King Raga](../kibo/King_Raga.md) — shiny factor pool
+- [Kinoka](../kibo/Kinoka.md) — shiny factor pool
+- [Kronek](../kibo/Kronek.md) — shiny factor pool
+- [Larappo](../kibo/Larappo.md) — shiny factor pool
+- [Larati](../kibo/Larati.md) — shiny factor pool
+- [Lazaduna](../kibo/Lazaduna.md) — shiny factor pool
+- [Lazulin](../kibo/Lazulin.md) — shiny factor pool
+- [Leafo](../kibo/Leafo.md) — shiny factor pool
+- [Magmalos](../kibo/Magmalos.md) — shiny factor pool
+- [Mimic](../kibo/Mimic.md) — shiny factor pool
+- [Mokyun](../kibo/Mokyun.md) — shiny factor pool
+- [Mustiva](../kibo/Mustiva.md) — shiny factor pool
+- [Nebulion](../kibo/Nebulion.md) — shiny factor pool
+- [Nyahoo](../kibo/Nyahoo.md) — shiny factor pool
+- [Owlnighter](../kibo/Owlnighter.md) — shiny factor pool
+- [Pamora](../kibo/Pamora.md) — shiny factor pool
+- [Pepperbird](../kibo/Pepperbird.md) — shiny factor pool
+- [Pepperling](../kibo/Pepperling.md) — shiny factor pool
+- [Piad](../kibo/Piad.md) — shiny factor pool
+- [Ponylo](../kibo/Ponylo.md) — shiny factor pool
+- [Radiva](../kibo/Radiva.md) — shiny factor pool
+- [Rafau](../kibo/Rafau.md) — shiny factor pool
+- [Reemo](../kibo/Reemo.md) — shiny factor pool
+- [Reidos](../kibo/Reidos.md) — shiny factor pool
+- [Roccolo](../kibo/Roccolo.md) — shiny factor pool
+- [Rubeetle](../kibo/Rubeetle.md) — shiny factor pool
+- [Rubitz](../kibo/Rubitz.md) — shiny factor pool
+- [Rulief](../kibo/Rulief.md) — shiny factor pool
+- [Rulnefi](../kibo/Rulnefi.md) — shiny factor pool
+- [Sapitz](../kibo/Sapitz.md) — shiny factor pool
+- [Sapphiras](../kibo/Sapphiras.md) — shiny factor pool
+- [Seadro](../kibo/Seadro.md) — shiny factor pool
+- [Searock](../kibo/Searock.md) — shiny factor pool
+- [Senzaro](../kibo/Senzaro.md) — shiny factor pool
+- [Sharbit](../kibo/Sharbit.md) — shiny factor pool
+- [Shurak](../kibo/Shurak.md) — shiny factor pool
+- [Silkbloom Spiritfox](../kibo/Silkbloom_Spiritfox.md) — shiny factor pool
+- [Skyhawk](../kibo/Skyhawk.md) — shiny factor pool
+- [Snowbow](../kibo/Snowbow.md) — shiny factor pool
+- [Snowmy](../kibo/Snowmy.md) — shiny factor pool
+- [Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md) — shiny factor pool
+- [Tempest](../kibo/Tempest.md) — shiny factor pool
+- [Titterbat](../kibo/Titterbat.md) — shiny factor pool
+- [Trango](../kibo/Trango.md) — shiny factor pool
+- [Waver](../kibo/Waver.md) — shiny factor pool
+- [Windel](../kibo/Windel.md) — shiny factor pool
+- [Windy](../kibo/Windy.md) — shiny factor pool
+- [Yellow Albi](../kibo/Yellow_Albi.md) — shiny factor pool
+- [Yellowda](../kibo/Yellowda.md) — shiny factor pool

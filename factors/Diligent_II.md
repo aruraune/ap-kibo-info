@@ -2,17 +2,31 @@
 
 [← factors](README.md)
 
-JP 真面目・優良 · id `533101` · rarity 4 · type Damage Boost · innate type 2 · grade score 384
+JP 勤勉・優良 · id `533017` · rarity 4 · type Survivability
+
+In general factor pools (`pet_dnapool`): pool 1001: weight 100 of 19200 (0.52%), pool 1002: weight 100 of 19900 (0.50%)
 
 ## Diligent II
 
-id `533101` · JP 真面目・優良 · internal (CN) 认真·优良
+id `533017` · JP 勤勉・優良 · internal 实干家·优良
 
-Increases this Kibo's EX CRIT Rate by 3.7% and ATK by 5.4%.
+Increases this Kibo's DEF by 7.5%.
 
-> Increases this Kibo's EX CRIT Rate by 3.7% and ATK by 5.4%.
+> Increases this Kibo's DEF by 7.5%.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+## Kibo that list it
 
+- [Almaro](../kibo/Almaro.md) — recommended
+- [Crimzol](../kibo/Crimzol.md) — recommended
+- [Firock](../kibo/Firock.md) — recommended
+- [Gadori](../kibo/Gadori.md) — recommended
+- [Gayak](../kibo/Gayak.md) — recommended
+- [Grago](../kibo/Grago.md) — recommended
+- [Kaea](../kibo/Kaea.md) — recommended
+- [Magmalos](../kibo/Magmalos.md) — recommended
+- [Rubeetle](../kibo/Rubeetle.md) — recommended
+- [Rubitz](../kibo/Rubitz.md) — recommended
+- [Seadro](../kibo/Seadro.md) — recommended
+- [Searock](../kibo/Searock.md) — recommended

@@ -1,297 +1,222 @@
 # Great Wolf Ur
 
-JP 大狼ウル · pet id `501018` · unit `220327` · element Ice · tier (petrare) 5 · race Unique, Beast · role Attack · special
+JP 大狼ウル · id `501018` · element Ice · tier 5 · race Unique, Beast · role Attack
 
 > The will of the wolf pack came down upon Ur, bringing about a great transformation. Ur grew much larger, with a richer, more magnificent coat. A howl can summon phantoms of fellow wolves to join the fight. When the pack's resonance peaks, their power over ice and snow is strong enough to change the weather. Now Ur runs across the land the ancestors once knew. One heartbeat joins the pack's, and a will carried across the ages has at last taken shape here.
 
-[← index](../README.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Great_Wolf_Ur_501018.md)
 
 ## Special Skill
 
 ### Ice Pillar Storm — Special Skill
 
-id `50035601` · JP 氷柱ストーム · internal (CN) 冰锥风暴 · element Ice
+id `50035601` · JP 氷柱ストーム · internal 冰锥风暴 · element Ice
 
-*Special Skill*  
 Fires several Ice Pillars at the target enemy, dealing Ice DMG and inflicting "Freeze". Also increases Ice DMG dealt by this Kibo and partner.
 
-> Grants self and partner "Ice DMG Up (S)", increasing Ice DMG by {0}. Then summons a storm of Ice Pillars in 3 waves. Within 1 wave, hits 9 times, dealing {1} of ATK as Ice DMG per 1 hit. Fires a large Ice Pillar afterward, dealing {2} of ATK as Ice DMG and Freezing enemies for 5s. When the Ice Pillar shatters, deals {3} of ATK as Ice DMG.
+> Grants self and partner "Ice DMG Up (S)", increasing Ice DMG by {0}. Then summons a storm of Ice Pillars in 3 waves, each hitting 9 times and dealing {1} of ATK as Ice DMG per hit. Fires a large Ice Pillar afterward, dealing {2} of ATK as Ice DMG and freezing enemies for 5s. When the Ice Pillar shatters, it deals {3} of ATK as Ice DMG.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
+| Lv | {0} | {1} | {2} | {3} |
 |---|---|---|---|---|
-| 1 | 4.5%\|45.2%\|162.9%\|244.3% | 280 | 0 | 0 |
-| 2 | 4.5%\|54.3%\|195.5%\|293.2% | 280 | 0 | 0 |
-| 3 | 4.5%\|67.9%\|244.3%\|366.5% | 280 | 0 | 0 |
-| 4 | 4.5%\|81.4%\|293.2%\|439.8% | 280 | 0 | 0 |
-| 5 | 4.5%\|90.5%\|325.8%\|488.6% | 280 | 0 | 0 |
+| 1 | 4.5% | 45.2% | 162.9% | 244.3% |
+| 2 | 4.5% | 54.3% | 195.5% | 293.2% |
+| 3 | 4.5% | 67.9% | 244.3% | 366.5% |
+| 4 | 4.5% | 81.4% | 293.2% | 439.8% |
+| 5 | 4.5% | 90.5% | 325.8% | 488.6% |
 
-**Cooldown: Kibo 8 s / base 24 s / Kibo Arena 3 s / mounted 12 s · SP 100/100 · Duration (text): 5 s**
+**Cooldown in battle:** 24 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 24 s · Kibo vs. CD: 3 s · mount CD: 12 s · SP cost: 100 · Kibo SP max: 100 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500356001` | Damage | 【正式】狼王乌尔—小子弹伤害 (35%-冰属性-物理) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#4520\|2#0\|7#10000` | `1#5430\|2#0\|7#10000` | `1#6790\|2#0\|7#10000` | `1#8140\|2#0\|7#10000` | `1#9050\|2#0\|7#10000` |
+| `500356003` | Damage | 【正式】狼王乌尔—大子弹伤害 (35%-冰属性-物理) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#16290\|2#0\|7#10000` | `1#19550\|2#0\|7#10000` | `1#24430\|2#0\|7#10000` | `1#29320\|2#0\|7#10000` | `1#32580\|2#0\|7#10000` |
+| `500356007` | Damage | 【正式】狼王乌尔—大子弹地面破碎伤害 (35%-冰属性-物理) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#24430\|2#0\|7#10000` | `1#29320\|2#0\|7#10000` | `1#36650\|2#0\|7#10000` | `1#43980\|2#0\|7#10000` | `1#48860\|2#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500356001` | `1#4520\|2#0\|7#10000` | `1#5430\|2#0\|7#10000` | `1#6790\|2#0\|7#10000` | `1#8140\|2#0\|7#10000` | `1#9050\|2#0\|7#10000` |
-| `500356003` | `1#16290\|2#0\|7#10000` | `1#19550\|2#0\|7#10000` | `1#24430\|2#0\|7#10000` | `1#29320\|2#0\|7#10000` | `1#32580\|2#0\|7#10000` |
-| `500356007` | `1#24430\|2#0\|7#10000` | `1#29320\|2#0\|7#10000` | `1#36650\|2#0\|7#10000` | `1#43980\|2#0\|7#10000` | `1#48860\|2#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Skills
 
 ### Ice Pillar Barrage — Skill
 
-id `503004` · JP 氷柱連射 · internal (CN) 冰矛连射 · element Ice
+id `503004` · JP 氷柱連射 · internal 冰矛连射 · element Ice
 
-*Skill*  
 Fires several ice pillars at the target, dealing Ice DMG.
 
 > Fires 14 ice pillars in succession at the target. Each 1 pillar deals {0} of ATK as Ice DMG to enemies hit.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 17.5%\|0%\|0% | 115 | 0 | 0 |
-| 2 | 21%\|0%\|0% | 115 | 0 | 0 |
-| 3 | 26.2%\|0%\|0% | 115 | 0 | 0 |
-| 4 | 31.5%\|0%\|0% | 115 | 0 | 0 |
-| 5 | 35%\|0%\|0% | 115 | 0 | 0 |
+| Lv | {0} | {1} | {2} |
+|---|---|---|---|
+| 1 | 17.5% | 0% | 0% |
+| 2 | 21% | 0% | 0% |
+| 3 | 26.2% | 0% | 0% |
+| 4 | 31.5% | 0% | 0% |
+| 5 | 35% | 0% | 0% |
 
-**Cooldown: Kibo 4 s / base 8 s / Kibo Arena 12 s / mounted 8 s · GCD 2 s**
+**Cooldown in battle:** 8 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 4 s · CD: 8 s · Kibo vs. CD: 12 s · mount CD: 8 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `50701371` | Damage | 【正式】冰矛连射-伤害 (17%-冰属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1750\|2#0\|3#0\|7#10000` | `1#2100\|2#0\|3#0\|7#10000` | `1#2620\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` | `1#3500\|2#0\|3#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `50701371` | `1#1750\|2#0\|3#0\|7#10000` | `1#2100\|2#0\|3#0\|7#10000` | `1#2620\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` | `1#3500\|2#0\|3#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ### Flash-Freeze Laser — Skill
 
-id `503074` · JP 急速冷凍レーザー · internal (CN) 速冻光线 · element Ice
+id `503074` · JP 急速冷凍レーザー · internal 速冻光线 · element Ice
 
-*Skill*  
 Fires a continuous, long beam at enemies while also launching ice pillars. Both deal Ice DMG on hit.
 
 > Fires a continuous long beam at enemies and launches 5 Ice Pillars during the beam. The beam and Ice Pillars deal up to {0} of ATK as Ice DMG on hit.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 157.4%\|0%\|0% | 125 | 0 | 0 |
-| 2 | 188.6%\|0%\|0% | 125 | 0 | 0 |
-| 3 | 235.3%\|0%\|0% | 125 | 0 | 0 |
-| 4 | 282.6%\|0%\|0% | 125 | 0 | 0 |
-| 5 | 314.3%\|0%\|0% | 125 | 0 | 0 |
+| Lv | {0} | {1} | {2} |
+|---|---|---|---|
+| 1 | 157.4% | 0% | 0% |
+| 2 | 188.6% | 0% | 0% |
+| 3 | 235.3% | 0% | 0% |
+| 4 | 282.6% | 0% | 0% |
+| 5 | 314.3% | 0% | 0% |
 
-**Cooldown: Kibo 1.5 s / base 24 s / Kibo Arena 36 s / mounted 24 s · GCD 2 s**
+**Cooldown in battle:** 24 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1.5 s · CD: 24 s · Kibo vs. CD: 36 s · mount CD: 24 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 25.0 · skill tag: 13 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `50307401` | Damage | 【正式】超级冰激光-基础伤害 (35%-冰属性) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1840\|2#0\|3#0\|7#10000` | `1#2200\|2#0\|3#0\|7#10000` | `1#2750\|2#0\|3#0\|7#10000` | `1#3300\|2#0\|3#0\|7#10000` | `1#3670\|2#0\|3#0\|7#10000` |
+| `50307402` | Damage | 【正式】超级冰激光-浮游炮激光伤害 (15%-冰属性) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1090\|2#0\|3#0\|7#10000` | `1#1310\|2#0\|3#0\|7#10000` | `1#1630\|2#0\|3#0\|7#10000` | `1#1960\|2#0\|3#0\|7#10000` | `1#2180\|2#0\|3#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `50307401` | `1#1840\|2#0\|3#0\|7#10000` | `1#2200\|2#0\|3#0\|7#10000` | `1#2750\|2#0\|3#0\|7#10000` | `1#3300\|2#0\|3#0\|7#10000` | `1#3670\|2#0\|3#0\|7#10000` |
-| `50307402` | `1#1090\|2#0\|3#0\|7#10000` | `1#1310\|2#0\|3#0\|7#10000` | `1#1630\|2#0\|3#0\|7#10000` | `1#1960\|2#0\|3#0\|7#10000` | `1#2180\|2#0\|3#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Co-op Attack
 
 ### Ice Shards — Co-op Attack
 
-id `50035604` · JP 氷の破片 · internal (CN) 冰棘碎片 · element Ice
+id `50035604` · JP 氷の破片 · internal 冰棘碎片 · element Ice
 
-*Co-op Attack*  
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 > Summons ice spikes to attack enemies, dealing {0} of ATK as Ice DMG and heavy damage to their Posture Gauge.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 251.1% | 10 | 0 | 0 |
-| 2 | 351.6% | 10 | 0 | 0 |
-| 3 | 452% | 10 | 0 | 0 |
-| 4 | 552.5% | 10 | 0 | 0 |
-| 5 | 652.9% | 10 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 251.1% |
+| 2 | 351.6% |
+| 3 | 452% |
+| 4 | 552.5% |
+| 5 | 652.9% |
 
-**Cooldown: Kibo 2.5 s / base 5 s / Kibo Arena 5 s / mounted 2.5 s · GCD 6 s**
+**Cooldown in battle:** 5 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2.5 s · CD: 5 s · Kibo vs. CD: 5 s · mount CD: 2.5 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 15 · cast priority: 3
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500356006` | Damage | 宠物合击技能伤害 + 击破break条 (单次触发，对目标造成[类型]伤害) | n/a | combineType Cover, combineNumber -1, elementType DamageElement | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500356006` | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-## Helper skills
-
-### 宠物大招瞬移 — Blink (helper)
-
-id `50035603` · internal (CN) 宠物大招瞬移
-
-**Cooldown: none · GCD 6 s**
-
-**Logic** — logic type (6 = passive): 0 · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
-
-## Fixed-slot / world skills
+## World / fixed-slot skills
 
 ### 50002207 — slot 401
 
 id `50002207`
 
-**Cooldown: none · GCD 6 s**
+*No in-game name or description: the game has no player text for this skill.*
 
-**Logic** — logic type (6 = passive): 0 · GCD: 6 s · target type: 1 · lock range: 10.0 · cast priority: 1
+### 冰-解密技能 — world skill: Attack
 
-### 2160802341586176 — World skill: Attack
+id `503101` · element Ice
 
-id `503101` · JP 2160802341586176 · internal (CN) 冰-解密技能 · element Ice
+*No in-game name or description: the game has no player text for this skill.*
 
-*Skill*  
 Ice Puzzle Skill
 
 > Ice Puzzle Skill
 
-**Cooldown: Kibo 2 s / base 4 s / Kibo Arena 4 s / mounted 4 s · GCD 2 s**
+**Cooldown in battle:** 4 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2 s · CD: 4 s · Kibo vs. CD: 4 s · mount CD: 4 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 105 · cast priority: 2
+### 关卡解密瞬移 — world skill: Support
 
-### 关卡解密瞬移 — World skill: Support
+id `50004505`
 
-id `50004505` · internal (CN) 关卡解密瞬移
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 0.005 s / base 0.01 s / Kibo Arena 0.01 s / mounted 0.005 s · GCD 6 s**
+**Cooldown in battle:** 0.01 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 0.005 s · CD: 0.01 s · Kibo vs. CD: 0.01 s · mount CD: 0.005 s · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
+### 关卡-沟通-冰 — world skill: Mining
 
-### 3006932373734656 — World skill: Mining
+id `700106`
 
-id `700106` · JP 3006932373734656 · internal (CN) 关卡-沟通-冰
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 105 · cast priority: 2
+### 关卡-开心-冰 — world skill: Swift Step
 
-### 3007361870464256 — World skill: Swift Step
+id `700206`
 
-id `700206` · JP 3007361870464256 · internal (CN) 关卡-开心-冰
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 105 · cast priority: 2
+### 关卡-伤心-冰 — slot 506
 
-### 3007791367193856 — slot 506
+id `700306`
 
-id `700306` · JP 3007791367193856 · internal (CN) 关卡-伤心-冰
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 105 · cast priority: 2
+### 宠物近战攻击通用瞬移技能 — slot 602
 
-### 2147917439698176 — Fixed slot 602
+id `500101`
 
-id `500101` · JP 2147917439698176 · internal (CN) 宠物近战攻击通用瞬移技能
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: none**
+### 宠物通用瞬移技能-行为树黑板传送 — slot 604
 
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+id `500102`
 
-### 2147921734665472 — Fixed slot 604
+*No in-game name or description: the game has no player text for this skill.*
 
-id `500102` · JP 2147921734665472 · internal (CN) 宠物通用瞬移技能-行为树黑板传送
+## Helper skills
 
-**Cooldown: none**
+### 宠物大招瞬移 — helper (blink)
 
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+id `50035603`
 
-## Kibo Arena skills
+*No in-game name or description: the game has no player text for this skill.*
 
-### Ice Pillar — Skill
+## Traits (fixed for this Kibo)
 
-id `5030012` · JP 氷柱 · internal (CN) 冰锥 · element Ice
+### Rise of the Great Wolf — Trait
 
-*Skill*  
-Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
-
-> Fires 3 Ice Pillars at enemies, dealing Ice DMG equal to 20% of ATK per 1 pillar to enemies hit.
-
-**Cooldown: Kibo 1 s / base 3 s / Kibo Arena 3 s / mounted 3 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 3 s · Kibo vs. CD: 3 s · mount CD: 3 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
-
-### Ice Spear — Skill
-
-id `5030013` · JP 氷の槍 · internal (CN) 冰矛 · element Ice
-
-*Skill*  
-Fires an Ice Spear at enemies, dealing Ice DMG on hit.
-
-> Fires 1 ice spear at enemies, dealing Ice DMG equal to 160% of ATK on hit.
-
-**Cooldown: Kibo 8 s / base 8 s / Kibo Arena 8 s / mounted 8 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 8 s · Kibo vs. CD: 8 s · mount CD: 8 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 110.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 3
-
-### Ice Pillar Storm — Arena Special
-
-id `50035605` · JP 氷柱ストーム · internal (CN) 冰锥风暴 · element Ice
-
-*Special Skill*  
-Attacks with ice pillars multiple times, dealing Ice DMG and inflicting "Freeze" on enemies hit.
-
-> Conjures an Ice Pillar Tempest and fires 3 waves of pillars. Each wave deals Ice DMG equal to 24% of ATK 9 times. Then fires a giant ice pillar, dealing Ice DMG equal to 137% of ATK and inflicting "Freeze" for 3s on enemies hit. When the giant pillar bursts, it deals Ice DMG equal to 152% of ATK. "Freeze": The target cannot act.
-
-**Cooldown: base 24 s / mounted 12 s · SP 100/510 · Duration (text): 3 s**
-
-**Logic** — logic type (6 = passive): 0 · CD: 24 s · mount CD: 12 s · SP cost: 100 · Kibo SP max: 510 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 |
-|---|---|
-| `500356009` | `1#2400\|2#0\|7#10000` |
-| `500356010` | `1#13700\|2#0\|7#10000` |
-| `500356012` | `1#15200\|2#0\|7#10000` |
-
-## Traits
-
-### Rise of the Great Wolf — Trait (fixed)
-
-id `5101639` · JP 大狼降臨 · internal (CN) 狼神降临
+id `5101639` · JP 大狼降臨 · internal 狼神降临
 
 Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases ATK by 1% (max 6 stacks, lasts 40s).
 
 > Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases ATK by 1% (max 6 stacks, lasts 40s).
 
-**Cooldown: — (passive) · Duration (text): 40 s**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510163902` | ChangeProperty | 狼神降临-触发器效果-攻击提高1%，持续40秒，最多累计6层 | 40 s | maxCount -1, combineType Overlying, combineNumber 6, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement | `1#100\|2#0` |
+| `510163903` | ChangeProperty | 狼神降临-常态效果 (防御穿透提升30%) | -0.001 s | combineType Cover, combineNumber 1, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement | `1#500\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `510163902` | `1#100\|2#0` |
-| `510163903` | `1#500\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-[trait page / other Kibo with it](../traits/Rise_of_the_Great_Wolf.md)
+[other Kibo with this trait](../traits/Rise_of_the_Great_Wolf.md)
 
-### Trait — Arena Trait (fixed)
+## Factors listed for this Kibo
 
-id `51020356` · JP 特性 · internal (CN) 霜爪
-
-*Trait*  
-Continuously restores this Kibo's Energy while off-field. Dealing DMG to enemies inflicts "Frostbite". Stacks. "Frostbite": Reduces the target's Healing Received.
-
-> While off-field, restores 25 Energy to self every second. Dealing DMG to an enemy inflicts 1 stack of "Frostbite". "Frostbite": Reduces the bearer's Healing Received by 1.6% per 1 stack. Lasts 12s, max 50 stacks.
-
-**Cooldown: — (passive) · Duration (text): 12 s**
-
-**Logic** — logic type (6 = passive): 6 · GCD: 6 s · target type: 3 · lock range: 20.0 · validity condition: 3 · cast priority: 4
-
-[trait page / other Kibo with it](../traits/Trait_51020356.md)
-
-## Factors
+*From the `pet` table. Factors can also come from mutation; see [all factors](../factors/README.md).*
 
 - Shiny factor pool: [All-Powerful](../factors/All-Powerful.md) (`533821`)
 - Shiny factor pool: [Shrewd](../factors/Shrewd.md) (`533815`)
@@ -312,9 +237,9 @@ Continuously restores this Kibo's Energy while off-field. Dealing DMG to enemies
 - Recommended: [Formidable I](../factors/Formidable_I.md) (`533034`)
 - Recommended: [Formidable II](../factors/Formidable_II.md) (`533035`)
 - Recommended: [Formidable III](../factors/Formidable_III.md) (`533036`)
-- Recommended: [Compassionate I](../factors/Compassionate_I.md) (`533082`)
-- Recommended: [Compassionate II](../factors/Compassionate_II.md) (`533083`)
-- Recommended: [Compassionate III](../factors/Compassionate_III.md) (`533084`)
+- Recommended: [Gentle I](../factors/Gentle_I_533082.md) (`533082`)
+- Recommended: [Gentle II](../factors/Gentle_II_533083.md) (`533083`)
+- Recommended: [Gentle III](../factors/Gentle_III_533084.md) (`533084`)
 - Recommended: [Vigorous I](../factors/Vigorous_I.md) (`533085`)
 - Recommended: [Vigorous II](../factors/Vigorous_II.md) (`533086`)
 - Recommended: [Vigorous III](../factors/Vigorous_III.md) (`533087`)

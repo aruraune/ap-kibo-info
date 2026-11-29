@@ -2,43 +2,43 @@
 
 [← factors](README.md)
 
-JP 好戦的・優良 · id `533095` · rarity 4 · type Special Effects · innate type 2 · grade score 384
+JP 好戦・優良 · id `533095` · rarity 4 · type Special Effects
+
+In general factor pools (`pet_dnapool`): pool 1000: weight 100 of 20000 (0.50%), pool 1001: weight 100 of 19200 (0.52%), pool 1002: weight 100 of 19900 (0.50%)
 
 ## Belligerent II
 
-id `533095` · JP 好戦的・優良 · internal (CN) 好战·优良
+id `533095` · JP 好戦・優良 · internal 好战·优良
 
 Increases this Kibo's CRIT DMG by 12% and HP by 1.7%.
 
 > Increases this Kibo's CRIT DMG by 12% and HP by 1.7%.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+## Kibo that list it
 
-## Kibo that can have it
-
-- [Billiver](../kibo/Billiver.md) — Recommended
-- [Bluda](../kibo/Bluda.md) — Recommended
-- [Blue Signa](../kibo/Blue_Signa.md) — Recommended
-- [Bromol](../kibo/Bromol.md) — Recommended
-- [Bron](../kibo/Bron.md) — Recommended
-- [Chofuko](../kibo/Chofuko.md) — Recommended
-- [Fireraga](../kibo/Fireraga.md) — Recommended
-- [Flame Raga](../kibo/Flame_Raga.md) — Recommended
-- [Grinmask](../kibo/Grinmask.md) — Recommended
-- [Hawkle](../kibo/Hawkle.md) — Recommended
-- [Heavylo](../kibo/Heavylo.md) — Recommended
-- [Hellmask](../kibo/Hellmask.md) — Recommended
-- [Mustiva](../kibo/Mustiva.md) — Recommended
-- [Pamora](../kibo/Pamora.md) — Recommended
-- [Ponylo](../kibo/Ponylo.md) — Recommended
-- [Sharbit](../kibo/Sharbit.md) — Recommended
-- [Shurak](../kibo/Shurak.md) — Recommended
-- [Skyhawk](../kibo/Skyhawk.md) — Recommended
-- [Snowbow](../kibo/Snowbow.md) — Recommended
-- [Snowmy](../kibo/Snowmy.md) — Recommended
-- [Waver](../kibo/Waver.md) — Recommended
-- [Wrathmask](../kibo/Wrathmask.md) — Recommended
-- [Yellow Albi](../kibo/Yellow_Albi.md) — Recommended
-- [Yellowda](../kibo/Yellowda.md) — Recommended
+- [Billiver](../kibo/Billiver.md) — recommended
+- [Bluda](../kibo/Bluda.md) — recommended
+- [Blue Signa](../kibo/Blue_Signa.md) — recommended
+- [Bromol](../kibo/Bromol.md) — recommended
+- [Bron](../kibo/Bron.md) — recommended
+- [Chofuko](../kibo/Chofuko.md) — recommended
+- [Fireraga](../kibo/Fireraga.md) — recommended
+- [Flame Raga](../kibo/Flame_Raga.md) — recommended
+- [Grinmask](../kibo/Grinmask.md) — recommended
+- [Hawkle](../kibo/Hawkle.md) — recommended
+- [Heavylo](../kibo/Heavylo.md) — recommended
+- [Hellmask](../kibo/Hellmask.md) — recommended
+- [Mustiva](../kibo/Mustiva.md) — recommended
+- [Pamora](../kibo/Pamora.md) — recommended
+- [Ponylo](../kibo/Ponylo.md) — recommended
+- [Sharbit](../kibo/Sharbit.md) — recommended
+- [Shurak](../kibo/Shurak.md) — recommended
+- [Skyhawk](../kibo/Skyhawk.md) — recommended
+- [Snowbow](../kibo/Snowbow.md) — recommended
+- [Snowmy](../kibo/Snowmy.md) — recommended
+- [Waver](../kibo/Waver.md) — recommended
+- [Wrathmask](../kibo/Wrathmask.md) — recommended
+- [Yellow Albi](../kibo/Yellow_Albi.md) — recommended
+- [Yellowda](../kibo/Yellowda.md) — recommended

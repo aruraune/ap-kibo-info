@@ -2,20 +2,20 @@
 
 [← factors](README.md)
 
-JP 享楽主義 · id `536002` · rarity 5 · type Damage Boost · innate type 1 · grade score 512
+JP 享楽主義 · id `536002` · rarity 5 · type Damage Boost
+
+In general factor pools (`pet_dnapool`): pool 1000: weight 100 of 20000 (0.50%), pool 1001: weight 100 of 19200 (0.52%), pool 1002: weight 100 of 19900 (0.50%)
 
 ## Thrill-Seeker
 
-id `536002` · JP 享楽主義 · internal (CN) 享乐主义
+id `536002` · JP 享楽主義 · internal 享乐主义
 
 Reduces this Kibo's DEF by 4.2% and increases DMG dealt by 25%.
 
 > Reduces this Kibo's DEF by 4.2% and increases DMG dealt by 25%.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+## Kibo that list it
 
-## Kibo that can have it
-
-- [Downybrinny](../kibo/Downybrinny.md) — Innate factor pool
+- [Downybrinny](../kibo/Downybrinny.md) — innate factor pool

@@ -1,0 +1,63 @@
+# Kaea — Kibo Arena
+
+JP カエア · id `500752` · element Water Attribute · tier 5 · race Unique, Beast · role Support
+
+[← Kaea](../kibo/Kaea.md) · [arena index](README.md)
+
+*Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
+
+## Water Shot — Skill
+
+id `5020012` · JP 水弾 · internal 水弹 · element Water Attribute
+
+Fires a Water Orb at enemies, dealing Water DMG.
+
+> Fires 3 water balls at enemies, dealing Water DMG equal to 20% of ATK per 1 ball.
+
+**Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
+
+## Water Bomb — Skill
+
+id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
+
+Fires a large water ball at enemies, dealing Water DMG.
+
+> Fires 1 large Water Orb at the enemy, dealing Water DMG equal to 160% of ATK.
+
+**Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+## Rainbow Rain — Arena Special Skill
+
+id `50075204` · JP 虹の雨 · internal 彩虹之雨 · element Water Attribute
+
+Summons a field that increases DEF and Healing Received for allied Kibo inside. Also deals Water DMG to enemies in the field.
+
+> Summons a field that lasts 10s. Increases DEF of allied Kibo inside by 20% for 10s, and their Healing Received by 15% for 10s. Also deals up to 380% of ATK as Water DMG to enemies in the field.
+
+**Cooldown in the Kibo Arena:** 12 s
+
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `500752010` | ChangeProperty | 【擂台】盖娅-受到治疗增益1 (受到治疗效果提升【10%】，持续4秒) | 10 s | combineType Block, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement | `1#1500\|2#0\|7#10000` |
+| `500752011` | ChangeProperty | 【擂台】盖娅-物理防御增益1 (物理防御提升【2.40%】，持续4秒) | 10 s | combineType Block, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement | `1#2000\|2#0\|7#10000` |
+| `500752018` | Damage | 【擂台】对领域内的敌人造成伤害 | n/a | combineType Cover, combineNumber -1, elementType DamageElement | `1#3800\|2#0\|7#10000` |
+
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+
+## Trait — Arena Trait
+
+id `51020752` · JP 特性 · internal 治愈云朵
+
+When dealing DMG, has a chance to restore HP to allied Kibo on the field. While off-field, continuously restores this Kibo's Energy. At the start of combat, gains additional continuous Energy recovery.
+
+> When dealing DMG, has a 30% chance to heal each on-field allied Kibo for 1% of its Max HP. While off-field, restores 25 own Energy per second. At the start of combat, also restores 20 own Energy per second for 10s.
+
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510752002` | Damage | 【擂台】浮云治疗 (target 8%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#100\|2#0\|7#10000` |
+
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*

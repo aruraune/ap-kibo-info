@@ -4,25 +4,25 @@
 
 ## Shadow Dance
 
-id `5101615` · JP 影舞 · internal (CN) 影舞
+id `5101615` · JP 影舞 · internal 影舞
 
 When attacking an enemy affected by "Laceration", increases this Kibo's CRIT DMG by 22%.
 
 > When attacking an enemy affected by "Laceration", increases this Kibo's CRIT DMG by 22%.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510161502` | ? | (no config asset) |  |  | `1#2200\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `510161502` | `1#2200\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Kibo with this trait
 
-- [Batty](../kibo/Batty.md) — 102
-- [Niybat](../kibo/Niybat.md) — 102
-- [Shadiva](../kibo/Shadiva.md) — 102
-- [Vespervamp](../kibo/Vespervamp.md) — 102
+- [Batty](../kibo/Batty.md) — fixed trait
+- [Niybat](../kibo/Niybat.md) — fixed trait
+- [Shadiva](../kibo/Shadiva.md) — fixed trait
+- [Vespervamp](../kibo/Vespervamp.md) — fixed trait

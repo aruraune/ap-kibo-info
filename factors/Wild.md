@@ -2,24 +2,24 @@
 
 [← factors](README.md)
 
-JP ワイルド · id `533812` · rarity 6 · type Damage Boost · innate type 2 · grade score 639
+JP ワイルド · id `533812` · rarity 6 · type Damage Boost
 
 ## Wild
 
-id `533812` · JP ワイルド · internal (CN) 狂野心性
+id `533812` · JP ワイルド · internal 狂野心性
 
 Increases this Kibo's Kibo Special Skill DMG by 37.5%. Using a Kibo Special Skill consumes 4% of current HP.
 
 > Increases this Kibo's Kibo Special Skill DMG by 37.5%. Using a Kibo Special Skill consumes 4% of current HP.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `533812002` | Damage | 消耗4%当前生命值 | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#-400\|2#0` |
+| `533812003` | ChangeProperty | 特技伤害提高15% | -0.001 s | maxCount -1, combineType Cover, frequency -1, frequencyType CauseDmgCount, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement | `1#1500\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `533812002` | `1#-400\|2#0` |
-| `533812003` | `1#1500\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 

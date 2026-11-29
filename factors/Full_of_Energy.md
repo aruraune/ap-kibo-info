@@ -2,44 +2,46 @@
 
 [← factors](README.md)
 
-JP 元気いっぱい · id `533803` · rarity 6 · type Survivability · innate type 2 · grade score 639
+JP 元気いっぱい · id `533803` · rarity 6 · type Survivability
+
+In general factor pools (`pet_dnapool`): pool 1000: weight 100 of 20000 (0.50%), pool 1001: weight 0 of 19200 (0.00%), pool 1002: weight 0 of 19900 (0.00%)
 
 ## Full of Energy
 
-id `533803` · JP 元気いっぱい · internal (CN) 元气满满
+id `533803` · JP 元気いっぱい · internal 元气满满
 
 Every 8s, this Kibo and its partner each restore 4% of their own Max HP.
 
 > Every 8s, restores 15.5% of Max HP to self and partner, based on their respective Max HP.
 
-**Cooldown: — (passive) · Duration (text): 8 s**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `533803002` | Damage | 每8秒恢复自身与角色1.2%生命值 | n/a | combineType Cover, combineNumber -1, elementType DamageElement | `1#400\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `533803002` | `1#400\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-## Kibo that can have it
+## Kibo that list it
 
-- [Clodime](../kibo/Clodime.md) — Shiny factor pool
-- [Fiar](../kibo/Fiar.md) — Shiny factor pool
-- [Graintarg](../kibo/Graintarg.md) — Shiny factor pool
-- [Grainy](../kibo/Grainy.md) — Shiny factor pool
-- [Grenard](../kibo/Grenard.md) — Shiny factor pool
-- [Homiro](../kibo/Homiro.md) — Shiny factor pool
-- [Melomey](../kibo/Melomey.md) — Shiny factor pool
-- [Picarin](../kibo/Picarin.md) — Shiny factor pool
-- [Popoty](../kibo/Popoty.md) — Shiny factor pool
-- [Rainel](../kibo/Rainel.md) — Shiny factor pool
-- [Rainy](../kibo/Rainy.md) — Shiny factor pool
-- [Seresha](../kibo/Seresha.md) — Shiny factor pool
-- [Speekle](../kibo/Speekle.md) — Shiny factor pool
-- [Tidalest](../kibo/Tidalest.md) — Shiny factor pool
-- [Tsulief](../kibo/Tsulief.md) — Shiny factor pool
-- [Tsumo](../kibo/Tsumo.md) — Shiny factor pool
-- [Tsurnefi](../kibo/Tsurnefi.md) — Shiny factor pool
-- [Tweech](../kibo/Tweech.md) — Shiny factor pool
-- [Whoappo](../kibo/Whoappo.md) — Shiny factor pool
+- [Clodime](../kibo/Clodime.md) — shiny factor pool
+- [Fiar](../kibo/Fiar.md) — shiny factor pool
+- [Graintarg](../kibo/Graintarg.md) — shiny factor pool
+- [Grainy](../kibo/Grainy.md) — shiny factor pool
+- [Grenard](../kibo/Grenard.md) — shiny factor pool
+- [Homiro](../kibo/Homiro.md) — shiny factor pool
+- [Melomey](../kibo/Melomey.md) — shiny factor pool
+- [Picarin](../kibo/Picarin.md) — shiny factor pool
+- [Popoty](../kibo/Popoty.md) — shiny factor pool
+- [Rainel](../kibo/Rainel.md) — shiny factor pool
+- [Rainy](../kibo/Rainy.md) — shiny factor pool
+- [Seresha](../kibo/Seresha.md) — shiny factor pool
+- [Speekle](../kibo/Speekle.md) — shiny factor pool
+- [Tidalest](../kibo/Tidalest.md) — shiny factor pool
+- [Tsulief](../kibo/Tsulief.md) — shiny factor pool
+- [Tsumo](../kibo/Tsumo.md) — shiny factor pool
+- [Tsurnefi](../kibo/Tsurnefi.md) — shiny factor pool
+- [Tweech](../kibo/Tweech.md) — shiny factor pool
+- [Whoappo](../kibo/Whoappo.md) — shiny factor pool

@@ -4,25 +4,25 @@
 
 ## Inspiring Grain
 
-id `5101405` · JP 鼓舞の穀粒 · internal (CN) 振奋谷粒
+id `5101405` · JP 鼓舞の穀粒 · internal 振奋谷粒
 
 When using a Kibo Special Skill, heals this Kibo and partner for 15% of their Max HP and increases CRIT Rate by 4% for 5s.
 
 > When using a Kibo Special Skill, heals this Kibo and partner for 15% of their Max HP and increases CRIT Rate by 4% for 5s.
 
-**Cooldown: — (passive) · Duration (text): 5 s**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510140502` | ChangeProperty | 并获得暴击提升10%，持续5秒； | 5 s | maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#400\|2#0` |
+| `510140503` | Damage | 搭档及自身恢复25%最大生命值 | n/a | maxCount -1, combineType Coexist, elementType DamageElement | `1#1500\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `510140502` | `1#400\|2#0` |
-| `510140503` | `1#1500\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Kibo with this trait
 
-- [Graintarg](../kibo/Graintarg.md) — Trait
-- [Grainy](../kibo/Grainy.md) — Trait
-- [Grenard](../kibo/Grenard.md) — Trait
+- [Graintarg](../kibo/Graintarg.md) — fixed trait
+- [Grainy](../kibo/Grainy.md) — fixed trait
+- [Grenard](../kibo/Grenard.md) — fixed trait

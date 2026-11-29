@@ -4,28 +4,28 @@
 
 ## Lief
 
-id `5101318` · JP リィフ · internal (CN) 花灵
+id `5101318` · JP リィフ · internal 花灵
 
 Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and partner by 13%.
 
 > Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and partner by 13%.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510131801` | ChangeProperty | 花灵 (暴击技巧下降20%，自身及搭档的调谐强度增加30%。) | -0.001 s | maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement | `1#-1000\|2#0` |
+| `510131802` | ChangeProperty | 花灵 (自身及搭档的调谐强度增加30%。) | -0.001 s | maxCount -1, combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement | `1#1300\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `510131801` | `1#-1000\|2#0` |
-| `510131802` | `1#1300\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Kibo with this trait
 
-- [Fulief](../kibo/Fulief.md) — Trait
-- [Fumo](../kibo/Fumo.md) — Trait
-- [Furnefi](../kibo/Furnefi.md) — Trait
-- [Reemo](../kibo/Reemo.md) — Trait
-- [Rulief](../kibo/Rulief.md) — Trait
-- [Rulnefi](../kibo/Rulnefi.md) — Trait
+- [Fulief](../kibo/Fulief.md) — fixed trait
+- [Fumo](../kibo/Fumo.md) — fixed trait
+- [Furnefi](../kibo/Furnefi.md) — fixed trait
+- [Reemo](../kibo/Reemo.md) — fixed trait
+- [Rulief](../kibo/Rulief.md) — fixed trait
+- [Rulnefi](../kibo/Rulnefi.md) — fixed trait

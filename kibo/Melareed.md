@@ -1,293 +1,215 @@
 # Melareed
 
-JP メラリード · pet id `500215` · unit `220394` · element Fire Attribute · tier (petrare) 5 · race Unique, Beast · role Attack
+JP メラリード · id `500215` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
 
 > Melareed are quick off the mark and adept at cornering prey. Flames burn on their brows and at the tips of their tails, letting them hurt enemies in a fight. Their biting and scratching have also grown more practiced. They're more cautious than they were as cubs, but still just as curious about the unknown. They show their playful side only when they know they're safe.
 
-[← index](../README.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Melareed.md)
 
 ## Special Skill
 
 ### Blazing Claws — Special Skill
 
-id `50021501` · JP 爆燃の爪 · internal (CN) 爆燃爪 · element Fire Attribute
+id `50021501` · JP 爆燃の爪 · internal 爆燃爪 · element Fire Attribute
 
-*Special Skill*  
 Attacks enemies for Fire DMG.
 
 > Swings its claws fiercely ahead, dealing up to {0} of ATK as Fire DMG to enemies.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 1628.7% | 350 | 0 | 0 |
-| 2 | 1954.5% | 350 | 0 | 0 |
-| 3 | 2443.2% | 350 | 0 | 0 |
-| 4 | 2931.9% | 350 | 0 | 0 |
-| 5 | 3257.7% | 350 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 1628.7% |
+| 2 | 1954.5% |
+| 3 | 2443.2% |
+| 4 | 2931.9% |
+| 5 | 3257.7% |
 
-**Cooldown: Kibo 8 s / base 24 s / Kibo Arena 3 s / mounted 12 s · SP 100/100**
+**Cooldown in battle:** 24 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 24 s · Kibo vs. CD: 3 s · mount CD: 12 s · SP cost: 100 · Kibo SP max: 100 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500215001` | Damage | 【正式】炎豹-专属1-爆破爪 (70%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#54290\|2#0\|7#10000` | `1#65150\|2#0\|7#10000` | `1#81440\|2#0\|7#10000` | `1#97730\|2#0\|7#10000` | `1#108590\|2#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500215001` | `1#54290\|2#0\|7#10000` | `1#65150\|2#0\|7#10000` | `1#81440\|2#0\|7#10000` | `1#97730\|2#0\|7#10000` | `1#108590\|2#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Skills
 
 ### Scattering Fireball — Skill
 
-id `501005` · JP 飛散する火球 · internal (CN) 飞溅火球 · element Fire Attribute
+id `501005` · JP 飛散する火球 · internal 飞溅火球 · element Fire Attribute
 
-*Skill*  
 Fires 1 large Fireball from above at the target location. On impact, it scatters 3 small Fireballs backward, dealing Fire DMG.
 
 > Fires 1 large Fireball from the air at the target location, dealing {0} of ATK as Fire DMG. On impact it explodes, dealing {1} of ATK as Fire DMG and scattering 3 small Fireballs behind it. Per 1 Fireball, deals {2} of ATK as Fire DMG, then explodes on impact for {3} of ATK as Fire DMG.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
+| Lv | {0} | {1} | {2} | {3} |
 |---|---|---|---|---|
-| 1 | 10.5%\|13.1%\|13.1%\|15.7% | 45 | 0 | 0 |
-| 2 | 12.6%\|15.7%\|15.7%\|18.9% | 45 | 0 | 0 |
-| 3 | 15.7%\|19.7%\|19.7%\|23.6% | 45 | 0 | 0 |
-| 4 | 18.9%\|23.6%\|23.6%\|28.3% | 45 | 0 | 0 |
-| 5 | 21%\|26.2%\|26.2%\|31.5% | 45 | 0 | 0 |
+| 1 | 10.5% | 13.1% | 13.1% | 15.7% |
+| 2 | 12.6% | 15.7% | 15.7% | 18.9% |
+| 3 | 15.7% | 19.7% | 19.7% | 23.6% |
+| 4 | 18.9% | 23.6% | 23.6% | 28.3% |
+| 5 | 21% | 26.2% | 26.2% | 31.5% |
 
-**Cooldown: Kibo 4 s / base 10 s / Kibo Arena 12 s / mounted 10 s · GCD 2 s**
+**Cooldown in battle:** 10 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 4 s · CD: 10 s · Kibo vs. CD: 12 s · mount CD: 10 s · self CD: 8 s · public CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `50100501` | Damage | 【正式】分裂大火球-爆炸伤害 (25%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1310\|2#0\|3#0\|7#10000` | `1#1570\|2#0\|3#0\|7#10000` | `1#1970\|2#0\|3#0\|7#10000` | `1#2360\|2#0\|3#0\|7#10000` | `1#2620\|2#0\|3#0\|7#10000` |
+| `50100502` | Damage | 【正式】分裂大火球-小火球爆炸伤害 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1570\|2#0\|3#0\|7#10000` | `1#1890\|2#0\|3#0\|7#10000` | `1#2360\|2#0\|3#0\|7#10000` | `1#2830\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` |
+| `50100503` | Damage | 【正式】分裂大火球-碰撞伤害 (25%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1050\|2#0\|3#0\|7#10000` | `1#1260\|2#0\|3#0\|7#10000` | `1#1570\|2#0\|3#0\|7#10000` | `1#1890\|2#0\|3#0\|7#10000` | `1#2100\|2#0\|3#0\|7#10000` |
+| `50100504` | Damage | 【正式】分裂大火球-分裂火球碰撞伤害 (25%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1310\|2#0\|3#0\|7#10000` | `1#1570\|2#0\|3#0\|7#10000` | `1#1970\|2#0\|3#0\|7#10000` | `1#2360\|2#0\|3#0\|7#10000` | `1#2620\|2#0\|3#0\|7#10000` |
+| `50701316` | Damage | 【正式】焰弹连发-伤害 (35%-火属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#3500\|2#0\|3#0\|7#10000` | `1#4200\|2#0\|3#0\|7#10000` | `1#5240\|2#0\|3#0\|7#10000` | `1#6290\|2#0\|3#0\|7#10000` | `1#6990\|2#0\|3#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `50100501` | `1#1310\|2#0\|3#0\|7#10000` | `1#1570\|2#0\|3#0\|7#10000` | `1#1970\|2#0\|3#0\|7#10000` | `1#2360\|2#0\|3#0\|7#10000` | `1#2620\|2#0\|3#0\|7#10000` |
-| `50100502` | `1#1570\|2#0\|3#0\|7#10000` | `1#1890\|2#0\|3#0\|7#10000` | `1#2360\|2#0\|3#0\|7#10000` | `1#2830\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` |
-| `50100503` | `1#1050\|2#0\|3#0\|7#10000` | `1#1260\|2#0\|3#0\|7#10000` | `1#1570\|2#0\|3#0\|7#10000` | `1#1890\|2#0\|3#0\|7#10000` | `1#2100\|2#0\|3#0\|7#10000` |
-| `50100504` | `1#1310\|2#0\|3#0\|7#10000` | `1#1570\|2#0\|3#0\|7#10000` | `1#1970\|2#0\|3#0\|7#10000` | `1#2360\|2#0\|3#0\|7#10000` | `1#2620\|2#0\|3#0\|7#10000` |
-| `50701316` | `1#3500\|2#0\|3#0\|7#10000` | `1#4200\|2#0\|3#0\|7#10000` | `1#5240\|2#0\|3#0\|7#10000` | `1#6290\|2#0\|3#0\|7#10000` | `1#6990\|2#0\|3#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ### Blazing Explosion — Skill
 
-id `501012` · JP 烈火爆発 · internal (CN) 烈焰爆发 · element Fire Attribute
+id `501012` · JP 烈火爆発 · internal 烈焰爆发 · element Fire Attribute
 
-*Skill*  
 Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
 > Releases 2 rapidly expanding shockwaves of fire around self, dealing up to {0} of ATK as Fire DMG to enemies hit.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 52.4% | 45 | 0 | 0 |
-| 2 | 63% | 45 | 0 | 0 |
-| 3 | 78.6% | 45 | 0 | 0 |
-| 4 | 94.4% | 45 | 0 | 0 |
-| 5 | 105% | 45 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 52.4% |
+| 2 | 63% |
+| 3 | 78.6% |
+| 4 | 94.4% |
+| 5 | 105% |
 
-**Cooldown: Kibo 1.5 s / base 10 s / Kibo Arena 15 s / mounted 10 s · GCD 2 s**
+**Cooldown in battle:** 10 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1.5 s · CD: 10 s · Kibo vs. CD: 15 s · mount CD: 10 s · self CD: 8 s · public CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `50101203` | Damage | 【正式】圆环炎爆冲击-伤害 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1050\|2#0\|3#0\|7#10000` | `1#1260\|2#0\|3#0\|7#10000` | `1#1570\|2#0\|3#0\|7#10000` | `1#1890\|2#0\|3#0\|7#10000` | `1#2100\|2#0\|3#0\|7#10000` |
+| `50101204` | Damage | 【正式】圆环炎爆冲击-大圈伤害 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1570\|2#0\|3#0\|7#10000` | `1#1890\|2#0\|3#0\|7#10000` | `1#2360\|2#0\|3#0\|7#10000` | `1#2830\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `50101203` | `1#1050\|2#0\|3#0\|7#10000` | `1#1260\|2#0\|3#0\|7#10000` | `1#1570\|2#0\|3#0\|7#10000` | `1#1890\|2#0\|3#0\|7#10000` | `1#2100\|2#0\|3#0\|7#10000` |
-| `50101204` | `1#1570\|2#0\|3#0\|7#10000` | `1#1890\|2#0\|3#0\|7#10000` | `1#2360\|2#0\|3#0\|7#10000` | `1#2830\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Co-op Attack
 
 ### Melareed's Fierce Strike — Co-op Attack
 
-id `50021504` · JP メラリードの猛撃 · internal (CN) 炎豹猛击 · element Fire Attribute
+id `50021504` · JP メラリードの猛撃 · internal 炎豹猛击 · element Fire Attribute
 
-*Co-op Attack*  
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 > Pounces on enemies and bites, dealing {0} of ATK as Fire DMG and heavy damage to their Posture Gauge.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 251.1% | 10 | 0 | 0 |
-| 2 | 351.6% | 10 | 0 | 0 |
-| 3 | 452% | 10 | 0 | 0 |
-| 4 | 552.5% | 10 | 0 | 0 |
-| 5 | 652.9% | 10 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 251.1% |
+| 2 | 351.6% |
+| 3 | 452% |
+| 4 | 552.5% |
+| 5 | 652.9% |
 
-**Cooldown: Kibo 2.5 s / base 5 s / Kibo Arena 5 s / mounted 2.5 s · GCD 6 s**
+**Cooldown in battle:** 5 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2.5 s · CD: 5 s · Kibo vs. CD: 5 s · mount CD: 2.5 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 15 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500215000` | Damage | 合击技能（击破break）伤害 (单次触发，对目标造成[类型]伤害) | n/a | combineType Cover, combineNumber -1, elementType DamageElement | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500215000` | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+
+## World / fixed-slot skills
+
+### 火-解密技能 — world skill: Attack
+
+id `501101` · element Fire Attribute
+
+*No in-game name or description: the game has no player text for this skill.*
+
+Fire Puzzle Skill
+
+**Cooldown in battle:** 4 s
+
+### 关卡解密瞬移 — world skill: Support
+
+id `50004505`
+
+*No in-game name or description: the game has no player text for this skill.*
+
+**Cooldown in battle:** 0.01 s
+
+### 关卡-沟通-火 — world skill: Mining
+
+id `700101`
+
+*No in-game name or description: the game has no player text for this skill.*
+
+**Cooldown in battle:** 2 s
+
+### 关卡-开心-火 — world skill: Swift Step
+
+id `700201`
+
+*No in-game name or description: the game has no player text for this skill.*
+
+**Cooldown in battle:** 2 s
+
+### 关卡-伤心-火 — slot 506
+
+id `700301`
+
+*No in-game name or description: the game has no player text for this skill.*
+
+**Cooldown in battle:** 2 s
+
+### 宠物近战攻击通用瞬移技能 — slot 602
+
+id `500101`
+
+*No in-game name or description: the game has no player text for this skill.*
+
+### 宠物通用瞬移技能-行为树黑板传送 — slot 604
+
+id `500102`
+
+*No in-game name or description: the game has no player text for this skill.*
 
 ## Helper skills
 
-### 宠物大招瞬移 — Blink (helper)
+### 宠物大招瞬移 — helper (blink)
 
-id `50021503` · internal (CN) 宠物大招瞬移
+id `50021503`
 
-**Cooldown: none · GCD 6 s**
+*No in-game name or description: the game has no player text for this skill.*
 
-**Logic** — logic type (6 = passive): 0 · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
+## Traits (fixed for this Kibo)
 
-## Fixed-slot / world skills
+### Flammable Body — Trait
 
-### 2152212406994176 — World skill: Attack
-
-id `501101` · JP 2152212406994176 · internal (CN) 火-解密技能 · element Fire Attribute
-
-*Skill*  
-Fire Puzzle Skill
-
-**Cooldown: Kibo 2 s / base 4 s / Kibo Arena 4 s / mounted 4 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2 s · CD: 4 s · Kibo vs. CD: 4 s · mount CD: 4 s · self CD: 2 s · GCD: 2 s · target type: 1 · lock range: 20.0 · skill tag: 101 · cast priority: 2
-
-### 关卡解密瞬移 — World skill: Support
-
-id `50004505` · internal (CN) 关卡解密瞬移
-
-**Cooldown: Kibo 0.005 s / base 0.01 s / Kibo Arena 0.01 s / mounted 0.005 s · GCD 6 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 0.005 s · CD: 0.01 s · Kibo vs. CD: 0.01 s · mount CD: 0.005 s · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
-
-### 3006910898898176 — World skill: Mining
-
-id `700101` · JP 3006910898898176 · internal (CN) 关卡-沟通-火
-
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 101 · cast priority: 2
-
-### 3007340395627776 — World skill: Swift Step
-
-id `700201` · JP 3007340395627776 · internal (CN) 关卡-开心-火
-
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 101 · cast priority: 2
-
-### 3007769892357376 — slot 506
-
-id `700301` · JP 3007769892357376 · internal (CN) 关卡-伤心-火
-
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 101 · cast priority: 2
-
-### 2147917439698176 — Fixed slot 602
-
-id `500101` · JP 2147917439698176 · internal (CN) 宠物近战攻击通用瞬移技能
-
-**Cooldown: none**
-
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
-
-### 2147921734665472 — Fixed slot 604
-
-id `500102` · JP 2147921734665472 · internal (CN) 宠物通用瞬移技能-行为树黑板传送
-
-**Cooldown: none**
-
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
-
-## Kibo Arena skills
-
-### Fireball — Skill
-
-id `5010012` · JP ファイアボール · internal (CN) 火球 · element Fire Attribute
-
-*Skill*  
-Launches a small homing Fireball that deals Fire DMG.
-
-> Fires 3 small homing Fireballs, dealing Fire DMG equal to 20% of ATK per 1 Fireball.
-
-**Cooldown: Kibo 1 s / base 3 s / Kibo Arena 3 s / mounted 3 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 3 s · Kibo vs. CD: 3 s · mount CD: 3 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
-
-### Explosive Fireball — Skill
-
-id `5010013` · JP 爆裂火球 · internal (CN) 爆裂火球 · element Fire Attribute
-
-*Skill*  
-Fires a large Fireball at enemies, dealing Fire DMG.
-
-> Fires 1 large Fireball at enemies, dealing Fire DMG equal to 160% of ATK.
-
-**Cooldown: Kibo 8 s / base 8 s / Kibo Arena 8 s / mounted 5 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 8 s · Kibo vs. CD: 8 s · mount CD: 5 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 110.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 3
-
-### Blazing Claws — Arena Special
-
-id `50021505` · JP 爆燃の爪 · internal (CN) 爆燃爪 · element Fire Attribute
-
-*Special Skill*  
-Attacks enemies for Fire DMG.
-
-> Strikes forward with sharp claws, dealing up to 550% of ATK as Fire DMG to enemies.
-
-**Cooldown: base 24 s / mounted 12 s · SP 100/470**
-
-**Logic** — logic type (6 = passive): 0 · CD: 24 s · mount CD: 12 s · SP cost: 100 · Kibo SP max: 470 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 |
-|---|---|
-| `500215003` | `1#55000\|2#0\|7#10000` |
-
-## Traits
-
-### Flammable Body — Trait (fixed)
-
-id `5101226` · JP 引火体質 · internal (CN) 引火体质
+id `5101226` · JP 引火体質 · internal 引火体质
 
 Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG equal to 4% of ATK every 1s for 16s.
 
 > Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG equal to 4% of ATK every 1s for 16s.
 
-**Cooldown: — (passive) · Duration (text): 1 s, 16 s**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510122601` | Trigger | 引火 (特技伤害有30%概率施加燃烧。) | n/a | maxCount -1, combineType Cover, elementType TriggerElement | `1#0\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `510122601` | `1#0\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-[trait page / other Kibo with it](../traits/Flammable_Body.md)
+[other Kibo with this trait](../traits/Flammable_Body.md)
 
-### Trait — Arena Trait (fixed)
+## Factors listed for this Kibo
 
-id `51020216` · JP 特性 · internal (CN) 烈焰爪
-
-*Trait*  
-Increases this Kibo's ATK and reduces this Kibo's DEF. While off-field, continuously restores this Kibo's Energy. At the start of combat, gains additional continuous Energy recovery.
-
-> Increases own ATK by 20% and reduces own DEF by 10%. While off-field, restores 25 Energy to self every second. At the start of battle, restores an additional 20 Energy to self every second for 10s.
-
-**Cooldown: — (passive) · Duration (text): 10 s**
-
-**Logic** — logic type (6 = passive): 6 · GCD: 6 s · target type: 3 · lock range: 20.0 · validity condition: 3 · cast priority: 4
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 |
-|---|---|
-| `510202161` | `1#2000\|2#0\|7#10000` |
-| `510202162` | `1#-1000\|2#0\|7#10000` |
-
-[trait page / other Kibo with it](../traits/Trait_51020216.md)
-
-## Factors
+*From the `pet` table. Factors can also come from mutation; see [all factors](../factors/README.md).*
 
 - Shiny factor pool: [All-Powerful](../factors/All-Powerful.md) (`533821`)
 - Shiny factor pool: [Shrewd](../factors/Shrewd.md) (`533815`)
@@ -316,18 +238,9 @@ Increases this Kibo's ATK and reduces this Kibo's DEF. While off-field, continuo
 - Recommended: [Formidable I](../factors/Formidable_I.md) (`533034`)
 - Recommended: [Formidable II](../factors/Formidable_II.md) (`533035`)
 - Recommended: [Formidable III](../factors/Formidable_III.md) (`533036`)
-- Recommended: [Compassionate I](../factors/Compassionate_I.md) (`533082`)
-- Recommended: [Compassionate II](../factors/Compassionate_II.md) (`533083`)
-- Recommended: [Compassionate III](../factors/Compassionate_III.md) (`533084`)
+- Recommended: [Gentle I](../factors/Gentle_I_533082.md) (`533082`)
+- Recommended: [Gentle II](../factors/Gentle_II_533083.md) (`533083`)
+- Recommended: [Gentle III](../factors/Gentle_III_533084.md) (`533084`)
 - Recommended: [Vigorous I](../factors/Vigorous_I.md) (`533085`)
 - Recommended: [Vigorous II](../factors/Vigorous_II.md) (`533086`)
 - Recommended: [Vigorous III](../factors/Vigorous_III.md) (`533087`)
-
-## Skill level unlocks (pet_skill)
-
-| pet Lv | skill Lv |
-|---|---|
-| 21 | 2 |
-| 41 | 3 |
-| 61 | 4 |
-| 81 | 5 |

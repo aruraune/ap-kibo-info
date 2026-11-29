@@ -1,285 +1,214 @@
 # Yellowda
 
-JP イエローダ · pet id `500932` · unit `220597` · element Light · tier (petrare) 5 · race Unique, Feather · role Support
+JP イエローダ · id `500932` · element Light · tier 5 · race Unique, Feather · role Support
 
 > Yellowda loves to think. One question leads to the next until it's lost in its own world. At times like these it looks dazed and moves awkwardly. Anyone who takes that as a reason to underestimate it will regret it. Yellowda may get lost in thought, but it never frets. It has a remarkably detached outlook.
 
-[← index](../README.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Yellowda.md)
 
 ## Special Skill
 
 ### Yellowda's Dash — Special Skill
 
-id `50093201` · JP イエローダのダッシュ · internal (CN) 耶罗冲刺 · element Light
+id `50093201` · JP イエローダのダッシュ · internal 耶罗冲刺 · element Light
 
-*Special Skill*  
-Leaps into the air, charges up, and rushes forward, dealing Light DMG to enemies in its path. Also gains "Spiritlight Flurry", increasing this Kibo's and partner Light DMG and CRIT DMG for 16s.
+Leaps into the air, charges up, and rushes forward, dealing Light DMG to enemies in its path. Also gains "Spiritlight Flurry", increasing own and partner Light DMG and CRIT DMG for 16s.
 
 > Leaps into the air, charges up, and rushes forward, dealing {0} of ATK as Light DMG to enemies in its path. Also gains "Spiritlight Flurry", increasing own and partner Light DMG and CRIT DMG by 15% for 16s.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 1085.9% | 185 | 0 | 0 |
-| 2 | 1303% | 185 | 0 | 0 |
-| 3 | 1628.8% | 185 | 0 | 0 |
-| 4 | 1954.5% | 185 | 0 | 0 |
-| 5 | 2171.7% | 185 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 1085.9% |
+| 2 | 1303% |
+| 3 | 1628.8% |
+| 4 | 1954.5% |
+| 5 | 2171.7% |
 
-**Cooldown: Kibo 8 s / base 16 s / Kibo Arena 3 s / mounted 12 s · SP 100/100 · Duration (text): 16 s**
+**Cooldown in battle:** 16 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 16 s · Kibo vs. CD: 3 s · mount CD: 12 s · SP cost: 100 · Kibo SP max: 100 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500932001` | Damage | 耶罗达-专属-光弹齐发-第一段伤害 (伤害基板) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#108590\|2#0` | `1#130300\|2#0` | `1#162880\|2#0` | `1#195450\|2#0` | `1#217170\|2#0` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500932001` | `1#108590\|2#0` | `1#130300\|2#0` | `1#162880\|2#0` | `1#195450\|2#0` | `1#217170\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Skills
 
 ### Light Orb Barrage — Skill
 
-id `508022` · JP 光体連射 · internal (CN) 光体连射 · element Light
+id `508022` · JP 光体連射 · internal 光体连射 · element Light
 
-*Skill*  
 Fires 3 bursts of light at enemies, dealing Light DMG.
 
 > Gathers light and fires 3 masses of light at enemies, dealing up to {0} of ATK as Light DMG on hit.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 52.5%\|0%\|0% | 45 | 0 | 0 |
-| 2 | 63%\|0%\|0% | 45 | 0 | 0 |
-| 3 | 78.6%\|0%\|0% | 45 | 0 | 0 |
-| 4 | 94.5%\|0%\|0% | 45 | 0 | 0 |
-| 5 | 105%\|0%\|0% | 45 | 0 | 0 |
+| Lv | {0} | {1} | {2} |
+|---|---|---|---|
+| 1 | 52.5% | 0% | 0% |
+| 2 | 63% | 0% | 0% |
+| 3 | 78.6% | 0% | 0% |
+| 4 | 94.5% | 0% | 0% |
+| 5 | 105% | 0% | 0% |
 
-**Cooldown: Kibo 1.5 s / base 10 s / Kibo Arena 8 s / mounted 8 s · GCD 2 s**
+**Cooldown in battle:** 10 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1.5 s · CD: 10 s · Kibo vs. CD: 8 s · mount CD: 8 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 1
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `50802201` | Damage |  【正式】- 宠物伤害 - 光飞弹 | n/a | combineType Cover, elementType DamageElement | `1#1750\|2#0\|3#0\|7#10000` | `1#2100\|2#0\|3#0\|7#10000` | `1#2620\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` | `1#3500\|2#0\|3#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `50802201` | `1#1750\|2#0\|3#0\|7#10000` | `1#2100\|2#0\|3#0\|7#10000` | `1#2620\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` | `1#3500\|2#0\|3#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ### Light Orb Follow-Up — Skill
 
-id `508011` · JP 光体追撃 · internal (CN) 光体追击 · element Light
+id `508011` · JP 光体追撃 · internal 光体追击 · element Light
 
-*Skill*  
 Fires a homing light orb at the enemy, dealing Light DMG.
 
 > Gathers light and fires homing light projectiles at enemies, dealing up to {0} of ATK as Light DMG on hit.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 21.9%\|0%\|0% | 15 | 0 | 0 |
-| 2 | 26.2%\|0%\|0% | 15 | 0 | 0 |
-| 3 | 32.8%\|0%\|0% | 15 | 0 | 0 |
-| 4 | 39.3%\|0%\|0% | 15 | 0 | 0 |
-| 5 | 43.7%\|0%\|0% | 15 | 0 | 0 |
+| Lv | {0} | {1} | {2} |
+|---|---|---|---|
+| 1 | 21.9% | 0% | 0% |
+| 2 | 26.2% | 0% | 0% |
+| 3 | 32.8% | 0% | 0% |
+| 4 | 39.3% | 0% | 0% |
+| 5 | 43.7% | 0% | 0% |
 
-**Cooldown: Kibo 1.5 s / base 4 s / Kibo Arena 8 s / mounted 8 s · GCD 2 s**
+**Cooldown in battle:** 4 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1.5 s · CD: 4 s · Kibo vs. CD: 8 s · mount CD: 8 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 1
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `50801101` | Damage |  【正式】- 宠物伤害 -光球 | n/a | combineType Cover, elementType DamageElement | `1#2190\|2#0\|3#0\|7#10000` | `1#2620\|2#0\|3#0\|7#10000` | `1#3280\|2#0\|3#0\|7#10000` | `1#3930\|2#0\|3#0\|7#10000` | `1#4370\|2#0\|3#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `50801101` | `1#2190\|2#0\|3#0\|7#10000` | `1#2620\|2#0\|3#0\|7#10000` | `1#3280\|2#0\|3#0\|7#10000` | `1#3930\|2#0\|3#0\|7#10000` | `1#4370\|2#0\|3#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Co-op Attack
 
 ### Yellowda's Heavy Strike — Co-op Attack
 
-id `50093204` · JP イエローダの重撃 · internal (CN) 耶罗重击 · element Light
+id `50093204` · JP イエローダの重撃 · internal 耶罗重击 · element Light
 
-*Co-op Attack*  
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 > Rams forward with great force, dealing {0} of ATK as Light DMG and heavy damage to the enemy's Posture Gauge.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 251.1% | 10 | 0 | 0 |
-| 2 | 351.6% | 10 | 0 | 0 |
-| 3 | 452% | 10 | 0 | 0 |
-| 4 | 552.5% | 10 | 0 | 0 |
-| 5 | 652.9% | 10 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 251.1% |
+| 2 | 351.6% |
+| 3 | 452% |
+| 4 | 552.5% |
+| 5 | 652.9% |
 
-**Cooldown: Kibo 2.5 s / base 5 s / Kibo Arena 5 s / mounted 2.5 s · GCD 6 s**
+**Cooldown in battle:** 5 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2.5 s · CD: 5 s · Kibo vs. CD: 5 s · mount CD: 2.5 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 15 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500932000` | Damage | 【正式】宠物耶鲁达合击技能（击破break）伤害 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#25110\|2#0` | `1#35160\|2#0` | `1#45200\|2#0` | `1#55250\|2#0` | `1#65290\|2#0` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500932000` | `1#25110\|2#0` | `1#35160\|2#0` | `1#45200\|2#0` | `1#55250\|2#0` | `1#65290\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-## Helper skills
+## World / fixed-slot skills
 
-### 宠物大招瞬移 — Blink (helper)
+### 光-解密技能 — world skill: Attack
 
-id `50093203` · internal (CN) 宠物大招瞬移
+id `508101` · element Light
 
-**Cooldown: none · GCD 6 s**
+*No in-game name or description: the game has no player text for this skill.*
 
-**Logic** — logic type (6 = passive): 0 · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
-
-## Fixed-slot / world skills
-
-### 2182277178066176 — World skill: Attack
-
-id `508101` · JP 2182277178066176 · internal (CN) 光-解密技能 · element Light
-
-*Skill*  
 Light Puzzle Skill
 
 > Light Puzzle Skill
 
-**Cooldown: Kibo 2 s / base 4 s / Kibo Arena 4 s / mounted 4 s · GCD 2 s**
+**Cooldown in battle:** 4 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2 s · CD: 4 s · Kibo vs. CD: 4 s · mount CD: 4 s · self CD: 2 s · GCD: 2 s · target type: 1 · lock range: 20.0 · skill tag: 108 · cast priority: 2
+### 关卡解密瞬移 — world skill: Support
 
-### 关卡解密瞬移 — World skill: Support
+id `50004505`
 
-id `50004505` · internal (CN) 关卡解密瞬移
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 0.005 s / base 0.01 s / Kibo Arena 0.01 s / mounted 0.005 s · GCD 6 s**
+**Cooldown in battle:** 0.01 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 0.005 s · CD: 0.01 s · Kibo vs. CD: 0.01 s · mount CD: 0.005 s · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
+### 关卡-沟通-光 — world skill: Mining
 
-### 3006940963669248 — World skill: Mining
+id `700108`
 
-id `700108` · JP 3006940963669248 · internal (CN) 关卡-沟通-光
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 108 · cast priority: 2
+### 关卡-开心-光 — world skill: Swift Step
 
-### 3007370460398848 — World skill: Swift Step
+id `700208`
 
-id `700208` · JP 3007370460398848 · internal (CN) 关卡-开心-光
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 108 · cast priority: 2
+### 关卡-伤心-光 — slot 506
 
-### 3007799957128448 — slot 506
+id `700308`
 
-id `700308` · JP 3007799957128448 · internal (CN) 关卡-伤心-光
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 108 · cast priority: 2
+### 宠物近战攻击通用瞬移技能 — slot 602
 
-### 2147917439698176 — Fixed slot 602
+id `500101`
 
-id `500101` · JP 2147917439698176 · internal (CN) 宠物近战攻击通用瞬移技能
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: none**
+### 宠物通用瞬移技能-行为树黑板传送 — slot 604
 
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+id `500102`
 
-### 2147921734665472 — Fixed slot 604
+*No in-game name or description: the game has no player text for this skill.*
 
-id `500102` · JP 2147921734665472 · internal (CN) 宠物通用瞬移技能-行为树黑板传送
+## Helper skills
 
-**Cooldown: none**
+### 宠物大招瞬移 — helper (blink)
 
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+id `50093203`
 
-## Kibo Arena skills
+*No in-game name or description: the game has no player text for this skill.*
 
-### Light Orb Barrage — Skill
+## Traits (fixed for this Kibo)
 
-id `5080012` · JP 光体連射 · internal (CN) 光体连射 · element Light
+### Knowing Gaze — Trait
 
-*Skill*  
-Launches 3 radiant projectiles at the target, dealing Light DMG.
-
-> Focuses radiant energy and fires 3 light orbs at the target, dealing Light DMG equal to 20% of ATK per 1 orb on hit.
-
-**Cooldown: Kibo 1 s / base 3 s / Kibo Arena 3 s / mounted 3 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 3 s · Kibo vs. CD: 3 s · mount CD: 3 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
-
-### Light Orb Follow-Up — Skill
-
-id `5080013` · JP 光体追撃 · internal (CN) 光体追击 · element Light
-
-*Skill*  
-Fires a homing light orb at the enemy, dealing Light DMG.
-
-> Focuses radiant energy and fires a homing orb at enemies, dealing up to 160% of ATK as Light DMG on hit.
-
-**Cooldown: Kibo 8 s / base 3 s / Kibo Arena 8 s / mounted 3 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 3 s · Kibo vs. CD: 8 s · mount CD: 3 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 110.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 3
-
-### Yellowda's Dash — Arena Special
-
-id `50093205` · JP イエローダのダッシュ · internal (CN) 耶罗冲刺 · element Light
-
-*Special Skill*  
-Charges in the air, then dashes forward, dealing Light DMG to enemies along the path.
-
-> Charges up in midair, then rushes forward, dealing Light DMG equal to 635% of ATK to enemies in its path.
-
-**Cooldown: base 24 s / mounted 12 s · SP 100/510**
-
-**Logic** — logic type (6 = passive): 0 · CD: 24 s · mount CD: 12 s · SP cost: 100 · Kibo SP max: 510 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 |
-|---|---|
-| `500932002` | `1#63500\|2#0` |
-
-## Traits
-
-### Knowing Gaze — Trait (fixed)
-
-id `5101642` · JP 知恵の眼差し · internal (CN) 睿智眼神
+id `5101642` · JP 知恵の眼差し · internal 睿智眼神
 
 When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect", increasing the DMG of this use of the skill by 20%.
 
 > When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect", increasing the DMG of this use of the skill by 20%.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510164204` | ChangeProperty | 超级好运-光属性伤害提升 (光属性伤害增幅增加15%) | 16 s | combineType Cover, combineNumber 1, frequency -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#1500\|2#0` |
+| `510164205` | ChangeProperty | 超级好运-超级智慧 (超级智慧告诉我要使用超级力量了) | 16 s | combineType Cover, combineNumber 1, frequency -1, attributeID ATK, calculateType Percentage, checkType OnCalculateDamage, exitBattleClear True, elementType ChangePropertyElement | `1#2000\|2#0` |
+| `510164206` | ChangeProperty | 超级好运-爆伤提升 (爆伤提升15%) | 16 s | combineType Cover, combineNumber 1, frequency -1, attributeID CRI_DMG, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#1500\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `510164204` | `1#1500\|2#0` |
-| `510164205` | `1#2000\|2#0` |
-| `510164206` | `1#1500\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-[trait page / other Kibo with it](../traits/Knowing_Gaze.md)
+[other Kibo with this trait](../traits/Knowing_Gaze.md)
 
-### Trait — Arena Trait (fixed)
+## Factors listed for this Kibo
 
-id `51020933` · JP 特性 · internal (CN) 黄羽阿尔比特性
-
-*Trait*  
-Increases this Kibo's Light DMG. Takes more Dark DMG and less DMG from other elements.
-
-> Increases own Light DMG by 20%, reduces non-Dark DMG taken by 10%, and increases Dark DMG taken by 10%.
-
-**Cooldown: — (passive)**
-
-**Logic** — logic type (6 = passive): 6 · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
-
-[trait page / other Kibo with it](../traits/Trait_51020933.md)
-
-## Factors
+*From the `pet` table. Factors can also come from mutation; see [all factors](../factors/README.md).*
 
 - Shiny factor pool: [Quick and Decisive](../factors/Quick_and_Decisive.md) (`533809`)
 - Shiny factor pool: [Sharp Mind](../factors/Sharp_Mind.md) (`533817`)
@@ -295,24 +224,15 @@ Increases this Kibo's Light DMG. Takes more Dark DMG and less DMG from other ele
 - Recommended: [Gentle I](../factors/Gentle_I.md) (`533046`)
 - Recommended: [Gentle II](../factors/Gentle_II.md) (`533047`)
 - Recommended: [Gentle III](../factors/Gentle_III.md) (`533048`)
-- Recommended: [Spirited I](../factors/Spirited_I.md) (`533052`)
-- Recommended: [Spirited II](../factors/Spirited_II.md) (`533053`)
-- Recommended: [Spirited III](../factors/Spirited_III.md) (`533054`)
-- Recommended: [Steadfast I](../factors/Steadfast_I.md) (`533055`)
-- Recommended: [Steadfast II](../factors/Steadfast_II.md) (`533056`)
-- Recommended: [Steadfast III](../factors/Steadfast_III.md) (`533057`)
+- Recommended: [Valiant I](../factors/Valiant_I.md) (`533052`)
+- Recommended: [Valiant II](../factors/Valiant_II.md) (`533053`)
+- Recommended: [Valiant III](../factors/Valiant_III.md) (`533054`)
+- Recommended: [Indomitable I](../factors/Indomitable_I_533055.md) (`533055`)
+- Recommended: [Indomitable II](../factors/Indomitable_II_533056.md) (`533056`)
+- Recommended: [Indomitable III](../factors/Indomitable_III_533057.md) (`533057`)
 - Recommended: [Stubborn I](../factors/Stubborn_I.md) (`533091`)
 - Recommended: [Stubborn II](../factors/Stubborn_II.md) (`533092`)
 - Recommended: [Stubborn III](../factors/Stubborn_III.md) (`533093`)
 - Recommended: [Belligerent I](../factors/Belligerent_I.md) (`533094`)
 - Recommended: [Belligerent II](../factors/Belligerent_II.md) (`533095`)
 - Recommended: [Belligerent III](../factors/Belligerent_III.md) (`533096`)
-
-## Skill level unlocks (pet_skill)
-
-| pet Lv | skill Lv |
-|---|---|
-| 21 | 2 |
-| 41 | 3 |
-| 61 | 4 |
-| 81 | 5 |

@@ -4,43 +4,43 @@
 
 ## Elemental Affinity
 
-id `5101103` · JP 元素親和 · internal (CN) 元素亲和
+id `5101103` · JP 元素親和 · internal 元素亲和
 
 Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All Elemental DMG dealt by 7%.
 
 > Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All Elemental DMG dealt by 7%.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510110301` | ChangeProperty | 幻生种 (全队奇波全属性伤害增幅+15%-无 ) | -0.001 s | maxCount -1, combineType Cover, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#700\|2#0` |
+| `510110302` | ChangeProperty | 幻生种 (全队奇波全属性伤害增幅+15%-火 ) | -0.001 s | maxCount -1, combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#700\|2#0` |
+| `510110303` | ChangeProperty | 幻生种 (全队奇波全属性伤害增幅+15%-风 ) | -0.001 s | maxCount -1, combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#700\|2#0` |
+| `510110304` | ChangeProperty | 幻生种 (全队奇波全属性伤害增幅+15%-地 ) | -0.001 s | maxCount -1, combineType Cover, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#700\|2#0` |
+| `510110305` | ChangeProperty | 幻生种 (全队奇波全属性伤害增幅+15%-木 ) | -0.001 s | maxCount -1, combineType Cover, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#700\|2#0` |
+| `510110306` | ChangeProperty | 幻生种 (全队奇波全属性伤害增幅+15%-冰 ) | -0.001 s | maxCount -1, combineType Cover, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#700\|2#0` |
+| `510110307` | ChangeProperty | 幻生种 (全队奇波全属性伤害增幅+15%-水 ) | -0.001 s | maxCount -1, combineType Cover, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#700\|2#0` |
+| `510110308` | ChangeProperty | 幻生种 (全队奇波全属性伤害增幅+15%-雷 ) | -0.001 s | maxCount -1, combineType Cover, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#700\|2#0` |
+| `510110309` | ChangeProperty | 幻生种 (全队奇波全属性伤害增幅+15%-光 ) | -0.001 s | maxCount -1, combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#700\|2#0` |
+| `510110310` | ChangeProperty | 幻生种 (全队奇波全属性伤害减免+15%-暗 ) | -0.001 s | maxCount -1, combineType Cover, attributeID DARK_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#700\|2#0` |
+| `510110311` | ChangeProperty | 幻生种 (全队奇波全属性伤害减免+15%-无 ) | -0.001 s | maxCount -1, combineType Cover, attributeID NORMAL_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#700\|2#0` |
+| `510110312` | ChangeProperty | 幻生种 (全队奇波全属性伤害减免+15%-火 ) | -0.001 s | maxCount -1, combineType Cover, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#700\|2#0` |
+| `510110313` | ChangeProperty | 幻生种 (全队奇波全属性伤害减免+15%-风 ) | -0.001 s | maxCount -1, combineType Cover, attributeID WIND_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#700\|2#0` |
+| `510110314` | ChangeProperty | 幻生种 (全队奇波全属性伤害减免+15%-地 ) | -0.001 s | maxCount -1, combineType Cover, attributeID EARTH_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#700\|2#0` |
+| `510110315` | ChangeProperty | 幻生种 (全队奇波全属性伤害减免+15%-木 ) | -0.001 s | maxCount -1, combineType Cover, attributeID WOOD_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#700\|2#0` |
+| `510110316` | ChangeProperty | 幻生种 (全队奇波全属性伤害减免+15%-冰 ) | -0.001 s | maxCount -1, combineType Cover, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#700\|2#0` |
+| `510110317` | ChangeProperty | 幻生种 (全队奇波全属性伤害减免+15%-水 ) | -0.001 s | maxCount -1, combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#700\|2#0` |
+| `510110318` | ChangeProperty | 幻生种 (全队奇波全属性伤害减免+15%-雷 ) | -0.001 s | maxCount -1, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#700\|2#0` |
+| `510110319` | ChangeProperty | 幻生种 (全队奇波全属性伤害减免+15%-光 ) | -0.001 s | maxCount -1, combineType Cover, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#700\|2#0` |
+| `510110320` | ChangeProperty | 幻生种 (全队奇波全属性伤害减免+15%-暗 ) | -0.001 s | maxCount -1, combineType Cover, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#700\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `510110301` | `1#700\|2#0` |
-| `510110302` | `1#700\|2#0` |
-| `510110303` | `1#700\|2#0` |
-| `510110304` | `1#700\|2#0` |
-| `510110305` | `1#700\|2#0` |
-| `510110306` | `1#700\|2#0` |
-| `510110307` | `1#700\|2#0` |
-| `510110308` | `1#700\|2#0` |
-| `510110309` | `1#700\|2#0` |
-| `510110310` | `1#700\|2#0` |
-| `510110311` | `1#700\|2#0` |
-| `510110312` | `1#700\|2#0` |
-| `510110313` | `1#700\|2#0` |
-| `510110314` | `1#700\|2#0` |
-| `510110315` | `1#700\|2#0` |
-| `510110316` | `1#700\|2#0` |
-| `510110317` | `1#700\|2#0` |
-| `510110318` | `1#700\|2#0` |
-| `510110319` | `1#700\|2#0` |
-| `510110320` | `1#700\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Kibo with this trait
 
-- [Radiva](../kibo/Radiva.md) — Trait
-- [Rafau](../kibo/Rafau.md) — Trait
-- [Sharbit](../kibo/Sharbit.md) — 102
+- [Radiva](../kibo/Radiva.md) — fixed trait
+- [Rafau](../kibo/Rafau.md) — fixed trait
+- [Sharbit](../kibo/Sharbit.md) — fixed trait

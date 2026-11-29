@@ -1,0 +1,60 @@
+# Seadro — Kibo Arena
+
+JP シードロ · id `500097` · element Water Attribute · tier 5 · race Fantasy, Elemental · role Support
+
+[← Seadro](../kibo/Seadro.md) · [arena index](README.md)
+
+*Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
+
+## Water Shot — Skill
+
+id `5020012` · JP 水弾 · internal 水弹 · element Water Attribute
+
+Fires a Water Orb at enemies, dealing Water DMG.
+
+> Fires 3 water balls at enemies, dealing Water DMG equal to 20% of ATK per 1 ball.
+
+**Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
+
+## Water Bomb — Skill
+
+id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
+
+Fires a large water ball at enemies, dealing Water DMG.
+
+> Fires 1 large Water Orb at the enemy, dealing Water DMG equal to 160% of ATK.
+
+**Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+## Wave Attack — Arena Special Skill
+
+id `50009705` · JP ウェーブアタック · internal 水波冲击 · element Water Attribute
+
+Attacks enemies for Water DMG and inflicts Taunt.
+
+> Charges ahead, dealing up to 251% of ATK as Water DMG to enemies hit. Taunts enemies in range for 6s.
+
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `500097008` | Damage | 【擂台】专属1-岩流旋风 (70%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#25100\|2#0\|7#10000` |
+| `500098010` | Control | 【擂台】水岩卫嘲讽 (6s) | n/a | combineType Cover, elementType ControlElement | `1#6000\|2#0\|7#10000` |
+
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+
+## Trait — Arena Trait
+
+id `51020098` · JP 特性 · internal 水岩
+
+When dealing DMG while "Soaked", consumes "Soaked" to shield allied Kibo on the field. When taking DMG, applies "Soaked" to nearby allied Kibo. "Soaked": A common Water effect. Some Kibo can use it to trigger more powerful effects.
+
+> When dealing DMG while "Soaked" is active, consumes "Soaked" to grant on-field allied Kibo a shield equal to 10% of this Kibo's Max HP for 10s. Can trigger up to 1 time every 5s. When taking DMG, grants "Soaked" to nearby allied Kibo. Can trigger up to 1 time every 8s. "Soaked": A general Water effect. Some Kibo can use it to trigger stronger effects.
+
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510200985` | Shield | 【正式】护盾 (5%护盾) | n/a | combineType Coexist, combineNumber 1, elementType ShieldElement | `1#1000\|2#10000\|7#10000` |
+
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*

@@ -2,94 +2,94 @@
 
 [← factors](README.md)
 
-JP 鋭敏・優良 · id `533077` · rarity 4 · type Damage Boost · innate type 2 · grade score 384
+JP 鋭敏・優良 · id `533077` · rarity 4 · type Damage Boost
+
+In general factor pools (`pet_dnapool`): pool 1000: weight 100 of 20000 (0.50%), pool 1001: weight 100 of 19200 (0.52%), pool 1002: weight 100 of 19900 (0.50%)
 
 ## Perceptive II
 
-id `533077` · JP 鋭敏・優良 · internal (CN) 敏锐·优良
+id `533077` · JP 鋭敏・優良 · internal 敏锐·优良
 
 Increases this Kibo's CRIT Rate by 4.5% and CRIT DMG by 12.5%.
 
 > Increases this Kibo's CRIT Rate by 4.5% and CRIT DMG by 12.5%.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+## Kibo that list it
 
-## Kibo that can have it
-
-- [Airo](../kibo/Airo.md) — Recommended
-- [Autamit](../kibo/Autamit.md) — Recommended
-- [Azaley](../kibo/Azaley.md) — Recommended
-- [Azudran](../kibo/Azudran.md) — Recommended
-- [Batty](../kibo/Batty.md) — Recommended
-- [Birdling](../kibo/Birdling.md) — Recommended
-- [Birdling](../kibo/Birdling_500297.md) — Recommended
-- [Bomark](../kibo/Bomark.md) — Recommended
-- [Cabbird](../kibo/Cabbird.md) — Recommended
-- [Cabbird](../kibo/Cabbird_500298.md) — Recommended
-- [Chiko](../kibo/Chiko.md) — Recommended
-- [Downybrinny](../kibo/Downybrinny.md) — Recommended
-- [Dur](../kibo/Dur.md) — Recommended
-- [Flammy](../kibo/Flammy.md) — Recommended
-- [Flattail](../kibo/Flattail.md) — Recommended
-- [Foley](../kibo/Foley.md) — Recommended
-- [Galtigar](../kibo/Galtigar.md) — Recommended
-- [Garlicbird](../kibo/Garlicbird.md) — Recommended
-- [Garlicfluff](../kibo/Garlicfluff.md) — Recommended
-- [Giganshaula](../kibo/Giganshaula.md) — Recommended
-- [Gurumonk](../kibo/Gurumonk.md) — Recommended
-- [Halcy](../kibo/Halcy.md) — Recommended
-- [Halu](../kibo/Halu.md) — Recommended
-- [Homey](../kibo/Homey.md) — Recommended
-- [Inkchalk Haunt](../kibo/Inkchalk_Haunt.md) — Recommended
-- [Inky & Chalky](../kibo/Inky__Chalky.md) — Recommended
-- [Kronek](../kibo/Kronek.md) — Recommended
-- [Kuku](../kibo/Kuku.md) — Recommended
-- [Kukul](../kibo/Kukul.md) — Recommended
-- [Kukulk](../kibo/Kukulk.md) — Recommended
-- [Lazaduna](../kibo/Lazaduna.md) — Recommended
-- [Lazulin](../kibo/Lazulin.md) — Recommended
-- [Leafo](../kibo/Leafo.md) — Recommended
-- [Leoburn](../kibo/Leoburn.md) — Recommended
-- [Lepidelic](../kibo/Lepidelic.md) — Recommended
-- [Lindy](../kibo/Lindy.md) — Recommended
-- [Luporime](../kibo/Luporime.md) — Recommended
-- [Maefon](../kibo/Maefon.md) — Recommended
-- [Maelshark](../kibo/Maelshark.md) — Recommended
-- [Maewolf](../kibo/Maewolf.md) — Recommended
-- [Melareed](../kibo/Melareed.md) — Recommended
-- [Melppo](../kibo/Melppo.md) — Recommended
-- [Mephi](../kibo/Mephi.md) — Recommended
-- [Mohunga](../kibo/Mohunga.md) — Recommended
-- [Monya](../kibo/Monya.md) — Recommended
-- [Nebulion](../kibo/Nebulion.md) — Recommended
-- [Niybat](../kibo/Niybat.md) — Recommended
-- [Pamora](../kibo/Pamora.md) — Recommended
-- [Peachy](../kibo/Peachy.md) — Recommended
-- [Pepperbird](../kibo/Pepperbird.md) — Recommended
-- [Pepperling](../kibo/Pepperling.md) — Recommended
-- [Phantomfly](../kibo/Phantomfly.md) — Recommended
-- [Rageshark](../kibo/Rageshark.md) — Recommended
-- [Raikaumo](../kibo/Raikaumo.md) — Recommended
-- [Raithump](../kibo/Raithump.md) — Recommended
-- [Reidos](../kibo/Reidos.md) — Recommended
-- [Royle](../kibo/Royle.md) — Recommended
-- [Scareclaw](../kibo/Scareclaw.md) — Recommended
-- [Scarleck](../kibo/Scarleck.md) — Recommended
-- [Schnelf](../kibo/Schnelf.md) — Recommended
-- [Shadiva](../kibo/Shadiva.md) — Recommended
-- [Sugarcheep](../kibo/Sugarcheep.md) — Recommended
-- [Sweega](../kibo/Sweega.md) — Recommended
-- [Tana](../kibo/Tana.md) — Recommended
-- [Teaga](../kibo/Teaga.md) — Recommended
-- [Thundel](../kibo/Thundel.md) — Recommended
-- [Thundy](../kibo/Thundy.md) — Recommended
-- [Trimanda](../kibo/Trimanda.md) — Recommended
-- [Udda](../kibo/Udda.md) — Recommended
-- [Ur](../kibo/Ur.md) — Recommended
-- [Ur](../kibo/Ur_501017.md) — Recommended
-- [Vespervamp](../kibo/Vespervamp.md) — Recommended
-- [Voltest](../kibo/Voltest.md) — Recommended
-- [Waokey](../kibo/Waokey.md) — Recommended
-- [Ysgar](../kibo/Ysgar.md) — Recommended
+- [Airo](../kibo/Airo.md) — recommended
+- [Autamit](../kibo/Autamit.md) — recommended
+- [Azaley](../kibo/Azaley.md) — recommended
+- [Azudran](../kibo/Azudran.md) — recommended
+- [Batty](../kibo/Batty.md) — recommended
+- [Birdling](../kibo/Birdling.md) — recommended
+- [Birdling](../kibo/Birdling_500297.md) — recommended
+- [Bomark](../kibo/Bomark.md) — recommended
+- [Cabbird](../kibo/Cabbird.md) — recommended
+- [Cabbird](../kibo/Cabbird_500298.md) — recommended
+- [Chiko](../kibo/Chiko.md) — recommended
+- [Downybrinny](../kibo/Downybrinny.md) — recommended
+- [Dur](../kibo/Dur.md) — recommended
+- [Flammy](../kibo/Flammy.md) — recommended
+- [Flattail](../kibo/Flattail.md) — recommended
+- [Foley](../kibo/Foley.md) — recommended
+- [Galtigar](../kibo/Galtigar.md) — recommended
+- [Garlicbird](../kibo/Garlicbird.md) — recommended
+- [Garlicfluff](../kibo/Garlicfluff.md) — recommended
+- [Giganshaula](../kibo/Giganshaula.md) — recommended
+- [Gurumonk](../kibo/Gurumonk.md) — recommended
+- [Halcy](../kibo/Halcy.md) — recommended
+- [Halu](../kibo/Halu.md) — recommended
+- [Homey](../kibo/Homey.md) — recommended
+- [Inkchalk Haunt](../kibo/Inkchalk_Haunt.md) — recommended
+- [Inky & Chalky](../kibo/Inky__Chalky.md) — recommended
+- [Kronek](../kibo/Kronek.md) — recommended
+- [Kuku](../kibo/Kuku.md) — recommended
+- [Kukul](../kibo/Kukul.md) — recommended
+- [Kukulk](../kibo/Kukulk.md) — recommended
+- [Lazaduna](../kibo/Lazaduna.md) — recommended
+- [Lazulin](../kibo/Lazulin.md) — recommended
+- [Leafo](../kibo/Leafo.md) — recommended
+- [Leoburn](../kibo/Leoburn.md) — recommended
+- [Lepidelic](../kibo/Lepidelic.md) — recommended
+- [Lindy](../kibo/Lindy.md) — recommended
+- [Luporime](../kibo/Luporime.md) — recommended
+- [Maefon](../kibo/Maefon.md) — recommended
+- [Maelshark](../kibo/Maelshark.md) — recommended
+- [Maewolf](../kibo/Maewolf.md) — recommended
+- [Melareed](../kibo/Melareed.md) — recommended
+- [Melppo](../kibo/Melppo.md) — recommended
+- [Mephi](../kibo/Mephi.md) — recommended
+- [Mohunga](../kibo/Mohunga.md) — recommended
+- [Monya](../kibo/Monya.md) — recommended
+- [Nebulion](../kibo/Nebulion.md) — recommended
+- [Niybat](../kibo/Niybat.md) — recommended
+- [Pamora](../kibo/Pamora.md) — recommended
+- [Peachy](../kibo/Peachy.md) — recommended
+- [Pepperbird](../kibo/Pepperbird.md) — recommended
+- [Pepperling](../kibo/Pepperling.md) — recommended
+- [Phantomfly](../kibo/Phantomfly.md) — recommended
+- [Rageshark](../kibo/Rageshark.md) — recommended
+- [Raikaumo](../kibo/Raikaumo.md) — recommended
+- [Raithump](../kibo/Raithump.md) — recommended
+- [Reidos](../kibo/Reidos.md) — recommended
+- [Royle](../kibo/Royle.md) — recommended
+- [Scareclaw](../kibo/Scareclaw.md) — recommended
+- [Scarleck](../kibo/Scarleck.md) — recommended
+- [Schnelf](../kibo/Schnelf.md) — recommended
+- [Shadiva](../kibo/Shadiva.md) — recommended
+- [Sugarcheep](../kibo/Sugarcheep.md) — recommended
+- [Sweega](../kibo/Sweega.md) — recommended
+- [Tana](../kibo/Tana.md) — recommended
+- [Teaga](../kibo/Teaga.md) — recommended
+- [Thundel](../kibo/Thundel.md) — recommended
+- [Thundy](../kibo/Thundy.md) — recommended
+- [Trimanda](../kibo/Trimanda.md) — recommended
+- [Udda](../kibo/Udda.md) — recommended
+- [Ur](../kibo/Ur.md) — recommended
+- [Ur](../kibo/Ur_501017.md) — recommended
+- [Vespervamp](../kibo/Vespervamp.md) — recommended
+- [Voltest](../kibo/Voltest.md) — recommended
+- [Waokey](../kibo/Waokey.md) — recommended
+- [Ysgar](../kibo/Ysgar.md) — recommended

@@ -2,42 +2,42 @@
 
 [← factors](README.md)
 
-JP 孤高・普通 · id `533022` · rarity 3 · type Damage Boost · innate type 2 · grade score 257
+JP 孤高・普通 · id `533022` · rarity 3 · type Damage Boost
+
+In general factor pools (`pet_dnapool`): pool 1000: weight 100 of 20000 (0.50%), pool 1001: weight 100 of 19200 (0.52%), pool 1002: weight 100 of 19900 (0.50%)
 
 ## Solitary I
 
-id `533022` · JP 孤高・普通 · internal (CN) 孤傲·普通
+id `533022` · JP 孤高・普通 · internal 孤傲·普通
 
 Increases this Kibo's Dark DMG by 10%.
 
 > Increases this Kibo's Dark DMG by 10%.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+## Kibo that list it
 
-## Kibo that can have it
-
-- [Batty](../kibo/Batty.md) — Recommended
-- [Big Chalky & Inky](../kibo/Big_Chalky__Inky.md) — Recommended
-- [Cheeky](../kibo/Cheeky.md) — Recommended
-- [Cheshabat](../kibo/Cheshabat.md) — Recommended
-- [Drogeco](../kibo/Drogeco.md) — Recommended
-- [Fearclaw](../kibo/Fearclaw.md) — Recommended
-- [Followg](../kibo/Followg.md) — Recommended
-- [Grinmask](../kibo/Grinmask.md) — Recommended
-- [Gururu](../kibo/Gururu.md) — Recommended
-- [Hellmask](../kibo/Hellmask.md) — Recommended
-- [Inkchalk Haunt](../kibo/Inkchalk_Haunt.md) — Recommended
-- [Inky & Chalky](../kibo/Inky__Chalky.md) — Recommended
-- [Mimic](../kibo/Mimic.md) — Recommended
-- [Nebulion](../kibo/Nebulion.md) — Recommended
-- [Nightmit](../kibo/Nightmit.md) — Recommended
-- [Niybat](../kibo/Niybat.md) — Recommended
-- [Nyahoo](../kibo/Nyahoo.md) — Recommended
-- [Owlnighter](../kibo/Owlnighter.md) — Recommended
-- [Shadiva](../kibo/Shadiva.md) — Recommended
-- [Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md) — Recommended
-- [Titterbat](../kibo/Titterbat.md) — Recommended
-- [Vespervamp](../kibo/Vespervamp.md) — Recommended
-- [Wrathmask](../kibo/Wrathmask.md) — Recommended
+- [Batty](../kibo/Batty.md) — recommended
+- [Big Chalky & Inky](../kibo/Big_Chalky__Inky.md) — recommended
+- [Cheeky](../kibo/Cheeky.md) — recommended
+- [Cheshabat](../kibo/Cheshabat.md) — recommended
+- [Drogeco](../kibo/Drogeco.md) — recommended
+- [Fearclaw](../kibo/Fearclaw.md) — recommended
+- [Followg](../kibo/Followg.md) — recommended
+- [Grinmask](../kibo/Grinmask.md) — recommended
+- [Gururu](../kibo/Gururu.md) — recommended
+- [Hellmask](../kibo/Hellmask.md) — recommended
+- [Inkchalk Haunt](../kibo/Inkchalk_Haunt.md) — recommended
+- [Inky & Chalky](../kibo/Inky__Chalky.md) — recommended
+- [Mimic](../kibo/Mimic.md) — recommended
+- [Nebulion](../kibo/Nebulion.md) — recommended
+- [Nightmit](../kibo/Nightmit.md) — recommended
+- [Niybat](../kibo/Niybat.md) — recommended
+- [Nyahoo](../kibo/Nyahoo.md) — recommended
+- [Owlnighter](../kibo/Owlnighter.md) — recommended
+- [Shadiva](../kibo/Shadiva.md) — recommended
+- [Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md) — recommended
+- [Titterbat](../kibo/Titterbat.md) — recommended
+- [Vespervamp](../kibo/Vespervamp.md) — recommended
+- [Wrathmask](../kibo/Wrathmask.md) — recommended

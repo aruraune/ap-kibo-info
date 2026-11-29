@@ -4,24 +4,24 @@
 
 ## Water-Storing Throat
 
-id `5101225` · JP 蓄水の喉 · internal (CN) 蓄水喉
+id `5101225` · JP 蓄水の喉 · internal 蓄水喉
 
 Increases this Kibo's Water DMG by 14%.
 
 > Increases this Kibo's Water DMG by 14%.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510122501` | ChangeProperty | 蓄水喉 (每隔20秒，自身获得水属性伤害提升大，持续5秒) | -0.001 s | maxCount -1, combineType Cover, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#1400\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `510122501` | `1#1400\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Kibo with this trait
 
-- [Flyly](../kibo/Flyly.md) — Trait
-- [Pyonru](../kibo/Pyonru.md) — Trait
-- [Staray](../kibo/Staray.md) — Trait
+- [Flyly](../kibo/Flyly.md) — fixed trait
+- [Pyonru](../kibo/Pyonru.md) — fixed trait
+- [Staray](../kibo/Staray.md) — fixed trait

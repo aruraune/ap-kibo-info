@@ -2,32 +2,34 @@
 
 [← factors](README.md)
 
-JP 後遺症 · id `531068` · rarity 1 · type Self-Debuffs · innate type 2 · grade score -42
+JP 後遺症 · id `531068` · rarity 1 · type Self-Debuffs
+
+In general factor pools (`pet_dnapool`): pool 1000: weight 100 of 20000 (0.50%)
 
 ## Aftereffects
 
-id `531068` · JP 後遺症 · internal (CN) 后遗症
+id `531068` · JP 後遺症 · internal 后遗症
 
 After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 
 > After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 
-**Cooldown: — (passive) · Duration (text): 8 s**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `53106803` | ChangeProperty | 因子效果-大招-火属性增伤-X (深红) | 8 s | combineType Coexist, combineNumber -1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-250\|2#0\|7#10000` |
+| `53106804` | ChangeProperty | 因子效果-大招-水属性增伤-X (深红) | 8 s | combineType Coexist, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-250\|2#0\|7#10000` |
+| `53106805` | ChangeProperty | 因子效果-大招-冰属性增伤-X (深红) | 8 s | combineType Coexist, combineNumber -1, attributeID ICE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-250\|2#0\|7#10000` |
+| `53106806` | ChangeProperty | 因子效果-大招-风属性增伤-X (深红) | 8 s | combineType Coexist, combineNumber -1, attributeID WIND_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-250\|2#0\|7#10000` |
+| `53106807` | ChangeProperty | 因子效果-大招-木属性增伤-X (深红) | 8 s | combineType Coexist, combineNumber -1, attributeID WOOD_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-250\|2#0\|7#10000` |
+| `53106808` | ChangeProperty | 因子效果-大招-地属性增伤-X (深红) | 8 s | combineType Coexist, combineNumber -1, attributeID EARTH_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-250\|2#0\|7#10000` |
+| `53106809` | ChangeProperty | 因子效果-大招-雷属性增伤-X (深红) | 8 s | combineType Coexist, combineNumber -1, attributeID ELEC_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-250\|2#0\|7#10000` |
+| `53106810` | ChangeProperty | 因子效果-大招-光属性增伤-X (深红) | 8 s | combineType Coexist, combineNumber -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-250\|2#0\|7#10000` |
+| `53106811` | ChangeProperty | 因子效果-大招-暗属性增伤-X (深红) | 8 s | combineType Coexist, combineNumber -1, attributeID DARK_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-250\|2#0\|7#10000` |
+| `53106812` | ChangeProperty | 因子效果-大招-无属性增伤-X (深红) | 8 s | combineType Coexist, combineNumber -1, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-250\|2#0\|7#10000` |
 
-| element | Lv1 |
-|---|---|
-| `53106803` | `1#-250\|2#0\|7#10000` |
-| `53106804` | `1#-250\|2#0\|7#10000` |
-| `53106805` | `1#-250\|2#0\|7#10000` |
-| `53106806` | `1#-250\|2#0\|7#10000` |
-| `53106807` | `1#-250\|2#0\|7#10000` |
-| `53106808` | `1#-250\|2#0\|7#10000` |
-| `53106809` | `1#-250\|2#0\|7#10000` |
-| `53106810` | `1#-250\|2#0\|7#10000` |
-| `53106811` | `1#-250\|2#0\|7#10000` |
-| `53106812` | `1#-250\|2#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 

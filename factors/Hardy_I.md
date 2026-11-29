@@ -2,47 +2,47 @@
 
 [← factors](README.md)
 
-JP 頑強・普通 · id `533064` · rarity 3 · type Survivability · innate type 2 · grade score 257
+JP 頑強・普通 · id `533064` · rarity 3 · type Survivability
+
+In general factor pools (`pet_dnapool`): pool 1000: weight 100 of 20000 (0.50%), pool 1001: weight 100 of 19200 (0.52%), pool 1002: weight 100 of 19900 (0.50%)
 
 ## Hardy I
 
-id `533064` · JP 頑強・普通 · internal (CN) 顽强·普通
+id `533064` · JP 頑強・普通 · internal 顽强·普通
 
 Increases this Kibo's HP by 2.3%.
 
 > Increases this Kibo's HP by 2.3%.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+## Kibo that list it
 
-## Kibo that can have it
-
-- [Amalteia](../kibo/Amalteia.md) — Recommended
-- [Camereus](../kibo/Camereus.md) — Recommended
-- [Clodime](../kibo/Clodime.md) — Recommended
-- [Crimzol](../kibo/Crimzol.md) — Recommended
-- [Fiar](../kibo/Fiar.md) — Recommended
-- [Frogremi](../kibo/Frogremi.md) — Recommended
-- [Frogure](../kibo/Frogure.md) — Recommended
-- [Granzalos](../kibo/Granzalos.md) — Recommended
-- [Homiro](../kibo/Homiro.md) — Recommended
-- [Mokyun](../kibo/Mokyun.md) — Recommended
-- [Piad](../kibo/Piad.md) — Recommended
-- [Picarin](../kibo/Picarin.md) — Recommended
-- [Popoty](../kibo/Popoty.md) — Recommended
-- [Rainel](../kibo/Rainel.md) — Recommended
-- [Rainy](../kibo/Rainy.md) — Recommended
-- [Roccolo](../kibo/Roccolo.md) — Recommended
-- [Rubeetle](../kibo/Rubeetle.md) — Recommended
-- [Rubitz](../kibo/Rubitz.md) — Recommended
-- [Senzaro](../kibo/Senzaro.md) — Recommended
-- [Seresha](../kibo/Seresha.md) — Recommended
-- [Speekle](../kibo/Speekle.md) — Recommended
-- [Tidalest](../kibo/Tidalest.md) — Recommended
-- [Trango](../kibo/Trango.md) — Recommended
-- [Tsulief](../kibo/Tsulief.md) — Recommended
-- [Tsumo](../kibo/Tsumo.md) — Recommended
-- [Tsurnefi](../kibo/Tsurnefi.md) — Recommended
-- [Tweech](../kibo/Tweech.md) — Recommended
-- [Whoappo](../kibo/Whoappo.md) — Recommended
+- [Amalteia](../kibo/Amalteia.md) — recommended
+- [Camereus](../kibo/Camereus.md) — recommended
+- [Clodime](../kibo/Clodime.md) — recommended
+- [Crimzol](../kibo/Crimzol.md) — recommended
+- [Fiar](../kibo/Fiar.md) — recommended
+- [Frogremi](../kibo/Frogremi.md) — recommended
+- [Frogure](../kibo/Frogure.md) — recommended
+- [Granzalos](../kibo/Granzalos.md) — recommended
+- [Homiro](../kibo/Homiro.md) — recommended
+- [Mokyun](../kibo/Mokyun.md) — recommended
+- [Piad](../kibo/Piad.md) — recommended
+- [Picarin](../kibo/Picarin.md) — recommended
+- [Popoty](../kibo/Popoty.md) — recommended
+- [Rainel](../kibo/Rainel.md) — recommended
+- [Rainy](../kibo/Rainy.md) — recommended
+- [Roccolo](../kibo/Roccolo.md) — recommended
+- [Rubeetle](../kibo/Rubeetle.md) — recommended
+- [Rubitz](../kibo/Rubitz.md) — recommended
+- [Senzaro](../kibo/Senzaro.md) — recommended
+- [Seresha](../kibo/Seresha.md) — recommended
+- [Speekle](../kibo/Speekle.md) — recommended
+- [Tidalest](../kibo/Tidalest.md) — recommended
+- [Trango](../kibo/Trango.md) — recommended
+- [Tsulief](../kibo/Tsulief.md) — recommended
+- [Tsumo](../kibo/Tsumo.md) — recommended
+- [Tsurnefi](../kibo/Tsurnefi.md) — recommended
+- [Tweech](../kibo/Tweech.md) — recommended
+- [Whoappo](../kibo/Whoappo.md) — recommended

@@ -2,57 +2,59 @@
 
 [← factors](README.md)
 
-JP 快活・普通 · id `532071` · rarity 3 · type Damage Boost · innate type 1 · grade score 257
+JP 快活・普通 · id `532071` · rarity 3 · type Damage Boost
 
 Mutates into: [Lively II](Lively_II.md)
 
+In general factor pools (`pet_dnapool`): pool 1000: weight 100 of 20000 (0.50%), pool 1001: weight 100 of 19200 (0.52%), pool 1002: weight 100 of 19900 (0.50%)
+
 ## Lively I
 
-id `532071` · JP 快活・普通 · internal (CN) 开心果·普通
+id `532071` · JP 快活・普通 · internal 开心果·普通
 
 At the start of battle, increases all allies' CRIT Rate by 3% for 10s.
 
 > At the start of battle, increases all allies' CRIT Rate by 3% for 10s.
 
-**Cooldown: — (passive) · Duration (text): 10 s**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `532071002` | ChangeProperty | 辅-增暴Ⅰ (【职业因子】战斗开始后，全队暴击提升3%，持续10秒) | 10 s | maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#300\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `532071002` | `1#300\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-## Kibo that can have it
+## Kibo that list it
 
-- [Browdy](../kibo/Browdy.md) — Innate factor pool
-- [Chiko](../kibo/Chiko.md) — Innate factor pool
-- [Cobaltag](../kibo/Cobaltag.md) — Innate factor pool
-- [Fidro](../kibo/Fidro.md) — Innate factor pool
-- [Firock](../kibo/Firock.md) — Innate factor pool
-- [Flattail](../kibo/Flattail.md) — Innate factor pool
-- [Foundy](../kibo/Foundy.md) — Innate factor pool
-- [Fulief](../kibo/Fulief.md) — Innate factor pool
-- [Fumo](../kibo/Fumo.md) — Innate factor pool
-- [Furnefi](../kibo/Furnefi.md) — Innate factor pool
-- [Gadori](../kibo/Gadori.md) — Innate factor pool
-- [Galtigar](../kibo/Galtigar.md) — Innate factor pool
-- [Gayak](../kibo/Gayak.md) — Innate factor pool
-- [Kinoka](../kibo/Kinoka.md) — Innate factor pool
-- [Kronek](../kibo/Kronek.md) — Innate factor pool
-- [Larappo](../kibo/Larappo.md) — Innate factor pool
-- [Larati](../kibo/Larati.md) — Innate factor pool
-- [Leafo](../kibo/Leafo.md) — Innate factor pool
-- [Maefon](../kibo/Maefon.md) — Innate factor pool
-- [Maewolf](../kibo/Maewolf.md) — Innate factor pool
-- [Melomey](../kibo/Melomey.md) — Innate factor pool
-- [Mephi](../kibo/Mephi.md) — Innate factor pool
-- [Radiva](../kibo/Radiva.md) — Innate factor pool
-- [Rafau](../kibo/Rafau.md) — Innate factor pool
-- [Reemo](../kibo/Reemo.md) — Innate factor pool
-- [Rulief](../kibo/Rulief.md) — Innate factor pool
-- [Rulnefi](../kibo/Rulnefi.md) — Innate factor pool
-- [Sapitz](../kibo/Sapitz.md) — Innate factor pool
-- [Sapphiras](../kibo/Sapphiras.md) — Innate factor pool
-- [Teaga](../kibo/Teaga.md) — Innate factor pool
+- [Browdy](../kibo/Browdy.md) — innate factor pool
+- [Chiko](../kibo/Chiko.md) — innate factor pool
+- [Cobaltag](../kibo/Cobaltag.md) — innate factor pool
+- [Fidro](../kibo/Fidro.md) — innate factor pool
+- [Firock](../kibo/Firock.md) — innate factor pool
+- [Flattail](../kibo/Flattail.md) — innate factor pool
+- [Foundy](../kibo/Foundy.md) — innate factor pool
+- [Fulief](../kibo/Fulief.md) — innate factor pool
+- [Fumo](../kibo/Fumo.md) — innate factor pool
+- [Furnefi](../kibo/Furnefi.md) — innate factor pool
+- [Gadori](../kibo/Gadori.md) — innate factor pool
+- [Galtigar](../kibo/Galtigar.md) — innate factor pool
+- [Gayak](../kibo/Gayak.md) — innate factor pool
+- [Kinoka](../kibo/Kinoka.md) — innate factor pool
+- [Kronek](../kibo/Kronek.md) — innate factor pool
+- [Larappo](../kibo/Larappo.md) — innate factor pool
+- [Larati](../kibo/Larati.md) — innate factor pool
+- [Leafo](../kibo/Leafo.md) — innate factor pool
+- [Maefon](../kibo/Maefon.md) — innate factor pool
+- [Maewolf](../kibo/Maewolf.md) — innate factor pool
+- [Melomey](../kibo/Melomey.md) — innate factor pool
+- [Mephi](../kibo/Mephi.md) — innate factor pool
+- [Radiva](../kibo/Radiva.md) — innate factor pool
+- [Rafau](../kibo/Rafau.md) — innate factor pool
+- [Reemo](../kibo/Reemo.md) — innate factor pool
+- [Rulief](../kibo/Rulief.md) — innate factor pool
+- [Rulnefi](../kibo/Rulnefi.md) — innate factor pool
+- [Sapitz](../kibo/Sapitz.md) — innate factor pool
+- [Sapphiras](../kibo/Sapphiras.md) — innate factor pool
+- [Teaga](../kibo/Teaga.md) — innate factor pool

@@ -1,0 +1,81 @@
+# Flyly — Kibo Arena
+
+JP フライリー · id `500067` · element Water Attribute · tier 4 · race Unique, Scale · role Attack
+
+[← Flyly](../kibo/Flyly.md) · [arena index](README.md)
+
+*Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
+
+## Water Shot — Skill
+
+id `5020012` · JP 水弾 · internal 水弹 · element Water Attribute
+
+Fires a Water Orb at enemies, dealing Water DMG.
+
+> Fires 3 water balls at enemies, dealing Water DMG equal to 20% of ATK per 1 ball.
+
+**Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
+
+## Water Bomb — Skill
+
+id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
+
+Fires a large water ball at enemies, dealing Water DMG.
+
+> Fires 1 large Water Orb at the enemy, dealing Water DMG equal to 160% of ATK.
+
+**Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
+
+## Break Flow — slot 3
+
+id `50006707` · JP ブレイクフロー · internal 分裂水流 · element Water Attribute
+
+For a short time, changes its attack to a continuous jet of water ahead, dealing Water DMG to enemies hit.
+
+> For 12s, attacks become a continuous jet of water, dealing {0} of ATK as Water DMG to enemies hit.
+
+| Lv | {0} | {1} |
+|---|---|---|
+| 1 | 74.9% | 823.6% |
+
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `500067005` | Damage | 【正式】星鳐 水流激涌 收尾爆炸 | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#6200\|2#0\|7#10000` |
+| `500067006` | Damage | 【正式】星鳐 水流激涌 持续攻击 | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#3000\|2#0\|7#10000` |
+
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+
+## Break Flow — Arena Special Skill
+
+id `50006705` · JP ブレイクフロー · internal 分裂水流 · element Water Attribute
+
+For a short time, changes its attack to a continuous jet of water ahead, dealing Water DMG and inflicting "Armor Break" on enemies hit. Can stack. "Armor Break": Increases the target's DMG Taken.
+
+> For 10s, changes its attack to firing successive Water Pillars ahead, dealing Water DMG equal to 122% of ATK to enemies hit. Also inflicts 1 stack of "Armor Break" (max 150 stacks, lasts 15s). "Armor Break": The target takes 1% more DMG.
+
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `500067005` | Damage | 【正式】星鳐 水流激涌 收尾爆炸 | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#6200\|2#0\|7#10000` |
+| `500067006` | Damage | 【正式】星鳐 水流激涌 持续攻击 | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#3000\|2#0\|7#10000` |
+
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+
+## Trait — Arena Trait
+
+id `51020068` · JP 特性 · internal 星鳍
+
+Increases this Kibo's ATK each time it deals DMG to an enemy. Can stack.
+
+> Each time it deals DMG to an enemy, increases own ATK by 5%. Each stack lasts 3s. Max 8 stacks.
+
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510200681` | ChangeProperty | 命中敌人加攻 (攻击力上升3%) | 3 s | combineType Coexist, combineNumber 8, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement | `1#500\|2#0\|7#10000` |
+
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*

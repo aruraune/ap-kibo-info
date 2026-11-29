@@ -1,277 +1,204 @@
 # Grinmask
 
-JP 笑般若 · pet id `500319` · unit `220322` · element Dark, Fire Attribute · tier (petrare) 5 · race Fantasy, Spirit · role Attack
+JP 笑般若 · id `500319` · element Dark, Fire Attribute · tier 5 · race Fantasy, Spirit · role Attack
 
 > Grinmask is a capricious Kibo that likes lurking in dim places, breathing fire as it laughs or playing pranks on children. Playful by nature, it delights in startling people. Ignore it, though, and it starts sulking before flying into a rage!
 
-[← index](../README.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Grinmask.md)
 
 ## Special Skill
 
 ### Will-o'-the-Wisp Breath — Special Skill
 
-id `50031901` · JP 鬼火の息 · internal (CN) 鬼火吐息 · element Dark
+id `50031901` · JP 鬼火の息 · internal 鬼火吐息 · element Dark
 
-*Special Skill*  
 Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency against them.
 
 > Releases a burst of power and breathes flames forward, dealing up to {0} of ATK as Dark DMG to enemies. Inflicts "Dark Break Efficiency Up (S)" on hit, increasing Dark Break Efficiency against those enemies by {1} for 16s.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 1159.6%\|12.5% | 210 | 0 | 0 |
-| 2 | 1391.8%\|12.5% | 210 | 0 | 0 |
-| 3 | 1740.1%\|12.5% | 210 | 0 | 0 |
-| 4 | 2087.7%\|12.5% | 210 | 0 | 0 |
-| 5 | 2319.9%\|12.5% | 210 | 0 | 0 |
+| Lv | {0} | {1} |
+|---|---|---|
+| 1 | 1159.6% | 12.5% |
+| 2 | 1391.8% | 12.5% |
+| 3 | 1740.1% | 12.5% |
+| 4 | 2087.7% | 12.5% |
+| 5 | 2319.9% | 12.5% |
 
-**Cooldown: Kibo 6 s / base 24 s / Kibo Arena 3 s / mounted 12 s · SP 100/100 · Duration (text): 16 s**
+**Cooldown in battle:** 24 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 6 s · CD: 24 s · Kibo vs. CD: 3 s · mount CD: 12 s · SP cost: 100 · Kibo SP max: 100 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500319001` | Damage | 【正式】笑般若火焰吐息-基础伤害 (35%-暗属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#14080\|2#0` | `1#16900\|2#0` | `1#21130\|2#0` | `1#25350\|2#0` | `1#28170\|2#0` |
+| `500319003` | Damage | 【正式】笑般若火圈 爆第一下 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#17400\|2#0` | `1#20880\|2#0` | `1#26100\|2#0` | `1#31320\|2#0` | `1#34800\|2#0` |
+| `500319008` | ChangeProperty | 【正式】暗属性架势被破坏效率提高1【10%】 | 16 s | maxCount 9999, combineType Cover, combineNumber 1, attributeID WDM_DARK, calculateType Extra, elementType ChangePropertyElement | `1#1250\|2#0` | `1#1250\|2#0` | `1#1250\|2#0` | `1#1250\|2#0` | `1#1250\|2#0` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500319001` | `1#14080\|2#0` | `1#16900\|2#0` | `1#21130\|2#0` | `1#25350\|2#0` | `1#28170\|2#0` |
-| `500319003` | `1#17400\|2#0` | `1#20880\|2#0` | `1#26100\|2#0` | `1#31320\|2#0` | `1#34800\|2#0` |
-| `500319008` | `1#1250\|2#0` | `1#1250\|2#0` | `1#1250\|2#0` | `1#1250\|2#0` | `1#1250\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Skills
 
 ### Dark Star — Skill
 
-id `509020` · JP 暗星 · internal (CN) 暗星 · element Dark
+id `509020` · JP 暗星 · internal 暗星 · element Dark
 
-*Skill*  
 Fires 2 dark stars at the enemy, dealing Dark DMG.
 
 > Fires 2 Dark Stars at enemies, dealing {0} of ATK as Dark DMG per 1 star.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 10.9% | 15 | 0 | 0 |
-| 2 | 13.1% | 15 | 0 | 0 |
-| 3 | 16.4% | 15 | 0 | 0 |
-| 4 | 19.7% | 15 | 0 | 0 |
-| 5 | 21.9% | 15 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 10.9% |
+| 2 | 13.1% |
+| 3 | 16.4% |
+| 4 | 19.7% |
+| 5 | 21.9% |
 
-**Cooldown: Kibo 1.5 s / base 1 s / Kibo Arena 1.5 s / mounted 1 s**
+**Cooldown in battle:** 1 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1.5 s · CD: 1 s · Kibo vs. CD: 1.5 s · mount CD: 1 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · pet logic tag: 10|7 · cast priority: 2
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `50902001` | Damage | 【正式】浮游炮-暗属性浮游炮星星子弹-伤害 (17%-暗属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1090\|2#0\|3#0\|7#10000` | `1#1310\|2#0\|3#0\|7#10000` | `1#1640\|2#0\|3#0\|7#10000` | `1#1970\|2#0\|3#0\|7#10000` | `1#2190\|2#0\|3#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `50902001` | `1#1090\|2#0\|3#0\|7#10000` | `1#1310\|2#0\|3#0\|7#10000` | `1#1640\|2#0\|3#0\|7#10000` | `1#1970\|2#0\|3#0\|7#10000` | `1#2190\|2#0\|3#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Co-op Attack
 
 ### Grinmask's Claws — Co-op Attack
 
-id `50031903` · JP 笑般若の爪 · internal (CN) 般若爪 · element Dark
+id `50031903` · JP 笑般若の爪 · internal 般若爪 · element Dark
 
-*Co-op Attack*  
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 > Attacks the enemy, dealing {0} of ATK as Dark DMG and heavy damage to its Posture Gauge.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 251.1% | 10 | 0 | 0 |
-| 2 | 351.6% | 10 | 0 | 0 |
-| 3 | 452% | 10 | 0 | 0 |
-| 4 | 552.5% | 10 | 0 | 0 |
-| 5 | 652.9% | 10 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 251.1% |
+| 2 | 351.6% |
+| 3 | 452% |
+| 4 | 552.5% |
+| 5 | 652.9% |
 
-**Cooldown: Kibo 2.5 s / base 5 s / Kibo Arena 5 s / mounted 2.5 s · GCD 6 s**
+**Cooldown in battle:** 5 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2.5 s · CD: 5 s · Kibo vs. CD: 5 s · mount CD: 2.5 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 15 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500319005` | Damage | 【正式】 笑般若合击 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#25110\|2#0` | `1#35160\|2#0` | `1#45200\|2#0` | `1#55250\|2#0` | `1#65290\|2#0` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500319005` | `1#25110\|2#0` | `1#35160\|2#0` | `1#45200\|2#0` | `1#55250\|2#0` | `1#65290\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+
+## World / fixed-slot skills
+
+### 暗-解密技能 — world skill: Attack
+
+id `509101` · element Dark
+
+*No in-game name or description: the game has no player text for this skill.*
+
+**Cooldown in battle:** 0.01 s
+
+### 关卡解密瞬移 — world skill: Support
+
+id `50004505`
+
+*No in-game name or description: the game has no player text for this skill.*
+
+**Cooldown in battle:** 0.01 s
+
+### 关卡-沟通-暗 — world skill: Mining
+
+id `700109`
+
+*No in-game name or description: the game has no player text for this skill.*
+
+**Cooldown in battle:** 2 s
+
+### 关卡-开心-暗 — world skill: Swift Step
+
+id `700209`
+
+*No in-game name or description: the game has no player text for this skill.*
+
+**Cooldown in battle:** 2 s
+
+### 关卡-伤心-暗 — slot 506
+
+id `700309`
+
+*No in-game name or description: the game has no player text for this skill.*
+
+**Cooldown in battle:** 2 s
+
+### 火-解密技能 — slot 507
+
+id `501101` · element Fire Attribute
+
+*No in-game name or description: the game has no player text for this skill.*
+
+Fire Puzzle Skill
+
+**Cooldown in battle:** 4 s
+
+### 关卡-沟通-火 — slot 508
+
+id `700101`
+
+*No in-game name or description: the game has no player text for this skill.*
+
+**Cooldown in battle:** 2 s
+
+### 宠物近战攻击通用瞬移技能 — slot 602
+
+id `500101`
+
+*No in-game name or description: the game has no player text for this skill.*
+
+### 宠物通用瞬移技能-行为树黑板传送 — slot 604
+
+id `500102`
+
+*No in-game name or description: the game has no player text for this skill.*
 
 ## Helper skills
 
-### 笑般若—瞬移 — Blink (helper)
+### 笑般若—瞬移 — helper (blink)
 
-id `50031902` · internal (CN) 笑般若—瞬移
+id `50031902`
 
-**Cooldown: none · GCD 6 s**
+*No in-game name or description: the game has no player text for this skill.*
 
-**Logic** — logic type (6 = passive): 0 · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
+## Traits (fixed for this Kibo)
 
-## Fixed-slot / world skills
+### Darkflame Erosion — Trait
 
-### 2186572145362176 — World skill: Attack
-
-id `509101` · JP 2186572145362176 · internal (CN) 暗-解密技能 · element Dark
-
-*Skill*  
-**Cooldown: Kibo 0.005 s / base 0.01 s / Kibo Arena 0.01 s / mounted 0.01 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 0.005 s · CD: 0.01 s · Kibo vs. CD: 0.01 s · mount CD: 0.01 s · self CD: 2 s · GCD: 2 s · target type: 1 · lock range: 20.0 · skill tag: 109 · cast priority: 2
-
-### 关卡解密瞬移 — World skill: Support
-
-id `50004505` · internal (CN) 关卡解密瞬移
-
-**Cooldown: Kibo 0.005 s / base 0.01 s / Kibo Arena 0.01 s / mounted 0.005 s · GCD 6 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 0.005 s · CD: 0.01 s · Kibo vs. CD: 0.01 s · mount CD: 0.005 s · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
-
-### 3006945258636544 — World skill: Mining
-
-id `700109` · JP 3006945258636544 · internal (CN) 关卡-沟通-暗
-
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 109 · cast priority: 2
-
-### 3007374755366144 — World skill: Swift Step
-
-id `700209` · JP 3007374755366144 · internal (CN) 关卡-开心-暗
-
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 109 · cast priority: 2
-
-### 3007804252095744 — slot 506
-
-id `700309` · JP 3007804252095744 · internal (CN) 关卡-伤心-暗
-
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 109 · cast priority: 2
-
-### 2152212406994176 — slot 507
-
-id `501101` · JP 2152212406994176 · internal (CN) 火-解密技能 · element Fire Attribute
-
-*Skill*  
-Fire Puzzle Skill
-
-**Cooldown: Kibo 2 s / base 4 s / Kibo Arena 4 s / mounted 4 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2 s · CD: 4 s · Kibo vs. CD: 4 s · mount CD: 4 s · self CD: 2 s · GCD: 2 s · target type: 1 · lock range: 20.0 · skill tag: 101 · cast priority: 2
-
-### 3006910898898176 — slot 508
-
-id `700101` · JP 3006910898898176 · internal (CN) 关卡-沟通-火
-
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 101 · cast priority: 2
-
-### 2147917439698176 — Fixed slot 602
-
-id `500101` · JP 2147917439698176 · internal (CN) 宠物近战攻击通用瞬移技能
-
-**Cooldown: none**
-
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
-
-### 2147921734665472 — Fixed slot 604
-
-id `500102` · JP 2147921734665472 · internal (CN) 宠物通用瞬移技能-行为树黑板传送
-
-**Cooldown: none**
-
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
-
-## Kibo Arena skills
-
-### Dark Star — Skill
-
-id `5090012` · JP 暗星 · internal (CN) 暗星 · element Dark
-
-*Skill*  
-Fires 3 dark stars at enemies, dealing Dark DMG.
-
-> Fires 3 Dark Stars at enemies, dealing Dark DMG equal to 20% of ATK each.
-
-**Cooldown: Kibo 1 s / base 3 s / Kibo Arena 3 s / mounted 3 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 3 s · Kibo vs. CD: 3 s · mount CD: 3 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
-
-### Explosive Fireball — Skill
-
-id `5010013` · JP 爆裂火球 · internal (CN) 爆裂火球 · element Fire Attribute
-
-*Skill*  
-Fires a large Fireball at enemies, dealing Fire DMG.
-
-> Fires 1 large Fireball at enemies, dealing Fire DMG equal to 160% of ATK.
-
-**Cooldown: Kibo 8 s / base 8 s / Kibo Arena 8 s / mounted 5 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 8 s · Kibo vs. CD: 8 s · mount CD: 5 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 110.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 3
-
-### Will-o'-the-Wisp Breath — Arena Special
-
-id `50031904` · JP 鬼火の息 · internal (CN) 【擂台】专属1 · element Dark
-
-*Special Skill*  
-Releases a burst of power that deals Dark DMG to nearby enemies and increases the Dark DMG they take.
-
-> Detonates energy around self and breathes flames ahead, dealing up to 257% of ATK as Dark DMG. Enemies hit take 20% more Dark DMG for 16s.
-
-**Cooldown: base 24 s / mounted 12 s · SP 100/470 · Duration (text): 16 s**
-
-**Logic** — logic type (6 = passive): 0 · CD: 24 s · mount CD: 12 s · SP cost: 100 · Kibo SP max: 470 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 |
-|---|---|
-| `500319009` | `1#6800\|2#0\|7#10000` |
-| `500319010` | `1#12100\|2#0\|7#10000` |
-| `500319011` | `1#-2000\|2#0\|7#10000` |
-
-## Traits
-
-### Darkflame Erosion — Trait (fixed)
-
-id `5101609` · JP 闇炎の侵蝕 · internal (CN) 暗焰侵蚀
+id `5101609` · JP 闇炎の侵蝕 · internal 暗焰侵蚀
 
 Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark and Fire DMG enemies take by 0.4% for 10s. Max 10 stacks.
 
 > Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark and Fire DMG enemies take by 0.4% for 10s. Max 10 stacks.
 
-**Cooldown: — (passive) · Duration (text): 10 s**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510160902` | ChangeProperty | 攻击增加1%，叠加10层 | 10 s | maxCount -1, combineType Overlying, combineNumber 10, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement | `1#50\|2#0` |
+| `510160903` | ChangeProperty | 暗抗降低1%，叠加10层 | 10 s | maxCount -1, combineType Overlying, combineNumber 10, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#-40\|2#0` |
+| `510160904` | ChangeProperty | 火抗降低1%，叠加10层 | 10 s | maxCount -1, combineType Overlying, combineNumber 10, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#-40\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `510160902` | `1#50\|2#0` |
-| `510160903` | `1#-40\|2#0` |
-| `510160904` | `1#-40\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-[trait page / other Kibo with it](../traits/Darkflame_Erosion.md)
+[other Kibo with this trait](../traits/Darkflame_Erosion.md)
 
-### Trait — Arena Trait (fixed)
+## Factors listed for this Kibo
 
-id `510200639` · JP 特性 · internal (CN) 薄金鬼特性
-
-*Trait*  
-When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously restores this Kibo's Energy while off-field. "Corrosion": Deals Non-elemental DMG and True DMG to the target every second. Stacks.
-
-> On hit, has a 30% chance to inflict 1 stack of "Corrosion" on enemies. While off-field, restores 25 own Energy per second. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (lasts 10s, max 20 stacks).
-
-**Cooldown: — (passive) · Duration (text): 10 s**
-
-**Logic** — logic type (6 = passive): 6 · GCD: 6 s · target type: 3 · lock range: 20.0 · validity condition: 3 · cast priority: 4
-
-[trait page / other Kibo with it](../traits/Trait_510200639.md)
-
-## Factors
+*From the `pet` table. Factors can also come from mutation; see [all factors](../factors/README.md).*
 
 - Shiny factor pool: [All-Powerful](../factors/All-Powerful.md) (`533821`)
 - Shiny factor pool: [Shrewd](../factors/Shrewd.md) (`533815`)
@@ -291,24 +218,15 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
 - Recommended: [Passionate I](../factors/Passionate_I.md) (`533043`)
 - Recommended: [Passionate II](../factors/Passionate_II.md) (`533044`)
 - Recommended: [Passionate III](../factors/Passionate_III.md) (`533045`)
-- Recommended: [Spirited I](../factors/Spirited_I.md) (`533052`)
-- Recommended: [Spirited II](../factors/Spirited_II.md) (`533053`)
-- Recommended: [Spirited III](../factors/Spirited_III.md) (`533054`)
-- Recommended: [Steadfast I](../factors/Steadfast_I.md) (`533055`)
-- Recommended: [Steadfast II](../factors/Steadfast_II.md) (`533056`)
-- Recommended: [Steadfast III](../factors/Steadfast_III.md) (`533057`)
+- Recommended: [Valiant I](../factors/Valiant_I.md) (`533052`)
+- Recommended: [Valiant II](../factors/Valiant_II.md) (`533053`)
+- Recommended: [Valiant III](../factors/Valiant_III.md) (`533054`)
+- Recommended: [Indomitable I](../factors/Indomitable_I_533055.md) (`533055`)
+- Recommended: [Indomitable II](../factors/Indomitable_II_533056.md) (`533056`)
+- Recommended: [Indomitable III](../factors/Indomitable_III_533057.md) (`533057`)
 - Recommended: [Stubborn I](../factors/Stubborn_I.md) (`533091`)
 - Recommended: [Stubborn II](../factors/Stubborn_II.md) (`533092`)
 - Recommended: [Stubborn III](../factors/Stubborn_III.md) (`533093`)
 - Recommended: [Belligerent I](../factors/Belligerent_I.md) (`533094`)
 - Recommended: [Belligerent II](../factors/Belligerent_II.md) (`533095`)
 - Recommended: [Belligerent III](../factors/Belligerent_III.md) (`533096`)
-
-## Skill level unlocks (pet_skill)
-
-| pet Lv | skill Lv |
-|---|---|
-| 21 | 2 |
-| 41 | 3 |
-| 61 | 4 |
-| 81 | 5 |

@@ -1,297 +1,214 @@
 # Airo
 
-JP アイロ · pet id `500040` · unit `200193` · element Earth · tier (petrare) 5 · race Unique, Scale · role Attack
+JP アイロ · id `500040` · element Earth · tier 5 · race Unique, Scale · role Attack
 
 Variant name: Variant Airo
 
 > An Airo's tail ends in a hard ball. It usually walks upright on two legs and has a docile temperament. Later in life, its tail hammer becomes an important weapon in fights with its own kind. Even now, its destructive power is considerable.
 
-[← index](../README.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Airo.md)
 
 ## Special Skill
 
 ### Tail Smash — Special Skill
 
-id `50004002` · JP テイルスマッシュ · internal (CN) 尾锤击 · element Earth
+id `50004002` · JP テイルスマッシュ · internal 尾锤击 · element Earth
 
-*Special Skill*  
 Slams the target area, dealing Earth DMG to nearby enemies.
 
 > Slams the area around the enemy, dealing up to {0} of ATK as Earth DMG to nearby enemies.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 1628.7% | 280 | 0 | 0 |
-| 2 | 1954.5% | 280 | 0 | 0 |
-| 3 | 2443.2% | 280 | 0 | 0 |
-| 4 | 2931.9% | 280 | 0 | 0 |
-| 5 | 3257.7% | 280 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 1628.7% |
+| 2 | 1954.5% |
+| 3 | 2443.2% |
+| 4 | 2931.9% |
+| 5 | 3257.7% |
 
-**Cooldown: Kibo 18 s / base 24 s / Kibo Arena 3 s / mounted 12 s · SP 100/100**
+**Cooldown in battle:** 24 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 18 s · CD: 24 s · Kibo vs. CD: 3 s · mount CD: 12 s · SP cost: 100 · Kibo SP max: 100 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500040007` | Damage | 铁球蜥-专属2-尾锤砸击伤害 (35%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#54290\|2#0\|7#10000` | `1#65150\|2#0\|7#10000` | `1#81440\|2#0\|7#10000` | `1#97730\|2#0\|7#10000` | `1#108590\|2#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500040007` | `1#54290\|2#0\|7#10000` | `1#65150\|2#0\|7#10000` | `1#81440\|2#0\|7#10000` | `1#97730\|2#0\|7#10000` | `1#108590\|2#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Skills
 
 ### Lock Roll — Skill
 
-id `506004` · JP ロックロール · internal (CN) 岩石滚撞 · element Earth
+id `506004` · JP ロックロール · internal 岩石滚撞 · element Earth
 
-*Skill*  
 Rolls forward and rams enemies, dealing Earth DMG in the area.
 
 > Rolls forward and rams enemies, dealing {0} of ATK as Earth DMG to enemies ahead.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 39.3%\|0%\|0% | 40 | 0 | 0 |
-| 2 | 47.2%\|0%\|0% | 40 | 0 | 0 |
-| 3 | 59%\|0%\|0% | 40 | 0 | 0 |
-| 4 | 70.8%\|0%\|0% | 40 | 0 | 0 |
-| 5 | 78.7%\|0%\|0% | 40 | 0 | 0 |
+| Lv | {0} | {1} | {2} |
+|---|---|---|---|
+| 1 | 39.3% | 0% | 0% |
+| 2 | 47.2% | 0% | 0% |
+| 3 | 59% | 0% | 0% |
+| 4 | 70.8% | 0% | 0% |
+| 5 | 78.7% | 0% | 0% |
 
-**Cooldown: Kibo 2.5 s / base 5 s / Kibo Arena 7.5 s / mounted 5 s · GCD 2 s**
+**Cooldown in battle:** 5 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2.5 s · CD: 5 s · Kibo vs. CD: 7.5 s · mount CD: 5 s · self CD: 2 s · public CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 3
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `50701360` | Damage | 【正式】岩石滚撞-伤害 (35%-地属性-物理) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#3930\|2#0\|3#0\|7#10000` | `1#4720\|2#0\|3#0\|7#10000` | `1#5900\|2#0\|3#0\|7#10000` | `1#7080\|2#0\|3#0\|7#10000` | `1#7870\|2#0\|3#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `50701360` | `1#3930\|2#0\|3#0\|7#10000` | `1#4720\|2#0\|3#0\|7#10000` | `1#5900\|2#0\|3#0\|7#10000` | `1#7080\|2#0\|3#0\|7#10000` | `1#7870\|2#0\|3#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ### Rock Spike — Skill
 
-id `506001` · JP 岩錐 · internal (CN) 岩锥 · element Earth
+id `506001` · JP 岩錐 · internal 岩锥 · element Earth
 
-*Skill*  
 Fires a Rock Spike at the target, dealing Earth DMG.
 
 > Fires 1 Rock Spike at the target, dealing {0} of ATK as Earth DMG on hit.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 26.2%\|0%\|0% | 15 | 0 | 0 |
-| 2 | 31.5%\|0%\|0% | 15 | 0 | 0 |
-| 3 | 39.3%\|0%\|0% | 15 | 0 | 0 |
-| 4 | 47.2%\|0%\|0% | 15 | 0 | 0 |
-| 5 | 52.4%\|0%\|0% | 15 | 0 | 0 |
+| Lv | {0} | {1} | {2} |
+|---|---|---|---|
+| 1 | 26.2% | 0% | 0% |
+| 2 | 31.5% | 0% | 0% |
+| 3 | 39.3% | 0% | 0% |
+| 4 | 47.2% | 0% | 0% |
+| 5 | 52.4% | 0% | 0% |
 
-**Cooldown: Kibo 1.5 s / base 3 s / Kibo Arena 4.5 s / mounted 3 s · GCD 2 s**
+**Cooldown in battle:** 3 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1.5 s · CD: 3 s · Kibo vs. CD: 4.5 s · mount CD: 3 s · self CD: 2 s · public CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `50701357` | Damage | 【正式】岩锥-伤害 (35%-地属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#2620\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` | `1#3930\|2#0\|3#0\|7#10000` | `1#4720\|2#0\|3#0\|7#10000` | `1#5240\|2#0\|3#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `50701357` | `1#2620\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` | `1#3930\|2#0\|3#0\|7#10000` | `1#4720\|2#0\|3#0\|7#10000` | `1#5240\|2#0\|3#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Co-op Attack
 
 ### Airo's Ram — Co-op Attack
 
-id `50004004` · JP アイロの体当たり · internal (CN) 铁球冲撞 · element Earth
+id `50004004` · JP アイロの体当たり · internal 铁球冲撞 · element Earth
 
-*Co-op Attack*  
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 > Slams enemies, dealing {0} of ATK as Earth DMG and heavy damage to their Posture Gauge.
 
-| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
-|---|---|---|---|---|
-| 1 | 251.1% | 10 | 0 | 0 |
-| 2 | 351.6% | 10 | 0 | 0 |
-| 3 | 452% | 10 | 0 | 0 |
-| 4 | 552.5% | 10 | 0 | 0 |
-| 5 | 652.9% | 10 | 0 | 0 |
+| Lv | {0} |
+|---|---|
+| 1 | 251.1% |
+| 2 | 351.6% |
+| 3 | 452% |
+| 4 | 552.5% |
+| 5 | 652.9% |
 
-**Cooldown: Kibo 2.5 s / base 5 s / Kibo Arena 5 s / mounted 2.5 s · GCD 6 s**
+**Cooldown in battle:** 5 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2.5 s · CD: 5 s · Kibo vs. CD: 5 s · mount CD: 2.5 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 15 · cast priority: 3
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
+|---|---|---|---|---|---|---|---|---|---|
+| `500040008` | Damage | 宠物合击技能伤害 + 击破break条 (单次触发，对目标造成[类型]伤害) | n/a | combineType Cover, combineNumber -1, elementType DamageElement | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
 
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `500040008` | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-## Helper skills
+## World / fixed-slot skills
 
-### 宠物大招瞬移 — Blink (helper)
+### 地-解密技能 — world skill: Attack
 
-id `50004003` · internal (CN) 宠物大招瞬移
+id `506191` · element Earth
 
-**Cooldown: none · GCD 6 s**
+*No in-game name or description: the game has no player text for this skill.*
 
-**Logic** — logic type (6 = passive): 0 · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
-
-## Fixed-slot / world skills
-
-### 2174073790530816 — World skill: Attack
-
-id `506191` · JP 2174073790530816 · internal (CN) 地-解密技能 · element Earth
-
-*Skill*  
 Earth Puzzle Skill
 
 > Earth Puzzle Skill
 
-**Cooldown: Kibo 1.25 s / base 2.5 s / Kibo Arena 2.5 s / mounted 2.5 s · GCD 2 s**
+**Cooldown in battle:** 2.5 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1.25 s · CD: 2.5 s · Kibo vs. CD: 2.5 s · mount CD: 2.5 s · self CD: 2 s · GCD: 2 s · target type: 1 · lock range: 20.0 · skill tag: 103 · cast priority: 2
+### 关卡解密瞬移 — world skill: Support
 
-### 关卡解密瞬移 — World skill: Support
+id `50004505`
 
-id `50004505` · internal (CN) 关卡解密瞬移
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 0.005 s / base 0.01 s / Kibo Arena 0.01 s / mounted 0.005 s · GCD 6 s**
+**Cooldown in battle:** 0.01 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 0.005 s · CD: 0.01 s · Kibo vs. CD: 0.01 s · mount CD: 0.005 s · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
+### 关卡-沟通-地 — world skill: Mining
 
-### 3006923783800064 — World skill: Mining
+id `700104`
 
-id `700104` · JP 3006923783800064 · internal (CN) 关卡-沟通-地
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 103 · cast priority: 2
+### 关卡-开心-地 — world skill: Swift Step
 
-### 3007353280529664 — World skill: Swift Step
+id `700204`
 
-id `700204` · JP 3007353280529664 · internal (CN) 关卡-开心-地
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 103 · cast priority: 2
+### 关卡-伤心-地 — slot 506
 
-### 3007782777259264 — slot 506
+id `700304`
 
-id `700304` · JP 3007782777259264 · internal (CN) 关卡-伤心-地
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+**Cooldown in battle:** 2 s
 
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 103 · cast priority: 2
+### 宠物近战攻击通用瞬移技能 — slot 602
 
-### 2147917439698176 — Fixed slot 602
+id `500101`
 
-id `500101` · JP 2147917439698176 · internal (CN) 宠物近战攻击通用瞬移技能
+*No in-game name or description: the game has no player text for this skill.*
 
-**Cooldown: none**
+### 宠物通用瞬移技能-行为树黑板传送 — slot 604
 
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+id `500102`
 
-### 2147921734665472 — Fixed slot 604
+*No in-game name or description: the game has no player text for this skill.*
 
-id `500102` · JP 2147921734665472 · internal (CN) 宠物通用瞬移技能-行为树黑板传送
+## Helper skills
 
-**Cooldown: none**
+### 宠物大招瞬移 — helper (blink)
 
-**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+id `50004003`
 
-## Kibo Arena skills
+*No in-game name or description: the game has no player text for this skill.*
 
-### Rock Spike — Skill
+## Traits (fixed for this Kibo)
 
-id `5060011` · JP 岩錐 · internal (CN) 岩锥 · element Earth
+### Expert Hunter — Trait
 
-*Skill*  
-Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
-
-> Fires 3 stone spikes forward in succession, dealing Earth DMG equal to 20% of ATK per 1 spike to enemies hit.
-
-**Cooldown: Kibo 1 s / base 3 s / Kibo Arena 3 s / mounted 3 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 3 s · Kibo vs. CD: 3 s · mount CD: 3 s · self CD: 2 s · public CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
-|---|---|---|---|---|---|
-| `506001101` | `1#2000\|2#0\|3#0\|7#10000` | `1#2000\|2#0\|3#0\|7#10000` | `1#2000\|2#0\|3#0\|7#10000` | `1#2000\|2#0\|3#0\|7#10000` | `1#2000\|2#0\|3#0\|7#10000` |
-
-### Stone Throw — Skill
-
-id `5060012` · JP 投石 · internal (CN) 投石 · element Earth
-
-*Skill*  
-Throws floating rocks, dealing Earth DMG to enemies hit.
-
-> Throws 1 floating rock at the enemy, dealing Earth DMG equal to 160% of ATK on hit.
-
-**Cooldown: Kibo 8 s / base 8 s / Kibo Arena 8 s / mounted 5 s · GCD 2 s**
-
-**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 8 s · Kibo vs. CD: 8 s · mount CD: 5 s · self CD: 2 s · public CD: 2 s · GCD: 2 s · Kibo SP per attack: 110.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
-
-### Tail Smash — Arena Special
-
-id `50004005` · JP テイルスマッシュ · internal (CN) 尾锤击 · element Earth
-
-*Special Skill*  
-Slams the target area, dealing Earth DMG to nearby enemies.
-
-> Slams down on the target area, dealing up to 384% of ATK as Earth DMG to nearby enemies.
-
-**Cooldown: base 24 s / mounted 12 s · SP 100/510**
-
-**Logic** — logic type (6 = passive): 0 · CD: 24 s · mount CD: 12 s · SP cost: 100 · Kibo SP max: 510 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 |
-|---|---|
-| `500040013` | `1#38400\|2#0\|7#10000` |
-
-## Traits
-
-### Expert Hunter — Trait (fixed)
-
-id `5101305` · JP 熟練ハンター · internal (CN) 资深猎手
+id `5101305` · JP 熟練ハンター · internal 资深猎手
 
 Increases this Kibo's ATK by 15% when attacking a Broken enemy.
 
 > Increases this Kibo's ATK by 15% when attacking a Broken enemy.
 
-**Cooldown: — (passive)**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `510130501` | ChangeProperty | 暴脾气 (攻击Break的敌人时，攻击增加30%。) | -0.001 s | maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, checkType OnCalculateDamage, elementType ChangePropertyElement | `1#1500\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `510130501` | `1#1500\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
-[trait page / other Kibo with it](../traits/Expert_Hunter.md)
+[other Kibo with this trait](../traits/Expert_Hunter.md)
 
-### Trait — Arena Trait (fixed)
+## Factors listed for this Kibo
 
-id `51020042` · JP 特性 · internal (CN) 重锤
-
-*Trait*  
-Deals more DMG to enemies under crowd control. Continuously restores this Kibo's Energy while off-field.
-
-> Deals 40% more DMG to enemies under crowd control. While off-field, restores 25 own Energy per second.
-
-**Cooldown: — (passive)**
-
-**Logic** — logic type (6 = passive): 6 · GCD: 6 s · target type: 3 · lock range: 20.0 · validity condition: 3 · cast priority: 4
-
-**Element values** (valueParam `key#value`, values usually ×1/10000)
-
-| element | Lv1 |
-|---|---|
-| `510200422` | `1#4000\|2#0\|7#10000` |
-
-[trait page / other Kibo with it](../traits/Trait.md)
-
-## Factors
+*From the `pet` table. Factors can also come from mutation; see [all factors](../factors/README.md).*
 
 - Shiny factor pool: [All-Powerful](../factors/All-Powerful.md) (`533821`)
 - Shiny factor pool: [Shrewd](../factors/Shrewd.md) (`533815`)
@@ -315,18 +232,9 @@ Deals more DMG to enemies under crowd control. Continuously restores this Kibo's
 - Recommended: [Formidable I](../factors/Formidable_I.md) (`533034`)
 - Recommended: [Formidable II](../factors/Formidable_II.md) (`533035`)
 - Recommended: [Formidable III](../factors/Formidable_III.md) (`533036`)
-- Recommended: [Compassionate I](../factors/Compassionate_I.md) (`533082`)
-- Recommended: [Compassionate II](../factors/Compassionate_II.md) (`533083`)
-- Recommended: [Compassionate III](../factors/Compassionate_III.md) (`533084`)
+- Recommended: [Gentle I](../factors/Gentle_I_533082.md) (`533082`)
+- Recommended: [Gentle II](../factors/Gentle_II_533083.md) (`533083`)
+- Recommended: [Gentle III](../factors/Gentle_III_533084.md) (`533084`)
 - Recommended: [Vigorous I](../factors/Vigorous_I.md) (`533085`)
 - Recommended: [Vigorous II](../factors/Vigorous_II.md) (`533086`)
 - Recommended: [Vigorous III](../factors/Vigorous_III.md) (`533087`)
-
-## Skill level unlocks (pet_skill)
-
-| pet Lv | skill Lv |
-|---|---|
-| 21 | 2 |
-| 41 | 3 |
-| 61 | 4 |
-| 81 | 5 |

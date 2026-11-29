@@ -4,22 +4,22 @@
 
 ## Holy Punishment
 
-id `520171` · JP 聖なる懲戒 · internal (CN) 神圣惩戒
+id `520171` · JP 聖なる懲戒 · internal 神圣惩戒
 
 Enemies hit by its Kibo Special Skill take 1.4% more Light DMG for 24s. Max 10 stacks.
 
 > Enemies hit by its Kibo Special Skill take 1.4% more Light DMG for 24s. Max 10 stacks.
 
-**Cooldown: — (passive) · Duration (text): 24 s**
+**Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
 
-**Element values** (valueParam `key#value`, values usually ×1/10000)
+| element | type | developer name | duration | other fields | Lv1 values |
+|---|---|---|---|---|---|
+| `520171002` | ChangeProperty | 降低被专属技能命中的敌人光属性抗性4.3%，最多叠加10层，持续5S， | 24 s | maxCount -1, combineType Overlying, combineNumber 10, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#-140\|2#0` |
 
-| element | Lv1 |
-|---|---|
-| `520171002` | `1#-140\|2#0` |
+*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
 
 ## Kibo with this trait
 
-- [Royle](../kibo/Royle.md) — Trait
+- [Royle](../kibo/Royle.md) — fixed trait
