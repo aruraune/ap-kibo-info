@@ -26,13 +26,19 @@ Attacks enemies for Fire DMG.
 
 **Cooldown in battle:** 24 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `500215001` | Damage | 【正式】炎豹-专属1-爆破爪 (70%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#54290\|2#0\|7#10000` | `1#65150\|2#0\|7#10000` | `1#81440\|2#0\|7#10000` | `1#97730\|2#0\|7#10000` | `1#108590\|2#0\|7#10000` |
+- `500215001` **Damage** — 【正式】炎豹-专属1-爆破爪 (70%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(54290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#54290\|2#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*(65150*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65150\|2#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*(81440*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#81440\|2#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*(97730*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#97730\|2#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*(108590*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#108590\|2#0\|7#10000` |
 
 ## Skills
 
@@ -54,17 +60,67 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
 **Cooldown in battle:** 10 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `50100501` | Damage | 【正式】分裂大火球-爆炸伤害 (25%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1310\|2#0\|3#0\|7#10000` | `1#1570\|2#0\|3#0\|7#10000` | `1#1970\|2#0\|3#0\|7#10000` | `1#2360\|2#0\|3#0\|7#10000` | `1#2620\|2#0\|3#0\|7#10000` |
-| `50100502` | Damage | 【正式】分裂大火球-小火球爆炸伤害 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1570\|2#0\|3#0\|7#10000` | `1#1890\|2#0\|3#0\|7#10000` | `1#2360\|2#0\|3#0\|7#10000` | `1#2830\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` |
-| `50100503` | Damage | 【正式】分裂大火球-碰撞伤害 (25%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1050\|2#0\|3#0\|7#10000` | `1#1260\|2#0\|3#0\|7#10000` | `1#1570\|2#0\|3#0\|7#10000` | `1#1890\|2#0\|3#0\|7#10000` | `1#2100\|2#0\|3#0\|7#10000` |
-| `50100504` | Damage | 【正式】分裂大火球-分裂火球碰撞伤害 (25%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1310\|2#0\|3#0\|7#10000` | `1#1570\|2#0\|3#0\|7#10000` | `1#1970\|2#0\|3#0\|7#10000` | `1#2360\|2#0\|3#0\|7#10000` | `1#2620\|2#0\|3#0\|7#10000` |
-| `50701316` | Damage | 【正式】焰弹连发-伤害 (35%-火属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#3500\|2#0\|3#0\|7#10000` | `1#4200\|2#0\|3#0\|7#10000` | `1#5240\|2#0\|3#0\|7#10000` | `1#6290\|2#0\|3#0\|7#10000` | `1#6990\|2#0\|3#0\|7#10000` |
+- `50100501` **Damage** — 【正式】分裂大火球-爆炸伤害 (25%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(1310*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1310\|2#0\|3#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*(1570*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1570\|2#0\|3#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*(1970*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1970\|2#0\|3#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*(2360*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2360\|2#0\|3#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*(2620*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2620\|2#0\|3#0\|7#10000` |
+
+- `50100502` **Damage** — 【正式】分裂大火球-小火球爆炸伤害 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(1570*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1570\|2#0\|3#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*(1890*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1890\|2#0\|3#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*(2360*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2360\|2#0\|3#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*(2830*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2830\|2#0\|3#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*(3150*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3150\|2#0\|3#0\|7#10000` |
+
+- `50100503` **Damage** — 【正式】分裂大火球-碰撞伤害 (25%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(1050*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1050\|2#0\|3#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*(1260*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1260\|2#0\|3#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*(1570*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1570\|2#0\|3#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*(1890*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1890\|2#0\|3#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*(2100*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2100\|2#0\|3#0\|7#10000` |
+
+- `50100504` **Damage** — 【正式】分裂大火球-分裂火球碰撞伤害 (25%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(1310*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1310\|2#0\|3#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*(1570*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1570\|2#0\|3#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*(1970*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1970\|2#0\|3#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*(2360*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2360\|2#0\|3#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*(2620*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2620\|2#0\|3#0\|7#10000` |
+
+- `50701316` **Damage** — 【正式】焰弹连发-伤害 (35%-火属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*3500)/10000` | `1#3500\|2#0\|3#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*4200)/10000` | `1#4200\|2#0\|3#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*5240)/10000` | `1#5240\|2#0\|3#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*6290)/10000` | `1#6290\|2#0\|3#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*6990)/10000` | `1#6990\|2#0\|3#0\|7#10000` |
 
 ### Blazing Explosion — Skill
 
@@ -84,14 +140,31 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
 **Cooldown in battle:** 10 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `50101203` | Damage | 【正式】圆环炎爆冲击-伤害 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1050\|2#0\|3#0\|7#10000` | `1#1260\|2#0\|3#0\|7#10000` | `1#1570\|2#0\|3#0\|7#10000` | `1#1890\|2#0\|3#0\|7#10000` | `1#2100\|2#0\|3#0\|7#10000` |
-| `50101204` | Damage | 【正式】圆环炎爆冲击-大圈伤害 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1570\|2#0\|3#0\|7#10000` | `1#1890\|2#0\|3#0\|7#10000` | `1#2360\|2#0\|3#0\|7#10000` | `1#2830\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` |
+- `50101203` **Damage** — 【正式】圆环炎爆冲击-伤害 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*1050)/10000` | `1#1050\|2#0\|3#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*1260)/10000` | `1#1260\|2#0\|3#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*1570)/10000` | `1#1570\|2#0\|3#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*1890)/10000` | `1#1890\|2#0\|3#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*2100)/10000` | `1#2100\|2#0\|3#0\|7#10000` |
+
+- `50101204` **Damage** — 【正式】圆环炎爆冲击-大圈伤害 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*1570)/10000` | `1#1570\|2#0\|3#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*1890)/10000` | `1#1890\|2#0\|3#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*2360)/10000` | `1#2360\|2#0\|3#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*2830)/10000` | `1#2830\|2#0\|3#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*3150)/10000` | `1#3150\|2#0\|3#0\|7#10000` |
 
 ## Co-op Attack
 
@@ -113,13 +186,19 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `500215000` | Damage | 合击技能（击破break）伤害 (单次触发，对目标造成[类型]伤害) | n/a | combineType Cover, combineNumber -1, elementType DamageElement | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
+- `500215000` **Damage** — 合击技能（击破break）伤害 (单次触发，对目标造成[类型]伤害) · combineType Cover, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(25110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25110\|2#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*(35160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35160\|2#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*(45200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#45200\|2#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*(55250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55250\|2#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*(65290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65290\|2#0\|7#10000` |
 
 ## World / fixed-slot skills
 
@@ -197,13 +276,13 @@ Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG e
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510122601` | Trigger | 引火 (特技伤害有30%概率施加燃烧。) | n/a | maxCount -1, combineType Cover, elementType TriggerElement | `1#0\|2#0` |
+- `510122601` **rigger** — 引火 (特技伤害有30%概率施加燃烧。) · maxCount -1, combineType Cover, elementType TriggerElement
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | -0.001 s |  | `1#0\|2#0` |
 
 [other Kibo with this trait](../traits/Flammable_Body.md)
 

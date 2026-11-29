@@ -38,13 +38,15 @@ For a short time, attacks continuously fire seeds at enemies, dealing Wood DMG o
 |---|---|
 | 1 | 131% |
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500518013` | Damage | 【正式】散射荆棘-子弹伤害 (77%-木属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#4300\|2#0\|7#10000` |
+- `500518013` **Damage** — 【正式】散射荆棘-子弹伤害 (77%-木属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(4300*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#4300\|2#0\|7#10000` |
 
 ## Thorn Field — Arena Special Skill
 
@@ -54,14 +56,22 @@ For a short time, attacks continuously fire seeds at enemies. On hit, deals Wood
 
 > For 12s, changes its attack to firing 3 seeds at enemies in succession. Each 1 seed deals Wood DMG equal to 43% of ATK on hit. Also inflicts 2 stacks of "Armor Break" (max 150 stacks, lasts 15s). "Armor Break": The target takes 1% more DMG.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500518013` | Damage | 【正式】散射荆棘-子弹伤害 (77%-木属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#4300\|2#0\|7#10000` |
-| `500518022` | ChangeProperty | 通用-可叠加的易伤 | 15 s | maxCount -1, combineType Overlying, combineNumber 150, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement | `1#-100\|2#0\|7#10000\|8#500518022\|9#-100` |
+- `500518013` **Damage** — 【正式】散射荆棘-子弹伤害 (77%-木属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(4300*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#4300\|2#0\|7#10000` |
+
+- `500518022` **ChangeProperty** — 通用-可叠加的易伤 · maxCount -1, combineType Overlying, combineNumber 150, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 115 `target.ELEMENT_LAYERS[H]*I`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 15 s | `target.ELEMENT_LAYERS[500518022]*-100` | `1#-100\|2#0\|7#10000\|8#500518022\|9#-100` |
 
 ## Trait — Arena Trait
 
@@ -71,12 +81,25 @@ Increases this Kibo's ATK based on its distance to the nearest enemy.
 
 > Increases own ATK based on distance to the nearest enemy. The farther away the enemy, the greater the increase, up to 30%.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510205181` | ChangeProperty | 远离敌人加攻-1 (攻击力上升10%) | -0.001 s | combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement | `1#1000\|2#0\|7#10000` |
-| `510205182` | ChangeProperty | 远离敌人加攻-2 (攻击力上升10%) | -0.001 s | combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement | `1#1000\|2#0\|7#10000` |
-| `510205183` | ChangeProperty | 远离敌人加攻-3 (攻击力上升10%) | -0.001 s | combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement | `1#1000\|2#0\|7#10000` |
+- `510205181` **ChangeProperty** — 远离敌人加攻-1 (攻击力上升10%) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `1000/10000` | `1#1000\|2#0\|7#10000` |
+
+- `510205182` **ChangeProperty** — 远离敌人加攻-2 (攻击力上升10%) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `1000/10000` | `1#1000\|2#0\|7#10000` |
+
+- `510205183` **ChangeProperty** — 远离敌人加攻-3 (攻击力上升10%) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `1000/10000` | `1#1000\|2#0\|7#10000` |

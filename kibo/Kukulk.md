@@ -28,15 +28,42 @@ Continuously pulls in enemies, dealing Wind DMG. On hit, gains "Wind Dance". "Wi
 
 **Cooldown in battle:** 30 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `500306001` | Damage | 【正式】库库 专属1-玩风 持续伤害 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#4870\|2#0\|7#10000` | `1#5840\|2#0\|7#10000` | `1#7300\|2#0\|7#10000` | `1#8760\|2#0\|7#10000` | `1#9730\|2#0\|7#10000` |
-| `500306003` | Damage | 【正式】库库 专属1-玩风 爆发 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#8510\|2#0\|7#10000` | `1#10220\|2#0\|7#10000` | `1#12770\|2#0\|7#10000` | `1#15330\|2#0\|7#10000` | `1#17030\|2#0\|7#10000` |
-| `500306010` | ChangeProperty | 命中加攻 | 16 s | combineType Overlying, combineNumber 15, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement | `1#120\|2#0\|7#10000` | `1#120\|2#0\|7#10000` | `1#120\|2#0\|7#10000` | `1#120\|2#0\|7#10000` | `1#120\|2#0\|7#10000` |
+- `500306001` **Damage** — 【正式】库库 专属1-玩风 持续伤害 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(4870*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#4870\|2#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*(5840*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#5840\|2#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*(7300*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#7300\|2#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*(8760*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#8760\|2#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*(9730*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#9730\|2#0\|7#10000` |
+
+- `500306003` **Damage** — 【正式】库库 专属1-玩风 爆发 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(8510*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#8510\|2#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*(10220*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#10220\|2#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*(12770*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#12770\|2#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*(15330*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#15330\|2#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*(17030*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#17030\|2#0\|7#10000` |
+
+- `500306010` **ChangeProperty** — 命中加攻 · combineType Overlying, combineNumber 15, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 16 s | `120/10000` | `1#120\|2#0\|7#10000` |
+  | 2 | 16 s | `120/10000` | `1#120\|2#0\|7#10000` |
+  | 3 | 16 s | `120/10000` | `1#120\|2#0\|7#10000` |
+  | 4 | 16 s | `120/10000` | `1#120\|2#0\|7#10000` |
+  | 5 | 16 s | `120/10000` | `1#120\|2#0\|7#10000` |
 
 ## Skills
 
@@ -58,14 +85,31 @@ Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing
 
 **Cooldown in battle:** 26 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `50403301` | Damage | 【正式】风神之眼-小龙卷伤害 (5%攻击) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1220\|2#0\|3#0\|7#10000` | `1#1470\|2#0\|3#0\|7#10000` | `1#1840\|2#0\|3#0\|7#10000` | `1#2200\|2#0\|3#0\|7#10000` | `1#2450\|2#0\|3#0\|7#10000` |
-| `50403302` | Damage | 【正式】风神之眼-大龙卷伤害 (5%攻击) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#920\|2#0\|3#0\|7#10000` | `1#1100\|2#0\|3#0\|7#10000` | `1#1380\|2#0\|3#0\|7#10000` | `1#1650\|2#0\|3#0\|7#10000` | `1#1840\|2#0\|3#0\|7#10000` |
+- `50403301` **Damage** — 【正式】风神之眼-小龙卷伤害 (5%攻击) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(1220*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1220\|2#0\|3#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*(1470*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1470\|2#0\|3#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*(1840*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1840\|2#0\|3#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*(2200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2200\|2#0\|3#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*(2450*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2450\|2#0\|3#0\|7#10000` |
+
+- `50403302` **Damage** — 【正式】风神之眼-大龙卷伤害 (5%攻击) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(920*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#920\|2#0\|3#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*(1100*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1100\|2#0\|3#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*(1380*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1380\|2#0\|3#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*(1650*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1650\|2#0\|3#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*(1840*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1840\|2#0\|3#0\|7#10000` |
 
 ### Water Shot Volley — Skill
 
@@ -85,13 +129,19 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 **Cooldown in battle:** 4 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `50201101` | Damage | 【正式】水弹L1-水弹伤害 (35%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#730\|2#0\|3#0\|7#10000` | `1#870\|2#0\|3#0\|7#10000` | `1#1090\|2#0\|3#0\|7#10000` | `1#1310\|2#0\|3#0\|7#10000` | `1#1460\|2#0\|3#0\|7#10000` |
+- `50201101` **Damage** — 【正式】水弹L1-水弹伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(730*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#730\|2#0\|3#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*(870*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#870\|2#0\|3#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*(1090*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1090\|2#0\|3#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*(1310*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1310\|2#0\|3#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*(1460*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1460\|2#0\|3#0\|7#10000` |
 
 ## Co-op Attack
 
@@ -113,13 +163,19 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `500306000` | Damage | 宠物合击技能伤害 + 击破break条 (单次触发，对目标造成[类型]伤害) | n/a | combineType Cover, combineNumber -1, elementType DamageElement | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
+- `500306000` **Damage** — 宠物合击技能伤害 + 击破break条 (单次触发，对目标造成[类型]伤害) · combineType Cover, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(25110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25110\|2#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*(35160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35160\|2#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*(45200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#45200\|2#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*(55250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55250\|2#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*(65290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65290\|2#0\|7#10000` |
 
 ## Mounted Skill
 
@@ -137,13 +193,15 @@ Dismounts on activation. Gathers a whirlwind that pulls in nearby enemies for 2.
 
 **Cooldown in battle:** 24 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500306011` | Damage | 【正式】坐骑技能 持续伤害 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#8880\|2#0\|7#10000` |
+- `500306011` **Damage** — 【正式】坐骑技能 持续伤害 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(8880*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#8880\|2#0\|7#10000` |
 
 ## World / fixed-slot skills
 
@@ -241,13 +299,13 @@ Gaining a Mark restores 1 Energy to this Kibo.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510150202` | Sp | 回复5点能量 | n/a | maxCount -1, combineType Cover, combineNumber -1, exitBattleClear True, elementType SpElement | `1#1\|2#0` |
+- `510150202` **Sp** — 回复5点能量 · maxCount -1, combineType Cover, combineNumber -1, exitBattleClear True, elementType SpElement
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | none |  | `1#1\|2#0` |
 
 [other Kibo with this trait](../traits/Charge_Sigil.md)
 

@@ -12,13 +12,14 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `520201028` | ChangeProperty | 冰河诅咒-冰元素抗性下降 (冰元素抗性下降【5%+超限强度/100*2%】，持续16秒) | 16 s | combineType Overlying, combineNumber 5, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#-1467\|2#-270\|7#10000\|8#-50` |
+- `520201028` **ChangeProperty** — 冰河诅咒-冰元素抗性下降 (冰元素抗性下降【5%+超限强度/100*2%】，持续16秒) · combineType Overlying, combineNumber 5, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 2061 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 16 s | `F_MIN(-270,(source.MASTERY[4]*-1467)/10000+-50)` | `1#-1467\|2#-270\|7#10000\|8#-50` |
 
 ## Kibo with this trait
 

@@ -26,15 +26,40 @@ Creates a ring of fire around self, dealing Fire DMG to enemies. Also increases 
 
 **Cooldown in battle:** 18 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `500007069` | Damage | 火灵偶-专属2-热情如火伤害 (35%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#30930\|2#0\|7#10000` | `1#37110\|2#0\|7#10000` | `1#46390\|2#0\|7#10000` | `1#55670\|2#0\|7#10000` | `1#61850\|2#0\|7#10000` |
-| `500007082` | ChangeProperty | 焰灵偶-专属2-热情如火buff-火属性伤害增加 (自身调谐强度*20%+10%) | 16 s | combineType Cover, combineNumber -1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#4000\|2#750\|7#10000\|8#150` | `1#5000\|2#900\|7#10000\|8#150` | `1#6533\|2#1130\|7#10000\|8#150` | `1#8000\|2#1350\|7#10000\|8#150` | `1#9000\|2#1500\|7#10000\|8#150` |
-| `500028003` | Damage | 伤害元素 (单次触发，对目标造成[类型]伤害) | n/a | combineType Cover, combineNumber -1, elementType DamageElement | `1#30930\|2#0\|7#10000` | `1#37110\|2#0\|7#10000` | `1#46390\|2#0\|7#10000` | `1#55670\|2#0\|7#10000` | `1#61850\|2#0\|7#10000` |
+- `500007069` **Damage** — 火灵偶-专属2-热情如火伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(30930*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#30930\|2#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*(37110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#37110\|2#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*(46390*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#46390\|2#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*(55670*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55670\|2#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*(61850*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#61850\|2#0\|7#10000` |
+
+- `500007082` **ChangeProperty** — 焰灵偶-专属2-热情如火buff-火属性伤害增加 (自身调谐强度*20%+10%) · combineType Cover, combineNumber -1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  - amount: formula 2061 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 16 s | `F_MIN(750,(source.MASTERY[4]*4000)/10000+150)` | `1#4000\|2#750\|7#10000\|8#150` |
+  | 2 | 16 s | `F_MIN(900,(source.MASTERY[4]*5000)/10000+150)` | `1#5000\|2#900\|7#10000\|8#150` |
+  | 3 | 16 s | `F_MIN(1130,(source.MASTERY[4]*6533)/10000+150)` | `1#6533\|2#1130\|7#10000\|8#150` |
+  | 4 | 16 s | `F_MIN(1350,(source.MASTERY[4]*8000)/10000+150)` | `1#8000\|2#1350\|7#10000\|8#150` |
+  | 5 | 16 s | `F_MIN(1500,(source.MASTERY[4]*9000)/10000+150)` | `1#9000\|2#1500\|7#10000\|8#150` |
+
+- `500028003` **Damage** — 伤害元素 (单次触发，对目标造成[类型]伤害) · combineType Cover, combineNumber -1, elementType DamageElement
+
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | none |  | `1#30930\|2#0\|7#10000` |
+  | 2 | none |  | `1#37110\|2#0\|7#10000` |
+  | 3 | none |  | `1#46390\|2#0\|7#10000` |
+  | 4 | none |  | `1#55670\|2#0\|7#10000` |
+  | 5 | none |  | `1#61850\|2#0\|7#10000` |
 
 ## Skills
 
@@ -56,14 +81,31 @@ Fires 2 small Fireballs into the air and sends them toward enemies in sequence. 
 
 **Cooldown in battle:** 1 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `50105201` | Damage | 【正式】分裂小火球-伤害 (35%-火属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1570\|2#0\|3#0\|7#10000` | `1#1890\|2#0\|3#0\|7#10000` | `1#2360\|2#0\|3#0\|7#10000` | `1#2830\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` |
-| `50105202` | Damage | 【正式】分裂小火球-分裂弹-伤害 (35%-火属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1050\|2#0\|3#0\|7#10000` | `1#1260\|2#0\|3#0\|7#10000` | `1#1570\|2#0\|3#0\|7#10000` | `1#1890\|2#0\|3#0\|7#10000` | `1#2100\|2#0\|3#0\|7#10000` |
+- `50105201` **Damage** — 【正式】分裂小火球-伤害 (35%-火属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*1570)/10000` | `1#1570\|2#0\|3#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*1890)/10000` | `1#1890\|2#0\|3#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*2360)/10000` | `1#2360\|2#0\|3#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*2830)/10000` | `1#2830\|2#0\|3#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*3150)/10000` | `1#3150\|2#0\|3#0\|7#10000` |
+
+- `50105202` **Damage** — 【正式】分裂小火球-分裂弹-伤害 (35%-火属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*1050)/10000` | `1#1050\|2#0\|3#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*1260)/10000` | `1#1260\|2#0\|3#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*1570)/10000` | `1#1570\|2#0\|3#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*1890)/10000` | `1#1890\|2#0\|3#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*2100)/10000` | `1#2100\|2#0\|3#0\|7#10000` |
 
 ### Meteor Smash — Skill
 
@@ -83,13 +125,19 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
 **Cooldown in battle:** 6 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `50106501` | Damage | 【正式】浮游炮陨石-爆炸伤害 (35%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#5240\|2#0\|3#0\|7#10000` | `1#6290\|2#0\|3#0\|7#10000` | `1#7870\|2#0\|3#0\|7#10000` | `1#9440\|2#0\|3#0\|7#10000` | `1#10490\|2#0\|3#0\|7#10000` |
+- `50106501` **Damage** — 【正式】浮游炮陨石-爆炸伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*5240)/10000` | `1#5240\|2#0\|3#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*6290)/10000` | `1#6290\|2#0\|3#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*7870)/10000` | `1#7870\|2#0\|3#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*9440)/10000` | `1#9440\|2#0\|3#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*10490)/10000` | `1#10490\|2#0\|3#0\|7#10000` |
 
 ## Co-op Attack
 
@@ -111,13 +159,19 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `500007012` | Damage | 宠物炽焰灵偶合击技能（击破break）伤害 (单次触发，对目标造成[类型]伤害) | n/a | combineType Cover, combineNumber -1, elementType DamageElement | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
+- `500007012` **Damage** — 宠物炽焰灵偶合击技能（击破break）伤害 (单次触发，对目标造成[类型]伤害) · combineType Cover, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(25110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25110\|2#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*(35160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35160\|2#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*(45200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#45200\|2#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*(55250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55250\|2#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*(65290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65290\|2#0\|7#10000` |
 
 ## World / fixed-slot skills
 
@@ -207,13 +261,14 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510130201` | ChangeProperty | 自身与搭档角色能量回复增幅增加12%。 | -0.001 s | combineType Cover, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement | `1#1200\|2#0` |
+- `510130201` **ChangeProperty** — 自身与搭档角色能量回复增幅增加12%。 · combineType Cover, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `1200` | `1#1200\|2#0` |
 
 [other Kibo with this trait](../traits/Energy_Body.md)
 

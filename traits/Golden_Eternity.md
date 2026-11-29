@@ -12,13 +12,15 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `520184008` | Damage | 被动-黄金丰穗-治疗效果 | n/a | combineType Cover, elementType DamageElement | `1#3000\|2#0` |
+- `520184008` **Damage** — 被动-黄金丰穗-治疗效果 · combineType Cover, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.MAXHP[0]*3000)/10000` | `1#3000\|2#0` |
 
 ## Kibo with this trait
 

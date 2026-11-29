@@ -34,14 +34,22 @@ Creates a field of frost, dealing Ice DMG to enemies and inflicting "Freeze". "F
 
 > Creates a field of frost, dealing Ice DMG equal to 235% of ATK and inflicting "Freeze" on enemies for 3s. "Freeze": The target cannot act.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500114049` | Damage | 【擂台】冰灵偶-专属2 (70%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#23500\|2#0\|7#10000` |
-| `500116054` | Control | 【擂台】冰灵仔-冰冻效果1秒 | n/a | combineType Cover, combineNumber 1, elementType ControlElement | `1#2000\|2#0\|7#10000` |
+- `500114049` **Damage** — 【擂台】冰灵偶-专属2 (70%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(23500*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#23500\|2#0\|7#10000` |
+
+- `500116054` **Control** — 【擂台】冰灵仔-冰冻效果1秒 · combineType Cover, combineNumber 1, elementType ControlElement
+  - duration ms: formula 5 `A`
+
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | 2 s |  | `1#2000\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -51,11 +59,17 @@ While on-field, increases the Energy Recovery Efficiency of allied Ice Kibo on t
 
 > While on-field, increases Energy Recovery Efficiency of allied Ice Kibo on the field by 20%. When near defeat, restores 300 Energy to allied Ice Kibo. While off-field, restores 25 own Energy per second.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510201164` | ChangeProperty | 【擂台】霜灵偶-能量充盈-加回能效果 (回能效率提升20%) | 2 s | combineType Overlying, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement | `1#2000\|2#0\|7#10000` |
-| `510201166` | Sp | 【擂台】霜灵偶-能量充盈-死亡回能 (立即加232点能量) | n/a | combineType Cover, elementType SpElement | `1#300\|2#0\|7#10000` |
+- `510201164` **ChangeProperty** — 【擂台】霜灵偶-能量充盈-加回能效果 (回能效率提升20%) · combineType Overlying, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 2 s | `2000` | `1#2000\|2#0\|7#10000` |
+
+- `510201166` **Sp** — 【擂台】霜灵偶-能量充盈-死亡回能 (立即加232点能量) · combineType Cover, elementType SpElement
+
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | none |  | `1#300\|2#0\|7#10000` |

@@ -16,13 +16,15 @@ When this Kibo uses its Kibo Special Skill, restores 2% of all allies' respectiv
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `532103002` | Damage | 全队恢复3%最大生命 | n/a | maxCount -1, combineType Cover, combineNumber -1, elementType DamageElement | `1#200\|2#0` |
+- `532103002` **Damage** — 全队恢复3%最大生命 · maxCount -1, combineType Cover, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 108 `(target.MAXHP[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(target.MAXHP[0]*200)/10000` | `1#200\|2#0` |
 
 ## Kibo that list it
 

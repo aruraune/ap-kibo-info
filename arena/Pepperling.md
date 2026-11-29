@@ -34,14 +34,22 @@ Deals Fire DMG to enemies and increases their Fire DMG Taken.
 
 > Flies up, then dives at enemies and crashes into the ground. On hit, deals Fire DMG equal to 208% of ATK and increases the Fire DMG enemies take by 20% for 16s.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500817006` | Damage | 【擂台】大招伤害-砸地 | n/a | combineType Cover, combineNumber -1, elementType DamageElement | `1#20800\|2#0\|7#10000` |
-| `500817007` | ChangeProperty | 【擂台】火元素抗性下降 (火元素抗性下降20%，持续16秒) | 16 s | combineType Cover, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#-2000\|2#0\|7#10000` |
+- `500817006` **Damage** — 【擂台】大招伤害-砸地 · combineType Cover, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*20800)/10000` | `1#20800\|2#0\|7#10000` |
+
+- `500817007` **ChangeProperty** — 【擂台】火元素抗性下降 (火元素抗性下降20%，持续16秒) · combineType Cover, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 16 s | `-2000` | `1#-2000\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 

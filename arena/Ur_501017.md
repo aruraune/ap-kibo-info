@@ -34,15 +34,30 @@ Roars and charges forward, dealing Ice DMG to enemies and inflicting "Freeze". "
 
 > Roars and charges forward, dealing Ice DMG equal to 514% of ATK to enemies and inflicting "Freeze" for 3s. "Freeze": The bearer cannot act.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500072012` | Damage | 【擂台】乌尔冲锋-吼叫伤害 (34.28%-冰属性-物理) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#19000\|2#0\|7#10000` |
-| `500072013` | Damage | 【擂台】乌尔冲锋-伤害 (34.28%-冰属性-物理) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#32400\|2#0\|7#10000` |
-| `500072014` | Control | 【擂台】乌尔-冰冻效果 (3s) | n/a | combineType Cover, combineNumber 1, elementType ControlElement | `1#3000\|2#0\|7#10000` |
+- `500072012` **Damage** — 【擂台】乌尔冲锋-吼叫伤害 (34.28%-冰属性-物理) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*19000)/10000` | `1#19000\|2#0\|7#10000` |
+
+- `500072013` **Damage** — 【擂台】乌尔冲锋-伤害 (34.28%-冰属性-物理) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*32400)/10000` | `1#32400\|2#0\|7#10000` |
+
+- `500072014` **Control** — 【擂台】乌尔-冰冻效果 (3s) · combineType Cover, combineNumber 1, elementType ControlElement
+  - duration ms: formula 5 `A`
+
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | 3 s |  | `1#3000\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -52,10 +67,11 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
 
 > Increases own ATK by 10%. While off-field, restores 25 Energy to self every second.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510200721` | ChangeProperty | 【擂台】乌尔-攻击力提升 (22%) | -0.001 s | combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement | `1#1000\|2#0\|7#10000` |
+- `510200721` **ChangeProperty** — 【擂台】乌尔-攻击力提升 (22%) · combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `1000/10000` | `1#1000\|2#0\|7#10000` |

@@ -26,19 +26,91 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 
 **Cooldown in battle:** 24 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `500815001` | Damage | 专属1-终结段-7/7-额外伤害 (MIN(35%,70%*敌方已损失生命)) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1600\|2#18320` | `1#2000\|2#21990` | `1#2400\|2#27490` | `1#2800\|2#32980` | `1#3200\|2#36650` |
-| `500815002` | Damage | 专属1-终结段-6/7-基础伤害 (25%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#12220\|2#0` | `1#14660\|2#0` | `1#18320\|2#0` | `1#21990\|2#0` | `1#24430\|2#0` |
-| `500815004` | Damage | 专属1-中间连段-弱-2/7-基础伤害 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#12220\|2#0` | `1#14660\|2#0` | `1#18320\|2#0` | `1#21990\|2#0` | `1#24430\|2#0` |
-| `500815005` | Damage | 专属1-中间连段-强-4/7-基础伤害 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#12220\|2#0` | `1#14660\|2#0` | `1#18320\|2#0` | `1#21990\|2#0` | `1#24430\|2#0` |
-| `500815007` | Damage | 专属1-中间连段-弱-1/7-基础伤害 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#12220\|2#0` | `1#14660\|2#0` | `1#18320\|2#0` | `1#21990\|2#0` | `1#24430\|2#0` |
-| `500815008` | Damage | 专属1-中间连段-弱-3/7-基础伤害 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#12220\|2#0` | `1#14660\|2#0` | `1#18320\|2#0` | `1#21990\|2#0` | `1#24430\|2#0` |
-| `500815009` | Damage | 专属1-中间连段-弱-5/7-基础伤害 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#10180\|2#0` | `1#12220\|2#0` | `1#15270\|2#0` | `1#18320\|2#0` | `1#20360\|2#0` |
+- `500815001` **Damage** — 专属1-终结段-7/7-额外伤害 (MIN(35%,70%*敌方已损失生命)) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 50081601 `F_MIN((self.ATK[0]*B)/10000,(target.MAXHP[0]-target.CURRENT_HEALTH)*A/10000)`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `F_MIN((self.ATK[0]*18320)/10000,(target.MAXHP[0]-target.CURRENT_HEALTH)*1600/10000)` | `1#1600\|2#18320` |
+  | 2 | none | `10000/10000` | `F_MIN((self.ATK[0]*21990)/10000,(target.MAXHP[0]-target.CURRENT_HEALTH)*2000/10000)` | `1#2000\|2#21990` |
+  | 3 | none | `10000/10000` | `F_MIN((self.ATK[0]*27490)/10000,(target.MAXHP[0]-target.CURRENT_HEALTH)*2400/10000)` | `1#2400\|2#27490` |
+  | 4 | none | `10000/10000` | `F_MIN((self.ATK[0]*32980)/10000,(target.MAXHP[0]-target.CURRENT_HEALTH)*2800/10000)` | `1#2800\|2#32980` |
+  | 5 | none | `10000/10000` | `F_MIN((self.ATK[0]*36650)/10000,(target.MAXHP[0]-target.CURRENT_HEALTH)*3200/10000)` | `1#3200\|2#36650` |
+
+- `500815002` **Damage** — 专属1-终结段-6/7-基础伤害 (25%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*12220)/10000` | `1#12220\|2#0` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*14660)/10000` | `1#14660\|2#0` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*18320)/10000` | `1#18320\|2#0` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*21990)/10000` | `1#21990\|2#0` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*24430)/10000` | `1#24430\|2#0` |
+
+- `500815004` **Damage** — 专属1-中间连段-弱-2/7-基础伤害 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*12220)/10000` | `1#12220\|2#0` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*14660)/10000` | `1#14660\|2#0` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*18320)/10000` | `1#18320\|2#0` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*21990)/10000` | `1#21990\|2#0` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*24430)/10000` | `1#24430\|2#0` |
+
+- `500815005` **Damage** — 专属1-中间连段-强-4/7-基础伤害 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*12220)/10000` | `1#12220\|2#0` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*14660)/10000` | `1#14660\|2#0` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*18320)/10000` | `1#18320\|2#0` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*21990)/10000` | `1#21990\|2#0` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*24430)/10000` | `1#24430\|2#0` |
+
+- `500815007` **Damage** — 专属1-中间连段-弱-1/7-基础伤害 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*12220)/10000` | `1#12220\|2#0` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*14660)/10000` | `1#14660\|2#0` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*18320)/10000` | `1#18320\|2#0` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*21990)/10000` | `1#21990\|2#0` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*24430)/10000` | `1#24430\|2#0` |
+
+- `500815008` **Damage** — 专属1-中间连段-弱-3/7-基础伤害 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*12220)/10000` | `1#12220\|2#0` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*14660)/10000` | `1#14660\|2#0` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*18320)/10000` | `1#18320\|2#0` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*21990)/10000` | `1#21990\|2#0` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*24430)/10000` | `1#24430\|2#0` |
+
+- `500815009` **Damage** — 专属1-中间连段-弱-5/7-基础伤害 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*10180)/10000` | `1#10180\|2#0` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*12220)/10000` | `1#12220\|2#0` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*15270)/10000` | `1#15270\|2#0` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*18320)/10000` | `1#18320\|2#0` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*20360)/10000` | `1#20360\|2#0` |
 
 ## Skills
 
@@ -60,13 +132,19 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
 **Cooldown in battle:** 8 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `50701354` | Damage | 【正式】暗魂影爆阵-伤害 (35%-暗属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#5240\|2#0\|3#0\|7#10000` | `1#6290\|2#0\|3#0\|7#10000` | `1#7870\|2#0\|3#0\|7#10000` | `1#9440\|2#0\|3#0\|7#10000` | `1#10490\|2#0\|3#0\|7#10000` |
+- `50701354` **Damage** — 【正式】暗魂影爆阵-伤害 (35%-暗属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(5240*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#5240\|2#0\|3#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*(6290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#6290\|2#0\|3#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*(7870*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#7870\|2#0\|3#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*(9440*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#9440\|2#0\|3#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*(10490*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#10490\|2#0\|3#0\|7#10000` |
 
 ### Shadow Slash — Skill
 
@@ -86,13 +164,19 @@ Slashes forward, dealing Dark DMG to enemies ahead.
 
 **Cooldown in battle:** 3 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `50701355` | Damage | 【正式】暗影斩-伤害 (35%-暗属性-物理) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#3930\|2#0\|3#0\|7#10000` | `1#4720\|2#0\|3#0\|7#10000` | `1#5900\|2#0\|3#0\|7#10000` | `1#7080\|2#0\|3#0\|7#10000` | `1#7870\|2#0\|3#0\|7#10000` |
+- `50701355` **Damage** — 【正式】暗影斩-伤害 (35%-暗属性-物理) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*3930)/10000` | `1#3930\|2#0\|3#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*4720)/10000` | `1#4720\|2#0\|3#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*5900)/10000` | `1#5900\|2#0\|3#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*7080)/10000` | `1#7080\|2#0\|3#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*7870)/10000` | `1#7870\|2#0\|3#0\|7#10000` |
 
 ## Co-op Attack
 
@@ -114,13 +198,19 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `500815006` | Damage | 宠物幽幽稻草人-合击技能（击破break）子弹 | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#25110\|2#0` | `1#35160\|2#0` | `1#45200\|2#0` | `1#55250\|2#0` | `1#65290\|2#0` |
+- `500815006` **Damage** — 宠物幽幽稻草人-合击技能（击破break）子弹 · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(25110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25110\|2#0` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*(35160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35160\|2#0` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*(45200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#45200\|2#0` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*(55250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55250\|2#0` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*(65290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65290\|2#0` |
 
 ## World / fixed-slot skills
 
@@ -216,13 +306,14 @@ Increases this Kibo's DEF Penetration by 12%.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510120801` | ChangeProperty | 利刃 (自身获得20%防御穿透) | -0.001 s | maxCount -1, combineType Cover, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement | `1#1200\|2#0` |
+- `510120801` **ChangeProperty** — 利刃 (自身获得20%防御穿透) · maxCount -1, combineType Cover, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `1200` | `1#1200\|2#0` |
 
 [other Kibo with this trait](../traits/Overflowing_Edge.md)
 

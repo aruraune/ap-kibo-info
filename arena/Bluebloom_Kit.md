@@ -34,13 +34,15 @@ Gathers flames and deals Fire DMG to enemies. While "Interwoven Bonds" is active
 
 > Condenses 1 spiritfox flame to attack enemies, dealing up to 60% of ATK as Fire DMG. While "Gathered Bonds" is active, fires 2 additional spiritfox flames for up to 120% of ATK as Fire DMG. "Gathered Bonds": Further increases Fire DMG dealt by 20%.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500609004` | Damage | 【擂台】火球-伤害 (35%-火属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#6000\|2#0\|7#10000` |
+- `500609004` **Damage** — 【擂台】火球-伤害 (35%-火属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*6000)/10000` | `1#6000\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 

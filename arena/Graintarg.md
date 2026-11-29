@@ -34,14 +34,21 @@ Fires wheat seeds, restoring Energy and HP to nearby allied Kibo. Also grants on
 
 > Fires wheat seeds that restore HP equal to 2% of this Kibo's Max HP and 18 Energy to nearby allied Kibo, a total of 5 times. Also grants on-field allied Kibo 1 stack of a buff that restores 10 of their own Energy per second while off-field (max 3 stacks).
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500421005` | Sp | 【擂台】粒粒大王-增加能量 (20) | n/a | maxCount 1, combineType Cover, combineNumber 1, elementType SpElement | `1#18\|2#0\|7#10000` |
-| `500421006` | Damage | 【擂台】粒粒大王-回复生命 (5%最大生命值) | n/a | maxCount 1, combineType Cover, combineNumber -1, elementType DamageElement | `1#200\|2#0\|7#10000` |
+- `500421005` **Sp** — 【擂台】粒粒大王-增加能量 (20) · maxCount 1, combineType Cover, combineNumber 1, elementType SpElement
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | none |  | `1#18\|2#0\|7#10000` |
+
+- `500421006` **Damage** — 【擂台】粒粒大王-回复生命 (5%最大生命值) · maxCount 1, combineType Cover, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 108 `(target.MAXHP[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(target.MAXHP[0]*200)/10000` | `1#200\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -51,10 +58,11 @@ While on-field, periodically restores Deployment Cost.
 
 > While on-field, restores 1 Deployment Cost every 15s.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510204211` | ChangeProperty | 【擂台】粒粒大王-生命值上升15% | -0.001 s | combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement | `1#2000\|2#0\|7#10000` |
+- `510204211` **ChangeProperty** — 【擂台】粒粒大王-生命值上升15% · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `2000/10000` | `1#2000\|2#0\|7#10000` |

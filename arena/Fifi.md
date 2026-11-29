@@ -34,13 +34,15 @@ Creates a ring of fire around self to deal Fire DMG to enemies, then changes the
 
 > Creates a ring of flame, dealing Fire DMG equal to 80% of ATK to nearby enemies. Then resonates with a Star Vessel to change the weather to "Scorching Sun" for 30s. "Scorching Sun": All Fire Kibo on the field deal 30% more Fire DMG. All other Kibo on the field take Fire DMG equal to 1% of their own Max HP every second.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500005079` | Damage | 【擂台】丸焰灵-专属2-热情如火伤害 (35%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#8000\|2#0\|7#10000` |
+- `500005079` **Damage** — 【擂台】丸焰灵-专属2-热情如火伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*8000)/10000` | `1#8000\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -50,11 +52,17 @@ While on-field, increases allied Fire Kibo's Energy Recovery Efficiency. When ne
 
 > While on-field, increases Energy Recovery Efficiency of allied Fire Kibo on the field by 20%. When near defeat, restores 300 Energy to allied Fire Kibo. While off-field, restores 25 own Energy per second. At the start of combat, also restores 20 own Energy per second for 10s.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510200072` | ChangeProperty | 【擂台】焰灵偶-能量充盈-加回能效果 (回能效率提升43%) | 2 s | combineType Overlying, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement | `1#2000\|2#0\|7#10000` |
-| `510200075` | Sp | 【擂台】焰灵偶-能量充盈-死亡回能 (立即加232点能量) | n/a | combineType Cover, elementType SpElement | `1#300\|2#0\|7#10000` |
+- `510200072` **ChangeProperty** — 【擂台】焰灵偶-能量充盈-加回能效果 (回能效率提升43%) · combineType Overlying, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 2 s | `2000` | `1#2000\|2#0\|7#10000` |
+
+- `510200075` **Sp** — 【擂台】焰灵偶-能量充盈-死亡回能 (立即加232点能量) · combineType Cover, elementType SpElement
+
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | none |  | `1#300\|2#0\|7#10000` |

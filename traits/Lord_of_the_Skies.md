@@ -12,14 +12,9 @@ When using a Kibo Special Skill, increases this Kibo's DEF Penetration by 18% fo
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510161704` | ? | (no config asset) |  |  | `1#1800\|2#0` |
-
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
-
+- `510161704`: no config asset
 ## Kibo with this trait
 
 - [Griffa](../kibo/Griffa.md) — fixed trait

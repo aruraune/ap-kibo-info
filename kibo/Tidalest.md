@@ -28,15 +28,43 @@ Restores HP to all allies. Water allies gain increased Healing Received. Grants 
 
 **Cooldown in battle:** 24 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `500004023` | Damage | 涌泉激荡-恢复 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#340\|2#0\|7#10000` | `1#410\|2#0\|7#10000` | `1#510\|2#0\|7#10000` | `1#610\|2#0\|7#10000` | `1#680\|2#0\|7#10000` |
-| `500004024` | Shield | 护盾 (5%最大生命值) | n/a | combineType Cover, combineNumber -1, elementType ShieldElement | `1#230\|2#10000\|7#10000` | `1#260\|2#10000\|7#10000` | `1#300\|2#10000\|7#10000` | `1#340\|2#10000\|7#10000` | `1#380\|2#10000\|7#10000` |
-| `500004025` | Damage | 涌泉激荡-持续恢复 (5%最大生命值) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#70\|2#0\|7#10000` | `1#80\|2#0\|7#10000` | `1#100\|2#0\|7#10000` | `1#120\|2#0\|7#10000` | `1#140\|2#0\|7#10000` |
+- `500004023` **Damage** — 涌泉激荡-恢复 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.MAXHP[0]*340)/10000` | `1#340\|2#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.MAXHP[0]*410)/10000` | `1#410\|2#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.MAXHP[0]*510)/10000` | `1#510\|2#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.MAXHP[0]*610)/10000` | `1#610\|2#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.MAXHP[0]*680)/10000` | `1#680\|2#0\|7#10000` |
+
+- `500004024` **Shield** — 护盾 (5%最大生命值) · combineType Cover, combineNumber -1, elementType ShieldElement
+  - duration ms: formula 12 `B`
+  - baseIntParams[0]: formula 108 `(target.MAXHP[0]*A)/10000`
+
+  | Lv | duration | baseIntParams[0] | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `(target.MAXHP[0]*230)/10000` | `1#230\|2#10000\|7#10000` |
+  | 2 | 10 s | `(target.MAXHP[0]*260)/10000` | `1#260\|2#10000\|7#10000` |
+  | 3 | 10 s | `(target.MAXHP[0]*300)/10000` | `1#300\|2#10000\|7#10000` |
+  | 4 | 10 s | `(target.MAXHP[0]*340)/10000` | `1#340\|2#10000\|7#10000` |
+  | 5 | 10 s | `(target.MAXHP[0]*380)/10000` | `1#380\|2#10000\|7#10000` |
+
+- `500004025` **Damage** — 涌泉激荡-持续恢复 (5%最大生命值) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.MAXHP[0]*70)/10000` | `1#70\|2#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.MAXHP[0]*80)/10000` | `1#80\|2#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.MAXHP[0]*100)/10000` | `1#100\|2#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.MAXHP[0]*120)/10000` | `1#120\|2#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.MAXHP[0]*140)/10000` | `1#140\|2#0\|7#10000` |
 
 ## Skills
 
@@ -58,13 +86,19 @@ Fires several small bubbles at enemies, dealing Water DMG and reducing ATK.
 
 **Cooldown in battle:** 6 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `50216201` | Damage | 【正式】水泡浮游炮L1-泡泡伤害 (17%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#530\|2#0\|3#0\|7#10000` | `1#640\|2#0\|3#0\|7#10000` | `1#800\|2#0\|3#0\|7#10000` | `1#960\|2#0\|3#0\|7#10000` | `1#1060\|2#0\|3#0\|7#10000` |
+- `50216201` **Damage** — 【正式】水泡浮游炮L1-泡泡伤害 (17%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(530*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#530\|2#0\|3#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*(640*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#640\|2#0\|3#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*(800*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#800\|2#0\|3#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*(960*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#960\|2#0\|3#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*(1060*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1060\|2#0\|3#0\|7#10000` |
 
 ### Water Shot Jet — Skill
 
@@ -84,13 +118,19 @@ Rapidly fires Water Orbs at enemies, dealing Water DMG.
 
 **Cooldown in battle:** 1 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `50215201` | Damage | 【正式】水弹浮游炮L2-水弹伤害 (35%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#870\|2#0\|3#0\|7#10000` | `1#1050\|2#0\|3#0\|7#10000` | `1#1310\|2#0\|3#0\|7#10000` | `1#1570\|2#0\|3#0\|7#10000` | `1#1750\|2#0\|3#0\|7#10000` |
+- `50215201` **Damage** — 【正式】水弹浮游炮L2-水弹伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(870*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#870\|2#0\|3#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*(1050*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1050\|2#0\|3#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*(1310*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1310\|2#0\|3#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*(1570*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1570\|2#0\|3#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*(1750*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1750\|2#0\|3#0\|7#10000` |
 
 ## Co-op Attack
 
@@ -112,13 +152,19 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `500004030` | Damage | 苍波灵偶合击技能 | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
+- `500004030` **Damage** — 苍波灵偶合击技能 · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(25110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25110\|2#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*(35160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35160\|2#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*(45200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#45200\|2#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*(55250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55250\|2#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*(65290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65290\|2#0\|7#10000` |
 
 ## World / fixed-slot skills
 
@@ -196,13 +242,13 @@ Every 20s, removes 1 damage-over-time effect each from this Kibo and partner.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510140401` | Trigger | 流体生物 (每20秒，移除自身及搭档1个负面效果。) | n/a | maxCount -1, combineType Cover, elementType TriggerElement | `1#0\|2#0` |
+- `510140401` **rigger** — 流体生物 (每20秒，移除自身及搭档1个负面效果。) · maxCount -1, combineType Cover, elementType TriggerElement
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | -0.001 s |  | `1#0\|2#0` |
 
 [other Kibo with this trait](../traits/Self-Cleansing.md)
 

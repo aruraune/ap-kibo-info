@@ -34,13 +34,15 @@ Attacks enemies for Fire DMG.
 
 > Fires 5 Fireballs ahead in succession, dealing Fire DMG equal to 165% of ATK per 1 Fireball that hits.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500748032` | Damage | 【擂台】糖鸟专属 召唤伤害 | n/a | combineType Cover, combineNumber -1, elementType DamageElement | `1#16500\|2#0\|7#10000` |
+- `500748032` **Damage** — 【擂台】糖鸟专属 召唤伤害 · combineType Cover, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(16500*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#16500\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -50,10 +52,11 @@ Increases DMG dealt to enemies each time it deals DMG. Can stack.
 
 > Each time it deals DMG, increases DMG dealt to enemies by 3% (lasts 10s, max 10 stacks).
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510274802` | ChangeProperty | 【擂台】糖鸟-造成伤害叠加增伤5%，最多10层，持续10秒； | 10 s | maxCount -1, combineType Overlying, combineNumber 10, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement | `1#300\|2#0\|7#10000` |
+- `510274802` **ChangeProperty** — 【擂台】糖鸟-造成伤害叠加增伤5%，最多10层，持续10秒； · maxCount -1, combineType Overlying, combineNumber 10, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `300` | `1#300\|2#0\|7#10000` |

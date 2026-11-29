@@ -16,13 +16,14 @@ When gaining a Lightning Mark, increases this Kibo's ATK by 13.5% for 16s.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `536016001` | ChangeProperty | 电磁风暴 (雷元素伤害的超限会心+20%) | 16 s | maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement | `1#1350\|2#0` |
+- `536016001` **ChangeProperty** — 电磁风暴 (雷元素伤害的超限会心+20%) · maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 16 s | `1350/10000` | `1#1350\|2#0` |
 
 ## Kibo that list it
 

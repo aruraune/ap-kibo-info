@@ -16,13 +16,14 @@ Increases this Kibo's Kibo Special Skill CRIT Rate by 20%.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `532040001` | ChangeProperty | 攻-锋芒Ⅲ (【职业因子】特技伤害的暴击率提升8%) | -0.001 s | maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, checkType Away, elementType ChangePropertyElement | `1#2000\|2#0` |
+- `532040001` **ChangeProperty** — 攻-锋芒Ⅲ (【职业因子】特技伤害的暴击率提升8%) · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, checkType Away, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `2000` | `1#2000\|2#0` |
 
 ## Kibo that list it
 

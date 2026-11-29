@@ -12,15 +12,28 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510160902` | ChangeProperty | 攻击增加1%，叠加10层 | 10 s | maxCount -1, combineType Overlying, combineNumber 10, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement | `1#50\|2#0` |
-| `510160903` | ChangeProperty | 暗抗降低1%，叠加10层 | 10 s | maxCount -1, combineType Overlying, combineNumber 10, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#-40\|2#0` |
-| `510160904` | ChangeProperty | 火抗降低1%，叠加10层 | 10 s | maxCount -1, combineType Overlying, combineNumber 10, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#-40\|2#0` |
+- `510160902` **ChangeProperty** — 攻击增加1%，叠加10层 · maxCount -1, combineType Overlying, combineNumber 10, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `50/10000` | `1#50\|2#0` |
+
+- `510160903` **ChangeProperty** — 暗抗降低1%，叠加10层 · maxCount -1, combineType Overlying, combineNumber 10, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `-40` | `1#-40\|2#0` |
+
+- `510160904` **ChangeProperty** — 火抗降低1%，叠加10层 · maxCount -1, combineType Overlying, combineNumber 10, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `-40` | `1#-40\|2#0` |
 
 ## Kibo with this trait
 

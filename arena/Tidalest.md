@@ -34,14 +34,23 @@ Restores HP to allied Kibo on the field, then changes the weather to "Rain". "Ra
 
 > Creates 1 ripple that heals on-field allied Kibo for 50% of this Kibo's ATK, then restores HP equal to 1% of own Max HP every 2s for 10s. Then resonates with the Star Vessel to change the weather to "Overcast Rain" for 30s. "Overcast Rain": Increases Water DMG dealt by all on-field Water Kibo by 30% and applies "Soaked" to all on-field Kibo every second. "Soaked": A general Water effect. Some Kibo can use it to trigger other powerful effects.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500004038` | Damage | 【擂台】涌泉激荡-持续恢复 (2%最大生命值) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#100\|2#0\|7#10000` |
-| `500004039` | Damage | 【擂台】涌泉激荡-恢复 (122%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#5000\|2#0\|7#10000` |
+- `500004038` **Damage** — 【擂台】涌泉激荡-持续恢复 (2%最大生命值) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 108 `(target.MAXHP[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(target.MAXHP[0]*100)/10000` | `1#100\|2#0\|7#10000` |
+
+- `500004039` **Damage** — 【擂台】涌泉激荡-恢复 (122%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*5000)/10000` | `1#5000\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -51,11 +60,17 @@ While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the
 
 > While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the field by 20%. When near defeat, restores 300 Energy to allied Water Kibo. While off-field, restores 25 own Energy per second. At the start of combat, also restores 20 own Energy per second for 10s.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510200041` | ChangeProperty | 【擂台】汐灵偶-能量充盈-加回能效果 (水属性奇波回能效率提升20%) | 2 s | combineType Overlying, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement | `1#2000\|2#0\|7#10000` |
-| `510200042` | Sp | 【擂台】汐灵偶-能量充盈-死亡回能 (立即加300点能量) | n/a | combineType Cover, elementType SpElement | `1#300\|2#0\|7#10000` |
+- `510200041` **ChangeProperty** — 【擂台】汐灵偶-能量充盈-加回能效果 (水属性奇波回能效率提升20%) · combineType Overlying, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 2 s | `2000` | `1#2000\|2#0\|7#10000` |
+
+- `510200042` **Sp** — 【擂台】汐灵偶-能量充盈-死亡回能 (立即加300点能量) · combineType Cover, elementType SpElement
+
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | none |  | `1#300\|2#0\|7#10000` |

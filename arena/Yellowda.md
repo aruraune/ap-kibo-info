@@ -34,13 +34,15 @@ Charges in the air, then dashes forward, dealing Light DMG to enemies along the 
 
 > Charges up in midair, then rushes forward, dealing Light DMG equal to 635% of ATK to enemies in its path.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500932002` | Damage | 【擂台】耶罗达-专属-光弹齐发-第一段伤害 (伤害基板) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#63500\|2#0` |
+- `500932002` **Damage** — 【擂台】耶罗达-专属-光弹齐发-第一段伤害 (伤害基板) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*63500)/10000` | `1#63500\|2#0` |
 
 ## Trait — Arena Trait
 

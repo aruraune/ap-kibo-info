@@ -16,13 +16,19 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `506001101` | Damage | 【擂台】岩锥-伤害 (20%-地属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#2000\|2#0\|3#0\|7#10000` | `1#2000\|2#0\|3#0\|7#10000` | `1#2000\|2#0\|3#0\|7#10000` | `1#2000\|2#0\|3#0\|7#10000` | `1#2000\|2#0\|3#0\|7#10000` |
+- `506001101` **Damage** — 【擂台】岩锥-伤害 (20%-地属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
 
 ## Stone Throw — Skill
 
@@ -42,14 +48,22 @@ Fires a shockwave at enemies, repeatedly dealing Earth DMG and increasing this K
 
 > Stomps the ground and sends 1 homing shockwave at the target, dealing up to 504% of ATK as Earth DMG. The shockwave can explode up to 3 times. Each 1 enemy hit by a blast increases own DEF by 6% (lasts 20s, max 5 stacks).
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500468006` | Damage | 【擂台】重岩踩踏-伤害 (189%-地属性-物理) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#16800\|2#0\|7#10000` |
-| `500468009` | ChangeProperty | 【擂台】重岩蹄-防御力提升6%，可叠加5次 (6%提升，5次，20s) | 20 s | combineType Overlying, combineNumber 5, frequency 99999, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement | `1#600\|2#0\|7#10000` |
+- `500468006` **Damage** — 【擂台】重岩踩踏-伤害 (189%-地属性-物理) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*16800)/10000` | `1#16800\|2#0\|7#10000` |
+
+- `500468009` **ChangeProperty** — 【擂台】重岩蹄-防御力提升6%，可叠加5次 (6%提升，5次，20s) · combineType Overlying, combineNumber 5, frequency 99999, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 20 s | `600/10000` | `1#600\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -59,10 +73,10 @@ When taking DMG, restores Energy to allied Kibo on the field.
 
 > When taking DMG, restores 65 Energy to on-field allied Kibo. Can trigger up to 1 time every 5s.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510468023` | Sp | 【擂台】重岩蹄-受伤回能 (立即加50点能量) | n/a | combineType Cover, elementType SpElement | `1#65\|2#0\|7#10000` |
+- `510468023` **Sp** — 【擂台】重岩蹄-受伤回能 (立即加50点能量) · combineType Cover, elementType SpElement
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | none |  | `1#65\|2#0\|7#10000` |

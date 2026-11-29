@@ -18,15 +18,28 @@ Increases all allies' ATK by 2%, CRIT Rate by 1.5%, and CRIT DMG by 2%.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `532081001` | ChangeProperty | 辅-追破Ⅱ (全队攻击+2%) | -0.001 s | maxCount -1, combineType Coexist, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement | `1#200\|2#0` |
-| `532081002` | ChangeProperty | 辅-追破Ⅱ (全队攻暴击+1.5%) | -0.001 s | maxCount -1, combineType Coexist, attributeID CRI, calculateType Extra, elementType ChangePropertyElement | `1#150\|2#0` |
-| `532081003` | ChangeProperty | 辅-追破Ⅱ (全队暴伤+2%) | -0.001 s | maxCount -1, combineType Coexist, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement | `1#200\|2#0` |
+- `532081001` **ChangeProperty** — 辅-追破Ⅱ (全队攻击+2%) · maxCount -1, combineType Coexist, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `200/10000` | `1#200\|2#0` |
+
+- `532081002` **ChangeProperty** — 辅-追破Ⅱ (全队攻暴击+1.5%) · maxCount -1, combineType Coexist, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `150` | `1#150\|2#0` |
+
+- `532081003` **ChangeProperty** — 辅-追破Ⅱ (全队暴伤+2%) · maxCount -1, combineType Coexist, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `200` | `1#200\|2#0` |
 
 ## Kibo that list it
 

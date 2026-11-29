@@ -16,13 +16,19 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values | Lv2 values | Lv3 values | Lv4 values | Lv5 values |
-|---|---|---|---|---|---|---|---|---|---|
-| `506001101` | Damage | 【擂台】岩锥-伤害 (20%-地属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#2000\|2#0\|3#0\|7#10000` | `1#2000\|2#0\|3#0\|7#10000` | `1#2000\|2#0\|3#0\|7#10000` | `1#2000\|2#0\|3#0\|7#10000` | `1#2000\|2#0\|3#0\|7#10000` |
+- `506001101` **Damage** — 【擂台】岩锥-伤害 (20%-地属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
+  | 2 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
+  | 3 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
+  | 4 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
+  | 5 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
 
 ## Stone Throw — Skill
 
@@ -42,14 +48,23 @@ Grants a shield to allied Kibo in range. If no other allied Kibo are in range, g
 
 > Shields allied Kibo in the area for 10% of this Kibo's Max HP for 10s. If there are no other allied Kibo in the area, grants self an additional shield equal to 16% of Max HP for 10s.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500754003` | Shield | 【擂台】木钉-护盾 (10%最大生命值) | n/a | combineType Coexist, combineNumber -1, elementType ShieldElement | `1#1000\|2#10000\|7#10000` |
-| `500754006` | Shield | 【擂台】木钉-二段护盾 (5%最大生命值) | n/a | combineType Coexist, combineNumber -1, elementType ShieldElement | `1#1600\|2#10000\|7#10000` |
+- `500754003` **Shield** — 【擂台】木钉-护盾 (10%最大生命值) · combineType Coexist, combineNumber -1, elementType ShieldElement
+  - duration ms: formula 12 `B`
+  - baseIntParams[0]: formula 104 `(self.MAXHP[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | baseIntParams[0] | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `(self.MAXHP[0]*1000)/10000` | `1#1000\|2#10000\|7#10000` |
+
+- `500754006` **Shield** — 【擂台】木钉-二段护盾 (5%最大生命值) · combineType Coexist, combineNumber -1, elementType ShieldElement
+  - duration ms: formula 12 `B`
+  - baseIntParams[0]: formula 108 `(target.MAXHP[0]*A)/10000`
+
+  | Lv | duration | baseIntParams[0] | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `(target.MAXHP[0]*1600)/10000` | `1#1600\|2#10000\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -59,10 +74,11 @@ Increases the effectiveness of shields this Kibo receives.
 
 > Increases the strength of shields granted to self by 40%.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510201341` | ChangeProperty | 加杜-被动 (施加护盾增幅60%) | -0.001 s | combineType Cover, attributeID SUFFER_SHIELDUP, calculateType Extra, elementType ChangePropertyElement | `1#4000\|2#0\|7#10000` |
+- `510201341` **ChangeProperty** — 加杜-被动 (施加护盾增幅60%) · combineType Cover, attributeID SUFFER_SHIELDUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `4000` | `1#4000\|2#0\|7#10000` |

@@ -34,15 +34,31 @@ Deals Dark DMG to nearby enemies multiple times and restores HP to allied Kibo.
 
 > Creates a field, dealing Dark DMG equal to 55% of ATK to enemies inside up to 5 times. Also heals allied Kibo 5 times, restoring HP equal to 30% of this Kibo's ATK per 1 heal.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500558009` | Damage | 【擂台】黑白无安伤害 | n/a | maxCount -1, combineType Cover, elementType DamageElement | `1#5500\|2#0\|7#10000` |
-| `500558012` | Damage | 【擂台】黑白无安-专属技能最后一段伤害 | n/a | maxCount -1, combineType Cover, elementType DamageElement | `1#2800\|2#0\|7#10000` |
-| `500558018` | Damage | 【擂台】黑白无安-默认治疗-特效版 (25%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#3000\|2#0\|7#10000` |
+- `500558009` **Damage** — 【擂台】黑白无安伤害 · maxCount -1, combineType Cover, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(5500*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#5500\|2#0\|7#10000` |
+
+- `500558012` **Damage** — 【擂台】黑白无安-专属技能最后一段伤害 · maxCount -1, combineType Cover, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(2800*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2800\|2#0\|7#10000` |
+
+- `500558018` **Damage** — 【擂台】黑白无安-默认治疗-特效版 (25%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(3000*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3000\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -52,10 +68,12 @@ While on-field, grants a shield when an allied Kibo at full HP receives healing.
 
 > While on-field, when an allied Kibo at full HP receives healing, grants a shield equal to 7% of that Kibo's Max HP. The shield lasts 10s. Can trigger up to 1 time every 5s. While off-field, restores 25 own Energy per second.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510468027` | Shield | 【擂台】大白大黑-治疗溢出护盾 (3%护盾) | n/a | combineType Cover, combineNumber -1, elementType ShieldElement | `1#700\|2#10000\|7#10000` |
+- `510468027` **Shield** — 【擂台】大白大黑-治疗溢出护盾 (3%护盾) · combineType Cover, combineNumber -1, elementType ShieldElement
+  - duration ms: formula 12 `B`
+  - baseIntParams[0]: formula 104 `(self.MAXHP[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | baseIntParams[0] | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `(self.MAXHP[0]*700)/10000` | `1#700\|2#10000\|7#10000` |

@@ -34,16 +34,39 @@ Grants this Kibo a shield, then cloaks itself in lightning and charges forward, 
 
 > Gains a shield equal to 5% of Max HP for 10s. Then charges forward wreathed in lightning, dealing Lightning DMG equal to 157% of ATK. Explodes at the end, dealing Lightning DMG equal to 157% of ATK to nearby enemies. Also summons several slow-moving Thunder Balls for 5s, dealing Lightning DMG equal to 52% of ATK per 1 ball that hits.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500025028` | Damage | 【擂台】拉加野猪-野性冲锋爆炸伤害 (150) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#14000\|2#0\|7#10000` |
-| `500231009` | Damage | 【擂台】霸主奔袭碰撞伤害 (150) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#15700\|2#0\|7#10000` |
-| `500231014` | Damage | 【擂台】专属-残留雷球子弹伤害 (9%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#5200\|2#0\|7#10000` |
-| `500231016` | Shield | 【擂台】雷冠牦专属-自身护盾 (10%最大生命值) | n/a | combineType Coexist, combineNumber -1, elementType ShieldElement | `1#500\|2#10000\|7#10000` |
+- `500025028` **Damage** — 【擂台】拉加野猪-野性冲锋爆炸伤害 (150) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*14000)/10000` | `1#14000\|2#0\|7#10000` |
+
+- `500231009` **Damage** — 【擂台】霸主奔袭碰撞伤害 (150) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*15700)/10000` | `1#15700\|2#0\|7#10000` |
+
+- `500231014` **Damage** — 【擂台】专属-残留雷球子弹伤害 (9%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*5200)/10000` | `1#5200\|2#0\|7#10000` |
+
+- `500231016` **Shield** — 【擂台】雷冠牦专属-自身护盾 (10%最大生命值) · combineType Coexist, combineNumber -1, elementType ShieldElement
+  - duration ms: formula 12 `B`
+  - baseIntParams[0]: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  | Lv | duration | baseIntParams[0] | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `(self.MAXHP[0]*500)/10000` | `1#500\|2#10000\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -53,13 +76,33 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 
 > Increases own CRIT Rate by 5%. The first time own HP drops below 50%, gains a shield equal to 10% of Max HP for 10s. Also gains another 5% CRIT Rate and takes 5% less DMG. While off-field, restores 25 own Energy per second.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510202311` | ChangeProperty | 【擂台】铁鬃霸主-野性迸发-基础暴击提升 (暴击率提升10%) | -0.001 s | combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement | `1#500\|2#0\|7#10000` |
-| `510202313` | Shield | 【擂台】铁鬃霸主-血量低于50%触发护盾 (10%护盾) | n/a | combineType Coexist, combineNumber -1, elementType ShieldElement | `1#1000\|2#10000\|7#10000` |
-| `510202314` | ChangeProperty | 【擂台】铁鬃霸主-血量低于50%额外暴击 (5%) | -0.001 s | combineType Cover, combineNumber 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement | `1#500\|2#0\|7#10000` |
-| `510202315` | ChangeProperty | 【擂台】铁鬃霸主-血量低于50%额外减伤 (5%) | -0.001 s | combineType Cover, combineNumber 1, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement | `1#500\|2#0\|7#10000` |
+- `510202311` **ChangeProperty** — 【擂台】铁鬃霸主-野性迸发-基础暴击提升 (暴击率提升10%) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `500` | `1#500\|2#0\|7#10000` |
+
+- `510202313` **Shield** — 【擂台】铁鬃霸主-血量低于50%触发护盾 (10%护盾) · combineType Coexist, combineNumber -1, elementType ShieldElement
+  - duration ms: formula 12 `B`
+  - baseIntParams[0]: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  | Lv | duration | baseIntParams[0] | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `(self.MAXHP[0]*1000)/10000` | `1#1000\|2#10000\|7#10000` |
+
+- `510202314` **ChangeProperty** — 【擂台】铁鬃霸主-血量低于50%额外暴击 (5%) · combineType Cover, combineNumber 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `500` | `1#500\|2#0\|7#10000` |
+
+- `510202315` **ChangeProperty** — 【擂台】铁鬃霸主-血量低于50%额外减伤 (5%) · combineType Cover, combineNumber 1, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `500` | `1#500\|2#0\|7#10000` |

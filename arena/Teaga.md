@@ -34,16 +34,38 @@ Increases this Kibo's CRIT DMG and repeatedly attacks enemies, dealing Ice DMG.
 
 > Increases own CRIT DMG by 40% for 16s. Also attacks enemies repeatedly, dealing up to 475% of ATK as Ice DMG.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500255005` | ChangeProperty | 【擂台】暴击伤害提升1  (暴击伤害提升【4.59%】，持续16秒) | 16 s | combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement | `1#4000\|2#0\|7#10000` |
-| `500255006` | Damage | 【擂台】专属—尖牙虎甩尾 (20%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#12000\|2#0\|7#10000` |
-| `500255007` | Damage | 【擂台】专属—利牙虎咬击 (20%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#15000\|2#0\|7#10000` |
-| `500255008` | Damage | 【擂台】专属—利牙虎冰爆 (20%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#20500\|2#0\|7#10000` |
+- `500255005` **ChangeProperty** — 【擂台】暴击伤害提升1  (暴击伤害提升【4.59%】，持续16秒) · combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 11 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 16 s | `4000` | `1#4000\|2#0\|7#10000` |
+
+- `500255006` **Damage** — 【擂台】专属—尖牙虎甩尾 (20%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(12000*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#12000\|2#0\|7#10000` |
+
+- `500255007` **Damage** — 【擂台】专属—利牙虎咬击 (20%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(15000*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#15000\|2#0\|7#10000` |
+
+- `500255008` **Damage** — 【擂台】专属—利牙虎冰爆 (20%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(20500*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#20500\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 

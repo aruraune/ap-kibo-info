@@ -34,14 +34,19 @@ Continuously restores Energy to allied Kibo in range. Allies below 50% Energy re
 
 > Creates a wind field at its location that stirs up down. For 8s, restores 34 Energy to allied Kibo in range every 2s. Allies below 50% Energy recover an additional 8 Energy every 2s.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500123005` | Sp | 【擂台】恢复能量 | n/a | combineType Cover, elementType SpElement | `1#34\|2#0\|7#10000` |
-| `500123006` | Sp | 【擂台】低能量额外回能 | n/a | combineType Cover, elementType SpElement | `1#8\|2#0\|7#10000` |
+- `500123005` **Sp** — 【擂台】恢复能量 · combineType Cover, elementType SpElement
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | none |  | `1#34\|2#0\|7#10000` |
+
+- `500123006` **Sp** — 【擂台】低能量额外回能 · combineType Cover, elementType SpElement
+
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | none |  | `1#8\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -51,10 +56,10 @@ While on-field, continuously restores Energy to the nearest allied Kibo. While o
 
 > While on-field, restores 100 Energy to the nearest allied Kibo every 10s. While off-field, restores 25 Energy to self every second.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510201252` | Sp | 【擂台】岚音花-弱势补能-回能 | n/a | combineType Cover, elementType SpElement | `1#100\|2#0\|7#10000` |
+- `510201252` **Sp** — 【擂台】岚音花-弱势补能-回能 · combineType Cover, elementType SpElement
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | none |  | `1#100\|2#0\|7#10000` |

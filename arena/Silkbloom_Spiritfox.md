@@ -34,14 +34,23 @@ Gathers flames and deals Fire DMG to enemies. While "Interwoven Bonds" is active
 
 > Gathers 3 spirit fox flames to attack enemies, dealing up to 180% of ATK as Fire DMG. While "Gathered Bonds" is active, fires 2 additional spirit fox flames and 1 enhanced spirit fox flame, dealing up to 211% of ATK as Fire DMG. "Gathered Bonds": The bearer deals an additional 20% Fire DMG.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500610004` | Damage | 【擂台】绯红灵焰-子弹伤害 (35%-火属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#6000\|2#0\|7#10000` |
-| `500610007` | Damage | 【擂台】绯红灵焰-强化子弹爆炸伤害 (35%-火属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#9100\|2#0\|7#10000` |
+- `500610004` **Damage** — 【擂台】绯红灵焰-子弹伤害 (35%-火属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*6000)/10000` | `1#6000\|2#0\|7#10000` |
+
+- `500610007` **Damage** — 【擂台】绯红灵焰-强化子弹爆炸伤害 (35%-火属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*9100)/10000` | `1#9100\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 

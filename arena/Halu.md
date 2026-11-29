@@ -34,16 +34,38 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
 
 > Releases pollen to deal Wind DMG equal to 130% of ATK and removes "Corrosion" stacks from nearby Kibo. Per 1 stack of "Corrosion" removed, deals Wind DMG equal to 20% of ATK to enemy Kibo and heals allied Kibo for 8% of ATK. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s).
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500043006` | ChangeProperty | 专属1-蝶之磷粉-加暴击 (8%) | 10 s | combineType Cover, combineNumber 1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement | `1#2400\|2#0\|7#10000` |
-| `500043008` | Damage | 【擂台】幻蝶基础伤害 (35%) | n/a | combineType Cover, elementType DamageElement | `1#13000\|2#0\|7#10000` |
-| `500043009` | Damage | 【擂台】幻蝶-根据敌人【腐蚀】层数造成伤害 | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#2000\|2#0\|7#10000\|8#500360317\|9#2000` |
-| `500043011` | Damage | 【擂台】幻蝶-根据友方【腐蚀】层数造成治疗 | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#800\|2#0\|7#10000\|8#500360317\|9#800` |
+- `500043006` **ChangeProperty** — 专属1-蝶之磷粉-加暴击 (8%) · combineType Cover, combineNumber 1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 11 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `2400` | `1#2400\|2#0\|7#10000` |
+
+- `500043008` **Damage** — 【擂台】幻蝶基础伤害 (35%) · combineType Cover, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(13000*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#13000\|2#0\|7#10000` |
+
+- `500043009` **Damage** — 【擂台】幻蝶-根据敌人【腐蚀】层数造成伤害 · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*2000/10000` | `1#2000\|2#0\|7#10000\|8#500360317\|9#2000` |
+
+- `500043011` **Damage** — 【擂台】幻蝶-根据友方【腐蚀】层数造成治疗 · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*800/10000` | `1#800\|2#0\|7#10000\|8#500360317\|9#800` |
 
 ## Trait — Arena Trait
 
@@ -53,12 +75,25 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
 
 > Each 1 time "Corrosion" is removed, increases own ATK by 2% (max 20 stacks). While off-field, restores 25 own Energy per second. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s).
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510201851` | ChangeProperty | 森彩灵蝶-生命值下降 | -0.001 s | combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement | `1#-1500\|2#0\|7#10000` |
-| `510201852` | ChangeProperty | 森彩灵蝶-攻击力上升 | -0.001 s | combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement | `1#3000\|2#0\|7#10000` |
-| `510201854` | ChangeProperty | 森彩灵蝶-攻击力叠加 | -0.001 s | combineType Overlying, combineNumber 20, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement | `1#200\|2#0\|7#10000` |
+- `510201851` **ChangeProperty** — 森彩灵蝶-生命值下降 · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `-1500/10000` | `1#-1500\|2#0\|7#10000` |
+
+- `510201852` **ChangeProperty** — 森彩灵蝶-攻击力上升 · combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `3000/10000` | `1#3000\|2#0\|7#10000` |
+
+- `510201854` **ChangeProperty** — 森彩灵蝶-攻击力叠加 · combineType Overlying, combineNumber 20, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `200/10000` | `1#200\|2#0\|7#10000` |

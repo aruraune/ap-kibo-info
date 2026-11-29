@@ -34,14 +34,22 @@ Releases a sound wave that deals Dark DMG to enemies and increases the Dark DMG 
 
 > Releases a sound wave, dealing up to 126% of ATK as Dark DMG to enemies ahead and increasing the Dark DMG they take by 20% for 16s.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500179003` | Damage | 【擂台】专属1汹涌音波 持续攻击 | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#6300\|2#0\|7#10000` |
-| `500179006` | ChangeProperty | 【擂台】降低暗属性防御 (暗属性防御减少，持续16s) | 16 s | combineType Cover, combineNumber -1, frequency 1, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#-2000\|2#0\|7#10000` |
+- `500179003` **Damage** — 【擂台】专属1汹涌音波 持续攻击 · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(6300*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#6300\|2#0\|7#10000` |
+
+- `500179006` **ChangeProperty** — 【擂台】降低暗属性防御 (暗属性防御减少，持续16s) · combineType Cover, combineNumber -1, frequency 1, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 16 s | `-2000` | `1#-2000\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 

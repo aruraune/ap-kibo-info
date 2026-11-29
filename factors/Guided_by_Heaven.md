@@ -16,11 +16,12 @@ While a weather effect is active, increases this Kibo's ATK by 20%. This bonus e
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `536009001` | ChangeProperty | 气象掌控 (处于任何天气状态，攻击提高20%；) | — | combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement | `1#100\|2#0` |
+- `536009001` **ChangeProperty** — 气象掌控 (处于任何天气状态，攻击提高20%；) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 0 | `100/10000` | `1#100\|2#0` |
 

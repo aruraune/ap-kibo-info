@@ -36,18 +36,55 @@ Hits enemies repeatedly, dealing Fire DMG. Enhances this skill once "Ragefire" r
 
 **Cooldown in the Kibo Arena:** 6 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500766045` | Damage | 【擂台】专属-砸地远击飞伤害 (5%攻击) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#800\|2#0` |
-| `500766046` | Damage | 【擂台】专属-喷火伤害 (5%最大生命) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#800\|2#0` |
-| `500766047` | Damage | 【擂台】专属-爆炸伤害 (70%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1800\|2#0` |
-| `500766053` | Damage | 【擂台】专属-爆炸伤害（强化真实伤害） (真伤由于功能限制吃不到部分增伤，先用100%防御穿透的方式做真伤) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1800\|2#0` |
-| `500766054` | Damage | 【擂台】专属-砸地远击飞伤害（强化真实伤害） (真伤由于功能限制吃不到部分增伤，先用100%防御穿透的方式做真伤) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#800\|2#0` |
-| `500766055` | Damage | 【擂台】专属-喷火伤害（强化真实伤害） (真伤由于功能限制吃不到部分增伤，先用100%防御穿透的方式做真伤) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#800\|2#0` |
+- `500766045` **Damage** — 【擂台】专属-砸地远击飞伤害 (5%攻击) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.MAXHP[0]*800)/10000` | `1#800\|2#0` |
+
+- `500766046` **Damage** — 【擂台】专属-喷火伤害 (5%最大生命) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.MAXHP[0]*800)/10000` | `1#800\|2#0` |
+
+- `500766047` **Damage** — 【擂台】专属-爆炸伤害 (70%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.MAXHP[0]*1800)/10000` | `1#1800\|2#0` |
+
+- `500766053` **Damage** — 【擂台】专属-爆炸伤害（强化真实伤害） (真伤由于功能限制吃不到部分增伤，先用100%防御穿透的方式做真伤) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.MAXHP[0]*1800)/10000` | `1#1800\|2#0` |
+
+- `500766054` **Damage** — 【擂台】专属-砸地远击飞伤害（强化真实伤害） (真伤由于功能限制吃不到部分增伤，先用100%防御穿透的方式做真伤) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.MAXHP[0]*800)/10000` | `1#800\|2#0` |
+
+- `500766055` **Damage** — 【擂台】专属-喷火伤害（强化真实伤害） (真伤由于功能限制吃不到部分增伤，先用100%防御穿透的方式做真伤) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.MAXHP[0]*800)/10000` | `1#800\|2#0` |
 
 ## Trait — Arena Trait
 

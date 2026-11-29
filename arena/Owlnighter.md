@@ -34,14 +34,23 @@ Repeatedly pounces on enemies and slams them, dealing Dark DMG.
 
 > Leaps at enemies and slams them 3 times, dealing Dark DMG equal to 247% of ATK per 1 slam.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500355004` | Damage | 【擂台】夜猫鸮 暗影下压 伤害 (257%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#24700\|2#0\|7#10000` |
-| `500355006` | Damage | 【擂台】夜猫鸮 暗影下压 结尾追加 (257%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1800\|2#0\|7#10000` |
+- `500355004` **Damage** — 【擂台】夜猫鸮 暗影下压 伤害 (257%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(24700*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#24700\|2#0\|7#10000` |
+
+- `500355006` **Damage** — 【擂台】夜猫鸮 暗影下压 结尾追加 (257%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(1800*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1800\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -51,10 +60,11 @@ While on-field, increases CRIT Rate of allied Kibo on the field. While off-field
 
 > While on-field, increases the CRIT Rate of allied Kibo on the field by 20%. While off-field, restores 25 Energy to self every second.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510355001` | ChangeProperty | 【擂台】夜幕-所有奇波暴击率上升20% | 1 s | combineType Cover, combineNumber 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement | `1#2000\|2#0\|7#10000` |
+- `510355001` **ChangeProperty** — 【擂台】夜幕-所有奇波暴击率上升20% · combineType Cover, combineNumber 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 1 s | `2000` | `1#2000\|2#0\|7#10000` |

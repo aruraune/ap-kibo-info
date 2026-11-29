@@ -34,16 +34,38 @@ Fires nebula missiles and summons a dark vortex, repeatedly dealing Dark DMG to 
 
 > Fires 10 missiles from a nebula, dealing Dark DMG equal to 57% of ATK per 1 missile and increasing enemy DMG Taken by 20% for 12s. Then turns the nebula into a dark vortex and sends it forward, dealing up to 223% of ATK as Dark DMG.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500220025` | Damage | 【擂台】宠物星云伊欧 星云连弹 黑洞碰撞连续伤害 (5%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#9600\|2#0\|7#10000` |
-| `500220027` | Damage | 【擂台】宠物星云伊欧 星云连弹 伤害 (20%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#5700\|2#0\|7#10000` |
-| `500220030` | Damage | 【擂台】宠物星云伊欧 星云连弹 黑洞最终爆炸 (40%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#12700\|2#0\|7#10000` |
-| `500220031` | ChangeProperty | 【擂台】星云伊欧-特技-使敌方受伤增加 (20%) | 12 s | maxCount -1, combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-2000\|2#0\|7#10000` |
+- `500220025` **Damage** — 【擂台】宠物星云伊欧 星云连弹 黑洞碰撞连续伤害 (5%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(9600*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#9600\|2#0\|7#10000` |
+
+- `500220027` **Damage** — 【擂台】宠物星云伊欧 星云连弹 伤害 (20%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(5700*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#5700\|2#0\|7#10000` |
+
+- `500220030` **Damage** — 【擂台】宠物星云伊欧 星云连弹 黑洞最终爆炸 (40%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(12700*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#12700\|2#0\|7#10000` |
+
+- `500220031` **ChangeProperty** — 【擂台】星云伊欧-特技-使敌方受伤增加 (20%) · maxCount -1, combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 12 s | `-2000` | `1#-2000\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -53,10 +75,11 @@ While on-field, increases DMG taken by all enemies. Continuously restores this K
 
 > While on-field, increases DMG Taken by all enemies by 20%. While off-field, restores 25 Energy to self every second.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510222002` | ChangeProperty | 使敌方受伤增加20% | -0.001 s | maxCount -1, combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement | `1#-2000\|2#0\|7#10000` |
+- `510222002` **ChangeProperty** — 使敌方受伤增加20% · maxCount -1, combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `-2000` | `1#-2000\|2#0\|7#10000` |

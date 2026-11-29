@@ -34,14 +34,22 @@ Attacks enemies, dealing Wood DMG and inflicting "Bind". "Bind": The target cann
 
 > Summons a thicket. Its vines extend to deal Wood DMG equal to 460% of ATK to enemies and inflict "Bind" for 6s. "Bind": The target cannot move.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500751007` | Damage | 【擂台】宠物 拉缇亚 森境束缚 伤害 (246%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#46000\|2#0\|7#10000` |
-| `500751008` | Control | 【擂台】宠物 拉缇亚 森境束缚 控制效果 (6s) | n/a | combineType Cover, elementType ControlElement | `1#5000\|2#0\|7#10000` |
+- `500751007` **Damage** — 【擂台】宠物 拉缇亚 森境束缚 伤害 (246%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*46000)/10000` | `1#46000\|2#0\|7#10000` |
+
+- `500751008` **Control** — 【擂台】宠物 拉缇亚 森境束缚 控制效果 (6s) · combineType Cover, elementType ControlElement
+  - duration ms: formula 11 `A`
+
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | 5 s |  | `1#5000\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -51,11 +59,20 @@ When using a Special Skill, grants shields to allied Kibo on the field and heals
 
 > Using a Kibo Special Skill shields allied Kibo on the field for 5% of their respective Max HP and restores 0.5% of their respective Max HP every second for 10s. While off-field, restores 25 Energy to self every second.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510207513` | Shield | 【擂台】拉缇亚-特性护盾 (5%护盾) | n/a | combineType Coexist, combineNumber -1, elementType ShieldElement | `1#500\|2#10000\|7#10000` |
-| `510207514` | Damage | 【擂台】拉缇亚-特性恢复 (回复1%最大生命值) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#50\|2#0\|7#10000` |
+- `510207513` **Shield** — 【擂台】拉缇亚-特性护盾 (5%护盾) · combineType Coexist, combineNumber -1, elementType ShieldElement
+  - duration ms: formula 12 `B`
+  - baseIntParams[0]: formula 108 `(target.MAXHP[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | baseIntParams[0] | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `(target.MAXHP[0]*500)/10000` | `1#500\|2#10000\|7#10000` |
+
+- `510207514` **Damage** — 【擂台】拉缇亚-特性恢复 (回复1%最大生命值) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 108 `(target.MAXHP[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(target.MAXHP[0]*50)/10000` | `1#50\|2#0\|7#10000` |

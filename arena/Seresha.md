@@ -36,15 +36,29 @@ Creates a field of abundance, continuously restoring HP to allied Kibo inside an
 
 **Cooldown in the Kibo Arena:** 13.8 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500537011` | Damage | 【擂台】丰收女神-领域治疗 | n/a | combineType Block, elementType DamageElement | `1#200\|2#0` |
-| `500537012` | ChangeProperty | 【擂台】丰收女神-领域-木伤增加 | -0.001 s | maxCount 999999, combineType Block, combineNumber 1, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#2000\|2#0` |
-| `500537013` | ChangeProperty | 【擂台】丰收女神-领域-光伤增加 | -0.001 s | maxCount 999999, combineType Block, combineNumber 1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#2000\|2#0` |
+- `500537011` **Damage** — 【擂台】丰收女神-领域治疗 · combineType Block, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 108 `(target.MAXHP[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(target.MAXHP[0]*200)/10000` | `1#200\|2#0` |
+
+- `500537012` **ChangeProperty** — 【擂台】丰收女神-领域-木伤增加 · maxCount 999999, combineType Block, combineNumber 1, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `2000` | `1#2000\|2#0` |
+
+- `500537013` **ChangeProperty** — 【擂台】丰收女神-领域-光伤增加 · maxCount 999999, combineType Block, combineNumber 1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `2000` | `1#2000\|2#0` |
 
 ## Trait — Arena Trait
 
@@ -54,11 +68,18 @@ Increases this Kibo's Healing Bonus and reduces this Kibo's Max HP. Continuously
 
 > Increases own Healing Bonus by 30% and reduces Max HP by 10%. While off-field, restores 25 own Energy per second.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510205371` | ChangeProperty | 【擂台】柯瑞夏-被动-生命值下降 (10%) | -0.001 s | combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement | `1#-1000\|2#0` |
-| `510205372` | ChangeProperty | 【擂台】柯瑞夏-被动-治疗效果上升 (42%) | -0.001 s | combineType Cover, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement | `1#3000\|2#0` |
+- `510205371` **ChangeProperty** — 【擂台】柯瑞夏-被动-生命值下降 (10%) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `-1000/10000` | `1#-1000\|2#0` |
+
+- `510205372` **ChangeProperty** — 【擂台】柯瑞夏-被动-治疗效果上升 (42%) · combineType Cover, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `3000` | `1#3000\|2#0` |

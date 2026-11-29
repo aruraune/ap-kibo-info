@@ -12,13 +12,14 @@ Enemies hit by its Kibo Special Skill take 1.4% more Light DMG for 24s. Max 10 s
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `520171002` | ChangeProperty | 降低被专属技能命中的敌人光属性抗性4.3%，最多叠加10层，持续5S， | 24 s | maxCount -1, combineType Overlying, combineNumber 10, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#-140\|2#0` |
+- `520171002` **ChangeProperty** — 降低被专属技能命中的敌人光属性抗性4.3%，最多叠加10层，持续5S， · maxCount -1, combineType Overlying, combineNumber 10, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 24 s | `-140` | `1#-140\|2#0` |
 
 ## Kibo with this trait
 

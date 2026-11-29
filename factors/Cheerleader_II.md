@@ -18,14 +18,21 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 4
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `532084002` | ChangeProperty | 全队超限强度提升4%，持续10秒 | 10 s | maxCount -1, combineType Cover, combineNumber 3, attributeID MASTERY, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement | `1#400\|2#0` |
-| `532084003` | ChangeProperty | 全队超限会心提升4%，持续10秒 | 10 s | maxCount -1, combineType Cover, combineNumber 3, attributeID MASTERY_INC, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#400\|2#0` |
+- `532084002` **ChangeProperty** — 全队超限强度提升4%，持续10秒 · maxCount -1, combineType Cover, combineNumber 3, attributeID MASTERY, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `400/10000` | `1#400\|2#0` |
+
+- `532084003` **ChangeProperty** — 全队超限会心提升4%，持续10秒 · maxCount -1, combineType Cover, combineNumber 3, attributeID MASTERY_INC, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `400` | `1#400\|2#0` |
 
 ## Kibo that list it
 

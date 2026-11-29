@@ -12,14 +12,21 @@ Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and par
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510131801` | ChangeProperty | 花灵 (暴击技巧下降20%，自身及搭档的调谐强度增加30%。) | -0.001 s | maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement | `1#-1000\|2#0` |
-| `510131802` | ChangeProperty | 花灵 (自身及搭档的调谐强度增加30%。) | -0.001 s | maxCount -1, combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement | `1#1300\|2#0` |
+- `510131801` **ChangeProperty** — 花灵 (暴击技巧下降20%，自身及搭档的调谐强度增加30%。) · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `-1000` | `1#-1000\|2#0` |
+
+- `510131802` **ChangeProperty** — 花灵 (自身及搭档的调谐强度增加30%。) · maxCount -1, combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `1300/10000` | `1#1300\|2#0` |
 
 ## Kibo with this trait
 

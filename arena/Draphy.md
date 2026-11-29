@@ -36,16 +36,39 @@ Hits enemies repeatedly, dealing Fire DMG. Enhances this skill once "Ragefire" r
 
 **Cooldown in the Kibo Arena:** 4.133 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500764024` | Damage | 【擂台】喷射火焰伤害 (20%最大生命) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#720\|2#0` |
-| `500764025` | Damage | 【擂台】爆炸-伤害 (11%最大生命值) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1400\|2#0` |
-| `500764026` | Damage | 【擂台】爆炸-伤害（强化真伤） (真伤由于功能限制吃不到部分增伤，先用100%防御穿透的方式做真伤) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1400\|2#0` |
-| `500764027` | Damage | 【擂台】喷射火焰伤害（强化真伤） (真伤由于功能限制吃不到部分增伤，先用100%防御穿透的方式做真伤) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#720\|2#0` |
+- `500764024` **Damage** — 【擂台】喷射火焰伤害 (20%最大生命) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.MAXHP[0]*720)/10000` | `1#720\|2#0` |
+
+- `500764025` **Damage** — 【擂台】爆炸-伤害 (11%最大生命值) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.MAXHP[0]*1400)/10000` | `1#1400\|2#0` |
+
+- `500764026` **Damage** — 【擂台】爆炸-伤害（强化真伤） (真伤由于功能限制吃不到部分增伤，先用100%防御穿透的方式做真伤) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.MAXHP[0]*1400)/10000` | `1#1400\|2#0` |
+
+- `500764027` **Damage** — 【擂台】喷射火焰伤害（强化真伤） (真伤由于功能限制吃不到部分增伤，先用100%防御穿透的方式做真伤) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.MAXHP[0]*720)/10000` | `1#720\|2#0` |
 
 ## Trait — Arena Trait
 

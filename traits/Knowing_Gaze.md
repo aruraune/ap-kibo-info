@@ -12,15 +12,28 @@ When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect"
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510164204` | ChangeProperty | 超级好运-光属性伤害提升 (光属性伤害增幅增加15%) | 16 s | combineType Cover, combineNumber 1, frequency -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#1500\|2#0` |
-| `510164205` | ChangeProperty | 超级好运-超级智慧 (超级智慧告诉我要使用超级力量了) | 16 s | combineType Cover, combineNumber 1, frequency -1, attributeID ATK, calculateType Percentage, checkType OnCalculateDamage, exitBattleClear True, elementType ChangePropertyElement | `1#2000\|2#0` |
-| `510164206` | ChangeProperty | 超级好运-爆伤提升 (爆伤提升15%) | 16 s | combineType Cover, combineNumber 1, frequency -1, attributeID CRI_DMG, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#1500\|2#0` |
+- `510164204` **ChangeProperty** — 超级好运-光属性伤害提升 (光属性伤害增幅增加15%) · combineType Cover, combineNumber 1, frequency -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 16 s | `1500` | `1#1500\|2#0` |
+
+- `510164205` **ChangeProperty** — 超级好运-超级智慧 (超级智慧告诉我要使用超级力量了) · combineType Cover, combineNumber 1, frequency -1, attributeID ATK, calculateType Percentage, checkType OnCalculateDamage, exitBattleClear True, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 16 s | `2000/10000` | `1#2000\|2#0` |
+
+- `510164206` **ChangeProperty** — 超级好运-爆伤提升 (爆伤提升15%) · combineType Cover, combineNumber 1, frequency -1, attributeID CRI_DMG, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 16 s | `1500` | `1#1500\|2#0` |
 
 ## Kibo with this trait
 

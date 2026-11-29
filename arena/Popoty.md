@@ -34,14 +34,21 @@ Grants allied Kibo on the field effects that continuously restore HP and Energy.
 
 > Grants on-field allied Kibo continuous HP recovery. Restores 0.2% of their Max HP 1 time every second (lasts 12s, max 3 stacks). Also grants allied Kibo continuous Energy recovery. Restores 4 Energy 1 time every second (lasts 12s, max 3 stacks).
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500357005` | Damage | 【擂台】风绒守护增益  恢复 | n/a | combineType Coexist, combineNumber 99999, elementType DamageElement | `1#20\|2#0\|7#10000` |
-| `500357008` | Sp | 【擂台】风绒守护增益-回能 | n/a | combineType Coexist, combineNumber 999999, elementType SpElement | `1#4\|2#0\|7#10000` |
+- `500357005` **Damage** — 【擂台】风绒守护增益  恢复 · combineType Coexist, combineNumber 99999, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 108 `(target.MAXHP[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(target.MAXHP[0]*20)/10000` | `1#20\|2#0\|7#10000` |
+
+- `500357008` **Sp** — 【擂台】风绒守护增益-回能 · combineType Coexist, combineNumber 999999, elementType SpElement
+
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | none |  | `1#4\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -51,10 +58,11 @@ Increases the ATK of allied Kibo on the field.
 
 > Increases ATK of allied Kibo on the field by 12%.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510203582` | ChangeProperty | 绒绒云-被动加攻 (攻击力上升20%) | -0.001 s | combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement | `1#1200\|2#0\|7#10000` |
+- `510203582` **ChangeProperty** — 绒绒云-被动加攻 (攻击力上升20%) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `1200/10000` | `1#1200\|2#0\|7#10000` |

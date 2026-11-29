@@ -34,14 +34,22 @@ Attacks enemies for Water DMG and inflicts Taunt.
 
 > Charges ahead, dealing up to 251% of ATK as Water DMG to enemies hit. Taunts enemies in range for 6s.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500097008` | Damage | 【擂台】专属1-岩流旋风 (70%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#25100\|2#0\|7#10000` |
-| `500098010` | Control | 【擂台】水岩卫嘲讽 (6s) | n/a | combineType Cover, elementType ControlElement | `1#6000\|2#0\|7#10000` |
+- `500097008` **Damage** — 【擂台】专属1-岩流旋风 (70%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*25100)/10000` | `1#25100\|2#0\|7#10000` |
+
+- `500098010` **Control** — 【擂台】水岩卫嘲讽 (6s) · combineType Cover, elementType ControlElement
+  - duration ms: formula 5 `A`
+
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | 6 s |  | `1#6000\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -51,10 +59,12 @@ When dealing DMG while "Soaked", consumes "Soaked" to shield allied Kibo on the 
 
 > When dealing DMG while "Soaked" is active, consumes "Soaked" to grant on-field allied Kibo a shield equal to 10% of this Kibo's Max HP for 10s. Can trigger up to 1 time every 5s. When taking DMG, grants "Soaked" to nearby allied Kibo. Can trigger up to 1 time every 8s. "Soaked": A general Water effect. Some Kibo can use it to trigger stronger effects.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510200985` | Shield | 【正式】护盾 (5%护盾) | n/a | combineType Coexist, combineNumber 1, elementType ShieldElement | `1#1000\|2#10000\|7#10000` |
+- `510200985` **Shield** — 【正式】护盾 (5%护盾) · combineType Coexist, combineNumber 1, elementType ShieldElement
+  - duration ms: formula 12 `B`
+  - baseIntParams[0]: formula 104 `(self.MAXHP[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | baseIntParams[0] | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `(self.MAXHP[0]*1000)/10000` | `1#1000\|2#10000\|7#10000` |

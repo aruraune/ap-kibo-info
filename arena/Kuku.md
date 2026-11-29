@@ -34,16 +34,38 @@ Creates a storm field, dealing Wind DMG to enemies inside and inflicting "Armor 
 
 > Creates a storm field, dealing up to 190% of ATK as Wind DMG and applying 1 stack of "Armor Break" to enemies inside (max 150 stacks, lasts 15s). When the field expires, removes all stacks of "Armor Break" from enemies inside and deals Wind DMG equal to 25% of ATK per 1 stack. "Armor Break": Increases the target's DMG Taken by 1%.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500304005` | Damage | 【正式】库库 专属1-玩风 持续伤害 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#4000\|2#0\|7#10000` |
-| `500304007` | Damage | 【正式】库库 专属1-玩风 爆发 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#11000\|2#0\|7#10000` |
-| `500304009` | ChangeProperty | 降低敌方风抗性 (10%) | 10 s | combineType Cover, combineNumber 1, attributeID WIND_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#-1000\|2#0\|7#10000` |
-| `500304010` | Damage | 【正式】库库 专属1-玩风 拔矛 (36%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `7#10000\|8#500518022\|9#2500` |
+- `500304005` **Damage** — 【正式】库库 专属1-玩风 持续伤害 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(4000*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#4000\|2#0\|7#10000` |
+
+- `500304007` **Damage** — 【正式】库库 专属1-玩风 爆发 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(11000*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#11000\|2#0\|7#10000` |
+
+- `500304009` **ChangeProperty** — 降低敌方风抗性 (10%) · combineType Cover, combineNumber 1, attributeID WIND_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `-1000` | `1#-1000\|2#0\|7#10000` |
+
+- `500304010` **Damage** — 【正式】库库 专属1-玩风 拔矛 (36%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 113 `(target.ELEMENT_LAYERS[H])*I/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(target.ELEMENT_LAYERS[500518022])*2500/10000` | `7#10000\|8#500518022\|9#2500` |
 
 ## Trait — Arena Trait
 
@@ -53,11 +75,18 @@ Reduces Max HP and increases Kibo Special Skill DMG. Continuously restores this 
 
 > Reduces own Max HP by 10% and increases Kibo Special Skill DMG by 10%. While off-field, restores 25 Energy to self every second.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510203061` | ChangeProperty | 生命值下降10% | -0.001 s | combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement | `1#-1000\|2#0\|7#10000` |
-| `510203062` | ChangeProperty | 技能伤害提升 | -0.001 s | combineType Block, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement | `1#1000\|2#0\|7#10000` |
+- `510203061` **ChangeProperty** — 生命值下降10% · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `-1000/10000` | `1#-1000\|2#0\|7#10000` |
+
+- `510203062` **ChangeProperty** — 技能伤害提升 · combineType Block, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `1000` | `1#1000\|2#0\|7#10000` |

@@ -34,14 +34,21 @@ Increases Energy Recovery Efficiency and Kibo Special Skill DMG for allied Kibo 
 
 > Increases Energy Recovery Efficiency and Kibo Special Skill DMG of on-field allied Kibo by 20% and 20%, respectively, for 10s.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500371013` | ChangeProperty | 【擂台】摩空球-友方能量回复速度增加 | 10 s | combineType Cover, combineNumber 1, frequency 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement | `1#2000\|2#0\|7#10000` |
-| `500371016` | ChangeProperty | 【擂台】摩空球-特技伤害增加- | 10 s | combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement | `1#2000\|2#0\|7#10000` |
+- `500371013` **ChangeProperty** — 【擂台】摩空球-友方能量回复速度增加 · combineType Cover, combineNumber 1, frequency 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 11 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `2000` | `1#2000\|2#0\|7#10000` |
+
+- `500371016` **ChangeProperty** — 【擂台】摩空球-特技伤害增加- · combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `2000` | `1#2000\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -51,10 +58,10 @@ While on-field, periodically restores Energy to the nearest allied Kibo. Continu
 
 > While on-field, restores 30 Energy to the nearest allied Kibo every 3s. While off-field, restores 25 Energy to self every second.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510203711` | Sp | 【擂台】摩空球-援助补给-回能 | n/a | combineType Cover, elementType SpElement | `1#30\|2#0\|7#10000` |
+- `510203711` **Sp** — 【擂台】摩空球-援助补给-回能 · combineType Cover, elementType SpElement
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | none |  | `1#30\|2#0\|7#10000` |

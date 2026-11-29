@@ -34,15 +34,30 @@ Releases a burst of power that deals Dark DMG to nearby enemies and increases th
 
 > Detonates energy around self and breathes flames ahead, dealing up to 257% of ATK as Dark DMG. Enemies hit take 20% more Dark DMG for 16s.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500319009` | Damage | 【擂台】笑般若火焰吐息-基础伤害 (35%-暗属性-魔法) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#6800\|2#0\|7#10000` |
-| `500319010` | Damage | 【擂台】笑般若火圈 爆第一下 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#12100\|2#0\|7#10000` |
-| `500319011` | ChangeProperty | 【擂台】抗性-暗属性抗性增加-20% | 16 s | maxCount 999, combineType Cover, combineNumber 1, frequency 1, attributeID DARK_DEFENSE, calculateType Percentage, elementType ChangePropertyElement | `1#-2000\|2#0\|7#10000` |
+- `500319009` **Damage** — 【擂台】笑般若火焰吐息-基础伤害 (35%-暗属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(6800*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#6800\|2#0\|7#10000` |
+
+- `500319010` **Damage** — 【擂台】笑般若火圈 爆第一下 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(12100*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#12100\|2#0\|7#10000` |
+
+- `500319011` **ChangeProperty** — 【擂台】抗性-暗属性抗性增加-20% · maxCount 999, combineType Cover, combineNumber 1, frequency 1, attributeID DARK_DEFENSE, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 16 s | `-2000/10000` | `1#-2000\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 

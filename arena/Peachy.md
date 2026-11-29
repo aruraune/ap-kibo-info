@@ -34,14 +34,23 @@ Attacks enemies for Fire DMG.
 
 > Charges at enemies and conjures a small fire tornado, dealing up to 497% of ATK as Fire DMG.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500156004` | Damage | 【擂台】火花雀-专属2-火花旋风突进伤害 (35%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#21400\|2#0\|7#10000` |
-| `500156005` | Damage | 【擂台】火花雀-专属2-火花旋风爆发伤害 (35%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#28300\|2#0\|7#10000` |
+- `500156004` **Damage** — 【擂台】火花雀-专属2-火花旋风突进伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*21400)/10000` | `1#21400\|2#0\|7#10000` |
+
+- `500156005` **Damage** — 【擂台】火花雀-专属2-火花旋风爆发伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*28300)/10000` | `1#28300\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -51,10 +60,11 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
 
 > Increases own ATK by 20%. While off-field, restores 25 own Energy per second. At the start of combat, also restores 20 own Energy per second for 10s.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510201581` | ChangeProperty | 【擂台】火烈鹰-加攻 (上场10秒内，攻击力上升27%。) | -0.001 s | combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement | `1#2000\|2#0\|7#10000` |
+- `510201581` **ChangeProperty** — 【擂台】火烈鹰-加攻 (上场10秒内，攻击力上升27%。) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `2000/10000` | `1#2000\|2#0\|7#10000` |

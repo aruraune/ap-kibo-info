@@ -34,14 +34,22 @@ Increases this Kibo's CRIT Rate and rushes forward, dealing Lightning DMG to ene
 
 > Increases own CRIT Rate by 20% and rushes forward across the battlefield, dealing Lightning DMG equal to 567% of ATK to enemies and inflicting "Shock" for 6s. "Shock": When the bearer takes Lightning CRIT DMG, calls down 1 lightning bolt that deals Lightning DMG equal to 3% of the bearer's Max HP.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500296104` | Damage | 【擂台】冲锋伤害 (160%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#56700\|2#0\|7#10000` |
-| `500296106` | ChangeProperty | 【擂台】帕莫拉-专属-暴击率提升 (暴击率提升10%) | -0.001 s | combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement | `1#2000\|2#0\|7#10000` |
+- `500296104` **Damage** — 【擂台】冲锋伤害 (160%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*56700)/10000` | `1#56700\|2#0\|7#10000` |
+
+- `500296106` **ChangeProperty** — 【擂台】帕莫拉-专属-暴击率提升 (暴击率提升10%) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `2000` | `1#2000\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -51,10 +59,11 @@ Dealing DMG to an enemy increases the Lightning DMG that enemy takes. Continuous
 
 > Dealing DMG to an enemy increases the Lightning DMG it takes by 15% for 12s. While off-field, restores 25 Energy to self every second.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510202962` | ChangeProperty | 【擂台】帕莫拉-雷属性抗性降低 (15%) | 12 s | combineType Cover, combineNumber 1, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#-1500\|2#0\|7#10000` |
+- `510202962` **ChangeProperty** — 【擂台】帕莫拉-雷属性抗性降低 (15%) · combineType Cover, combineNumber 1, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 12 s | `-1500` | `1#-1500\|2#0\|7#10000` |

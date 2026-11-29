@@ -16,13 +16,14 @@ When this Kibo heals with its Kibo Special Skill, increases its Healing Bonus by
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `532088001` | ChangeProperty | 愈-溢疗Ⅲ (【职业因子】特技造成治疗时，额外造成1.2倍%治疗效果；) | 16 s | maxCount -1, combineType Cover, combineNumber 6, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement | `1#2000\|2#0` |
+- `532088001` **ChangeProperty** — 愈-溢疗Ⅲ (【职业因子】特技造成治疗时，额外造成1.2倍%治疗效果；) · maxCount -1, combineType Cover, combineNumber 6, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 16 s | `2000` | `1#2000\|2#0` |
 
 ## Kibo that list it
 

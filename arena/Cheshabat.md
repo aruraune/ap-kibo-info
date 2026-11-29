@@ -34,18 +34,53 @@ Releases a sound wave that deals Dark DMG to enemies and increases the Dark DMG 
 
 > Releases a sound wave, dealing up to 428% of ATK as Dark DMG to enemies ahead and increasing the Dark DMG they take by 20% for 16s.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `540067` | ChangeProperty | 暗元素抗性下降2 (暗元素抗性下降【9.00%】，持续16秒) | 16 s | combineType Cover, attributeID DARK_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-2000\|2#0\|7#10000` |
-| `500181007` | Damage | 【正式】专属1汹涌音波 收尾第一击 | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#7400\|2#0\|7#10000` |
-| `500181009` | Damage | 【正式】专属1汹涌音波 收尾 | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#10200\|2#0\|7#10000` |
-| `500181011` | Damage | 【正式】专属1汹涌音波 持续攻击L | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#6300\|2#0\|7#10000` |
-| `500181012` | Damage | 【正式】专属1汹涌音波 持续攻击R | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#2427\|2#0\|7#10000` |
-| `510181001` | ChangeProperty | 【擂台】笑面蝠-能量充盈-加回能效果 (回能效率提升43%) | 1.5 s | combineType Cover, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement | `1#2000\|2#0\|7#10000` |
+- `540067` **ChangeProperty** — 暗元素抗性下降2 (暗元素抗性下降【9.00%】，持续16秒) · combineType Cover, attributeID DARK_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 16 s | `-2000` | `1#-2000\|2#0\|7#10000` |
+
+- `500181007` **Damage** — 【正式】专属1汹涌音波 收尾第一击 · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(7400*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#7400\|2#0\|7#10000` |
+
+- `500181009` **Damage** — 【正式】专属1汹涌音波 收尾 · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(10200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#10200\|2#0\|7#10000` |
+
+- `500181011` **Damage** — 【正式】专属1汹涌音波 持续攻击L · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(6300*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#6300\|2#0\|7#10000` |
+
+- `500181012` **Damage** — 【正式】专属1汹涌音波 持续攻击R · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(2427*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2427\|2#0\|7#10000` |
+
+- `510181001` **ChangeProperty** — 【擂台】笑面蝠-能量充盈-加回能效果 (回能效率提升43%) · combineType Cover, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 1.5 s | `2000/10000` | `1#2000\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 

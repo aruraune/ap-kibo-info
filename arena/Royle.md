@@ -34,16 +34,38 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 
 > Fires multiple piercing beams at the target area in succession, dealing up to 486% of ATK as Light DMG. Increases enemy Light DMG Taken by 20% for 16s.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500309054` | ChangeProperty | 【正式】洛伊莱专属1-光羽飘落光柱光属性减抗 (降低光属性抗性) | 16 s | combineType Cover, combineNumber 1, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#-2000\|2#0\|7#10000` |
-| `500309055` | Damage | 【正式】专属1-集成光束伤害 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#8200\|2#0\|7#10000` |
-| `500309058` | Damage | 【正式】专属1 - 3砸伤害 (30%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#7000\|2#0\|7#10000` |
-| `500309061` | Damage | 【正式】洛伊莱专属1-光羽飘落光柱伤害 (10%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#3600\|2#0\|7#10000` |
+- `500309054` **ChangeProperty** — 【正式】洛伊莱专属1-光羽飘落光柱光属性减抗 (降低光属性抗性) · combineType Cover, combineNumber 1, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 16 s | `-2000` | `1#-2000\|2#0\|7#10000` |
+
+- `500309055` **Damage** — 【正式】专属1-集成光束伤害 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(8200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#8200\|2#0\|7#10000` |
+
+- `500309058` **Damage** — 【正式】专属1 - 3砸伤害 (30%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(7000*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#7000\|2#0\|7#10000` |
+
+- `500309061` **Damage** — 【正式】洛伊莱专属1-光羽飘落光柱伤害 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(3600*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3600\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -53,12 +75,25 @@ Deals more DMG to enemies under crowd control. Reduces this Kibo's Max HP and in
 
 > Deals 30% more DMG to enemies under crowd control. Reduces own Max HP by 10% and increases Kibo Special Skill DMG by 20%.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510309001` | ChangeProperty | 【擂台】洛伊莱-压制 (对处于控制状态下的敌人造成伤害增加38%) | -0.001 s | combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement | `1#3000\|2#0\|7#10000` |
-| `510309005` | ChangeProperty | 【擂台】洛伊莱-生命值下降10% | -0.001 s | combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement | `1#-1000\|2#0\|7#10000` |
-| `510309006` | ChangeProperty | 【擂台】洛伊莱-特技伤害提升46% | -0.001 s | combineType Block, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement | `1#2000\|2#0\|7#10000` |
+- `510309001` **ChangeProperty** — 【擂台】洛伊莱-压制 (对处于控制状态下的敌人造成伤害增加38%) · combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `3000` | `1#3000\|2#0\|7#10000` |
+
+- `510309005` **ChangeProperty** — 【擂台】洛伊莱-生命值下降10% · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `-1000/10000` | `1#-1000\|2#0\|7#10000` |
+
+- `510309006` **ChangeProperty** — 【擂台】洛伊莱-特技伤害提升46% · combineType Block, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `2000` | `1#2000\|2#0\|7#10000` |

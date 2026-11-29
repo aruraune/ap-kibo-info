@@ -36,15 +36,31 @@ Deals Dark DMG to nearby enemies. Restores this Kibo's HP based on the "Corrosio
 
 **Cooldown in the Kibo Arena:** 5.666 s
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500575008` | Damage | 【擂台】爆发大伤害 | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#7800\|2#0\|7#10000` |
-| `500575009` | Damage | 【擂台】吸血伤害-第一段 | n/a | maxCount -1, combineType Cover, elementType DamageElement | `1#6300\|2#0\|7#10000` |
-| `500575011` | Damage | 【擂台】冲刺伤害 | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#14600\|2#0\|7#10000` |
+- `500575008` **Damage** — 【擂台】爆发大伤害 · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(7800*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#7800\|2#0\|7#10000` |
+
+- `500575009` **Damage** — 【擂台】吸血伤害-第一段 · maxCount -1, combineType Cover, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(6300*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#6300\|2#0\|7#10000` |
+
+- `500575011` **Damage** — 【擂台】冲刺伤害 · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(14600*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#14600\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -54,12 +70,27 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 
 > Increases own ATK by 0.3% for every 1% HP lost. While off-field, restores 25 Energy to self every second. When dealing Dark DMG to an enemy, inflicts 1 stack of "Corrosion" on self and enemy. "Corrosion": Each second, deals Non-elemental DMG equal to 0.4% of the target's Max HP, 20% of which is True DMG. Lasts 10s, max 20 stacks.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510468010` | Damage | 【擂台】怯影之翼-根据敌人【腐蚀】层数回血 (回复【敌人腐蚀层数】*30%攻击力的血量) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#0\|2#0\|7#10000\|8#500360317\|9#300` |
-| `510468011` | Damage | 【擂台】怯影之翼-根据自己【腐蚀】层数回血 (回复【自己腐蚀层数】*30%攻击力的血量) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#0\|2#0\|7#10000\|8#500360317\|9#300` |
-| `510468013` | ChangeProperty | 【擂台】怯影之翼-攻击力根据已损失血量增加 (每损失3%血量，加1.5%攻击力，最多150%攻击力) | 1 s | maxCount 9999, combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement | `1#3000\|2#3000\|7#10000` |
+- `510468010` **Damage** — 【擂台】怯影之翼-根据敌人【腐蚀】层数回血 (回复【敌人腐蚀层数】*30%攻击力的血量) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*300/10000` | `1#0\|2#0\|7#10000\|8#500360317\|9#300` |
+
+- `510468011` **Damage** — 【擂台】怯影之翼-根据自己【腐蚀】层数回血 (回复【自己腐蚀层数】*30%攻击力的血量) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 119 `source.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `source.ELEMENT_LAYERS[500360317]*source.ATK[0]*300/10000` | `1#0\|2#0\|7#10000\|8#500360317\|9#300` |
+
+- `510468013` **ChangeProperty** — 【擂台】怯影之翼-攻击力根据已损失血量增加 (每损失3%血量，加1.5%攻击力，最多150%攻击力) · maxCount 9999, combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 240 `F_MIN(B/10000,(self.MAXHP[0]-self.CURRENT_HEALTH)/self.MAXHP[0]*A/10000)`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 1 s | `F_MIN(3000/10000,(self.MAXHP[0]-self.CURRENT_HEALTH)/self.MAXHP[0]*3000/10000)` | `1#3000\|2#3000\|7#10000` |

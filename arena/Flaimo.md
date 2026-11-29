@@ -34,13 +34,15 @@ Sweeps ahead, dealing Fire DMG to enemies and inflicting "Ignite". "Ignite": Eac
 
 > Charges up and swings a fist forward, dealing up to 504% of ATK as Fire DMG and inflicting "Ignite". "Ignite": Each time the target takes Fire DMG, it takes 1 additional instance of Fire DMG equal to 50% of the source Kibo's ATK.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500245021` | Damage | 【擂台】焰牛牛-专属1-火焰冲拳伤害 (70%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#16800\|2#0\|7#10000` |
+- `500245021` **Damage** — 【擂台】焰牛牛-专属1-火焰冲拳伤害 (70%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*16800)/10000` | `1#16800\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -50,11 +52,19 @@ Increases its Kibo Special Skill DMG, but takes DMG each time a Kibo Special Ski
 
 > Increases own Kibo Special Skill DMG by 30%. Each use of a Kibo Special Skill deals damage to this Kibo equal to 10% of its Max HP. While waiting to be deployed, restores 25 Energy to self every second. At the start of battle, restores an additional 20 Energy to self every second for 10s.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `51020146` | ChangeProperty | 猛力燃焰Ⅲ-大招伤害上升 (40%) | -0.001 s | combineType Cover, combineNumber -1, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement | `1#3000\|2#0\|7#10000` |
-| `51020148` | Damage | 猛力燃焰Ⅲ-减少自身最大生命值伤害 (20%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#1000\|2#0\|7#10000` |
+- `51020146` **ChangeProperty** — 猛力燃焰Ⅲ-大招伤害上升 (40%) · combineType Cover, combineNumber -1, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `3000` | `1#3000\|2#0\|7#10000` |
+
+- `51020148` **Damage** — 猛力燃焰Ⅲ-减少自身最大生命值伤害 (20%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.MAXHP[0]*1000)/10000` | `1#1000\|2#0\|7#10000` |

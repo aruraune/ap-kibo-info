@@ -16,13 +16,13 @@ Increases all allies' Healing Received by 3.2%.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `532094001` | Trigger | 愈-回生Ⅲ (生命值低于30%时，在场单位获得1个持续回血的buff，持续5秒，每秒回复最大生命3%) | n/a | maxCount 1, combineType Cover, exitBattleClear True, elementType TriggerElement | `1#320\|2#0` |
+- `532094001` **rigger** — 愈-回生Ⅲ (生命值低于30%时，在场单位获得1个持续回血的buff，持续5秒，每秒回复最大生命3%) · maxCount 1, combineType Cover, exitBattleClear True, elementType TriggerElement
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | -0.001 s |  | `1#320\|2#0` |
 
 ## Kibo that list it
 

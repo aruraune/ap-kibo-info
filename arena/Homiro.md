@@ -34,13 +34,15 @@ Continuously restores HP to nearby allied Kibo.
 
 > Circles in the air, healing nearby allied Kibo up to 3 times. Restores 3.8% of this Kibo's Max HP per 1 heal.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500606022` | Damage | 治疗 (target 8%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#380\|2#0\|7#10000` |
+- `500606022` **Damage** — 治疗 (target 8%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.MAXHP[0]*380)/10000` | `1#380\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -50,12 +52,25 @@ When using a Kibo Special Skill, increases this Kibo's Healing Bonus. Can stack.
 
 > Using a Kibo Special Skill increases own Healing Bonus by 6%, up to 5 stacks. While waiting to be deployed, restores 25 Energy to self every second.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510206062` | ChangeProperty | 飞信雀-被动 (生命值下降10%) | -0.001 s | combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement | `1#-1000\|2#0\|7#10000` |
-| `510206063` | ChangeProperty | 飞信雀-被动 (治疗效果上升42%) | -0.001 s | combineType Cover, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement | `1#3000\|2#0\|7#10000` |
-| `510206064` | ChangeProperty | 【擂台】飞信雀-被动 治疗效果提升 | -0.001 s | combineType Overlying, combineNumber 5, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement | `1#600\|2#0\|7#10000` |
+- `510206062` **ChangeProperty** — 飞信雀-被动 (生命值下降10%) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `-1000/10000` | `1#-1000\|2#0\|7#10000` |
+
+- `510206063` **ChangeProperty** — 飞信雀-被动 (治疗效果上升42%) · combineType Cover, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `3000` | `1#3000\|2#0\|7#10000` |
+
+- `510206064` **ChangeProperty** — 【擂台】飞信雀-被动 治疗效果提升 · combineType Overlying, combineNumber 5, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `600` | `1#600\|2#0\|7#10000` |

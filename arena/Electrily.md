@@ -34,16 +34,38 @@ Increases this Kibo's CRIT Rate, then slashes ahead repeatedly, dealing Lightnin
 
 > Increases own CRIT Rate by 20% for 4s. Then slashes ahead repeatedly, dealing up to 438% of ATK as Lightning DMG. This DMG ignores 25% of enemy DEF.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500069007` | Damage | 【擂台】旋转挥砍伤害 (35%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#12600\|2#0\|7#10000` |
-| `500069008` | Damage | 【擂台】旋转挥砍伤害 (35%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#14600\|2#0\|7#10000` |
-| `500069009` | Damage | 【擂台】旋转挥砍伤害 (35%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#16600\|2#0\|7#10000` |
-| `500069011` | ChangeProperty | 【擂台】导电螳-专属期间暴击率提升 (15%) | 4 s | combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement | `1#2000\|2#0\|7#10000` |
+- `500069007` **Damage** — 【擂台】旋转挥砍伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*12600)/10000` | `1#12600\|2#0\|7#10000` |
+
+- `500069008` **Damage** — 【擂台】旋转挥砍伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*14600)/10000` | `1#14600\|2#0\|7#10000` |
+
+- `500069009` **Damage** — 【擂台】旋转挥砍伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*16600)/10000` | `1#16600\|2#0\|7#10000` |
+
+- `500069011` **ChangeProperty** — 【擂台】导电螳-专属期间暴击率提升 (15%) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 4 s | `2000` | `1#2000\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -53,10 +75,12 @@ This Kibo gains a shield when it lands a critical hit.
 
 > Scoring a critical hit grants self a shield equal to 8% of Max HP for 10s.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510200702` | Shield | 【擂台】电锯螳-特性护盾 (2%最大生命值) | n/a | combineType Coexist, combineNumber -1, elementType ShieldElement | `1#800\|2#10000\|7#10000` |
+- `510200702` **Shield** — 【擂台】电锯螳-特性护盾 (2%最大生命值) · combineType Coexist, combineNumber -1, elementType ShieldElement
+  - duration ms: formula 12 `B`
+  - baseIntParams[0]: formula 104 `(self.MAXHP[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | baseIntParams[0] | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `(self.MAXHP[0]*800)/10000` | `1#800\|2#10000\|7#10000` |

@@ -34,14 +34,22 @@ Charges in the air, then rushes forward, dealing Wood DMG to enemies hit. On hit
 
 > Charges up in midair, then rushes forward, dealing Wood DMG equal to 294% of ATK to enemies hit. On hit, leaves acrid smoke that increases Wood DMG Taken by 20% for enemies that touch it.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500896005` | Damage | 【擂台】蒜绒-大招 (17%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#29400\|2#0` |
-| `500896006` | ChangeProperty | 【擂台】蒜绒-刺激性气体-木属性易伤 | 1 s | combineType Cover, combineNumber 1, attributeID WOOD_DEFENSE, calculateType Extra, elementType ChangePropertyElement | `1#-2000\|2#0\|7#10000` |
+- `500896005` **Damage** — 【擂台】蒜绒-大招 (17%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(29400*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#29400\|2#0` |
+
+- `500896006` **ChangeProperty** — 【擂台】蒜绒-刺激性气体-木属性易伤 · combineType Cover, combineNumber 1, attributeID WOOD_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 1 s | `-2000` | `1#-2000\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -51,10 +59,11 @@ While on-field, periodically restores Deployment Cost.
 
 > While on-field, restores 1 Deployment Cost every 15s.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510208972` | ChangeProperty | 【擂台】蒜球-生命值上升20% | -0.001 s | combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement | `1#2000\|2#0\|7#10000` |
+- `510208972` **ChangeProperty** — 【擂台】蒜球-生命值上升20% · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `2000/10000` | `1#2000\|2#0\|7#10000` |

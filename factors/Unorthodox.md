@@ -16,13 +16,13 @@ Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% c
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `533810002` | Sp | 因子效果-角色大招-剩余冷却%-X (闪光) | n/a | maxCount -1, combineType Cover, elementType SpElement | `1#-10000\|2#0` |
+- `533810002` **Sp** — 因子效果-角色大招-剩余冷却%-X (闪光) · maxCount -1, combineType Cover, elementType SpElement
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | none |  | `1#-10000\|2#0` |
 
 ## Kibo that list it
 

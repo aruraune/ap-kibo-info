@@ -34,14 +34,22 @@ Attacks enemies, dealing Wood DMG and inflicting "Bind". "Bind": The target cann
 
 > Summons branches that strike ahead, dealing Wood DMG equal to 342% of ATK to enemies and inflicting "Bind" for 5s. "Bind": The bearer cannot move.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500149005` | Damage | 【擂台】丛枝繁出-伤害 持续 (5%-木属性-魔法) | n/a | combineType Cover, combineNumber -1, elementType DamageElement | `1#34200\|2#0\|7#10000` |
-| `500149006` | Control | 【擂台】束缚 控制效果 | n/a | combineType Cover, elementType ControlElement | `1#5000\|2#0\|7#10000` |
+- `500149005` **Damage** — 【擂台】丛枝繁出-伤害 持续 (5%-木属性-魔法) · combineType Cover, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*34200)/10000` | `1#34200\|2#0\|7#10000` |
+
+- `500149006` **Control** — 【擂台】束缚 控制效果 · combineType Cover, elementType ControlElement
+  - duration ms: formula 11 `A`
+
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | 5 s |  | `1#5000\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -51,11 +59,17 @@ While on-field, increases the Energy Recovery Efficiency of allied Wood Kibo on 
 
 > While on-field, increases Energy Recovery Efficiency of allied Wood Kibo on the field by 20%. When near defeat, restores 300 Energy to allied Wood Kibo. While off-field, restores 25 own Energy per second.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510201493` | ChangeProperty | 【擂台】蔓灵偶-能量充盈-加回能效果 (木属性奇波回能效率提升20%) | 2 s | combineType Overlying, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement | `1#2000\|2#0\|7#10000` |
-| `510201494` | Sp | 【擂台】蔓灵偶-能量充盈-死亡回能 (立即加300点能量) | n/a | combineType Cover, elementType SpElement | `1#300\|2#0\|7#10000` |
+- `510201493` **ChangeProperty** — 【擂台】蔓灵偶-能量充盈-加回能效果 (木属性奇波回能效率提升20%) · combineType Overlying, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 2 s | `2000` | `1#2000\|2#0\|7#10000` |
+
+- `510201494` **Sp** — 【擂台】蔓灵偶-能量充盈-死亡回能 (立即加300点能量) · combineType Cover, elementType SpElement
+
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | none |  | `1#300\|2#0\|7#10000` |

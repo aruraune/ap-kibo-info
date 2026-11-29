@@ -16,22 +16,71 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `533817002` | ChangeProperty | 厄运 (全元素抗性下降1%) | 10 s | maxCount -1, combineType Cover, attributeID NORMAL_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-1500\|2#0` |
-| `533817003` | ? | (no config asset) |  |  | `1#-1500\|2#0` |
-| `533817004` | ChangeProperty | 厄运 (全元素抗性下降1%) | 10 s | maxCount -1, combineType Cover, attributeID WIND_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-1500\|2#0` |
-| `533817005` | ChangeProperty | 厄运 (全元素抗性下降1%) | 10 s | maxCount -1, combineType Cover, attributeID EARTH_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-1500\|2#0` |
-| `533817006` | ChangeProperty | 厄运 (全元素抗性下降1%) | 10 s | maxCount -1, combineType Cover, attributeID WOOD_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-1500\|2#0` |
-| `533817007` | ChangeProperty | 厄运 (全元素抗性下降1%) | 10 s | maxCount -1, combineType Cover, attributeID ICE_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-1500\|2#0` |
-| `533817008` | ChangeProperty | 厄运 (全元素抗性下降1%) | 10 s | maxCount -1, combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-1500\|2#0` |
-| `533817009` | ChangeProperty | 厄运 (全元素抗性下降1%) | 10 s | maxCount -1, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-1500\|2#0` |
-| `533817010` | ChangeProperty | 厄运 (全元素抗性下降1%) | 10 s | maxCount -1, combineType Cover, attributeID LIGHT_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-1500\|2#0` |
-| `533817011` | ChangeProperty | 厄运 (全元素抗性下降1%) | 10 s | maxCount -1, combineType Cover, attributeID DARK_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-1500\|2#0` |
+- `533817002` **ChangeProperty** — 厄运 (全元素抗性下降1%) · maxCount -1, combineType Cover, attributeID NORMAL_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `-1500` | `1#-1500\|2#0` |
+
+- `533817003`: no config asset
+- `533817004` **ChangeProperty** — 厄运 (全元素抗性下降1%) · maxCount -1, combineType Cover, attributeID WIND_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `-1500` | `1#-1500\|2#0` |
+
+- `533817005` **ChangeProperty** — 厄运 (全元素抗性下降1%) · maxCount -1, combineType Cover, attributeID EARTH_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `-1500` | `1#-1500\|2#0` |
+
+- `533817006` **ChangeProperty** — 厄运 (全元素抗性下降1%) · maxCount -1, combineType Cover, attributeID WOOD_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `-1500` | `1#-1500\|2#0` |
+
+- `533817007` **ChangeProperty** — 厄运 (全元素抗性下降1%) · maxCount -1, combineType Cover, attributeID ICE_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `-1500` | `1#-1500\|2#0` |
+
+- `533817008` **ChangeProperty** — 厄运 (全元素抗性下降1%) · maxCount -1, combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `-1500` | `1#-1500\|2#0` |
+
+- `533817009` **ChangeProperty** — 厄运 (全元素抗性下降1%) · maxCount -1, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `-1500` | `1#-1500\|2#0` |
+
+- `533817010` **ChangeProperty** — 厄运 (全元素抗性下降1%) · maxCount -1, combineType Cover, attributeID LIGHT_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `-1500` | `1#-1500\|2#0` |
+
+- `533817011` **ChangeProperty** — 厄运 (全元素抗性下降1%) · maxCount -1, combineType Cover, attributeID DARK_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `-1500` | `1#-1500\|2#0` |
 
 ## Kibo that list it
 

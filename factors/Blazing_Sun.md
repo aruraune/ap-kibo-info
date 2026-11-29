@@ -16,16 +16,17 @@ Increases all allies' Fire DMG by 5%, and increases their CRIT Rate and ATK by 5
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `536020001` | ChangeProperty | 祛魅 (团队火属性伤害提高6) | -0.001 s | maxCount -1, combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#500\|2#0` |
-| `536020002` | ? | (no config asset) |  |  | `1#500\|2#0` |
-| `536020003` | ? | (no config asset) |  |  | `1#500\|2#0` |
+- `536020001` **ChangeProperty** — 祛魅 (团队火属性伤害提高6) · maxCount -1, combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `500` | `1#500\|2#0` |
 
+- `536020002`: no config asset
+- `536020003`: no config asset
 ## Kibo that list it
 
 - [Bluebloom Kit](../kibo/Bluebloom_Kit.md) — innate factor pool

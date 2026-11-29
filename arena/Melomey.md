@@ -34,13 +34,15 @@ Restores HP to allied Kibo on the field.
 
 > Heals on-field allied Kibo for 165% of this Kibo's ATK.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500093028` | Damage | 默认治疗 (234%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#16500\|2#0\|7#10000` |
+- `500093028` **Damage** — 默认治疗 (234%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(16500*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#16500\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -50,11 +52,18 @@ Reduces this Kibo's Max HP and increases this Kibo's Healing Bonus. Continuously
 
 > Reduces own Max HP by 10% and increases Healing Bonus by 30%. While off-field, restores 25 own Energy per second.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `51020055` | ChangeProperty | 目绒兔-被动 (治疗效果上升42%) | -0.001 s | combineType Cover, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement | `1#3000\|2#0\|7#10000` |
-| `510200551` | ChangeProperty | 目绒兔-被动 (生命值下降10%) | -0.001 s | combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement | `1#-1000\|2#0\|7#10000` |
+- `51020055` **ChangeProperty** — 目绒兔-被动 (治疗效果上升42%) · combineType Cover, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `3000` | `1#3000\|2#0\|7#10000` |
+
+- `510200551` **ChangeProperty** — 目绒兔-被动 (生命值下降10%) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  - amount: formula 3 `A/10000`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | -0.001 s | `-1000/10000` | `1#-1000\|2#0\|7#10000` |

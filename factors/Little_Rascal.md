@@ -14,13 +14,25 @@ Every 10s, randomly applies a debuff to enemies for 16s: DEF -480, ATK -260, or 
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `533802003` | ChangeProperty | 物防-70 | 10 s | combineType Cover, attributeID DEF, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-70\|2#0` |
-| `533802004` | ChangeProperty | 攻击-200 | 10 s | combineType Coexist, combineNumber -1, attributeID DEF, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#-200\|2#0` |
-| `533802005` | ConditionalSelection | 随机触发器 | n/a | combineType Coexist, exitBattleClear True, elementType ConditionalSelectionElement | `1#-100\|2#0` |
+- `533802003` **ChangeProperty** — 物防-70 · combineType Cover, attributeID DEF, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `-70` | `1#-70\|2#0` |
+
+- `533802004` **ChangeProperty** — 攻击-200 · combineType Coexist, combineNumber -1, attributeID DEF, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  - amount: formula 5 `A`
+
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 10 s | `-200` | `1#-200\|2#0` |
+
+- `533802005` **ConditionalSelection** — 随机触发器 · combineType Coexist, exitBattleClear True, elementType ConditionalSelectionElement
+
+  | Lv | duration |  | valueParam |
+  |---|---|---|
+  | 1 | 10 s |  | `1#-100\|2#0` |
 

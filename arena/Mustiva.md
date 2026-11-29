@@ -34,15 +34,31 @@ Deals Water DMG to enemies multiple times.
 
 > Attacks enemies ahead repeatedly, dealing up to 620% of ATK as Water DMG.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500263026` | Damage | 【擂台】贝弗大师-专属2-奔流连击-前两击 (84%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#8800\|2#0\|7#10000` |
-| `500263027` | Damage | 【擂台】贝弗大师-专属2-奔流连击-砸地攻击伤害 (70%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#20500\|2#0\|7#10000` |
-| `500263028` | Damage | 【擂台】贝弗大师-专属2-奔流连击最后一击伤害 (70%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#23900\|2#0\|7#10000` |
+- `500263026` **Damage** — 【擂台】贝弗大师-专属2-奔流连击-前两击 (84%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*8800)/10000` | `1#8800\|2#0\|7#10000` |
+
+- `500263027` **Damage** — 【擂台】贝弗大师-专属2-奔流连击-砸地攻击伤害 (70%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*20500)/10000` | `1#20500\|2#0\|7#10000` |
+
+- `500263028` **Damage** — 【擂台】贝弗大师-专属2-奔流连击最后一击伤害 (70%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*23900)/10000` | `1#23900\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 
@@ -52,11 +68,20 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
 
 > When dealing DMG while "Soaked", consumes "Soaked" to create 1 expanding ring of water at its location. It deals Water DMG equal to 120% of ATK to enemies hit and restores HP to allied Kibo equal to 60% of this Kibo's ATK. Healing is 2 times as effective on itself. This effect can trigger up to 1 time every 4s. "Soaked": A common Water effect. Some Kibo can use it to trigger more powerful effects.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `510202632` | Damage | 【擂台】河狸大师-涟漪水环-伤害 (216%伤害) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#12000\|2#0\|7#10000` |
-| `510202633` | Damage | 【擂台】河狸大师-涟漪水环-治疗 (39%攻击力) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#6000\|2#0\|7#10000` |
+- `510202632` **Damage** — 【擂台】河狸大师-涟漪水环-伤害 (216%伤害) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*12000)/10000` | `1#12000\|2#0\|7#10000` |
+
+- `510202633` **Damage** — 【擂台】河狸大师-涟漪水环-治疗 (39%攻击力) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*6000)/10000` | `1#6000\|2#0\|7#10000` |

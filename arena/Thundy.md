@@ -34,13 +34,15 @@ Expands a ring of lightning, dealing Lightning DMG to nearby enemies. Then chang
 
 > Expands a ring of lightning, dealing Lightning DMG equal to 159% of ATK to nearby enemies. Then resonates with the Star Vessels to change the weather to "Thunderstorm" for 30s. "Thunderstorm": Increases the CRIT Rate of all on-field Lightning Kibo by 20% and inflicts "Shock" on all on-field Kibo. "Shock": Taking a Lightning critical hit calls down 1 lightning bolt that deals Lightning DMG equal to 3% of the target's Max HP.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500173018` | Damage | 【擂台】丸电灵-专属2-伤害 (35%) | n/a | combineType Coexist, combineNumber -1, elementType DamageElement | `1#15900\|2#0\|7#10000` |
+- `500173018` **Damage** — 【擂台】丸电灵-专属2-伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
+  - function_1: formula 1 `G/10000`
+  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | function_1 | function_2 | valueParam |
+  |---|---|---|---|---|
+  | 1 | none | `10000/10000` | `(self.ATK[0]*(15900*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#15900\|2#0\|7#10000` |
 
 ## Trait — Arena Trait
 

@@ -16,13 +16,14 @@ When this Kibo uses its Kibo Special Skill, increases its CRIT Rate by 3.8% for 
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `536005002` | ChangeProperty | 释放奇波特技时，提升暴击1%，最多叠加15层； | 30 s | maxCount -1, combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement | `1#380\|2#0` |
+- `536005002` **ChangeProperty** — 释放奇波特技时，提升暴击1%，最多叠加15层； · maxCount -1, combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  - amount: formula 5 `A`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 30 s | `380` | `1#380\|2#0` |
 
 ## Kibo that list it
 

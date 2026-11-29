@@ -34,13 +34,14 @@ Plays a thunderous note, increasing DMG dealt by allied Lightning Kibo on the fi
 
 > Plays a thunderous note, increasing Lightning DMG dealt by on-field allied Kibo by 20% for 15s.
 
-**Effect elements tuned for this skill** (`skillsub_ele_value` + element config; duration = the element's `time`, n/a = this element type has no duration field)
+**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
 
-| element | type | developer name | duration | other fields | Lv1 values |
-|---|---|---|---|---|---|
-| `500164008` | ChangeProperty | 增加雷属性增伤 (专属1) | 16 s | combineType Overlying, combineNumber 3, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement | `1#7200\|2#1350\|7#10000` |
+- `500164008` **ChangeProperty** — 增加雷属性增伤 (专属1) · combineType Overlying, combineNumber 3, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  - amount: formula 2051 `(source.MASTERY[4]*A)/10000+H`
 
-*values = `valueParam` from skillsub_ele_value (`key#value`), as stored.*
+  | Lv | duration | amount | valueParam |
+  |---|---|---|---|
+  | 1 | 16 s | `(source.MASTERY[4]*7200)/10000+0` | `1#7200\|2#1350\|7#10000` |
 
 ## Trait — Arena Trait
 
