@@ -26,18 +26,18 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Exclusive 1 - Mid Combo - Weak - 1/7 - Base Damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 122.2% of ATK[0] of self |
-  | 2 | none | 146.6% of ATK[0] of self |
-  | 3 | none | 183.2% of ATK[0] of self |
-  | 4 | none | 219.9% of ATK[0] of self |
-  | 5 | none | 244.3% of ATK[0] of self |
+  | 1 | none | 122.2% of current ATK of self |
+  | 2 | none | 146.6% of current ATK of self |
+  | 3 | none | 183.2% of current ATK of self |
+  | 4 | none | 219.9% of current ATK of self |
+  | 5 | none | 244.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -79,11 +79,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 122.2% of ATK[0] of self |
-  | 2 | none | 146.6% of ATK[0] of self |
-  | 3 | none | 183.2% of ATK[0] of self |
-  | 4 | none | 219.9% of ATK[0] of self |
-  | 5 | none | 244.3% of ATK[0] of self |
+  | 1 | none | 122.2% of current ATK of self |
+  | 2 | none | 146.6% of current ATK of self |
+  | 3 | none | 183.2% of current ATK of self |
+  | 4 | none | 219.9% of current ATK of self |
+  | 5 | none | 244.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -108,11 +108,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 122.2% of ATK[0] of self |
-  | 2 | none | 146.6% of ATK[0] of self |
-  | 3 | none | 183.2% of ATK[0] of self |
-  | 4 | none | 219.9% of ATK[0] of self |
-  | 5 | none | 244.3% of ATK[0] of self |
+  | 1 | none | 122.2% of current ATK of self |
+  | 2 | none | 146.6% of current ATK of self |
+  | 3 | none | 183.2% of current ATK of self |
+  | 4 | none | 219.9% of current ATK of self |
+  | 5 | none | 244.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -154,11 +154,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 122.2% of ATK[0] of self |
-  | 2 | none | 146.6% of ATK[0] of self |
-  | 3 | none | 183.2% of ATK[0] of self |
-  | 4 | none | 219.9% of ATK[0] of self |
-  | 5 | none | 244.3% of ATK[0] of self |
+  | 1 | none | 122.2% of current ATK of self |
+  | 2 | none | 146.6% of current ATK of self |
+  | 3 | none | 183.2% of current ATK of self |
+  | 4 | none | 219.9% of current ATK of self |
+  | 5 | none | 244.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -217,11 +217,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 101.8% of ATK[0] of self |
-  | 2 | none | 122.2% of ATK[0] of self |
-  | 3 | none | 152.7% of ATK[0] of self |
-  | 4 | none | 183.2% of ATK[0] of self |
-  | 5 | none | 203.6% of ATK[0] of self |
+  | 1 | none | 101.8% of current ATK of self |
+  | 2 | none | 122.2% of current ATK of self |
+  | 3 | none | 152.7% of current ATK of self |
+  | 4 | none | 183.2% of current ATK of self |
+  | 5 | none | 203.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -246,11 +246,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 122.2% of ATK[0] of self |
-  | 2 | none | 146.6% of ATK[0] of self |
-  | 3 | none | 183.2% of ATK[0] of self |
-  | 4 | none | 219.9% of ATK[0] of self |
-  | 5 | none | 244.3% of ATK[0] of self |
+  | 1 | none | 122.2% of current ATK of self |
+  | 2 | none | 146.6% of current ATK of self |
+  | 3 | none | 183.2% of current ATK of self |
+  | 4 | none | 219.9% of current ATK of self |
+  | 5 | none | 244.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -275,11 +275,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | min(183.2% of ATK[0] of self, -16% of CURRENT_HEALTH of target + 16% of MAXHP[0] of target) |
-  | 2 | none | min(219.9% of ATK[0] of self, -20% of CURRENT_HEALTH of target + 20% of MAXHP[0] of target) |
-  | 3 | none | min(274.9% of ATK[0] of self, -24% of CURRENT_HEALTH of target + 24% of MAXHP[0] of target) |
-  | 4 | none | min(329.8% of ATK[0] of self, -28% of CURRENT_HEALTH of target + 28% of MAXHP[0] of target) |
-  | 5 | none | min(366.5% of ATK[0] of self, -32% of CURRENT_HEALTH of target + 32% of MAXHP[0] of target) |
+  | 1 | none | min(183.2% of current ATK of self, -16% of CURRENT_HEALTH of target + 16% of current Max HP of target) |
+  | 2 | none | min(219.9% of current ATK of self, -20% of CURRENT_HEALTH of target + 20% of current Max HP of target) |
+  | 3 | none | min(274.9% of current ATK of self, -24% of CURRENT_HEALTH of target + 24% of current Max HP of target) |
+  | 4 | none | min(329.8% of current ATK of self, -28% of CURRENT_HEALTH of target + 28% of current Max HP of target) |
+  | 5 | none | min(366.5% of current ATK of self, -32% of CURRENT_HEALTH of target + 32% of current Max HP of target) |
 
   <details><summary>raw data</summary>
 
@@ -651,7 +651,7 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
 **Cooldown in battle:** 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -675,11 +675,11 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 52.4% of ATK[0] of self |
-  | 2 | none | 62.9% of ATK[0] of self |
-  | 3 | none | 78.7% of ATK[0] of self |
-  | 4 | none | 94.4% of ATK[0] of self |
-  | 5 | none | 104.9% of ATK[0] of self |
+  | 1 | none | 52.4% of current ATK of self |
+  | 2 | none | 62.9% of current ATK of self |
+  | 3 | none | 78.7% of current ATK of self |
+  | 4 | none | 94.4% of current ATK of self |
+  | 5 | none | 104.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -717,18 +717,18 @@ Slashes forward, dealing Dark DMG to enemies ahead.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Shadow Slash - Damage — 35% - Dark attribute - Physical*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 39.3% of ATK[0] of self |
-  | 2 | none | 47.2% of ATK[0] of self |
-  | 3 | none | 59% of ATK[0] of self |
-  | 4 | none | 70.8% of ATK[0] of self |
-  | 5 | none | 78.7% of ATK[0] of self |
+  | 1 | none | 39.3% of current ATK of self |
+  | 2 | none | 47.2% of current ATK of self |
+  | 3 | none | 59% of current ATK of self |
+  | 4 | none | 70.8% of current ATK of self |
+  | 5 | none | 78.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -785,18 +785,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Pet Gloomy Scarecrow - Combined Attack Skill (Break) Projectile*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -870,14 +870,14 @@ Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -925,7 +925,7 @@ Increases this Kibo's DEF Penetration by 12%.
 
 > Increases this Kibo's DEF Penetration by 12%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Blade — Self gains 20% Defense Penetration*

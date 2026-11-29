@@ -16,14 +16,14 @@ Launches a small homing Fireball that deals Fire DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Final] Fireball-Damage — 20% - Fire attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -51,7 +51,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of ATK[0] of self |
+  | 1 | none | 17% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -93,7 +93,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of ATK[0] of self |
+  | 1 | none | 10% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -113,14 +113,14 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of ATK[0] of self |
+  | 1 | none | 160% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -135,7 +135,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -166,14 +166,14 @@ Attacks enemies, dealing Fire DMG.
 
 > Stomps on enemies, dealing Fire DMG equal to 280% of ATK.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flamme - Exclusive 1 - Immature Stomp first hit — 70%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 280% of ATK[0] of self |
+  | 1 | none | 280% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -276,7 +276,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 
 > Increases own ATK by 10% and CRIT Rate by 5%, and reduces own Max HP by 10%. While waiting to be deployed, restores 25 Energy to self every second. At the start of battle, restores an additional 20 Energy to self every second for 10s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **ATK +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Blazehorn Sheep - Attack Increased by 30%*

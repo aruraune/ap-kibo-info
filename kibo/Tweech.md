@@ -26,7 +26,7 @@ Continuously restores HP to nearby allies.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -50,11 +50,11 @@ Continuously restores HP to nearby allies.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 1.8% of MAXHP[0] of self |
-  | 2 | none | 2.2% of MAXHP[0] of self |
-  | 3 | none | 2.7% of MAXHP[0] of self |
-  | 4 | none | 3.3% of MAXHP[0] of self |
-  | 5 | none | 3.6% of MAXHP[0] of self |
+  | 1 | none | 1.8% of current Max HP of self |
+  | 2 | none | 2.2% of current Max HP of self |
+  | 3 | none | 2.7% of current Max HP of self |
+  | 4 | none | 3.3% of current Max HP of self |
+  | 5 | none | 3.6% of current Max HP of self |
 
   <details><summary>raw data</summary>
 
@@ -149,18 +149,18 @@ Fires a wind shot at the target, dealing Wind DMG.
 
 **Cooldown in battle:** 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Turret - Small Wind Bomb - damage*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 2.9% of ATK[0] of self |
-  | 2 | none | 3.5% of ATK[0] of self |
-  | 3 | none | 4.4% of ATK[0] of self |
-  | 4 | none | 5.2% of ATK[0] of self |
-  | 5 | none | 5.8% of ATK[0] of self |
+  | 1 | none | 2.9% of current ATK of self |
+  | 2 | none | 3.5% of current ATK of self |
+  | 3 | none | 4.4% of current ATK of self |
+  | 4 | none | 5.2% of current ATK of self |
+  | 5 | none | 5.8% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -215,7 +215,7 @@ Sends a growing wind blade toward the target, dealing Wind DMG.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -239,11 +239,11 @@ Sends a growing wind blade toward the target, dealing Wind DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 29.1% of ATK[0] of self |
-  | 2 | none | 35% of ATK[0] of self |
-  | 3 | none | 43.7% of ATK[0] of self |
-  | 4 | none | 52.4% of ATK[0] of self |
-  | 5 | none | 58.3% of ATK[0] of self |
+  | 1 | none | 29.1% of current ATK of self |
+  | 2 | none | 35% of current ATK of self |
+  | 3 | none | 43.7% of current ATK of self |
+  | 4 | none | 52.4% of current ATK of self |
+  | 5 | none | 58.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -283,18 +283,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Tweech combo skill*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -390,7 +390,7 @@ Increases all allies' Healing Received by 14%.
 
 > Increases all allies' Healing Received by 14%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fluff Fluff Fluff — All team healing received increased by 14%*

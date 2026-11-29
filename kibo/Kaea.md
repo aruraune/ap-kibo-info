@@ -26,7 +26,7 @@ Summons a field that increases DEF and Healing Received for allies inside.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
@@ -122,11 +122,11 @@ Summons a field that increases DEF and Healing Received for allies inside.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 3 s | min(18, 3.6 + 0.018 × DEF[4] of source)% |
-  | 2 | 3 s | min(21.6, 3.6 + 0.0225 × DEF[4] of source)% |
-  | 3 | 3 s | min(27, 3.6 + 0.02925 × DEF[4] of source)% |
-  | 4 | 3 s | min(32.4, 3.6 + 0.036 × DEF[4] of source)% |
-  | 5 | 3 s | min(36, 3.6 + 0.0405 × DEF[4] of source)% |
+  | 1 | 3 s | min(18, 3.6 + 0.018 × base DEF of source)% |
+  | 2 | 3 s | min(21.6, 3.6 + 0.0225 × base DEF of source)% |
+  | 3 | 3 s | min(27, 3.6 + 0.02925 × base DEF of source)% |
+  | 4 | 3 s | min(32.4, 3.6 + 0.036 × base DEF of source)% |
+  | 5 | 3 s | min(36, 3.6 + 0.0405 × base DEF of source)% |
 
   <details><summary>raw data</summary>
 
@@ -223,18 +223,18 @@ Fires a large bouncing Water Orb at enemies. It splashes and rebounds on hitting
 
 **Cooldown in battle:** 17 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Water Bomb L3-Water Burst Bomb Damage — 70%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of ATK[0] of self |
-  | 2 | none | 20.4% of ATK[0] of self |
-  | 3 | none | 25.6% of ATK[0] of self |
-  | 4 | none | 30.7% of ATK[0] of self |
-  | 5 | none | 34.1% of ATK[0] of self |
+  | 1 | none | 17% of current ATK of self |
+  | 2 | none | 20.4% of current ATK of self |
+  | 3 | none | 25.6% of current ATK of self |
+  | 4 | none | 30.7% of current ATK of self |
+  | 5 | none | 34.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -259,11 +259,11 @@ Fires a large bouncing Water Orb at enemies. It splashes and rebounds on hitting
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 68.2% of ATK[0] of self |
-  | 2 | none | 81.8% of ATK[0] of self |
-  | 3 | none | 102.3% of ATK[0] of self |
-  | 4 | none | 122.7% of ATK[0] of self |
-  | 5 | none | 136.3% of ATK[0] of self |
+  | 1 | none | 68.2% of current ATK of self |
+  | 2 | none | 81.8% of current ATK of self |
+  | 3 | none | 102.3% of current ATK of self |
+  | 4 | none | 122.7% of current ATK of self |
+  | 5 | none | 136.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -301,18 +301,18 @@ Fires healing bubbles at allies, restoring their HP.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Healing Bubble L2-Bubble Heal — 10% Max HP*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 2.1% of MAXHP[0] of self |
-  | 2 | none | 2.5% of MAXHP[0] of self |
-  | 3 | none | 3.2% of MAXHP[0] of self |
-  | 4 | none | 3.8% of MAXHP[0] of self |
-  | 5 | none | 4.2% of MAXHP[0] of self |
+  | 1 | none | 2.1% of current Max HP of self |
+  | 2 | none | 2.5% of current Max HP of self |
+  | 3 | none | 3.2% of current Max HP of self |
+  | 4 | none | 3.8% of current Max HP of self |
+  | 5 | none | 4.2% of current Max HP of self |
 
   <details><summary>raw data</summary>
 
@@ -352,7 +352,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Universal Combo screen shake*
@@ -376,11 +376,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -416,7 +416,7 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Incre
 
 **Cooldown in battle:** 30 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -492,7 +492,7 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Incre
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 4 s | min(2700, 360 + 6.69% of MAXHP[4] of source) |
+  | 1 | 4 s | min(2700, 360 + 6.69% of base Max HP of source) |
 
   <details><summary>raw data</summary>
 
@@ -509,7 +509,7 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Incre
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 4 s | min(27, 3.6 + 0.000669 × MAXHP[4] of source)% |
+  | 1 | 4 s | min(27, 3.6 + 0.000669 × base Max HP of source)% |
 
   <details><summary>raw data</summary>
 
@@ -546,14 +546,14 @@ Water Element Puzzle Skill
 
 **Cooldown in battle:** 4.5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -625,7 +625,7 @@ After using a Kibo Special Skill, increases Water DMG dealt by all allies by 2.9
 
 > After using a Kibo Special Skill, increases Water DMG dealt by all allies by 2.9%, up to 29%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wet weather — After using a special skill, the whole team's Water-type damage increases by 2%, up to a maximum of 20%.*

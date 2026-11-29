@@ -26,7 +26,7 @@ Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
@@ -50,11 +50,11 @@ Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 364% of ATK[0] of self |
-  | 2 | none | 436.8% of ATK[0] of self |
-  | 3 | none | 546% of ATK[0] of self |
-  | 4 | none | 655.2% of ATK[0] of self |
-  | 5 | none | 728% of ATK[0] of self |
+  | 1 | none | 364% of current ATK of self |
+  | 2 | none | 436.8% of current ATK of self |
+  | 3 | none | 546% of current ATK of self |
+  | 4 | none | 655.2% of current ATK of self |
+  | 5 | none | 728% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -96,11 +96,11 @@ Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(4.5, 0.9 + 0.001385 × ATK[4] of source)% |
-  | 2 | 16 s | min(5.4, 0.9 + 0.001731 × ATK[4] of source)% |
-  | 3 | 16 s | min(6.8, 0.9 + 0.002269 × ATK[4] of source)% |
-  | 4 | 16 s | min(8.1, 0.9 + 0.002769 × ATK[4] of source)% |
-  | 5 | 16 s | min(9, 0.9 + 0.003115 × ATK[4] of source)% |
+  | 1 | 16 s | min(4.5, 0.9 + 0.001385 × base ATK of source)% |
+  | 2 | 16 s | min(5.4, 0.9 + 0.001731 × base ATK of source)% |
+  | 3 | 16 s | min(6.8, 0.9 + 0.002269 × base ATK of source)% |
+  | 4 | 16 s | min(8.1, 0.9 + 0.002769 × base ATK of source)% |
+  | 5 | 16 s | min(9, 0.9 + 0.003115 × base ATK of source)% |
 
   <details><summary>raw data</summary>
 
@@ -195,7 +195,7 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
@@ -236,11 +236,11 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 52.4% of ATK[0] of self |
-  | 2 | none | 62.9% of ATK[0] of self |
-  | 3 | none | 78.7% of ATK[0] of self |
-  | 4 | none | 94.4% of ATK[0] of self |
-  | 5 | none | 104.9% of ATK[0] of self |
+  | 1 | none | 52.4% of current ATK of self |
+  | 2 | none | 62.9% of current ATK of self |
+  | 3 | none | 78.7% of current ATK of self |
+  | 4 | none | 94.4% of current ATK of self |
+  | 5 | none | 104.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -265,11 +265,11 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 8.7% of ATK[0] of self |
-  | 2 | none | 10.5% of ATK[0] of self |
-  | 3 | none | 13.1% of ATK[0] of self |
-  | 4 | none | 15.7% of ATK[0] of self |
-  | 5 | none | 17.5% of ATK[0] of self |
+  | 1 | none | 8.7% of current ATK of self |
+  | 2 | none | 10.5% of current ATK of self |
+  | 3 | none | 13.1% of current ATK of self |
+  | 4 | none | 15.7% of current ATK of self |
+  | 5 | none | 17.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -307,18 +307,18 @@ Releases 1 rapidly expanding flame shockwave around itself, dealing Fire DMG.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Burst Impact - damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of ATK[0] of self |
-  | 2 | none | 8.7% of ATK[0] of self |
-  | 3 | none | 10.9% of ATK[0] of self |
-  | 4 | none | 13.1% of ATK[0] of self |
-  | 5 | none | 14.6% of ATK[0] of self |
+  | 1 | none | 7.3% of current ATK of self |
+  | 2 | none | 8.7% of current ATK of self |
+  | 3 | none | 10.9% of current ATK of self |
+  | 4 | none | 13.1% of current ATK of self |
+  | 5 | none | 14.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -377,11 +377,11 @@ Releases 1 rapidly expanding flame shockwave around itself, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
-  | 2 | none | 35% of ATK[0] of self |
-  | 3 | none | 35% of ATK[0] of self |
-  | 4 | none | 35% of ATK[0] of self |
-  | 5 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
+  | 2 | none | 35% of current ATK of self |
+  | 3 | none | 35% of current ATK of self |
+  | 4 | none | 35% of current ATK of self |
+  | 5 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -413,11 +413,11 @@ Releases 1 rapidly expanding flame shockwave around itself, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
-  | 2 | none | 35% of ATK[0] of self |
-  | 3 | none | 35% of ATK[0] of self |
-  | 4 | none | 35% of ATK[0] of self |
-  | 5 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
+  | 2 | none | 35% of current ATK of self |
+  | 3 | none | 35% of current ATK of self |
+  | 4 | none | 35% of current ATK of self |
+  | 5 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -447,18 +447,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet Moomo combo skill (break) damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -490,14 +490,14 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -569,7 +569,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
 > Increases this Kibo's All Elemental DMG dealt by 14%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*

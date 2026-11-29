@@ -18,7 +18,7 @@ Increases this Kibo's EX CRIT Rate by 5%.
 
 - **MASTERY_INC +500** (超限会心率) — `skillsub_attrup` `231#500`
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **MASTERY_INC flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning Sync I — Tuning Sync +5%*

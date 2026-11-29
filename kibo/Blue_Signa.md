@@ -28,18 +28,18 @@ Increases this Kibo's Break Efficiency and attacks the enemy, dealing Water DMG.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 2 Bluda Charge — 20%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 87.9% of ATK[0] of self |
-  | 2 | none | 105.4% of ATK[0] of self |
-  | 3 | none | 131.8% of ATK[0] of self |
-  | 4 | none | 158.1% of ATK[0] of self |
-  | 5 | none | 175.7% of ATK[0] of self |
+  | 1 | none | 87.9% of current ATK of self |
+  | 2 | none | 105.4% of current ATK of self |
+  | 3 | none | 131.8% of current ATK of self |
+  | 4 | none | 158.1% of current ATK of self |
+  | 5 | none | 175.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -81,11 +81,11 @@ Increases this Kibo's Break Efficiency and attacks the enemy, dealing Water DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 175.7% of ATK[0] of self |
-  | 2 | none | 210.9% of ATK[0] of self |
-  | 3 | none | 263.6% of ATK[0] of self |
-  | 4 | none | 316.3% of ATK[0] of self |
-  | 5 | none | 351.4% of ATK[0] of self |
+  | 1 | none | 175.7% of current ATK of self |
+  | 2 | none | 210.9% of current ATK of self |
+  | 3 | none | 263.6% of current ATK of self |
+  | 4 | none | 316.3% of current ATK of self |
+  | 5 | none | 351.4% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -127,11 +127,11 @@ Increases this Kibo's Break Efficiency and attacks the enemy, dealing Water DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 175.7% of ATK[0] of self |
-  | 2 | none | 210.9% of ATK[0] of self |
-  | 3 | none | 263.6% of ATK[0] of self |
-  | 4 | none | 316.3% of ATK[0] of self |
-  | 5 | none | 351.4% of ATK[0] of self |
+  | 1 | none | 175.7% of current ATK of self |
+  | 2 | none | 210.9% of current ATK of self |
+  | 3 | none | 263.6% of current ATK of self |
+  | 4 | none | 316.3% of current ATK of self |
+  | 5 | none | 351.4% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -308,7 +308,7 @@ Spawns several bubbles near enemies for a short time. They explode on hit, deali
 
 **Cooldown in battle:** 17 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Physical attack decreased by 2 — Physical attack decreased by [5.0%] for 16s*
@@ -334,11 +334,11 @@ Spawns several bubbles near enemies for a short time. They explode on hit, deali
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 5.9% of ATK[0] of self |
-  | 2 | none | 7% of ATK[0] of self |
-  | 3 | none | 8.8% of ATK[0] of self |
-  | 4 | none | 10.5% of ATK[0] of self |
-  | 5 | none | 11.7% of ATK[0] of self |
+  | 1 | none | 5.9% of current ATK of self |
+  | 2 | none | 7% of current ATK of self |
+  | 3 | none | 8.8% of current ATK of self |
+  | 4 | none | 10.5% of current ATK of self |
+  | 5 | none | 11.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -376,18 +376,18 @@ Fires a powerful jet of water ahead, dealing Water DMG.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Water Flow L1 - Laser damage — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.9% of ATK[0] of self |
-  | 2 | none | 26.2% of ATK[0] of self |
-  | 3 | none | 32.8% of ATK[0] of self |
-  | 4 | none | 39.3% of ATK[0] of self |
-  | 5 | none | 43.7% of ATK[0] of self |
+  | 1 | none | 21.9% of current ATK of self |
+  | 2 | none | 26.2% of current ATK of self |
+  | 3 | none | 32.8% of current ATK of self |
+  | 4 | none | 39.3% of current ATK of self |
+  | 5 | none | 43.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -427,18 +427,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet Blue Signa combo skill (break) damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -470,14 +470,14 @@ Water Element Puzzle Skill
 
 **Cooldown in battle:** 4.5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -549,7 +549,7 @@ After using a Kibo Special Skill, increases Water DMG dealt by all allies by 2.9
 
 > After using a Kibo Special Skill, increases Water DMG dealt by all allies by 2.9%, up to 29%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wet weather — After using a special skill, the whole team's Water-type damage increases by 2%, up to a maximum of 20%.*

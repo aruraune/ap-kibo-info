@@ -10,7 +10,7 @@ Increases own DEF by 28%.
 
 > Increases own DEF by 28%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Rock Armor — Own Defense increases by 50%.*

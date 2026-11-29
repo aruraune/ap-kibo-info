@@ -10,7 +10,7 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
 
 > Increases this Kibo's and partner Energy recovery rate by 12%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **SPGETUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*

@@ -26,7 +26,7 @@ Attacks enemies, dealing Water DMG. Increases Break Efficiency while this Kibo's
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Freeze Frame** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Jade Feather Spirit Dragon - Exclusive 1 - Water Dragon Torrent - freeze frame large — Freeze*
@@ -50,11 +50,11 @@ Attacks enemies, dealing Water DMG. Increases Break Efficiency while this Kibo's
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 152.7% of ATK[0] of self |
-  | 2 | none | 183.2% of ATK[0] of self |
-  | 3 | none | 229.1% of ATK[0] of self |
-  | 4 | none | 274.9% of ATK[0] of self |
-  | 5 | none | 305.4% of ATK[0] of self |
+  | 1 | none | 152.7% of current ATK of self |
+  | 2 | none | 183.2% of current ATK of self |
+  | 3 | none | 229.1% of current ATK of self |
+  | 4 | none | 274.9% of current ATK of self |
+  | 5 | none | 305.4% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -130,11 +130,11 @@ Attacks enemies, dealing Water DMG. Increases Break Efficiency while this Kibo's
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 203.6% of ATK[0] of self |
-  | 2 | none | 244.3% of ATK[0] of self |
-  | 3 | none | 305.4% of ATK[0] of self |
-  | 4 | none | 366.5% of ATK[0] of self |
-  | 5 | none | 407.2% of ATK[0] of self |
+  | 1 | none | 203.6% of current ATK of self |
+  | 2 | none | 244.3% of current ATK of self |
+  | 3 | none | 305.4% of current ATK of self |
+  | 4 | none | 366.5% of current ATK of self |
+  | 5 | none | 407.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -302,18 +302,18 @@ Raises successive Water Pillars ahead, dealing Water DMG.
 
 **Cooldown in battle:** 17 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Water Pillar L3 - Advancing Water Pillar damage — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 42.6% of ATK[0] of self |
-  | 2 | none | 51.1% of ATK[0] of self |
-  | 3 | none | 63.9% of ATK[0] of self |
-  | 4 | none | 76.7% of ATK[0] of self |
-  | 5 | none | 85.2% of ATK[0] of self |
+  | 1 | none | 42.6% of current ATK of self |
+  | 2 | none | 51.1% of current ATK of self |
+  | 3 | none | 63.9% of current ATK of self |
+  | 4 | none | 76.7% of current ATK of self |
+  | 5 | none | 85.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -351,7 +351,7 @@ Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
@@ -375,11 +375,11 @@ Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 8.7% of ATK[0] of self |
-  | 2 | none | 10.5% of ATK[0] of self |
-  | 3 | none | 13.1% of ATK[0] of self |
-  | 4 | none | 15.7% of ATK[0] of self |
-  | 5 | none | 17.5% of ATK[0] of self |
+  | 1 | none | 8.7% of current ATK of self |
+  | 2 | none | 10.5% of current ATK of self |
+  | 3 | none | 13.1% of current ATK of self |
+  | 4 | none | 15.7% of current ATK of self |
+  | 5 | none | 17.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -419,7 +419,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Freeze Frame** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Pet] Spirit Dragon ultimate frame freeze — 4-frame freeze*
@@ -460,11 +460,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -513,14 +513,14 @@ Water Element Puzzle Skill
 
 **Cooldown in battle:** 4.5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -574,14 +574,14 @@ Wood Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -629,7 +629,7 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
 > Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dragon Bloodline — Attack and HP increased by 20%*

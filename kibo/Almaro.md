@@ -26,7 +26,7 @@ Attacks enemies for Fire DMG and increases all allies' DEF.
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
@@ -50,11 +50,11 @@ Attacks enemies for Fire DMG and increases all allies' DEF.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 261.3% of ATK[0] of self |
-  | 2 | none | 313.6% of ATK[0] of self |
-  | 3 | none | 392% of ATK[0] of self |
-  | 4 | none | 470.4% of ATK[0] of self |
-  | 5 | none | 522.7% of ATK[0] of self |
+  | 1 | none | 261.3% of current ATK of self |
+  | 2 | none | 313.6% of current ATK of self |
+  | 3 | none | 392% of current ATK of self |
+  | 4 | none | 470.4% of current ATK of self |
+  | 5 | none | 522.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -134,11 +134,11 @@ Attacks enemies for Fire DMG and increases all allies' DEF.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(18, 3.6 + 0.018 × DEF[4] of source)% |
-  | 2 | 16 s | min(21.6, 3.6 + 0.0225 × DEF[4] of source)% |
-  | 3 | 16 s | min(27, 3.6 + 0.02925 × DEF[4] of source)% |
-  | 4 | 16 s | min(32.4, 3.6 + 0.036 × DEF[4] of source)% |
-  | 5 | 16 s | min(36, 3.6 + 0.0405 × DEF[4] of source)% |
+  | 1 | 16 s | min(18, 3.6 + 0.018 × base DEF of source)% |
+  | 2 | 16 s | min(21.6, 3.6 + 0.0225 × base DEF of source)% |
+  | 3 | 16 s | min(27, 3.6 + 0.02925 × base DEF of source)% |
+  | 4 | 16 s | min(32.4, 3.6 + 0.036 × base DEF of source)% |
+  | 5 | 16 s | min(36, 3.6 + 0.0405 × base DEF of source)% |
 
   <details><summary>raw data</summary>
 
@@ -178,7 +178,7 @@ Raises 1 Flame Pillar at the target location, then spreads a few Flame Pillars a
 
 **Cooldown in battle:** 10 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
@@ -219,11 +219,11 @@ Raises 1 Flame Pillar at the target location, then spreads a few Flame Pillars a
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 15.7% of ATK[0] of self |
-  | 2 | none | 18.9% of ATK[0] of self |
-  | 3 | none | 23.6% of ATK[0] of self |
-  | 4 | none | 28.3% of ATK[0] of self |
-  | 5 | none | 31.5% of ATK[0] of self |
+  | 1 | none | 15.7% of current ATK of self |
+  | 2 | none | 18.9% of current ATK of self |
+  | 3 | none | 23.6% of current ATK of self |
+  | 4 | none | 28.3% of current ATK of self |
+  | 5 | none | 31.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -248,11 +248,11 @@ Raises 1 Flame Pillar at the target location, then spreads a few Flame Pillars a
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.9% of ATK[0] of self |
-  | 2 | none | 9.4% of ATK[0] of self |
-  | 3 | none | 11.8% of ATK[0] of self |
-  | 4 | none | 14.2% of ATK[0] of self |
-  | 5 | none | 15.7% of ATK[0] of self |
+  | 1 | none | 7.9% of current ATK of self |
+  | 2 | none | 9.4% of current ATK of self |
+  | 3 | none | 11.8% of current ATK of self |
+  | 4 | none | 14.2% of current ATK of self |
+  | 5 | none | 15.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -294,11 +294,11 @@ Raises 1 Flame Pillar at the target location, then spreads a few Flame Pillars a
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21% of ATK[0] of self |
-  | 2 | none | 25.2% of ATK[0] of self |
-  | 3 | none | 31.5% of ATK[0] of self |
-  | 4 | none | 37.8% of ATK[0] of self |
-  | 5 | none | 42% of ATK[0] of self |
+  | 1 | none | 21% of current ATK of self |
+  | 2 | none | 25.2% of current ATK of self |
+  | 3 | none | 31.5% of current ATK of self |
+  | 4 | none | 37.8% of current ATK of self |
+  | 5 | none | 42% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -336,18 +336,18 @@ Uses Rock Pillar Thrust, dealing Earth DMG to enemies in range.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Earth Spike L1 - Damage — 35% - Earth Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.9% of ATK[0] of self |
-  | 2 | none | 26.2% of ATK[0] of self |
-  | 3 | none | 32.8% of ATK[0] of self |
-  | 4 | none | 39.3% of ATK[0] of self |
-  | 5 | none | 43.7% of ATK[0] of self |
+  | 1 | none | 21.9% of current ATK of self |
+  | 2 | none | 26.2% of current ATK of self |
+  | 3 | none | 32.8% of current ATK of self |
+  | 4 | none | 39.3% of current ATK of self |
+  | 5 | none | 43.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -404,18 +404,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Combo damage s*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -447,14 +447,14 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -508,14 +508,14 @@ Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -563,7 +563,7 @@ Increases this Kibo's DEF by 18%. When taking DMG, has a 10% chance to inflict "
 
 > Increases this Kibo's DEF by 18%. When taking DMG, has a 10% chance to inflict "Burn" on enemies, dealing Fire DMG equal to 4% of ATK every 1s for 16s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Burning Shell — Defense increased by 30%, when taking damage, chance to apply Burn to target*
@@ -585,7 +585,7 @@ Increases this Kibo's DEF by 18%. When taking DMG, has a 10% chance to inflict "
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | 16 s | 4% of ATK[0] of self |
+  | 1 | 16 s | 4% of current ATK of self |
 
   <details><summary>raw data</summary>
 

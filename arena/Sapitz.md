@@ -16,14 +16,14 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ice Spike - Damage — 20% - Ice Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of ATK[0] of self |
+  | 1 | none | 160% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -68,14 +68,14 @@ Attacks enemies, dealing Ice DMG and inflicting "Freeze". "Freeze": The target c
 
 > Spins forward to attack, dealing up to 387% of ATK as Ice DMG to enemies and inflicting "Freeze" for 3s. "Freeze": The target cannot act.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Sapitz Charge - Damage*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 165% of ATK[0] of self |
+  | 1 | none | 165% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -92,7 +92,7 @@ Attacks enemies, dealing Ice DMG and inflicting "Freeze". "Freeze": The target c
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 222% of ATK[0] of self |
+  | 1 | none | 222% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -127,7 +127,7 @@ When taking DMG, deals Ice DMG to nearby enemies and inflicts "Frostbite". "Fros
 
 > When taking DMG, deals Ice DMG equal to 50% of ATK to nearby enemies and inflicts 5 stacks of "Frostbite". Can trigger up to 1 time every 5s. "Frostbite": Reduces the bearer's Healing Received by 1.6% per 1 stack. Lasts 12s, max 50 stacks.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Blue Crystal Spike - Ice Crystal Shell - Triggered on hit*
@@ -177,7 +177,7 @@ When taking DMG, deals Ice DMG to nearby enemies and inflicts "Frostbite". "Fros
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 50% of ATK[0] of self |
+  | 1 | none | 50% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -194,7 +194,7 @@ When taking DMG, deals Ice DMG to nearby enemies and inflicts "Frostbite". "Fros
 
   | Lv | duration | shield |
   |---|---|---|
-  | 1 | 10 s | 6% of MAXHP[0] of target |
+  | 1 | 10 s | 6% of current Max HP of target |
 
   <details><summary>raw data</summary>
 

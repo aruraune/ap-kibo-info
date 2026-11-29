@@ -26,18 +26,18 @@ Attacks, dealing Lightning DMG to nearby enemies.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Raikaumo - Exclusive 1 - Thunderfall Power stomp damage — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 266% of ATK[0] of self |
-  | 2 | none | 319.2% of ATK[0] of self |
-  | 3 | none | 399.1% of ATK[0] of self |
-  | 4 | none | 478.9% of ATK[0] of self |
-  | 5 | none | 532.1% of ATK[0] of self |
+  | 1 | none | 266% of current ATK of self |
+  | 2 | none | 319.2% of current ATK of self |
+  | 3 | none | 399.1% of current ATK of self |
+  | 4 | none | 478.9% of current ATK of self |
+  | 5 | none | 532.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -197,11 +197,11 @@ Attacks, dealing Lightning DMG to nearby enemies.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 399.1% of ATK[0] of self |
-  | 2 | none | 478.9% of ATK[0] of self |
-  | 3 | none | 598.6% of ATK[0] of self |
-  | 4 | none | 718.3% of ATK[0] of self |
-  | 5 | none | 798.1% of ATK[0] of self |
+  | 1 | none | 399.1% of current ATK of self |
+  | 2 | none | 478.9% of current ATK of self |
+  | 3 | none | 598.6% of current ATK of self |
+  | 4 | none | 718.3% of current ATK of self |
+  | 5 | none | 798.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -241,7 +241,7 @@ Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enem
 
 **Cooldown in battle:** 17 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
@@ -265,11 +265,11 @@ Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enem
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 42.6% of ATK[0] of self |
-  | 2 | none | 51.1% of ATK[0] of self |
-  | 3 | none | 63.9% of ATK[0] of self |
-  | 4 | none | 76.7% of ATK[0] of self |
-  | 5 | none | 85.2% of ATK[0] of self |
+  | 1 | none | 42.6% of current ATK of self |
+  | 2 | none | 51.1% of current ATK of self |
+  | 3 | none | 63.9% of current ATK of self |
+  | 4 | none | 76.7% of current ATK of self |
+  | 5 | none | 85.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -307,7 +307,7 @@ Fires 3 parallel lightning beams, dealing Lightning DMG to enemies hit.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -331,11 +331,11 @@ Fires 3 parallel lightning beams, dealing Lightning DMG to enemies hit.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 26.2% of ATK[0] of self |
-  | 2 | none | 31.5% of ATK[0] of self |
-  | 3 | none | 39.3% of ATK[0] of self |
-  | 4 | none | 47.2% of ATK[0] of self |
-  | 5 | none | 52.4% of ATK[0] of self |
+  | 1 | none | 26.2% of current ATK of self |
+  | 2 | none | 31.5% of current ATK of self |
+  | 3 | none | 39.3% of current ATK of self |
+  | 4 | none | 47.2% of current ATK of self |
+  | 5 | none | 52.4% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -375,18 +375,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Raikaumo combo skill (break) damage — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -439,7 +439,7 @@ Stomps the ground hard, dealing up to {0} of ATK as Lightning DMG to nearby enem
 
 **Cooldown in battle:** 6 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
@@ -498,7 +498,7 @@ Stomps the ground hard, dealing up to {0} of ATK as Lightning DMG to nearby enem
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 271.5% of ATK[0] of self |
+  | 1 | none | 271.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -583,14 +583,14 @@ Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -638,7 +638,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
 > Increases this Kibo's All Elemental DMG dealt by 14%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*

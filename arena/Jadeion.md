@@ -16,14 +16,14 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ice Spike - Damage — 20% - Ice Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires an Ice Spear at enemies, dealing Ice DMG on hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Ice Attribute) - Damage — 160% - Ice Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of ATK[0] of self |
+  | 1 | none | 160% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -68,14 +68,14 @@ Fires multiple clusters of ice, dealing Ice DMG to enemies, increasing their Ice
 
 > Fires multiple clusters of ice, dealing up to 634% of ATK as Ice DMG and increasing enemy Ice DMG Taken by 20% for 16s. Also inflicts up to 10 stacks of "Chill". "Chill": Becomes "Freeze" at 10 stacks. "Freeze": The target cannot act.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ice Rhombus Matrix - high damage — X% - Ice attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 122% of ATK[0] of self |
+  | 1 | none | 122% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -207,7 +207,7 @@ Fires multiple clusters of ice, dealing Ice DMG to enemies, increasing their Ice
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 30% of ATK[0] of self |
+  | 1 | none | 30% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -224,7 +224,7 @@ Fires multiple clusters of ice, dealing Ice DMG to enemies, increasing their Ice
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 15% of ATK[0] of self |
+  | 1 | none | 15% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -239,7 +239,7 @@ Fires multiple clusters of ice, dealing Ice DMG to enemies, increasing their Ice
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 5.3% of ATK[0] of self |
+  | 1 | none | 5.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -254,7 +254,7 @@ Fires multiple clusters of ice, dealing Ice DMG to enemies, increasing their Ice
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | max(-1500, -500 − 2% of MASTERY[4] of source) |
+  | 1 | 16 s | max(-1500, -500 − 2% of base MASTERY of source) |
 
   <details><summary>raw data</summary>
 
@@ -287,7 +287,7 @@ On entering the field, changes the weather to "Frost and Snow". "Frost and Snow"
 
 > On entry, resonates with a Star Vessel to change the weather to "Frost and Snow" for 30s. "Frost and Snow": All Ice Kibo on the field deal 30% more Ice DMG. All other Kibo on the field gain 1 stack of "Chill" every second. "Chill": At 10 stacks, becomes "Freeze". "Freeze": The bearer cannot act.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Triggers weather when Jadeion enters the field*

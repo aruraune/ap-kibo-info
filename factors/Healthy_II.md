@@ -18,7 +18,7 @@ Increases this Kibo's Wood DMG by 15%.
 
 - **WOOD_SHOOTDMGUP +1500** (木属性伤害增幅) — `skillsub_attrup` `55#1500`
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **WOOD_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Forest Offensive II — Wood attribute damage +10%*

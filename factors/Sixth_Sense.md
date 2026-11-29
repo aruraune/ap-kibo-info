@@ -12,7 +12,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 
 > Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG. Does not stack.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Amplification +20% - Non-Elemental*

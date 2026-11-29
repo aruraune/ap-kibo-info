@@ -26,7 +26,7 @@ Fires 3 Wind Blades that continually attack enemies, dealing Wind DMG.
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -122,11 +122,11 @@ Fires 3 Wind Blades that continually attack enemies, dealing Wind DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 58.2% of ATK[0] of self |
-  | 2 | none | 69.8% of ATK[0] of self |
-  | 3 | none | 87.3% of ATK[0] of self |
-  | 4 | none | 104.7% of ATK[0] of self |
-  | 5 | none | 116.3% of ATK[0] of self |
+  | 1 | none | 58.2% of current ATK of self |
+  | 2 | none | 69.8% of current ATK of self |
+  | 3 | none | 87.3% of current ATK of self |
+  | 4 | none | 104.7% of current ATK of self |
+  | 5 | none | 116.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -151,11 +151,11 @@ Fires 3 Wind Blades that continually attack enemies, dealing Wind DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 13.7% of ATK[0] of self |
-  | 2 | none | 19.2% of ATK[0] of self |
-  | 3 | none | 24.7% of ATK[0] of self |
-  | 4 | none | 30.2% of ATK[0] of self |
-  | 5 | none | 35.7% of ATK[0] of self |
+  | 1 | none | 13.7% of current ATK of self |
+  | 2 | none | 19.2% of current ATK of self |
+  | 3 | none | 24.7% of current ATK of self |
+  | 4 | none | 30.2% of current ATK of self |
+  | 5 | none | 35.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -195,18 +195,18 @@ Fires a wind blade at the target, dealing Wind DMG.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wind Blade - damage — 35% - Wind attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 43.7% of ATK[0] of self |
-  | 2 | none | 52.4% of ATK[0] of self |
-  | 3 | none | 65.6% of ATK[0] of self |
-  | 4 | none | 78.7% of ATK[0] of self |
-  | 5 | none | 87.4% of ATK[0] of self |
+  | 1 | none | 43.7% of current ATK of self |
+  | 2 | none | 52.4% of current ATK of self |
+  | 3 | none | 65.6% of current ATK of self |
+  | 4 | none | 78.7% of current ATK of self |
+  | 5 | none | 87.4% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -261,18 +261,18 @@ Charges forward, dealing Wind DMG to enemies in its path.
 
 **Cooldown in battle:** 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Gale Impact-Damage — 35% - Wind Attribute - Physical*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 58.3% of ATK[0] of self |
-  | 2 | none | 69.9% of ATK[0] of self |
-  | 3 | none | 87.4% of ATK[0] of self |
-  | 4 | none | 104.9% of ATK[0] of self |
-  | 5 | none | 116.5% of ATK[0] of self |
+  | 1 | none | 58.3% of current ATK of self |
+  | 2 | none | 69.9% of current ATK of self |
+  | 3 | none | 87.4% of current ATK of self |
+  | 4 | none | 104.9% of current ATK of self |
+  | 5 | none | 116.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -329,18 +329,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Pet Swift Wolf combo skill (break) bullet*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -477,7 +477,7 @@ Deals 14% more DMG to targets taking damage over time.
 
 > Deals 14% more DMG to targets taking damage over time.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Hunter's Scent — When the target has a debuff, damage increased by 15%;*

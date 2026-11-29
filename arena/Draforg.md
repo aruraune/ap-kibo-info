@@ -16,14 +16,14 @@ Launches a small homing Fireball that deals Fire DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Final] Fireball-Damage — 20% - Fire attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -51,7 +51,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of ATK[0] of self |
+  | 1 | none | 17% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -93,7 +93,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of ATK[0] of self |
+  | 1 | none | 10% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -113,14 +113,14 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of ATK[0] of self |
+  | 1 | none | 160% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -135,7 +135,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -168,14 +168,14 @@ Hits enemies repeatedly, dealing Fire DMG. Enhances this skill once "Ragefire" r
 
 **Cooldown in the Kibo Arena:** 5.26 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flamethrower Damage — 10% Max HP*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.2% of MAXHP[0] of self |
+  | 1 | none | 7.2% of current Max HP of self |
 
   <details><summary>raw data</summary>
 
@@ -287,7 +287,7 @@ Hits enemies repeatedly, dealing Fire DMG. Enhances this skill once "Ragefire" r
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 16% of MAXHP[0] of self |
+  | 1 | none | 16% of current Max HP of self |
 
   <details><summary>raw data</summary>
 
@@ -343,7 +343,7 @@ Hits enemies repeatedly, dealing Fire DMG. Enhances this skill once "Ragefire" r
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 16% of MAXHP[0] of self |
+  | 1 | none | 16% of current Max HP of self |
 
   <details><summary>raw data</summary>
 
@@ -360,7 +360,7 @@ Hits enemies repeatedly, dealing Fire DMG. Enhances this skill once "Ragefire" r
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.2% of MAXHP[0] of self |
+  | 1 | none | 7.2% of current Max HP of self |
 
   <details><summary>raw data</summary>
 
@@ -380,7 +380,7 @@ Accumulates "Smoldering Ragefire" whenever it takes DMG. Using a Kibo Special Sk
 
 > Gains 1 stack of "Smoldering Ragefire" each time it takes DMG. Using a Kibo Special Skill consumes all "Smoldering Ragefire" and grants the same number of "Ragefire" stacks. "Ragefire": Increases Max HP by 1.5% per 1 stack.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: mutually exclusive (互斥)
   *Developer note (machine-translated): [Arena] Drablaze - Trigger on hit — Add Dragon Rage status*

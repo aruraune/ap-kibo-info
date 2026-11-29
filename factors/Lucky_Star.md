@@ -12,7 +12,7 @@ When this Kibo uses its Kibo Special Skill, has a 100% chance to increase its EX
 
 > When this Kibo uses its Kibo Special Skill, has a 100% chance to increase its EX Power by 59 for 10s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): When casting a special skill, 10% chance to increase Tuning Intensity by 10% for 10s*

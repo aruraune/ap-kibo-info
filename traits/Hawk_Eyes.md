@@ -10,7 +10,7 @@ Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
 > Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Eagle Eye — Own crit rate increased by 25%, toughness break efficiency increased by 25%*

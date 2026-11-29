@@ -26,7 +26,7 @@ Shields and heals all allies, and grants them 1 Light Mark.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -86,11 +86,11 @@ Shields and heals all allies, and grants them 1 Light Mark.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 0.3% of MAXHP[0] of self |
-  | 2 | none | 0.4% of MAXHP[0] of self |
-  | 3 | none | 0.5% of MAXHP[0] of self |
-  | 4 | none | 0.6% of MAXHP[0] of self |
-  | 5 | none | 0.7% of MAXHP[0] of self |
+  | 1 | none | 0.3% of current Max HP of self |
+  | 2 | none | 0.4% of current Max HP of self |
+  | 3 | none | 0.5% of current Max HP of self |
+  | 4 | none | 0.6% of current Max HP of self |
+  | 5 | none | 0.7% of current Max HP of self |
 
   <details><summary>raw data</summary>
 
@@ -115,11 +115,11 @@ Shields and heals all allies, and grants them 1 Light Mark.
 
   | Lv | duration | shield |
   |---|---|---|
-  | 1 | 10 s | 5% of MAXHP[0] of self |
-  | 2 | 10 s | 5% of MAXHP[0] of self |
-  | 3 | 10 s | 5% of MAXHP[0] of self |
-  | 4 | 10 s | 5% of MAXHP[0] of self |
-  | 5 | 10 s | 5% of MAXHP[0] of self |
+  | 1 | 10 s | 5% of current Max HP of self |
+  | 2 | 10 s | 5% of current Max HP of self |
+  | 3 | 10 s | 5% of current Max HP of self |
+  | 4 | 10 s | 5% of current Max HP of self |
+  | 5 | 10 s | 5% of current Max HP of self |
 
   <details><summary>raw data</summary>
 
@@ -146,11 +146,11 @@ Shields and heals all allies, and grants them 1 Light Mark.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 0.6% of MAXHP[0] of self |
-  | 2 | none | 0.7% of MAXHP[0] of self |
-  | 3 | none | 0.8% of MAXHP[0] of self |
-  | 4 | none | 1% of MAXHP[0] of self |
-  | 5 | none | 1.1% of MAXHP[0] of self |
+  | 1 | none | 0.6% of current Max HP of self |
+  | 2 | none | 0.7% of current Max HP of self |
+  | 3 | none | 0.8% of current Max HP of self |
+  | 4 | none | 1% of current Max HP of self |
+  | 5 | none | 1.1% of current Max HP of self |
 
   <details><summary>raw data</summary>
 
@@ -245,7 +245,7 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 
 **Cooldown in battle:** 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Light Bullet - Trigger*
@@ -308,11 +308,11 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of ATK[0] of self |
-  | 2 | none | 8.7% of ATK[0] of self |
-  | 3 | none | 10.9% of ATK[0] of self |
-  | 4 | none | 13.1% of ATK[0] of self |
-  | 5 | none | 14.6% of ATK[0] of self |
+  | 1 | none | 7.3% of current ATK of self |
+  | 2 | none | 8.7% of current ATK of self |
+  | 3 | none | 10.9% of current ATK of self |
+  | 4 | none | 13.1% of current ATK of self |
+  | 5 | none | 14.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -369,18 +369,18 @@ Summons spears of light above enemies, dealing Light DMG.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Floating Cannon - Light Spear - L1*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.9% of ATK[0] of self |
-  | 2 | none | 26.2% of ATK[0] of self |
-  | 3 | none | 32.8% of ATK[0] of self |
-  | 4 | none | 39.3% of ATK[0] of self |
-  | 5 | none | 43.7% of ATK[0] of self |
+  | 1 | none | 21.9% of current ATK of self |
+  | 2 | none | 26.2% of current ATK of self |
+  | 3 | none | 32.8% of current ATK of self |
+  | 4 | none | 39.3% of current ATK of self |
+  | 5 | none | 43.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -405,11 +405,11 @@ Summons spears of light above enemies, dealing Light DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of ATK[0] of self |
-  | 2 | none | 10% of ATK[0] of self |
-  | 3 | none | 10% of ATK[0] of self |
-  | 4 | none | 10% of ATK[0] of self |
-  | 5 | none | 10% of ATK[0] of self |
+  | 1 | none | 10% of current ATK of self |
+  | 2 | none | 10% of current ATK of self |
+  | 3 | none | 10% of current ATK of self |
+  | 4 | none | 10% of current ATK of self |
+  | 5 | none | 10% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -499,11 +499,11 @@ Summons spears of light above enemies, dealing Light DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of ATK[0] of self |
-  | 2 | none | 10% of ATK[0] of self |
-  | 3 | none | 10% of ATK[0] of self |
-  | 4 | none | 10% of ATK[0] of self |
-  | 5 | none | 10% of ATK[0] of self |
+  | 1 | none | 10% of current ATK of self |
+  | 2 | none | 10% of current ATK of self |
+  | 3 | none | 10% of current ATK of self |
+  | 4 | none | 10% of current ATK of self |
+  | 5 | none | 10% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -533,18 +533,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -595,14 +595,14 @@ Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -674,7 +674,7 @@ After using a Kibo Special Skill, restores HP equal to 27% of this Kibo's ATK to
 
 > After using a Kibo Special Skill, restores HP equal to 27% of this Kibo's ATK to all allies.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Spreading Nectar — After casting a special skill, restore HP to the whole team equal to 20% of own ATK.*
@@ -697,7 +697,7 @@ After using a Kibo Special Skill, restores HP equal to 27% of this Kibo's ATK to
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 27% of ATK[0] of self |
+  | 1 | none | 27% of current ATK of self |
 
   <details><summary>raw data</summary>
 

@@ -26,7 +26,7 @@ Increases Ice allies' Break Efficiency, then repeatedly deals Ice DMG to enemies
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): Sharbit - Exclusive 1 - Lament of Winter screen shake 1 — Y-8 frames*
@@ -179,11 +179,11 @@ Increases Ice allies' Break Efficiency, then repeatedly deals Ice DMG to enemies
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 57.7% of ATK[0] of self |
-  | 2 | none | 69.3% of ATK[0] of self |
-  | 3 | none | 86.6% of ATK[0] of self |
-  | 4 | none | 103.9% of ATK[0] of self |
-  | 5 | none | 115.4% of ATK[0] of self |
+  | 1 | none | 57.7% of current ATK of self |
+  | 2 | none | 69.3% of current ATK of self |
+  | 3 | none | 86.6% of current ATK of self |
+  | 4 | none | 103.9% of current ATK of self |
+  | 5 | none | 115.4% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -225,11 +225,11 @@ Increases Ice allies' Break Efficiency, then repeatedly deals Ice DMG to enemies
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 57.7% of ATK[0] of self |
-  | 2 | none | 69.3% of ATK[0] of self |
-  | 3 | none | 86.6% of ATK[0] of self |
-  | 4 | none | 103.9% of ATK[0] of self |
-  | 5 | none | 115.4% of ATK[0] of self |
+  | 1 | none | 57.7% of current ATK of self |
+  | 2 | none | 69.3% of current ATK of self |
+  | 3 | none | 86.6% of current ATK of self |
+  | 4 | none | 103.9% of current ATK of self |
+  | 5 | none | 115.4% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -298,18 +298,18 @@ Launches 1 Giant Snowball at the enemy. It rolls straight along the ground and g
 
 **Cooldown in battle:** 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Big Snowball Strong Detonation Damage — 25%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 42% of ATK[0] of self |
-  | 2 | none | 50.3% of ATK[0] of self |
-  | 3 | none | 62.9% of ATK[0] of self |
-  | 4 | none | 75.5% of ATK[0] of self |
-  | 5 | none | 83.9% of ATK[0] of self |
+  | 1 | none | 42% of current ATK of self |
+  | 2 | none | 50.3% of current ATK of self |
+  | 3 | none | 62.9% of current ATK of self |
+  | 4 | none | 75.5% of current ATK of self |
+  | 5 | none | 83.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -351,11 +351,11 @@ Launches 1 Giant Snowball at the enemy. It rolls straight along the ground and g
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.5% of ATK[0] of self |
-  | 2 | none | 12.6% of ATK[0] of self |
-  | 3 | none | 15.7% of ATK[0] of self |
-  | 4 | none | 18.9% of ATK[0] of self |
-  | 5 | none | 21% of ATK[0] of self |
+  | 1 | none | 10.5% of current ATK of self |
+  | 2 | none | 12.6% of current ATK of self |
+  | 3 | none | 15.7% of current ATK of self |
+  | 4 | none | 18.9% of current ATK of self |
+  | 5 | none | 21% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -393,18 +393,18 @@ Conjures a shower of ice spears above the target location. They explode on landi
 
 **Cooldown in battle:** 16 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ice Spear hit - First shot direct damage — 70% - Ice element - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 12.8% of ATK[0] of self |
-  | 2 | none | 15.3% of ATK[0] of self |
-  | 3 | none | 19.2% of ATK[0] of self |
-  | 4 | none | 23% of ATK[0] of self |
-  | 5 | none | 25.6% of ATK[0] of self |
+  | 1 | none | 12.8% of current ATK of self |
+  | 2 | none | 15.3% of current ATK of self |
+  | 3 | none | 19.2% of current ATK of self |
+  | 4 | none | 23% of current ATK of self |
+  | 5 | none | 25.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -446,11 +446,11 @@ Conjures a shower of ice spears above the target location. They explode on landi
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 8.5% of ATK[0] of self |
-  | 2 | none | 10.2% of ATK[0] of self |
-  | 3 | none | 12.8% of ATK[0] of self |
-  | 4 | none | 15.3% of ATK[0] of self |
-  | 5 | none | 17% of ATK[0] of self |
+  | 1 | none | 8.5% of current ATK of self |
+  | 2 | none | 10.2% of current ATK of self |
+  | 3 | none | 12.8% of current ATK of self |
+  | 4 | none | 15.3% of current ATK of self |
+  | 5 | none | 17% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -567,11 +567,11 @@ Conjures a shower of ice spears above the target location. They explode on landi
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.3% of ATK[0] of self |
-  | 2 | none | 25.6% of ATK[0] of self |
-  | 3 | none | 32% of ATK[0] of self |
-  | 4 | none | 38.3% of ATK[0] of self |
-  | 5 | none | 42.6% of ATK[0] of self |
+  | 1 | none | 21.3% of current ATK of self |
+  | 2 | none | 25.6% of current ATK of self |
+  | 3 | none | 32% of current ATK of self |
+  | 4 | none | 38.3% of current ATK of self |
+  | 5 | none | 42.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -628,18 +628,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -664,11 +664,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | ATK[0] of self |
-  | 2 | none | ATK[0] of self |
-  | 3 | none | ATK[0] of self |
-  | 4 | none | ATK[0] of self |
-  | 5 | none | ATK[0] of self |
+  | 1 | none | current ATK of self |
+  | 2 | none | current ATK of self |
+  | 3 | none | current ATK of self |
+  | 4 | none | current ATK of self |
+  | 5 | none | current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -709,14 +709,14 @@ Ice Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -742,14 +742,14 @@ id `700106`
 
 **Cooldown in battle:** 2 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -805,7 +805,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 
 > When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for 16s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): On entry, ATK increased by 30% for 5s.*
@@ -866,7 +866,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
 > Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All Elemental DMG dealt by 7%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **NORMAL_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - none*

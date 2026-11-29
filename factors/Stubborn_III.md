@@ -19,7 +19,7 @@ Increases this Kibo's ATK by 150 and DEF by 40.
 - **EXTRA_ATK +150** (攻击_额外值) — `skillsub_attrup` `2001#150`
 - **EXTRA_DEF +40** (防御_额外值) — `skillsub_attrup` `2003#40`
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **BREAK_VALUE set to** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Toughness Defense Boost III — Break +50, Defense +150*

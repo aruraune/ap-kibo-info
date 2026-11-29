@@ -16,7 +16,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -36,7 +36,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -56,14 +56,14 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of ATK[0] of self |
+  | 1 | none | 160% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -78,7 +78,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 12.5% of ATK[0] of self |
+  | 1 | none | 12.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -109,14 +109,14 @@ Attacks enemies, dealing Wood DMG and inflicting "Bind". "Bind": The target cann
 
 > Summons branches to attack ahead, dealing Wood DMG equal to 269% of ATK and inflicting "Bind" on enemies for 6s. "Bind": The target cannot move.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Woodel - Damage — 70% - Wood Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 269% of ATK[0] of self |
+  | 1 | none | 269% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -153,7 +153,7 @@ While on-field, increases the Energy Recovery Efficiency of allied Wood Kibo on 
 
 > While on-field, increases Energy Recovery Efficiency of allied Wood Kibo on the field by 20%. When near defeat, restores 300 Energy to allied Wood Kibo. While off-field, restores 25 own Energy per second.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Vine Spirit Doll - Energy Full - Death Trigger — All allied Kibo recover 300 energy*
@@ -291,7 +291,7 @@ While on-field, increases the Energy Recovery Efficiency of allied Wood Kibo on 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 200% of MAXHP[0] of self |
+  | 1 | none | 200% of current Max HP of self |
 
   <details><summary>raw data</summary>
 

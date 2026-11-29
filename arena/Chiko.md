@@ -16,14 +16,14 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ice Spike - Damage — 20% - Ice Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires an Ice Spear at enemies, dealing Ice DMG on hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Ice Attribute) - Damage — 160% - Ice Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of ATK[0] of self |
+  | 1 | none | 160% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -68,14 +68,14 @@ Increases this Kibo's CRIT DMG and repeatedly attacks enemies, dealing Ice DMG.
 
 > Increases own CRIT DMG by 40% for 16s. Also attacks enemies repeatedly, dealing up to 150% of ATK as Ice DMG.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive - Glutinous-Toothed Tiger bite — 20%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 150% of ATK[0] of self |
+  | 1 | none | 150% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -135,7 +135,7 @@ Increases this Kibo's CRIT DMG and repeatedly attacks enemies, dealing Ice DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 120% of ATK[0] of self |
+  | 1 | none | 120% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -155,7 +155,7 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
 
 > Dealing DMG to an enemy inflicts 3 stacks of "Chill" (cooldown: 0.2s). "Chill": At 10 stacks, becomes "Freeze". "Freeze": The target cannot act.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Sharpfang Tiger Trait*

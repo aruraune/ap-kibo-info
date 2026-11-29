@@ -26,7 +26,7 @@ Attacks enemies for Dark DMG and increases their Dark DMG Taken.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -67,11 +67,11 @@ Attacks enemies for Dark DMG and increases their Dark DMG Taken.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 438.5% of ATK[0] of self |
-  | 2 | none | 526.2% of ATK[0] of self |
-  | 3 | none | 657.7% of ATK[0] of self |
-  | 4 | none | 789.2% of ATK[0] of self |
-  | 5 | none | 876.9% of ATK[0] of self |
+  | 1 | none | 438.5% of current ATK of self |
+  | 2 | none | 526.2% of current ATK of self |
+  | 3 | none | 657.7% of current ATK of self |
+  | 4 | none | 789.2% of current ATK of self |
+  | 5 | none | 876.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -96,11 +96,11 @@ Attacks enemies for Dark DMG and increases their Dark DMG Taken.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | max(-750, -150 − 40% of MASTERY[4] of source) |
-  | 2 | 16 s | max(-900, -150 − 50% of MASTERY[4] of source) |
-  | 3 | 16 s | max(-1130, -150 − 65.33% of MASTERY[4] of source) |
-  | 4 | 16 s | max(-1350, -150 − 80% of MASTERY[4] of source) |
-  | 5 | 16 s | max(-1500, -150 − 90% of MASTERY[4] of source) |
+  | 1 | 16 s | max(-750, -150 − 40% of base MASTERY of source) |
+  | 2 | 16 s | max(-900, -150 − 50% of base MASTERY of source) |
+  | 3 | 16 s | max(-1130, -150 − 65.33% of base MASTERY of source) |
+  | 4 | 16 s | max(-1350, -150 − 80% of base MASTERY of source) |
+  | 5 | 16 s | max(-1500, -150 − 90% of base MASTERY of source) |
 
   <details><summary>raw data</summary>
 
@@ -218,11 +218,11 @@ Attacks enemies for Dark DMG and increases their Dark DMG Taken.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of ATK[0] of self |
-  | 2 | none | 10% of ATK[0] of self |
-  | 3 | none | 10% of ATK[0] of self |
-  | 4 | none | 10% of ATK[0] of self |
-  | 5 | none | 10% of ATK[0] of self |
+  | 1 | none | 10% of current ATK of self |
+  | 2 | none | 10% of current ATK of self |
+  | 3 | none | 10% of current ATK of self |
+  | 4 | none | 10% of current ATK of self |
+  | 5 | none | 10% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -252,7 +252,7 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (very weak)*
@@ -311,11 +311,11 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.5% of ATK[0] of source |
-  | 2 | none | 12.6% of ATK[0] of source |
-  | 3 | none | 15.7% of ATK[0] of source |
-  | 4 | none | 18.9% of ATK[0] of source |
-  | 5 | none | 21% of ATK[0] of source |
+  | 1 | none | 10.5% of current ATK of source |
+  | 2 | none | 12.6% of current ATK of source |
+  | 3 | none | 15.7% of current ATK of source |
+  | 4 | none | 18.9% of current ATK of source |
+  | 5 | none | 21% of current ATK of source |
 
   <details><summary>raw data</summary>
 
@@ -340,11 +340,11 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 3.5% of ATK[0] of source |
-  | 2 | none | 4.2% of ATK[0] of source |
-  | 3 | none | 5.2% of ATK[0] of source |
-  | 4 | none | 6.3% of ATK[0] of source |
-  | 5 | none | 7% of ATK[0] of source |
+  | 1 | none | 3.5% of current ATK of source |
+  | 2 | none | 4.2% of current ATK of source |
+  | 3 | none | 5.2% of current ATK of source |
+  | 4 | none | 6.3% of current ATK of source |
+  | 5 | none | 7% of current ATK of source |
 
   <details><summary>raw data</summary>
 
@@ -369,11 +369,11 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 3.5% of ATK[0] of self |
-  | 2 | none | 4.2% of ATK[0] of self |
-  | 3 | none | 5.2% of ATK[0] of self |
-  | 4 | none | 6.3% of ATK[0] of self |
-  | 5 | none | 7% of ATK[0] of self |
+  | 1 | none | 3.5% of current ATK of self |
+  | 2 | none | 4.2% of current ATK of self |
+  | 3 | none | 5.2% of current ATK of self |
+  | 4 | none | 6.3% of current ATK of self |
+  | 5 | none | 7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -438,18 +438,18 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Dark Soul Shadow - Damage — 35% - Dark attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of ATK[0] of self |
-  | 2 | none | 8.7% of ATK[0] of self |
-  | 3 | none | 10.9% of ATK[0] of self |
-  | 4 | none | 13.1% of ATK[0] of self |
-  | 5 | none | 14.6% of ATK[0] of self |
+  | 1 | none | 7.3% of current ATK of self |
+  | 2 | none | 8.7% of current ATK of self |
+  | 3 | none | 10.9% of current ATK of self |
+  | 4 | none | 13.1% of current ATK of self |
+  | 5 | none | 14.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -506,18 +506,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Nyahoo Combo Skill (Break) Damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -609,7 +609,7 @@ When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-e
 
 > When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-elemental DMG equal to 46% of ATK.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Rending Claw — 20% chance on hit to deal additional 10% ATK non-elemental damage*
@@ -631,7 +631,7 @@ When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-e
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 46% of ATK[0] of self |
+  | 1 | none | 46% of current ATK of self |
 
   <details><summary>raw data</summary>
 

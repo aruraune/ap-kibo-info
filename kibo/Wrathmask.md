@@ -26,7 +26,7 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -50,11 +50,11 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 292.9% of ATK[0] of self |
-  | 2 | none | 351.4% of ATK[0] of self |
-  | 3 | none | 439.3% of ATK[0] of self |
-  | 4 | none | 527.1% of ATK[0] of self |
-  | 5 | none | 585.7% of ATK[0] of self |
+  | 1 | none | 292.9% of current ATK of self |
+  | 2 | none | 351.4% of current ATK of self |
+  | 3 | none | 439.3% of current ATK of self |
+  | 4 | none | 527.1% of current ATK of self |
+  | 5 | none | 585.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -142,11 +142,11 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 97.6% of ATK[0] of self |
-  | 2 | none | 117.1% of ATK[0] of self |
-  | 3 | none | 146.4% of ATK[0] of self |
-  | 4 | none | 175.7% of ATK[0] of self |
-  | 5 | none | 195.2% of ATK[0] of self |
+  | 1 | none | 97.6% of current ATK of self |
+  | 2 | none | 117.1% of current ATK of self |
+  | 3 | none | 146.4% of current ATK of self |
+  | 4 | none | 175.7% of current ATK of self |
+  | 5 | none | 195.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -205,11 +205,11 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 219.6% of ATK[0] of self |
-  | 2 | none | 263.6% of ATK[0] of self |
-  | 3 | none | 329.5% of ATK[0] of self |
-  | 4 | none | 395.4% of ATK[0] of self |
-  | 5 | none | 439.3% of ATK[0] of self |
+  | 1 | none | 219.6% of current ATK of self |
+  | 2 | none | 263.6% of current ATK of self |
+  | 3 | none | 329.5% of current ATK of self |
+  | 4 | none | 395.4% of current ATK of self |
+  | 5 | none | 439.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -321,7 +321,7 @@ Fires 3 Dark Stars at enemies, dealing Dark DMG. Every 4 uses of this skill, fir
 
 **Cooldown in battle:** 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Comet - Trigger - Count Switch*
@@ -401,11 +401,11 @@ Fires 3 Dark Stars at enemies, dealing Dark DMG. Every 4 uses of this skill, fir
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 13.1% of ATK[0] of self |
-  | 2 | none | 15.7% of ATK[0] of self |
-  | 3 | none | 19.7% of ATK[0] of self |
-  | 4 | none | 23.6% of ATK[0] of self |
-  | 5 | none | 26.2% of ATK[0] of self |
+  | 1 | none | 13.1% of current ATK of self |
+  | 2 | none | 15.7% of current ATK of self |
+  | 3 | none | 19.7% of current ATK of self |
+  | 4 | none | 23.6% of current ATK of self |
+  | 5 | none | 26.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -483,11 +483,11 @@ Fires 3 Dark Stars at enemies, dealing Dark DMG. Every 4 uses of this skill, fir
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 13.1% of ATK[0] of self |
-  | 2 | none | 15.7% of ATK[0] of self |
-  | 3 | none | 19.7% of ATK[0] of self |
-  | 4 | none | 23.6% of ATK[0] of self |
-  | 5 | none | 26.2% of ATK[0] of self |
+  | 1 | none | 13.1% of current ATK of self |
+  | 2 | none | 15.7% of current ATK of self |
+  | 3 | none | 19.7% of current ATK of self |
+  | 4 | none | 23.6% of current ATK of self |
+  | 5 | none | 26.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -513,11 +513,11 @@ Fires 3 Dark Stars at enemies, dealing Dark DMG. Every 4 uses of this skill, fir
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.9% of ATK[0] of self |
-  | 2 | none | 9.4% of ATK[0] of self |
-  | 3 | none | 11.8% of ATK[0] of self |
-  | 4 | none | 14.2% of ATK[0] of self |
-  | 5 | none | 15.7% of ATK[0] of self |
+  | 1 | none | 7.9% of current ATK of self |
+  | 2 | none | 9.4% of current ATK of self |
+  | 3 | none | 11.8% of current ATK of self |
+  | 4 | none | 14.2% of current ATK of self |
+  | 5 | none | 15.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -555,7 +555,7 @@ Fires a Dark Laser ahead, dealing continuous Dark DMG.
 
 **Cooldown in battle:** 30 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
@@ -579,11 +579,11 @@ Fires a Dark Laser ahead, dealing continuous Dark DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.3% of ATK[0] of self |
-  | 2 | none | 25.6% of ATK[0] of self |
-  | 3 | none | 32% of ATK[0] of self |
-  | 4 | none | 38.3% of ATK[0] of self |
-  | 5 | none | 42.6% of ATK[0] of self |
+  | 1 | none | 21.3% of current ATK of self |
+  | 2 | none | 25.6% of current ATK of self |
+  | 3 | none | 32% of current ATK of self |
+  | 4 | none | 38.3% of current ATK of self |
+  | 5 | none | 42.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -623,18 +623,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wrathmask Combo — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -706,14 +706,14 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -761,7 +761,7 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
 
 > Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark and Fire DMG enemies take by 0.4% for 10s. Max 10 stacks.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Darkflame Erosion — Attacks gradually increase own attack and reduce enemy dark/fire resistance*

@@ -26,7 +26,7 @@ Attacks enemies for Fire DMG. Consumes 1 Fire Mark to deal EX DMG 1 time.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -105,11 +105,11 @@ Attacks enemies for Fire DMG. Consumes 1 Fire Mark to deal EX DMG 1 time.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 232.7% of ATK[0] of self |
-  | 2 | none | 279.2% of ATK[0] of self |
-  | 3 | none | 349% of ATK[0] of self |
-  | 4 | none | 418.8% of ATK[0] of self |
-  | 5 | none | 465.4% of ATK[0] of self |
+  | 1 | none | 232.7% of current ATK of self |
+  | 2 | none | 279.2% of current ATK of self |
+  | 3 | none | 349% of current ATK of self |
+  | 4 | none | 418.8% of current ATK of self |
+  | 5 | none | 465.4% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -256,18 +256,18 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
 
 **Cooldown in battle:** 17 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Split Mine - Large Fireball Collision damage — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of ATK[0] of self |
-  | 2 | none | 20.5% of ATK[0] of self |
-  | 3 | none | 25.6% of ATK[0] of self |
-  | 4 | none | 30.7% of ATK[0] of self |
-  | 5 | none | 34.1% of ATK[0] of self |
+  | 1 | none | 17% of current ATK of self |
+  | 2 | none | 20.5% of current ATK of self |
+  | 3 | none | 25.6% of current ATK of self |
+  | 4 | none | 30.7% of current ATK of self |
+  | 5 | none | 34.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -326,11 +326,11 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of ATK[0] of self |
-  | 2 | none | 20.5% of ATK[0] of self |
-  | 3 | none | 25.6% of ATK[0] of self |
-  | 4 | none | 30.7% of ATK[0] of self |
-  | 5 | none | 34.1% of ATK[0] of self |
+  | 1 | none | 17% of current ATK of self |
+  | 2 | none | 20.5% of current ATK of self |
+  | 3 | none | 25.6% of current ATK of self |
+  | 4 | none | 30.7% of current ATK of self |
+  | 5 | none | 34.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -372,11 +372,11 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.3% of ATK[0] of self |
-  | 2 | none | 25.6% of ATK[0] of self |
-  | 3 | none | 32% of ATK[0] of self |
-  | 4 | none | 38.3% of ATK[0] of self |
-  | 5 | none | 42.6% of ATK[0] of self |
+  | 1 | none | 21.3% of current ATK of self |
+  | 2 | none | 25.6% of current ATK of self |
+  | 3 | none | 32% of current ATK of self |
+  | 4 | none | 38.3% of current ATK of self |
+  | 5 | none | 42.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -418,11 +418,11 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 14.9% of ATK[0] of self |
-  | 2 | none | 17.9% of ATK[0] of self |
-  | 3 | none | 22.4% of ATK[0] of self |
-  | 4 | none | 26.8% of ATK[0] of self |
-  | 5 | none | 29.8% of ATK[0] of self |
+  | 1 | none | 14.9% of current ATK of self |
+  | 2 | none | 17.9% of current ATK of self |
+  | 3 | none | 22.4% of current ATK of self |
+  | 4 | none | 26.8% of current ATK of self |
+  | 5 | none | 29.8% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -447,11 +447,11 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 314.7% of ATK[0] of self |
-  | 2 | none | 377.6% of ATK[0] of self |
-  | 3 | none | 472% of ATK[0] of self |
-  | 4 | none | 566.4% of ATK[0] of self |
-  | 5 | none | 629.3% of ATK[0] of self |
+  | 1 | none | 314.7% of current ATK of self |
+  | 2 | none | 377.6% of current ATK of self |
+  | 3 | none | 472% of current ATK of self |
+  | 4 | none | 566.4% of current ATK of self |
+  | 5 | none | 629.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -506,18 +506,18 @@ Sweeps flames back and forth across a rectangular area ahead, dealing Fire DMG.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Breath - base damage — 35% - Fire Attribute - Physical*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 1.8% of ATK[0] of self |
-  | 2 | none | 2.2% of ATK[0] of self |
-  | 3 | none | 2.7% of ATK[0] of self |
-  | 4 | none | 3.3% of ATK[0] of self |
-  | 5 | none | 3.6% of ATK[0] of self |
+  | 1 | none | 1.8% of current ATK of self |
+  | 2 | none | 2.2% of current ATK of self |
+  | 3 | none | 2.7% of current ATK of self |
+  | 4 | none | 3.3% of current ATK of self |
+  | 5 | none | 3.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -559,11 +559,11 @@ Sweeps flames back and forth across a rectangular area ahead, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
-  | 2 | none | 35% of ATK[0] of self |
-  | 3 | none | 35% of ATK[0] of self |
-  | 4 | none | 35% of ATK[0] of self |
-  | 5 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
+  | 2 | none | 35% of current ATK of self |
+  | 3 | none | 35% of current ATK of self |
+  | 4 | none | 35% of current ATK of self |
+  | 5 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -593,18 +593,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -657,7 +657,7 @@ Fires a large Fireball forward, dealing {0} of ATK as Fire DMG to enemies.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -690,7 +690,7 @@ Fires a large Fireball forward, dealing {0} of ATK as Fire DMG to enemies.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 101.8% of ATK[0] of self |
+  | 1 | none | 101.8% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -714,14 +714,14 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -793,7 +793,7 @@ After entering combat, increases DEF Penetration by 40% for 16s.
 
 > After entering combat, increases DEF Penetration by 40% for 16s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Add trigger to monster*

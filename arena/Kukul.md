@@ -16,14 +16,14 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of ATK[0] of self |
+  | 1 | none | 160% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -68,14 +68,14 @@ Creates a storm field, dealing Wind DMG to enemies inside and inflicting "Armor 
 
 > Creates a storm field, dealing up to 380% of ATK as Wind DMG and applying 1 stack of "Armor Break" to enemies inside (max 150 stacks, lasts 15s). When the field expires, removes all stacks of "Armor Break" from enemies inside and deals Wind DMG equal to 25% of ATK per 1 stack. "Armor Break": Increases the target's DMG Taken by 1%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Kuku exclusive 1 - Wind Play - burst — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 220% of ATK[0] of self |
+  | 1 | none | 220% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -92,7 +92,7 @@ Creates a storm field, dealing Wind DMG to enemies inside and inflicting "Armor 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 25% of ELEMENT_LAYERS[500518022] of target |
+  | 1 | none | 25% of [500518022] ELEMENT_LAYERS of target |
 
   <details><summary>raw data</summary>
 
@@ -182,7 +182,7 @@ Creates a storm field, dealing Wind DMG to enemies inside and inflicting "Armor 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 40% of ATK[0] of self |
+  | 1 | none | 40% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -199,7 +199,7 @@ Creates a storm field, dealing Wind DMG to enemies inside and inflicting "Armor 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 15 s | -10000% of ELEMENT_LAYERS[500518022] of target |
+  | 1 | 15 s | -10000% of [500518022] ELEMENT_LAYERS of target |
 
   <details><summary>raw data</summary>
 
@@ -234,7 +234,7 @@ Reduces Max HP and increases Kibo Special Skill DMG. Continuously restores this 
 
 > Reduces own Max HP by 10% and increases Kibo Special Skill DMG by 10%. While off-field, restores 25 Energy to self every second.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): HP Reduced by 10%*

@@ -26,18 +26,18 @@ Rams enemies ahead, dealing Water DMG and inflicting Taunt. Also increases Water
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1 - Rockflow Cyclone — 70%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 62.8% of ATK[0] of self |
-  | 2 | none | 75.4% of ATK[0] of self |
-  | 3 | none | 94.2% of ATK[0] of self |
-  | 4 | none | 113.1% of ATK[0] of self |
-  | 5 | none | 125.6% of ATK[0] of self |
+  | 1 | none | 62.8% of current ATK of self |
+  | 2 | none | 75.4% of current ATK of self |
+  | 3 | none | 94.2% of current ATK of self |
+  | 4 | none | 113.1% of current ATK of self |
+  | 5 | none | 125.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -242,11 +242,11 @@ Rams enemies ahead, dealing Water DMG and inflicting Taunt. Also increases Water
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(18, 3.6 + 0.018 × DEF[4] of source)% |
-  | 2 | 16 s | min(21.6, 3.6 + 0.0225 × DEF[4] of source)% |
-  | 3 | 16 s | min(27, 3.6 + 0.02925 × DEF[4] of source)% |
-  | 4 | 16 s | min(32.4, 3.6 + 0.036 × DEF[4] of source)% |
-  | 5 | 16 s | min(36, 3.6 + 0.0405 × DEF[4] of source)% |
+  | 1 | 16 s | min(18, 3.6 + 0.018 × base DEF of source)% |
+  | 2 | 16 s | min(21.6, 3.6 + 0.0225 × base DEF of source)% |
+  | 3 | 16 s | min(27, 3.6 + 0.02925 × base DEF of source)% |
+  | 4 | 16 s | min(32.4, 3.6 + 0.036 × base DEF of source)% |
+  | 5 | 16 s | min(36, 3.6 + 0.0405 × base DEF of source)% |
 
   <details><summary>raw data</summary>
 
@@ -271,11 +271,11 @@ Rams enemies ahead, dealing Water DMG and inflicting Taunt. Also increases Water
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 114.514 s | 500 + 114.4 × DEF[4] of source% |
-  | 2 | 114.514 s | 500 + 114.4 × DEF[4] of source% |
-  | 3 | 114.514 s | 500 + 114.4 × DEF[4] of source% |
-  | 4 | 114.514 s | 500 + 114.4 × DEF[4] of source% |
-  | 5 | 114.514 s | 500 + 114.4 × DEF[4] of source% |
+  | 1 | 114.514 s | 500 + 114.4 × base DEF of source% |
+  | 2 | 114.514 s | 500 + 114.4 × base DEF of source% |
+  | 3 | 114.514 s | 500 + 114.4 × base DEF of source% |
+  | 4 | 114.514 s | 500 + 114.4 × base DEF of source% |
+  | 5 | 114.514 s | 500 + 114.4 × base DEF of source% |
 
   <details><summary>raw data</summary>
 
@@ -315,18 +315,18 @@ Continuously fires a powerful jet of water forward, dealing Water DMG and increa
 
 **Cooldown in battle:** 17 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Water Flow L3 - Abyssal Baptism Damage — 23%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 15.3% of ATK[0] of self |
-  | 2 | none | 18.4% of ATK[0] of self |
-  | 3 | none | 23% of ATK[0] of self |
-  | 4 | none | 27.6% of ATK[0] of self |
-  | 5 | none | 30.7% of ATK[0] of self |
+  | 1 | none | 15.3% of current ATK of self |
+  | 2 | none | 18.4% of current ATK of self |
+  | 3 | none | 23% of current ATK of self |
+  | 4 | none | 27.6% of current ATK of self |
+  | 5 | none | 30.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -383,18 +383,18 @@ Fires a large water ball at enemies, dealing Water DMG.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Water Bomb L2-Water orb damage — 70%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 52.4% of ATK[0] of self |
-  | 2 | none | 62.9% of ATK[0] of self |
-  | 3 | none | 78.7% of ATK[0] of self |
-  | 4 | none | 94.4% of ATK[0] of self |
-  | 5 | none | 104.9% of ATK[0] of self |
+  | 1 | none | 52.4% of current ATK of self |
+  | 2 | none | 62.9% of current ATK of self |
+  | 3 | none | 78.7% of current ATK of self |
+  | 4 | none | 94.4% of current ATK of self |
+  | 5 | none | 104.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -434,7 +434,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1 - Rock Flow Whirlwind - skill screen shake*
@@ -458,11 +458,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -498,7 +498,7 @@ Dismounts when used. Charges forward and rams enemies for up to {0} of ATK as Wa
 
 **Cooldown in battle:** 30 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
@@ -531,7 +531,7 @@ Dismounts when used. Charges forward and rams enemies for up to {0} of ATK as Wa
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 309.3% of ATK[0] of self |
+  | 1 | none | 309.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -555,14 +555,14 @@ Water Element Puzzle Skill
 
 **Cooldown in battle:** 4.5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -634,7 +634,7 @@ Increases own DEF by 28%.
 
 > Increases own DEF by 28%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Rock Armor — Own Defense increases by 50%.*

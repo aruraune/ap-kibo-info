@@ -16,7 +16,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -36,7 +36,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -56,14 +56,14 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of ATK[0] of self |
+  | 1 | none | 160% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -78,7 +78,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 12.5% of ATK[0] of self |
+  | 1 | none | 12.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -109,14 +109,14 @@ Leaps and slams the ground 3 times in succession. Each hit deals Wood DMG and le
 
 > Leaps and slams into the ground 3 times. Each slam deals Wood DMG equal to 456% of ATK to enemies hit and leaves an irritating mist. Enemies that touch the mist take 20% more Wood DMG.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Garlicbird - Ultimate - Stage 1 & 2 — 17%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 137% of ATK[0] of self |
+  | 1 | none | 137% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -133,7 +133,7 @@ Leaps and slams the ground 3 times in succession. Each hit deals Wood DMG and le
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 182% of ATK[0] of self |
+  | 1 | none | 182% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -167,7 +167,7 @@ Leaps and slams the ground 3 times in succession. Each hit deals Wood DMG and le
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 1 s | min(5000, -2000 + 20% of BREAK_VALUE[4] of source) |
+  | 1 | 1 s | min(5000, -2000 + 20% of base BREAK_VALUE of source) |
 
   <details><summary>raw data</summary>
 
@@ -185,7 +185,7 @@ While on-field, periodically restores Deployment Cost.
 
 > While on-field, restores 1 Deployment Cost every 15s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Garlic Ball - While on field, recover Action Points every 12s*

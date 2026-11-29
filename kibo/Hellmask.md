@@ -26,7 +26,7 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -50,11 +50,11 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 122% of ATK[0] of self |
-  | 2 | none | 146.4% of ATK[0] of self |
-  | 3 | none | 183% of ATK[0] of self |
-  | 4 | none | 219.6% of ATK[0] of self |
-  | 5 | none | 244% of ATK[0] of self |
+  | 1 | none | 122% of current ATK of self |
+  | 2 | none | 146.4% of current ATK of self |
+  | 3 | none | 183% of current ATK of self |
+  | 4 | none | 219.6% of current ATK of self |
+  | 5 | none | 244% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -142,11 +142,11 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 183% of ATK[0] of self |
-  | 2 | none | 219.6% of ATK[0] of self |
-  | 3 | none | 274.5% of ATK[0] of self |
-  | 4 | none | 329.5% of ATK[0] of self |
-  | 5 | none | 366.1% of ATK[0] of self |
+  | 1 | none | 183% of current ATK of self |
+  | 2 | none | 219.6% of current ATK of self |
+  | 3 | none | 274.5% of current ATK of self |
+  | 4 | none | 329.5% of current ATK of self |
+  | 5 | none | 366.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -171,11 +171,11 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 183% of ATK[0] of self |
-  | 2 | none | 219.6% of ATK[0] of self |
-  | 3 | none | 274.5% of ATK[0] of self |
-  | 4 | none | 329.5% of ATK[0] of self |
-  | 5 | none | 366.1% of ATK[0] of self |
+  | 1 | none | 183% of current ATK of self |
+  | 2 | none | 219.6% of current ATK of self |
+  | 3 | none | 274.5% of current ATK of self |
+  | 4 | none | 329.5% of current ATK of self |
+  | 5 | none | 366.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -200,11 +200,11 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 183% of ATK[0] of self |
-  | 2 | none | 219.6% of ATK[0] of self |
-  | 3 | none | 274.5% of ATK[0] of self |
-  | 4 | none | 329.5% of ATK[0] of self |
-  | 5 | none | 366.1% of ATK[0] of self |
+  | 1 | none | 183% of current ATK of self |
+  | 2 | none | 219.6% of current ATK of self |
+  | 3 | none | 274.5% of current ATK of self |
+  | 4 | none | 329.5% of current ATK of self |
+  | 5 | none | 366.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -229,11 +229,11 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 366.1% of ATK[0] of self |
-  | 2 | none | 439.3% of ATK[0] of self |
-  | 3 | none | 549.1% of ATK[0] of self |
-  | 4 | none | 658.9% of ATK[0] of self |
-  | 5 | none | 732.1% of ATK[0] of self |
+  | 1 | none | 366.1% of current ATK of self |
+  | 2 | none | 439.3% of current ATK of self |
+  | 3 | none | 549.1% of current ATK of self |
+  | 4 | none | 658.9% of current ATK of self |
+  | 5 | none | 732.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -362,18 +362,18 @@ Detonates dark ghostfire around itself, dealing Dark DMG to enemies. Then fires 
 
 **Cooldown in battle:** 16 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Night Parade of One Hundred Demons - Explosion damage — 35% - Dark attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 8.5% of ATK[0] of self |
-  | 2 | none | 10.2% of ATK[0] of self |
-  | 3 | none | 12.8% of ATK[0] of self |
-  | 4 | none | 15.3% of ATK[0] of self |
-  | 5 | none | 17% of ATK[0] of self |
+  | 1 | none | 8.5% of current ATK of self |
+  | 2 | none | 10.2% of current ATK of self |
+  | 3 | none | 12.8% of current ATK of self |
+  | 4 | none | 15.3% of current ATK of self |
+  | 5 | none | 17% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -398,11 +398,11 @@ Detonates dark ghostfire around itself, dealing Dark DMG to enemies. Then fires 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 3.6% of ATK[0] of self |
-  | 2 | none | 4.3% of ATK[0] of self |
-  | 3 | none | 5.3% of ATK[0] of self |
-  | 4 | none | 6.4% of ATK[0] of self |
-  | 5 | none | 7.1% of ATK[0] of self |
+  | 1 | none | 3.6% of current ATK of self |
+  | 2 | none | 4.3% of current ATK of self |
+  | 3 | none | 5.3% of current ATK of self |
+  | 4 | none | 6.4% of current ATK of self |
+  | 5 | none | 7.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -479,11 +479,11 @@ Detonates dark ghostfire around itself, dealing Dark DMG to enemies. Then fires 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 12.8% of ATK[0] of source |
-  | 2 | none | 15.3% of ATK[0] of source |
-  | 3 | none | 19.2% of ATK[0] of source |
-  | 4 | none | 23% of ATK[0] of source |
-  | 5 | none | 25.6% of ATK[0] of source |
+  | 1 | none | 12.8% of current ATK of source |
+  | 2 | none | 15.3% of current ATK of source |
+  | 3 | none | 19.2% of current ATK of source |
+  | 4 | none | 23% of current ATK of source |
+  | 5 | none | 25.6% of current ATK of source |
 
   <details><summary>raw data</summary>
 
@@ -508,11 +508,11 @@ Detonates dark ghostfire around itself, dealing Dark DMG to enemies. Then fires 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 3.6% of ATK[0] of source |
-  | 2 | none | 4.3% of ATK[0] of source |
-  | 3 | none | 5.3% of ATK[0] of source |
-  | 4 | none | 6.4% of ATK[0] of source |
-  | 5 | none | 7.1% of ATK[0] of source |
+  | 1 | none | 3.6% of current ATK of source |
+  | 2 | none | 4.3% of current ATK of source |
+  | 3 | none | 5.3% of current ATK of source |
+  | 4 | none | 6.4% of current ATK of source |
+  | 5 | none | 7.1% of current ATK of source |
 
   <details><summary>raw data</summary>
 
@@ -550,7 +550,7 @@ Charges briefly and fires 1 Dark Bouncer forward, dealing Dark DMG to enemies hi
 
 **Cooldown in battle:** 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -574,11 +574,11 @@ Charges briefly and fires 1 Dark Bouncer forward, dealing Dark DMG to enemies hi
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 52.4% of ATK[0] of self |
-  | 2 | none | 62.9% of ATK[0] of self |
-  | 3 | none | 78.7% of ATK[0] of self |
-  | 4 | none | 94.4% of ATK[0] of self |
-  | 5 | none | 104.9% of ATK[0] of self |
+  | 1 | none | 52.4% of current ATK of self |
+  | 2 | none | 62.9% of current ATK of self |
+  | 3 | none | 78.7% of current ATK of self |
+  | 4 | none | 94.4% of current ATK of self |
+  | 5 | none | 104.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -618,18 +618,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Kibo Hellmask combo skill (break) damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -701,14 +701,14 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -756,7 +756,7 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
 
 > Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark and Fire DMG enemies take by 0.4% for 10s. Max 10 stacks.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Darkflame Erosion — Attacks gradually increase own attack and reduce enemy dark/fire resistance*
@@ -835,7 +835,7 @@ Per 1 Mark, increases this Kibo's CRIT DMG by 2.2% (max 10 stacks).
 
 > Per 1 Mark, increases this Kibo's CRIT DMG by 2.2% (max 10 stacks).
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Spectral Sword — For each mark, own crit damage increases by 10%*
@@ -857,7 +857,7 @@ Per 1 Mark, increases this Kibo's CRIT DMG by 2.2% (max 10 stacks).
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -1 (as stored) | min(2200, 22000% of ELEMENT_LAYERS[150] of sourceplayer + 22000% of ELEMENT_LAYERS[250] of sourceplayer + 22000% of ELEMENT_LAYERS[350] of sourceplayer + 22000% of ELEMENT_LAYERS[450] of sourceplayer + 22000% of ELEMENT_LAYERS[550] of sourceplayer + 22000% of ELEMENT_LAYERS[650] of sourceplayer + 22000% of ELEMENT_LAYERS[750] of sourceplayer + 22000% of ELEMENT_LAYERS[850] of sourceplayer + 22000% of ELEMENT_LAYERS[950] of sourceplayer) |
+  | 1 | -1 (as stored) | min(2200, 22000% of [150] ELEMENT_LAYERS of sourceplayer + 22000% of [250] ELEMENT_LAYERS of sourceplayer + 22000% of [350] ELEMENT_LAYERS of sourceplayer + 22000% of [450] ELEMENT_LAYERS of sourceplayer + 22000% of [550] ELEMENT_LAYERS of sourceplayer + 22000% of [650] ELEMENT_LAYERS of sourceplayer + 22000% of [750] ELEMENT_LAYERS of sourceplayer + 22000% of [850] ELEMENT_LAYERS of sourceplayer + 22000% of [950] ELEMENT_LAYERS of sourceplayer) |
 
   <details><summary>raw data</summary>
 

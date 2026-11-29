@@ -26,7 +26,7 @@ Restores HP to all allies and increases their EX Power.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -67,11 +67,11 @@ Restores HP to all allies and increases their EX Power.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(7.5, 1.5 + 0.004 × MASTERY[4] of source)% |
-  | 2 | 16 s | min(9, 1.5 + 0.005 × MASTERY[4] of source)% |
-  | 3 | 16 s | min(11.3, 1.5 + 0.006533 × MASTERY[4] of source)% |
-  | 4 | 16 s | min(13.5, 1.5 + 0.008 × MASTERY[4] of source)% |
-  | 5 | 16 s | min(15, 1.5 + 0.009 × MASTERY[4] of source)% |
+  | 1 | 16 s | min(7.5, 1.5 + 0.004 × base MASTERY of source)% |
+  | 2 | 16 s | min(9, 1.5 + 0.005 × base MASTERY of source)% |
+  | 3 | 16 s | min(11.3, 1.5 + 0.006533 × base MASTERY of source)% |
+  | 4 | 16 s | min(13.5, 1.5 + 0.008 × base MASTERY of source)% |
+  | 5 | 16 s | min(15, 1.5 + 0.009 × base MASTERY of source)% |
 
   <details><summary>raw data</summary>
 
@@ -96,11 +96,11 @@ Restores HP to all allies and increases their EX Power.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 4.2% of MAXHP[0] of self |
-  | 2 | none | 5% of MAXHP[0] of self |
-  | 3 | none | 6.3% of MAXHP[0] of self |
-  | 4 | none | 7.5% of MAXHP[0] of self |
-  | 5 | none | 8.4% of MAXHP[0] of self |
+  | 1 | none | 4.2% of current Max HP of self |
+  | 2 | none | 5% of current Max HP of self |
+  | 3 | none | 6.3% of current Max HP of self |
+  | 4 | none | 7.5% of current Max HP of self |
+  | 5 | none | 8.4% of current Max HP of self |
 
   <details><summary>raw data</summary>
 
@@ -140,18 +140,18 @@ Fires 3 Wind Shots, dealing Wind DMG to enemies.
 
 **Cooldown in battle:** 6 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wind Shotgun - Damage — 70% - Wind attribute*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 5.5% of ATK[0] of self |
-  | 2 | none | 6.6% of ATK[0] of self |
-  | 3 | none | 8.2% of ATK[0] of self |
-  | 4 | none | 9.8% of ATK[0] of self |
-  | 5 | none | 10.9% of ATK[0] of self |
+  | 1 | none | 5.5% of current ATK of self |
+  | 2 | none | 6.6% of current ATK of self |
+  | 3 | none | 8.2% of current ATK of self |
+  | 4 | none | 9.8% of current ATK of self |
+  | 5 | none | 10.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -189,7 +189,7 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 
 **Cooldown in battle:** 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Whirlwind Bomb - Trigger*
@@ -252,11 +252,11 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 5.2% of ATK[0] of self |
-  | 2 | none | 6.3% of ATK[0] of self |
-  | 3 | none | 7.9% of ATK[0] of self |
-  | 4 | none | 9.4% of ATK[0] of self |
-  | 5 | none | 10.5% of ATK[0] of self |
+  | 1 | none | 5.2% of current ATK of self |
+  | 2 | none | 6.3% of current ATK of self |
+  | 3 | none | 7.9% of current ATK of self |
+  | 4 | none | 9.4% of current ATK of self |
+  | 5 | none | 10.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -317,11 +317,11 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 23.6% of ATK[0] of self |
-  | 2 | none | 28.3% of ATK[0] of self |
-  | 3 | none | 35.4% of ATK[0] of self |
-  | 4 | none | 42.5% of ATK[0] of self |
-  | 5 | none | 47.2% of ATK[0] of self |
+  | 1 | none | 23.6% of current ATK of self |
+  | 2 | none | 28.3% of current ATK of self |
+  | 3 | none | 35.4% of current ATK of self |
+  | 4 | none | 42.5% of current ATK of self |
+  | 5 | none | 47.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -378,7 +378,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): Lepidelic - Exclusive 1 - Skill screen shake*
@@ -402,11 +402,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -502,7 +502,7 @@ After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and part
 
 > After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and partner by 9% for 8s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wind Pressure — After using a skill, self and partner gain small Wind attribute damage increase.*

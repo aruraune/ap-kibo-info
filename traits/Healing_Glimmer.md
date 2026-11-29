@@ -10,7 +10,7 @@ After using a Kibo Special Skill, restores HP equal to 27% of this Kibo's ATK to
 
 > After using a Kibo Special Skill, restores HP equal to 27% of this Kibo's ATK to all allies.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Spreading Nectar — After casting a special skill, restore HP to the whole team equal to 20% of own ATK.*
@@ -33,7 +33,7 @@ After using a Kibo Special Skill, restores HP equal to 27% of this Kibo's ATK to
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 27% of ATK[0] of self |
+  | 1 | none | 27% of current ATK of self |
 
   <details><summary>raw data</summary>
 

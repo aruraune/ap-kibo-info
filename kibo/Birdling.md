@@ -28,18 +28,18 @@ Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage element — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 91.2% of ATK[0] of self |
-  | 2 | none | 109.4% of ATK[0] of self |
-  | 3 | none | 136.8% of ATK[0] of self |
-  | 4 | none | 164.1% of ATK[0] of self |
-  | 5 | none | 182.3% of ATK[0] of self |
+  | 1 | none | 91.2% of current ATK of self |
+  | 2 | none | 109.4% of current ATK of self |
+  | 3 | none | 136.8% of current ATK of self |
+  | 4 | none | 164.1% of current ATK of self |
+  | 5 | none | 182.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -206,18 +206,18 @@ Fires multiple energy missiles in succession, dealing Wood DMG to enemies. On th
 
 **Cooldown in battle:** 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon - five-shot mini tracking - damage*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 2% of ATK[0] of self |
-  | 2 | none | 2.4% of ATK[0] of self |
-  | 3 | none | 2.9% of ATK[0] of self |
-  | 4 | none | 3.5% of ATK[0] of self |
-  | 5 | none | 3.9% of ATK[0] of self |
+  | 1 | none | 2% of current ATK of self |
+  | 2 | none | 2.4% of current ATK of self |
+  | 3 | none | 2.9% of current ATK of self |
+  | 4 | none | 3.5% of current ATK of self |
+  | 5 | none | 3.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -259,11 +259,11 @@ Fires multiple energy missiles in succession, dealing Wood DMG to enemies. On th
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21% of ATK[0] of self |
-  | 2 | none | 25.2% of ATK[0] of self |
-  | 3 | none | 31.5% of ATK[0] of self |
-  | 4 | none | 37.8% of ATK[0] of self |
-  | 5 | none | 42% of ATK[0] of self |
+  | 1 | none | 21% of current ATK of self |
+  | 2 | none | 25.2% of current ATK of self |
+  | 3 | none | 31.5% of current ATK of self |
+  | 4 | none | 37.8% of current ATK of self |
+  | 5 | none | 42% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -303,18 +303,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -346,7 +346,7 @@ Flaps hard to rise a short distance straight up.
 
 **Cooldown in battle:** 16 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -375,14 +375,14 @@ Wood Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -458,7 +458,7 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
 
 > After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increases ATK by 20% for 6s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Large-leaf plant — When dealing damage, ignore 50% of the opponent's Wood resistance;*
@@ -498,7 +498,7 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 14% of MAXHP[0] of target |
+  | 1 | none | 14% of current Max HP of target |
 
   <details><summary>raw data</summary>
 

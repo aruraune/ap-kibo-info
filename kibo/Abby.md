@@ -16,7 +16,7 @@ id `50026401` · element Water Attribute
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - sports meet - large AOE (radius 6-15m) — L3 0.5s*
@@ -77,7 +77,7 @@ id `50026401` · element Water Attribute
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 200% of ATK[0] of self |
+  | 1 | none | 200% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -107,7 +107,7 @@ id `50026401` · element Water Attribute
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 200% of ATK[0] of self |
+  | 1 | none | 200% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -293,7 +293,7 @@ id `50026401` · element Water Attribute
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 4.12% of ATK[0] of self |
+  | 1 | none | 4.12% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -321,7 +321,7 @@ id `50026401` · element Water Attribute
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 200% of ATK[0] of self |
+  | 1 | none | 200% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -338,7 +338,7 @@ id `50026401` · element Water Attribute
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 200% of ATK[0] of self |
+  | 1 | none | 200% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -398,18 +398,18 @@ Repeatedly raises Water Pillars near enemies for a short time, dealing Water DMG
 
 **Cooldown in battle:** 26 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Water Pillar L4 - Water Pillar Damage — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 40.8% of ATK[0] of self |
-  | 2 | none | 48.9% of ATK[0] of self |
-  | 3 | none | 61.2% of ATK[0] of self |
-  | 4 | none | 73.4% of ATK[0] of self |
-  | 5 | none | 81.6% of ATK[0] of self |
+  | 1 | none | 40.8% of current ATK of self |
+  | 2 | none | 48.9% of current ATK of self |
+  | 3 | none | 61.2% of current ATK of self |
+  | 4 | none | 73.4% of current ATK of self |
+  | 5 | none | 81.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -447,7 +447,7 @@ Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
@@ -471,11 +471,11 @@ Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 8.7% of ATK[0] of self |
-  | 2 | none | 10.5% of ATK[0] of self |
-  | 3 | none | 13.1% of ATK[0] of self |
-  | 4 | none | 15.7% of ATK[0] of self |
-  | 5 | none | 17.5% of ATK[0] of self |
+  | 1 | none | 8.7% of current ATK of self |
+  | 2 | none | 10.5% of current ATK of self |
+  | 3 | none | 13.1% of current ATK of self |
+  | 4 | none | 15.7% of current ATK of self |
+  | 5 | none | 17.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -505,7 +505,7 @@ id `50026403` · element Water Attribute
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): Hit flash white — Character universal Lv1*
@@ -551,7 +551,7 @@ id `50026403` · element Water Attribute
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 200% of ATK[0] of self |
+  | 1 | none | 200% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -605,14 +605,14 @@ Water Element Puzzle Skill
 
 **Cooldown in battle:** 4.5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -666,14 +666,14 @@ Wood Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 

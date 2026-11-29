@@ -26,18 +26,18 @@ Attacks enemies for Ice DMG and inflicts "Blue Crystal". "Blue Crystal": Reduces
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Sapphiras Charge - Damage*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 97.1% of ATK[0] of self |
-  | 2 | none | 116.5% of ATK[0] of self |
-  | 3 | none | 145.6% of ATK[0] of self |
-  | 4 | none | 174.7% of ATK[0] of self |
-  | 5 | none | 194.1% of ATK[0] of self |
+  | 1 | none | 97.1% of current ATK of self |
+  | 2 | none | 116.5% of current ATK of self |
+  | 3 | none | 145.6% of current ATK of self |
+  | 4 | none | 174.7% of current ATK of self |
+  | 5 | none | 194.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -79,11 +79,11 @@ Attacks enemies for Ice DMG and inflicts "Blue Crystal". "Blue Crystal": Reduces
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 145.6% of ATK[0] of self |
-  | 2 | none | 174.7% of ATK[0] of self |
-  | 3 | none | 218.4% of ATK[0] of self |
-  | 4 | none | 262.1% of ATK[0] of self |
-  | 5 | none | 291.2% of ATK[0] of self |
+  | 1 | none | 145.6% of current ATK of self |
+  | 2 | none | 174.7% of current ATK of self |
+  | 3 | none | 218.4% of current ATK of self |
+  | 4 | none | 262.1% of current ATK of self |
+  | 5 | none | 291.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -197,11 +197,11 @@ Attacks enemies for Ice DMG and inflicts "Blue Crystal". "Blue Crystal": Reduces
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 178% of ATK[0] of self |
-  | 2 | none | 213.6% of ATK[0] of self |
-  | 3 | none | 266.9% of ATK[0] of self |
-  | 4 | none | 320.3% of ATK[0] of self |
-  | 5 | none | 355.9% of ATK[0] of self |
+  | 1 | none | 178% of current ATK of self |
+  | 2 | none | 213.6% of current ATK of self |
+  | 3 | none | 266.9% of current ATK of self |
+  | 4 | none | 320.3% of current ATK of self |
+  | 5 | none | 355.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -226,11 +226,11 @@ Attacks enemies for Ice DMG and inflicts "Blue Crystal". "Blue Crystal": Reduces
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 10 s | max(-7.5, -1.5 − 0.002308 × ATK[4] of source)% |
-  | 2 | 10 s | max(-9, -1.5 − 0.002885 × ATK[4] of source)% |
-  | 3 | 10 s | max(-11.3, -1.5 − 0.003769 × ATK[4] of source)% |
-  | 4 | 10 s | max(-13.5, -1.5 − 0.004615 × ATK[4] of source)% |
-  | 5 | 10 s | max(-15, -1.5 − 0.005192 × ATK[4] of source)% |
+  | 1 | 10 s | max(-7.5, -1.5 − 0.002308 × base ATK of source)% |
+  | 2 | 10 s | max(-9, -1.5 − 0.002885 × base ATK of source)% |
+  | 3 | 10 s | max(-11.3, -1.5 − 0.003769 × base ATK of source)% |
+  | 4 | 10 s | max(-13.5, -1.5 − 0.004615 × base ATK of source)% |
+  | 5 | 10 s | max(-15, -1.5 − 0.005192 × base ATK of source)% |
 
   <details><summary>raw data</summary>
 
@@ -270,18 +270,18 @@ Suspends several small icicles around the enemy. They linger briefly and deal Ic
 
 **Cooldown in battle:** 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ice Spike Trap-Damage — 12%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 26.2% of ATK[0] of self |
-  | 2 | none | 31.5% of ATK[0] of self |
-  | 3 | none | 39.3% of ATK[0] of self |
-  | 4 | none | 47.2% of ATK[0] of self |
-  | 5 | none | 52.4% of ATK[0] of self |
+  | 1 | none | 26.2% of current ATK of self |
+  | 2 | none | 31.5% of current ATK of self |
+  | 3 | none | 39.3% of current ATK of self |
+  | 4 | none | 47.2% of current ATK of self |
+  | 5 | none | 52.4% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -319,18 +319,18 @@ Launches 1 Giant Snowball at the enemy. It rolls straight along the ground and g
 
 **Cooldown in battle:** 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Big Snowball Strong Detonation Damage — 25%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 42% of ATK[0] of self |
-  | 2 | none | 50.3% of ATK[0] of self |
-  | 3 | none | 62.9% of ATK[0] of self |
-  | 4 | none | 75.5% of ATK[0] of self |
-  | 5 | none | 83.9% of ATK[0] of self |
+  | 1 | none | 42% of current ATK of self |
+  | 2 | none | 50.3% of current ATK of self |
+  | 3 | none | 62.9% of current ATK of self |
+  | 4 | none | 75.5% of current ATK of self |
+  | 5 | none | 83.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -372,11 +372,11 @@ Launches 1 Giant Snowball at the enemy. It rolls straight along the ground and g
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.5% of ATK[0] of self |
-  | 2 | none | 12.6% of ATK[0] of self |
-  | 3 | none | 15.7% of ATK[0] of self |
-  | 4 | none | 18.9% of ATK[0] of self |
-  | 5 | none | 21% of ATK[0] of self |
+  | 1 | none | 10.5% of current ATK of self |
+  | 2 | none | 12.6% of current ATK of self |
+  | 3 | none | 15.7% of current ATK of self |
+  | 4 | none | 18.9% of current ATK of self |
+  | 5 | none | 21% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -416,18 +416,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Sapphiras (Break) Damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -461,14 +461,14 @@ Ice Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -494,14 +494,14 @@ id `700106`
 
 **Cooldown in battle:** 2 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -539,14 +539,14 @@ Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -594,7 +594,7 @@ Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, 
 
 > Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, lasts 30s).
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charging Crystal — Each time a Kibo skill is used, increase Overlimit Intensity by 2.5%, up to a maximum of 25%.*

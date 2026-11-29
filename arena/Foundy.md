@@ -16,7 +16,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -36,7 +36,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -56,14 +56,14 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of ATK[0] of self |
+  | 1 | none | 160% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -78,7 +78,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 12.5% of ATK[0] of self |
+  | 1 | none | 12.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -109,7 +109,7 @@ Attacks enemies, dealing Wood DMG and inflicting "Bind". "Bind": The target cann
 
 > Summons a thicket. Its vines extend to deal Wood DMG equal to 414% of ATK to enemies and inflict "Bind" for 5s. "Bind": The bearer cannot move.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Pet Forest Deer Forest Bind control effect — 5s*
@@ -133,7 +133,7 @@ Attacks enemies, dealing Wood DMG and inflicting "Bind". "Bind": The target cann
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 414% of ATK[0] of self |
+  | 1 | none | 414% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -153,7 +153,7 @@ Using a Special Skill shields and heals allied Kibo on the field and grants them
 
 > Using a Kibo Special Skill shields allied Kibo on the field for 5% of this Kibo's Max HP and restores 0.5% of each target's Max HP every second for 10s. Also grants those allies 1 stack of a buff that restores 10 Energy to them every second while off-field. Max 3 stacks. While off-field, restores 25 Energy to self every second.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*
@@ -252,7 +252,7 @@ Using a Special Skill shields and heals allied Kibo on the field and grants them
 
   | Lv | duration | shield |
   |---|---|---|
-  | 1 | 10 s | 5% of MAXHP[0] of self |
+  | 1 | 10 s | 5% of current Max HP of self |
 
   <details><summary>raw data</summary>
 
@@ -285,7 +285,7 @@ Using a Special Skill shields and heals allied Kibo on the field and grants them
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 0.5% of MAXHP[0] of self |
+  | 1 | none | 0.5% of current Max HP of self |
 
   <details><summary>raw data</summary>
 

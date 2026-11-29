@@ -16,18 +16,18 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Spike - Damage — 20% - Earth Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
-  | 2 | none | 20% of ATK[0] of self |
-  | 3 | none | 20% of ATK[0] of self |
-  | 4 | none | 20% of ATK[0] of self |
-  | 5 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
+  | 2 | none | 20% of current ATK of self |
+  | 3 | none | 20% of current ATK of self |
+  | 4 | none | 20% of current ATK of self |
+  | 5 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -69,11 +69,11 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
-  | 2 | none | 35% of ATK[0] of self |
-  | 3 | none | 35% of ATK[0] of self |
-  | 4 | none | 35% of ATK[0] of self |
-  | 5 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
+  | 2 | none | 35% of current ATK of self |
+  | 3 | none | 35% of current ATK of self |
+  | 4 | none | 35% of current ATK of self |
+  | 5 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -93,14 +93,14 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of ATK[0] of self |
+  | 1 | none | 160% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -118,7 +118,7 @@ Fires a shockwave at enemies, repeatedly dealing Earth DMG and increasing this K
 
 > Stomps the ground and sends 1 homing shockwave at the target, dealing up to 504% of ATK as Earth DMG. The shockwave can explode up to 3 times. Each 1 enemy hit by a blast increases own DEF by 6% (lasts 20s, max 5 stacks).
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth Attribute Resonance - Main Body*
@@ -168,7 +168,7 @@ Fires a shockwave at enemies, repeatedly dealing Earth DMG and increasing this K
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 168% of ATK[0] of self |
+  | 1 | none | 168% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -231,7 +231,7 @@ When taking DMG, restores Energy to allied Kibo on the field.
 
 > When taking DMG, restores 65 Energy to on-field allied Kibo. Can trigger up to 1 time every 5s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Heavy Rock Hoof - triggered on taking damage — All allied Kibo restore 50 energy*

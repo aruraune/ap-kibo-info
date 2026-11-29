@@ -26,7 +26,7 @@ Deals Dark DMG to nearby enemies multiple times and increases all allies' CRIT D
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
@@ -105,11 +105,11 @@ Deals Dark DMG to nearby enemies multiple times and increases all allies' CRIT D
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 14.5% of ATK[0] of self |
-  | 2 | none | 17.4% of ATK[0] of self |
-  | 3 | none | 21.8% of ATK[0] of self |
-  | 4 | none | 26.1% of ATK[0] of self |
-  | 5 | none | 29% of ATK[0] of self |
+  | 1 | none | 14.5% of current ATK of self |
+  | 2 | none | 17.4% of current ATK of self |
+  | 3 | none | 21.8% of current ATK of self |
+  | 4 | none | 26.1% of current ATK of self |
+  | 5 | none | 29% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -151,11 +151,11 @@ Deals Dark DMG to nearby enemies multiple times and increases all allies' CRIT D
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(7.5, 1.5 + 0.000857 × CRI[4] of source)% |
-  | 2 | 16 s | min(9, 1.5 + 0.001071 × CRI[4] of source)% |
-  | 3 | 16 s | min(11.3, 1.5 + 0.0014 × CRI[4] of source)% |
-  | 4 | 16 s | min(13.5, 1.5 + 0.001714 × CRI[4] of source)% |
-  | 5 | 16 s | min(15, 1.5 + 0.001929 × CRI[4] of source)% |
+  | 1 | 16 s | min(7.5, 1.5 + 0.000857 × base Crit Rate of source)% |
+  | 2 | 16 s | min(9, 1.5 + 0.001071 × base Crit Rate of source)% |
+  | 3 | 16 s | min(11.3, 1.5 + 0.0014 × base Crit Rate of source)% |
+  | 4 | 16 s | min(13.5, 1.5 + 0.001714 × base Crit Rate of source)% |
+  | 5 | 16 s | min(15, 1.5 + 0.001929 × base Crit Rate of source)% |
 
   <details><summary>raw data</summary>
 
@@ -218,11 +218,11 @@ Deals Dark DMG to nearby enemies multiple times and increases all allies' CRIT D
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 16% of ATK[0] of self |
-  | 2 | none | 19.2% of ATK[0] of self |
-  | 3 | none | 24% of ATK[0] of self |
-  | 4 | none | 28.8% of ATK[0] of self |
-  | 5 | none | 32% of ATK[0] of self |
+  | 1 | none | 16% of current ATK of self |
+  | 2 | none | 19.2% of current ATK of self |
+  | 3 | none | 24% of current ATK of self |
+  | 4 | none | 28.8% of current ATK of self |
+  | 5 | none | 32% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -279,7 +279,7 @@ Fires 1 large shadow ball at enemies, dealing Dark DMG. Then creates a shadow vo
 
 **Cooldown in battle:** 16 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Giant Dark Orb attraction*
@@ -303,11 +303,11 @@ Fires 1 large shadow ball at enemies, dealing Dark DMG. Then creates a shadow vo
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 51.1% of ATK[0] of self |
-  | 2 | none | 61.4% of ATK[0] of self |
-  | 3 | none | 76.7% of ATK[0] of self |
-  | 4 | none | 92% of ATK[0] of self |
-  | 5 | none | 102.3% of ATK[0] of self |
+  | 1 | none | 51.1% of current ATK of self |
+  | 2 | none | 61.4% of current ATK of self |
+  | 3 | none | 76.7% of current ATK of self |
+  | 4 | none | 92% of current ATK of self |
+  | 5 | none | 102.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -349,11 +349,11 @@ Fires 1 large shadow ball at enemies, dealing Dark DMG. Then creates a shadow vo
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 34.1% of ATK[0] of self |
-  | 2 | none | 40.9% of ATK[0] of self |
-  | 3 | none | 51.1% of ATK[0] of self |
-  | 4 | none | 61.4% of ATK[0] of self |
-  | 5 | none | 68.2% of ATK[0] of self |
+  | 1 | none | 34.1% of current ATK of self |
+  | 2 | none | 40.9% of current ATK of self |
+  | 3 | none | 51.1% of current ATK of self |
+  | 4 | none | 61.4% of current ATK of self |
+  | 5 | none | 68.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -408,7 +408,7 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
 **Cooldown in battle:** 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -432,11 +432,11 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 52.4% of ATK[0] of self |
-  | 2 | none | 62.9% of ATK[0] of self |
-  | 3 | none | 78.7% of ATK[0] of self |
-  | 4 | none | 94.4% of ATK[0] of self |
-  | 5 | none | 104.9% of ATK[0] of self |
+  | 1 | none | 52.4% of current ATK of self |
+  | 2 | none | 62.9% of current ATK of self |
+  | 3 | none | 78.7% of current ATK of self |
+  | 4 | none | 94.4% of current ATK of self |
+  | 5 | none | 104.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -476,18 +476,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Inkchalk Haunt combo — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -579,7 +579,7 @@ Increases all allies' CRIT Rate by 9.5%.
 
 > Increases all allies' CRIT Rate by 9.5%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ghostfire — Whole team crit rate +10%*

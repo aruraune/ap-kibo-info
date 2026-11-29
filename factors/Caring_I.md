@@ -16,7 +16,7 @@ Increases this Kibo's Healing Bonus by 10% when healing with a Kibo Special Skil
 
 > Increases this Kibo's Healing Bonus by 10% when healing with a Kibo Special Skill.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Healing - Overheal — When a skill heals, additionally heal for 1.1x% of the healing effect*

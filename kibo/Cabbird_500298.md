@@ -26,18 +26,18 @@ Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage element — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 121.6% of ATK[0] of self |
-  | 2 | none | 145.9% of ATK[0] of self |
-  | 3 | none | 182.4% of ATK[0] of self |
-  | 4 | none | 218.8% of ATK[0] of self |
-  | 5 | none | 243.1% of ATK[0] of self |
+  | 1 | none | 121.6% of current ATK of self |
+  | 2 | none | 145.9% of current ATK of self |
+  | 3 | none | 182.4% of current ATK of self |
+  | 4 | none | 218.8% of current ATK of self |
+  | 5 | none | 243.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -204,18 +204,18 @@ Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Seed Barrage - damage — 7% - Wood attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 4.4% of ATK[0] of self |
-  | 2 | none | 5.2% of ATK[0] of self |
-  | 3 | none | 6.6% of ATK[0] of self |
-  | 4 | none | 7.9% of ATK[0] of self |
-  | 5 | none | 8.7% of ATK[0] of self |
+  | 1 | none | 4.4% of current ATK of self |
+  | 2 | none | 5.2% of current ATK of self |
+  | 3 | none | 6.6% of current ATK of self |
+  | 4 | none | 7.9% of current ATK of self |
+  | 5 | none | 8.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -270,18 +270,18 @@ Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Energy Orb Rework - damage — 12.5% - Wood attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.9% of ATK[0] of self |
-  | 2 | none | 26.2% of ATK[0] of self |
-  | 3 | none | 32.8% of ATK[0] of self |
-  | 4 | none | 39.3% of ATK[0] of self |
-  | 5 | none | 43.7% of ATK[0] of self |
+  | 1 | none | 21.9% of current ATK of self |
+  | 2 | none | 26.2% of current ATK of self |
+  | 3 | none | 32.8% of current ATK of self |
+  | 4 | none | 39.3% of current ATK of self |
+  | 5 | none | 43.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -338,18 +338,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -381,7 +381,7 @@ Beats its wings hard to rise straight up.
 
 **Cooldown in battle:** 16 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -410,14 +410,14 @@ Wood Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -493,7 +493,7 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
 
 > After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increases ATK by 20% for 6s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Large-leaf plant — When dealing damage, ignore 50% of the opponent's Wood resistance;*
@@ -533,7 +533,7 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 14% of MAXHP[0] of target |
+  | 1 | none | 14% of current Max HP of target |
 
   <details><summary>raw data</summary>
 

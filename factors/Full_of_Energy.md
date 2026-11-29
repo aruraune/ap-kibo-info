@@ -14,7 +14,7 @@ Every 8s, this Kibo and its partner each restore 4% of their own Max HP.
 
 > Every 8s, restores 15.5% of Max HP to self and partner, based on their respective Max HP.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Restore 1.2% HP for self and character every 8s*
@@ -36,7 +36,7 @@ Every 8s, this Kibo and its partner each restore 4% of their own Max HP.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 4% of MAXHP[0] of target |
+  | 1 | none | 4% of current Max HP of target |
 
   <details><summary>raw data</summary>
 

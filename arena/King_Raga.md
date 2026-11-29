@@ -16,14 +16,14 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of ATK[0] of self |
+  | 1 | none | 160% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -68,14 +68,14 @@ Grants this Kibo a shield, then cloaks itself in lightning and charges forward, 
 
 > Gains a shield equal to 5% of Max HP for 10s. Then charges forward wreathed in lightning, dealing Lightning DMG equal to 157% of ATK. Explodes at the end, dealing Lightning DMG equal to 157% of ATK to nearby enemies. Also summons several slow-moving Thunder Balls for 5s, dealing Lightning DMG equal to 52% of ATK per 1 ball that hits.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] King Raga - charge collision damage — 150*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 157% of ATK[0] of self |
+  | 1 | none | 157% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -92,7 +92,7 @@ Grants this Kibo a shield, then cloaks itself in lightning and charges forward, 
 
   | Lv | duration | shield |
   |---|---|---|
-  | 1 | 10 s | 5% of MAXHP[0] of self |
+  | 1 | 10 s | 5% of current Max HP of self |
 
   <details><summary>raw data</summary>
 
@@ -137,7 +137,7 @@ Grants this Kibo a shield, then cloaks itself in lightning and charges forward, 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 52% of ATK[0] of self |
+  | 1 | none | 52% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -154,7 +154,7 @@ Grants this Kibo a shield, then cloaks itself in lightning and charges forward, 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 140% of ATK[0] of self |
+  | 1 | none | 140% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -174,7 +174,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 
 > Increases own CRIT Rate by 5%. The first time own HP drops below 50%, gains a shield equal to 10% of Max HP for 10s. Also gains another 5% CRIT Rate and takes 5% less DMG. While off-field, restores 25 own Energy per second.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Ironmane Overlord - Wild Burst - triggers when HP below 50% — Gain a shield, extra crit rate increase, and damage reduction increase*
@@ -198,7 +198,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 
   | Lv | duration | shield |
   |---|---|---|
-  | 1 | 10 s | 10% of MAXHP[0] of self |
+  | 1 | 10 s | 10% of current Max HP of self |
 
   <details><summary>raw data</summary>
 

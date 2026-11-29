@@ -16,7 +16,7 @@ Every 10s, increases this Kibo's ATK and DEF by 5% each for 5s.
 
 > Every 10s, increases this Kibo's ATK and DEF by 5% each for 5s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Break - Charge I — [Class Factor] Every 10s, break efficiency increases by n%, lasting 5s;*

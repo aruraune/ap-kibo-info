@@ -26,7 +26,7 @@ Attacks enemies for Wind DMG.
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -105,11 +105,11 @@ Attacks enemies for Wind DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 174.5% of ATK[0] of self |
-  | 2 | none | 209.4% of ATK[0] of self |
-  | 3 | none | 261.8% of ATK[0] of self |
-  | 4 | none | 314.1% of ATK[0] of self |
-  | 5 | none | 349% of ATK[0] of self |
+  | 1 | none | 174.5% of current ATK of self |
+  | 2 | none | 209.4% of current ATK of self |
+  | 3 | none | 261.8% of current ATK of self |
+  | 4 | none | 314.1% of current ATK of self |
+  | 5 | none | 349% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -149,18 +149,18 @@ Attacks enemies ahead, dealing Wind DMG.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wind Fang - damage — 35% - Wind Attribute - Physical*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 39.3% of ATK[0] of self |
-  | 2 | none | 47.2% of ATK[0] of self |
-  | 3 | none | 59% of ATK[0] of self |
-  | 4 | none | 70.8% of ATK[0] of self |
-  | 5 | none | 78.7% of ATK[0] of self |
+  | 1 | none | 39.3% of current ATK of self |
+  | 2 | none | 47.2% of current ATK of self |
+  | 3 | none | 59% of current ATK of self |
+  | 4 | none | 70.8% of current ATK of self |
+  | 5 | none | 78.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -215,18 +215,18 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Small Wind Bomb - damage — 35% - Wind attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of ATK[0] of self |
-  | 2 | none | 8.7% of ATK[0] of self |
-  | 3 | none | 10.9% of ATK[0] of self |
-  | 4 | none | 13.1% of ATK[0] of self |
-  | 5 | none | 14.6% of ATK[0] of self |
+  | 1 | none | 7.3% of current ATK of self |
+  | 2 | none | 8.7% of current ATK of self |
+  | 3 | none | 10.9% of current ATK of self |
+  | 4 | none | 13.1% of current ATK of self |
+  | 5 | none | 14.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -266,18 +266,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Pet Sweega combo skill (break)*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -373,7 +373,7 @@ Deals 14% more DMG to targets taking damage over time.
 
 > Deals 14% more DMG to targets taking damage over time.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Hunter's Scent — When the target has a debuff, damage increased by 15%;*

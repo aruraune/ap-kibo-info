@@ -26,7 +26,7 @@ Attacks enemies in front, dealing Ice DMG.
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -50,11 +50,11 @@ Attacks enemies in front, dealing Ice DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 384.1% of ATK[0] of self |
-  | 2 | none | 460.9% of ATK[0] of self |
-  | 3 | none | 576.1% of ATK[0] of self |
-  | 4 | none | 691.4% of ATK[0] of self |
-  | 5 | none | 768.2% of ATK[0] of self |
+  | 1 | none | 384.1% of current ATK of self |
+  | 2 | none | 460.9% of current ATK of self |
+  | 3 | none | 576.1% of current ATK of self |
+  | 4 | none | 691.4% of current ATK of self |
+  | 5 | none | 768.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -185,11 +185,11 @@ Attacks enemies in front, dealing Ice DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 384.1% of ATK[0] of self |
-  | 2 | none | 460.9% of ATK[0] of self |
-  | 3 | none | 576.1% of ATK[0] of self |
-  | 4 | none | 691.4% of ATK[0] of self |
-  | 5 | none | 768.2% of ATK[0] of self |
+  | 1 | none | 384.1% of current ATK of self |
+  | 2 | none | 460.9% of current ATK of self |
+  | 3 | none | 576.1% of current ATK of self |
+  | 4 | none | 691.4% of current ATK of self |
+  | 5 | none | 768.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -229,18 +229,18 @@ Slashes ahead, dealing Ice DMG to enemies in range.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ice Blade Slash - damage — 35%-ice attribute-physical*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 13.1% of ATK[0] of self |
-  | 2 | none | 15.7% of ATK[0] of self |
-  | 3 | none | 19.7% of ATK[0] of self |
-  | 4 | none | 23.6% of ATK[0] of self |
-  | 5 | none | 26.2% of ATK[0] of self |
+  | 1 | none | 13.1% of current ATK of self |
+  | 2 | none | 15.7% of current ATK of self |
+  | 3 | none | 19.7% of current ATK of self |
+  | 4 | none | 23.6% of current ATK of self |
+  | 5 | none | 26.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -295,7 +295,7 @@ Creates a field of ice centered on enemies and continuously rains down ice pilla
 
 **Cooldown in battle:** 16 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
@@ -319,11 +319,11 @@ Creates a field of ice centered on enemies and continuously rains down ice pilla
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of ATK[0] of self |
-  | 2 | none | 20.5% of ATK[0] of self |
-  | 3 | none | 25.6% of ATK[0] of self |
-  | 4 | none | 30.7% of ATK[0] of self |
-  | 5 | none | 34.1% of ATK[0] of self |
+  | 1 | none | 17% of current ATK of self |
+  | 2 | none | 20.5% of current ATK of self |
+  | 3 | none | 25.6% of current ATK of self |
+  | 4 | none | 30.7% of current ATK of self |
+  | 5 | none | 34.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -348,11 +348,11 @@ Creates a field of ice centered on enemies and continuously rains down ice pilla
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 11.4% of ATK[0] of self |
-  | 2 | none | 13.6% of ATK[0] of self |
-  | 3 | none | 17% of ATK[0] of self |
-  | 4 | none | 20.5% of ATK[0] of self |
-  | 5 | none | 22.7% of ATK[0] of self |
+  | 1 | none | 11.4% of current ATK of self |
+  | 2 | none | 13.6% of current ATK of self |
+  | 3 | none | 17% of current ATK of self |
+  | 4 | none | 20.5% of current ATK of self |
+  | 5 | none | 22.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -392,18 +392,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -439,7 +439,7 @@ Roars upward, dealing up to {0} of ATK as Ice DMG to nearby enemies. Reduces the
 
 **Cooldown in battle:** 12 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
@@ -472,7 +472,7 @@ Roars upward, dealing up to {0} of ATK as Ice DMG to nearby enemies. Reduces the
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 146.6% of ATK[0] of self |
+  | 1 | none | 146.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -517,7 +517,7 @@ Roars upward, dealing up to {0} of ATK as Ice DMG to nearby enemies. Reduces the
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 36.7% of ATK[0] of self |
+  | 1 | none | 36.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -549,14 +549,14 @@ Ice Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -582,14 +582,14 @@ id `700106`
 
 **Cooldown in battle:** 2 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -645,7 +645,7 @@ After entering combat, increases DEF Penetration by 40% for 16s.
 
 > After entering combat, increases DEF Penetration by 40% for 16s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Add trigger to monster*

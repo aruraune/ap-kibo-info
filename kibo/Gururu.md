@@ -28,18 +28,18 @@ Deals Dark DMG to nearby enemies, reducing their Movement Speed and increasing t
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Gururu-Dark Resistance Reduction — Dark Element Resistance Down [0.91%], lasts 16s*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | max(-750, -150 − 23.08% of ATK[4] of source) |
-  | 2 | 16 s | max(-900, -150 − 28.85% of ATK[4] of source) |
-  | 3 | 16 s | max(-1130, -150 − 37.69% of ATK[4] of source) |
-  | 4 | 16 s | max(-1350, -150 − 46.15% of ATK[4] of source) |
-  | 5 | 16 s | max(-1500, -150 − 51.92% of ATK[4] of source) |
+  | 1 | 16 s | max(-750, -150 − 23.08% of base ATK of source) |
+  | 2 | 16 s | max(-900, -150 − 28.85% of base ATK of source) |
+  | 3 | 16 s | max(-1130, -150 − 37.69% of base ATK of source) |
+  | 4 | 16 s | max(-1350, -150 − 46.15% of base ATK of source) |
+  | 5 | 16 s | max(-1500, -150 − 51.92% of base ATK of source) |
 
   <details><summary>raw data</summary>
 
@@ -83,11 +83,11 @@ Deals Dark DMG to nearby enemies, reducing their Movement Speed and increasing t
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 246.6% of ATK[0] of self |
-  | 2 | none | 296% of ATK[0] of self |
-  | 3 | none | 370% of ATK[0] of self |
-  | 4 | none | 444% of ATK[0] of self |
-  | 5 | none | 493.3% of ATK[0] of self |
+  | 1 | none | 246.6% of current ATK of self |
+  | 2 | none | 296% of current ATK of self |
+  | 3 | none | 370% of current ATK of self |
+  | 4 | none | 444% of current ATK of self |
+  | 5 | none | 493.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -257,18 +257,18 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Dark Soul Shadow - Damage — 35% - Dark attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of ATK[0] of self |
-  | 2 | none | 8.7% of ATK[0] of self |
-  | 3 | none | 10.9% of ATK[0] of self |
-  | 4 | none | 13.1% of ATK[0] of self |
-  | 5 | none | 14.6% of ATK[0] of self |
+  | 1 | none | 7.3% of current ATK of self |
+  | 2 | none | 8.7% of current ATK of self |
+  | 3 | none | 10.9% of current ATK of self |
+  | 4 | none | 13.1% of current ATK of self |
+  | 5 | none | 14.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -325,18 +325,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet Gururu Combo Skill (Break) Damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -428,7 +428,7 @@ After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dea
 
 > After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dealt by 14% for 15s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dark Matter — After using a special skill, self and partner gain minor Dark damage boost.*

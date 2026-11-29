@@ -28,7 +28,7 @@ Attacks enemies repeatedly, dealing Dark DMG. Also increases Dark allies' ATK an
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle Gamepad Vibration - Pet - break Startup — L3, 0.5s*
@@ -124,11 +124,11 @@ Attacks enemies repeatedly, dealing Dark DMG. Also increases Dark allies' ATK an
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(7.5, 1.5 + 0.002308 × ATK[4] of source)% |
-  | 2 | 16 s | min(9, 1.5 + 0.002885 × ATK[4] of source)% |
-  | 3 | 16 s | min(11.3, 1.5 + 0.003769 × ATK[4] of source)% |
-  | 4 | 16 s | min(13.5, 1.5 + 0.004615 × ATK[4] of source)% |
-  | 5 | 16 s | min(15, 1.5 + 0.005192 × ATK[4] of source)% |
+  | 1 | 16 s | min(7.5, 1.5 + 0.002308 × base ATK of source)% |
+  | 2 | 16 s | min(9, 1.5 + 0.002885 × base ATK of source)% |
+  | 3 | 16 s | min(11.3, 1.5 + 0.003769 × base ATK of source)% |
+  | 4 | 16 s | min(13.5, 1.5 + 0.004615 × base ATK of source)% |
+  | 5 | 16 s | min(15, 1.5 + 0.005192 × base ATK of source)% |
 
   <details><summary>raw data</summary>
 
@@ -153,11 +153,11 @@ Attacks enemies repeatedly, dealing Dark DMG. Also increases Dark allies' ATK an
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 77.3% of ATK[0] of self |
-  | 2 | none | 92.7% of ATK[0] of self |
-  | 3 | none | 115.9% of ATK[0] of self |
-  | 4 | none | 139.1% of ATK[0] of self |
-  | 5 | none | 154.6% of ATK[0] of self |
+  | 1 | none | 77.3% of current ATK of self |
+  | 2 | none | 92.7% of current ATK of self |
+  | 3 | none | 115.9% of current ATK of self |
+  | 4 | none | 139.1% of current ATK of self |
+  | 5 | none | 154.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -182,11 +182,11 @@ Attacks enemies repeatedly, dealing Dark DMG. Also increases Dark allies' ATK an
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 85.9% of ATK[0] of self |
-  | 2 | none | 103% of ATK[0] of self |
-  | 3 | none | 128.8% of ATK[0] of self |
-  | 4 | none | 154.6% of ATK[0] of self |
-  | 5 | none | 171.7% of ATK[0] of self |
+  | 1 | none | 85.9% of current ATK of self |
+  | 2 | none | 103% of current ATK of self |
+  | 3 | none | 128.8% of current ATK of self |
+  | 4 | none | 154.6% of current ATK of self |
+  | 5 | none | 171.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -247,11 +247,11 @@ Attacks enemies repeatedly, dealing Dark DMG. Also increases Dark allies' ATK an
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 386.4% of ATK[0] of self |
-  | 2 | none | 463.7% of ATK[0] of self |
-  | 3 | none | 579.6% of ATK[0] of self |
-  | 4 | none | 695.6% of ATK[0] of self |
-  | 5 | none | 772.9% of ATK[0] of self |
+  | 1 | none | 386.4% of current ATK of self |
+  | 2 | none | 463.7% of current ATK of self |
+  | 3 | none | 579.6% of current ATK of self |
+  | 4 | none | 695.6% of current ATK of self |
+  | 5 | none | 772.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -308,7 +308,7 @@ Fires a Dark Laser ahead, dealing continuous Dark DMG.
 
 **Cooldown in battle:** 30 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
@@ -332,11 +332,11 @@ Fires a Dark Laser ahead, dealing continuous Dark DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.3% of ATK[0] of self |
-  | 2 | none | 25.6% of ATK[0] of self |
-  | 3 | none | 32% of ATK[0] of self |
-  | 4 | none | 38.3% of ATK[0] of self |
-  | 5 | none | 42.6% of ATK[0] of self |
+  | 1 | none | 21.3% of current ATK of self |
+  | 2 | none | 25.6% of current ATK of self |
+  | 3 | none | 32% of current ATK of self |
+  | 4 | none | 38.3% of current ATK of self |
+  | 5 | none | 42.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -374,7 +374,7 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 
 **Cooldown in battle:** 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Gathering Stars - What Trigger on Hit*
@@ -473,11 +473,11 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of ATK[0] of self |
-  | 2 | none | 20.4% of ATK[0] of self |
-  | 3 | none | 25.6% of ATK[0] of self |
-  | 4 | none | 30.7% of ATK[0] of self |
-  | 5 | none | 34.1% of ATK[0] of self |
+  | 1 | none | 17% of current ATK of self |
+  | 2 | none | 20.4% of current ATK of self |
+  | 3 | none | 25.6% of current ATK of self |
+  | 4 | none | 30.7% of current ATK of self |
+  | 5 | none | 34.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -594,11 +594,11 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 8.5% of ATK[0] of self |
-  | 2 | none | 10.2% of ATK[0] of self |
-  | 3 | none | 12.8% of ATK[0] of self |
-  | 4 | none | 15.3% of ATK[0] of self |
-  | 5 | none | 17% of ATK[0] of self |
+  | 1 | none | 8.5% of current ATK of self |
+  | 2 | none | 10.2% of current ATK of self |
+  | 3 | none | 12.8% of current ATK of self |
+  | 4 | none | 15.3% of current ATK of self |
+  | 5 | none | 17% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -623,11 +623,11 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 34.1% of ATK[0] of self |
-  | 2 | none | 40.9% of ATK[0] of self |
-  | 3 | none | 51.1% of ATK[0] of self |
-  | 4 | none | 61.4% of ATK[0] of self |
-  | 5 | none | 68.2% of ATK[0] of self |
+  | 1 | none | 34.1% of current ATK of self |
+  | 2 | none | 40.9% of current ATK of self |
+  | 3 | none | 51.1% of current ATK of self |
+  | 4 | none | 61.4% of current ATK of self |
+  | 5 | none | 68.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -669,11 +669,11 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 25.6% of ATK[0] of self |
-  | 2 | none | 30.7% of ATK[0] of self |
-  | 3 | none | 38.4% of ATK[0] of self |
-  | 4 | none | 46% of ATK[0] of self |
-  | 5 | none | 51.1% of ATK[0] of self |
+  | 1 | none | 25.6% of current ATK of self |
+  | 2 | none | 30.7% of current ATK of self |
+  | 3 | none | 38.4% of current ATK of self |
+  | 4 | none | 46% of current ATK of self |
+  | 5 | none | 51.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -698,11 +698,11 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 8.5% of ATK[0] of self |
-  | 2 | none | 10.2% of ATK[0] of self |
-  | 3 | none | 12.8% of ATK[0] of self |
-  | 4 | none | 15.3% of ATK[0] of self |
-  | 5 | none | 17% of ATK[0] of self |
+  | 1 | none | 8.5% of current ATK of self |
+  | 2 | none | 10.2% of current ATK of self |
+  | 3 | none | 12.8% of current ATK of self |
+  | 4 | none | 15.3% of current ATK of self |
+  | 5 | none | 17% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -727,11 +727,11 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 25.6% of ATK[0] of self |
-  | 2 | none | 30.7% of ATK[0] of self |
-  | 3 | none | 38.4% of ATK[0] of self |
-  | 4 | none | 46% of ATK[0] of self |
-  | 5 | none | 51.1% of ATK[0] of self |
+  | 1 | none | 25.6% of current ATK of self |
+  | 2 | none | 30.7% of current ATK of self |
+  | 3 | none | 38.4% of current ATK of self |
+  | 4 | none | 46% of current ATK of self |
+  | 5 | none | 51.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -756,11 +756,11 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 8.5% of ATK[0] of self |
-  | 2 | none | 10.2% of ATK[0] of self |
-  | 3 | none | 12.8% of ATK[0] of self |
-  | 4 | none | 15.3% of ATK[0] of self |
-  | 5 | none | 17% of ATK[0] of self |
+  | 1 | none | 8.5% of current ATK of self |
+  | 2 | none | 10.2% of current ATK of self |
+  | 3 | none | 12.8% of current ATK of self |
+  | 4 | none | 15.3% of current ATK of self |
+  | 5 | none | 17% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -785,11 +785,11 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 12.8% of ATK[0] of self |
-  | 2 | none | 15.3% of ATK[0] of self |
-  | 3 | none | 19.2% of ATK[0] of self |
-  | 4 | none | 23% of ATK[0] of self |
-  | 5 | none | 25.6% of ATK[0] of self |
+  | 1 | none | 12.8% of current ATK of self |
+  | 2 | none | 15.3% of current ATK of self |
+  | 3 | none | 19.2% of current ATK of self |
+  | 4 | none | 23% of current ATK of self |
+  | 5 | none | 25.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -829,18 +829,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet Nebulion Combined Strike Skill (Break) Damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -952,7 +952,7 @@ After using a Kibo Special Skill, has a 20% chance to inflict a random effect fr
 
 > After using a Kibo Special Skill, has a 20% chance to inflict a random effect from "Poison", "Laceration", "Freeze", and "Paralysis".
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Chaos Nebula — After casting a special skill, there is a 20% chance to randomly apply 1 of the following effects: Poison, Burn, Bleed, Freeze, Paralysis.*
@@ -994,7 +994,7 @@ After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dea
 
 > After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dealt by 14% for 15s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dark Matter — After using a special skill, self and partner gain minor Dark damage boost.*

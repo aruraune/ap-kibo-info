@@ -26,7 +26,7 @@ Drops a first aid kit near its partner. Touch it to recover HP continuously.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -105,11 +105,11 @@ Drops a first aid kit near its partner. Touch it to recover HP continuously.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
-  | 2 | none | 35% of ATK[0] of self |
-  | 3 | none | 35% of ATK[0] of self |
-  | 4 | none | 35% of ATK[0] of self |
-  | 5 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
+  | 2 | none | 35% of current ATK of self |
+  | 3 | none | 35% of current ATK of self |
+  | 4 | none | 35% of current ATK of self |
+  | 5 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -124,11 +124,11 @@ Drops a first aid kit near its partner. Touch it to recover HP continuously.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 1.4% of MAXHP[0] of self |
-  | 2 | none | 1.7% of MAXHP[0] of self |
-  | 3 | none | 2.2% of MAXHP[0] of self |
-  | 4 | none | 2.6% of MAXHP[0] of self |
-  | 5 | none | 2.9% of MAXHP[0] of self |
+  | 1 | none | 1.4% of current Max HP of self |
+  | 2 | none | 1.7% of current Max HP of self |
+  | 3 | none | 2.2% of current Max HP of self |
+  | 4 | none | 2.6% of current Max HP of self |
+  | 5 | none | 2.9% of current Max HP of self |
 
   <details><summary>raw data</summary>
 
@@ -186,18 +186,18 @@ Summons 1 tornado that moves forward, dealing Wind DMG to enemies.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Great Tornado - Continuous - Damage — 17%-Wind attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17.5% of ATK[0] of self |
-  | 2 | none | 21% of ATK[0] of self |
-  | 3 | none | 26.2% of ATK[0] of self |
-  | 4 | none | 31.5% of ATK[0] of self |
-  | 5 | none | 35% of ATK[0] of self |
+  | 1 | none | 17.5% of current ATK of self |
+  | 2 | none | 21% of current ATK of self |
+  | 3 | none | 26.2% of current ATK of self |
+  | 4 | none | 31.5% of current ATK of self |
+  | 5 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -235,18 +235,18 @@ Sends 1 spiral of wind ahead, dealing Wind DMG to each enemy in its path.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wind Drill-Damage — 17%-Wind attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.9% of ATK[0] of self |
-  | 2 | none | 26.2% of ATK[0] of self |
-  | 3 | none | 32.8% of ATK[0] of self |
-  | 4 | none | 39.3% of ATK[0] of self |
-  | 5 | none | 43.7% of ATK[0] of self |
+  | 1 | none | 21.9% of current ATK of self |
+  | 2 | none | 26.2% of current ATK of self |
+  | 3 | none | 32.8% of current ATK of self |
+  | 4 | none | 39.3% of current ATK of self |
+  | 5 | none | 43.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -303,18 +303,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Homiro combo skill*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -350,7 +350,7 @@ Passive: While mounted, heals the active character for {0} of their Max HP every
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Base trigger — 10% chance to trigger after a normal attack hits*
@@ -372,7 +372,7 @@ Passive: While mounted, heals the active character for {0} of their Max HP every
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 2.9% of MAXHP[0] of target |
+  | 1 | none | 2.9% of current Max HP of target |
 
   <details><summary>raw data</summary>
 
@@ -460,7 +460,7 @@ Increases all allies' Healing Received by 14%.
 
 > Increases all allies' Healing Received by 14%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fluff Fluff Fluff — All team healing received increased by 14%*

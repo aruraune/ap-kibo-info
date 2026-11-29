@@ -14,7 +14,7 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 
 > After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Fire Element Damage Boost - X — Crimson*

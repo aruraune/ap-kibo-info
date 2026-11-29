@@ -26,7 +26,7 @@ Increases this Kibo's DEF Penetration, then roars and charges forward, dealing I
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Defense penetration +1 — Defense penetration increased by [4%], lasts 16s*
@@ -52,11 +52,11 @@ Increases this Kibo's DEF Penetration, then roars and charges forward, dealing I
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 52.2% of ATK[0] of self |
-  | 2 | none | 62.7% of ATK[0] of self |
-  | 3 | none | 78.3% of ATK[0] of self |
-  | 4 | none | 94% of ATK[0] of self |
-  | 5 | none | 104.4% of ATK[0] of self |
+  | 1 | none | 52.2% of current ATK of self |
+  | 2 | none | 62.7% of current ATK of self |
+  | 3 | none | 78.3% of current ATK of self |
+  | 4 | none | 94% of current ATK of self |
+  | 5 | none | 104.4% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -132,11 +132,11 @@ Increases this Kibo's DEF Penetration, then roars and charges forward, dealing I
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 69.6% of ATK[0] of self |
-  | 2 | none | 83.6% of ATK[0] of self |
-  | 3 | none | 104.4% of ATK[0] of self |
-  | 4 | none | 125.3% of ATK[0] of self |
-  | 5 | none | 139.3% of ATK[0] of self |
+  | 1 | none | 69.6% of current ATK of self |
+  | 2 | none | 83.6% of current ATK of self |
+  | 3 | none | 104.4% of current ATK of self |
+  | 4 | none | 125.3% of current ATK of self |
+  | 5 | none | 139.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -250,18 +250,18 @@ Fires several ice pillars at the target, dealing Ice DMG.
 
 **Cooldown in battle:** 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ice Spear Barrage - damage — 17% - Ice attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17.5% of ATK[0] of self |
-  | 2 | none | 21% of ATK[0] of self |
-  | 3 | none | 26.2% of ATK[0] of self |
-  | 4 | none | 31.5% of ATK[0] of self |
-  | 5 | none | 35% of ATK[0] of self |
+  | 1 | none | 17.5% of current ATK of self |
+  | 2 | none | 21% of current ATK of self |
+  | 3 | none | 26.2% of current ATK of self |
+  | 4 | none | 31.5% of current ATK of self |
+  | 5 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -299,18 +299,18 @@ Fires a continuous, long beam at enemies, dealing Ice DMG on hit.
 
 **Cooldown in battle:** 16 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ice Laser - Damage — 35%-ice attribute-physical*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.3% of ATK[0] of self |
-  | 2 | none | 25.6% of ATK[0] of self |
-  | 3 | none | 32% of ATK[0] of self |
-  | 4 | none | 38.3% of ATK[0] of self |
-  | 5 | none | 42.6% of ATK[0] of self |
+  | 1 | none | 21.3% of current ATK of self |
+  | 2 | none | 25.6% of current ATK of self |
+  | 3 | none | 32% of current ATK of self |
+  | 4 | none | 38.3% of current ATK of self |
+  | 5 | none | 42.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -367,18 +367,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -629,11 +629,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
-  | 2 | none | 35% of ATK[0] of self |
-  | 3 | none | 35% of ATK[0] of self |
-  | 4 | none | 35% of ATK[0] of self |
-  | 5 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
+  | 2 | none | 35% of current ATK of self |
+  | 3 | none | 35% of current ATK of self |
+  | 4 | none | 35% of current ATK of self |
+  | 5 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -676,14 +676,14 @@ Charges forward quickly, dealing up to {0} of ATK as Ice DMG to enemies and infl
 
 **Cooldown in battle:** 12 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Mount Ur Charge-Roar Damage — 35%-ice attribute-physical*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 36.7% of ATK[0] of self |
+  | 1 | none | 36.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -752,7 +752,7 @@ Charges forward quickly, dealing up to {0} of ATK as Ice DMG to enemies and infl
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 73.3% of ATK[0] of self |
+  | 1 | none | 73.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -801,14 +801,14 @@ Ice Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -834,14 +834,14 @@ id `700106`
 
 **Cooldown in battle:** 2 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -897,7 +897,7 @@ Deals 14% more DMG to targets taking damage over time.
 
 > Deals 14% more DMG to targets taking damage over time.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Hunter's Scent — When the target has a debuff, damage increased by 15%;*

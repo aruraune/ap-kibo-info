@@ -1,7 +1,5 @@
 # Azur Promilia Kibo database
 
-Generated from game build 3283940 by `ap_kibodb.py` (tables + battle config). Cooldowns and durations are read the way the game reads them; other internal fields are shown under the game's own names. English from the fan translation.
-
 - [Traits](traits/README.md) · [Factors](factors/README.md) · [Kibo Arena](arena/README.md)
 
 ## Kibo

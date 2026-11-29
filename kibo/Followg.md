@@ -26,18 +26,18 @@ Repeatedly attacks enemies ahead, dealing Dark DMG and increasing the Dark DMG t
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1 - Mist Ball Poison Strike — 70%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 98.7% of ATK[0] of self |
-  | 2 | none | 118.4% of ATK[0] of self |
-  | 3 | none | 148% of ATK[0] of self |
-  | 4 | none | 177.6% of ATK[0] of self |
-  | 5 | none | 197.3% of ATK[0] of self |
+  | 1 | none | 98.7% of current ATK of self |
+  | 2 | none | 118.4% of current ATK of self |
+  | 3 | none | 148% of current ATK of self |
+  | 4 | none | 177.6% of current ATK of self |
+  | 5 | none | 197.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -79,11 +79,11 @@ Repeatedly attacks enemies ahead, dealing Dark DMG and increasing the Dark DMG t
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | max(-750, -150 − 23.08% of ATK[4] of source) |
-  | 2 | 16 s | max(-900, -150 − 28.85% of ATK[4] of source) |
-  | 3 | 16 s | max(-1130, -150 − 37.69% of ATK[4] of source) |
-  | 4 | 16 s | max(-1350, -150 − 46.15% of ATK[4] of source) |
-  | 5 | 16 s | max(-1500, -150 − 51.92% of ATK[4] of source) |
+  | 1 | 16 s | max(-750, -150 − 23.08% of base ATK of source) |
+  | 2 | 16 s | max(-900, -150 − 28.85% of base ATK of source) |
+  | 3 | 16 s | max(-1130, -150 − 37.69% of base ATK of source) |
+  | 4 | 16 s | max(-1350, -150 − 46.15% of base ATK of source) |
+  | 5 | 16 s | max(-1500, -150 − 51.92% of base ATK of source) |
 
   <details><summary>raw data</summary>
 
@@ -195,7 +195,7 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (very weak)*
@@ -254,11 +254,11 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.5% of ATK[0] of source |
-  | 2 | none | 12.6% of ATK[0] of source |
-  | 3 | none | 15.7% of ATK[0] of source |
-  | 4 | none | 18.9% of ATK[0] of source |
-  | 5 | none | 21% of ATK[0] of source |
+  | 1 | none | 10.5% of current ATK of source |
+  | 2 | none | 12.6% of current ATK of source |
+  | 3 | none | 15.7% of current ATK of source |
+  | 4 | none | 18.9% of current ATK of source |
+  | 5 | none | 21% of current ATK of source |
 
   <details><summary>raw data</summary>
 
@@ -283,11 +283,11 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 3.5% of ATK[0] of source |
-  | 2 | none | 4.2% of ATK[0] of source |
-  | 3 | none | 5.2% of ATK[0] of source |
-  | 4 | none | 6.3% of ATK[0] of source |
-  | 5 | none | 7% of ATK[0] of source |
+  | 1 | none | 3.5% of current ATK of source |
+  | 2 | none | 4.2% of current ATK of source |
+  | 3 | none | 5.2% of current ATK of source |
+  | 4 | none | 6.3% of current ATK of source |
+  | 5 | none | 7% of current ATK of source |
 
   <details><summary>raw data</summary>
 
@@ -312,11 +312,11 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 3.5% of ATK[0] of self |
-  | 2 | none | 4.2% of ATK[0] of self |
-  | 3 | none | 5.2% of ATK[0] of self |
-  | 4 | none | 6.3% of ATK[0] of self |
-  | 5 | none | 7% of ATK[0] of self |
+  | 1 | none | 3.5% of current ATK of self |
+  | 2 | none | 4.2% of current ATK of self |
+  | 3 | none | 5.2% of current ATK of self |
+  | 4 | none | 6.3% of current ATK of self |
+  | 5 | none | 7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -381,7 +381,7 @@ Charges briefly and fires 1 Dark Bouncer forward, dealing Dark DMG to enemies hi
 
 **Cooldown in battle:** 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -405,11 +405,11 @@ Charges briefly and fires 1 Dark Bouncer forward, dealing Dark DMG to enemies hi
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 52.4% of ATK[0] of self |
-  | 2 | none | 62.9% of ATK[0] of self |
-  | 3 | none | 78.7% of ATK[0] of self |
-  | 4 | none | 94.4% of ATK[0] of self |
-  | 5 | none | 104.9% of ATK[0] of self |
+  | 1 | none | 52.4% of current ATK of self |
+  | 2 | none | 62.9% of current ATK of self |
+  | 3 | none | 78.7% of current ATK of self |
+  | 4 | none | 94.4% of current ATK of self |
+  | 5 | none | 104.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -449,18 +449,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -492,7 +492,7 @@ Charges up, then leaps high.
 
 **Cooldown in battle:** 12 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -579,7 +579,7 @@ Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental
 
 > Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental DMG equal to 4% of this Kibo's ATK every 2s and, after 10s, deals 1 additional instance of DMG equal to 12% of this Kibo's ATK. Lasts 10s. Only 1 instance of this effect can be active at a time.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Strong acid body fluid — When dealing damage, 30% chance to apply Corrosion to the target, reducing the target's toughness by 100% of your own toughness-break value per second, lasting 10s, stackable up to 5 layers.*
@@ -601,7 +601,7 @@ Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | 10 s | 4% of ATK[0] of self |
+  | 1 | 10 s | 4% of current ATK of self |
 
   <details><summary>raw data</summary>
 

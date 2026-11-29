@@ -16,7 +16,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -36,7 +36,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -56,14 +56,14 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of ATK[0] of self |
+  | 1 | none | 160% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -78,7 +78,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 12.5% of ATK[0] of self |
+  | 1 | none | 12.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -113,14 +113,14 @@ For a short time, attacks continuously fire seeds at enemies, dealing Wood DMG o
 |---|---|
 | 1 | 131% |
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Spirit Wood Bullet - Damage — 35% - Wood attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -148,7 +148,7 @@ For a short time, attacks continuously fire seeds at enemies, dealing Wood DMG o
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 43% of ATK[0] of self |
+  | 1 | none | 43% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -165,7 +165,7 @@ For a short time, attacks continuously fire seeds at enemies, dealing Wood DMG o
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 15 s | -10000% of ELEMENT_LAYERS[500518022] of target |
+  | 1 | 15 s | -10000% of [500518022] ELEMENT_LAYERS of target |
 
   <details><summary>raw data</summary>
 
@@ -183,7 +183,7 @@ For a short time, attacks continuously fire seeds at enemies. On hit, deals Wood
 
 > For 12s, changes its attack to firing 3 seeds at enemies in succession. Each 1 seed deals Wood DMG equal to 43% of ATK on hit. Also inflicts 2 stacks of "Armor Break" (max 150 stacks, lasts 15s). "Armor Break": The target takes 1% more DMG.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mark element — No effect*
@@ -203,7 +203,7 @@ For a short time, attacks continuously fire seeds at enemies. On hit, deals Wood
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -231,7 +231,7 @@ For a short time, attacks continuously fire seeds at enemies. On hit, deals Wood
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 43% of ATK[0] of self |
+  | 1 | none | 43% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -248,7 +248,7 @@ For a short time, attacks continuously fire seeds at enemies. On hit, deals Wood
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 15 s | -10000% of ELEMENT_LAYERS[500518022] of target |
+  | 1 | 15 s | -10000% of [500518022] ELEMENT_LAYERS of target |
 
   <details><summary>raw data</summary>
 
@@ -268,7 +268,7 @@ Increases this Kibo's ATK based on its distance to the nearest enemy.
 
 > Increases own ATK based on distance to the nearest enemy. The farther away the enemy, the greater the increase, up to 30%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Forest Float - Check nearby hostile targets - 1*

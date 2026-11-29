@@ -26,7 +26,7 @@ Deals Fire DMG to enemies and increases their Fire DMG Taken.
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
@@ -50,11 +50,11 @@ Deals Fire DMG to enemies and increases their Fire DMG Taken.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 986.6% of ATK[0] of self |
-  | 2 | none | 1183.9% of ATK[0] of self |
-  | 3 | none | 1479.8% of ATK[0] of self |
-  | 4 | none | 1775.8% of ATK[0] of self |
-  | 5 | none | 1973.1% of ATK[0] of self |
+  | 1 | none | 986.6% of current ATK of self |
+  | 2 | none | 1183.9% of current ATK of self |
+  | 3 | none | 1479.8% of current ATK of self |
+  | 4 | none | 1775.8% of current ATK of self |
+  | 5 | none | 1973.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -79,11 +79,11 @@ Deals Fire DMG to enemies and increases their Fire DMG Taken.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | max(-750, -150 − 40% of MASTERY[4] of source) |
-  | 2 | 16 s | max(-900, -150 − 50% of MASTERY[4] of source) |
-  | 3 | 16 s | max(-1130, -150 − 65.33% of MASTERY[4] of source) |
-  | 4 | 16 s | max(-1350, -150 − 80% of MASTERY[4] of source) |
-  | 5 | 16 s | max(-1500, -150 − 90% of MASTERY[4] of source) |
+  | 1 | 16 s | max(-750, -150 − 40% of base MASTERY of source) |
+  | 2 | 16 s | max(-900, -150 − 50% of base MASTERY of source) |
+  | 3 | 16 s | max(-1130, -150 − 65.33% of base MASTERY of source) |
+  | 4 | 16 s | max(-1350, -150 − 80% of base MASTERY of source) |
+  | 5 | 16 s | max(-1500, -150 − 90% of base MASTERY of source) |
 
   <details><summary>raw data</summary>
 
@@ -195,18 +195,18 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
 
 **Cooldown in battle:** 17 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Split Mine - Large Fireball Collision damage — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of ATK[0] of self |
-  | 2 | none | 20.5% of ATK[0] of self |
-  | 3 | none | 25.6% of ATK[0] of self |
-  | 4 | none | 30.7% of ATK[0] of self |
-  | 5 | none | 34.1% of ATK[0] of self |
+  | 1 | none | 17% of current ATK of self |
+  | 2 | none | 20.5% of current ATK of self |
+  | 3 | none | 25.6% of current ATK of self |
+  | 4 | none | 30.7% of current ATK of self |
+  | 5 | none | 34.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -265,11 +265,11 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of ATK[0] of self |
-  | 2 | none | 20.5% of ATK[0] of self |
-  | 3 | none | 25.6% of ATK[0] of self |
-  | 4 | none | 30.7% of ATK[0] of self |
-  | 5 | none | 34.1% of ATK[0] of self |
+  | 1 | none | 17% of current ATK of self |
+  | 2 | none | 20.5% of current ATK of self |
+  | 3 | none | 25.6% of current ATK of self |
+  | 4 | none | 30.7% of current ATK of self |
+  | 5 | none | 34.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -311,11 +311,11 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.3% of ATK[0] of self |
-  | 2 | none | 25.6% of ATK[0] of self |
-  | 3 | none | 32% of ATK[0] of self |
-  | 4 | none | 38.3% of ATK[0] of self |
-  | 5 | none | 42.6% of ATK[0] of self |
+  | 1 | none | 21.3% of current ATK of self |
+  | 2 | none | 25.6% of current ATK of self |
+  | 3 | none | 32% of current ATK of self |
+  | 4 | none | 38.3% of current ATK of self |
+  | 5 | none | 42.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -357,11 +357,11 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 14.9% of ATK[0] of self |
-  | 2 | none | 17.9% of ATK[0] of self |
-  | 3 | none | 22.4% of ATK[0] of self |
-  | 4 | none | 26.8% of ATK[0] of self |
-  | 5 | none | 29.8% of ATK[0] of self |
+  | 1 | none | 14.9% of current ATK of self |
+  | 2 | none | 17.9% of current ATK of self |
+  | 3 | none | 22.4% of current ATK of self |
+  | 4 | none | 26.8% of current ATK of self |
+  | 5 | none | 29.8% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -386,11 +386,11 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 314.7% of ATK[0] of self |
-  | 2 | none | 377.6% of ATK[0] of self |
-  | 3 | none | 472% of ATK[0] of self |
-  | 4 | none | 566.4% of ATK[0] of self |
-  | 5 | none | 629.3% of ATK[0] of self |
+  | 1 | none | 314.7% of current ATK of self |
+  | 2 | none | 377.6% of current ATK of self |
+  | 3 | none | 472% of current ATK of self |
+  | 4 | none | 566.4% of current ATK of self |
+  | 5 | none | 629.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -445,18 +445,18 @@ Releases 1 rapidly expanding flame shockwave around itself, dealing Fire DMG.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Burst Impact - damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of ATK[0] of self |
-  | 2 | none | 8.7% of ATK[0] of self |
-  | 3 | none | 10.9% of ATK[0] of self |
-  | 4 | none | 13.1% of ATK[0] of self |
-  | 5 | none | 14.6% of ATK[0] of self |
+  | 1 | none | 7.3% of current ATK of self |
+  | 2 | none | 8.7% of current ATK of self |
+  | 3 | none | 10.9% of current ATK of self |
+  | 4 | none | 13.1% of current ATK of self |
+  | 5 | none | 14.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -515,11 +515,11 @@ Releases 1 rapidly expanding flame shockwave around itself, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
-  | 2 | none | 35% of ATK[0] of self |
-  | 3 | none | 35% of ATK[0] of self |
-  | 4 | none | 35% of ATK[0] of self |
-  | 5 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
+  | 2 | none | 35% of current ATK of self |
+  | 3 | none | 35% of current ATK of self |
+  | 4 | none | 35% of current ATK of self |
+  | 5 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -551,11 +551,11 @@ Releases 1 rapidly expanding flame shockwave around itself, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
-  | 2 | none | 35% of ATK[0] of self |
-  | 3 | none | 35% of ATK[0] of self |
-  | 4 | none | 35% of ATK[0] of self |
-  | 5 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
+  | 2 | none | 35% of current ATK of self |
+  | 3 | none | 35% of current ATK of self |
+  | 4 | none | 35% of current ATK of self |
+  | 5 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -585,18 +585,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] pet combo skill damage + break bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -628,14 +628,14 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -719,7 +719,7 @@ Gaining a Mark restores 1 Energy to this Kibo.
 
 > Gaining a Mark restores 1 Energy to this Kibo.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Soul Burn — When obtaining a mark, own energy increases by 5*

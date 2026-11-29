@@ -26,7 +26,7 @@ Increases this Kibo's Break Efficiency and charges forward, dealing Lightning DM
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -50,11 +50,11 @@ Increases this Kibo's Break Efficiency and charges forward, dealing Lightning DM
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 1933.2% of ATK[0] of self |
-  | 2 | none | 2319.8% of ATK[0] of self |
-  | 3 | none | 2899.8% of ATK[0] of self |
-  | 4 | none | 3479.7% of ATK[0] of self |
-  | 5 | none | 3866.3% of ATK[0] of self |
+  | 1 | none | 1933.2% of current ATK of self |
+  | 2 | none | 2319.8% of current ATK of self |
+  | 3 | none | 2899.8% of current ATK of self |
+  | 4 | none | 3479.7% of current ATK of self |
+  | 5 | none | 3866.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -223,18 +223,18 @@ Charges forward, dealing Lightning DMG to enemies in the area.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Thunder Flash Strike - Damage — 35% - Lightning Attribute - Physical*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 39.3% of ATK[0] of self |
-  | 2 | none | 47.2% of ATK[0] of self |
-  | 3 | none | 59% of ATK[0] of self |
-  | 4 | none | 70.8% of ATK[0] of self |
-  | 5 | none | 78.7% of ATK[0] of self |
+  | 1 | none | 39.3% of current ATK of self |
+  | 2 | none | 47.2% of current ATK of self |
+  | 3 | none | 59% of current ATK of self |
+  | 4 | none | 70.8% of current ATK of self |
+  | 5 | none | 78.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -289,7 +289,7 @@ Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enem
 
 **Cooldown in battle:** 17 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
@@ -313,11 +313,11 @@ Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enem
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 42.6% of ATK[0] of self |
-  | 2 | none | 51.1% of ATK[0] of self |
-  | 3 | none | 63.9% of ATK[0] of self |
-  | 4 | none | 76.7% of ATK[0] of self |
-  | 5 | none | 85.2% of ATK[0] of self |
+  | 1 | none | 42.6% of current ATK of self |
+  | 2 | none | 51.1% of current ATK of self |
+  | 3 | none | 63.9% of current ATK of self |
+  | 4 | none | 76.7% of current ATK of self |
+  | 5 | none | 85.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -357,18 +357,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -404,7 +404,7 @@ Fires a Lightning Orb toward the target, dealing up to {0} of ATK as Lightning D
 
 **Cooldown in battle:** 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -450,7 +450,7 @@ Fires a Lightning Orb toward the target, dealing up to {0} of ATK as Lightning D
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 32.6% of ATK[0] of self |
+  | 1 | none | 32.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -483,7 +483,7 @@ Normal Attack
 
 **Cooldown in battle:** 0.8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Pamora Aerial Combat - Exclusive Damage - Normal Shot — 70%*
@@ -508,7 +508,7 @@ Charged Shot
 
 **Cooldown in battle:** 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Pamora Aerial Combat - Exclusive Damage — 70%*
@@ -541,7 +541,7 @@ Accelerate
 
 **Cooldown in battle:** 0.8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **SPEED_RATIO flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Aerial Combat - Speed Up*
@@ -686,7 +686,7 @@ Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
 > Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Eagle Eye — Own crit rate increased by 25%, toughness break efficiency increased by 25%*

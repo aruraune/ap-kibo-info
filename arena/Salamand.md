@@ -16,14 +16,14 @@ Launches a small homing Fireball that deals Fire DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Final] Fireball-Damage — 20% - Fire attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -51,7 +51,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of ATK[0] of self |
+  | 1 | none | 17% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -93,7 +93,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of ATK[0] of self |
+  | 1 | none | 10% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -113,14 +113,14 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of ATK[0] of self |
+  | 1 | none | 160% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -135,7 +135,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -166,7 +166,7 @@ Increases own Fire DMG dealt. Then fires a spread of flame feathers, dealing Fir
 
 > Increases own Fire DMG by 20% for 8s. Then fires 7 flame feathers in a spread, dealing Fire DMG equal to 70% of ATK per 1 feather to enemies. After using a Kibo Special Skill, increases own Energy Recovery Efficiency by 20%. Max 3 stacks.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **SPGETUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Add Energy Regen Effect — Energy Regen Efficiency increased by 40%*
@@ -263,7 +263,7 @@ Increases own Fire DMG dealt. Then fires a spread of flame feathers, dealing Fir
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of ATK[0] of self |
+  | 1 | none | 70% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -283,7 +283,7 @@ Reduces this Kibo's DEF and increases DMG dealt by its Kibo Special Skill.
 
 > Reduces own DEF by 10% and increases DMG dealt by own Kibo Special Skill by 20%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Salamand - Passive — Defense reduced by 10%*

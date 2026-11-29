@@ -26,7 +26,7 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
@@ -122,11 +122,11 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -1 (as stored) | min(300, 30 + 18% of MASTERY[4] of source) |
-  | 2 | -1 (as stored) | min(300, 30 + 18% of MASTERY[4] of source) |
-  | 3 | -1 (as stored) | min(300, 30 + 18% of MASTERY[4] of source) |
-  | 4 | -1 (as stored) | min(300, 30 + 18% of MASTERY[4] of source) |
-  | 5 | -1 (as stored) | min(300, 30 + 18% of MASTERY[4] of source) |
+  | 1 | -1 (as stored) | min(300, 30 + 18% of base MASTERY of source) |
+  | 2 | -1 (as stored) | min(300, 30 + 18% of base MASTERY of source) |
+  | 3 | -1 (as stored) | min(300, 30 + 18% of base MASTERY of source) |
+  | 4 | -1 (as stored) | min(300, 30 + 18% of base MASTERY of source) |
+  | 5 | -1 (as stored) | min(300, 30 + 18% of base MASTERY of source) |
 
   <details><summary>raw data</summary>
 
@@ -387,11 +387,11 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 180.9% of ATK[0] of self |
-  | 2 | none | 217.1% of ATK[0] of self |
-  | 3 | none | 271.4% of ATK[0] of self |
-  | 4 | none | 325.7% of ATK[0] of self |
-  | 5 | none | 361.8% of ATK[0] of self |
+  | 1 | none | 180.9% of current ATK of self |
+  | 2 | none | 217.1% of current ATK of self |
+  | 3 | none | 271.4% of current ATK of self |
+  | 4 | none | 325.7% of current ATK of self |
+  | 5 | none | 361.8% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -433,11 +433,11 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.3% of ATK[0] of self |
-  | 2 | none | 301.5% of ATK[0] of self |
-  | 3 | none | 376.9% of ATK[0] of self |
-  | 4 | none | 452.3% of ATK[0] of self |
-  | 5 | none | 502.6% of ATK[0] of self |
+  | 1 | none | 251.3% of current ATK of self |
+  | 2 | none | 301.5% of current ATK of self |
+  | 3 | none | 376.9% of current ATK of self |
+  | 4 | none | 452.3% of current ATK of self |
+  | 5 | none | 502.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -477,7 +477,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
@@ -501,11 +501,11 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of ATK[0] of self |
-  | 2 | none | 8.7% of ATK[0] of self |
-  | 3 | none | 10.9% of ATK[0] of self |
-  | 4 | none | 13.1% of ATK[0] of self |
-  | 5 | none | 14.6% of ATK[0] of self |
+  | 1 | none | 7.3% of current ATK of self |
+  | 2 | none | 8.7% of current ATK of self |
+  | 3 | none | 10.9% of current ATK of self |
+  | 4 | none | 13.1% of current ATK of self |
+  | 5 | none | 14.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -530,11 +530,11 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 19.4% of ATK[0] of self |
-  | 2 | none | 23.3% of ATK[0] of self |
-  | 3 | none | 29.1% of ATK[0] of self |
-  | 4 | none | 35% of ATK[0] of self |
-  | 5 | none | 38.8% of ATK[0] of self |
+  | 1 | none | 19.4% of current ATK of self |
+  | 2 | none | 23.3% of current ATK of self |
+  | 3 | none | 29.1% of current ATK of self |
+  | 4 | none | 35% of current ATK of self |
+  | 5 | none | 38.8% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -594,11 +594,11 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of ATK[0] of self |
-  | 2 | none | 10% of ATK[0] of self |
-  | 3 | none | 10% of ATK[0] of self |
-  | 4 | none | 10% of ATK[0] of self |
-  | 5 | none | 10% of ATK[0] of self |
+  | 1 | none | 10% of current ATK of self |
+  | 2 | none | 10% of current ATK of self |
+  | 3 | none | 10% of current ATK of self |
+  | 4 | none | 10% of current ATK of self |
+  | 5 | none | 10% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -626,18 +626,18 @@ Fires 1 beam, dealing Wind DMG to each enemy in its path.
 
 **Cooldown in battle:** 17 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wind Laser - Base Damage — 35% - Wind Attribute - Physical*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.3% of ATK[0] of self |
-  | 2 | none | 25.6% of ATK[0] of self |
-  | 3 | none | 32% of ATK[0] of self |
-  | 4 | none | 38.3% of ATK[0] of self |
-  | 5 | none | 42.6% of ATK[0] of self |
+  | 1 | none | 21.3% of current ATK of self |
+  | 2 | none | 25.6% of current ATK of self |
+  | 3 | none | 32% of current ATK of self |
+  | 4 | none | 38.3% of current ATK of self |
+  | 5 | none | 42.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -677,18 +677,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Dreambloom Nine-Tail Combined Attack Skill (Break) Damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -737,14 +737,14 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -836,7 +836,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 
 > Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1 stack, plus 0.2% for every 100 base EX Power the inflicter has. The bonus per 1 stack is capped at 3% and lasts 16s. At 9 stacks, grants "Interwoven Bonds", increasing Fire DMG dealt by an additional 5%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bond - Trigger — After casting ultimate or normal skill, stack 1 layer of [Bond]*
@@ -875,7 +875,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -1 (as stored) | min(300, 30 + 18% of MASTERY[4] of source) |
+  | 1 | -1 (as stored) | min(300, 30 + 18% of base MASTERY of source) |
 
   <details><summary>raw data</summary>
 
@@ -1105,7 +1105,7 @@ Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG e
 
 > Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG equal to 4% of ATK every 1s for 16s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ignite — Special skill damage has a 30% chance to apply Burn.*
@@ -1129,7 +1129,7 @@ Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG e
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | 16 s | 4% of ATK[0] of self |
+  | 1 | 16 s | 4% of current ATK of self |
 
   <details><summary>raw data</summary>
 

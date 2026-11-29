@@ -18,7 +18,7 @@ Increases this Kibo's Dark DMG by 10%.
 
 - **DARK_SHOOTDMGUP +1000** (暗属性伤害增幅) — `skillsub_attrup` `60#1000`
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dark Offensive I — Dark DMG +5%*

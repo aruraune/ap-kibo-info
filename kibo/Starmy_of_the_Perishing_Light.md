@@ -26,7 +26,7 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -410,11 +410,11 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 44.6% of ATK[0] of self |
-  | 2 | none | 53.5% of ATK[0] of self |
-  | 3 | none | 66.9% of ATK[0] of self |
-  | 4 | none | 80.3% of ATK[0] of self |
-  | 5 | none | 89.2% of ATK[0] of self |
+  | 1 | none | 44.6% of current ATK of self |
+  | 2 | none | 53.5% of current ATK of self |
+  | 3 | none | 66.9% of current ATK of self |
+  | 4 | none | 80.3% of current ATK of self |
+  | 5 | none | 89.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -460,11 +460,11 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 141.6% of ATK[0] of self |
-  | 2 | none | 170% of ATK[0] of self |
-  | 3 | none | 212.5% of ATK[0] of self |
-  | 4 | none | 255% of ATK[0] of self |
-  | 5 | none | 283.3% of ATK[0] of self |
+  | 1 | none | 141.6% of current ATK of self |
+  | 2 | none | 170% of current ATK of self |
+  | 3 | none | 212.5% of current ATK of self |
+  | 4 | none | 255% of current ATK of self |
+  | 5 | none | 283.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -559,7 +559,7 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (very weak)*
@@ -618,11 +618,11 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.5% of ATK[0] of source |
-  | 2 | none | 12.6% of ATK[0] of source |
-  | 3 | none | 15.7% of ATK[0] of source |
-  | 4 | none | 18.9% of ATK[0] of source |
-  | 5 | none | 21% of ATK[0] of source |
+  | 1 | none | 10.5% of current ATK of source |
+  | 2 | none | 12.6% of current ATK of source |
+  | 3 | none | 15.7% of current ATK of source |
+  | 4 | none | 18.9% of current ATK of source |
+  | 5 | none | 21% of current ATK of source |
 
   <details><summary>raw data</summary>
 
@@ -647,11 +647,11 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 3.5% of ATK[0] of source |
-  | 2 | none | 4.2% of ATK[0] of source |
-  | 3 | none | 5.2% of ATK[0] of source |
-  | 4 | none | 6.3% of ATK[0] of source |
-  | 5 | none | 7% of ATK[0] of source |
+  | 1 | none | 3.5% of current ATK of source |
+  | 2 | none | 4.2% of current ATK of source |
+  | 3 | none | 5.2% of current ATK of source |
+  | 4 | none | 6.3% of current ATK of source |
+  | 5 | none | 7% of current ATK of source |
 
   <details><summary>raw data</summary>
 
@@ -676,11 +676,11 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 3.5% of ATK[0] of self |
-  | 2 | none | 4.2% of ATK[0] of self |
-  | 3 | none | 5.2% of ATK[0] of self |
-  | 4 | none | 6.3% of ATK[0] of self |
-  | 5 | none | 7% of ATK[0] of self |
+  | 1 | none | 3.5% of current ATK of self |
+  | 2 | none | 4.2% of current ATK of self |
+  | 3 | none | 5.2% of current ATK of self |
+  | 4 | none | 6.3% of current ATK of self |
+  | 5 | none | 7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -745,18 +745,18 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Dark Soul Shadow - Damage — 35% - Dark attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of ATK[0] of self |
-  | 2 | none | 8.7% of ATK[0] of self |
-  | 3 | none | 10.9% of ATK[0] of self |
-  | 4 | none | 13.1% of ATK[0] of self |
-  | 5 | none | 14.6% of ATK[0] of self |
+  | 1 | none | 7.3% of current ATK of self |
+  | 2 | none | 8.7% of current ATK of self |
+  | 3 | none | 10.9% of current ATK of self |
+  | 4 | none | 13.1% of current ATK of self |
+  | 5 | none | 14.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -813,18 +813,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Starmy of the Perishing Light combo damage*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -1137,11 +1137,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of ATK[0] of self |
-  | 2 | none | 70% of ATK[0] of self |
-  | 3 | none | 70% of ATK[0] of self |
-  | 4 | none | 70% of ATK[0] of self |
-  | 5 | none | 70% of ATK[0] of self |
+  | 1 | none | 70% of current ATK of self |
+  | 2 | none | 70% of current ATK of self |
+  | 3 | none | 70% of current ATK of self |
+  | 4 | none | 70% of current ATK of self |
+  | 5 | none | 70% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -1175,11 +1175,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of ATK[0] of self |
-  | 2 | none | 70% of ATK[0] of self |
-  | 3 | none | 70% of ATK[0] of self |
-  | 4 | none | 70% of ATK[0] of self |
-  | 5 | none | 70% of ATK[0] of self |
+  | 1 | none | 70% of current ATK of self |
+  | 2 | none | 70% of current ATK of self |
+  | 3 | none | 70% of current ATK of self |
+  | 4 | none | 70% of current ATK of self |
+  | 5 | none | 70% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -1241,14 +1241,14 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -1296,7 +1296,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 
 > Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starlight" adds 6 starlight shots when using a Kibo Special Skill. After using the skill, removes all "Starlight" stacks.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Encapsulation — Contains 5 buffs*

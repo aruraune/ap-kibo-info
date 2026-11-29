@@ -16,14 +16,14 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of ATK[0] of self |
+  | 1 | none | 160% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -65,7 +65,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 12.5% of ATK[0] of self |
+  | 1 | none | 12.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -96,7 +96,7 @@ Grants allied Kibo on the field effects that continuously restore HP and Energy.
 
 > Grants on-field allied Kibo continuous HP recovery. Restores 0.2% of their Max HP 1 time every second (lasts 12s, max 3 stacks). Also grants allied Kibo continuous Energy recovery. Restores 4 Energy 1 time every second (lasts 12s, max 3 stacks).
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Popoty Guard Buff - Heal Trigger*
@@ -117,7 +117,7 @@ Grants allied Kibo on the field effects that continuously restore HP and Energy.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 0.2% of MAXHP[0] of target |
+  | 1 | none | 0.2% of current Max HP of target |
 
   <details><summary>raw data</summary>
 
@@ -211,7 +211,7 @@ Increases the ATK of allied Kibo on the field.
 
 > Increases ATK of allied Kibo on the field by 12%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fluffy Cloud - Passive Attack Buff Aura*

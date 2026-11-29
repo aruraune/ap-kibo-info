@@ -24,7 +24,7 @@ Creates a Bountiful Field that continuously heals all allies and increases their
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
@@ -154,11 +154,11 @@ Creates a Bountiful Field that continuously heals all allies and increases their
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 0.5% of MAXHP[4] of source |
-  | 2 | none | 0.6% of MAXHP[4] of source |
-  | 3 | none | 0.8% of MAXHP[4] of source |
-  | 4 | none | 1% of MAXHP[4] of source |
-  | 5 | none | 1.1% of MAXHP[4] of source |
+  | 1 | none | 0.5% of base Max HP of source |
+  | 2 | none | 0.6% of base Max HP of source |
+  | 3 | none | 0.8% of base Max HP of source |
+  | 4 | none | 1% of base Max HP of source |
+  | 5 | none | 1.1% of base Max HP of source |
 
   <details><summary>raw data</summary>
 
@@ -183,11 +183,11 @@ Creates a Bountiful Field that continuously heals all allies and increases their
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -1 (as stored) | min(7.5, 1.5 + 0.000171 × MAXHP[4] of source)% |
-  | 2 | -1 (as stored) | min(9, 1.5 + 0.000214 × MAXHP[4] of source)% |
-  | 3 | -1 (as stored) | min(11.3, 1.5 + 0.00028 × MAXHP[4] of source)% |
-  | 4 | -1 (as stored) | min(13.5, 1.5 + 0.000343 × MAXHP[4] of source)% |
-  | 5 | -1 (as stored) | min(15, 1.5 + 0.000386 × MAXHP[4] of source)% |
+  | 1 | -1 (as stored) | min(7.5, 1.5 + 0.000171 × base Max HP of source)% |
+  | 2 | -1 (as stored) | min(9, 1.5 + 0.000214 × base Max HP of source)% |
+  | 3 | -1 (as stored) | min(11.3, 1.5 + 0.00028 × base Max HP of source)% |
+  | 4 | -1 (as stored) | min(13.5, 1.5 + 0.000343 × base Max HP of source)% |
+  | 5 | -1 (as stored) | min(15, 1.5 + 0.000386 × base Max HP of source)% |
 
   <details><summary>raw data</summary>
 
@@ -212,11 +212,11 @@ Creates a Bountiful Field that continuously heals all allies and increases their
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -1 (as stored) | min(18, 3.6 + 0.000411 × MAXHP[4] of source)% |
-  | 2 | -1 (as stored) | min(21.6, 3.6 + 0.000514 × MAXHP[4] of source)% |
-  | 3 | -1 (as stored) | min(27, 3.6 + 0.000669 × MAXHP[4] of source)% |
-  | 4 | -1 (as stored) | min(32.4, 3.6 + 0.000823 × MAXHP[4] of source)% |
-  | 5 | -1 (as stored) | min(36, 3.6 + 0.000926 × MAXHP[4] of source)% |
+  | 1 | -1 (as stored) | min(18, 3.6 + 0.000411 × base Max HP of source)% |
+  | 2 | -1 (as stored) | min(21.6, 3.6 + 0.000514 × base Max HP of source)% |
+  | 3 | -1 (as stored) | min(27, 3.6 + 0.000669 × base Max HP of source)% |
+  | 4 | -1 (as stored) | min(32.4, 3.6 + 0.000823 × base Max HP of source)% |
+  | 5 | -1 (as stored) | min(36, 3.6 + 0.000926 × base Max HP of source)% |
 
   <details><summary>raw data</summary>
 
@@ -256,18 +256,18 @@ Fires a series of wind blades at the target, dealing Wind DMG.
 
 **Cooldown in battle:** 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Continuous Wind Blade - damage — 17%-Wind attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 29.1% of ATK[0] of self |
-  | 2 | none | 35% of ATK[0] of self |
-  | 3 | none | 43.7% of ATK[0] of self |
-  | 4 | none | 52.4% of ATK[0] of self |
-  | 5 | none | 58.3% of ATK[0] of self |
+  | 1 | none | 29.1% of current ATK of self |
+  | 2 | none | 35% of current ATK of self |
+  | 3 | none | 43.7% of current ATK of self |
+  | 4 | none | 52.4% of current ATK of self |
+  | 5 | none | 58.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -322,7 +322,7 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
 **Cooldown in battle:** 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -346,11 +346,11 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 52.4% of ATK[0] of self |
-  | 2 | none | 62.9% of ATK[0] of self |
-  | 3 | none | 78.7% of ATK[0] of self |
-  | 4 | none | 94.4% of ATK[0] of self |
-  | 5 | none | 104.9% of ATK[0] of self |
+  | 1 | none | 52.4% of current ATK of self |
+  | 2 | none | 62.9% of current ATK of self |
+  | 3 | none | 78.7% of current ATK of self |
+  | 4 | none | 94.4% of current ATK of self |
+  | 5 | none | 104.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -390,18 +390,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -475,14 +475,14 @@ Ice Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -500,14 +500,14 @@ id `700106`
 
 **Cooldown in battle:** 2 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -547,7 +547,7 @@ After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dea
 
 > After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dealt by 14% for 15s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dark Matter — After using a special skill, self and partner gain minor Dark damage boost.*

@@ -28,7 +28,7 @@ Creates a field that increases DEF for allies in range. Grants all allies 1 Eart
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -174,11 +174,11 @@ Creates a field that increases DEF for allies in range. Grants all allies 1 Eart
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 15 s | min(18, 3.6 + 0.018 × DEF[4] of source)% |
-  | 2 | 15 s | min(21.6, 3.6 + 0.0225 × DEF[4] of source)% |
-  | 3 | 15 s | min(27, 3.6 + 0.02925 × DEF[4] of source)% |
-  | 4 | 15 s | min(32.4, 3.6 + 0.036 × DEF[4] of source)% |
-  | 5 | 15 s | min(36, 3.6 + 0.0405 × DEF[4] of source)% |
+  | 1 | 15 s | min(18, 3.6 + 0.018 × base DEF of source)% |
+  | 2 | 15 s | min(21.6, 3.6 + 0.0225 × base DEF of source)% |
+  | 3 | 15 s | min(27, 3.6 + 0.02925 × base DEF of source)% |
+  | 4 | 15 s | min(32.4, 3.6 + 0.036 × base DEF of source)% |
+  | 5 | 15 s | min(36, 3.6 + 0.0405 × base DEF of source)% |
 
   <details><summary>raw data</summary>
 
@@ -203,11 +203,11 @@ Creates a field that increases DEF for allies in range. Grants all allies 1 Eart
 
   | Lv | duration | shield |
   |---|---|---|
-  | 1 | 10 s | 1.6% of MAXHP[0] of target |
-  | 2 | 10 s | 1.9% of MAXHP[0] of target |
-  | 3 | 10 s | 2.1% of MAXHP[0] of target |
-  | 4 | 10 s | 2.4% of MAXHP[0] of target |
-  | 5 | 10 s | 2.7% of MAXHP[0] of target |
+  | 1 | 10 s | 1.6% of current Max HP of target |
+  | 2 | 10 s | 1.9% of current Max HP of target |
+  | 3 | 10 s | 2.1% of current Max HP of target |
+  | 4 | 10 s | 2.4% of current Max HP of target |
+  | 5 | 10 s | 2.7% of current Max HP of target |
 
   <details><summary>raw data</summary>
 
@@ -249,18 +249,18 @@ Throws 3 floating rocks in succession, dealing Earth DMG to enemies hit.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] L2 Rock Throw - Damage — 35% - Earth Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.5% of ATK[0] of self |
-  | 2 | none | 12.6% of ATK[0] of self |
-  | 3 | none | 15.7% of ATK[0] of self |
-  | 4 | none | 18.9% of ATK[0] of self |
-  | 5 | none | 21% of ATK[0] of self |
+  | 1 | none | 10.5% of current ATK of self |
+  | 2 | none | 12.6% of current ATK of self |
+  | 3 | none | 15.7% of current ATK of self |
+  | 4 | none | 18.9% of current ATK of self |
+  | 5 | none | 21% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -315,7 +315,7 @@ Generates waves to build up power, then releases a series of shockwaves that hit
 
 **Cooldown in battle:** 10 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
@@ -339,11 +339,11 @@ Generates waves to build up power, then releases a series of shockwaves that hit
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 8.7% of ATK[0] of self |
-  | 2 | none | 10.5% of ATK[0] of self |
-  | 3 | none | 13.1% of ATK[0] of self |
-  | 4 | none | 15.7% of ATK[0] of self |
-  | 5 | none | 17.5% of ATK[0] of self |
+  | 1 | none | 8.7% of current ATK of self |
+  | 2 | none | 10.5% of current ATK of self |
+  | 3 | none | 13.1% of current ATK of self |
+  | 4 | none | 15.7% of current ATK of self |
+  | 5 | none | 17.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -368,11 +368,11 @@ Generates waves to build up power, then releases a series of shockwaves that hit
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 6.8% of ATK[0] of self |
-  | 2 | none | 8.2% of ATK[0] of self |
-  | 3 | none | 10.2% of ATK[0] of self |
-  | 4 | none | 12.3% of ATK[0] of self |
-  | 5 | none | 13.6% of ATK[0] of self |
+  | 1 | none | 6.8% of current ATK of self |
+  | 2 | none | 8.2% of current ATK of self |
+  | 3 | none | 10.2% of current ATK of self |
+  | 4 | none | 12.3% of current ATK of self |
+  | 5 | none | 13.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -412,18 +412,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -459,7 +459,7 @@ Stomps the ground, dealing up to {0} of ATK as Earth DMG to nearby enemies. Deal
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
@@ -496,7 +496,7 @@ Stomps the ground, dealing up to {0} of ATK as Earth DMG to nearby enemies. Deal
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 152.7% of ATK[0] of self |
+  | 1 | none | 152.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -522,14 +522,14 @@ Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -601,7 +601,7 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 
 > This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other elements.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **FIRE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fire damage taken increased 30% — Fire damage taken increased 30%*

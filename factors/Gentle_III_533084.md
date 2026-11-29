@@ -19,7 +19,7 @@ Increases this Kibo's ATK by 7.2% and DEF by 5%.
 - **PER_ATK +7.2%** (攻击_百分比) — `skillsub_attrup` `1001#720`
 - **PER_DEF +5%** (防御_百分比) — `skillsub_attrup` `1003#500`
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-Round Offense and Defense III — Attack +1.5%, Defense +1.5%*

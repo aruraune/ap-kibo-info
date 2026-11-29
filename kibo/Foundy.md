@@ -26,18 +26,18 @@ Attacks enemies for Wood DMG and inflicts "Bind". Also increases Wood allies' AT
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet Forest Deer Forest Bind Damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17.8% of ATK[0] of self |
-  | 2 | none | 21.4% of ATK[0] of self |
-  | 3 | none | 26.7% of ATK[0] of self |
-  | 4 | none | 32.1% of ATK[0] of self |
-  | 5 | none | 35.6% of ATK[0] of self |
+  | 1 | none | 17.8% of current ATK of self |
+  | 2 | none | 21.4% of current ATK of self |
+  | 3 | none | 26.7% of current ATK of self |
+  | 4 | none | 32.1% of current ATK of self |
+  | 5 | none | 35.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -155,11 +155,11 @@ Attacks enemies for Wood DMG and inflicts "Bind". Also increases Wood allies' AT
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 8 s | min(4.5, 0.9 + 0.001385 × ATK[4] of source)% |
-  | 2 | 8 s | min(5.4, 0.9 + 0.001731 × ATK[4] of source)% |
-  | 3 | 8 s | min(6.8, 0.9 + 0.002269 × ATK[4] of source)% |
-  | 4 | 8 s | min(8.1, 0.9 + 0.002769 × ATK[4] of source)% |
-  | 5 | 8 s | min(9, 0.9 + 0.003115 × ATK[4] of source)% |
+  | 1 | 8 s | min(4.5, 0.9 + 0.001385 × base ATK of source)% |
+  | 2 | 8 s | min(5.4, 0.9 + 0.001731 × base ATK of source)% |
+  | 3 | 8 s | min(6.8, 0.9 + 0.002269 × base ATK of source)% |
+  | 4 | 8 s | min(8.1, 0.9 + 0.002769 × base ATK of source)% |
+  | 5 | 8 s | min(9, 0.9 + 0.003115 × base ATK of source)% |
 
   <details><summary>raw data</summary>
 
@@ -235,7 +235,7 @@ Fires 3 homing thorns that explode on hit and raise spikes from the ground, deal
 
 **Cooldown in battle:** 17 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -259,11 +259,11 @@ Fires 3 homing thorns that explode on hit and raise spikes from the ground, deal
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 28.4% of ATK[0] of self |
-  | 2 | none | 34.1% of ATK[0] of self |
-  | 3 | none | 42.6% of ATK[0] of self |
-  | 4 | none | 51.1% of ATK[0] of self |
-  | 5 | none | 56.8% of ATK[0] of self |
+  | 1 | none | 28.4% of current ATK of self |
+  | 2 | none | 34.1% of current ATK of self |
+  | 3 | none | 42.6% of current ATK of self |
+  | 4 | none | 51.1% of current ATK of self |
+  | 5 | none | 56.8% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -337,18 +337,18 @@ Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Energy Orb Rework - damage — 12.5% - Wood attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.9% of ATK[0] of self |
-  | 2 | none | 26.2% of ATK[0] of self |
-  | 3 | none | 32.8% of ATK[0] of self |
-  | 4 | none | 39.3% of ATK[0] of self |
-  | 5 | none | 43.7% of ATK[0] of self |
+  | 1 | none | 21.9% of current ATK of self |
+  | 2 | none | 26.2% of current ATK of self |
+  | 3 | none | 32.8% of current ATK of self |
+  | 4 | none | 39.3% of current ATK of self |
+  | 5 | none | 43.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -405,18 +405,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Kibo Forestdeer combo skill (break) damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -452,7 +452,7 @@ Stomps the ground, dealing up to {0} of ATK as Wood DMG to nearby enemies and 12
 
 **Cooldown in battle:** 6 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
@@ -472,7 +472,7 @@ Stomps the ground, dealing up to {0} of ATK as Wood DMG to nearby enemies and 12
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 183.2% of ATK[0] of self |
+  | 1 | none | 183.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -498,14 +498,14 @@ Wood Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -577,7 +577,7 @@ Gaining Wood Mark increases Wood allies' EX CRIT Rate by 7% for 20s.
 
 > Gaining Wood Mark increases Wood allies' EX CRIT Rate by 7% for 20s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Forest Blessing — When gaining a Wood attribute mark, all Wood attribute units on the team gain 3% Overlimit Crit for 20s.*

@@ -14,7 +14,7 @@ Increases Skill Cooldown Efficiency by 21%.
 
 > Increases Skill Cooldown Efficiency by 21%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **CD_SKILL flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor Effect-Cooldown Reduction — Flash*

@@ -18,7 +18,7 @@ Increases this Kibo's CRIT Rate by 13.4%.
 
 - **CRI +1340** (暴击率) — `skillsub_attrup` `7#1340`
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **CRI +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit III — Crit +3%*

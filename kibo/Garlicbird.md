@@ -26,7 +26,7 @@ Leaps in anger 3 times. Each landing deals Wood DMG to enemies in the area and l
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -67,11 +67,11 @@ Leaps in anger 3 times. Each landing deals Wood DMG to enemies in the area and l
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 83.1% of ATK[0] of self |
-  | 2 | none | 99.7% of ATK[0] of self |
-  | 3 | none | 124.6% of ATK[0] of self |
-  | 4 | none | 149.5% of ATK[0] of self |
-  | 5 | none | 166.1% of ATK[0] of self |
+  | 1 | none | 83.1% of current ATK of self |
+  | 2 | none | 99.7% of current ATK of self |
+  | 3 | none | 124.6% of current ATK of self |
+  | 4 | none | 149.5% of current ATK of self |
+  | 5 | none | 166.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -96,11 +96,11 @@ Leaps in anger 3 times. Each landing deals Wood DMG to enemies in the area and l
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 110.8% of ATK[0] of self |
-  | 2 | none | 132.9% of ATK[0] of self |
-  | 3 | none | 166.1% of ATK[0] of self |
-  | 4 | none | 199.4% of ATK[0] of self |
-  | 5 | none | 221.5% of ATK[0] of self |
+  | 1 | none | 110.8% of current ATK of self |
+  | 2 | none | 132.9% of current ATK of self |
+  | 3 | none | 166.1% of current ATK of self |
+  | 4 | none | 199.4% of current ATK of self |
+  | 5 | none | 221.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -209,11 +209,11 @@ Leaps in anger 3 times. Each landing deals Wood DMG to enemies in the area and l
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 1 s | min(3750, 750 + 250% of BREAK_VALUE[4] of source) |
-  | 2 | 1 s | min(4500, 750 + 312.5% of BREAK_VALUE[4] of source) |
-  | 3 | 1 s | min(5630, 750 + 406.67% of BREAK_VALUE[4] of source) |
-  | 4 | 1 s | min(6750, 750 + 500% of BREAK_VALUE[4] of source) |
-  | 5 | 1 s | min(7500, 750 + 562.5% of BREAK_VALUE[4] of source) |
+  | 1 | 1 s | min(3750, 750 + 250% of base BREAK_VALUE of source) |
+  | 2 | 1 s | min(4500, 750 + 312.5% of base BREAK_VALUE of source) |
+  | 3 | 1 s | min(5630, 750 + 406.67% of base BREAK_VALUE of source) |
+  | 4 | 1 s | min(6750, 750 + 500% of base BREAK_VALUE of source) |
+  | 5 | 1 s | min(7500, 750 + 562.5% of base BREAK_VALUE of source) |
 
   <details><summary>raw data</summary>
 
@@ -253,7 +253,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -294,11 +294,11 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of ATK[0] of self |
-  | 2 | none | 8.7% of ATK[0] of self |
-  | 3 | none | 10.9% of ATK[0] of self |
-  | 4 | none | 13.1% of ATK[0] of self |
-  | 5 | none | 14.6% of ATK[0] of self |
+  | 1 | none | 7.3% of current ATK of self |
+  | 2 | none | 8.7% of current ATK of self |
+  | 3 | none | 10.9% of current ATK of self |
+  | 4 | none | 13.1% of current ATK of self |
+  | 5 | none | 14.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -338,7 +338,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Freeze Frame** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet combo attack freeze frame*
@@ -362,11 +362,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -398,7 +398,7 @@ Beats its wings hard to rise straight up.
 
 **Cooldown in battle:** 16 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -427,14 +427,14 @@ Wood Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -514,7 +514,7 @@ When dealing Wood DMG, has a 15% chance to inflict "Poison" on enemies (max 9 st
 
 > When dealing Wood DMG, has a 15% chance to inflict "Poison" on enemies (max 9 stacks, lasts 30s). Deals DMG equal to 0.4% of this Kibo's ATK every 1s. This DMG has 100% DEF Penetration.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Plant Toxin — When dealing Wood-attribute damage, 15% chance to apply Poison*

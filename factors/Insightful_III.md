@@ -19,7 +19,7 @@ Increases this Kibo's EX Power by 300 and CRIT Rate by 6%.
 - **MASTERY +300** (超限强度) — `skillsub_attrup` `229#300`
 - **CRI +600** (暴击率) — `skillsub_attrup` `7#600`
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **MASTERY set to** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning Crit Boost III — Tuning Intensity +3%, Crit +3%*

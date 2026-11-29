@@ -20,7 +20,7 @@ Increases this Kibo's ATK and CRIT Rate by 1.8% each, and CRIT DMG by 1.8%.
 - **CRI +180** (暴击率) — `skillsub_attrup` `7#180`
 - **CRI_DMG +180** (暴击伤害) — `skillsub_attrup` `8#180`
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **BREAK_VALUE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Break II — Break +20*

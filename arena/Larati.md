@@ -16,14 +16,14 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of ATK[0] of self |
+  | 1 | none | 160% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -68,7 +68,7 @@ Deals continuous Lightning DMG to enemies and inflicts "Shock". "Shock": Taking 
 
 > Fires a crackling seed that sticks to the enemy. It deals Lightning DMG equal to 94% of ATK 1 time every 5s, up to 4 times. Also inflicts "Shock" for 6s. "Shock": When the target takes Lightning CRIT DMG, calls down 1 lightning bolt that deals Lightning DMG equal to 3% of its Max HP to the target.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
@@ -132,7 +132,7 @@ Deals continuous Lightning DMG to enemies and inflicts "Shock". "Shock": Taking 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 94% of ATK[0] of self |
+  | 1 | none | 94% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -177,7 +177,7 @@ Deals continuous Lightning DMG to enemies and inflicts "Shock". "Shock": Taking 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 3% of MAXHP[0] of target |
+  | 1 | none | 3% of current Max HP of target |
 
   <details><summary>raw data</summary>
 
@@ -195,7 +195,7 @@ While on-field, increases Lightning DMG Taken by all enemies on the field.
 
 > While on-field, increases the Lightning DMG taken by all enemies on the field by 20%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Nebula Io - aura increasing enemy damage taken*

@@ -26,7 +26,7 @@ Increases Water and Light DMG dealt by all allies and restores their HP.
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Buff Wrapper — Light DMG Bonus + Water DMG Bonus + Healing*
@@ -50,11 +50,11 @@ Increases Water and Light DMG dealt by all allies and restores their HP.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -1 (as stored) | min(1350, 270 + 3.09% of MAXHP[4] of source) |
-  | 2 | -1 (as stored) | min(1620, 270 + 3.86% of MAXHP[4] of source) |
-  | 3 | -1 (as stored) | min(2030, 270 + 5.03% of MAXHP[4] of source) |
-  | 4 | -1 (as stored) | min(2430, 270 + 6.17% of MAXHP[4] of source) |
-  | 5 | -1 (as stored) | min(2700, 270 + 6.94% of MAXHP[4] of source) |
+  | 1 | -1 (as stored) | min(1350, 270 + 3.09% of base Max HP of source) |
+  | 2 | -1 (as stored) | min(1620, 270 + 3.86% of base Max HP of source) |
+  | 3 | -1 (as stored) | min(2030, 270 + 5.03% of base Max HP of source) |
+  | 4 | -1 (as stored) | min(2430, 270 + 6.17% of base Max HP of source) |
+  | 5 | -1 (as stored) | min(2700, 270 + 6.94% of base Max HP of source) |
 
   <details><summary>raw data</summary>
 
@@ -79,11 +79,11 @@ Increases Water and Light DMG dealt by all allies and restores their HP.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -1 (as stored) | min(1350, 270 + 3.09% of MAXHP[4] of source) |
-  | 2 | -1 (as stored) | min(1620, 270 + 3.86% of MAXHP[4] of source) |
-  | 3 | -1 (as stored) | min(2030, 270 + 5.03% of MAXHP[4] of source) |
-  | 4 | -1 (as stored) | min(2430, 270 + 6.17% of MAXHP[4] of source) |
-  | 5 | -1 (as stored) | min(2700, 270 + 6.94% of MAXHP[4] of source) |
+  | 1 | -1 (as stored) | min(1350, 270 + 3.09% of base Max HP of source) |
+  | 2 | -1 (as stored) | min(1620, 270 + 3.86% of base Max HP of source) |
+  | 3 | -1 (as stored) | min(2030, 270 + 5.03% of base Max HP of source) |
+  | 4 | -1 (as stored) | min(2430, 270 + 6.17% of base Max HP of source) |
+  | 5 | -1 (as stored) | min(2700, 270 + 6.94% of base Max HP of source) |
 
   <details><summary>raw data</summary>
 
@@ -108,11 +108,11 @@ Increases Water and Light DMG dealt by all allies and restores their HP.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 3.5% of MAXHP[0] of self |
-  | 2 | none | 4.2% of MAXHP[0] of self |
-  | 3 | none | 5.3% of MAXHP[0] of self |
-  | 4 | none | 6.3% of MAXHP[0] of self |
-  | 5 | none | 7% of MAXHP[0] of self |
+  | 1 | none | 3.5% of current Max HP of self |
+  | 2 | none | 4.2% of current Max HP of self |
+  | 3 | none | 5.3% of current Max HP of self |
+  | 4 | none | 6.3% of current Max HP of self |
+  | 5 | none | 7% of current Max HP of self |
 
   <details><summary>raw data</summary>
 
@@ -224,18 +224,18 @@ Fires a powerful jet of water ahead, dealing Water DMG.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Water Flow L1 - Laser damage — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.9% of ATK[0] of self |
-  | 2 | none | 26.2% of ATK[0] of self |
-  | 3 | none | 32.8% of ATK[0] of self |
-  | 4 | none | 39.3% of ATK[0] of self |
-  | 5 | none | 43.7% of ATK[0] of self |
+  | 1 | none | 21.9% of current ATK of self |
+  | 2 | none | 26.2% of current ATK of self |
+  | 3 | none | 32.8% of current ATK of self |
+  | 4 | none | 39.3% of current ATK of self |
+  | 5 | none | 43.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -273,18 +273,18 @@ Repeatedly raises Water Pillars near enemies for a short time, dealing Water DMG
 
 **Cooldown in battle:** 26 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Water Pillar L4 - Water Pillar Damage — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 40.8% of ATK[0] of self |
-  | 2 | none | 48.9% of ATK[0] of self |
-  | 3 | none | 61.2% of ATK[0] of self |
-  | 4 | none | 73.4% of ATK[0] of self |
-  | 5 | none | 81.6% of ATK[0] of self |
+  | 1 | none | 40.8% of current ATK of self |
+  | 2 | none | 48.9% of current ATK of self |
+  | 3 | none | 61.2% of current ATK of self |
+  | 4 | none | 73.4% of current ATK of self |
+  | 5 | none | 81.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -324,18 +324,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Combo damage*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -367,14 +367,14 @@ Water Element Puzzle Skill
 
 **Cooldown in battle:** 4.5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -428,14 +428,14 @@ Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -483,7 +483,7 @@ All allies become immune to "Laceration" and "Poison".
 
 > All allies become immune to "Laceration" and "Poison".
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ancient Bloodline — All allies immune to bleed and poison effects.*
@@ -512,7 +512,7 @@ Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% fo
 
 > Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% for 5s, up to 7%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Rippling Waves — Each time damage is dealt, increases the whole team's Water and Ice DMG by 0.25%, up to 25%.*

@@ -26,7 +26,7 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
@@ -162,11 +162,11 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 115.1% of ATK[0] of self |
-  | 2 | none | 138.1% of ATK[0] of self |
-  | 3 | none | 172.7% of ATK[0] of self |
-  | 4 | none | 207.2% of ATK[0] of self |
-  | 5 | none | 230.2% of ATK[0] of self |
+  | 1 | none | 115.1% of current ATK of self |
+  | 2 | none | 138.1% of current ATK of self |
+  | 3 | none | 172.7% of current ATK of self |
+  | 4 | none | 207.2% of current ATK of self |
+  | 5 | none | 230.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -244,11 +244,11 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 230.2% of ATK[0] of self |
-  | 2 | none | 276.3% of ATK[0] of self |
-  | 3 | none | 345.3% of ATK[0] of self |
-  | 4 | none | 414.4% of ATK[0] of self |
-  | 5 | none | 460.4% of ATK[0] of self |
+  | 1 | none | 230.2% of current ATK of self |
+  | 2 | none | 276.3% of current ATK of self |
+  | 3 | none | 345.3% of current ATK of self |
+  | 4 | none | 414.4% of current ATK of self |
+  | 5 | none | 460.4% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -273,11 +273,11 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 191.9% of ATK[0] of self |
-  | 2 | none | 230.2% of ATK[0] of self |
-  | 3 | none | 287.8% of ATK[0] of self |
-  | 4 | none | 345.3% of ATK[0] of self |
-  | 5 | none | 383.7% of ATK[0] of self |
+  | 1 | none | 191.9% of current ATK of self |
+  | 2 | none | 230.2% of current ATK of self |
+  | 3 | none | 287.8% of current ATK of self |
+  | 4 | none | 345.3% of current ATK of self |
+  | 5 | none | 383.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -351,7 +351,7 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -375,11 +375,11 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.9% of ATK[0] of self |
-  | 2 | none | 13.1% of ATK[0] of self |
-  | 3 | none | 16.4% of ATK[0] of self |
-  | 4 | none | 19.7% of ATK[0] of self |
-  | 5 | none | 21.9% of ATK[0] of self |
+  | 1 | none | 10.9% of current ATK of self |
+  | 2 | none | 13.1% of current ATK of self |
+  | 3 | none | 16.4% of current ATK of self |
+  | 4 | none | 19.7% of current ATK of self |
+  | 5 | none | 21.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -417,7 +417,7 @@ Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enem
 
 **Cooldown in battle:** 17 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
@@ -441,11 +441,11 @@ Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enem
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 42.6% of ATK[0] of self |
-  | 2 | none | 51.1% of ATK[0] of self |
-  | 3 | none | 63.9% of ATK[0] of self |
-  | 4 | none | 76.7% of ATK[0] of self |
-  | 5 | none | 85.2% of ATK[0] of self |
+  | 1 | none | 42.6% of current ATK of self |
+  | 2 | none | 51.1% of current ATK of self |
+  | 3 | none | 63.9% of current ATK of self |
+  | 4 | none | 76.7% of current ATK of self |
+  | 5 | none | 85.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -485,18 +485,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive — Radiva (break) — 20%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -532,7 +532,7 @@ Rushes forward, dealing up to {0} of ATK as Lightning DMG to enemies and inflict
 
 **Cooldown in battle:** 16 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -552,7 +552,7 @@ Rushes forward, dealing up to {0} of ATK as Lightning DMG to enemies and inflict
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 217.2% of ATK[0] of self |
+  | 1 | none | 217.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -697,7 +697,7 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
@@ -833,11 +833,11 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 115.1% of ATK[0] of self |
-  | 2 | none | 138.1% of ATK[0] of self |
-  | 3 | none | 172.7% of ATK[0] of self |
-  | 4 | none | 207.2% of ATK[0] of self |
-  | 5 | none | 230.2% of ATK[0] of self |
+  | 1 | none | 115.1% of current ATK of self |
+  | 2 | none | 138.1% of current ATK of self |
+  | 3 | none | 172.7% of current ATK of self |
+  | 4 | none | 207.2% of current ATK of self |
+  | 5 | none | 230.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -915,11 +915,11 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 230.2% of ATK[0] of self |
-  | 2 | none | 276.3% of ATK[0] of self |
-  | 3 | none | 345.3% of ATK[0] of self |
-  | 4 | none | 414.4% of ATK[0] of self |
-  | 5 | none | 460.4% of ATK[0] of self |
+  | 1 | none | 230.2% of current ATK of self |
+  | 2 | none | 276.3% of current ATK of self |
+  | 3 | none | 345.3% of current ATK of self |
+  | 4 | none | 414.4% of current ATK of self |
+  | 5 | none | 460.4% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -944,11 +944,11 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 191.9% of ATK[0] of self |
-  | 2 | none | 230.2% of ATK[0] of self |
-  | 3 | none | 287.8% of ATK[0] of self |
-  | 4 | none | 345.3% of ATK[0] of self |
-  | 5 | none | 383.7% of ATK[0] of self |
+  | 1 | none | 191.9% of current ATK of self |
+  | 2 | none | 230.2% of current ATK of self |
+  | 3 | none | 287.8% of current ATK of self |
+  | 4 | none | 345.3% of current ATK of self |
+  | 5 | none | 383.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -1012,7 +1012,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
 > Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All Elemental DMG dealt by 7%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **NORMAL_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - none*

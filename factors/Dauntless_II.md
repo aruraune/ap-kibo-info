@@ -16,7 +16,7 @@ Increases this Kibo's Kibo Special Skill CRIT Rate by 8% and CRIT DMG by 17%.
 
 > Increases this Kibo's Kibo Special Skill CRIT Rate by 8% and CRIT DMG by 17%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK - Break Edge II — [Class Factor] Skill Damage's Crit DMG increases by 40%*

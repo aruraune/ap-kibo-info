@@ -12,7 +12,7 @@ When this Kibo uses a Skill, increases its partner's CRIT DMG by 10% for 10s. Ma
 
 > When this Kibo uses a Skill, increases its partner's CRIT DMG by 10% for 10s. Max 5 stacks.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Using a skill grants the character Crit DMG +1.2% for 10s, stacking up to 5 times — Flash*

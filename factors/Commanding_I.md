@@ -18,7 +18,7 @@ Increases this Kibo's DEF by 50.
 
 - **EXTRA_DEF +50** (防御_额外值) — `skillsub_attrup` `2003#50`
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **DEF flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Guardian I — Defense +100*

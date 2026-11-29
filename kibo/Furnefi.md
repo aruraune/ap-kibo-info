@@ -26,7 +26,7 @@ Increases Wind DMG dealt by allies in the area. Stacks.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
@@ -122,11 +122,11 @@ Increases Wind DMG dealt by allies in the area. Stacks.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 4 s | 50 + 13.33% of MASTERY[4] of source |
-  | 2 | 4 s | 50 + 16.67% of MASTERY[4] of source |
-  | 3 | 4 s | 50 + 21.8% of MASTERY[4] of source |
-  | 4 | 4 s | 50 + 26.67% of MASTERY[4] of source |
-  | 5 | 4 s | 50 + 30% of MASTERY[4] of source |
+  | 1 | 4 s | 50 + 13.33% of base MASTERY of source |
+  | 2 | 4 s | 50 + 16.67% of base MASTERY of source |
+  | 3 | 4 s | 50 + 21.8% of base MASTERY of source |
+  | 4 | 4 s | 50 + 26.67% of base MASTERY of source |
+  | 5 | 4 s | 50 + 30% of base MASTERY of source |
 
   <details><summary>raw data</summary>
 
@@ -183,18 +183,18 @@ Fires 3 Wind Shots, dealing Wind DMG to enemies.
 
 **Cooldown in battle:** 6 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wind Shotgun - Damage — 70% - Wind attribute*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 5.5% of ATK[0] of self |
-  | 2 | none | 6.6% of ATK[0] of self |
-  | 3 | none | 8.2% of ATK[0] of self |
-  | 4 | none | 9.8% of ATK[0] of self |
-  | 5 | none | 10.9% of ATK[0] of self |
+  | 1 | none | 5.5% of current ATK of self |
+  | 2 | none | 6.6% of current ATK of self |
+  | 3 | none | 8.2% of current ATK of self |
+  | 4 | none | 9.8% of current ATK of self |
+  | 5 | none | 10.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -232,7 +232,7 @@ Fires 3 Spiral Wind Shots, dealing Wind DMG to enemies. After every 4 uses of th
 
 **Cooldown in battle:** 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Spiral Orb - Trigger*
@@ -295,11 +295,11 @@ Fires 3 Spiral Wind Shots, dealing Wind DMG to enemies. After every 4 uses of th
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.6% of ATK[0] of self |
-  | 2 | none | 9.1% of ATK[0] of self |
-  | 3 | none | 11.4% of ATK[0] of self |
-  | 4 | none | 13.6% of ATK[0] of self |
-  | 5 | none | 15.1% of ATK[0] of self |
+  | 1 | none | 7.6% of current ATK of self |
+  | 2 | none | 9.1% of current ATK of self |
+  | 3 | none | 11.4% of current ATK of self |
+  | 4 | none | 13.6% of current ATK of self |
+  | 5 | none | 15.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -360,11 +360,11 @@ Fires 3 Spiral Wind Shots, dealing Wind DMG to enemies. After every 4 uses of th
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 30.7% of ATK[0] of self |
-  | 2 | none | 36.8% of ATK[0] of self |
-  | 3 | none | 46% of ATK[0] of self |
-  | 4 | none | 55.2% of ATK[0] of self |
-  | 5 | none | 61.4% of ATK[0] of self |
+  | 1 | none | 30.7% of current ATK of self |
+  | 2 | none | 36.8% of current ATK of self |
+  | 3 | none | 46% of current ATK of self |
+  | 4 | none | 55.2% of current ATK of self |
+  | 5 | none | 61.4% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -421,18 +421,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Combo damage — Slash*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -528,7 +528,7 @@ Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and par
 
 > Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and partner by 13%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Flower Spirit — Crit technique decreased by 20%; own and partner's tuning intensity increased by 30%.*

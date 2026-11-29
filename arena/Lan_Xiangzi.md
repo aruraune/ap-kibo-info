@@ -24,18 +24,18 @@ Fires a series of wind blades at the target, dealing Wind DMG.
 
 **Cooldown in the Kibo Arena:** 15 s · starts on cooldown for 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Continuous Wind Blade - damage — 17%-Wind attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 29.1% of ATK[0] of self |
-  | 2 | none | 35% of ATK[0] of self |
-  | 3 | none | 43.7% of ATK[0] of self |
-  | 4 | none | 52.4% of ATK[0] of self |
-  | 5 | none | 58.3% of ATK[0] of self |
+  | 1 | none | 29.1% of current ATK of self |
+  | 2 | none | 35% of current ATK of self |
+  | 3 | none | 43.7% of current ATK of self |
+  | 4 | none | 52.4% of current ATK of self |
+  | 5 | none | 58.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -90,7 +90,7 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
 **Cooldown in the Kibo Arena:** 12 s · starts on cooldown for 2.5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -114,11 +114,11 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 52.4% of ATK[0] of self |
-  | 2 | none | 62.9% of ATK[0] of self |
-  | 3 | none | 78.7% of ATK[0] of self |
-  | 4 | none | 94.4% of ATK[0] of self |
-  | 5 | none | 104.9% of ATK[0] of self |
+  | 1 | none | 52.4% of current ATK of self |
+  | 2 | none | 62.9% of current ATK of self |
+  | 3 | none | 78.7% of current ATK of self |
+  | 4 | none | 94.4% of current ATK of self |
+  | 5 | none | 104.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -156,18 +156,18 @@ Increases this Kibo's CRIT Rate and that of its Dark partner. Then repeatedly at
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive Crit Rate increase — Crit rate increased*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(750, 150 + 23.08% of ATK[4] of source) |
-  | 2 | 16 s | min(900, 150 + 28.85% of ATK[4] of source) |
-  | 3 | 16 s | min(1130, 150 + 37.69% of ATK[4] of source) |
-  | 4 | 16 s | min(1350, 150 + 46.15% of ATK[4] of source) |
-  | 5 | 16 s | min(1500, 150 + 51.92% of ATK[4] of source) |
+  | 1 | 16 s | min(750, 150 + 23.08% of base ATK of source) |
+  | 2 | 16 s | min(900, 150 + 28.85% of base ATK of source) |
+  | 3 | 16 s | min(1130, 150 + 37.69% of base ATK of source) |
+  | 4 | 16 s | min(1350, 150 + 46.15% of base ATK of source) |
+  | 5 | 16 s | min(1500, 150 + 51.92% of base ATK of source) |
 
   <details><summary>raw data</summary>
 
@@ -226,11 +226,11 @@ Increases this Kibo's CRIT Rate and that of its Dark partner. Then repeatedly at
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 83.6% of ATK[0] of self |
-  | 2 | none | 100.3% of ATK[0] of self |
-  | 3 | none | 125.4% of ATK[0] of self |
-  | 4 | none | 150.5% of ATK[0] of self |
-  | 5 | none | 167.2% of ATK[0] of self |
+  | 1 | none | 83.6% of current ATK of self |
+  | 2 | none | 100.3% of current ATK of self |
+  | 3 | none | 125.4% of current ATK of self |
+  | 4 | none | 150.5% of current ATK of self |
+  | 5 | none | 167.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -255,11 +255,11 @@ Increases this Kibo's CRIT Rate and that of its Dark partner. Then repeatedly at
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | ATK[0] of self |
-  | 2 | none | ATK[0] of self |
-  | 3 | none | ATK[0] of self |
-  | 4 | none | ATK[0] of self |
-  | 5 | none | ATK[0] of self |
+  | 1 | none | current ATK of self |
+  | 2 | none | current ATK of self |
+  | 3 | none | current ATK of self |
+  | 4 | none | current ATK of self |
+  | 5 | none | current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -335,11 +335,11 @@ Increases this Kibo's CRIT Rate and that of its Dark partner. Then repeatedly at
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 125.4% of ATK[0] of self |
-  | 2 | none | 150.5% of ATK[0] of self |
-  | 3 | none | 188.1% of ATK[0] of self |
-  | 4 | none | 225.7% of ATK[0] of self |
-  | 5 | none | 250.8% of ATK[0] of self |
+  | 1 | none | 125.4% of current ATK of self |
+  | 2 | none | 150.5% of current ATK of self |
+  | 3 | none | 188.1% of current ATK of self |
+  | 4 | none | 225.7% of current ATK of self |
+  | 5 | none | 250.8% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -506,11 +506,11 @@ Increases this Kibo's CRIT Rate and that of its Dark partner. Then repeatedly at
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 40% of ATK[0] of self |
-  | 2 | none | 40% of ATK[0] of self |
-  | 3 | none | 40% of ATK[0] of self |
-  | 4 | none | 40% of ATK[0] of self |
-  | 5 | none | 40% of ATK[0] of self |
+  | 1 | none | 40% of current ATK of self |
+  | 2 | none | 40% of current ATK of self |
+  | 3 | none | 40% of current ATK of self |
+  | 4 | none | 40% of current ATK of self |
+  | 5 | none | 40% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -542,11 +542,11 @@ Increases this Kibo's CRIT Rate and that of its Dark partner. Then repeatedly at
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 40% of ATK[0] of self |
-  | 2 | none | 40% of ATK[0] of self |
-  | 3 | none | 40% of ATK[0] of self |
-  | 4 | none | 40% of ATK[0] of self |
-  | 5 | none | 40% of ATK[0] of self |
+  | 1 | none | 40% of current ATK of self |
+  | 2 | none | 40% of current ATK of self |
+  | 3 | none | 40% of current ATK of self |
+  | 4 | none | 40% of current ATK of self |
+  | 5 | none | 40% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -561,11 +561,11 @@ Increases this Kibo's CRIT Rate and that of its Dark partner. Then repeatedly at
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 40% of ATK[0] of self |
-  | 2 | none | 40% of ATK[0] of self |
-  | 3 | none | 40% of ATK[0] of self |
-  | 4 | none | 40% of ATK[0] of self |
-  | 5 | none | 40% of ATK[0] of self |
+  | 1 | none | 40% of current ATK of self |
+  | 2 | none | 40% of current ATK of self |
+  | 3 | none | 40% of current ATK of self |
+  | 4 | none | 40% of current ATK of self |
+  | 5 | none | 40% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -597,11 +597,11 @@ Increases this Kibo's CRIT Rate and that of its Dark partner. Then repeatedly at
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of ATK[0] of self |
-  | 2 | none | 70% of ATK[0] of self |
-  | 3 | none | 70% of ATK[0] of self |
-  | 4 | none | 70% of ATK[0] of self |
-  | 5 | none | 70% of ATK[0] of self |
+  | 1 | none | 70% of current ATK of self |
+  | 2 | none | 70% of current ATK of self |
+  | 3 | none | 70% of current ATK of self |
+  | 4 | none | 70% of current ATK of self |
+  | 5 | none | 70% of current ATK of self |
 
   <details><summary>raw data</summary>
 

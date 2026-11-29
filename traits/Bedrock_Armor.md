@@ -10,7 +10,7 @@ Increases Earth allies' ATK by 30% of this Kibo's base DEF.
 
 > Increases Earth allies' ATK by 30% of this Kibo's base DEF.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trigger*
@@ -30,7 +30,7 @@ Increases Earth allies' ATK by 30% of this Kibo's base DEF.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -1 (as stored) | 30% of DEF[4] of self |
+  | 1 | -1 (as stored) | 30% of base DEF of self |
 
   <details><summary>raw data</summary>
 

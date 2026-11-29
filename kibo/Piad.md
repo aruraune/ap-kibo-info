@@ -26,18 +26,18 @@ Restores HP to all allies and Energy to Wind allies. Also grants all allies 1 Wi
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive-Recovery — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 0.9% of MAXHP[0] of self |
-  | 2 | none | 1.1% of MAXHP[0] of self |
-  | 3 | none | 1.3% of MAXHP[0] of self |
-  | 4 | none | 1.6% of MAXHP[0] of self |
-  | 5 | none | 1.8% of MAXHP[0] of self |
+  | 1 | none | 0.9% of current Max HP of self |
+  | 2 | none | 1.1% of current Max HP of self |
+  | 3 | none | 1.3% of current Max HP of self |
+  | 4 | none | 1.6% of current Max HP of self |
+  | 5 | none | 1.8% of current Max HP of self |
 
   <details><summary>raw data</summary>
 
@@ -233,18 +233,18 @@ Fires 3 Wind Shots, dealing Wind DMG to enemies.
 
 **Cooldown in battle:** 6 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wind Shotgun - Damage — 70% - Wind attribute*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 5.5% of ATK[0] of self |
-  | 2 | none | 6.6% of ATK[0] of self |
-  | 3 | none | 8.2% of ATK[0] of self |
-  | 4 | none | 9.8% of ATK[0] of self |
-  | 5 | none | 10.9% of ATK[0] of self |
+  | 1 | none | 5.5% of current ATK of self |
+  | 2 | none | 6.6% of current ATK of self |
+  | 3 | none | 8.2% of current ATK of self |
+  | 4 | none | 9.8% of current ATK of self |
+  | 5 | none | 10.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -282,7 +282,7 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 
 **Cooldown in battle:** 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Whirlwind Bomb - Trigger*
@@ -345,11 +345,11 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 5.2% of ATK[0] of self |
-  | 2 | none | 6.3% of ATK[0] of self |
-  | 3 | none | 7.9% of ATK[0] of self |
-  | 4 | none | 9.4% of ATK[0] of self |
-  | 5 | none | 10.5% of ATK[0] of self |
+  | 1 | none | 5.2% of current ATK of self |
+  | 2 | none | 6.3% of current ATK of self |
+  | 3 | none | 7.9% of current ATK of self |
+  | 4 | none | 9.4% of current ATK of self |
+  | 5 | none | 10.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -410,11 +410,11 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 23.6% of ATK[0] of self |
-  | 2 | none | 28.3% of ATK[0] of self |
-  | 3 | none | 35.4% of ATK[0] of self |
-  | 4 | none | 42.5% of ATK[0] of self |
-  | 5 | none | 47.2% of ATK[0] of self |
+  | 1 | none | 23.6% of current ATK of self |
+  | 2 | none | 28.3% of current ATK of self |
+  | 3 | none | 35.4% of current ATK of self |
+  | 4 | none | 42.5% of current ATK of self |
+  | 5 | none | 47.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -471,18 +471,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Pet combo skill (break) damage — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -615,7 +615,7 @@ After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (ma
 
 > After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (max 2 stacks, lasts 24s).
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Performer — After using a special skill, all units on the field gain a small attack increase and a small defense decrease for 15s.*

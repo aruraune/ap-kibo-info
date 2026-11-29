@@ -16,14 +16,14 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires a large water ball at enemies, dealing Water DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Water Attribute) - Damage — 160% - Water Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of ATK[0] of self |
+  | 1 | none | 160% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -68,14 +68,14 @@ Deals Water DMG to enemies multiple times.
 
 > Attacks enemies ahead repeatedly, dealing up to 620% of ATK as Water DMG.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Master Billiver - Exclusive 2 - Torrent Combo - first two hits — 84%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 88% of ATK[0] of self |
+  | 1 | none | 88% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -144,7 +144,7 @@ Deals Water DMG to enemies multiple times.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 205% of ATK[0] of self |
+  | 1 | none | 205% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -187,7 +187,7 @@ Deals Water DMG to enemies multiple times.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 239% of ATK[0] of self |
+  | 1 | none | 239% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -220,7 +220,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
 
 > When dealing DMG while "Soaked", consumes "Soaked" to create 1 expanding ring of water at its location. It deals Water DMG equal to 120% of ATK to enemies hit and restores HP to allied Kibo equal to 60% of this Kibo's ATK. Healing is 2 times as effective on itself. This effect can trigger up to 1 time every 4s. "Soaked": A common Water effect. Some Kibo can use it to trigger more powerful effects.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Master Waver - trigger — After dealing damage to units with Wet buff, trigger a water ring*
@@ -270,7 +270,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 60% of ATK[0] of self |
+  | 1 | none | 60% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -287,7 +287,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 120% of ATK[0] of self |
+  | 1 | none | 120% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -304,7 +304,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 25% of ATK[0] of self |
+  | 1 | none | 25% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -319,7 +319,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 11% of ATK[0] of self |
+  | 1 | none | 11% of current ATK of self |
 
   <details><summary>raw data</summary>
 

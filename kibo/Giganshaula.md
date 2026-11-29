@@ -28,7 +28,7 @@ Increases this Kibo's ATK and that of its Earth partner, then slams the target a
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -87,11 +87,11 @@ Increases this Kibo's ATK and that of its Earth partner, then slams the target a
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -1 (as stored) | min(7.5, 1.5 + 0.002308 × ATK[4] of source)% |
-  | 2 | -1 (as stored) | min(9, 1.5 + 0.002885 × ATK[4] of source)% |
-  | 3 | -1 (as stored) | min(11.3, 1.5 + 0.003769 × ATK[4] of source)% |
-  | 4 | -1 (as stored) | min(13.5, 1.5 + 0.004615 × ATK[4] of source)% |
-  | 5 | -1 (as stored) | min(15, 1.5 + 0.005192 × ATK[4] of source)% |
+  | 1 | -1 (as stored) | min(7.5, 1.5 + 0.002308 × base ATK of source)% |
+  | 2 | -1 (as stored) | min(9, 1.5 + 0.002885 × base ATK of source)% |
+  | 3 | -1 (as stored) | min(11.3, 1.5 + 0.003769 × base ATK of source)% |
+  | 4 | -1 (as stored) | min(13.5, 1.5 + 0.004615 × base ATK of source)% |
+  | 5 | -1 (as stored) | min(15, 1.5 + 0.005192 × base ATK of source)% |
 
   <details><summary>raw data</summary>
 
@@ -116,11 +116,11 @@ Increases this Kibo's ATK and that of its Earth partner, then slams the target a
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 665.1% of ATK[0] of self |
-  | 2 | none | 798.1% of ATK[0] of self |
-  | 3 | none | 997.6% of ATK[0] of self |
-  | 4 | none | 1197.2% of ATK[0] of self |
-  | 5 | none | 1330.2% of ATK[0] of self |
+  | 1 | none | 665.1% of current ATK of self |
+  | 2 | none | 798.1% of current ATK of self |
+  | 3 | none | 997.6% of current ATK of self |
+  | 4 | none | 1197.2% of current ATK of self |
+  | 5 | none | 1330.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -232,7 +232,7 @@ Fires several rock spikes in a cone ahead, dealing Earth DMG.
 
 **Cooldown in battle:** 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -256,11 +256,11 @@ Fires several rock spikes in a cone ahead, dealing Earth DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
-  | 2 | none | 42% of ATK[0] of self |
-  | 3 | none | 52.4% of ATK[0] of self |
-  | 4 | none | 62.9% of ATK[0] of self |
-  | 5 | none | 69.9% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
+  | 2 | none | 42% of current ATK of self |
+  | 3 | none | 52.4% of current ATK of self |
+  | 4 | none | 62.9% of current ATK of self |
+  | 5 | none | 69.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -298,7 +298,7 @@ Spreads successive Rock Pillar Thrusts in a cone ahead, dealing Earth DMG to ene
 
 **Cooldown in battle:** 17 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -322,11 +322,11 @@ Spreads successive Rock Pillar Thrusts in a cone ahead, dealing Earth DMG to ene
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.7% of ATK[0] of self |
-  | 2 | none | 9.3% of ATK[0] of self |
-  | 3 | none | 11.6% of ATK[0] of self |
-  | 4 | none | 13.9% of ATK[0] of self |
-  | 5 | none | 15.5% of ATK[0] of self |
+  | 1 | none | 7.7% of current ATK of self |
+  | 2 | none | 9.3% of current ATK of self |
+  | 3 | none | 11.6% of current ATK of self |
+  | 4 | none | 13.9% of current ATK of self |
+  | 5 | none | 15.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -366,18 +366,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -413,7 +413,7 @@ Releases a shockwave ahead, dealing up to {0} of ATK as Earth DMG to enemies. De
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
@@ -433,7 +433,7 @@ Releases a shockwave ahead, dealing up to {0} of ATK as Earth DMG to enemies. De
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 509% of ATK[0] of self |
+  | 1 | none | 509% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -472,14 +472,14 @@ Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -551,7 +551,7 @@ Increases this Kibo's ATK by 15% when attacking a Broken enemy.
 
 > Increases this Kibo's ATK by 15% when attacking a Broken enemy.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bad Temper — When attacking a Break enemy, attack increases by 30%.*
@@ -580,7 +580,7 @@ Increases this Kibo's ATK by 10% when dealing DMG to a boss.
 
 > Increases this Kibo's ATK by 10% when dealing DMG to a boss.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Against boss enemies, ATK increased by 10% when dealing damage*

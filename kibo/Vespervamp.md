@@ -28,18 +28,18 @@ Increases this Kibo's CRIT Rate and that of its Dark partner. Then repeatedly at
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive Crit Rate increase — Crit rate increased*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(750, 150 + 23.08% of ATK[4] of source) |
-  | 2 | 16 s | min(900, 150 + 28.85% of ATK[4] of source) |
-  | 3 | 16 s | min(1130, 150 + 37.69% of ATK[4] of source) |
-  | 4 | 16 s | min(1350, 150 + 46.15% of ATK[4] of source) |
-  | 5 | 16 s | min(1500, 150 + 51.92% of ATK[4] of source) |
+  | 1 | 16 s | min(750, 150 + 23.08% of base ATK of source) |
+  | 2 | 16 s | min(900, 150 + 28.85% of base ATK of source) |
+  | 3 | 16 s | min(1130, 150 + 37.69% of base ATK of source) |
+  | 4 | 16 s | min(1350, 150 + 46.15% of base ATK of source) |
+  | 5 | 16 s | min(1500, 150 + 51.92% of base ATK of source) |
 
   <details><summary>raw data</summary>
 
@@ -98,11 +98,11 @@ Increases this Kibo's CRIT Rate and that of its Dark partner. Then repeatedly at
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 83.6% of ATK[0] of self |
-  | 2 | none | 100.3% of ATK[0] of self |
-  | 3 | none | 125.4% of ATK[0] of self |
-  | 4 | none | 150.5% of ATK[0] of self |
-  | 5 | none | 167.2% of ATK[0] of self |
+  | 1 | none | 83.6% of current ATK of self |
+  | 2 | none | 100.3% of current ATK of self |
+  | 3 | none | 125.4% of current ATK of self |
+  | 4 | none | 150.5% of current ATK of self |
+  | 5 | none | 167.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -127,11 +127,11 @@ Increases this Kibo's CRIT Rate and that of its Dark partner. Then repeatedly at
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | ATK[0] of self |
-  | 2 | none | ATK[0] of self |
-  | 3 | none | ATK[0] of self |
-  | 4 | none | ATK[0] of self |
-  | 5 | none | ATK[0] of self |
+  | 1 | none | current ATK of self |
+  | 2 | none | current ATK of self |
+  | 3 | none | current ATK of self |
+  | 4 | none | current ATK of self |
+  | 5 | none | current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -207,11 +207,11 @@ Increases this Kibo's CRIT Rate and that of its Dark partner. Then repeatedly at
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 125.4% of ATK[0] of self |
-  | 2 | none | 150.5% of ATK[0] of self |
-  | 3 | none | 188.1% of ATK[0] of self |
-  | 4 | none | 225.7% of ATK[0] of self |
-  | 5 | none | 250.8% of ATK[0] of self |
+  | 1 | none | 125.4% of current ATK of self |
+  | 2 | none | 150.5% of current ATK of self |
+  | 3 | none | 188.1% of current ATK of self |
+  | 4 | none | 225.7% of current ATK of self |
+  | 5 | none | 250.8% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -378,11 +378,11 @@ Increases this Kibo's CRIT Rate and that of its Dark partner. Then repeatedly at
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 40% of ATK[0] of self |
-  | 2 | none | 40% of ATK[0] of self |
-  | 3 | none | 40% of ATK[0] of self |
-  | 4 | none | 40% of ATK[0] of self |
-  | 5 | none | 40% of ATK[0] of self |
+  | 1 | none | 40% of current ATK of self |
+  | 2 | none | 40% of current ATK of self |
+  | 3 | none | 40% of current ATK of self |
+  | 4 | none | 40% of current ATK of self |
+  | 5 | none | 40% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -414,11 +414,11 @@ Increases this Kibo's CRIT Rate and that of its Dark partner. Then repeatedly at
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 40% of ATK[0] of self |
-  | 2 | none | 40% of ATK[0] of self |
-  | 3 | none | 40% of ATK[0] of self |
-  | 4 | none | 40% of ATK[0] of self |
-  | 5 | none | 40% of ATK[0] of self |
+  | 1 | none | 40% of current ATK of self |
+  | 2 | none | 40% of current ATK of self |
+  | 3 | none | 40% of current ATK of self |
+  | 4 | none | 40% of current ATK of self |
+  | 5 | none | 40% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -433,11 +433,11 @@ Increases this Kibo's CRIT Rate and that of its Dark partner. Then repeatedly at
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 40% of ATK[0] of self |
-  | 2 | none | 40% of ATK[0] of self |
-  | 3 | none | 40% of ATK[0] of self |
-  | 4 | none | 40% of ATK[0] of self |
-  | 5 | none | 40% of ATK[0] of self |
+  | 1 | none | 40% of current ATK of self |
+  | 2 | none | 40% of current ATK of self |
+  | 3 | none | 40% of current ATK of self |
+  | 4 | none | 40% of current ATK of self |
+  | 5 | none | 40% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -469,11 +469,11 @@ Increases this Kibo's CRIT Rate and that of its Dark partner. Then repeatedly at
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of ATK[0] of self |
-  | 2 | none | 70% of ATK[0] of self |
-  | 3 | none | 70% of ATK[0] of self |
-  | 4 | none | 70% of ATK[0] of self |
-  | 5 | none | 70% of ATK[0] of self |
+  | 1 | none | 70% of current ATK of self |
+  | 2 | none | 70% of current ATK of self |
+  | 3 | none | 70% of current ATK of self |
+  | 4 | none | 70% of current ATK of self |
+  | 5 | none | 70% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -549,7 +549,7 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
 **Cooldown in battle:** 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -573,11 +573,11 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 52.4% of ATK[0] of self |
-  | 2 | none | 62.9% of ATK[0] of self |
-  | 3 | none | 78.7% of ATK[0] of self |
-  | 4 | none | 94.4% of ATK[0] of self |
-  | 5 | none | 104.9% of ATK[0] of self |
+  | 1 | none | 52.4% of current ATK of self |
+  | 2 | none | 62.9% of current ATK of self |
+  | 3 | none | 78.7% of current ATK of self |
+  | 4 | none | 94.4% of current ATK of self |
+  | 5 | none | 104.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -615,18 +615,18 @@ Conjures successive cyclones, then summons 1 Wind Pillar to deal Wind DMG to ene
 
 **Cooldown in battle:** 17 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Cyclone - Damage — 17%-Wind attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 4.7% of ATK[0] of self |
-  | 2 | none | 5.7% of ATK[0] of self |
-  | 3 | none | 7.1% of ATK[0] of self |
-  | 4 | none | 8.5% of ATK[0] of self |
-  | 5 | none | 9.5% of ATK[0] of self |
+  | 1 | none | 4.7% of current ATK of self |
+  | 2 | none | 5.7% of current ATK of self |
+  | 3 | none | 7.1% of current ATK of self |
+  | 4 | none | 8.5% of current ATK of self |
+  | 5 | none | 9.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -700,18 +700,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Dreadwing Shadow Wing combo skill (break) damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -753,11 +753,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
-  | 2 | none | 20% of ATK[0] of self |
-  | 3 | none | 20% of ATK[0] of self |
-  | 4 | none | 20% of ATK[0] of self |
-  | 5 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
+  | 2 | none | 20% of current ATK of self |
+  | 3 | none | 20% of current ATK of self |
+  | 4 | none | 20% of current ATK of self |
+  | 5 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -772,11 +772,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
-  | 2 | none | 20% of ATK[0] of self |
-  | 3 | none | 20% of ATK[0] of self |
-  | 4 | none | 20% of ATK[0] of self |
-  | 5 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
+  | 2 | none | 20% of current ATK of self |
+  | 3 | none | 20% of current ATK of self |
+  | 4 | none | 20% of current ATK of self |
+  | 5 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -791,11 +791,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
-  | 2 | none | 20% of ATK[0] of self |
-  | 3 | none | 20% of ATK[0] of self |
-  | 4 | none | 20% of ATK[0] of self |
-  | 5 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
+  | 2 | none | 20% of current ATK of self |
+  | 3 | none | 20% of current ATK of self |
+  | 4 | none | 20% of current ATK of self |
+  | 5 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -810,11 +810,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
-  | 2 | none | 35% of ATK[0] of self |
-  | 3 | none | 35% of ATK[0] of self |
-  | 4 | none | 35% of ATK[0] of self |
-  | 5 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
+  | 2 | none | 35% of current ATK of self |
+  | 3 | none | 35% of current ATK of self |
+  | 4 | none | 35% of current ATK of self |
+  | 5 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -829,11 +829,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 50% of ATK[0] of self |
-  | 2 | none | 50% of ATK[0] of self |
-  | 3 | none | 50% of ATK[0] of self |
-  | 4 | none | 50% of ATK[0] of self |
-  | 5 | none | 50% of ATK[0] of self |
+  | 1 | none | 50% of current ATK of self |
+  | 2 | none | 50% of current ATK of self |
+  | 3 | none | 50% of current ATK of self |
+  | 4 | none | 50% of current ATK of self |
+  | 5 | none | 50% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -859,7 +859,7 @@ Frenzies and summons a flock of bats to attack nearby enemies, dealing up to {0}
 
 **Cooldown in battle:** 30 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -905,7 +905,7 @@ Frenzies and summons a flock of bats to attack nearby enemies, dealing up to {0}
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 24.6% of ATK[0] of self |
+  | 1 | none | 24.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -1009,7 +1009,7 @@ Grants this Kibo 7% Lifesteal.
 
 > Grants this Kibo 7% Lifesteal.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **LEECH flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Vampiric Fang — Own lifesteal increased by 15%*
@@ -1038,7 +1038,7 @@ When attacking an enemy affected by "Laceration", increases this Kibo's CRIT DMG
 
 > When attacking an enemy affected by "Laceration", increases this Kibo's CRIT DMG by 22%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): When attacking a bleeding target, crit damage increases by 22%*

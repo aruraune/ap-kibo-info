@@ -10,7 +10,7 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 
 > This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other elements.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **FIRE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fire damage taken increased 30% — Fire damage taken increased 30%*

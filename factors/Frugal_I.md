@@ -16,7 +16,7 @@ After using a Kibo Skill, restores 0.6% of this Kibo's Max Energy.
 
 > After using a Kibo Skill, restores 0.6% of this Kibo's Max Energy.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Support - Energy Regen I — After using a Kibo skill, restore 1% of own max energy*
@@ -38,7 +38,7 @@ After using a Kibo Skill, restores 0.6% of this Kibo's Max Energy.
 
   | Lv | duration | cooldown change (SetCoolDown) |
   |---|---|---|
-  | 1 | none | 0.6 × MAXSP[0] of self% |
+  | 1 | none | 0.6 × current MAXSP of self% |
 
   <details><summary>raw data</summary>
 

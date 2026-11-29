@@ -16,14 +16,14 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of ATK[0] of self |
+  | 1 | none | 160% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -68,7 +68,7 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 
 > Fires multiple piercing beams at the target area in succession, dealing up to 486% of ATK as Light DMG. Increases enemy Light DMG Taken by 20% for 16s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **LIGHT_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Royle Exclusive 1 - Light Feather Fall light pillar light resistance reduction — Reduce light resistance*
@@ -105,7 +105,7 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 82% of ATK[0] of self |
+  | 1 | none | 82% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -122,7 +122,7 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of ATK[0] of self |
+  | 1 | none | 70% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -165,7 +165,7 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 36% of ATK[0] of self |
+  | 1 | none | 36% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -182,7 +182,7 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of ATK[0] of self |
+  | 1 | none | 10% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -227,7 +227,7 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of ATK[0] of self |
+  | 1 | none | 10% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -271,7 +271,7 @@ Deals more DMG to enemies under crowd control. Reduces this Kibo's Max HP and in
 
 > Deals 30% more DMG to enemies under crowd control. Reduces own Max HP by 10% and increases Kibo Special Skill DMG by 20%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Royle - suppression — Damage dealt to enemies in a controlled state increases by 38%*

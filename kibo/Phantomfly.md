@@ -28,7 +28,7 @@ Increases its Wind partner's EX Power and grants the party 1 Wind Mark. Then att
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): Phantomfly - Exclusive 2 - Butterfly Dance Wind Screen Shake*
@@ -52,11 +52,11 @@ Increases its Wind partner's EX Power and grants the party 1 Wind Mark. Then att
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(13.5, 2.7 + 0.0072 × MASTERY[4] of source)% |
-  | 2 | 16 s | min(16.2, 2.7 + 0.009 × MASTERY[4] of source)% |
-  | 3 | 16 s | min(20.3, 2.7 + 0.011733 × MASTERY[4] of source)% |
-  | 4 | 16 s | min(24.3, 2.7 + 0.0144 × MASTERY[4] of source)% |
-  | 5 | 16 s | min(27, 2.7 + 0.0162 × MASTERY[4] of source)% |
+  | 1 | 16 s | min(13.5, 2.7 + 0.0072 × base MASTERY of source)% |
+  | 2 | 16 s | min(16.2, 2.7 + 0.009 × base MASTERY of source)% |
+  | 3 | 16 s | min(20.3, 2.7 + 0.011733 × base MASTERY of source)% |
+  | 4 | 16 s | min(24.3, 2.7 + 0.0144 × base MASTERY of source)% |
+  | 5 | 16 s | min(27, 2.7 + 0.0162 × base MASTERY of source)% |
 
   <details><summary>raw data</summary>
 
@@ -174,11 +174,11 @@ Increases its Wind partner's EX Power and grants the party 1 Wind Mark. Then att
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 232.7% of ATK[0] of self |
-  | 2 | none | 279.2% of ATK[0] of self |
-  | 3 | none | 349% of ATK[0] of self |
-  | 4 | none | 418.8% of ATK[0] of self |
-  | 5 | none | 465.4% of ATK[0] of self |
+  | 1 | none | 232.7% of current ATK of self |
+  | 2 | none | 279.2% of current ATK of self |
+  | 3 | none | 349% of current ATK of self |
+  | 4 | none | 418.8% of current ATK of self |
+  | 5 | none | 465.4% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -247,18 +247,18 @@ Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing
 
 **Cooldown in battle:** 26 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Eye of the Wind God - large tornado damage — 5% Attack*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 9.2% of ATK[0] of self |
-  | 2 | none | 11% of ATK[0] of self |
-  | 3 | none | 13.8% of ATK[0] of self |
-  | 4 | none | 16.5% of ATK[0] of self |
-  | 5 | none | 18.4% of ATK[0] of self |
+  | 1 | none | 9.2% of current ATK of self |
+  | 2 | none | 11% of current ATK of self |
+  | 3 | none | 13.8% of current ATK of self |
+  | 4 | none | 16.5% of current ATK of self |
+  | 5 | none | 18.4% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -283,11 +283,11 @@ Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 12.2% of ATK[0] of self |
-  | 2 | none | 14.7% of ATK[0] of self |
-  | 3 | none | 18.4% of ATK[0] of self |
-  | 4 | none | 22% of ATK[0] of self |
-  | 5 | none | 24.5% of ATK[0] of self |
+  | 1 | none | 12.2% of current ATK of self |
+  | 2 | none | 14.7% of current ATK of self |
+  | 3 | none | 18.4% of current ATK of self |
+  | 4 | none | 22% of current ATK of self |
+  | 5 | none | 24.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -325,18 +325,18 @@ Fires 3 bursts of light at enemies, dealing Light DMG.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] - Pet damage - Light Missile*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17.5% of ATK[0] of self |
-  | 2 | none | 21% of ATK[0] of self |
-  | 3 | none | 26.2% of ATK[0] of self |
-  | 4 | none | 31.5% of ATK[0] of self |
-  | 5 | none | 35% of ATK[0] of self |
+  | 1 | none | 17.5% of current ATK of self |
+  | 2 | none | 21% of current ATK of self |
+  | 3 | none | 26.2% of current ATK of self |
+  | 4 | none | 31.5% of current ATK of self |
+  | 5 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -376,18 +376,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -417,7 +417,7 @@ Passive: While mounted, increases this Kibo's Movement Speed by 5% every 10s. Ma
 
 > Passive: While mounted, increases this Kibo's Movement Speed by 5% every 10s. Max 3 stacks. Dismounting removes the effect.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Butterfly Shadow Tracking - Trigger*
@@ -551,14 +551,14 @@ Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -606,7 +606,7 @@ After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7
 
 > After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7% for 30s. Max 6 stacks.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Active Phosphor Powder — After casting a skill, Kibo and partner character ATK increases by 2%, stacking up to 6 times, lasting 30s.*
@@ -651,7 +651,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 
 > When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for 16s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): On entry, ATK increased by 30% for 5s.*

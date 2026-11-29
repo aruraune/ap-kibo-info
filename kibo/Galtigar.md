@@ -26,7 +26,7 @@ Increases this Kibo's CRIT Rate and repeatedly attacks enemies, dealing Ice DMG.
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
@@ -107,11 +107,11 @@ Increases this Kibo's CRIT Rate and repeatedly attacks enemies, dealing Ice DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 85% of ATK[0] of self |
-  | 2 | none | 102% of ATK[0] of self |
-  | 3 | none | 127.5% of ATK[0] of self |
-  | 4 | none | 153% of ATK[0] of self |
-  | 5 | none | 170% of ATK[0] of self |
+  | 1 | none | 85% of current ATK of self |
+  | 2 | none | 102% of current ATK of self |
+  | 3 | none | 127.5% of current ATK of self |
+  | 4 | none | 153% of current ATK of self |
+  | 5 | none | 170% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -153,11 +153,11 @@ Increases this Kibo's CRIT Rate and repeatedly attacks enemies, dealing Ice DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 113.4% of ATK[0] of self |
-  | 2 | none | 136% of ATK[0] of self |
-  | 3 | none | 170% of ATK[0] of self |
-  | 4 | none | 204% of ATK[0] of self |
-  | 5 | none | 226.7% of ATK[0] of self |
+  | 1 | none | 113.4% of current ATK of self |
+  | 2 | none | 136% of current ATK of self |
+  | 3 | none | 170% of current ATK of self |
+  | 4 | none | 204% of current ATK of self |
+  | 5 | none | 226.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -182,11 +182,11 @@ Increases this Kibo's CRIT Rate and repeatedly attacks enemies, dealing Ice DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 141.7% of ATK[0] of self |
-  | 2 | none | 170% of ATK[0] of self |
-  | 3 | none | 212.5% of ATK[0] of self |
-  | 4 | none | 255% of ATK[0] of self |
-  | 5 | none | 283.4% of ATK[0] of self |
+  | 1 | none | 141.7% of current ATK of self |
+  | 2 | none | 170% of current ATK of self |
+  | 3 | none | 212.5% of current ATK of self |
+  | 4 | none | 255% of current ATK of self |
+  | 5 | none | 283.4% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -245,11 +245,11 @@ Increases this Kibo's CRIT Rate and repeatedly attacks enemies, dealing Ice DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 75.6% of ATK[0] of self |
-  | 2 | none | 90.7% of ATK[0] of self |
-  | 3 | none | 113.3% of ATK[0] of self |
-  | 4 | none | 136% of ATK[0] of self |
-  | 5 | none | 151.1% of ATK[0] of self |
+  | 1 | none | 75.6% of current ATK of self |
+  | 2 | none | 90.7% of current ATK of self |
+  | 3 | none | 113.3% of current ATK of self |
+  | 4 | none | 136% of current ATK of self |
+  | 5 | none | 151.1% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -306,18 +306,18 @@ Slashes ahead, dealing Ice DMG to enemies in range.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ice Blade Slash - damage — 35%-ice attribute-physical*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 13.1% of ATK[0] of self |
-  | 2 | none | 15.7% of ATK[0] of self |
-  | 3 | none | 19.7% of ATK[0] of self |
-  | 4 | none | 23.6% of ATK[0] of self |
-  | 5 | none | 26.2% of ATK[0] of self |
+  | 1 | none | 13.1% of current ATK of self |
+  | 2 | none | 15.7% of current ATK of self |
+  | 3 | none | 19.7% of current ATK of self |
+  | 4 | none | 23.6% of current ATK of self |
+  | 5 | none | 26.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -372,18 +372,18 @@ Creates a line of ice spikes toward the enemy, dealing Ice DMG on hit.
 
 **Cooldown in battle:** 16 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ice Spike Path - multi-hit damage on spawn — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 11.4% of ATK[0] of self |
-  | 2 | none | 13.6% of ATK[0] of self |
-  | 3 | none | 17% of ATK[0] of self |
-  | 4 | none | 20.5% of ATK[0] of self |
-  | 5 | none | 22.7% of ATK[0] of self |
+  | 1 | none | 11.4% of current ATK of self |
+  | 2 | none | 13.6% of current ATK of self |
+  | 3 | none | 17% of current ATK of self |
+  | 4 | none | 20.5% of current ATK of self |
+  | 5 | none | 22.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -425,11 +425,11 @@ Creates a line of ice spikes toward the enemy, dealing Ice DMG on hit.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 51.1% of ATK[0] of self |
-  | 2 | none | 61.4% of ATK[0] of self |
-  | 3 | none | 76.7% of ATK[0] of self |
-  | 4 | none | 92% of ATK[0] of self |
-  | 5 | none | 102.3% of ATK[0] of self |
+  | 1 | none | 51.1% of current ATK of self |
+  | 2 | none | 61.4% of current ATK of self |
+  | 3 | none | 76.7% of current ATK of self |
+  | 4 | none | 92% of current ATK of self |
+  | 5 | none | 102.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -469,18 +469,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive - Galtigar Break — 20%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -516,7 +516,7 @@ Leaps forward and triggers an icy explosion on landing, freezing the ground and 
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -549,7 +549,7 @@ Leaps forward and triggers an icy explosion on landing, freezing the ground and 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 109.9% of ATK[0] of self |
+  | 1 | none | 109.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -579,7 +579,7 @@ Leaps forward and triggers an icy explosion on landing, freezing the ground and 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 171% of ATK[0] of self |
+  | 1 | none | 171% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -618,14 +618,14 @@ Ice Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -651,14 +651,14 @@ id `700106`
 
 **Cooldown in battle:** 2 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -714,7 +714,7 @@ Increases CRIT DMG by 32% when dealing DMG to Broken enemies.
 
 > Increases CRIT DMG by 32% when dealing DMG to Broken enemies.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): When attacking a Break enemy, crit damage increased 20%*

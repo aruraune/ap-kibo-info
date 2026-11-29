@@ -26,18 +26,18 @@ Deals Fire DMG to enemies and increases their Fire DMG Taken.
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Ultimate damage - ground slam*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 148% of ATK[0] of self |
-  | 2 | none | 177.6% of ATK[0] of self |
-  | 3 | none | 222% of ATK[0] of self |
-  | 4 | none | 266.4% of ATK[0] of self |
-  | 5 | none | 296% of ATK[0] of self |
+  | 1 | none | 148% of current ATK of self |
+  | 2 | none | 177.6% of current ATK of self |
+  | 3 | none | 222% of current ATK of self |
+  | 4 | none | 266.4% of current ATK of self |
+  | 5 | none | 296% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -62,11 +62,11 @@ Deals Fire DMG to enemies and increases their Fire DMG Taken.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | max(-750, -150 − 40% of MASTERY[4] of source) |
-  | 2 | 16 s | max(-900, -150 − 50% of MASTERY[4] of source) |
-  | 3 | 16 s | max(-1130, -150 − 65.33% of MASTERY[4] of source) |
-  | 4 | 16 s | max(-1350, -150 − 80% of MASTERY[4] of source) |
-  | 5 | 16 s | max(-1500, -150 − 90% of MASTERY[4] of source) |
+  | 1 | 16 s | max(-750, -150 − 40% of base MASTERY of source) |
+  | 2 | 16 s | max(-900, -150 − 50% of base MASTERY of source) |
+  | 3 | 16 s | max(-1130, -150 − 65.33% of base MASTERY of source) |
+  | 4 | 16 s | max(-1350, -150 − 80% of base MASTERY of source) |
+  | 5 | 16 s | max(-1500, -150 − 90% of base MASTERY of source) |
 
   <details><summary>raw data</summary>
 
@@ -108,11 +108,11 @@ Deals Fire DMG to enemies and increases their Fire DMG Taken.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 197.3% of ATK[0] of self |
-  | 2 | none | 236.8% of ATK[0] of self |
-  | 3 | none | 296% of ATK[0] of self |
-  | 4 | none | 355.2% of ATK[0] of self |
-  | 5 | none | 394.6% of ATK[0] of self |
+  | 1 | none | 197.3% of current ATK of self |
+  | 2 | none | 236.8% of current ATK of self |
+  | 3 | none | 296% of current ATK of self |
+  | 4 | none | 355.2% of current ATK of self |
+  | 5 | none | 394.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -224,7 +224,7 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
 
 **Cooldown in battle:** 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
@@ -248,11 +248,11 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.9% of ATK[0] of self |
-  | 2 | none | 13.1% of ATK[0] of self |
-  | 3 | none | 16.4% of ATK[0] of self |
-  | 4 | none | 19.7% of ATK[0] of self |
-  | 5 | none | 21.9% of ATK[0] of self |
+  | 1 | none | 10.9% of current ATK of self |
+  | 2 | none | 13.1% of current ATK of self |
+  | 3 | none | 16.4% of current ATK of self |
+  | 4 | none | 19.7% of current ATK of self |
+  | 5 | none | 21.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -290,7 +290,7 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
 **Cooldown in battle:** 6 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
@@ -331,11 +331,11 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 52.4% of ATK[0] of self |
-  | 2 | none | 62.9% of ATK[0] of self |
-  | 3 | none | 78.7% of ATK[0] of self |
-  | 4 | none | 94.4% of ATK[0] of self |
-  | 5 | none | 104.9% of ATK[0] of self |
+  | 1 | none | 52.4% of current ATK of self |
+  | 2 | none | 62.9% of current ATK of self |
+  | 3 | none | 78.7% of current ATK of self |
+  | 4 | none | 94.4% of current ATK of self |
+  | 5 | none | 104.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -375,18 +375,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] pet combo skill damage + break bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -418,14 +418,14 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -501,7 +501,7 @@ Gaining a Mark restores 1 Energy to this Kibo.
 
 > Gaining a Mark restores 1 Energy to this Kibo.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Soul Burn — When obtaining a mark, own energy increases by 5*

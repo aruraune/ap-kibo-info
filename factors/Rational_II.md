@@ -16,7 +16,7 @@ When this Kibo's HP drops below 50%, restores 4.9% of each ally's Max HP to that
 
 > When this Kibo's HP drops below 50%, restores 4.9% of each ally's Max HP to that ally. Once per battle (1 time).
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Heal - Shared Healing II - Enter Battle Trigger — When own HP is below 50%, all allies recover 20% max HP; (once per battle)*
@@ -54,7 +54,7 @@ When this Kibo's HP drops below 50%, restores 4.9% of each ally's Max HP to that
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 4.9% of MAXHP[0] of target |
+  | 1 | none | 4.9% of current Max HP of target |
 
   <details><summary>raw data</summary>
 

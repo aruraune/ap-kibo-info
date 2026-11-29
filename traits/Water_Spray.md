@@ -10,7 +10,7 @@ After using a Kibo Special Skill, increases Water DMG dealt by all allies by 2.9
 
 > After using a Kibo Special Skill, increases Water DMG dealt by all allies by 2.9%, up to 29%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wet weather — After using a special skill, the whole team's Water-type damage increases by 2%, up to a maximum of 20%.*

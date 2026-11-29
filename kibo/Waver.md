@@ -26,7 +26,7 @@ Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple t
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -50,11 +50,11 @@ Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple t
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 188.2% of ATK[0] of self |
-  | 2 | none | 225.8% of ATK[0] of self |
-  | 3 | none | 282.3% of ATK[0] of self |
-  | 4 | none | 338.7% of ATK[0] of self |
-  | 5 | none | 376.4% of ATK[0] of self |
+  | 1 | none | 188.2% of current ATK of self |
+  | 2 | none | 225.8% of current ATK of self |
+  | 3 | none | 282.3% of current ATK of self |
+  | 4 | none | 338.7% of current ATK of self |
+  | 5 | none | 376.4% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -79,11 +79,11 @@ Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple t
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 282.3% of ATK[0] of self |
-  | 2 | none | 338.7% of ATK[0] of self |
-  | 3 | none | 423.4% of ATK[0] of self |
-  | 4 | none | 508.1% of ATK[0] of self |
-  | 5 | none | 564.5% of ATK[0] of self |
+  | 1 | none | 282.3% of current ATK of self |
+  | 2 | none | 338.7% of current ATK of self |
+  | 3 | none | 423.4% of current ATK of self |
+  | 4 | none | 508.1% of current ATK of self |
+  | 5 | none | 564.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -108,11 +108,11 @@ Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple t
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 376.4% of ATK[0] of self |
-  | 2 | none | 451.6% of ATK[0] of self |
-  | 3 | none | 564.5% of ATK[0] of self |
-  | 4 | none | 677.4% of ATK[0] of self |
-  | 5 | none | 752.7% of ATK[0] of self |
+  | 1 | none | 376.4% of current ATK of self |
+  | 2 | none | 451.6% of current ATK of self |
+  | 3 | none | 564.5% of current ATK of self |
+  | 4 | none | 677.4% of current ATK of self |
+  | 5 | none | 752.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -137,11 +137,11 @@ Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple t
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 282.3% of ATK[0] of self |
-  | 2 | none | 338.7% of ATK[0] of self |
-  | 3 | none | 423.4% of ATK[0] of self |
-  | 4 | none | 508.1% of ATK[0] of self |
-  | 5 | none | 564.5% of ATK[0] of self |
+  | 1 | none | 282.3% of current ATK of self |
+  | 2 | none | 338.7% of current ATK of self |
+  | 3 | none | 423.4% of current ATK of self |
+  | 4 | none | 508.1% of current ATK of self |
+  | 5 | none | 564.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -255,7 +255,7 @@ Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
@@ -279,11 +279,11 @@ Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 8.7% of ATK[0] of self |
-  | 2 | none | 10.5% of ATK[0] of self |
-  | 3 | none | 13.1% of ATK[0] of self |
-  | 4 | none | 15.7% of ATK[0] of self |
-  | 5 | none | 17.5% of ATK[0] of self |
+  | 1 | none | 8.7% of current ATK of self |
+  | 2 | none | 10.5% of current ATK of self |
+  | 3 | none | 13.1% of current ATK of self |
+  | 4 | none | 15.7% of current ATK of self |
+  | 5 | none | 17.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -321,18 +321,18 @@ Creates a bubble near the enemy. It explodes on hit, dealing Water DMG and reduc
 
 **Cooldown in battle:** 10 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Bubble Mine L2 - damage — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.2% of ATK[0] of self |
-  | 2 | none | 8.6% of ATK[0] of self |
-  | 3 | none | 10.8% of ATK[0] of self |
-  | 4 | none | 13% of ATK[0] of self |
-  | 5 | none | 14.4% of ATK[0] of self |
+  | 1 | none | 7.2% of current ATK of self |
+  | 2 | none | 8.6% of current ATK of self |
+  | 3 | none | 10.8% of current ATK of self |
+  | 4 | none | 13% of current ATK of self |
+  | 5 | none | 14.4% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -391,18 +391,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet Wave Beaver combo skill (break) damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -434,14 +434,14 @@ Water Element Puzzle Skill
 
 **Cooldown in battle:** 4.5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -513,7 +513,7 @@ Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% fo
 
 > Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% for 16s. Max 5 stacks.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): For each Water mark, ATK and break increase by 10%*

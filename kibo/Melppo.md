@@ -28,7 +28,7 @@ Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -52,11 +52,11 @@ Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 610.8% of ATK[0] of self |
-  | 2 | none | 733% of ATK[0] of self |
-  | 3 | none | 916.2% of ATK[0] of self |
-  | 4 | none | 1099.4% of ATK[0] of self |
-  | 5 | none | 1221.6% of ATK[0] of self |
+  | 1 | none | 610.8% of current ATK of self |
+  | 2 | none | 733% of current ATK of self |
+  | 3 | none | 916.2% of current ATK of self |
+  | 4 | none | 1099.4% of current ATK of self |
+  | 5 | none | 1221.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -227,11 +227,11 @@ Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 67.9% of ATK[0] of self |
-  | 2 | none | 81.4% of ATK[0] of self |
-  | 3 | none | 101.8% of ATK[0] of self |
-  | 4 | none | 122.2% of ATK[0] of self |
-  | 5 | none | 135.7% of ATK[0] of self |
+  | 1 | none | 67.9% of current ATK of self |
+  | 2 | none | 81.4% of current ATK of self |
+  | 3 | none | 101.8% of current ATK of self |
+  | 4 | none | 122.2% of current ATK of self |
+  | 5 | none | 135.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -271,18 +271,18 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
 **Cooldown in battle:** 10 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Split Great Fireball - Collision Damage — 25%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.5% of ATK[0] of self |
-  | 2 | none | 12.6% of ATK[0] of self |
-  | 3 | none | 15.7% of ATK[0] of self |
-  | 4 | none | 18.9% of ATK[0] of self |
-  | 5 | none | 21% of ATK[0] of self |
+  | 1 | none | 10.5% of current ATK of self |
+  | 2 | none | 12.6% of current ATK of self |
+  | 3 | none | 15.7% of current ATK of self |
+  | 4 | none | 18.9% of current ATK of self |
+  | 5 | none | 21% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -341,11 +341,11 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 13.1% of ATK[0] of self |
-  | 2 | none | 15.7% of ATK[0] of self |
-  | 3 | none | 19.7% of ATK[0] of self |
-  | 4 | none | 23.6% of ATK[0] of self |
-  | 5 | none | 26.2% of ATK[0] of self |
+  | 1 | none | 13.1% of current ATK of self |
+  | 2 | none | 15.7% of current ATK of self |
+  | 3 | none | 19.7% of current ATK of self |
+  | 4 | none | 23.6% of current ATK of self |
+  | 5 | none | 26.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -370,11 +370,11 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 13.1% of ATK[0] of self |
-  | 2 | none | 15.7% of ATK[0] of self |
-  | 3 | none | 19.7% of ATK[0] of self |
-  | 4 | none | 23.6% of ATK[0] of self |
-  | 5 | none | 26.2% of ATK[0] of self |
+  | 1 | none | 13.1% of current ATK of self |
+  | 2 | none | 15.7% of current ATK of self |
+  | 3 | none | 19.7% of current ATK of self |
+  | 4 | none | 23.6% of current ATK of self |
+  | 5 | none | 26.2% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -399,11 +399,11 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 15.7% of ATK[0] of self |
-  | 2 | none | 18.9% of ATK[0] of self |
-  | 3 | none | 23.6% of ATK[0] of self |
-  | 4 | none | 28.3% of ATK[0] of self |
-  | 5 | none | 31.5% of ATK[0] of self |
+  | 1 | none | 15.7% of current ATK of self |
+  | 2 | none | 18.9% of current ATK of self |
+  | 3 | none | 23.6% of current ATK of self |
+  | 4 | none | 28.3% of current ATK of self |
+  | 5 | none | 31.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -445,11 +445,11 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
-  | 2 | none | 42% of ATK[0] of self |
-  | 3 | none | 52.4% of ATK[0] of self |
-  | 4 | none | 62.9% of ATK[0] of self |
-  | 5 | none | 69.9% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
+  | 2 | none | 42% of current ATK of self |
+  | 3 | none | 52.4% of current ATK of self |
+  | 4 | none | 62.9% of current ATK of self |
+  | 5 | none | 69.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -506,7 +506,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Freeze Frame** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet combo attack freeze frame*
@@ -530,11 +530,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -566,14 +566,14 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -645,7 +645,7 @@ Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
 > Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Eagle Eye — Own crit rate increased by 25%, toughness break efficiency increased by 25%*

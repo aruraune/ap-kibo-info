@@ -10,7 +10,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 
 > Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1 stack, plus 0.2% for every 100 base EX Power the inflicter has. The bonus per 1 stack is capped at 3% and lasts 16s. At 9 stacks, grants "Interwoven Bonds", increasing Fire DMG dealt by an additional 5%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bond - Trigger — After casting ultimate or normal skill, stack 1 layer of [Bond]*
@@ -49,7 +49,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -1 (as stored) | min(300, 30 + 18% of MASTERY[4] of source) |
+  | 1 | -1 (as stored) | min(300, 30 + 18% of base MASTERY of source) |
 
   <details><summary>raw data</summary>
 

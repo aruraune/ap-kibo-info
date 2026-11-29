@@ -26,18 +26,18 @@ Hits enemies repeatedly for Light DMG and launches them into the air. Then drops
 
 **Cooldown in battle:** 18 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Yellow Albi Ram — 20%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 183.2% of ATK[0] of self |
-  | 2 | none | 219.9% of ATK[0] of self |
-  | 3 | none | 274.9% of ATK[0] of self |
-  | 4 | none | 329.8% of ATK[0] of self |
-  | 5 | none | 366.5% of ATK[0] of self |
+  | 1 | none | 183.2% of current ATK of self |
+  | 2 | none | 219.9% of current ATK of self |
+  | 3 | none | 274.9% of current ATK of self |
+  | 4 | none | 329.8% of current ATK of self |
+  | 5 | none | 366.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -96,11 +96,11 @@ Hits enemies repeatedly for Light DMG and launches them into the air. Then drops
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 183.2% of ATK[0] of self |
-  | 2 | none | 219.9% of ATK[0] of self |
-  | 3 | none | 274.9% of ATK[0] of self |
-  | 4 | none | 329.8% of ATK[0] of self |
-  | 5 | none | 366.5% of ATK[0] of self |
+  | 1 | none | 183.2% of current ATK of self |
+  | 2 | none | 219.9% of current ATK of self |
+  | 3 | none | 274.9% of current ATK of self |
+  | 4 | none | 329.8% of current ATK of self |
+  | 5 | none | 366.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -193,11 +193,11 @@ Hits enemies repeatedly for Light DMG and launches them into the air. Then drops
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 183.2% of ATK[0] of self |
-  | 2 | none | 219.9% of ATK[0] of self |
-  | 3 | none | 274.9% of ATK[0] of self |
-  | 4 | none | 329.8% of ATK[0] of self |
-  | 5 | none | 366.5% of ATK[0] of self |
+  | 1 | none | 183.2% of current ATK of self |
+  | 2 | none | 219.9% of current ATK of self |
+  | 3 | none | 274.9% of current ATK of self |
+  | 4 | none | 329.8% of current ATK of self |
+  | 5 | none | 366.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -239,11 +239,11 @@ Hits enemies repeatedly for Light DMG and launches them into the air. Then drops
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 152.7% of ATK[0] of self |
-  | 2 | none | 183.2% of ATK[0] of self |
-  | 3 | none | 229.1% of ATK[0] of self |
-  | 4 | none | 274.9% of ATK[0] of self |
-  | 5 | none | 305.4% of ATK[0] of self |
+  | 1 | none | 152.7% of current ATK of self |
+  | 2 | none | 183.2% of current ATK of self |
+  | 3 | none | 229.1% of current ATK of self |
+  | 4 | none | 274.9% of current ATK of self |
+  | 5 | none | 305.4% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -338,18 +338,18 @@ Fires 3 bursts of light at enemies, dealing Light DMG.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] - Pet damage - Light Missile*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17.5% of ATK[0] of self |
-  | 2 | none | 21% of ATK[0] of self |
-  | 3 | none | 26.2% of ATK[0] of self |
-  | 4 | none | 31.5% of ATK[0] of self |
-  | 5 | none | 35% of ATK[0] of self |
+  | 1 | none | 17.5% of current ATK of self |
+  | 2 | none | 21% of current ATK of self |
+  | 3 | none | 26.2% of current ATK of self |
+  | 4 | none | 31.5% of current ATK of self |
+  | 5 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -387,18 +387,18 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] - Kibo damage - light orb*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.9% of ATK[0] of self |
-  | 2 | none | 26.2% of ATK[0] of self |
-  | 3 | none | 32.8% of ATK[0] of self |
-  | 4 | none | 39.3% of ATK[0] of self |
-  | 5 | none | 43.7% of ATK[0] of self |
+  | 1 | none | 21.9% of current ATK of self |
+  | 2 | none | 26.2% of current ATK of self |
+  | 3 | none | 32.8% of current ATK of self |
+  | 4 | none | 39.3% of current ATK of self |
+  | 5 | none | 43.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -455,18 +455,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet Yellow Duck Combo Skill (Break) Damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -500,14 +500,14 @@ Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -579,7 +579,7 @@ When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect"
 
 > When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect", increasing the DMG of this use of the skill by 20%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trigger*

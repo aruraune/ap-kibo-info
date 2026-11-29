@@ -26,7 +26,7 @@ Summons a beam of Wood energy, dealing Wood DMG to enemies in the target area. A
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -160,11 +160,11 @@ Summons a beam of Wood energy, dealing Wood DMG to enemies in the target area. A
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(450, 90 + 5.14% of CRI[4] of source) |
-  | 2 | 16 s | min(540, 90 + 6.43% of CRI[4] of source) |
-  | 3 | 16 s | min(680, 90 + 8.43% of CRI[4] of source) |
-  | 4 | 16 s | min(810, 90 + 10.29% of CRI[4] of source) |
-  | 5 | 16 s | min(900, 90 + 11.57% of CRI[4] of source) |
+  | 1 | 16 s | min(450, 90 + 5.14% of base Crit Rate of source) |
+  | 2 | 16 s | min(540, 90 + 6.43% of base Crit Rate of source) |
+  | 3 | 16 s | min(680, 90 + 8.43% of base Crit Rate of source) |
+  | 4 | 16 s | min(810, 90 + 10.29% of base Crit Rate of source) |
+  | 5 | 16 s | min(900, 90 + 11.57% of base Crit Rate of source) |
 
   <details><summary>raw data</summary>
 
@@ -189,11 +189,11 @@ Summons a beam of Wood energy, dealing Wood DMG to enemies in the target area. A
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 5.4% of ATK[0] of self |
-  | 2 | none | 6.5% of ATK[0] of self |
-  | 3 | none | 8.1% of ATK[0] of self |
-  | 4 | none | 9.7% of ATK[0] of self |
-  | 5 | none | 10.8% of ATK[0] of self |
+  | 1 | none | 5.4% of current ATK of self |
+  | 2 | none | 6.5% of current ATK of self |
+  | 3 | none | 8.1% of current ATK of self |
+  | 4 | none | 9.7% of current ATK of self |
+  | 5 | none | 10.8% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -233,18 +233,18 @@ Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Energy Orb Rework - damage — 12.5% - Wood attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.9% of ATK[0] of self |
-  | 2 | none | 26.2% of ATK[0] of self |
-  | 3 | none | 32.8% of ATK[0] of self |
-  | 4 | none | 39.3% of ATK[0] of self |
-  | 5 | none | 43.7% of ATK[0] of self |
+  | 1 | none | 21.9% of current ATK of self |
+  | 2 | none | 26.2% of current ATK of self |
+  | 3 | none | 32.8% of current ATK of self |
+  | 4 | none | 39.3% of current ATK of self |
+  | 5 | none | 43.7% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -299,18 +299,18 @@ Fires a barrage of seeds ahead, dealing Wood DMG to enemies.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Seed Barrage - damage — 7% - Wood attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 3.6% of ATK[0] of self |
-  | 2 | none | 4.4% of ATK[0] of self |
-  | 3 | none | 5.5% of ATK[0] of self |
-  | 4 | none | 6.6% of ATK[0] of self |
-  | 5 | none | 7.3% of ATK[0] of self |
+  | 1 | none | 3.6% of current ATK of self |
+  | 2 | none | 4.4% of current ATK of self |
+  | 3 | none | 5.5% of current ATK of self |
+  | 4 | none | 6.6% of current ATK of self |
+  | 5 | none | 7.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -350,18 +350,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet Leafo Co-op skill (break) damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -395,14 +395,14 @@ Wood Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -474,7 +474,7 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
 
 > Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all allies' CRIT DMG by 6.5% and EX CRIT Rate by 6.5% for 15s.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Luxurious Fur — Unaffected by abnormal status; after casting a special skill, whole team's crit damage and overlimit crit increased by 15%, lasting 15s*

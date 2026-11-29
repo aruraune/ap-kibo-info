@@ -19,7 +19,7 @@ Increases this Kibo's Fire DMG by 10% and CRIT DMG by 15%.
 - **FIRE_SHOOTDMGUP +1000** (火属性伤害增幅) — `skillsub_attrup` `52#1000`
 - **CRI_DMG +1500** (暴击伤害) — `skillsub_attrup` `8#1500`
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning Mastery — When holding 3 or more Fire Tuning Sigils, All Damage +30%*

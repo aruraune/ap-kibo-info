@@ -16,14 +16,14 @@ Launches a small homing Fireball that deals Fire DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Final] Fireball-Damage — 20% - Fire attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of ATK[0] of self |
+  | 1 | none | 20% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -51,7 +51,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of ATK[0] of self |
+  | 1 | none | 17% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -93,7 +93,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of ATK[0] of self |
+  | 1 | none | 10% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -113,14 +113,14 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of ATK[0] of self |
+  | 1 | none | 160% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -138,7 +138,7 @@ Gathers flames and deals Fire DMG to enemies. While "Interwoven Bonds" is active
 
 > Condenses 1 spiritfox flame to attack enemies, dealing up to 60% of ATK as Fire DMG. While "Gathered Bonds" is active, fires 2 additional spiritfox flames for up to 120% of ATK as Fire DMG. "Gathered Bonds": Further increases Fire DMG dealt by 20%.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
@@ -158,7 +158,7 @@ Gathers flames and deals Fire DMG to enemies. While "Interwoven Bonds" is active
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 60% of ATK[0] of self |
+  | 1 | none | 60% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -175,7 +175,7 @@ Gathers flames and deals Fire DMG to enemies. While "Interwoven Bonds" is active
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -197,7 +197,7 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 |---|---|---|
 | 1 | 3% | 20% |
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Immune to Overworld Bond effect*
@@ -219,7 +219,7 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -1 (as stored) | min(300, 30 + 18% of MASTERY[4] of source) |
+  | 1 | -1 (as stored) | min(300, 30 + 18% of base MASTERY of source) |
 
   <details><summary>raw data</summary>
 
@@ -397,7 +397,7 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 

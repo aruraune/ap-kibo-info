@@ -28,7 +28,7 @@ Continuously pulls in enemies, dealing Wind DMG. On hit, gains "Wind Dance". "Wi
 
 **Cooldown in battle:** 30 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -52,11 +52,11 @@ Continuously pulls in enemies, dealing Wind DMG. On hit, gains "Wind Dance". "Wi
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 85.1% of ATK[0] of self |
-  | 2 | none | 102.2% of ATK[0] of self |
-  | 3 | none | 127.7% of ATK[0] of self |
-  | 4 | none | 153.3% of ATK[0] of self |
-  | 5 | none | 170.3% of ATK[0] of self |
+  | 1 | none | 85.1% of current ATK of self |
+  | 2 | none | 102.2% of current ATK of self |
+  | 3 | none | 127.7% of current ATK of self |
+  | 4 | none | 153.3% of current ATK of self |
+  | 5 | none | 170.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -235,11 +235,11 @@ Continuously pulls in enemies, dealing Wind DMG. On hit, gains "Wind Dance". "Wi
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 48.7% of ATK[0] of self |
-  | 2 | none | 58.4% of ATK[0] of self |
-  | 3 | none | 73% of ATK[0] of self |
-  | 4 | none | 87.6% of ATK[0] of self |
-  | 5 | none | 97.3% of ATK[0] of self |
+  | 1 | none | 48.7% of current ATK of self |
+  | 2 | none | 58.4% of current ATK of self |
+  | 3 | none | 73% of current ATK of self |
+  | 4 | none | 87.6% of current ATK of self |
+  | 5 | none | 97.3% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -296,18 +296,18 @@ Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing
 
 **Cooldown in battle:** 26 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Eye of the Wind God - large tornado damage — 5% Attack*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 9.2% of ATK[0] of self |
-  | 2 | none | 11% of ATK[0] of self |
-  | 3 | none | 13.8% of ATK[0] of self |
-  | 4 | none | 16.5% of ATK[0] of self |
-  | 5 | none | 18.4% of ATK[0] of self |
+  | 1 | none | 9.2% of current ATK of self |
+  | 2 | none | 11% of current ATK of self |
+  | 3 | none | 13.8% of current ATK of self |
+  | 4 | none | 16.5% of current ATK of self |
+  | 5 | none | 18.4% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -332,11 +332,11 @@ Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 12.2% of ATK[0] of self |
-  | 2 | none | 14.7% of ATK[0] of self |
-  | 3 | none | 18.4% of ATK[0] of self |
-  | 4 | none | 22% of ATK[0] of self |
-  | 5 | none | 24.5% of ATK[0] of self |
+  | 1 | none | 12.2% of current ATK of self |
+  | 2 | none | 14.7% of current ATK of self |
+  | 3 | none | 18.4% of current ATK of self |
+  | 4 | none | 22% of current ATK of self |
+  | 5 | none | 24.5% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -374,7 +374,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
@@ -398,11 +398,11 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of ATK[0] of self |
-  | 2 | none | 8.7% of ATK[0] of self |
-  | 3 | none | 10.9% of ATK[0] of self |
-  | 4 | none | 13.1% of ATK[0] of self |
-  | 5 | none | 14.6% of ATK[0] of self |
+  | 1 | none | 7.3% of current ATK of self |
+  | 2 | none | 8.7% of current ATK of self |
+  | 3 | none | 10.9% of current ATK of self |
+  | 4 | none | 13.1% of current ATK of self |
+  | 5 | none | 14.6% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -442,18 +442,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of ATK[0] of self |
-  | 2 | none | 351.6% of ATK[0] of self |
-  | 3 | none | 452% of ATK[0] of self |
-  | 4 | none | 552.5% of ATK[0] of self |
-  | 5 | none | 652.9% of ATK[0] of self |
+  | 1 | none | 251.1% of current ATK of self |
+  | 2 | none | 351.6% of current ATK of self |
+  | 3 | none | 452% of current ATK of self |
+  | 4 | none | 552.5% of current ATK of self |
+  | 5 | none | 652.9% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -489,7 +489,7 @@ Dismounts on activation. Gathers a whirlwind that pulls in nearby enemies for 2.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -509,7 +509,7 @@ Dismounts on activation. Gathers a whirlwind that pulls in nearby enemies for 2.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 45% of ATK[0] of self |
+  | 1 | none | 45% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -537,7 +537,7 @@ Dismounts on activation. Gathers a whirlwind that pulls in nearby enemies for 2.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 88.8% of ATK[0] of self |
+  | 1 | none | 88.8% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -618,14 +618,14 @@ Water Element Puzzle Skill
 
 **Cooldown in battle:** 4.5 s
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of ATK[0] of self |
+  | 1 | none | 35% of current ATK of self |
 
   <details><summary>raw data</summary>
 
@@ -673,7 +673,7 @@ Gaining a Mark restores 1 Energy to this Kibo.
 
 > Gaining a Mark restores 1 Energy to this Kibo.
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Soul Burn — When obtaining a mark, own energy increases by 5*
@@ -717,7 +717,7 @@ Critical hits inflict "Laceration" on enemies, dealing Non-elemental DMG equal t
 
 > Critical hits inflict "Laceration" on enemies, dealing Non-elemental DMG equal to 2% of ATK every 1s (max 3 stacks, lasts 30s).
 
-**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
+**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Blade Tail — On crit, apply Bleed to the target, dealing 20% of ATK as non-elemental true damage, lasting 15s, stacking up to 3 times;*
