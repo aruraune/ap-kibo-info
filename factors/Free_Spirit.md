@@ -16,21 +16,41 @@ Increases the Wind DMG of this Kibo and its partner by 20%.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `536017001` **ChangeProperty** — 风灵急速 (自身及搭档风属性伤害+10%) · maxCount -1, combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Wind Spirit Haste — Wind damage of self and partner +10%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 3.2 s | `2000` | `1#2000\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 3.2 s | 2000 |
 
-- `536017002` **ChangeProperty** — 风灵急速 (自身及搭档移动速度+10%) · maxCount -1, combineType Cover, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 3.2 s | `0` | `1#0\|2#0` |
+  element `536017001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#2000\|2#0`
+
+  </details>
+
+- **SPEED_RATIO flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Wind Spirit Haste — Movement speed of self and partner +10%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 3.2 s | 0 |
+
+  <details><summary>raw data</summary>
+
+  element `536017002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#0\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

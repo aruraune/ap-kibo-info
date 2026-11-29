@@ -26,29 +26,63 @@ Restores HP to all allies and Energy to Wind allies. Also grants all allies 1 Wi
 
 **Cooldown in battle:** 24 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500368000` **Sp** — 【正式】专属1-增加能量 · combineType Cover, combineNumber 1, elementType SpElement
+- **Sp** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Exclusive 1-Energy gain*
 
-  | Lv | duration |  | valueParam |
+  | Lv | duration |  |
+  |---|---|
+  | 1 | none |  |
+  | 2 | none |  |
+  | 3 | none |  |
+  | 4 | none |  |
+  | 5 | none |  |
+
+  <details><summary>raw data</summary>
+
+  element `500368000` (ConfigTSpElementParams) · combineType Cover, combineNumber 1, elementType SpElement
+
+  Lv1: valueParam `1#6000\|2#0\|7#10000`
+
+  Lv2: valueParam `1#7000\|2#0\|7#10000`
+
+  Lv3: valueParam `1#8000\|2#0\|7#10000`
+
+  Lv4: valueParam `1#9000\|2#0\|7#10000`
+
+  Lv5: valueParam `1#10000\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Exclusive-Recovery — 10%*
+
+  | Lv | duration | damage |
   |---|---|---|
-  | 1 | none |  | `1#6000\|2#0\|7#10000` |
-  | 2 | none |  | `1#7000\|2#0\|7#10000` |
-  | 3 | none |  | `1#8000\|2#0\|7#10000` |
-  | 4 | none |  | `1#9000\|2#0\|7#10000` |
-  | 5 | none |  | `1#10000\|2#0\|7#10000` |
+  | 1 | none | 0.9% of MAXHP[0] of self |
+  | 2 | none | 1.1% of MAXHP[0] of self |
+  | 3 | none | 1.3% of MAXHP[0] of self |
+  | 4 | none | 1.6% of MAXHP[0] of self |
+  | 5 | none | 1.8% of MAXHP[0] of self |
 
-- `500368007` **Damage** — 【正式】专属-恢复 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.MAXHP[0]*90)/10000` | `1#90\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.MAXHP[0]*110)/10000` | `1#110\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.MAXHP[0]*130)/10000` | `1#130\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.MAXHP[0]*160)/10000` | `1#160\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.MAXHP[0]*180)/10000` | `1#180\|2#0\|7#10000` |
+  element `500368007` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#90\|2#0\|7#10000`
+
+  Lv2: valueParam `1#110\|2#0\|7#10000`
+
+  Lv3: valueParam `1#130\|2#0\|7#10000`
+
+  Lv4: valueParam `1#160\|2#0\|7#10000`
+
+  Lv5: valueParam `1#180\|2#0\|7#10000`
+
+  </details>
 
 ## Skills
 
@@ -70,19 +104,36 @@ Fires 3 Wind Shots, dealing Wind DMG to enemies.
 
 **Cooldown in battle:** 6 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50406601` **Damage** — 【正式】风散弹-伤害 (70%-风属性) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Wind Shotgun - Damage — 70% - Wind attribute*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(550*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#550\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(660*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#660\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(820*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#820\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(980*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#980\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(1090*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1090\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 5.5% of ATK[0] of self |
+  | 2 | none | 6.6% of ATK[0] of self |
+  | 3 | none | 8.2% of ATK[0] of self |
+  | 4 | none | 9.8% of ATK[0] of self |
+  | 5 | none | 10.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50406601` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#550\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#660\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#820\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#980\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#1090\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ### Double Spiral Wind Shot — Skill
 
@@ -102,31 +153,65 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 
 **Cooldown in battle:** 1 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50406204` **Damage** — 【正式】旋风弹-伤害 (35%-风属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Whirlwind Bullet - Damage — 35% - Wind attribute - Magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(520*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#520\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(630*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#630\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(790*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#790\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(940*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#940\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(1050*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1050\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 5.2% of ATK[0] of self |
+  | 2 | none | 6.3% of ATK[0] of self |
+  | 3 | none | 7.9% of ATK[0] of self |
+  | 4 | none | 9.4% of ATK[0] of self |
+  | 5 | none | 10.5% of ATK[0] of self |
 
-- `50406205` **Damage** — 【正式】旋风弹-爆炸伤害 (17%-风属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(2360*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2360\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(2830*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2830\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(3540*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3540\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(4250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#4250\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(4720*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#4720\|2#0\|3#0\|7#10000` |
+  element `50406204` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#520\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#630\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#790\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#940\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#1050\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Whirlwind Bullet - Explosion Damage — 17%-Wind attribute-Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 23.6% of ATK[0] of self |
+  | 2 | none | 28.3% of ATK[0] of self |
+  | 3 | none | 35.4% of ATK[0] of self |
+  | 4 | none | 42.5% of ATK[0] of self |
+  | 5 | none | 47.2% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50406205` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#2360\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#2830\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#3540\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#4250\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#4720\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Co-op Attack
 
@@ -148,19 +233,36 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500368004` **Damage** — 【正式】宠物合击技能（击破break）伤害 (单次触发，对目标造成[类型]伤害) · combineType Cover, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Pet combo skill (break) damage — Single trigger, deals [type] damage to the target*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(25110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25110\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(35160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35160\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(45200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#45200\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(55250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55250\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(65290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65290\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 251.1% of ATK[0] of self |
+  | 2 | none | 351.6% of ATK[0] of self |
+  | 3 | none | 452% of ATK[0] of self |
+  | 4 | none | 552.5% of ATK[0] of self |
+  | 5 | none | 652.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500368004` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#25110\|2#0\|7#10000`
+
+  Lv2: valueParam `1#35160\|2#0\|7#10000`
+
+  Lv3: valueParam `1#45200\|2#0\|7#10000`
+
+  Lv4: valueParam `1#55250\|2#0\|7#10000`
+
+  Lv5: valueParam `1#65290\|2#0\|7#10000`
+
+  </details>
 
 ## World / fixed-slot skills
 
@@ -260,14 +362,24 @@ After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (ma
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510131302` **ChangeProperty** — 友方单位附加攻击力上升10% · maxCount -1, combineType Coexist, combineNumber 2, attributeID ATK, calculateType Percentage, checkType Away, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **ATK +%** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Allied units gain ATK increased by 10%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 24 s | `200/10000` | `1#200\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 24 s | 2% |
+
+  <details><summary>raw data</summary>
+
+  element `510131302` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Coexist, combineNumber 2, attributeID ATK, calculateType Percentage, checkType Away, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#200\|2#0`
+
+  </details>
 
 - `510131303`: no config asset
 [other Kibo with this trait](../traits/Performer.md)

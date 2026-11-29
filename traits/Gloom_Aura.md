@@ -12,14 +12,24 @@ After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dea
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510131202` **ChangeProperty** — 自身及搭档获得暗属性伤害提升10%，持续15秒。 · maxCount -1, combineType Cover, attributeID DARK_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Self and partner gain 10% Dark damage boost for 15s.*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 15 s | `1400` | `1#1400\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | 1400 |
+
+  <details><summary>raw data</summary>
+
+  element `510131202` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DARK_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#1400\|2#0`
+
+  </details>
 
 ## Kibo with this trait
 

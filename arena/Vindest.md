@@ -34,22 +34,41 @@ Attacks enemies, dealing Wood DMG and inflicting "Bind". "Bind": The target cann
 
 > Summons branches that strike ahead, dealing Wood DMG equal to 342% of ATK to enemies and inflicting "Bind" for 5s. "Bind": The bearer cannot move.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500149005` **Damage** — 【擂台】丛枝繁出-伤害 持续 (5%-木属性-魔法) · combineType Cover, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Branching Bloom - damage over time — 5% - Wood attribute - Magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*34200)/10000` | `1#34200\|2#0\|7#10000` |
-
-- `500149006` **Control** — 【擂台】束缚 控制效果 · combineType Cover, elementType ControlElement
-  - duration ms: formula 11 `A`
-
-  | Lv | duration |  | valueParam |
+  | Lv | duration | damage |
   |---|---|---|
-  | 1 | 5 s |  | `1#5000\|2#0\|7#10000` |
+  | 1 | none | 342% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500149005` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#34200\|2#0\|7#10000`
+
+  </details>
+
+- **Control** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Bind control effect*
+
+  | Lv | duration |  |
+  |---|---|
+  | 1 | 5 s |  |
+
+  <details><summary>raw data</summary>
+
+  element `500149006` (ConfigTControlElementParams) · combineType Cover, elementType ControlElement
+
+  duration: formula 11 `A` (ms)
+
+  Lv1: valueParam `1#5000\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -59,17 +78,36 @@ While on-field, increases the Energy Recovery Efficiency of allied Wood Kibo on 
 
 > While on-field, increases Energy Recovery Efficiency of allied Wood Kibo on the field by 20%. When near defeat, restores 300 Energy to allied Wood Kibo. While off-field, restores 25 own Energy per second.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510201493` **ChangeProperty** — 【擂台】蔓灵偶-能量充盈-加回能效果 (木属性奇波回能效率提升20%) · combineType Overlying, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **SPGETUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Arena] Vine Sprite - Energy Surge - energy regen effect — Wood attribute Kibo energy regen efficiency +20%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 2 s | `2000` | `1#2000\|2#0\|7#10000` |
-
-- `510201494` **Sp** — 【擂台】蔓灵偶-能量充盈-死亡回能 (立即加300点能量) · combineType Cover, elementType SpElement
-
-  | Lv | duration |  | valueParam |
+  | Lv | duration | amount |
   |---|---|---|
-  | 1 | none |  | `1#300\|2#0\|7#10000` |
+  | 1 | 2 s | 2000 |
+
+  <details><summary>raw data</summary>
+
+  element `510201493` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#2000\|2#0\|7#10000`
+
+  </details>
+
+- **Sp** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Vine Sprite - Energy Surge - death energy regen — Instantly gain 300 energy*
+
+  | Lv | duration |  |
+  |---|---|
+  | 1 | none |  |
+
+  <details><summary>raw data</summary>
+
+  element `510201494` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
+
+  Lv1: valueParam `1#300\|2#0\|7#10000`
+
+  </details>

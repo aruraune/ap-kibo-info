@@ -26,19 +26,36 @@ Attacks enemies, dealing Earth DMG and increasing their Break Efficiency Taken.
 
 **Cooldown in battle:** 18 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500468001` **Damage** — 【正式】重岩踩踏-伤害 (35%-地属性-物理) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Heavylo Stomp - Damage — 35% - Earth Attribute - Physical*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*32540)/10000` | `1#32540\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*39050)/10000` | `1#39050\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*48810)/10000` | `1#48810\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*58570)/10000` | `1#58570\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*65080)/10000` | `1#65080\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 325.4% of ATK[0] of self |
+  | 2 | none | 390.5% of ATK[0] of self |
+  | 3 | none | 488.1% of ATK[0] of self |
+  | 4 | none | 585.7% of ATK[0] of self |
+  | 5 | none | 650.8% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500468001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#32540\|2#0\|7#10000`
+
+  Lv2: valueParam `1#39050\|2#0\|7#10000`
+
+  Lv3: valueParam `1#48810\|2#0\|7#10000`
+
+  Lv4: valueParam `1#58570\|2#0\|7#10000`
+
+  Lv5: valueParam `1#65080\|2#0\|7#10000`
+
+  </details>
 
 ## Skills
 
@@ -60,19 +77,36 @@ Summons 3 falling rocks above the target location, dealing Earth DMG to enemies.
 
 **Cooldown in battle:** 10 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50602201` **Damage** — 【正式】落石L2-伤害 (35%-地属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Falling Rocks L2 - damage — 35% - Earth Attribute - Magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(1750*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1750\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(2100*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2100\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(2620*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2620\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(3150*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3150\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(3500*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3500\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 17.5% of ATK[0] of self |
+  | 2 | none | 21% of ATK[0] of self |
+  | 3 | none | 26.2% of ATK[0] of self |
+  | 4 | none | 31.5% of ATK[0] of self |
+  | 5 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50602201` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#1750\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#2100\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#2620\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#3150\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#3500\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ### Rock Slab Pincer — Skill
 
@@ -92,19 +126,36 @@ Summons slabs of rock that crush enemies from both sides, dealing Earth DMG on h
 
 **Cooldown in battle:** 10 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50608201` **Damage** — 【正式】石板L2-夹击伤害（宠物） (35%-地属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Stone Slab L2 - Pincer damage (pet) — 35% - Earth Attribute - Magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(5240*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#5240\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(6290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#6290\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(7870*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#7870\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(9440*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#9440\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(10490*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#10490\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 52.4% of ATK[0] of self |
+  | 2 | none | 62.9% of ATK[0] of self |
+  | 3 | none | 78.7% of ATK[0] of self |
+  | 4 | none | 94.4% of ATK[0] of self |
+  | 5 | none | 104.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50608201` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#5240\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#6290\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#7870\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#9440\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#10490\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Co-op Attack
 
@@ -126,19 +177,36 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500468000` **Damage** — 宠物合击技能伤害 + 击破break条 (单次触发，对目标造成[类型]伤害) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(25110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25110\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(35160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35160\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(45200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#45200\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(55250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55250\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(65290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65290\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 251.1% of ATK[0] of self |
+  | 2 | none | 351.6% of ATK[0] of self |
+  | 3 | none | 452% of ATK[0] of self |
+  | 4 | none | 552.5% of ATK[0] of self |
+  | 5 | none | 652.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500468000` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#25110\|2#0\|7#10000`
+
+  Lv2: valueParam `1#35160\|2#0\|7#10000`
+
+  Lv3: valueParam `1#45200\|2#0\|7#10000`
+
+  Lv4: valueParam `1#55250\|2#0\|7#10000`
+
+  Lv5: valueParam `1#65290\|2#0\|7#10000`
+
+  </details>
 
 ## Mounted Skill
 
@@ -230,14 +298,24 @@ Scoring a critical hit increases Break Efficiency by 30% for 5s.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510121802` **ChangeProperty** — 自身破韧效率提高30%，持续5秒 · maxCount -1, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Own toughness-break efficiency increased by 30% for 5s*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 5 s | `3000` | `1#3000\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 5 s | 3000 |
+
+  <details><summary>raw data</summary>
+
+  element `510121802` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#3000\|2#0`
+
+  </details>
 
 [other Kibo with this trait](../traits/Iron_Hooves.md)
 

@@ -16,75 +16,175 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `53106803` **ChangeProperty** — 因子效果-大招-火属性增伤-X (深红) · combineType Coexist, combineNumber -1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **FIRE_SHOOTDMGUP flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Factor Effect - Ultimate - Fire Element Damage Boost - X — Crimson*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-250` | `1#-250\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -250 |
 
-- `53106804` **ChangeProperty** — 因子效果-大招-水属性增伤-X (深红) · combineType Coexist, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-250` | `1#-250\|2#0\|7#10000` |
+  element `53106803` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
-- `53106805` **ChangeProperty** — 因子效果-大招-冰属性增伤-X (深红) · combineType Coexist, combineNumber -1, attributeID ICE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  amount: formula 5 `A`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-250` | `1#-250\|2#0\|7#10000` |
+  Lv1: valueParam `1#-250\|2#0\|7#10000`
 
-- `53106806` **ChangeProperty** — 因子效果-大招-风属性增伤-X (深红) · combineType Coexist, combineNumber -1, attributeID WIND_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  </details>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-250` | `1#-250\|2#0\|7#10000` |
+- **WATER_SHOOTDMGUP flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Factor Effect - Ultimate - Water Element Damage Boost - X — Crimson*
 
-- `53106807` **ChangeProperty** — 因子效果-大招-木属性增伤-X (深红) · combineType Coexist, combineNumber -1, attributeID WOOD_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -250 |
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-250` | `1#-250\|2#0\|7#10000` |
+  <details><summary>raw data</summary>
 
-- `53106808` **ChangeProperty** — 因子效果-大招-地属性增伤-X (深红) · combineType Coexist, combineNumber -1, attributeID EARTH_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  element `53106804` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-250` | `1#-250\|2#0\|7#10000` |
+  amount: formula 5 `A`
 
-- `53106809` **ChangeProperty** — 因子效果-大招-雷属性增伤-X (深红) · combineType Coexist, combineNumber -1, attributeID ELEC_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  Lv1: valueParam `1#-250\|2#0\|7#10000`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-250` | `1#-250\|2#0\|7#10000` |
+  </details>
 
-- `53106810` **ChangeProperty** — 因子效果-大招-光属性增伤-X (深红) · combineType Coexist, combineNumber -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **ICE_SHOOTDMGUP flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Factor Effect - Ultimate - Ice Element Damage Boost - X — Crimson*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-250` | `1#-250\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -250 |
 
-- `53106811` **ChangeProperty** — 因子效果-大招-暗属性增伤-X (深红) · combineType Coexist, combineNumber -1, attributeID DARK_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-250` | `1#-250\|2#0\|7#10000` |
+  element `53106805` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID ICE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
-- `53106812` **ChangeProperty** — 因子效果-大招-无属性增伤-X (深红) · combineType Coexist, combineNumber -1, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  amount: formula 5 `A`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-250` | `1#-250\|2#0\|7#10000` |
+  Lv1: valueParam `1#-250\|2#0\|7#10000`
+
+  </details>
+
+- **WIND_SHOOTDMGUP flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Factor Effect - Ultimate - Wind Element Damage Boost - X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -250 |
+
+  <details><summary>raw data</summary>
+
+  element `53106806` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID WIND_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-250\|2#0\|7#10000`
+
+  </details>
+
+- **WOOD_SHOOTDMGUP flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Factor Effect - Ultimate - Wood Element Damage Boost - X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -250 |
+
+  <details><summary>raw data</summary>
+
+  element `53106807` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID WOOD_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-250\|2#0\|7#10000`
+
+  </details>
+
+- **EARTH_SHOOTDMGUP flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Factor Effect - Ultimate - Earth Element Damage Boost - X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -250 |
+
+  <details><summary>raw data</summary>
+
+  element `53106808` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID EARTH_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-250\|2#0\|7#10000`
+
+  </details>
+
+- **ELEC_SHOOTDMGUP flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Factor Effect - Ultimate - Lightning Element Damage Boost - X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -250 |
+
+  <details><summary>raw data</summary>
+
+  element `53106809` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID ELEC_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-250\|2#0\|7#10000`
+
+  </details>
+
+- **LIGHT_SHOOTDMGUP flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Factor Effect - Ultimate - Light Element Damage Boost - X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -250 |
+
+  <details><summary>raw data</summary>
+
+  element `53106810` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-250\|2#0\|7#10000`
+
+  </details>
+
+- **DARK_SHOOTDMGUP flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Factor Effect - Ultimate - Dark Element Damage Boost - X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -250 |
+
+  <details><summary>raw data</summary>
+
+  element `53106811` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID DARK_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-250\|2#0\|7#10000`
+
+  </details>
+
+- **NORMAL_SHOOTDMGUP flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Factor Effect - Ultimate - Non-Element Damage Boost - X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -250 |
+
+  <details><summary>raw data</summary>
+
+  element `53106812` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-250\|2#0\|7#10000`
+
+  </details>
 

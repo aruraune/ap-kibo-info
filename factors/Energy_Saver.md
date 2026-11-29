@@ -16,75 +16,175 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `53109603` **ChangeProperty** — 因子效果-击杀-火属性增伤-X (深红) · combineType Cover, combineNumber -1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Factor Effect - Kill - Fire Attribute DMG Bonus - X — Crimson*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 15 s | `-250` | `1#-250\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | -250 |
 
-- `53109604` **ChangeProperty** — 因子效果-击杀-水属性增伤-X (深红) · combineType Cover, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 15 s | `-250` | `1#-250\|2#0\|7#10000` |
+  element `53109603` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
-- `53109605` **ChangeProperty** — 因子效果-击杀-冰属性增伤-X (深红) · combineType Cover, combineNumber -1, attributeID ICE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  amount: formula 5 `A`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 15 s | `-250` | `1#-250\|2#0\|7#10000` |
+  Lv1: valueParam `1#-250\|2#0\|7#10000`
 
-- `53109606` **ChangeProperty** — 因子效果-击杀-风属性增伤-X (深红) · combineType Cover, combineNumber -1, attributeID WIND_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  </details>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 15 s | `-250` | `1#-250\|2#0\|7#10000` |
+- **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Factor Effect - Kill - Water Attribute DMG Bonus - X — Crimson*
 
-- `53109607` **ChangeProperty** — 因子效果-击杀-木属性增伤-X (深红) · combineType Cover, combineNumber -1, attributeID WOOD_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | -250 |
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 15 s | `-250` | `1#-250\|2#0\|7#10000` |
+  <details><summary>raw data</summary>
 
-- `53109608` **ChangeProperty** — 因子效果-击杀-地属性增伤-X (深红) · combineType Cover, combineNumber -1, attributeID EARTH_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  element `53109604` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 15 s | `-250` | `1#-250\|2#0\|7#10000` |
+  amount: formula 5 `A`
 
-- `53109609` **ChangeProperty** — 因子效果-击杀-雷属性增伤-X (深红) · combineType Cover, combineNumber -1, attributeID ELEC_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  Lv1: valueParam `1#-250\|2#0\|7#10000`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 15 s | `-250` | `1#-250\|2#0\|7#10000` |
+  </details>
 
-- `53109610` **ChangeProperty** — 因子效果-击杀-光属性增伤-X (深红) · combineType Cover, combineNumber -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **ICE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Factor Effect - Kill - Ice Attribute DMG Bonus - X — Crimson*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 15 s | `-250` | `1#-250\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | -250 |
 
-- `53109611` **ChangeProperty** — 因子效果-击杀-暗属性增伤-X (深红) · combineType Cover, combineNumber -1, attributeID DARK_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 15 s | `-250` | `1#-250\|2#0\|7#10000` |
+  element `53109605` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID ICE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
-- `53109612` **ChangeProperty** — 因子效果-击杀-无属性增伤-X (深红) · combineType Cover, combineNumber -1, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  amount: formula 5 `A`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 15 s | `-250` | `1#-250\|2#0\|7#10000` |
+  Lv1: valueParam `1#-250\|2#0\|7#10000`
+
+  </details>
+
+- **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Factor Effect - Kill - Wind Attribute DMG Bonus - X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | -250 |
+
+  <details><summary>raw data</summary>
+
+  element `53109606` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID WIND_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-250\|2#0\|7#10000`
+
+  </details>
+
+- **WOOD_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Factor Effect - Kill - Wood Attribute DMG Bonus - X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | -250 |
+
+  <details><summary>raw data</summary>
+
+  element `53109607` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID WOOD_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-250\|2#0\|7#10000`
+
+  </details>
+
+- **EARTH_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Factor effect - On kill - Earth damage bonus - X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | -250 |
+
+  <details><summary>raw data</summary>
+
+  element `53109608` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID EARTH_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-250\|2#0\|7#10000`
+
+  </details>
+
+- **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Factor effect - On kill - Lightning damage bonus - X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | -250 |
+
+  <details><summary>raw data</summary>
+
+  element `53109609` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID ELEC_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-250\|2#0\|7#10000`
+
+  </details>
+
+- **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Factor effect - On kill - Light damage bonus - X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | -250 |
+
+  <details><summary>raw data</summary>
+
+  element `53109610` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-250\|2#0\|7#10000`
+
+  </details>
+
+- **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Factor effect - On kill - Dark damage bonus - X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | -250 |
+
+  <details><summary>raw data</summary>
+
+  element `53109611` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID DARK_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-250\|2#0\|7#10000`
+
+  </details>
+
+- **NORMAL_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Factor effect - On kill - Non-elemental damage bonus - X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | -250 |
+
+  <details><summary>raw data</summary>
+
+  element `53109612` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-250\|2#0\|7#10000`
+
+  </details>
 

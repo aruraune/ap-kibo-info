@@ -24,19 +24,36 @@ Fires a Spiritwood Shot at the target, dealing Wood DMG.
 
 **Cooldown in the Kibo Arena:** 4.5 s · starts on cooldown for 1.5 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50701335` **Damage** — 【正式】灵木弹-伤害 (35%-木属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Spirit Wood Bullet - Damage — 35% - Wood attribute - Magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(870*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#870\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(1050*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1050\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(1310*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1310\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(1570*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1570\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(1750*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1750\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 8.7% of ATK[0] of self |
+  | 2 | none | 10.5% of ATK[0] of self |
+  | 3 | none | 13.1% of ATK[0] of self |
+  | 4 | none | 15.7% of ATK[0] of self |
+  | 5 | none | 17.5% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50701335` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#870\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#1050\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#1310\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#1570\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#1750\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Dancing Leaves — Skill
 
@@ -56,19 +73,36 @@ Continuously fires leaves into a rectangular area ahead, dealing Wood DMG.
 
 **Cooldown in the Kibo Arena:** 12 s · starts on cooldown for 4 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50701336` **Damage** — 【正式】飘叶散射-伤害 (7%-木属性-魔法) · combineType Cover, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Drifting Leaf Scatter - Damage — 7% - Wood attribute - Magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(1550*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1550\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(1860*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1860\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(2330*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2330\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(2800*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2800\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(3110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3110\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 15.5% of ATK[0] of self |
+  | 2 | none | 18.6% of ATK[0] of self |
+  | 3 | none | 23.3% of ATK[0] of self |
+  | 4 | none | 28% of ATK[0] of self |
+  | 5 | none | 31.1% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50701336` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#1550\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#1860\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#2330\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#2800\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#3110\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Leafwing Flurry — Arena Special Skill
 
@@ -88,16 +122,33 @@ Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 6 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500024008` **Damage** — 伤害元素 (单次触发，对目标造成[类型]伤害) · combineType Cover, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Damage element — Single trigger, deals [type] damage to the target*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(12160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#12160\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(14590*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#14590\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(18240*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#18240\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(21880*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#21880\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(24310*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#24310\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 121.6% of ATK[0] of self |
+  | 2 | none | 145.9% of ATK[0] of self |
+  | 3 | none | 182.4% of ATK[0] of self |
+  | 4 | none | 218.8% of ATK[0] of self |
+  | 5 | none | 243.1% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500024008` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#12160\|2#0\|7#10000`
+
+  Lv2: valueParam `1#14590\|2#0\|7#10000`
+
+  Lv3: valueParam `1#18240\|2#0\|7#10000`
+
+  Lv4: valueParam `1#21880\|2#0\|7#10000`
+
+  Lv5: valueParam `1#24310\|2#0\|7#10000`
+
+  </details>

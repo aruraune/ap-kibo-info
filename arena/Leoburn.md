@@ -34,23 +34,41 @@ Attacks enemies for Fire DMG.
 
 > Strikes forward with sharp claws, dealing up to 676% of ATK as Fire DMG to enemies.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500216012` **Damage** — 【擂台】烈豹-专属1-爆破爪小伤害 (70%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Leoburn-exclusive 1-Blast Claw small damage — 70%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*8131)/10000` | `1#8131\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 81.31% of ATK[0] of self |
 
-- `500216013` **Damage** — 【擂台】烈豹-专属1-爆破爪小伤害-大音效 (70%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*67600)/10000` | `1#67600\|2#0\|7#10000` |
+  element `500216012` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#8131\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Leoburn-exclusive 1-Blast Claw small damage-large sound effect — 70%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 676% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500216013` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#67600\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -60,18 +78,38 @@ Increases this Kibo's ATK and reduces this Kibo's DEF. While off-field, continuo
 
 > Increases own ATK by 20% and reduces own DEF by 10%. While off-field, restores 25 Energy to self every second. At the start of battle, restores an additional 20 Energy to self every second for 10s.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510202161` **ChangeProperty** — 【擂台】烈豹-攻击力提升 (攻击力上升30%) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Leoburn-attack increase — Attack increased by 30%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `2000/10000` | `1#2000\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 20% |
 
-- `510202162` **ChangeProperty** — 【擂台】烈豹-防御力下降 (防御力下降10%。) · combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `-1000/10000` | `1#-1000\|2#0\|7#10000` |
+  element `510202161` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#2000\|2#0\|7#10000`
+
+  </details>
+
+- **DEF +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Leoburn-defense decrease — Defense decreased by 10%.*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | -10% |
+
+  <details><summary>raw data</summary>
+
+  element `510202162` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#-1000\|2#0\|7#10000`
+
+  </details>

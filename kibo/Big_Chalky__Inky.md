@@ -26,19 +26,36 @@ Deals Dark DMG to enemies multiple times and reduces their ATK.
 
 **Cooldown in battle:** 24 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500750000` **Damage** — 【正式】小黑小白伤害 · maxCount -1, combineType Cover, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Big Chalky & Inky damage*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(21960*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#21960\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(26360*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#26360\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(32950*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#32950\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(39540*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#39540\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(43930*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#43930\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 219.6% of ATK[0] of self |
+  | 2 | none | 263.6% of ATK[0] of self |
+  | 3 | none | 329.5% of ATK[0] of self |
+  | 4 | none | 395.4% of ATK[0] of self |
+  | 5 | none | 439.3% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500750000` (ConfigTDamageElementParams) · maxCount -1, combineType Cover, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#21960\|2#0\|7#10000`
+
+  Lv2: valueParam `1#26360\|2#0\|7#10000`
+
+  Lv3: valueParam `1#32950\|2#0\|7#10000`
+
+  Lv4: valueParam `1#39540\|2#0\|7#10000`
+
+  Lv5: valueParam `1#43930\|2#0\|7#10000`
+
+  </details>
 
 ## Skills
 
@@ -60,19 +77,36 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
 **Cooldown in battle:** 3 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50701353` **Damage** — 【正式】暗魂影-伤害 (35%-暗属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Dark Soul Shadow - Damage — 35% - Dark attribute - Magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(730*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#730\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(870*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#870\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(1090*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1090\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(1310*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1310\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(1460*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1460\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 7.3% of ATK[0] of self |
+  | 2 | none | 8.7% of ATK[0] of self |
+  | 3 | none | 10.9% of ATK[0] of self |
+  | 4 | none | 13.1% of ATK[0] of self |
+  | 5 | none | 14.6% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50701353` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#730\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#870\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#1090\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#1310\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#1460\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ### Ghostfire Orb — Skill
 
@@ -92,43 +126,94 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
 
 **Cooldown in battle:** 3 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `509002144` **Damage** — 【正式】鬼火-伤害 (35%-暗属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Will-o'-Wisp - damage — 35% - Dark attribute - Magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(220*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#220\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(260*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#260\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(330*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#330\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(390*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#390\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(440*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#440\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 2.2% of ATK[0] of self |
+  | 2 | none | 2.6% of ATK[0] of self |
+  | 3 | none | 3.3% of ATK[0] of self |
+  | 4 | none | 3.9% of ATK[0] of self |
+  | 5 | none | 4.4% of ATK[0] of self |
 
-- `509002150` **Damage** — 诅咒-(宠物)鬼火-伤害 终结伤害 (施法者的20%攻击力) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 110 `source.ATK[0]*A/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `source.ATK[0]*440/10000` | `1#440\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `source.ATK[0]*520/10000` | `1#520\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `source.ATK[0]*660/10000` | `1#660\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `source.ATK[0]*790/10000` | `1#790\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `source.ATK[0]*870/10000` | `1#870\|2#0\|3#0\|7#10000` |
+  element `509002144` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `509002151` **Damage** — 诅咒-(宠物)鬼火-伤害 每跳伤害 (施法者的10%攻击力) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 110 `source.ATK[0]*A/10000`
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `source.ATK[0]*220/10000` | `1#220\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `source.ATK[0]*260/10000` | `1#260\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `source.ATK[0]*330/10000` | `1#330\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `source.ATK[0]*390/10000` | `1#390\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `source.ATK[0]*440/10000` | `1#440\|2#0\|3#0\|7#10000` |
+  Lv1: valueParam `1#220\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#260\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#330\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#390\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#440\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Curse - (pet) Will-o'-Wisp - damage final damage — Caster's 20% ATK*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 4.4% of ATK[0] of source |
+  | 2 | none | 5.2% of ATK[0] of source |
+  | 3 | none | 6.6% of ATK[0] of source |
+  | 4 | none | 7.9% of ATK[0] of source |
+  | 5 | none | 8.7% of ATK[0] of source |
+
+  <details><summary>raw data</summary>
+
+  element `509002150` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 110 `source.ATK[0]*A/10000`
+
+  Lv1: valueParam `1#440\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#520\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#660\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#790\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#870\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Curse - (pet) Will-o'-Wisp - damage per-tick damage — Caster's 10% ATK*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 2.2% of ATK[0] of source |
+  | 2 | none | 2.6% of ATK[0] of source |
+  | 3 | none | 3.3% of ATK[0] of source |
+  | 4 | none | 3.9% of ATK[0] of source |
+  | 5 | none | 4.4% of ATK[0] of source |
+
+  <details><summary>raw data</summary>
+
+  element `509002151` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 110 `source.ATK[0]*A/10000`
+
+  Lv1: valueParam `1#220\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#260\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#330\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#390\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#440\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Co-op Attack
 
@@ -150,19 +235,36 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500750002` **Damage** — 【正式】小黑小白合击 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Big Chalky & Inky combo attack — 10%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(25110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25110\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(35160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35160\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(45200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#45200\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(55250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55250\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(65290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65290\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 251.1% of ATK[0] of self |
+  | 2 | none | 351.6% of ATK[0] of self |
+  | 3 | none | 452% of ATK[0] of self |
+  | 4 | none | 552.5% of ATK[0] of self |
+  | 5 | none | 652.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500750002` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#25110\|2#0\|7#10000`
+
+  Lv2: valueParam `1#35160\|2#0\|7#10000`
+
+  Lv3: valueParam `1#45200\|2#0\|7#10000`
+
+  Lv4: valueParam `1#55250\|2#0\|7#10000`
+
+  Lv5: valueParam `1#65290\|2#0\|7#10000`
+
+  </details>
 
 ## World / fixed-slot skills
 
@@ -238,14 +340,24 @@ After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dea
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510131202` **ChangeProperty** — 自身及搭档获得暗属性伤害提升10%，持续15秒。 · maxCount -1, combineType Cover, attributeID DARK_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Self and partner gain 10% Dark damage boost for 15s.*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 15 s | `1400` | `1#1400\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | 1400 |
+
+  <details><summary>raw data</summary>
+
+  element `510131202` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DARK_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#1400\|2#0`
+
+  </details>
 
 [other Kibo with this trait](../traits/Gloom_Aura.md)
 

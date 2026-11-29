@@ -34,23 +34,41 @@ Attacks enemies for Fire DMG.
 
 > Creates a Fire Tornado and advances with it, dealing up to 555% of ATK as Fire DMG to enemies.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500157009` **Damage** — 【擂台】焰火雀-专属2-焰火旋风突进伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Melppo - Exclusive 2 - Firework Whirlwind Charge Damage — 35%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*24500)/10000` | `1#24500\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 245% of ATK[0] of self |
 
-- `500157010` **Damage** — 【擂台】焰火雀-专属2-火龙卷风伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*31000)/10000` | `1#31000\|2#0\|7#10000` |
+  element `500157009` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#24500\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Melppo - Fire Tornado Wind Damage — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 310% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500157010` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#31000\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -60,11 +78,21 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
 
 > Increases own ATK by 20%. While off-field, restores 25 own Energy per second. At the start of combat, also restores 20 own Energy per second for 10s.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510201581` **ChangeProperty** — 【擂台】火烈鹰-加攻 (上场10秒内，攻击力上升27%。) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Fire Hawk - Attack up — Within 10s of entering the field, attack increased by 27%.*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `2000/10000` | `1#2000\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 20% |
+
+  <details><summary>raw data</summary>
+
+  element `510201581` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#2000\|2#0\|7#10000`
+
+  </details>

@@ -34,14 +34,24 @@ Plays a thunderous note, increasing DMG dealt by allied Lightning Kibo on the fi
 
 > Plays a thunderous note, increasing Lightning DMG dealt by on-field allied Kibo by 20% for 15s.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500165008` **ChangeProperty** — 【擂台】增加雷属性增伤 (专属1) · maxCount -1, combineType Cover, combineNumber 1, frequency -1, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Increase Lightning Attribute Damage Bonus — Exclusive 1*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 15 s | `2000` | `1#2000\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | 2000 |
+
+  <details><summary>raw data</summary>
+
+  element `500165008` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 1, frequency -1, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#2000\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 

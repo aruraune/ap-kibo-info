@@ -36,23 +36,41 @@ Continuously restores HP to allied Kibo in the area. When the effect ends, resto
 
 **Cooldown in the Kibo Arena:** 6.3 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500365004` **Damage** — 【擂台】专属1-恢复 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Exclusive 1 - Recovery — 10%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*2300)/10000` | `1#2300\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 23% of ATK[0] of self |
 
-- `500365005` **Damage** — 【擂台】专属1-最终恢复 (20%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*12400)/10000` | `1#12400\|2#0\|7#10000` |
+  element `500365004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#2300\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Exclusive 1 - Final Recovery — 20%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 124% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500365005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#12400\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -62,19 +80,38 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
 
 > After an allied Kibo uses a Special Skill, restores HP to that Kibo equal to 15% of this Kibo's ATK. While waiting to be deployed, restores 25 Energy to self every second.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510203672` **ChangeProperty** — 【擂台】晶晶萤-愈合-生命值越低受到治疗效果越高 · combineType Cover, combineNumber 1, frequency 1, attributeID SUFFER_HEALUP, calculateType Extra, checkType Away, elementType ChangePropertyElement
-  - amount: formula 241 `F_MIN(B,(target.MAXHP[0]-target.CURRENT_HEALTH)/target.MAXHP[0]*A)`
+- **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Sparklefly - Healing - The lower the HP, the higher the healing received*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 0.001 s | `F_MIN(5000,(target.MAXHP[0]-target.CURRENT_HEALTH)/target.MAXHP[0]*6667)` | `1#6667\|2#5000\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 0.001 s | `F_MIN(5000,(target.MAXHP[0]-target.CURRENT_HEALTH)/target.MAXHP[0]*6667)` |
 
-- `510203675` **Damage** — 【擂台】晶晶莹-被动回血 · combineType Cover, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*1500)/10000` | `1#1500\|2#0\|7#10000` |
+  element `510203672` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID SUFFER_HEALUP, calculateType Extra, checkType Away, elementType ChangePropertyElement
+
+  amount: formula 241 `F_MIN(B,(target.MAXHP[0]-target.CURRENT_HEALTH)/target.MAXHP[0]*A)`
+
+  Lv1: valueParam `1#6667\|2#5000\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Sparklefly - Passive HP Regen*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 15% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `510203675` (ConfigTDamageElementParams) · combineType Cover, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#1500\|2#0\|7#10000`
+
+  </details>

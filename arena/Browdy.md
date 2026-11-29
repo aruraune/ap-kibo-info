@@ -34,22 +34,41 @@ Attacks enemies, dealing Wood DMG and inflicting "Bind". "Bind": The target cann
 
 > Summons a thicket. Its vines extend to deal Wood DMG equal to 386% of ATK and inflict "Bind" for 5s. "Bind": The target cannot move.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500208005` **Damage** — 【擂台】宠物 松野鹿 森境束缚 伤害 (52%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Pet Pine Deer Forest Bind damage — 52%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*38600)/10000` | `1#38600\|2#0\|7#10000` |
-
-- `500209009` **Control** — 【擂台】宠物 森境鹿 森境束缚 控制效果 (5s) · combineType Cover, elementType ControlElement
-  - duration ms: formula 11 `A`
-
-  | Lv | duration |  | valueParam |
+  | Lv | duration | damage |
   |---|---|---|
-  | 1 | 5 s |  | `1#5000\|2#0\|7#10000` |
+  | 1 | none | 386% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500208005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#38600\|2#0\|7#10000`
+
+  </details>
+
+- **Control** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Pet Forest Deer Forest Bind control effect — 5s*
+
+  | Lv | duration |  |
+  |---|---|
+  | 1 | 5 s |  |
+
+  <details><summary>raw data</summary>
+
+  element `500209009` (ConfigTControlElementParams) · combineType Cover, elementType ControlElement
+
+  duration: formula 11 `A` (ms)
+
+  Lv1: valueParam `1#5000\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -59,27 +78,57 @@ Using a Special Skill shields and heals allied Kibo on the field and grants them
 
 > Using a Kibo Special Skill shields allied Kibo on the field for 5% of this Kibo's Max HP and restores 0.5% of each target's Max HP every second for 10s. Also grants those allies 1 stack of a buff that restores 10 Energy to them every second while off-field. Max 3 stacks. While off-field, restores 25 Energy to self every second.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510202092` **Damage** — 【擂台】森境鹿-恢复 (回复1%最大生命值) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Forest Deer - Recovery — Restore 1% max HP*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.MAXHP[0]*50)/10000` | `1#50\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 0.5% of MAXHP[0] of self |
 
-- `510202093` **Shield** — 【擂台】森境鹿-特性-大招触发护盾 (5%最大生命值) · combineType Coexist, combineNumber -1, elementType ShieldElement
-  - duration ms: formula 12 `B`
-  - baseIntParams[0]: formula 104 `(self.MAXHP[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | baseIntParams[0] | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `(self.MAXHP[0]*500)/10000` | `1#500\|2#10000\|7#10000` |
+  element `510202092` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `510202095` **ChangeProperty** — 【擂台】森境鹿-提升后台回能 · combineType Overlying, combineNumber 3, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `10` | `1#10\|2#0\|7#10000` |
+  Lv1: valueParam `1#50\|2#0\|7#10000`
+
+  </details>
+
+- **Shield** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Forest Deer - Trait - Ultimate triggers shield — 5% max HP*
+
+  | Lv | duration | shield |
+  |---|---|---|
+  | 1 | 10 s | 5% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `510202093` (ConfigTShieldElementParams) · combineType Coexist, combineNumber -1, elementType ShieldElement
+
+  shield: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  duration: formula 12 `B` (ms)
+
+  Lv1: valueParam `1#500\|2#10000\|7#10000`
+
+  </details>
+
+- **SPR_SEC_BACK flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Arena] Forest Deer - Increase backline energy regen*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 10 |
+
+  <details><summary>raw data</summary>
+
+  element `510202095` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#10\|2#0\|7#10000`
+
+  </details>

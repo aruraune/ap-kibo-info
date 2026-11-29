@@ -34,15 +34,24 @@ Gathers flames and deals Fire DMG to enemies. While "Interwoven Bonds" is active
 
 > Condenses 1 spiritfox flame to attack enemies, dealing up to 60% of ATK as Fire DMG. While "Gathered Bonds" is active, fires 2 additional spiritfox flames for up to 120% of ATK as Fire DMG. "Gathered Bonds": Further increases Fire DMG dealt by 20%.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500609004` **Damage** — 【擂台】火球-伤害 (35%-火属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Fireball-Damage — 35% - fire attribute - magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*6000)/10000` | `1#6000\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 60% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500609004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#6000\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 

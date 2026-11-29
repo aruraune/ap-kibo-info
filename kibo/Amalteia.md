@@ -26,41 +26,94 @@ Increases Water and Light DMG dealt by all allies and restores their HP.
 
 **Cooldown in battle:** 18 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500364011` **ChangeProperty** — 【正式】水增伤增加 (生命上限%+C) · combineType Cover, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 2063 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)`
+- **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Water damage bonus increase — Max HP%+C*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `F_MIN(1350,(source.MAXHP[4]*309)/10000+270)` | `1#309\|2#1350\|7#10000\|8#270` |
-  | 2 | -0.001 s | `F_MIN(1620,(source.MAXHP[4]*386)/10000+270)` | `1#386\|2#1620\|7#10000\|8#270` |
-  | 3 | -0.001 s | `F_MIN(2030,(source.MAXHP[4]*503)/10000+270)` | `1#503\|2#2030\|7#10000\|8#270` |
-  | 4 | -0.001 s | `F_MIN(2430,(source.MAXHP[4]*617)/10000+270)` | `1#617\|2#2430\|7#10000\|8#270` |
-  | 5 | -0.001 s | `F_MIN(2700,(source.MAXHP[4]*694)/10000+270)` | `1#694\|2#2700\|7#10000\|8#270` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | min(1350, 270 + 3.09% of MAXHP[4] of source) |
+  | 2 | -0.001 s | min(1620, 270 + 3.86% of MAXHP[4] of source) |
+  | 3 | -0.001 s | min(2030, 270 + 5.03% of MAXHP[4] of source) |
+  | 4 | -0.001 s | min(2430, 270 + 6.17% of MAXHP[4] of source) |
+  | 5 | -0.001 s | min(2700, 270 + 6.94% of MAXHP[4] of source) |
 
-- `500364015` **ChangeProperty** — 【正式】光增伤增加 (生命上限%+C) · combineType Cover, combineNumber -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 2063 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `F_MIN(1350,(source.MAXHP[4]*309)/10000+270)` | `1#309\|2#1350\|7#10000\|8#270` |
-  | 2 | -0.001 s | `F_MIN(1620,(source.MAXHP[4]*386)/10000+270)` | `1#386\|2#1620\|7#10000\|8#270` |
-  | 3 | -0.001 s | `F_MIN(2030,(source.MAXHP[4]*503)/10000+270)` | `1#503\|2#2030\|7#10000\|8#270` |
-  | 4 | -0.001 s | `F_MIN(2430,(source.MAXHP[4]*617)/10000+270)` | `1#617\|2#2430\|7#10000\|8#270` |
-  | 5 | -0.001 s | `F_MIN(2700,(source.MAXHP[4]*694)/10000+270)` | `1#694\|2#2700\|7#10000\|8#270` |
+  element `500364011` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
-- `500364016` **Damage** — 【正式】治疗 (生命上限%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+  amount: formula 2063 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.MAXHP[0]*350)/10000` | `1#350\|2#0\|8#1\|9#1` |
-  | 2 | none | `10000/10000` | `(self.MAXHP[0]*420)/10000` | `1#420\|2#0\|8#1\|9#1` |
-  | 3 | none | `10000/10000` | `(self.MAXHP[0]*530)/10000` | `1#530\|2#0\|8#1\|9#1` |
-  | 4 | none | `10000/10000` | `(self.MAXHP[0]*630)/10000` | `1#630\|2#0\|8#1\|9#1` |
-  | 5 | none | `10000/10000` | `(self.MAXHP[0]*700)/10000` | `1#700\|2#0\|8#1\|9#1` |
+  Lv1: valueParam `1#309\|2#1350\|7#10000\|8#270`
+
+  Lv2: valueParam `1#386\|2#1620\|7#10000\|8#270`
+
+  Lv3: valueParam `1#503\|2#2030\|7#10000\|8#270`
+
+  Lv4: valueParam `1#617\|2#2430\|7#10000\|8#270`
+
+  Lv5: valueParam `1#694\|2#2700\|7#10000\|8#270`
+
+  </details>
+
+- **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Light damage bonus increase — Max HP%+C*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | min(1350, 270 + 3.09% of MAXHP[4] of source) |
+  | 2 | -0.001 s | min(1620, 270 + 3.86% of MAXHP[4] of source) |
+  | 3 | -0.001 s | min(2030, 270 + 5.03% of MAXHP[4] of source) |
+  | 4 | -0.001 s | min(2430, 270 + 6.17% of MAXHP[4] of source) |
+  | 5 | -0.001 s | min(2700, 270 + 6.94% of MAXHP[4] of source) |
+
+  <details><summary>raw data</summary>
+
+  element `500364015` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 2063 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)`
+
+  Lv1: valueParam `1#309\|2#1350\|7#10000\|8#270`
+
+  Lv2: valueParam `1#386\|2#1620\|7#10000\|8#270`
+
+  Lv3: valueParam `1#503\|2#2030\|7#10000\|8#270`
+
+  Lv4: valueParam `1#617\|2#2430\|7#10000\|8#270`
+
+  Lv5: valueParam `1#694\|2#2700\|7#10000\|8#270`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Healing — Max HP%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 3.5% of MAXHP[0] of self |
+  | 2 | none | 4.2% of MAXHP[0] of self |
+  | 3 | none | 5.3% of MAXHP[0] of self |
+  | 4 | none | 6.3% of MAXHP[0] of self |
+  | 5 | none | 7% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500364016` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#350\|2#0\|8#1\|9#1`
+
+  Lv2: valueParam `1#420\|2#0\|8#1\|9#1`
+
+  Lv3: valueParam `1#530\|2#0\|8#1\|9#1`
+
+  Lv4: valueParam `1#630\|2#0\|8#1\|9#1`
+
+  Lv5: valueParam `1#700\|2#0\|8#1\|9#1`
+
+  </details>
 
 ## Skills
 
@@ -82,19 +135,36 @@ Fires a powerful jet of water ahead, dealing Water DMG.
 
 **Cooldown in battle:** 4 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50205101` **Damage** — 【正式】水流L1-激光伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Water Flow L1 - Laser damage — 35%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(2190*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2190\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(2620*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2620\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(3280*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3280\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(3930*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3930\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(4370*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#4370\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 21.9% of ATK[0] of self |
+  | 2 | none | 26.2% of ATK[0] of self |
+  | 3 | none | 32.8% of ATK[0] of self |
+  | 4 | none | 39.3% of ATK[0] of self |
+  | 5 | none | 43.7% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50205101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#2190\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#2620\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#3280\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#3930\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#4370\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ### Water Pillar Chain — Skill
 
@@ -114,19 +184,36 @@ Repeatedly raises Water Pillars near enemies for a short time, dealing Water DMG
 
 **Cooldown in battle:** 26 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50207401` **Damage** — 【正式】水柱L4-水柱伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Water Pillar L4 - Water Pillar Damage — 35%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*4080)/10000` | `1#4080\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*4890)/10000` | `1#4890\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*6120)/10000` | `1#6120\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*7340)/10000` | `1#7340\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*8160)/10000` | `1#8160\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 40.8% of ATK[0] of self |
+  | 2 | none | 48.9% of ATK[0] of self |
+  | 3 | none | 61.2% of ATK[0] of self |
+  | 4 | none | 73.4% of ATK[0] of self |
+  | 5 | none | 81.6% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50207401` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#4080\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#4890\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#6120\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#7340\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#8160\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Co-op Attack
 
@@ -148,19 +235,36 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500364041` **Damage** — 合击伤害 · combineType Cover, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Combo damage*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(25110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25110\|2#0` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(35160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35160\|2#0` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(45200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#45200\|2#0` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(55250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55250\|2#0` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(65290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65290\|2#0` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 251.1% of ATK[0] of self |
+  | 2 | none | 351.6% of ATK[0] of self |
+  | 3 | none | 452% of ATK[0] of self |
+  | 4 | none | 552.5% of ATK[0] of self |
+  | 5 | none | 652.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500364041` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#25110\|2#0`
+
+  Lv2: valueParam `1#35160\|2#0`
+
+  Lv3: valueParam `1#45200\|2#0`
+
+  Lv4: valueParam `1#55250\|2#0`
+
+  Lv5: valueParam `1#65290\|2#0`
+
+  </details>
 
 ## World / fixed-slot skills
 
@@ -258,14 +362,24 @@ All allies become immune to "Laceration" and "Poison".
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510160201` **Immune** — 远古血脉 (全队免疫流血、中毒效果。) · maxCount -1, combineType Cover, elementType ImmuneElement
-  - duration ms: formula 5 `A`
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Ancient Bloodline — All allies immune to bleed and poison effects.*
 
-  | Lv | duration |  | valueParam |
-  |---|---|---|
-  | 1 | -0.001 s |  | `1#-1\|2#0` |
+  | Lv | duration |  |
+  |---|---|
+  | 1 | -0.001 s |  |
+
+  <details><summary>raw data</summary>
+
+  element `510160201` (ConfigTImmuneElementParams) · maxCount -1, combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  Lv1: valueParam `1#-1\|2#0`
+
+  </details>
 
 [other Kibo with this trait](../traits/Ancient_Bloodline.md)
 
@@ -279,21 +393,41 @@ Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% fo
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510160702` **ChangeProperty** — 全队水属性的队友伤害提升 (0.7%，最高7%) · maxCount -1, combineType Overlying, combineNumber 10, attributeID SHOOT_DMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Water-attribute allies' damage increased — 0.7%, max 7%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 5 s | `70` | `1#70\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 5 s | 70 |
 
-- `510160703` **ChangeProperty** — 全队光属性的队友伤害提升 (0.7%，最高7%) · maxCount -1, combineType Overlying, combineNumber 10, attributeID SHOOT_DMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 5 s | `70` | `1#70\|2#0` |
+  element `510160702` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID SHOOT_DMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#70\|2#0`
+
+  </details>
+
+- **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Light-attribute allies' damage increased — 0.7%, max 7%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 5 s | 70 |
+
+  <details><summary>raw data</summary>
+
+  element `510160703` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID SHOOT_DMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#70\|2#0`
+
+  </details>
 
 [other Kibo with this trait](../traits/Heavy_Wave.md)
 

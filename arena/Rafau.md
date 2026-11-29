@@ -34,22 +34,41 @@ Calls down lightning on the target, dealing Lightning DMG.
 
 > Channels lightning and fires 1 fast lightning projectile at the target. It explodes on hit, dealing up to 537% of ATK as Lightning DMG to enemies in the area.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500167003` **ChangeProperty** — 【擂台】受到伤害增加1  (受到伤害增加【2.05%】，持续16秒) · combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Damage taken increased 1 — Damage taken increased by [2.05%], lasts 16s*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `1500` | `1#1500\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 1500 |
 
-- `500167004` **Damage** — 【擂台】幼爪雷翼-雷击子弹-多段 (20%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(53700*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#53700\|2#0\|7#10000` |
+  element `500167003` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#1500\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Young Claw Thunderwing - Thunder Bullet - Multi-hit — 20%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 537% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500167004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#53700\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -59,18 +78,38 @@ On first deployment, increases own CRIT Rate and CRIT DMG.
 
 > On first deployment, increases own CRIT Rate by 10% and CRIT DMG by 20% for 15s.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510216802` **ChangeProperty** — 【擂台】暴击提升15% · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Crit increase 15%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 15 s | `1000` | `1#1000\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | 1000 |
 
-- `510216803` **ChangeProperty** — 【擂台】暴伤提升50% · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 15 s | `2000` | `1#2000\|2#0\|7#10000` |
+  element `510216802` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#1000\|2#0\|7#10000`
+
+  </details>
+
+- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Crit damage increase 50%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | 2000 |
+
+  <details><summary>raw data</summary>
+
+  element `510216803` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#2000\|2#0\|7#10000`
+
+  </details>

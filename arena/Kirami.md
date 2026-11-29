@@ -36,39 +36,75 @@ Fires a barrage of starlight shots, dealing Light DMG to enemies. Deals addition
 
 **Cooldown in the Kibo Arena:** 7.35 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500117010` **Damage** — 【擂台】落星猫专属技能伤害（小） (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Kirami exclusive skill damage (small) — 10%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(2500*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2500\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 25% of ATK[0] of self |
 
-- `500117011` **Damage** — 【擂台】落星猫专属技能伤害（大） (60%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(6200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#6200\|2#0\|7#10000` |
+  element `500117010` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `500117013` **Damage** — 【擂台】小星喵专属-根据敌人身上【腐蚀】层数额外加伤害（小） (每一层腐蚀，额外加自身5%物理攻击力的伤害) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `500360317/10000` | `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*2000/10000` | `1#2000\|2#0\|7#500360317\|9#2000` |
+  Lv1: valueParam `1#2500\|2#0\|7#10000`
 
-- `500117014` **Damage** — 【擂台】小星喵专属-根据敌人身上【腐蚀】层数额外加伤害（大） (每一层腐蚀，额外加自身10%物理攻击力的伤害) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
+  </details>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `500360317/10000` | `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*2000/10000` | `1#2000\|2#0\|7#500360317\|9#2000` |
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Kirami exclusive skill damage (large) — 60%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 62% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500117011` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#6200\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Kirami exclusive - additional damage based on the number of [Corrosion] stacks on the enemy (small) — For each Corrosion stack, additionally add damage equal to 5% of own physical attack*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*2000/10000` |
+
+  <details><summary>raw data</summary>
+
+  element `500117013` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
+
+  Lv1: valueParam `1#2000\|2#0\|7#500360317\|9#2000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Kirami exclusive - additional damage based on the number of [Corrosion] stacks on the enemy (large) — For each Corrosion stack, additionally add damage equal to 10% of own physical attack*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*2000/10000` |
+
+  <details><summary>raw data</summary>
+
+  element `500117014` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
+
+  Lv1: valueParam `1#2000\|2#0\|7#500360317\|9#2000`
+
+  </details>
 
 ## Trait — Arena Trait
 

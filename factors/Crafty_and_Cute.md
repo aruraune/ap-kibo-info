@@ -16,14 +16,24 @@ When this Kibo uses its Kibo Special Skill, increases its CRIT Rate by 3.8% for 
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `536005002` **ChangeProperty** — 释放奇波特技时，提升暴击1%，最多叠加15层； · maxCount -1, combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **CRI flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): When casting a Kibo skill, Crit increases by 1%, stacking up to 15 times;*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 30 s | `380` | `1#380\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 30 s | 380 |
+
+  <details><summary>raw data</summary>
+
+  element `536005002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#380\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

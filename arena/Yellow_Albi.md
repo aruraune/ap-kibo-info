@@ -34,31 +34,58 @@ Hits enemies repeatedly for Light DMG.
 
 > Launches the enemy with an uppercut, dealing Light DMG equal to 180% of ATK. Then drops and slams the ground, dealing Light DMG equal to 297% of ATK and creating a Light Sigil. After a short delay, the Sigil explodes, dealing Light DMG equal to 396% of ATK.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500933007` **Damage** — 【擂台】黄羽阿尔比撞击 (20%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Yellow Albi Strike — 20%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(18000*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#18000\|2#0` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 180% of ATK[0] of self |
 
-- `500933008` **Damage** — 【擂台】黄羽阿尔比撞击地面 (20%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*29700)/10000` | `1#29700\|2#0` |
+  element `500933007` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `500933009` **Damage** — 【擂台】黄羽阿尔比-光阵伤害 (30%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*39600)/10000` | `1#39600\|2#0` |
+  Lv1: valueParam `1#18000\|2#0`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Yellow Albi Strike Ground — 20%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 297% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500933008` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#29700\|2#0`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Yellow Albi - Light Array Damage — 30%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 396% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500933009` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#39600\|2#0`
+
+  </details>
 
 ## Trait — Arena Trait
 

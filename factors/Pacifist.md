@@ -16,12 +16,22 @@ While at full HP, reduces this Kibo's CRIT Rate by 1.7%.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `53103502` **ChangeProperty** — 因子效果-无伤-暴击率+X (深红) · combineType Cover, combineNumber -1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Factor effect-No damage-Crit rate+X — Crimson*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `-170` | `1#-170\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | -170 |
+
+  <details><summary>raw data</summary>
+
+  element `53103502` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-170\|2#0\|7#10000`
+
+  </details>
 

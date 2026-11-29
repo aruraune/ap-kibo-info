@@ -34,15 +34,24 @@ Charges forward quickly, dealing Wind DMG to enemies hit.
 
 > Rushes forward across the battlefield, dealing Wind DMG equal to 638% of ATK to enemies.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500065007` **Damage** — 【擂台】冲锋伤害 (70%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Charge damage — 70%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(63800*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#63800\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 638% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500065007` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#63800\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -52,25 +61,55 @@ After an allied Kibo uses a Special Skill, increases this Kibo's next Special Sk
 
 > After an allied Kibo uses a Special Skill, increases this Kibo's next Special Skill DMG by 15%. Stacks up to 3 times and resets after this Kibo uses a Special Skill. While off-field, restores 25 own Energy per second.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510200651` **ChangeProperty** — 生命值下降 · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **MAXHP +%** · re-apply: block (阻挡)
+  *Developer note (machine-translated): HP decreased*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `-800/10000` | `1#-800\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | -8% |
 
-- `510200652` **ChangeProperty** — 攻击力上升 · combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `3000/10000` | `1#3000\|2#0\|7#10000` |
+  element `510200651` (ConfigTChangePropertyElementParams) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
-- `510200656` **ChangeProperty** — 【擂台】风剪鹰-特技伤害提升 · combineType Overlying, combineNumber 3, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  amount: formula 3 `A/10000`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `1500` | `1#1500\|2#0\|7#10000` |
+  Lv1: valueParam `1#-800\|2#0\|7#10000`
+
+  </details>
+
+- **ATK +%** · re-apply: block (阻挡)
+  *Developer note (machine-translated): Attack increased*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 30% |
+
+  <details><summary>raw data</summary>
+
+  element `510200652` (ConfigTChangePropertyElementParams) · combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#3000\|2#0\|7#10000`
+
+  </details>
+
+- **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Arena] Windcutter Hawk - Skill damage increased*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 1500 |
+
+  <details><summary>raw data</summary>
+
+  element `510200656` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#1500\|2#0\|7#10000`
+
+  </details>

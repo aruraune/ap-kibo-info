@@ -16,12 +16,22 @@ Reduces this Kibo's ATK by 1.5%.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `53112301` **ChangeProperty** — 因子效果-无条件-攻%-X (浅红) · combineType Coexist, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **ATK +%** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Factor effect - Unconditional - ATK% - X — Light Red*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `-150/10000` | `1#-150\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | -1.5% |
+
+  <details><summary>raw data</summary>
+
+  element `53112301` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#-150\|2#0\|7#10000`
+
+  </details>
 

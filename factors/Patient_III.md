@@ -16,14 +16,24 @@ Each time this Kibo uses a Skill, increases its Healing Bonus by 5.3% for 10s. M
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `532100002` **ChangeProperty** — 每使用1次技能，治疗效果提升10%，叠加5层，持续10秒； · maxCount -1, combineType Overlying, combineNumber 5, attributeID SHOOT_HEALUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **SHOOT_HEALUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Each time a skill is used, healing effect +10%, stacks 5 times, lasts 10s;*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `530` | `1#530\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | 530 |
+
+  <details><summary>raw data</summary>
+
+  element `532100002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 5, attributeID SHOOT_HEALUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#530\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

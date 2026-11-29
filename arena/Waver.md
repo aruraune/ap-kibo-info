@@ -34,39 +34,75 @@ Deals Water DMG to enemies multiple times.
 
 > Attacks enemies ahead repeatedly, dealing up to 583% of ATK as Water DMG.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500262025` **Damage** — 【正式】贝弗大师-专属2-奔流连击-第1&2击 · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Master Bever - Exclusive 2 - Torrent Combo - hits 1 & 2*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*14400)/10000` | `1#14400\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 144% of ATK[0] of self |
 
-- `500262026` **Damage** — 【正式】贝弗大师-专属2-奔流连击-第3击 · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*9000)/10000` | `1#9000\|2#0\|7#10000` |
+  element `500262025` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `500262027` **Damage** — 【正式】贝弗大师-专属2-奔流连击-第4击 · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  damage: formula 101 `(self.ATK[0]*A)/10000`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*9800)/10000` | `1#9800\|2#0\|7#10000` |
+  Lv1: valueParam `1#14400\|2#0\|7#10000`
 
-- `500262028` **Damage** — 【正式】贝弗大师-专属2-奔流连击-第5击 · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  </details>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*10700)/10000` | `1#10700\|2#0\|7#10000` |
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Master Bever - Exclusive 2 - Torrent Combo - hit 3*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 90% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500262026` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#9000\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Master Bever - Exclusive 2 - Torrent Combo - hit 4*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 98% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500262027` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#9800\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Master Bever - Exclusive 2 - Torrent Combo - hit 5*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 107% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500262028` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#10700\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -76,20 +112,38 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
 
 > When dealing DMG while "Soaked", consumes "Soaked" to create 1 expanding ring of water at its location. It deals Water DMG equal to 120% of ATK to enemies hit and restores HP to allied Kibo equal to 60% of this Kibo's ATK. Healing is 2 times as effective on itself. This effect can trigger up to 1 time every 4s. "Soaked": A common Water effect. Some Kibo can use it to trigger more powerful effects.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510202632` **Damage** — 【擂台】河狸大师-涟漪水环-伤害 (216%伤害) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Master Billiver - Ripple Water Ring - damage — 216% damage*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*12000)/10000` | `1#12000\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 120% of ATK[0] of self |
 
-- `510202633` **Damage** — 【擂台】河狸大师-涟漪水环-治疗 (39%攻击力) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*6000)/10000` | `1#6000\|2#0\|7#10000` |
+  element `510202632` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#12000\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Master Billiver - Ripple Water Ring - heal — 39% ATK*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 60% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `510202633` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#6000\|2#0\|7#10000`
+
+  </details>

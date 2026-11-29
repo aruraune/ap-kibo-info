@@ -18,14 +18,24 @@ Reduces this Kibo's CRIT Rate and EX CRIT Rate by 2% and increases all allies' B
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `532066001` **ChangeProperty** — 全队break效率提高7.5% · maxCount -1, combineType Coexist, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **WDM_TAG_HEAVYATTACK flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): All team break efficiency +7.5%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `450` | `1#450\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 450 |
+
+  <details><summary>raw data</summary>
+
+  element `532066001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Coexist, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#450\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

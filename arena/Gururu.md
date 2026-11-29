@@ -34,22 +34,41 @@ Deals Dark DMG to nearby enemies and Taunts them, then increases this Kibo's DEF
 
 > Releases gas around self, dealing Dark DMG equal to 162% of ATK and Taunting enemies hit for 6s. Also increases own DEF by 10% (lasts 16s, max 3 stacks).
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500213011` **ChangeProperty** — 【擂台】菇噜噜-自身防御力上升 (10%) · combineType Overlying, combineNumber 3, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **DEF +%** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Arena] Gururu-Self Defense Increase — 10%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `1000/10000` | `1#1000\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 10% |
 
-- `500213012` **Damage** — 【擂台】宠物菇噜噜 咕噜气体 伤害 (95%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(16200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#16200\|2#0\|7#10000` |
+  element `500213011` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#1000\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Pet Gururu Gurgle Gas Damage — 95%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 162% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500213012` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#16200\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 

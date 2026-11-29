@@ -34,23 +34,41 @@ Deals Dark DMG to nearby enemies multiple times and restores HP to allied Kibo.
 
 > Creates a field that hits enemies inside up to 5 times for Dark DMG equal to 60% of ATK. Also heals allied Kibo 5 times for 30% of this Kibo's ATK per 1 heal.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500750004` **Damage** — 【擂台】大黑大白伤害 (34%) · maxCount -1, combineType Cover, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Big Chalky & Inky damage — 34%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(6000*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#6000\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 60% of ATK[0] of self |
 
-- `500750009` **Damage** — 【擂台】默认治疗-特效版 (25%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(3000*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3000\|2#0\|7#10000` |
+  element `500750004` (ConfigTDamageElementParams) · maxCount -1, combineType Cover, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#6000\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Default heal - effect version — 25%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 30% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500750009` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#3000\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -60,12 +78,23 @@ While on-field, grants a shield when an allied Kibo at full HP receives healing.
 
 > While on-field, when an allied Kibo at full HP receives healing, grants a shield equal to 7% of that Kibo's Max HP. The shield lasts 10s. Can trigger up to 1 time every 5s. While off-field, restores 25 own Energy per second.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510468027` **Shield** — 【擂台】大白大黑-治疗溢出护盾 (3%护盾) · combineType Cover, combineNumber -1, elementType ShieldElement
-  - duration ms: formula 12 `B`
-  - baseIntParams[0]: formula 104 `(self.MAXHP[0]*A)/10000`
+- **Shield** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Big Chalky & Inky - heal overflow shield — 3% shield*
 
-  | Lv | duration | baseIntParams[0] | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `(self.MAXHP[0]*700)/10000` | `1#700\|2#10000\|7#10000` |
+  | Lv | duration | shield |
+  |---|---|---|
+  | 1 | 10 s | 7% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `510468027` (ConfigTShieldElementParams) · combineType Cover, combineNumber -1, elementType ShieldElement
+
+  shield: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  duration: formula 12 `B` (ms)
+
+  Lv1: valueParam `1#700\|2#10000\|7#10000`
+
+  </details>

@@ -34,22 +34,41 @@ Creates a field of frost, dealing Ice DMG to enemies and inflicting "Freeze". "F
 
 > Creates a field of frost, dealing Ice DMG equal to 235% of ATK and inflicting "Freeze" on enemies for 3s. "Freeze": The target cannot act.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500114049` **Damage** — 【擂台】冰灵偶-专属2 (70%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Icel - exclusive 2 — 70%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(23500*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#23500\|2#0\|7#10000` |
-
-- `500116054` **Control** — 【擂台】冰灵仔-冰冻效果1秒 · combineType Cover, combineNumber 1, elementType ControlElement
-  - duration ms: formula 5 `A`
-
-  | Lv | duration |  | valueParam |
+  | Lv | duration | damage |
   |---|---|---|
-  | 1 | 2 s |  | `1#2000\|2#0\|7#10000` |
+  | 1 | none | 235% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500114049` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#23500\|2#0\|7#10000`
+
+  </details>
+
+- **Control** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Frozest - freeze effect 1s*
+
+  | Lv | duration |  |
+  |---|---|
+  | 1 | 2 s |  |
+
+  <details><summary>raw data</summary>
+
+  element `500116054` (ConfigTControlElementParams) · combineType Cover, combineNumber 1, elementType ControlElement
+
+  duration: formula 5 `A` (ms)
+
+  Lv1: valueParam `1#2000\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -59,17 +78,36 @@ While on-field, increases the Energy Recovery Efficiency of allied Ice Kibo on t
 
 > While on-field, increases Energy Recovery Efficiency of allied Ice Kibo on the field by 20%. When near defeat, restores 300 Energy to allied Ice Kibo. While off-field, restores 25 own Energy per second.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510201164` **ChangeProperty** — 【擂台】霜灵偶-能量充盈-加回能效果 (回能效率提升20%) · combineType Overlying, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **SPGETUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Arena] Frozest - Energy Fullness - Added energy recovery effect — Energy recovery efficiency increased 20%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 2 s | `2000` | `1#2000\|2#0\|7#10000` |
-
-- `510201166` **Sp** — 【擂台】霜灵偶-能量充盈-死亡回能 (立即加232点能量) · combineType Cover, elementType SpElement
-
-  | Lv | duration |  | valueParam |
+  | Lv | duration | amount |
   |---|---|---|
-  | 1 | none |  | `1#300\|2#0\|7#10000` |
+  | 1 | 2 s | 2000 |
+
+  <details><summary>raw data</summary>
+
+  element `510201164` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#2000\|2#0\|7#10000`
+
+  </details>
+
+- **Sp** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Frozest - Energy Fullness - Death energy recovery — Immediately gain 232 energy*
+
+  | Lv | duration |  |
+  |---|---|
+  | 1 | none |  |
+
+  <details><summary>raw data</summary>
+
+  element `510201166` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
+
+  Lv1: valueParam `1#300\|2#0\|7#10000`
+
+  </details>

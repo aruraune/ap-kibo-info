@@ -34,38 +34,75 @@ Increases this Kibo's CRIT Rate, then slashes ahead repeatedly, dealing Lightnin
 
 > Increases own CRIT Rate by 20% for 4s. Then slashes repeatedly ahead, ignoring 25% of enemy DEF and dealing up to 582% of ATK as Lightning DMG.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500070004` **Damage** — 【擂台】旋转挥砍伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Spinning Slash Damage — 35%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*13500)/10000` | `1#13500\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 135% of ATK[0] of self |
 
-- `500070005` **Damage** — 【擂台】旋转挥砍伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*14600)/10000` | `1#14600\|2#0\|7#10000` |
+  element `500070004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `500070006` **Damage** — 【擂台】旋转挥砍伤害最后一击 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  damage: formula 101 `(self.ATK[0]*A)/10000`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*16600)/10000` | `1#16600\|2#0\|7#10000` |
+  Lv1: valueParam `1#13500\|2#0\|7#10000`
 
-- `500070011` **ChangeProperty** — 【擂台】电锯螳-专属期间暴击率提升 (15%) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  </details>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 4 s | `2000` | `1#2000\|2#0\|7#10000` |
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Spinning Slash Damage — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 146% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500070005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#14600\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Spinning Slash Damage Final Hit — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 166% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500070006` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#16600\|2#0\|7#10000`
+
+  </details>
+
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Chainsaw Mantis - Crit Rate Boost During Exclusive — 15%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 4 s | 2000 |
+
+  <details><summary>raw data</summary>
+
+  element `500070011` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#2000\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -75,12 +112,23 @@ This Kibo gains a shield when it lands a critical hit.
 
 > Scoring a critical hit grants self a shield equal to 8% of Max HP for 10s.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510200702` **Shield** — 【擂台】电锯螳-特性护盾 (2%最大生命值) · combineType Coexist, combineNumber -1, elementType ShieldElement
-  - duration ms: formula 12 `B`
-  - baseIntParams[0]: formula 104 `(self.MAXHP[0]*A)/10000`
+- **Shield** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Chainsaw Mantis - Trait Shield — 2% Max HP*
 
-  | Lv | duration | baseIntParams[0] | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `(self.MAXHP[0]*800)/10000` | `1#800\|2#10000\|7#10000` |
+  | Lv | duration | shield |
+  |---|---|---|
+  | 1 | 10 s | 8% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `510200702` (ConfigTShieldElementParams) · combineType Coexist, combineNumber -1, elementType ShieldElement
+
+  shield: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  duration: formula 12 `B` (ms)
+
+  Lv1: valueParam `1#800\|2#10000\|7#10000`
+
+  </details>

@@ -26,43 +26,96 @@ Shields and heals all allies, and grants them 1 Light Mark.
 
 **Cooldown in battle:** 24 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500365001` **Damage** — 专属1-恢复 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Exclusive 1 - Recovery — 10%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.MAXHP[0]*30)/10000` | `1#30\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.MAXHP[0]*40)/10000` | `1#40\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.MAXHP[0]*50)/10000` | `1#50\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.MAXHP[0]*60)/10000` | `1#60\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.MAXHP[0]*70)/10000` | `1#70\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 0.3% of MAXHP[0] of self |
+  | 2 | none | 0.4% of MAXHP[0] of self |
+  | 3 | none | 0.5% of MAXHP[0] of self |
+  | 4 | none | 0.6% of MAXHP[0] of self |
+  | 5 | none | 0.7% of MAXHP[0] of self |
 
-- `500365002` **Damage** — 专属1-最终恢复 (20%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.MAXHP[0]*60)/10000` | `1#60\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.MAXHP[0]*70)/10000` | `1#70\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.MAXHP[0]*80)/10000` | `1#80\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.MAXHP[0]*100)/10000` | `1#100\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.MAXHP[0]*110)/10000` | `1#110\|2#0\|7#10000` |
+  element `500365001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `500365003` **Shield** — 【正式】护盾 · combineType Cover, elementType ShieldElement
-  - duration ms: formula 12 `B`
-  - baseIntParams[0]: formula 104 `(self.MAXHP[0]*A)/10000`
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
 
-  | Lv | duration | baseIntParams[0] | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `(self.MAXHP[0]*500)/10000` | `1#500\|2#10000\|7#10000` |
-  | 2 | 10 s | `(self.MAXHP[0]*500)/10000` | `1#500\|2#10000\|7#10000` |
-  | 3 | 10 s | `(self.MAXHP[0]*500)/10000` | `1#500\|2#10000\|7#10000` |
-  | 4 | 10 s | `(self.MAXHP[0]*500)/10000` | `1#500\|2#10000\|7#10000` |
-  | 5 | 10 s | `(self.MAXHP[0]*500)/10000` | `1#500\|2#10000\|7#10000` |
+  Lv1: valueParam `1#30\|2#0\|7#10000`
+
+  Lv2: valueParam `1#40\|2#0\|7#10000`
+
+  Lv3: valueParam `1#50\|2#0\|7#10000`
+
+  Lv4: valueParam `1#60\|2#0\|7#10000`
+
+  Lv5: valueParam `1#70\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Exclusive 1 - Final Recovery — 20%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 0.6% of MAXHP[0] of self |
+  | 2 | none | 0.7% of MAXHP[0] of self |
+  | 3 | none | 0.8% of MAXHP[0] of self |
+  | 4 | none | 1% of MAXHP[0] of self |
+  | 5 | none | 1.1% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500365002` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#60\|2#0\|7#10000`
+
+  Lv2: valueParam `1#70\|2#0\|7#10000`
+
+  Lv3: valueParam `1#80\|2#0\|7#10000`
+
+  Lv4: valueParam `1#100\|2#0\|7#10000`
+
+  Lv5: valueParam `1#110\|2#0\|7#10000`
+
+  </details>
+
+- **Shield** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Shield*
+
+  | Lv | duration | shield |
+  |---|---|---|
+  | 1 | 10 s | 5% of MAXHP[0] of self |
+  | 2 | 10 s | 5% of MAXHP[0] of self |
+  | 3 | 10 s | 5% of MAXHP[0] of self |
+  | 4 | 10 s | 5% of MAXHP[0] of self |
+  | 5 | 10 s | 5% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500365003` (ConfigTShieldElementParams) · combineType Cover, elementType ShieldElement
+
+  shield: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  duration: formula 12 `B` (ms)
+
+  Lv1: valueParam `1#500\|2#10000\|7#10000`
+
+  Lv2: valueParam `1#500\|2#10000\|7#10000`
+
+  Lv3: valueParam `1#500\|2#10000\|7#10000`
+
+  Lv4: valueParam `1#500\|2#10000\|7#10000`
+
+  Lv5: valueParam `1#500\|2#10000\|7#10000`
+
+  </details>
 
 ## Skills
 
@@ -84,19 +137,36 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 
 **Cooldown in battle:** 1 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50802801` **Damage** —  【正式】- 宠物伤害 -光球 · combineType Cover, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] - Kibo damage - light orb*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(730*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#730\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(870*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#870\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(1090*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1090\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(1310*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1310\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(1460*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1460\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 7.3% of ATK[0] of self |
+  | 2 | none | 8.7% of ATK[0] of self |
+  | 3 | none | 10.9% of ATK[0] of self |
+  | 4 | none | 13.1% of ATK[0] of self |
+  | 5 | none | 14.6% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50802801` (ConfigTDamageElementParams) · combineType Cover, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#730\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#870\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#1090\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#1310\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#1460\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ### Falling Light Spear — Skill
 
@@ -116,19 +186,36 @@ Summons spears of light above enemies, dealing Light DMG.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50812301` **Damage** — 【正式版】浮游炮 - 光矛 - L1 · combineType Cover, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Floating Cannon - Light Spear - L1*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(2190*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2190\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(2620*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2620\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(3280*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3280\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(3930*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3930\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(4370*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#4370\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 21.9% of ATK[0] of self |
+  | 2 | none | 26.2% of ATK[0] of self |
+  | 3 | none | 32.8% of ATK[0] of self |
+  | 4 | none | 39.3% of ATK[0] of self |
+  | 5 | none | 43.7% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50812301` (ConfigTDamageElementParams) · combineType Cover, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#2190\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#2620\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#3280\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#3930\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#4370\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Co-op Attack
 
@@ -150,19 +237,36 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500365000` **Damage** — 宠物合击技能伤害 + 击破break条 (单次触发，对目标造成[类型]伤害) · combineType Cover, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(25110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25110\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(35160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35160\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(45200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#45200\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(55250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55250\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(65290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65290\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 251.1% of ATK[0] of self |
+  | 2 | none | 351.6% of ATK[0] of self |
+  | 3 | none | 452% of ATK[0] of self |
+  | 4 | none | 552.5% of ATK[0] of self |
+  | 5 | none | 652.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500365000` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#25110\|2#0\|7#10000`
+
+  Lv2: valueParam `1#35160\|2#0\|7#10000`
+
+  Lv3: valueParam `1#45200\|2#0\|7#10000`
+
+  Lv4: valueParam `1#55250\|2#0\|7#10000`
+
+  Lv5: valueParam `1#65290\|2#0\|7#10000`
+
+  </details>
 
 ## World / fixed-slot skills
 
@@ -242,15 +346,24 @@ After using a Kibo Special Skill, restores HP equal to 27% of this Kibo's ATK to
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510140302` **Damage** — 恢复全队20%自身攻击力的生命值 · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Restore HP to all allies equal to 20% of own Attack*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(2700*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2700\|2#0` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 27% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `510140302` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#2700\|2#0`
+
+  </details>
 
 [other Kibo with this trait](../traits/Healing_Glimmer.md)
 

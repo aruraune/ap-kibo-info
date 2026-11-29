@@ -34,15 +34,24 @@ Charges forward and rams enemies, dealing Wind DMG on hit.
 
 > Dashes forward and rams enemies, dealing up to 696% of ATK as Wind DMG to enemies in its path.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500120007` **Damage** — 【擂台】野生哈加-专属2-哈加大冲锋 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Wild Harcha-Exclusive 2-Harcha Great Charge — 35%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(17400*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#17400\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 174% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500120007` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#17400\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -52,25 +61,55 @@ Reduces this Kibo's Max HP and increases its ATK. Restores its HP when it deals 
 
 > Reduces own Max HP by 10% and increases ATK by 10%. After dealing DMG to enemies, recovers HP equal to 3% of the DMG dealt.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `51020178` **ChangeProperty** — 吸收 (自身造成伤害后会恢复该伤害20%的生命值。) · combineType Cover, attributeID LEECH, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **LEECH flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Absorb — After dealing damage, restore HP equal to 20% of that damage.*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `300` | `1#300\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 300 |
 
-- `510203601` **ChangeProperty** — 生命值下降15% · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `-1000/10000` | `1#-1000\|2#0\|7#10000` |
+  element `51020178` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID LEECH, calculateType Extra, elementType ChangePropertyElement
 
-- `510203602` **ChangeProperty** — 攻击力上升20%。 · combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+  amount: formula 5 `A`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `1000/10000` | `1#1000\|2#0\|7#10000` |
+  Lv1: valueParam `1#300\|2#0\|7#10000`
+
+  </details>
+
+- **MAXHP +%** · re-apply: block (阻挡)
+  *Developer note (machine-translated): HP decreased by 15%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | -10% |
+
+  <details><summary>raw data</summary>
+
+  element `510203601` (ConfigTChangePropertyElementParams) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#-1000\|2#0\|7#10000`
+
+  </details>
+
+- **ATK +%** · re-apply: block (阻挡)
+  *Developer note (machine-translated): Attack increased by 20%.*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 10% |
+
+  <details><summary>raw data</summary>
+
+  element `510203602` (ConfigTChangePropertyElementParams) · combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#1000\|2#0\|7#10000`
+
+  </details>

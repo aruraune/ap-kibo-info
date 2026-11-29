@@ -34,23 +34,41 @@ Restores HP to allied Kibo on the field, then changes the weather to "Rain". "Ra
 
 > Sends out 1 ripple, restoring HP to allied Kibo on the field equal to 36% of this Kibo's ATK. Also restores 1% of its own Max HP every 2s for 10s. Then resonates with a Star Vessel to change the weather to "Overcast Rain" for 30s. "Overcast Rain": Increases Water DMG dealt by all Water Kibo on the field by 30%, and all Kibo on the field gain "Soaked" every second. "Soaked": A common Water effect. Some Kibo can use it to trigger more powerful effects.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500002011` **Damage** — 【擂台】涌泉激荡-持续恢复 (2%最大生命值) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 108 `(target.MAXHP[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Rising Spring Surge - Regen — 2% Max HP*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(target.MAXHP[0]*100)/10000` | `1#100\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 1% of MAXHP[0] of target |
 
-- `500002012` **Damage** — 【擂台】涌泉激荡-恢复 (52%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*3600)/10000` | `1#3600\|2#0\|7#10000` |
+  element `500002011` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 108 `(target.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#100\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Rising Spring Surge - Recovery — 52%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 36% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500002012` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#3600\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -60,17 +78,36 @@ While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the
 
 > While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the field by 20%. When near defeat, restores 300 Energy to allied Water Kibo. While off-field, restores 25 own Energy per second. At the start of combat, also restores 20 own Energy per second for 10s.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510200041` **ChangeProperty** — 【擂台】汐灵偶-能量充盈-加回能效果 (水属性奇波回能效率提升20%) · combineType Overlying, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **SPGETUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Arena] Xilingou - Energy Fullness - increased energy regen effect — Water-type Kibo energy regen efficiency increased by 20%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 2 s | `2000` | `1#2000\|2#0\|7#10000` |
-
-- `510200042` **Sp** — 【擂台】汐灵偶-能量充盈-死亡回能 (立即加300点能量) · combineType Cover, elementType SpElement
-
-  | Lv | duration |  | valueParam |
+  | Lv | duration | amount |
   |---|---|---|
-  | 1 | none |  | `1#300\|2#0\|7#10000` |
+  | 1 | 2 s | 2000 |
+
+  <details><summary>raw data</summary>
+
+  element `510200041` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#2000\|2#0\|7#10000`
+
+  </details>
+
+- **Sp** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Xilingou - Energy Fullness - death energy regen — Instantly gain 300 energy*
+
+  | Lv | duration |  |
+  |---|---|
+  | 1 | none |  |
+
+  <details><summary>raw data</summary>
+
+  element `510200042` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
+
+  Lv1: valueParam `1#300\|2#0\|7#10000`
+
+  </details>

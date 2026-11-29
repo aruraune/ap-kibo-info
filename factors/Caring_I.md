@@ -18,14 +18,24 @@ Increases this Kibo's Healing Bonus by 10% when healing with a Kibo Special Skil
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `532086001` **ChangeProperty** — 愈-溢疗Ⅰ (【职业因子】造成治疗时，额外造成1.1倍%治疗效果；) · maxCount -1, combineType Cover, combineNumber 6, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **SHOOT_HEALUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Heal - Overflow I — [Class Factor] When healing, additionally apply 1.1x% healing effect;*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `1000` | `1#1000\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 1000 |
+
+  <details><summary>raw data</summary>
+
+  element `532086001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 6, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#1000\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

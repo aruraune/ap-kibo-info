@@ -12,28 +12,58 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510160902` **ChangeProperty** — 攻击增加1%，叠加10层 · maxCount -1, combineType Overlying, combineNumber 10, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **ATK +%** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Attack increased by 1%, stacks 10 times*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `50/10000` | `1#50\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | 0.5% |
 
-- `510160903` **ChangeProperty** — 暗抗降低1%，叠加10层 · maxCount -1, combineType Overlying, combineNumber 10, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `-40` | `1#-40\|2#0` |
+  element `510160902` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
-- `510160904` **ChangeProperty** — 火抗降低1%，叠加10层 · maxCount -1, combineType Overlying, combineNumber 10, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  amount: formula 3 `A/10000`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `-40` | `1#-40\|2#0` |
+  Lv1: valueParam `1#50\|2#0`
+
+  </details>
+
+- **DARK_DEFENSE flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Dark resistance reduced by 1%, stacks 10 times*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | -40 |
+
+  <details><summary>raw data</summary>
+
+  element `510160903` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-40\|2#0`
+
+  </details>
+
+- **FIRE_DEFENSE flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Fire resistance reduced by 1%, stacks 10 times*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | -40 |
+
+  <details><summary>raw data</summary>
+
+  element `510160904` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-40\|2#0`
+
+  </details>
 
 ## Kibo with this trait
 

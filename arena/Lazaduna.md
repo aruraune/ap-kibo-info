@@ -34,37 +34,75 @@ Attacks enemies for Water DMG and increases their Water DMG Taken. This Kibo Spe
 
 > Fires 2 jets of water at enemies, dealing up to 441% of ATK as Water DMG on hit and increasing the Water DMG they take by 10% for 6s. While above 80% HP, this Kibo Special Skill deals 20% more DMG.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500111007` **Damage** — 【擂台】水龙激流-伤害-远击飞 · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Water Dragon Torrent - Damage - Ranged Knockback*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*19600)/10000` | `1#19600\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 196% of ATK[0] of self |
 
-- `500111008` **Damage** — 【擂台】水龙激流-第二道水流伤害 · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*24500)/10000` | `1#24500\|2#0\|7#10000` |
+  element `500111007` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `500111010` **ChangeProperty** — 【擂台】伤害增幅30% · combineType Coexist, combineNumber -1, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  damage: formula 101 `(self.ATK[0]*A)/10000`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 2 s | `2000` | `1#2000\|2#0\|7#10000` |
+  Lv1: valueParam `1#19600\|2#0\|7#10000`
 
-- `500111011` **ChangeProperty** — 【擂台】大激流-水元素抗性下降 (10%，持续6秒) · combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  </details>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 6 s | `-1000` | `1#-1000\|2#0\|7#10000` |
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Water Dragon Torrent - Second Water Stream damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 245% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500111008` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#24500\|2#0\|7#10000`
+
+  </details>
+
+- **SHOOT_DMGUP flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Damage Amplification 30%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 2 s | 2000 |
+
+  <details><summary>raw data</summary>
+
+  element `500111010` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#2000\|2#0\|7#10000`
+
+  </details>
+
+- **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Great Torrent - Water Element Resistance reduction — 10%, lasts 6s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 6 s | -1000 |
+
+  <details><summary>raw data</summary>
+
+  element `500111011` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-1000\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -74,12 +112,21 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" to create 1 water t
 
 > When dealing DMG while "Soaked", consumes "Soaked" to create a water tornado at its location that moves toward the target. Deals Water DMG equal to 50% of ATK to enemies every 1s. Can trigger up to 1 time every 4s. "Soaked": A common Water effect. Some Kibo can use it to trigger more powerful effects.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510200262` **Damage** — 【擂台】碧羽灵龙-特性-水龙卷伤害 (5.3) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Bihui Spirit Dragon - Trait - Water Tornado Damage — 5.3*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*1000)/10000` | `1#1000\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 10% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `510200262` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#1000\|2#0\|7#10000`
+
+  </details>

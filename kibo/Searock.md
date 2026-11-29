@@ -26,41 +26,94 @@ Rams enemies ahead, dealing Water DMG and inflicting Taunt. Also increases Water
 
 **Cooldown in battle:** 18 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500098001` **Damage** — 【正式】专属1-岩流旋风 (70%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Exclusive 1 - Rockflow Cyclone — 70%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(6280*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#6280\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(7540*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#7540\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(9420*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#9420\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(11310*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#11310\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(12560*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#12560\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 62.8% of ATK[0] of self |
+  | 2 | none | 75.4% of ATK[0] of self |
+  | 3 | none | 94.2% of ATK[0] of self |
+  | 4 | none | 113.1% of ATK[0] of self |
+  | 5 | none | 125.6% of ATK[0] of self |
 
-- `500098013` **ChangeProperty** — 水岩卫-水属性友军防御力提升 (持续8s，提升水岩卫防御力的10%+5%) · combineType Cover, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 2052 `(source.DEF[4]*A)/10000+H`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 114.514 s | `(source.DEF[4]*11440)/10000+5` | `1#11440\|2#0\|7#10000` |
-  | 2 | 114.514 s | `(source.DEF[4]*11440)/10000+5` | `1#11440\|2#0\|7#10000` |
-  | 3 | 114.514 s | `(source.DEF[4]*11440)/10000+5` | `1#11440\|2#0\|7#10000` |
-  | 4 | 114.514 s | `(source.DEF[4]*11440)/10000+5` | `1#11440\|2#0\|7#10000` |
-  | 5 | 114.514 s | `(source.DEF[4]*11440)/10000+5` | `1#11440\|2#0\|7#10000` |
+  element `500098001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `500098015` **ChangeProperty** — 水属性友军防御力增加 (持续16s) · combineType Cover, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 2072 `F_MIN(B,(source.DEF[4]*A)/10000+H)/10000`
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `F_MIN(1800,(source.DEF[4]*18000)/10000+360)/10000` | `1#18000\|2#1800\|7#10000\|8#360` |
-  | 2 | 16 s | `F_MIN(2160,(source.DEF[4]*22500)/10000+360)/10000` | `1#22500\|2#2160\|7#10000\|8#360` |
-  | 3 | 16 s | `F_MIN(2700,(source.DEF[4]*29250)/10000+360)/10000` | `1#29250\|2#2700\|7#10000\|8#360` |
-  | 4 | 16 s | `F_MIN(3240,(source.DEF[4]*36000)/10000+360)/10000` | `1#36000\|2#3240\|7#10000\|8#360` |
-  | 5 | 16 s | `F_MIN(3600,(source.DEF[4]*40500)/10000+360)/10000` | `1#40500\|2#3600\|7#10000\|8#360` |
+  Lv1: valueParam `1#6280\|2#0\|7#10000`
+
+  Lv2: valueParam `1#7540\|2#0\|7#10000`
+
+  Lv3: valueParam `1#9420\|2#0\|7#10000`
+
+  Lv4: valueParam `1#11310\|2#0\|7#10000`
+
+  Lv5: valueParam `1#12560\|2#0\|7#10000`
+
+  </details>
+
+- **DEF +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Searock - Water-attribute allies' DEF increased — Lasts 8s, increases 10%+5% of Searock's DEF*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 114.514 s | 500 + 114.4 × DEF[4] of source% |
+  | 2 | 114.514 s | 500 + 114.4 × DEF[4] of source% |
+  | 3 | 114.514 s | 500 + 114.4 × DEF[4] of source% |
+  | 4 | 114.514 s | 500 + 114.4 × DEF[4] of source% |
+  | 5 | 114.514 s | 500 + 114.4 × DEF[4] of source% |
+
+  <details><summary>raw data</summary>
+
+  element `500098013` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 2052 `(source.DEF[4]*A)/10000+H`
+
+  Lv1: valueParam `1#11440\|2#0\|7#10000`
+
+  Lv2: valueParam `1#11440\|2#0\|7#10000`
+
+  Lv3: valueParam `1#11440\|2#0\|7#10000`
+
+  Lv4: valueParam `1#11440\|2#0\|7#10000`
+
+  Lv5: valueParam `1#11440\|2#0\|7#10000`
+
+  </details>
+
+- **DEF +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Water-attribute allies' DEF increased — Lasts 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | min(18, 3.6 + 0.018 × DEF[4] of source)% |
+  | 2 | 16 s | min(21.6, 3.6 + 0.0225 × DEF[4] of source)% |
+  | 3 | 16 s | min(27, 3.6 + 0.02925 × DEF[4] of source)% |
+  | 4 | 16 s | min(32.4, 3.6 + 0.036 × DEF[4] of source)% |
+  | 5 | 16 s | min(36, 3.6 + 0.0405 × DEF[4] of source)% |
+
+  <details><summary>raw data</summary>
+
+  element `500098015` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 2072 `F_MIN(B,(source.DEF[4]*A)/10000+H)/10000`
+
+  Lv1: valueParam `1#18000\|2#1800\|7#10000\|8#360`
+
+  Lv2: valueParam `1#22500\|2#2160\|7#10000\|8#360`
+
+  Lv3: valueParam `1#29250\|2#2700\|7#10000\|8#360`
+
+  Lv4: valueParam `1#36000\|2#3240\|7#10000\|8#360`
+
+  Lv5: valueParam `1#40500\|2#3600\|7#10000\|8#360`
+
+  </details>
 
 ## Skills
 
@@ -82,19 +135,36 @@ Continuously fires a powerful jet of water forward, dealing Water DMG and increa
 
 **Cooldown in battle:** 17 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50206301` **Damage** — 【正式】水流L3-渊流洗礼伤害 (23%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Water Flow L3 - Abyssal Baptism Damage — 23%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(1530*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1530\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(1840*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1840\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(2300*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2300\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(2760*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2760\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(3070*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3070\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 15.3% of ATK[0] of self |
+  | 2 | none | 18.4% of ATK[0] of self |
+  | 3 | none | 23% of ATK[0] of self |
+  | 4 | none | 27.6% of ATK[0] of self |
+  | 5 | none | 30.7% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50206301` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#1530\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#1840\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#2300\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#2760\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#3070\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ### Water Bomb — Skill
 
@@ -114,19 +184,36 @@ Fires a large water ball at enemies, dealing Water DMG.
 
 **Cooldown in battle:** 10 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50201201` **Damage** — 【正式】水弹L2-水球伤害 (70%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Water Bomb L2-Water orb damage — 70%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(5240*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#5240\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(6290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#6290\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(7870*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#7870\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(9440*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#9440\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(10490*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#10490\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 52.4% of ATK[0] of self |
+  | 2 | none | 62.9% of ATK[0] of self |
+  | 3 | none | 78.7% of ATK[0] of self |
+  | 4 | none | 94.4% of ATK[0] of self |
+  | 5 | none | 104.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50201201` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#5240\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#6290\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#7870\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#9440\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#10490\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Co-op Attack
 
@@ -148,19 +235,36 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500098000` **Damage** — 【正式】宠物水岩卫合击技能（击破break）伤害 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Pet Searock Combined Strike Skill (break) Damage — 10%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(25110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25110\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(35160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35160\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(45200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#45200\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(55250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55250\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(65290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65290\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 251.1% of ATK[0] of self |
+  | 2 | none | 351.6% of ATK[0] of self |
+  | 3 | none | 452% of ATK[0] of self |
+  | 4 | none | 552.5% of ATK[0] of self |
+  | 5 | none | 652.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500098000` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#25110\|2#0\|7#10000`
+
+  Lv2: valueParam `1#35160\|2#0\|7#10000`
+
+  Lv3: valueParam `1#45200\|2#0\|7#10000`
+
+  Lv4: valueParam `1#55250\|2#0\|7#10000`
+
+  Lv5: valueParam `1#65290\|2#0\|7#10000`
+
+  </details>
 
 ## Mounted Skill
 
@@ -178,15 +282,24 @@ Dismounts when used. Charges forward and rams enemies for up to {0} of ATK as Wa
 
 **Cooldown in battle:** 30 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500098012` **Damage** — 【正式】坐骑技能伤害 (70%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Mount Skill Damage — 70%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(30930*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#30930\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 309.3% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500098012` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#30930\|2#0\|7#10000`
+
+  </details>
 
 ## World / fixed-slot skills
 
@@ -264,14 +377,24 @@ Increases own DEF by 28%.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510110701` **ChangeProperty** — 岩甲 (自身防御力上升50%。) · maxCount -1, combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **DEF +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Rock Armor — Own Defense increases by 50%.*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `2800/10000` | `1#2800\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 28% |
+
+  <details><summary>raw data</summary>
+
+  element `510110701` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#2800\|2#0`
+
+  </details>
 
 [other Kibo with this trait](../traits/Rock_Armor.md)
 

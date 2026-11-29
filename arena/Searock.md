@@ -34,22 +34,41 @@ Attacks enemies for Water DMG and inflicts Taunt.
 
 > Charges forward, dealing up to 267% of ATK as Water DMG to enemies hit. Taunts enemies in the area for 6s.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500098009` **Damage** — 【擂台】专属1-岩流旋风-伤害 (103.33%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Exclusive 1 - Rockflow Cyclone - Damage — 103.33%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*26700)/10000` | `1#26700\|2#0\|7#10000` |
-
-- `500098010` **Control** — 【擂台】水岩卫嘲讽 (6s) · combineType Cover, elementType ControlElement
-  - duration ms: formula 5 `A`
-
-  | Lv | duration |  | valueParam |
+  | Lv | duration | damage |
   |---|---|---|
-  | 1 | 6 s |  | `1#6000\|2#0\|7#10000` |
+  | 1 | none | 267% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500098009` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#26700\|2#0\|7#10000`
+
+  </details>
+
+- **Control** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Searock Taunt — 6s*
+
+  | Lv | duration |  |
+  |---|---|
+  | 1 | 6 s |  |
+
+  <details><summary>raw data</summary>
+
+  element `500098010` (ConfigTControlElementParams) · combineType Cover, elementType ControlElement
+
+  duration: formula 5 `A` (ms)
+
+  Lv1: valueParam `1#6000\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -59,12 +78,23 @@ When dealing DMG while "Soaked", consumes "Soaked" to shield allied Kibo on the 
 
 > When dealing DMG while "Soaked" is active, consumes "Soaked" to grant on-field allied Kibo a shield equal to 10% of this Kibo's Max HP for 10s. Can trigger up to 1 time every 5s. When taking DMG, grants "Soaked" to nearby allied Kibo. Can trigger up to 1 time every 8s. "Soaked": A general Water effect. Some Kibo can use it to trigger stronger effects.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510200985` **Shield** — 【正式】护盾 (5%护盾) · combineType Coexist, combineNumber 1, elementType ShieldElement
-  - duration ms: formula 12 `B`
-  - baseIntParams[0]: formula 104 `(self.MAXHP[0]*A)/10000`
+- **Shield** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Shield — 5% shield*
 
-  | Lv | duration | baseIntParams[0] | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `(self.MAXHP[0]*1000)/10000` | `1#1000\|2#10000\|7#10000` |
+  | Lv | duration | shield |
+  |---|---|---|
+  | 1 | 10 s | 10% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `510200985` (ConfigTShieldElementParams) · combineType Coexist, combineNumber 1, elementType ShieldElement
+
+  shield: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  duration: formula 12 `B` (ms)
+
+  Lv1: valueParam `1#1000\|2#10000\|7#10000`
+
+  </details>

@@ -12,14 +12,24 @@ After using a Kibo Special Skill, increases Water DMG dealt by all allies by 2.9
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510130802` **ChangeProperty** — 全队水属性伤害提高2%，最高提高20% · maxCount -1, combineType Overlying, combineNumber 10, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **WATER_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): All-team water attribute damage increased by 2%, up to a maximum of 20%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `290` | `1#290\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 290 |
+
+  <details><summary>raw data</summary>
+
+  element `510130802` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#290\|2#0`
+
+  </details>
 
 ## Kibo with this trait
 

@@ -12,14 +12,24 @@ After entering combat, increases DEF Penetration by 40% for 16s.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510130601` **ChangeProperty** — 先制之牙 (对生命值高于70%的目标，防御穿透增加30%) · maxCount -1, combineType Cover, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **PERPIERCING flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Priority Fang — Against targets with HP above 70%, defense penetration increased by 30%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `4000` | `1#4000\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 4000 |
+
+  <details><summary>raw data</summary>
+
+  element `510130601` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#4000\|2#0`
+
+  </details>
 
 ## Kibo with this trait
 

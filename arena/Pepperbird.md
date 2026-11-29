@@ -34,22 +34,41 @@ Deals Fire DMG to enemies and increases their Fire DMG Taken.
 
 > Pounces forward after enemies, gathering the flames within and igniting them in a flash. The explosion deals Fire DMG equal to 434% of ATK to enemies and increases the Fire DMG they take by 20% for 16s.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500818010` **Damage** — 【擂台】大招伤害-爆炸 (70%) · combineType Cover, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Ultimate Damage - Explosion — 70%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*43400)/10000` | `1#43400\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 434% of ATK[0] of self |
 
-- `500818013` **ChangeProperty** — 【擂台】火元素抗性下降2 (火元素抗性下降【15%】，持续16秒) · combineType Cover, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `-2000` | `1#-2000\|2#0\|7#10000` |
+  element `500818010` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#43400\|2#0\|7#10000`
+
+  </details>
+
+- **FIRE_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Fire Element Resistance Down 2 — Fire Element Resistance Down [15%], lasts 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | -2000 |
+
+  <details><summary>raw data</summary>
+
+  element `500818013` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-2000\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 

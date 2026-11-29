@@ -12,14 +12,24 @@ All allies become immune to "Laceration" and "Poison".
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510160201` **Immune** — 远古血脉 (全队免疫流血、中毒效果。) · maxCount -1, combineType Cover, elementType ImmuneElement
-  - duration ms: formula 5 `A`
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Ancient Bloodline — All allies immune to bleed and poison effects.*
 
-  | Lv | duration |  | valueParam |
-  |---|---|---|
-  | 1 | -0.001 s |  | `1#-1\|2#0` |
+  | Lv | duration |  |
+  |---|---|
+  | 1 | -0.001 s |  |
+
+  <details><summary>raw data</summary>
+
+  element `510160201` (ConfigTImmuneElementParams) · maxCount -1, combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  Lv1: valueParam `1#-1\|2#0`
+
+  </details>
 
 ## Kibo with this trait
 

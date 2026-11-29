@@ -18,28 +18,58 @@ At the start of battle, increases this Kibo's ATK and DEF by 7.5% each for 15s.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `532057002` **ChangeProperty** — 战斗开始的15秒内，破韧效率提升15% · maxCount -1, combineType Cover, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Within 15s of battle start, Break Efficiency increases by 15%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 15 s | `4600` | `1#4600\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | 4600 |
 
-- `532057003` **ChangeProperty** — 战斗开始的15秒内，攻击提高7.5% · maxCount -1, combineType Cover, combineNumber 5, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 15 s | `750/10000` | `1#750\|7#10000` |
+  element `532057002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
-- `532057004` **ChangeProperty** — 战斗开始的15秒内，防御提高7.5% · maxCount -1, combineType Cover, combineNumber 5, attributeID DEF, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+  amount: formula 5 `A`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 15 s | `750/10000` | `1#750\|7#10000` |
+  Lv1: valueParam `1#4600\|2#0`
+
+  </details>
+
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Within 15s of battle start, ATK increases by 7.5%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | 7.5% |
+
+  <details><summary>raw data</summary>
+
+  element `532057003` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 5, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#750\|7#10000`
+
+  </details>
+
+- **DEF +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Within 15s of battle start, DEF increases by 7.5%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 15 s | 7.5% |
+
+  <details><summary>raw data</summary>
+
+  element `532057004` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 5, attributeID DEF, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#750\|7#10000`
+
+  </details>
 
 ## Kibo that list it
 

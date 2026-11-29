@@ -36,29 +36,58 @@ Summons a field that increases DEF and Healing Received for allied Kibo inside. 
 
 **Cooldown in the Kibo Arena:** 12 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500752010` **ChangeProperty** — 【擂台】盖娅-受到治疗增益1 (受到治疗效果提升【10%】，持续4秒) · combineType Block, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **SUFFER_HEALUP flat +** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Arena] Kaea - healing received buff 1 — Healing received increased [10%], lasting 4s*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `1500` | `1#1500\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | 1500 |
 
-- `500752011` **ChangeProperty** — 【擂台】盖娅-物理防御增益1 (物理防御提升【2.40%】，持续4秒) · combineType Block, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `2000/10000` | `1#2000\|2#0\|7#10000` |
+  element `500752010` (ConfigTChangePropertyElementParams) · combineType Block, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
 
-- `500752018` **Damage** — 【擂台】对领域内的敌人造成伤害 · combineType Cover, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  amount: formula 5 `A`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*3800)/10000` | `1#3800\|2#0\|7#10000` |
+  Lv1: valueParam `1#1500\|2#0\|7#10000`
+
+  </details>
+
+- **DEF +%** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Arena] Kaea - physical defense buff 1 — Physical defense increased [2.40%], lasting 4s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | 20% |
+
+  <details><summary>raw data</summary>
+
+  element `500752011` (ConfigTChangePropertyElementParams) · combineType Block, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#2000\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Deals damage to enemies within the field*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 38% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500752018` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#3800\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -68,12 +97,21 @@ When dealing DMG, has a chance to restore HP to allied Kibo on the field. While 
 
 > When dealing DMG, has a 30% chance to heal each on-field allied Kibo for 1% of its Max HP. While off-field, restores 25 own Energy per second. At the start of combat, also restores 20 own Energy per second for 10s.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510752002` **Damage** — 【擂台】浮云治疗 (target 8%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 108 `(target.MAXHP[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Floating Cloud healing — target 8%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(target.MAXHP[0]*100)/10000` | `1#100\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 1% of MAXHP[0] of target |
+
+  <details><summary>raw data</summary>
+
+  element `510752002` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 108 `(target.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#100\|2#0\|7#10000`
+
+  </details>

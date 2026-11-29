@@ -16,19 +16,39 @@ While holding a Fire Mark, increases this Kibo's CRIT Rate by 7%. While holding 
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `536021001` **ChangeProperty** — 冰火双雄 (拥有火调谐时，暴击增加5%) · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Twin Blaze and Frost — When possessing Fire Tuning, crit increases by 5%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `500` | `1#500\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 500 |
 
-- `536021002` **ChangeProperty** — 冰火双雄 (拥有冰调谐时攻击力提高5%) · maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `500/10000` | `1#500\|2#0` |
+  element `536021001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#500\|2#0`
+
+  </details>
+
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Twin Blaze and Frost — When possessing Ice Tuning, ATK increases by 5%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 5% |
+
+  <details><summary>raw data</summary>
+
+  element `536021002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#500\|2#0`
+
+  </details>
 

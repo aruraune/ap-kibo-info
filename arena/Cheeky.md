@@ -34,22 +34,41 @@ Releases a sound wave that deals Dark DMG to enemies and increases the Dark DMG 
 
 > Releases a sound wave, dealing up to 126% of ATK as Dark DMG to enemies ahead and increasing the Dark DMG they take by 20% for 16s.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500179003` **Damage** — 【擂台】专属1汹涌音波 持续攻击 · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Exclusive 1 Surging Sound Wave continuous attack*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(6300*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#6300\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 63% of ATK[0] of self |
 
-- `500179006` **ChangeProperty** — 【擂台】降低暗属性防御 (暗属性防御减少，持续16s) · combineType Cover, combineNumber -1, frequency 1, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `-2000` | `1#-2000\|2#0\|7#10000` |
+  element `500179003` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#6300\|2#0\|7#10000`
+
+  </details>
+
+- **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Reduce dark attribute defense — Dark attribute defense reduced, lasts 16s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | -2000 |
+
+  <details><summary>raw data</summary>
+
+  element `500179006` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, frequency 1, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-2000\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 

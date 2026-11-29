@@ -16,21 +16,41 @@ Increases the CRIT Rate of this Kibo's Kibo Special Skill by 10% and its CRIT DM
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `532049001` **ChangeProperty** — 攻-破锋Ⅲ (【职业因子】特技伤害的暴击提升8%) · maxCount -1, combineType Cover, combineNumber 6, frequency -1, frequencyType CauseDmgCount, attributeID CRI, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): ATK - Break Edge III — [Class Factor] Skill Damage's Crit increases by 8%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `1000` | `1#1000\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 1000 |
 
-- `532049002` **ChangeProperty** — 攻-破锋Ⅲ (【职业因子】特技伤害的暴伤提升60%) · maxCount -1, combineType Cover, combineNumber 6, frequency -1, frequencyType CauseDmgCount, attributeID CRI_DMG, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `2270` | `1#2270\|2#0` |
+  element `532049001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 6, frequency -1, frequencyType CauseDmgCount, attributeID CRI, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#1000\|2#0`
+
+  </details>
+
+- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): ATK - Break Edge III — [Class Factor] Skill Damage's Crit DMG increases by 60%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 2270 |
+
+  <details><summary>raw data</summary>
+
+  element `532049002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 6, frequency -1, frequencyType CauseDmgCount, attributeID CRI_DMG, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#2270\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

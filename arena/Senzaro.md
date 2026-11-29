@@ -16,19 +16,36 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `506001101` **Damage** — 【擂台】岩锥-伤害 (20%-地属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Rock Spike - Damage — 20% - Earth Attribute - Magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 20% of ATK[0] of self |
+  | 2 | none | 20% of ATK[0] of self |
+  | 3 | none | 20% of ATK[0] of self |
+  | 4 | none | 20% of ATK[0] of self |
+  | 5 | none | 20% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `506001101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#2000\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#2000\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#2000\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#2000\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#2000\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Stone Throw — Skill
 
@@ -48,23 +65,43 @@ Rams forward, dealing Earth DMG to enemies and shielding allied Kibo on the fiel
 
 > Rams forward with its armored head, dealing up to 383% of own ATK as Earth DMG to enemies ahead. Also grants on-field allied Kibo a shield equal to 8% of this Kibo's Max HP for 10s.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500052043` **Damage** — 【擂台】专属2-头甲猛击伤害 (70%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Exclusive 2 - Head Armor Slam damage — 70%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(38300*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#38300\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 383% of ATK[0] of self |
 
-- `500052050` **Shield** — 护盾 (13%最大生命值) · combineType Coexist, combineNumber -1, elementType ShieldElement
-  - duration ms: formula 12 `B`
-  - baseIntParams[0]: formula 104 `(self.MAXHP[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | baseIntParams[0] | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `(self.MAXHP[0]*800)/10000` | `1#800\|2#10000\|7#10000` |
+  element `500052043` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#38300\|2#0\|7#10000`
+
+  </details>
+
+- **Shield** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Shield — 13% max HP*
+
+  | Lv | duration | shield |
+  |---|---|---|
+  | 1 | 10 s | 8% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500052050` (ConfigTShieldElementParams) · combineType Coexist, combineNumber -1, elementType ShieldElement
+
+  shield: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  duration: formula 12 `B` (ms)
+
+  Lv1: valueParam `1#800\|2#10000\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -74,18 +111,38 @@ Increases this Kibo's DEF and shield effectiveness.
 
 > Increases own DEF by 15% and shield effectiveness by 25%.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `51020034` **ChangeProperty** — 钻山蜥-被动 (施加护盾增幅60%) · combineType Cover, attributeID SHOOT_SHIELDUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **SHOOT_SHIELDUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Drill Lizard - Passive — Apply shield amplification 60%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `2500` | `1#2500\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 2500 |
 
-- `51020036` **ChangeProperty** — 钻山蜥-被动 (防御力提升26%) · combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `1500/10000` | `1#1500\|2#0\|7#10000` |
+  element `51020034` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SHOOT_SHIELDUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#2500\|2#0\|7#10000`
+
+  </details>
+
+- **DEF +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Drill Lizard - Passive — Defense +26%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 15% |
+
+  <details><summary>raw data</summary>
+
+  element `51020036` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#1500\|2#0\|7#10000`
+
+  </details>

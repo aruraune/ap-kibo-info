@@ -12,13 +12,22 @@ After using a Kibo Special Skill, has a 20% chance to inflict a random effect fr
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510160401` **rigger** — 混沌星云 (释放特技后，有20%概率随机施加中毒、燃烧、流血、冰冻、麻痹效果中的1个。) · maxCount -1, combineType Cover, elementType TriggerElement
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Chaos Nebula — After casting a special skill, there is a 20% chance to randomly apply 1 of the following effects: Poison, Burn, Bleed, Freeze, Paralysis.*
 
-  | Lv | duration |  | valueParam |
-  |---|---|---|
-  | 1 | -0.001 s |  | `1#0\|2#0` |
+  | Lv | duration |  |
+  |---|---|
+  | 1 | -0.001 s |  |
+
+  <details><summary>raw data</summary>
+
+  element `510160401` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  Lv1: valueParam `1#0\|2#0`
+
+  </details>
 
 ## Kibo with this trait
 

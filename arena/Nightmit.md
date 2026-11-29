@@ -34,31 +34,58 @@ Hits enemies repeatedly for Dark DMG. The final hit deals additional DMG based o
 
 > Hits an enemy repeatedly for up to 165% of ATK as Dark DMG. Follows up with the scythe, dealing Dark DMG equal to 174% of ATK 1 time and Dark DMG equal to 33% of the enemy's missing HP 1 time.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500816007` **Damage** — 【擂台】专属1-连段-1/4-基础伤害 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Exclusive 1 - Combo - 1/4 - Base Damage — 10%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*5500)/10000` | `1#5500\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 55% of ATK[0] of self |
 
-- `500816010` **Damage** — 【擂台】专属1-砸地伤害 (25%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*8700)/10000` | `1#8700\|2#0\|7#10000` |
+  element `500816007` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `500816011` **Damage** — 【擂台】专属1-斩杀伤害 (MIN(300%,30%*敌方已损失生命)) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 50081601 `F_MIN((self.ATK[0]*B)/10000,(target.MAXHP[0]-target.CURRENT_HEALTH)*A/10000)`
+  damage: formula 101 `(self.ATK[0]*A)/10000`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `F_MIN((self.ATK[0]*0)/10000,(target.MAXHP[0]-target.CURRENT_HEALTH)*3300/10000)` | `1#3300\|2#0\|7#10000` |
+  Lv1: valueParam `1#5500\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Exclusive 1 - Slam Damage — 25%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 87% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500816010` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#8700\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Exclusive 1 - Execute Damage — MIN(300%, 30% * Enemy Lost HP)*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | min(0, -33% of CURRENT_HEALTH of target + 33% of MAXHP[0] of target) |
+
+  <details><summary>raw data</summary>
+
+  element `500816011` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 50081601 `F_MIN((self.ATK[0]*B)/10000,(target.MAXHP[0]-target.CURRENT_HEALTH)*A/10000)`
+
+  Lv1: valueParam `1#3300\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -68,25 +95,55 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 
 > Increases own ATK by 10% and CRIT Rate by 10%, and reduces own Max HP by 10%. While off-field, restores 25 Energy to self every second.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510208161` **ChangeProperty** — 【擂台】暗夜守望者-暴击率提升 (20%。) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Night Watcher - Crit Rate Increase — 20%.*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `1000` | `1#1000\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 1000 |
 
-- `510208162` **ChangeProperty** — 【擂台】暗夜守望者-攻击力提升 (20%) · combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `1000/10000` | `1#1000\|2#0\|7#10000` |
+  element `510208161` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
-- `510208163` **ChangeProperty** — 【擂台】暗夜守望者-生命值下降10% · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+  amount: formula 5 `A`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `-1000/10000` | `1#-1000\|2#0\|7#10000` |
+  Lv1: valueParam `1#1000\|2#0\|7#10000`
+
+  </details>
+
+- **ATK +%** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Arena] Night Watcher - Attack Increase — 20%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 10% |
+
+  <details><summary>raw data</summary>
+
+  element `510208162` (ConfigTChangePropertyElementParams) · combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#1000\|2#0\|7#10000`
+
+  </details>
+
+- **MAXHP +%** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Arena] Night Watcher - HP Decrease 10%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | -10% |
+
+  <details><summary>raw data</summary>
+
+  element `510208163` (ConfigTChangePropertyElementParams) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#-1000\|2#0\|7#10000`
+
+  </details>

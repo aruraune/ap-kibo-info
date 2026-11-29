@@ -34,15 +34,24 @@ Repeatedly pounces on enemies and slams them, dealing Dark DMG.
 
 > Leaps at enemies and slams them 3 times, dealing Dark DMG equal to 208% of ATK each time.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500354005` **Damage** — 【擂台】小暮鸮 暮鸮下压 第二段 伤害 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Nyahoo Little Dusk Owl Dusk Owl Slam Second Hit Damage — 10%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(20800*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#20800\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 208% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500354005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#20800\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -52,11 +61,21 @@ While on-field, increases CRIT Rate of allied Kibo on the field. While off-field
 
 > While on-field, increases the CRIT Rate of allied Kibo on the field by 20%. While off-field, restores 25 Energy to self every second.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510355001` **ChangeProperty** — 【擂台】夜幕-所有奇波暴击率上升20% · combineType Cover, combineNumber 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Nightfall - All Kibo Crit Rate +20%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 1 s | `2000` | `1#2000\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 1 s | 2000 |
+
+  <details><summary>raw data</summary>
+
+  element `510355001` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#2000\|2#0\|7#10000`
+
+  </details>

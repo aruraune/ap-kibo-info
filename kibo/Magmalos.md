@@ -26,42 +26,94 @@ Attacks enemies and sets the area ablaze, dealing Fire DMG. Also increases all a
 
 **Cooldown in battle:** 18 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500085031` **Damage** — 专属2滚球陨星-爆炸伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Exclusive 2 Rolling Meteor - Explosion damage — 35%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*13940)/10000` | `1#13940\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*16730)/10000` | `1#16730\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*20910)/10000` | `1#20910\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*25090)/10000` | `1#25090\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*27880)/10000` | `1#27880\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 139.4% of ATK[0] of self |
+  | 2 | none | 167.3% of ATK[0] of self |
+  | 3 | none | 209.1% of ATK[0] of self |
+  | 4 | none | 250.9% of ATK[0] of self |
+  | 5 | none | 278.8% of ATK[0] of self |
 
-- `500085033` **Damage** — 专属2滚球陨星-燃烧伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*6970)/10000` | `1#6970\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*8360)/10000` | `1#8360\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*10450)/10000` | `1#10450\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*12540)/10000` | `1#12540\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*13940)/10000` | `1#13940\|2#0\|7#10000` |
+  element `500085031` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `500085050` **ChangeProperty** — 【正式】增加全队防御 · combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 2072 `F_MIN(B,(source.DEF[4]*A)/10000+H)/10000`
+  damage: formula 101 `(self.ATK[0]*A)/10000`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `F_MIN(1800,(source.DEF[4]*18000)/10000+360)/10000` | `1#18000\|2#1800\|7#10000\|8#360` |
-  | 2 | 16 s | `F_MIN(2160,(source.DEF[4]*22500)/10000+360)/10000` | `1#22500\|2#2160\|7#10000\|8#360` |
-  | 3 | 16 s | `F_MIN(2700,(source.DEF[4]*29250)/10000+360)/10000` | `1#29250\|2#2700\|7#10000\|8#360` |
-  | 4 | 16 s | `F_MIN(3240,(source.DEF[4]*36000)/10000+360)/10000` | `1#36000\|2#3240\|7#10000\|8#360` |
-  | 5 | 16 s | `F_MIN(3600,(source.DEF[4]*40500)/10000+360)/10000` | `1#40500\|2#3600\|7#10000\|8#360` |
+  Lv1: valueParam `1#13940\|2#0\|7#10000`
+
+  Lv2: valueParam `1#16730\|2#0\|7#10000`
+
+  Lv3: valueParam `1#20910\|2#0\|7#10000`
+
+  Lv4: valueParam `1#25090\|2#0\|7#10000`
+
+  Lv5: valueParam `1#27880\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Exclusive 2 Rolling Meteor - Burn damage — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 69.7% of ATK[0] of self |
+  | 2 | none | 83.6% of ATK[0] of self |
+  | 3 | none | 104.5% of ATK[0] of self |
+  | 4 | none | 125.4% of ATK[0] of self |
+  | 5 | none | 139.4% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500085033` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#6970\|2#0\|7#10000`
+
+  Lv2: valueParam `1#8360\|2#0\|7#10000`
+
+  Lv3: valueParam `1#10450\|2#0\|7#10000`
+
+  Lv4: valueParam `1#12540\|2#0\|7#10000`
+
+  Lv5: valueParam `1#13940\|2#0\|7#10000`
+
+  </details>
+
+- **DEF +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Increase Team Defense*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | min(18, 3.6 + 0.018 × DEF[4] of source)% |
+  | 2 | 16 s | min(21.6, 3.6 + 0.0225 × DEF[4] of source)% |
+  | 3 | 16 s | min(27, 3.6 + 0.02925 × DEF[4] of source)% |
+  | 4 | 16 s | min(32.4, 3.6 + 0.036 × DEF[4] of source)% |
+  | 5 | 16 s | min(36, 3.6 + 0.0405 × DEF[4] of source)% |
+
+  <details><summary>raw data</summary>
+
+  element `500085050` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 2072 `F_MIN(B,(source.DEF[4]*A)/10000+H)/10000`
+
+  Lv1: valueParam `1#18000\|2#1800\|7#10000\|8#360`
+
+  Lv2: valueParam `1#22500\|2#2160\|7#10000\|8#360`
+
+  Lv3: valueParam `1#29250\|2#2700\|7#10000\|8#360`
+
+  Lv4: valueParam `1#36000\|2#3240\|7#10000\|8#360`
+
+  Lv5: valueParam `1#40500\|2#3600\|7#10000\|8#360`
+
+  </details>
 
 ## Skills
 
@@ -83,43 +135,94 @@ Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars ou
 
 **Cooldown in battle:** 17 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50102301` **Damage** — 【正式】扩散火柱火柱中心爆发-伤害 (35%-火属性) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Spreading Fire Pillar - pillar center burst - damage — 35% - Fire Attribute*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*1700)/10000` | `1#1700\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*2050)/10000` | `1#2050\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*2560)/10000` | `1#2560\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*3070)/10000` | `1#3070\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*3410)/10000` | `1#3410\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 17% of ATK[0] of self |
+  | 2 | none | 20.5% of ATK[0] of self |
+  | 3 | none | 25.6% of ATK[0] of self |
+  | 4 | none | 30.7% of ATK[0] of self |
+  | 5 | none | 34.1% of ATK[0] of self |
 
-- `50102302` **Damage** — 【正式】扩散火柱-小火球碰撞伤害 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*1070)/10000` | `1#1070\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*1280)/10000` | `1#1280\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*1600)/10000` | `1#1600\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*1920)/10000` | `1#1920\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*2130)/10000` | `1#2130\|2#0\|3#0\|7#10000` |
+  element `50102301` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `50102303` **Damage** — 【正式】扩散火柱-落地溅射伤害 (70%-火属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  damage: formula 101 `(self.ATK[0]*A)/10000`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*640)/10000` | `1#640\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*770)/10000` | `1#770\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*960)/10000` | `1#960\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*1150)/10000` | `1#1150\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*1280)/10000` | `1#1280\|2#0\|3#0\|7#10000` |
+  Lv1: valueParam `1#1700\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#2050\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#2560\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#3070\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#3410\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Spreading Fire Pillar - small fireball collision damage — 10%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 10.7% of ATK[0] of self |
+  | 2 | none | 12.8% of ATK[0] of self |
+  | 3 | none | 16% of ATK[0] of self |
+  | 4 | none | 19.2% of ATK[0] of self |
+  | 5 | none | 21.3% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50102302` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#1070\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#1280\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#1600\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#1920\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#2130\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Spreading Fire Pillar - landing splash damage — 70% - Fire attribute - Magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 6.4% of ATK[0] of self |
+  | 2 | none | 7.7% of ATK[0] of self |
+  | 3 | none | 9.6% of ATK[0] of self |
+  | 4 | none | 11.5% of ATK[0] of self |
+  | 5 | none | 12.8% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50102303` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#640\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#770\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#960\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#1150\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#1280\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ### Multi Rock Pillar — Skill
 
@@ -139,19 +242,36 @@ Uses Rock Pillar Thrust 3 times in succession, dealing Earth DMG to enemies in r
 
 **Cooldown in battle:** 10 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50603201` **Damage** — 【正式】地刺L2-伤害 (35%-地属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Ground Spike L2 - Damage — 35% - Earth Attribute - Magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(1750*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1750\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(2100*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2100\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(2620*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2620\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(3150*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3150\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(3500*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3500\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 17.5% of ATK[0] of self |
+  | 2 | none | 21% of ATK[0] of self |
+  | 3 | none | 26.2% of ATK[0] of self |
+  | 4 | none | 31.5% of ATK[0] of self |
+  | 5 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50603201` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#1750\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#2100\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#2620\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#3150\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#3500\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Co-op Attack
 
@@ -173,19 +293,36 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500085041` **Damage** — 合击伤害 · combineType Cover, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Combo damage*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(25110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25110\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(35160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35160\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(45200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#45200\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(55250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55250\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(65290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65290\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 251.1% of ATK[0] of self |
+  | 2 | none | 351.6% of ATK[0] of self |
+  | 3 | none | 452% of ATK[0] of self |
+  | 4 | none | 552.5% of ATK[0] of self |
+  | 5 | none | 652.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500085041` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#25110\|2#0\|7#10000`
+
+  Lv2: valueParam `1#35160\|2#0\|7#10000`
+
+  Lv3: valueParam `1#45200\|2#0\|7#10000`
+
+  Lv4: valueParam `1#55250\|2#0\|7#10000`
+
+  Lv5: valueParam `1#65290\|2#0\|7#10000`
+
+  </details>
 
 ## Mounted Skill
 
@@ -203,15 +340,24 @@ Dismounts when used. Charges up and rolls forward, dealing up to {0} of ATK as F
 
 **Cooldown in battle:** 24 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500085049` **Damage** — 【正式】熔岩犰坐骑技能 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Magmalos Mount Skill — 35%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*32580)/10000` | `1#32580\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 325.8% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500085049` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#32580\|2#0\|7#10000`
+
+  </details>
 
 ## World / fixed-slot skills
 
@@ -309,14 +455,24 @@ Increases this Kibo's DEF by 18%. When taking DMG, has a 10% chance to inflict "
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510110202` **ChangeProperty** — 防御力增加30% · maxCount -1, combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **DEF +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Defense +30%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `1800/10000` | `1#1800\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 18% |
+
+  <details><summary>raw data</summary>
+
+  element `510110202` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#1800\|2#0`
+
+  </details>
 
 [other Kibo with this trait](../traits/Burning_Shell.md)
 

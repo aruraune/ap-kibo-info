@@ -12,7 +12,7 @@ When using a Kibo Special Skill, increases this Kibo's DEF Penetration by 18% fo
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - `510161704`: no config asset
 ## Kibo with this trait

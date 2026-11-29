@@ -26,30 +26,65 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
 
 **Cooldown in battle:** 30 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500820001` **Damage** — 【正式】专属-间歇雷劈伤害 (15%) · combineType Cover, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Exclusive - Intermittent Lightning Strike damage — 15%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(38760*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#38760\|2#0` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(46510*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#46510\|2#0` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(58140*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#58140\|2#0` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(69770*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#69770\|2#0` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(77520*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#77520\|2#0` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 387.6% of ATK[0] of self |
+  | 2 | none | 465.1% of ATK[0] of self |
+  | 3 | none | 581.4% of ATK[0] of self |
+  | 4 | none | 697.7% of ATK[0] of self |
+  | 5 | none | 775.2% of ATK[0] of self |
 
-- `500820008` **ChangeProperty** — 【正式】降低雷抗 · combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 2085 `F_MAX(B,(source.ATK[4]*A)/10000+H)`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `F_MAX(-750,(source.ATK[4]*-2308)/10000+-150)` | `1#-2308\|2#-750\|7#10000\|8#-150` |
-  | 2 | 16 s | `F_MAX(-900,(source.ATK[4]*-2885)/10000+-150)` | `1#-2885\|2#-900\|7#10000\|8#-150` |
-  | 3 | 16 s | `F_MAX(-1130,(source.ATK[4]*-3769)/10000+-150)` | `1#-3769\|2#-1130\|7#10000\|8#-150` |
-  | 4 | 16 s | `F_MAX(-1350,(source.ATK[4]*-4615)/10000+-150)` | `1#-4615\|2#-1350\|7#10000\|8#-150` |
-  | 5 | 16 s | `F_MAX(-1500,(source.ATK[4]*-5192)/10000+-150)` | `1#-5192\|2#-1500\|7#10000\|8#-150` |
+  element `500820001` (ConfigTDamageElementParams) · combineType Cover, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#38760\|2#0`
+
+  Lv2: valueParam `1#46510\|2#0`
+
+  Lv3: valueParam `1#58140\|2#0`
+
+  Lv4: valueParam `1#69770\|2#0`
+
+  Lv5: valueParam `1#77520\|2#0`
+
+  </details>
+
+- **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Reduce Lightning Resistance*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | max(-750, -150 − 23.08% of ATK[4] of source) |
+  | 2 | 16 s | max(-900, -150 − 28.85% of ATK[4] of source) |
+  | 3 | 16 s | max(-1130, -150 − 37.69% of ATK[4] of source) |
+  | 4 | 16 s | max(-1350, -150 − 46.15% of ATK[4] of source) |
+  | 5 | 16 s | max(-1500, -150 − 51.92% of ATK[4] of source) |
+
+  <details><summary>raw data</summary>
+
+  element `500820008` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 2085 `F_MAX(B,(source.ATK[4]*A)/10000+H)`
+
+  Lv1: valueParam `1#-2308\|2#-750\|7#10000\|8#-150`
+
+  Lv2: valueParam `1#-2885\|2#-900\|7#10000\|8#-150`
+
+  Lv3: valueParam `1#-3769\|2#-1130\|7#10000\|8#-150`
+
+  Lv4: valueParam `1#-4615\|2#-1350\|7#10000\|8#-150`
+
+  Lv5: valueParam `1#-5192\|2#-1500\|7#10000\|8#-150`
+
+  </details>
 
 ## Skills
 
@@ -71,19 +106,36 @@ Calls down 3 lightning bolts in succession ahead, dealing Lightning DMG to enemi
 
 **Cooldown in battle:** 10 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50704201` **Damage** — 【正式】滚滚落雷-伤害 (15%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Rolling Thunder - damage — 15%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(2620*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2620\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(3150*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3150\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(3930*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3930\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(4720*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#4720\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(5240*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#5240\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 26.2% of ATK[0] of self |
+  | 2 | none | 31.5% of ATK[0] of self |
+  | 3 | none | 39.3% of ATK[0] of self |
+  | 4 | none | 47.2% of ATK[0] of self |
+  | 5 | none | 52.4% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50704201` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#2620\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#3150\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#3930\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#4720\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#5240\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ### Electric Lightning Spear — Skill
 
@@ -103,31 +155,65 @@ Throws 1 lightning spear at enemies. It deals Lightning DMG on hit and sticks in
 
 **Cooldown in battle:** 14 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50705201` **Damage** — 【正式】拘束信标-下插伤害 (5%) · combineType Cover, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Binding Beacon - Downward Thrust damage — 5%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(520*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#520\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(630*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#630\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(790*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#790\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(940*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#940\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(1050*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1050\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 5.2% of ATK[0] of self |
+  | 2 | none | 6.3% of ATK[0] of self |
+  | 3 | none | 7.9% of ATK[0] of self |
+  | 4 | none | 9.4% of ATK[0] of self |
+  | 5 | none | 10.5% of ATK[0] of self |
 
-- `50705204` **Damage** — 【正式】拘束信标-闪电链伤害 (2%) · combineType Cover, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(230*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#230\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(280*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#280\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(350*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#350\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(420*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#420\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(470*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#470\|2#0\|3#0\|7#10000` |
+  element `50705201` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#520\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#630\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#790\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#940\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#1050\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Binding Beacon - Chain Lightning damage — 2%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 2.3% of ATK[0] of self |
+  | 2 | none | 2.8% of ATK[0] of self |
+  | 3 | none | 3.5% of ATK[0] of self |
+  | 4 | none | 4.2% of ATK[0] of self |
+  | 5 | none | 4.7% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50705204` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#230\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#280\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#350\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#420\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#470\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Co-op Attack
 
@@ -149,19 +235,36 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500820002` **Damage** — 【正式】合击技能伤害 + 击破break条 · combineType Cover, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Co-op skill damage + break gauge depletion*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(25110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25110\|2#0` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(35160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35160\|2#0` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(45200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#45200\|2#0` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(55250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55250\|2#0` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(65290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65290\|2#0` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 251.1% of ATK[0] of self |
+  | 2 | none | 351.6% of ATK[0] of self |
+  | 3 | none | 452% of ATK[0] of self |
+  | 4 | none | 552.5% of ATK[0] of self |
+  | 5 | none | 652.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500820002` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#25110\|2#0`
+
+  Lv2: valueParam `1#35160\|2#0`
+
+  Lv3: valueParam `1#45200\|2#0`
+
+  Lv4: valueParam `1#55250\|2#0`
+
+  Lv5: valueParam `1#65290\|2#0`
+
+  </details>
 
 ## Mounted Skill
 
@@ -179,15 +282,24 @@ Calls down lightning, dealing {0} of ATK as Lightning DMG to enemies.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500820005` **Damage** — 【正式】雷霆斩-伤害 (35%-雷属性-物理) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Thunder Slash - damage — 35% - Lightning Attribute - Physical*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*20360)/10000` | `1#20360\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 203.6% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500820005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#20360\|2#0\|7#10000`
+
+  </details>
 
 ## World / fixed-slot skills
 
@@ -267,14 +379,24 @@ After using a Kibo Special Skill, increases Lightning allies' CRIT DMG by 22% fo
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510151602` **ChangeProperty** — 全队电属性友军暴击伤害提高15% · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): All Electric-attribute allies' Crit DMG increased by 15%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `2200` | `1#2200\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 2200 |
+
+  <details><summary>raw data</summary>
+
+  element `510151602` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#2200\|2#0`
+
+  </details>
 
 [other Kibo with this trait](../traits/Charge-Storing_Core.md)
 

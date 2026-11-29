@@ -16,75 +16,175 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `53101903` **ChangeProperty** — 因子效果-命中-火属性增伤-X (深红) · combineType Overlying, combineNumber 5, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Factor effect - hit - fire attribute damage bonus - X — Crimson*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-50` | `1#-50\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -50 |
 
-- `53101904` **ChangeProperty** — 因子效果-命中-水属性增伤-X (深红) · combineType Overlying, combineNumber 5, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-50` | `1#-50\|2#0\|7#10000` |
+  element `53101903` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
-- `53101905` **ChangeProperty** — 因子效果-命中-冰属性增伤-X (深红) · combineType Overlying, combineNumber 5, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  amount: formula 5 `A`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-50` | `1#-50\|2#0\|7#10000` |
+  Lv1: valueParam `1#-50\|2#0\|7#10000`
 
-- `53101906` **ChangeProperty** — 因子效果-命中-风属性增伤-X (深红) · combineType Overlying, combineNumber 5, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  </details>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-50` | `1#-50\|2#0\|7#10000` |
+- **WATER_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Factor effect - hit - water attribute damage bonus - X — Crimson*
 
-- `53101907` **ChangeProperty** — 因子效果-命中-木属性增伤-X (深红) · combineType Overlying, combineNumber 5, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -50 |
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-50` | `1#-50\|2#0\|7#10000` |
+  <details><summary>raw data</summary>
 
-- `53101908` **ChangeProperty** — 因子效果-命中-地属性增伤-X (深红) · combineType Overlying, combineNumber 5, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  element `53101904` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-50` | `1#-50\|2#0\|7#10000` |
+  amount: formula 5 `A`
 
-- `53101909` **ChangeProperty** — 因子效果-命中-雷属性增伤-X (深红) · combineType Overlying, combineNumber 5, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  Lv1: valueParam `1#-50\|2#0\|7#10000`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-50` | `1#-50\|2#0\|7#10000` |
+  </details>
 
-- `53101910` **ChangeProperty** — 因子效果-命中-光属性增伤-X (深红) · combineType Overlying, combineNumber 5, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **ICE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Factor effect - hit - ice attribute damage bonus - X — Crimson*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-50` | `1#-50\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -50 |
 
-- `53101911` **ChangeProperty** — 因子效果-命中-暗属性增伤-X (深红) · combineType Overlying, combineNumber 5, attributeID DARK_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-50` | `1#-50\|2#0\|7#10000` |
+  element `53101905` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
-- `53101912` **ChangeProperty** — 因子效果-命中-无属性增伤-X (深红) · combineType Overlying, combineNumber 5, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  amount: formula 5 `A`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-50` | `1#-50\|2#0\|7#10000` |
+  Lv1: valueParam `1#-50\|2#0\|7#10000`
+
+  </details>
+
+- **WIND_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Factor effect - hit - wind attribute damage bonus - X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -50 |
+
+  <details><summary>raw data</summary>
+
+  element `53101906` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-50\|2#0\|7#10000`
+
+  </details>
+
+- **WOOD_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Factor effect - hit - wood attribute damage bonus - X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -50 |
+
+  <details><summary>raw data</summary>
+
+  element `53101907` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-50\|2#0\|7#10000`
+
+  </details>
+
+- **EARTH_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Factor effect - hit - earth attribute damage bonus - X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -50 |
+
+  <details><summary>raw data</summary>
+
+  element `53101908` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-50\|2#0\|7#10000`
+
+  </details>
+
+- **ELEC_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Factor effect-Hit-Lightning damage bonus-X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -50 |
+
+  <details><summary>raw data</summary>
+
+  element `53101909` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-50\|2#0\|7#10000`
+
+  </details>
+
+- **LIGHT_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Factor effect-Hit-Light damage bonus-X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -50 |
+
+  <details><summary>raw data</summary>
+
+  element `53101910` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-50\|2#0\|7#10000`
+
+  </details>
+
+- **DARK_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Factor effect-Hit-Dark damage bonus-X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -50 |
+
+  <details><summary>raw data</summary>
+
+  element `53101911` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID DARK_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-50\|2#0\|7#10000`
+
+  </details>
+
+- **NORMAL_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Factor effect-Hit-Non-elemental damage bonus-X — Crimson*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -50 |
+
+  <details><summary>raw data</summary>
+
+  element `53101912` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-50\|2#0\|7#10000`
+
+  </details>
 

@@ -12,28 +12,58 @@ When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect"
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510164204` **ChangeProperty** — 超级好运-光属性伤害提升 (光属性伤害增幅增加15%) · combineType Cover, combineNumber 1, frequency -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Super Luck - Light Attribute Damage Boost — Light Attribute Damage Amplification increased by 15%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `1500` | `1#1500\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 1500 |
 
-- `510164205` **ChangeProperty** — 超级好运-超级智慧 (超级智慧告诉我要使用超级力量了) · combineType Cover, combineNumber 1, frequency -1, attributeID ATK, calculateType Percentage, checkType OnCalculateDamage, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `2000/10000` | `1#2000\|2#0` |
+  element `510164204` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
-- `510164206` **ChangeProperty** — 超级好运-爆伤提升 (爆伤提升15%) · combineType Cover, combineNumber 1, frequency -1, attributeID CRI_DMG, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  amount: formula 5 `A`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `1500` | `1#1500\|2#0` |
+  Lv1: valueParam `1#1500\|2#0`
+
+  </details>
+
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Super Luck - Super Wisdom — Super Wisdom tells me to use Super Power*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 20% |
+
+  <details><summary>raw data</summary>
+
+  element `510164205` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency -1, attributeID ATK, calculateType Percentage, checkType OnCalculateDamage, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#2000\|2#0`
+
+  </details>
+
+- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Super Luck - Crit Damage Boost — Crit Damage increased by 15%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 1500 |
+
+  <details><summary>raw data</summary>
+
+  element `510164206` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency -1, attributeID CRI_DMG, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#1500\|2#0`
+
+  </details>
 
 ## Kibo with this trait
 

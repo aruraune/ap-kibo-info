@@ -28,66 +28,152 @@ Increases this Kibo's CRIT Rate and that of its Dark partner. Then repeatedly at
 
 **Cooldown in battle:** 24 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500360001` **Damage** — 蝙蝠-快速三连抓-爪击1(宠物） (15、击退2) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Vespervamp - Rapid Triple Claw - claw strike 1 (pet) — 15, knockback 2*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(8360*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#8360\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(10030*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#10030\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(12540*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#12540\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(15050*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#15050\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(16720*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#16720\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 83.6% of ATK[0] of self |
+  | 2 | none | 100.3% of ATK[0] of self |
+  | 3 | none | 125.4% of ATK[0] of self |
+  | 4 | none | 150.5% of ATK[0] of self |
+  | 5 | none | 167.2% of ATK[0] of self |
 
-- `500360004` **Damage** — 快速三连抓-砸地 (15、击飞3) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(12540*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#12540\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(15050*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#15050\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(18810*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#18810\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(22570*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#22570\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(25080*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25080\|2#0\|7#10000` |
+  element `500360001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `500360303` **Damage** — 【正式】流血伤害 · combineType Cover, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `target.ELEMENT_LAYERS[500360301]*source.ATK[0]*2000/10000` | `1#4920\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `target.ELEMENT_LAYERS[500360301]*source.ATK[0]*2000/10000` | `1#5910\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `target.ELEMENT_LAYERS[500360301]*source.ATK[0]*2000/10000` | `1#7380\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `target.ELEMENT_LAYERS[500360301]*source.ATK[0]*2000/10000` | `1#8860\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `target.ELEMENT_LAYERS[500360301]*source.ATK[0]*2000/10000` | `1#9850\|2#0\|7#10000` |
+  Lv1: valueParam `1#8360\|2#0\|7#10000`
 
-- `500360329` **Damage** — 蝙蝠-吸血 (吸血) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  Lv2: valueParam `1#10030\|2#0\|7#10000`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*10000)/10000` | `1#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*10000)/10000` | `1#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*10000)/10000` | `1#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*10000)/10000` | `1#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*10000)/10000` | `1#10000` |
+  Lv3: valueParam `1#12540\|2#0\|7#10000`
 
-- `500360330` **ChangeProperty** — 专属暴击率增加 (暴击率增加) · combineType Cover, combineNumber -1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 2065 `F_MIN(B,(source.ATK[4]*A)/10000+H)`
+  Lv4: valueParam `1#15050\|2#0\|7#10000`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `F_MIN(750,(source.ATK[4]*2308)/10000+150)` | `1#2308\|2#750\|7#10000\|8#150` |
-  | 2 | 16 s | `F_MIN(900,(source.ATK[4]*2885)/10000+150)` | `1#2885\|2#900\|7#10000\|8#150` |
-  | 3 | 16 s | `F_MIN(1130,(source.ATK[4]*3769)/10000+150)` | `1#3769\|2#1130\|7#10000\|8#150` |
-  | 4 | 16 s | `F_MIN(1350,(source.ATK[4]*4615)/10000+150)` | `1#4615\|2#1350\|7#10000\|8#150` |
-  | 5 | 16 s | `F_MIN(1500,(source.ATK[4]*5192)/10000+150)` | `1#5192\|2#1500\|7#10000\|8#150` |
+  Lv5: valueParam `1#16720\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Rapid Triple Claw - ground slam — 15, launch 3*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 125.4% of ATK[0] of self |
+  | 2 | none | 150.5% of ATK[0] of self |
+  | 3 | none | 188.1% of ATK[0] of self |
+  | 4 | none | 225.7% of ATK[0] of self |
+  | 5 | none | 250.8% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500360004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#12540\|2#0\|7#10000`
+
+  Lv2: valueParam `1#15050\|2#0\|7#10000`
+
+  Lv3: valueParam `1#18810\|2#0\|7#10000`
+
+  Lv4: valueParam `1#22570\|2#0\|7#10000`
+
+  Lv5: valueParam `1#25080\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Bleed damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | `target.ELEMENT_LAYERS[500360301]*source.ATK[0]*2000/10000` |
+  | 2 | none | `target.ELEMENT_LAYERS[500360301]*source.ATK[0]*2000/10000` |
+  | 3 | none | `target.ELEMENT_LAYERS[500360301]*source.ATK[0]*2000/10000` |
+  | 4 | none | `target.ELEMENT_LAYERS[500360301]*source.ATK[0]*2000/10000` |
+  | 5 | none | `target.ELEMENT_LAYERS[500360301]*source.ATK[0]*2000/10000` |
+
+  <details><summary>raw data</summary>
+
+  element `500360303` (ConfigTDamageElementParams) · combineType Cover, elementType DamageElement
+
+  damage: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
+
+  Lv1: valueParam `1#4920\|2#0\|7#10000`
+
+  Lv2: valueParam `1#5910\|2#0\|7#10000`
+
+  Lv3: valueParam `1#7380\|2#0\|7#10000`
+
+  Lv4: valueParam `1#8860\|2#0\|7#10000`
+
+  Lv5: valueParam `1#9850\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Bat - Life Steal — Life Steal*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | ATK[0] of self |
+  | 2 | none | ATK[0] of self |
+  | 3 | none | ATK[0] of self |
+  | 4 | none | ATK[0] of self |
+  | 5 | none | ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500360329` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#10000`
+
+  Lv2: valueParam `1#10000`
+
+  Lv3: valueParam `1#10000`
+
+  Lv4: valueParam `1#10000`
+
+  Lv5: valueParam `1#10000`
+
+  </details>
+
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Exclusive Crit Rate increase — Crit rate increased*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | min(750, 150 + 23.08% of ATK[4] of source) |
+  | 2 | 16 s | min(900, 150 + 28.85% of ATK[4] of source) |
+  | 3 | 16 s | min(1130, 150 + 37.69% of ATK[4] of source) |
+  | 4 | 16 s | min(1350, 150 + 46.15% of ATK[4] of source) |
+  | 5 | 16 s | min(1500, 150 + 51.92% of ATK[4] of source) |
+
+  <details><summary>raw data</summary>
+
+  element `500360330` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 2065 `F_MIN(B,(source.ATK[4]*A)/10000+H)`
+
+  Lv1: valueParam `1#2308\|2#750\|7#10000\|8#150`
+
+  Lv2: valueParam `1#2885\|2#900\|7#10000\|8#150`
+
+  Lv3: valueParam `1#3769\|2#1130\|7#10000\|8#150`
+
+  Lv4: valueParam `1#4615\|2#1350\|7#10000\|8#150`
+
+  Lv5: valueParam `1#5192\|2#1500\|7#10000\|8#150`
+
+  </details>
 
 ## Skills
 
@@ -109,19 +195,36 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
 **Cooldown in battle:** 8 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50701354` **Damage** — 【正式】暗魂影爆阵-伤害 (35%-暗属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Dark Soul Shadow Burst Formation - Damage — 35% - Dark attribute - Magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(5240*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#5240\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(6290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#6290\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(7870*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#7870\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(9440*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#9440\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(10490*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#10490\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 52.4% of ATK[0] of self |
+  | 2 | none | 62.9% of ATK[0] of self |
+  | 3 | none | 78.7% of ATK[0] of self |
+  | 4 | none | 94.4% of ATK[0] of self |
+  | 5 | none | 104.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50701354` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#5240\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#6290\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#7870\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#9440\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#10490\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ### Wind Pillar Barrage — Skill
 
@@ -141,19 +244,36 @@ Conjures successive cyclones, then summons 1 Wind Pillar to deal Wind DMG to ene
 
 **Cooldown in battle:** 17 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50405301` **Damage** — 【正式】气旋-伤害 (17%-风属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Cyclone - Damage — 17%-Wind attribute-Magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(470*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#470\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(570*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#570\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(710*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#710\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(850*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#850\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(950*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#950\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 4.7% of ATK[0] of self |
+  | 2 | none | 5.7% of ATK[0] of self |
+  | 3 | none | 7.1% of ATK[0] of self |
+  | 4 | none | 8.5% of ATK[0] of self |
+  | 5 | none | 9.5% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50405301` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#470\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#570\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#710\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#850\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#950\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Co-op Attack
 
@@ -175,19 +295,36 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500360005` **Damage** — 【正式】怯影之翼合击技能（击破break）伤害 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Dreadwing Shadow Wing combo skill (break) damage — 10%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(25110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25110\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(35160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35160\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(45200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#45200\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(55250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55250\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(65290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65290\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 251.1% of ATK[0] of self |
+  | 2 | none | 351.6% of ATK[0] of self |
+  | 3 | none | 452% of ATK[0] of self |
+  | 4 | none | 552.5% of ATK[0] of self |
+  | 5 | none | 652.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500360005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#25110\|2#0\|7#10000`
+
+  Lv2: valueParam `1#35160\|2#0\|7#10000`
+
+  Lv3: valueParam `1#45200\|2#0\|7#10000`
+
+  Lv4: valueParam `1#55250\|2#0\|7#10000`
+
+  Lv5: valueParam `1#65290\|2#0\|7#10000`
+
+  </details>
 
 ## Mounted Skill
 
@@ -205,15 +342,24 @@ Frenzies and summons a flock of bats to attack nearby enemies, dealing up to {0}
 
 **Cooldown in battle:** 30 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500360324` **Damage** — 【正式】坐骑技能 - 伤害 (15、击退2) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Mount skill - damage — 15, knockback 2*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(2460*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2460\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 24.6% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500360324` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#2460\|2#0\|7#10000`
+
+  </details>
 
 ## World / fixed-slot skills
 
@@ -309,14 +455,24 @@ Grants this Kibo 7% Lifesteal.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510121001` **ChangeProperty** — 吸血牙 (自身吸血增加15%) · maxCount -1, combineType Cover, attributeID LEECH, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **LEECH flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Vampiric Fang — Own lifesteal increased by 15%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
+
+  <details><summary>raw data</summary>
+
+  element `510121001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID LEECH, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#700\|2#0`
+
+  </details>
 
 [other Kibo with this trait](../traits/Wild_Bite.md)
 
@@ -330,7 +486,7 @@ When attacking an enemy affected by "Laceration", increases this Kibo's CRIT DMG
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
 - `510161502`: no config asset
 [other Kibo with this trait](../traits/Shadow_Dance.md)

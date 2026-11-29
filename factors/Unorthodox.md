@@ -16,13 +16,22 @@ Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% c
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `533810002` **Sp** — 因子效果-角色大招-剩余冷却%-X (闪光) · maxCount -1, combineType Cover, elementType SpElement
+- **Sp** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Factor effect - character ultimate - remaining cooldown % - X — Flash*
 
-  | Lv | duration |  | valueParam |
-  |---|---|---|
-  | 1 | none |  | `1#-10000\|2#0` |
+  | Lv | duration |  |
+  |---|---|
+  | 1 | none |  |
+
+  <details><summary>raw data</summary>
+
+  element `533810002` (ConfigTSpElementParams) · maxCount -1, combineType Cover, elementType SpElement
+
+  Lv1: valueParam `1#-10000\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

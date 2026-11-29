@@ -34,22 +34,41 @@ Rains 7 ice spears on the target in succession, dealing Ice DMG.
 
 > Rains 7 ice spears on the target in succession, dealing Ice DMG equal to 78% of ATK per 1 spear.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500081051` **Damage** — 【擂台】碎冰兔-专属1-凛冬之叹-第一段伤害-高击飞 (72%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Sharbit - Exclusive 1 - Lament of Winter - First hit damage - High launch — 72%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*7800)/10000` | `1#7800\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 78% of ATK[0] of self |
 
-- `500081052` **ChangeProperty** — 【擂台】碎冰兔-专属2-永霜诅咒-冰抗下降 (8%) · combineType Overlying, combineNumber 3, frequency 1, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 20 s | `-800` | `1#-800\|2#0\|7#10000` |
+  element `500081051` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#7800\|2#0\|7#10000`
+
+  </details>
+
+- **ICE_DEFENSE flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Arena] Sharbit - Exclusive 2 - Eternal Frost Curse - Ice RES decrease — 8%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 20 s | -800 |
+
+  <details><summary>raw data</summary>
+
+  element `500081052` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, frequency 1, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-800\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -59,26 +78,55 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
 
 > When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG equal to 2% of the target's Max HP and grants self "Icebreaker" (max 99 stacks). "Freeze": The target cannot act. "Icebreaker": Increases Ice DMG dealt by 2% and DEF Penetration by 2%.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510200813` **ChangeProperty** — 【擂台】自身冰元素伤害提升2% · maxCount -1, combineType Overlying, combineNumber 99, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **ICE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Arena] Own Ice element DMG increased by 2%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `200` | `1#200\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 200 |
 
-- `510200814` **ChangeProperty** — 【擂台】物理伤穿透提升1% · maxCount -1, combineType Overlying, combineNumber 99, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `200` | `1#200\|2#0\|7#10000` |
+  element `510200813` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 99, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
-- `510200815` **Damage** — 【擂台】碎冰兔-特性-命中冰冻敌人额外伤害 (2%最大生命值) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 108 `(target.MAXHP[0]*A)/10000`
+  amount: formula 5 `A`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(target.MAXHP[0]*200)/10000` | `1#200\|2#0\|7#10000` |
+  Lv1: valueParam `1#200\|2#0\|7#10000`
+
+  </details>
+
+- **PERPIERCING flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Arena] Physical DMG penetration increased by 1%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 200 |
+
+  <details><summary>raw data</summary>
+
+  element `510200814` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 99, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#200\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Sharbit - Trait - Extra damage on hitting frozen enemies — 2% Max HP*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 2% of MAXHP[0] of target |
+
+  <details><summary>raw data</summary>
+
+  element `510200815` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 108 `(target.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#200\|2#0\|7#10000`
+
+  </details>

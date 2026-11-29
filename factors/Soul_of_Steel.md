@@ -16,14 +16,24 @@ While this Kibo is below 50% HP, increases its ATK by 28.5%.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `536028002` **ChangeProperty** — 生命低于50%时，攻击提高28.5% · maxCount 1, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): When HP is below 50%, Attack increases by 28.5%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 1.2 s | `2850/10000` | `1#2850\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 1.2 s | 28.5% |
+
+  <details><summary>raw data</summary>
+
+  element `536028002` (ConfigTChangePropertyElementParams) · maxCount 1, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#2850\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

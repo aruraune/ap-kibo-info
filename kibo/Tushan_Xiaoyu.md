@@ -26,31 +26,65 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 
 **Cooldown in battle:** 18 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500610002` **Damage** — 【正式】绯红灵焰-子弹伤害 (35%-火属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Crimson Spirit Flame - bullet damage — 35% - fire attribute - magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*27830)/10000` | `1#27830\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*33400)/10000` | `1#33400\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*41750)/10000` | `1#41750\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*50100)/10000` | `1#50100\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*55670)/10000` | `1#55670\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 278.3% of ATK[0] of self |
+  | 2 | none | 334% of ATK[0] of self |
+  | 3 | none | 417.5% of ATK[0] of self |
+  | 4 | none | 501% of ATK[0] of self |
+  | 5 | none | 556.7% of ATK[0] of self |
 
-- `500610003` **Damage** — 【正式】绯红灵焰-强化子弹爆炸伤害 (35%-火属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*57990)/10000` | `1#57990\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*69590)/10000` | `1#69590\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*86980)/10000` | `1#86980\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*104380)/10000` | `1#104380\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*115980)/10000` | `1#115980\|2#0\|7#10000` |
+  element `500610002` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#27830\|2#0\|7#10000`
+
+  Lv2: valueParam `1#33400\|2#0\|7#10000`
+
+  Lv3: valueParam `1#41750\|2#0\|7#10000`
+
+  Lv4: valueParam `1#50100\|2#0\|7#10000`
+
+  Lv5: valueParam `1#55670\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Crimson Spirit Flame - Enhanced Bullet Explosion Damage — 35% - fire attribute - magic*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 579.9% of ATK[0] of self |
+  | 2 | none | 695.9% of ATK[0] of self |
+  | 3 | none | 869.8% of ATK[0] of self |
+  | 4 | none | 1043.8% of ATK[0] of self |
+  | 5 | none | 1159.8% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500610003` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#57990\|2#0\|7#10000`
+
+  Lv2: valueParam `1#69590\|2#0\|7#10000`
+
+  Lv3: valueParam `1#86980\|2#0\|7#10000`
+
+  Lv4: valueParam `1#104380\|2#0\|7#10000`
+
+  Lv5: valueParam `1#115980\|2#0\|7#10000`
+
+  </details>
 
 ## Skills
 
@@ -72,19 +106,36 @@ Launches a blazing Fireball at enemies, dealing Fire DMG.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50701314` **Damage** — 【正式】烈焰弹-伤害 (70%-火属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Flame Bomb - Damage — 70% - Fire attribute - Magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*8740)/10000` | `1#8740\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*10490)/10000` | `1#10490\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*13110)/10000` | `1#13110\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*15730)/10000` | `1#15730\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*17480)/10000` | `1#17480\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 87.4% of ATK[0] of self |
+  | 2 | none | 104.9% of ATK[0] of self |
+  | 3 | none | 131.1% of ATK[0] of self |
+  | 4 | none | 157.3% of ATK[0] of self |
+  | 5 | none | 174.8% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50701314` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#8740\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#10490\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#13110\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#15730\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#17480\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ### Windblade Flurry — Skill
 
@@ -104,19 +155,36 @@ Fires a series of wind blades at the target, dealing Wind DMG.
 
 **Cooldown in battle:** 8 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50701306` **Damage** — 【正式】连续风刃-伤害 (17%-风属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Continuous Wind Blade - damage — 17%-Wind attribute-Magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(2910*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2910\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(3500*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3500\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(4370*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#4370\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(5240*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#5240\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(5830*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#5830\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 29.1% of ATK[0] of self |
+  | 2 | none | 35% of ATK[0] of self |
+  | 3 | none | 43.7% of ATK[0] of self |
+  | 4 | none | 52.4% of ATK[0] of self |
+  | 5 | none | 58.3% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50701306` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#2910\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#3500\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#4370\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#5240\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#5830\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Co-op Attack
 
@@ -138,19 +206,36 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500610001` **Damage** — 【正式】琦华灵狐合击技能（击破break）伤害 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Qihua Spiritfox combo skill (break) damage — 10%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(25110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25110\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(35160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35160\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(45200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#45200\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(55250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55250\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(65290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65290\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 251.1% of ATK[0] of self |
+  | 2 | none | 351.6% of ATK[0] of self |
+  | 3 | none | 452% of ATK[0] of self |
+  | 4 | none | 552.5% of ATK[0] of self |
+  | 5 | none | 652.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500610001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#25110\|2#0\|7#10000`
+
+  Lv2: valueParam `1#35160\|2#0\|7#10000`
+
+  Lv3: valueParam `1#45200\|2#0\|7#10000`
+
+  Lv4: valueParam `1#55250\|2#0\|7#10000`
+
+  Lv5: valueParam `1#65290\|2#0\|7#10000`
+
+  </details>
 
 ## World / fixed-slot skills
 
@@ -250,21 +335,41 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `520174002` **ChangeProperty** — 结缘-【缘】效果-火属性伤害提升 (0.3%+（每100自身调谐强度+0.18%），不超过3%) · combineType Overlying, combineNumber 9, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 2061 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)`
+- **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Bond - [Bond] Effect - Fire Attribute Damage Increase — 0.3% + (0.18% per 100 own Tuning Strength), up to 3%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `F_MIN(300,(source.MASTERY[4]*1800)/10000+30)` | `1#1800\|2#300\|7#10000\|8#30` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | min(300, 30 + 18% of MASTERY[4] of source) |
 
-- `520174003` **ChangeProperty** — 结缘-【缘结成！】效果-火属性伤害提升 (5%) · maxCount -1, combineType Overlying, combineNumber 1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `500` | `1#500\|2#0\|7#10000\|8#500` |
+  element `520174002` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 9, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 2061 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)`
+
+  Lv1: valueParam `1#1800\|2#300\|7#10000\|8#30`
+
+  </details>
+
+- **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Bond - [Bond Formed!] Effect - Fire Attribute Damage Increase — 5%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 500 |
+
+  <details><summary>raw data</summary>
+
+  element `520174003` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#500\|2#0\|7#10000\|8#500`
+
+  </details>
 
 [other Kibo with this trait](../traits/Interwoven_Bonds_520174.md)
 

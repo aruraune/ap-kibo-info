@@ -16,19 +16,36 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `506001101` **Damage** — 【擂台】岩锥-伤害 (20%-地属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Rock Spike - Damage — 20% - Earth Attribute - Magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 20% of ATK[0] of self |
+  | 2 | none | 20% of ATK[0] of self |
+  | 3 | none | 20% of ATK[0] of self |
+  | 4 | none | 20% of ATK[0] of self |
+  | 5 | none | 20% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `506001101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#2000\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#2000\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#2000\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#2000\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#2000\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Stone Throw — Skill
 
@@ -48,39 +65,77 @@ Lets out a short roar, shielding nearby allied Kibo and Taunting nearby enemies.
 
 > Lets out a short bark, giving nearby allied Kibo a shield equal to 5% of this Kibo's Max HP for 10s. Also Taunts nearby enemies for 6s. Then charges at the target, stopping on contact and dealing Earth DMG equal to 215% of ATK to enemies in range.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500137019` **Shield** — 【擂台】护盾 (5%生命上限护盾) · combineType Coexist, combineNumber -1, elementType ShieldElement
-  - duration ms: formula 12 `B`
-  - baseIntParams[0]: formula 104 `(self.MAXHP[0]*A)/10000`
+- **Shield** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Shield — Shield equal to 5% Max HP*
 
-  | Lv | duration | baseIntParams[0] | valueParam |
-  |---|---|---|---|
-  | 1 | 0 s | `(self.MAXHP[0]*500)/10000` | `1#500\|2#0\|7#10000` |
+  | Lv | duration | shield |
+  |---|---|---|
+  | 1 | 0 s | 5% of MAXHP[0] of self |
 
-- `500137023` **Damage** — 【擂台】1段撞伤害 (伤害) · maxCount 9999, combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(8600*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#8600\|2#0\|7#10000` |
+  element `500137019` (ConfigTShieldElementParams) · combineType Coexist, combineNumber -1, elementType ShieldElement
 
-- `500137024` **Damage** — 【擂台】1段顶伤害 (伤害) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  shield: formula 104 `(self.MAXHP[0]*A)/10000`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(12900*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#12900\|2#0\|7#10000` |
+  duration: formula 12 `B` (ms)
 
-- `500137025` **Damage** — 【擂台】1段顶伤害-多段hit1 (伤害) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  Lv1: valueParam `1#500\|2#0\|7#10000`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(4333*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#4333\|2#0\|7#10000` |
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] 1-hit collision damage — Damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 86% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500137023` (ConfigTDamageElementParams) · maxCount 9999, combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#8600\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] 1-hit ram damage — Damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 129% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500137024` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#12900\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] 1-hit ram damage - multi-hit hit1 — Damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 43.33% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500137025` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#4333\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -90,17 +145,36 @@ After using a Kibo Special Skill, reduces this Kibo's DMG Taken.
 
 > After using a Kibo Special Skill, reduces own DMG Taken by 40% for 5s.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510201372` **Sp** — 【擂台】磐甲兽-蓄愤-受击回能 · combineType Cover, elementType SpElement
+- **Sp** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Boulderbeast - Rage Buildup - energy on hit taken*
 
-  | Lv | duration |  | valueParam |
+  | Lv | duration |  |
+  |---|---|
+  | 1 | none |  |
+
+  <details><summary>raw data</summary>
+
+  element `510201372` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
+
+  Lv1: valueParam `1#10\|2#0\|7#10000`
+
+  </details>
+
+- **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Boulderbeast - Intimidate - damage reduction*
+
+  | Lv | duration | amount |
   |---|---|---|
-  | 1 | none |  | `1#10\|2#0\|7#10000` |
+  | 1 | 5 s | 4000 |
 
-- `510201374` **ChangeProperty** — 【擂台】磐甲兽-威慑-减伤 · combineType Cover, frequency 1, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 5 s | `4000` | `1#4000\|2#0\|7#10000` |
+  element `510201374` (ConfigTChangePropertyElementParams) · combineType Cover, frequency 1, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#4000\|2#0\|7#10000`
+
+  </details>

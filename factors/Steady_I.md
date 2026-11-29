@@ -18,21 +18,41 @@ Every 10s, increases this Kibo's ATK and DEF by 5% each for 5s.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `532062002` **ChangeProperty** — 增加攻击5%攻击，持续5秒 · maxCount -1, combineType Cover, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Increase Attack by 5%, lasts 5s*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 5 s | `500/10000` | `1#500\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 5 s | 5% |
 
-- `532062003` **ChangeProperty** — 增加防御5%，持续5秒 · maxCount -1, combineType Cover, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 5 s | `500/10000` | `1#500\|7#10000` |
+  element `532062002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#500\|2#0`
+
+  </details>
+
+- **DEF +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Increase Defense by 5%, lasts 5s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 5 s | 5% |
+
+  <details><summary>raw data</summary>
+
+  element `532062003` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#500\|7#10000`
+
+  </details>
 
 ## Kibo that list it
 

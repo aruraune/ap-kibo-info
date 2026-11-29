@@ -26,19 +26,36 @@ Fires a series of wind blades at the target, dealing Wind DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `501001102` **Damage** — 【擂台正式】火球-伤害 (20%-火属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena Final] Fireball-Damage — 20% - Fire attribute - Magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 20% of ATK[0] of self |
+  | 2 | none | 20% of ATK[0] of self |
+  | 3 | none | 20% of ATK[0] of self |
+  | 4 | none | 20% of ATK[0] of self |
+  | 5 | none | 20% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `501001102` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#2000\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#2000\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#2000\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#2000\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#2000\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## 5080051 — Skill
 
@@ -48,19 +65,36 @@ id `5080051` · element Light
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `508005101` **Damage** — 【擂台】大光球-伤害 (160%-光属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*16000)/10000` | `1#16000\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*16000)/10000` | `1#16000\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*16000)/10000` | `1#16000\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*16000)/10000` | `1#16000\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*16000)/10000` | `1#16000\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 160% of ATK[0] of self |
+  | 2 | none | 160% of ATK[0] of self |
+  | 3 | none | 160% of ATK[0] of self |
+  | 4 | none | 160% of ATK[0] of self |
+  | 5 | none | 160% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `508005101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#16000\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#16000\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#16000\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#16000\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#16000\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Breath of Young Leaves — Arena Special Skill
 
@@ -80,30 +114,65 @@ Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 8 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500259004` **Damage** — 【正式】芊萝冠语-专属1-花语坠星 (35%-木属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Flattail - Exclusive 1 - Flower Word Falling Star — 35% - Wood attribute - Magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(1010*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1010\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(1210*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1210\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(1520*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1520\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(1820*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1820\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(2020*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2020\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 10.1% of ATK[0] of self |
+  | 2 | none | 12.1% of ATK[0] of self |
+  | 3 | none | 15.2% of ATK[0] of self |
+  | 4 | none | 18.2% of ATK[0] of self |
+  | 5 | none | 20.2% of ATK[0] of self |
 
-- `500259021` **ChangeProperty** — 【正式】蓬尾狐-暴击率提升 (6%) · combineType Cover, combineNumber 1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 2064 `F_MIN(B,(source.CRI[4]*A)/10000+H)`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `F_MIN(450,(source.CRI[4]*514)/10000+90)` | `1#514\|2#450\|7#10000\|8#90` |
-  | 2 | 16 s | `F_MIN(540,(source.CRI[4]*643)/10000+90)` | `1#643\|2#540\|7#10000\|8#90` |
-  | 3 | 16 s | `F_MIN(680,(source.CRI[4]*843)/10000+90)` | `1#843\|2#680\|7#10000\|8#90` |
-  | 4 | 16 s | `F_MIN(810,(source.CRI[4]*1029)/10000+90)` | `1#1029\|2#810\|7#10000\|8#90` |
-  | 5 | 16 s | `F_MIN(900,(source.CRI[4]*1157)/10000+90)` | `1#1157\|2#900\|7#10000\|8#90` |
+  element `500259004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#1010\|2#0\|7#10000`
+
+  Lv2: valueParam `1#1210\|2#0\|7#10000`
+
+  Lv3: valueParam `1#1520\|2#0\|7#10000`
+
+  Lv4: valueParam `1#1820\|2#0\|7#10000`
+
+  Lv5: valueParam `1#2020\|2#0\|7#10000`
+
+  </details>
+
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Flattail - Crit rate increased — 6%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | min(450, 90 + 5.14% of CRI[4] of source) |
+  | 2 | 16 s | min(540, 90 + 6.43% of CRI[4] of source) |
+  | 3 | 16 s | min(680, 90 + 8.43% of CRI[4] of source) |
+  | 4 | 16 s | min(810, 90 + 10.29% of CRI[4] of source) |
+  | 5 | 16 s | min(900, 90 + 11.57% of CRI[4] of source) |
+
+  <details><summary>raw data</summary>
+
+  element `500259021` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 2064 `F_MIN(B,(source.CRI[4]*A)/10000+H)`
+
+  Lv1: valueParam `1#514\|2#450\|7#10000\|8#90`
+
+  Lv2: valueParam `1#643\|2#540\|7#10000\|8#90`
+
+  Lv3: valueParam `1#843\|2#680\|7#10000\|8#90`
+
+  Lv4: valueParam `1#1029\|2#810\|7#10000\|8#90`
+
+  Lv5: valueParam `1#1157\|2#900\|7#10000\|8#90`
+
+  </details>
 
 ## Trait — Arena Trait
 

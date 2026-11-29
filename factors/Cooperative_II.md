@@ -18,14 +18,24 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX DMG by 3% 
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `532075002` **ChangeProperty** — 超限伤害提高1.5%，最多提高4.5% · maxCount -1, combineType Overlying, combineNumber 3, attributeID MASTERY, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **MASTERY +%** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Overlimit Damage increases by 1.5%, up to a maximum of 4.5%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 30 s | `300/10000` | `1#300\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 30 s | 3% |
+
+  <details><summary>raw data</summary>
+
+  element `532075002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 3, attributeID MASTERY, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#300\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

@@ -12,21 +12,41 @@ Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% fo
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510160702` **ChangeProperty** — 全队水属性的队友伤害提升 (0.7%，最高7%) · maxCount -1, combineType Overlying, combineNumber 10, attributeID SHOOT_DMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Water-attribute allies' damage increased — 0.7%, max 7%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 5 s | `70` | `1#70\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 5 s | 70 |
 
-- `510160703` **ChangeProperty** — 全队光属性的队友伤害提升 (0.7%，最高7%) · maxCount -1, combineType Overlying, combineNumber 10, attributeID SHOOT_DMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 5 s | `70` | `1#70\|2#0` |
+  element `510160702` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID SHOOT_DMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#70\|2#0`
+
+  </details>
+
+- **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Light-attribute allies' damage increased — 0.7%, max 7%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 5 s | 70 |
+
+  <details><summary>raw data</summary>
+
+  element `510160703` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID SHOOT_DMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#70\|2#0`
+
+  </details>
 
 ## Kibo with this trait
 

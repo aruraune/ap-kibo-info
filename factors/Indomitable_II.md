@@ -18,14 +18,24 @@ While this Kibo is below 50% HP, increases its Healing Bonus by 30%.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `532096002` **ChangeProperty** — 自身生命低于50%时，治疗效果提升20% · maxCount 1, combineType Cover, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **SHOOT_HEALUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): When own HP is below 50%, healing effect increases by 20%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 1.2 s | `3000` | `1#3000\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 1.2 s | 3000 |
+
+  <details><summary>raw data</summary>
+
+  element `532096002` (ConfigTChangePropertyElementParams) · maxCount 1, combineType Cover, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#3000\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

@@ -34,38 +34,75 @@ Creates a storm field, dealing Wind DMG to enemies inside and inflicting "Armor 
 
 > Creates a storm field, dealing up to 190% of ATK as Wind DMG and applying 1 stack of "Armor Break" to enemies inside (max 150 stacks, lasts 15s). When the field expires, removes all stacks of "Armor Break" from enemies inside and deals Wind DMG equal to 25% of ATK per 1 stack. "Armor Break": Increases the target's DMG Taken by 1%.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500304005` **Damage** — 【正式】库库 专属1-玩风 持续伤害 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Kuku exclusive 1 - Wind Play - damage over time — 10%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(4000*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#4000\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 40% of ATK[0] of self |
 
-- `500304007` **Damage** — 【正式】库库 专属1-玩风 爆发 (10%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(11000*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#11000\|2#0\|7#10000` |
+  element `500304005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `500304009` **ChangeProperty** — 降低敌方风抗性 (10%) · combineType Cover, combineNumber 1, attributeID WIND_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `-1000` | `1#-1000\|2#0\|7#10000` |
+  Lv1: valueParam `1#4000\|2#0\|7#10000`
 
-- `500304010` **Damage** — 【正式】库库 专属1-玩风 拔矛 (36%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 113 `(target.ELEMENT_LAYERS[H])*I/10000`
+  </details>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(target.ELEMENT_LAYERS[500518022])*2500/10000` | `7#10000\|8#500518022\|9#2500` |
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Kuku exclusive 1 - Wind Play - burst — 10%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 110% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500304007` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#11000\|2#0\|7#10000`
+
+  </details>
+
+- **WIND_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Reduce enemy wind resistance — 10%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | -1000 |
+
+  <details><summary>raw data</summary>
+
+  element `500304009` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID WIND_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-1000\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Kuku exclusive 1 - Wind Play - spear pull — 36%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 25% of ELEMENT_LAYERS[500518022] of target |
+
+  <details><summary>raw data</summary>
+
+  element `500304010` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 113 `(target.ELEMENT_LAYERS[H])*I/10000`
+
+  Lv1: valueParam `7#10000\|8#500518022\|9#2500`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -75,18 +112,38 @@ Reduces Max HP and increases Kibo Special Skill DMG. Continuously restores this 
 
 > Reduces own Max HP by 10% and increases Kibo Special Skill DMG by 10%. While off-field, restores 25 Energy to self every second.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510203061` **ChangeProperty** — 生命值下降10% · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **MAXHP +%** · re-apply: block (阻挡)
+  *Developer note (machine-translated): HP Reduced by 10%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `-1000/10000` | `1#-1000\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | -10% |
 
-- `510203062` **ChangeProperty** — 技能伤害提升 · combineType Block, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `1000` | `1#1000\|2#0\|7#10000` |
+  element `510203061` (ConfigTChangePropertyElementParams) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#-1000\|2#0\|7#10000`
+
+  </details>
+
+- **SHOOT_DMGUP flat +** · re-apply: block (阻挡)
+  *Developer note (machine-translated): Skill Damage Increase*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 1000 |
+
+  <details><summary>raw data</summary>
+
+  element `510203062` (ConfigTChangePropertyElementParams) · combineType Block, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#1000\|2#0\|7#10000`
+
+  </details>

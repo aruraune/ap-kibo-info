@@ -18,21 +18,41 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 3
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `532083002` **ChangeProperty** — 全队超限强度提升3%,持续10秒 · maxCount -1, combineType Cover, attributeID MASTERY, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **MASTERY +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): All-team overlimit intensity increased by 3%, lasting 10s*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `300/10000` | `1#300\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | 3% |
 
-- `532083003` **ChangeProperty** — 全队超限会心提升2%，持续10秒 · maxCount -1, combineType Cover, attributeID MASTERY_INC, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `200` | `1#200\|2#0` |
+  element `532083002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID MASTERY, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#300\|2#0`
+
+  </details>
+
+- **MASTERY_INC flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): All-team overlimit crit increased by 2%, lasting 10s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | 200 |
+
+  <details><summary>raw data</summary>
+
+  element `532083003` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID MASTERY_INC, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#200\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

@@ -34,21 +34,41 @@ Increases Energy Recovery Efficiency and Kibo Special Skill DMG for allied Kibo 
 
 > Increases Energy Recovery Efficiency and Kibo Special Skill DMG of on-field allied Kibo by 20% and 20%, respectively, for 10s.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500371013` **ChangeProperty** — 【擂台】摩空球-友方能量回复速度增加 · combineType Cover, combineNumber 1, frequency 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 11 `A`
+- **SPGETUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Mokyun Ball - ally energy recovery speed increased*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `2000` | `1#2000\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | 2000 |
 
-- `500371016` **ChangeProperty** — 【擂台】摩空球-特技伤害增加- · combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `2000` | `1#2000\|2#0\|7#10000` |
+  element `500371013` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 11 `A`
+
+  Lv1: valueParam `1#2000\|2#0\|7#10000`
+
+  </details>
+
+- **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Mokyun Ball - skill damage increased -*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | 2000 |
+
+  <details><summary>raw data</summary>
+
+  element `500371016` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#2000\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -58,10 +78,19 @@ While on-field, periodically restores Energy to the nearest allied Kibo. Continu
 
 > While on-field, restores 30 Energy to the nearest allied Kibo every 3s. While off-field, restores 25 Energy to self every second.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510203711` **Sp** — 【擂台】摩空球-援助补给-回能 · combineType Cover, elementType SpElement
+- **Sp** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Mokyun Ball - Support Supply - energy recovery*
 
-  | Lv | duration |  | valueParam |
-  |---|---|---|
-  | 1 | none |  | `1#30\|2#0\|7#10000` |
+  | Lv | duration |  |
+  |---|---|
+  | 1 | none |  |
+
+  <details><summary>raw data</summary>
+
+  element `510203711` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
+
+  Lv1: valueParam `1#30\|2#0\|7#10000`
+
+  </details>

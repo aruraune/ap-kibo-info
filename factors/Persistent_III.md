@@ -16,13 +16,22 @@ Increases all allies' Healing Received by 3.2%.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `532094001` **rigger** — 愈-回生Ⅲ (生命值低于30%时，在场单位获得1个持续回血的buff，持续5秒，每秒回复最大生命3%) · maxCount 1, combineType Cover, exitBattleClear True, elementType TriggerElement
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Heal-Revive III — When HP is below 30%, on-field units gain 1 buff of continuous healing, lasts 5s, restore 3% max HP per second*
 
-  | Lv | duration |  | valueParam |
-  |---|---|---|
-  | 1 | -0.001 s |  | `1#320\|2#0` |
+  | Lv | duration |  |
+  |---|---|
+  | 1 | -0.001 s |  |
+
+  <details><summary>raw data</summary>
+
+  element `532094001` (ConfigTTriggerElementParams) · maxCount 1, combineType Cover, exitBattleClear True, elementType TriggerElement
+
+  Lv1: valueParam `1#320\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

@@ -36,55 +36,109 @@ Hits enemies repeatedly, dealing Fire DMG. Enhances this skill once "Ragefire" r
 
 **Cooldown in the Kibo Arena:** 6 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500766045` **Damage** — 【擂台】专属-砸地远击飞伤害 (5%攻击) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Exclusive - Ground Slam Long Knockback damage — 5% Attack*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.MAXHP[0]*800)/10000` | `1#800\|2#0` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 8% of MAXHP[0] of self |
 
-- `500766046` **Damage** — 【擂台】专属-喷火伤害 (5%最大生命) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.MAXHP[0]*800)/10000` | `1#800\|2#0` |
+  element `500766045` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `500766047` **Damage** — 【擂台】专属-爆炸伤害 (70%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.MAXHP[0]*1800)/10000` | `1#1800\|2#0` |
+  Lv1: valueParam `1#800\|2#0`
 
-- `500766053` **Damage** — 【擂台】专属-爆炸伤害（强化真实伤害） (真伤由于功能限制吃不到部分增伤，先用100%防御穿透的方式做真伤) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+  </details>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.MAXHP[0]*1800)/10000` | `1#1800\|2#0` |
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Exclusive - Flamethrower damage — 5% Max HP*
 
-- `500766054` **Damage** — 【擂台】专属-砸地远击飞伤害（强化真实伤害） (真伤由于功能限制吃不到部分增伤，先用100%防御穿透的方式做真伤) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 8% of MAXHP[0] of self |
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.MAXHP[0]*800)/10000` | `1#800\|2#0` |
+  <details><summary>raw data</summary>
 
-- `500766055` **Damage** — 【擂台】专属-喷火伤害（强化真实伤害） (真伤由于功能限制吃不到部分增伤，先用100%防御穿透的方式做真伤) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+  element `500766046` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.MAXHP[0]*800)/10000` | `1#800\|2#0` |
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#800\|2#0`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Exclusive - Explosion damage — 70%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 18% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500766047` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#1800\|2#0`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Exclusive - Explosion damage (enhanced True Damage) — Due to functional limitations, True Damage cannot receive some damage bonuses; for now, implement True Damage via 100% Defense Penetration*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 18% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500766053` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#1800\|2#0`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Exclusive - Ground Slam Long Knockback damage (enhanced True Damage) — Due to functional limitations, True Damage cannot receive some damage bonuses; for now, implement True Damage via 100% Defense Penetration*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 8% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500766054` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#800\|2#0`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Exclusive - Flamethrower damage (enhanced True Damage) — Due to functional limitations, True Damage cannot receive some damage bonuses; for now, implement True Damage via 100% Defense Penetration*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 8% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500766055` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#800\|2#0`
+
+  </details>
 
 ## Trait — Arena Trait
 

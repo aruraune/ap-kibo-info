@@ -34,15 +34,24 @@ Charges in the air, then dashes forward, dealing Light DMG to enemies along the 
 
 > Charges up in midair, then rushes forward, dealing Light DMG equal to 635% of ATK to enemies in its path.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500932002` **Damage** — 【擂台】耶罗达-专属-光弹齐发-第一段伤害 (伤害基板) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Yellowda - Exclusive - Light Bullet Barrage - First Hit Damage — Damage base*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*63500)/10000` | `1#63500\|2#0` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 635% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500932002` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#63500\|2#0`
+
+  </details>
 
 ## Trait — Arena Trait
 

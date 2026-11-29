@@ -26,114 +26,270 @@ Increases this Kibo's Break Efficiency and attacks enemies, dealing Earth DMG. O
 
 **Cooldown in battle:** 24 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500137000` **Shield** — 护盾 (5%生命上限护盾) · combineType Cover, combineNumber -1, elementType ShieldElement
-  - duration ms: formula 12 `B`
-  - baseIntParams[0]: formula 108 `(target.MAXHP[0]*A)/10000`
+- **Shield** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Shield — Shield equal to 5% Max HP*
 
-  | Lv | duration | baseIntParams[0] | valueParam |
-  |---|---|---|---|
-  | 1 | 0 s | `(target.MAXHP[0]*160)/10000` | `1#160\|2#0\|7#10000` |
-  | 2 | 0 s | `(target.MAXHP[0]*190)/10000` | `1#190\|2#0\|7#10000` |
-  | 3 | 0 s | `(target.MAXHP[0]*220)/10000` | `1#220\|2#0\|7#10000` |
-  | 4 | 0 s | `(target.MAXHP[0]*240)/10000` | `1#240\|2#0\|7#10000` |
-  | 5 | 0 s | `(target.MAXHP[0]*270)/10000` | `1#270\|2#0\|7#10000` |
+  | Lv | duration | shield |
+  |---|---|---|
+  | 1 | 0 s | 1.6% of MAXHP[0] of target |
+  | 2 | 0 s | 1.9% of MAXHP[0] of target |
+  | 3 | 0 s | 2.2% of MAXHP[0] of target |
+  | 4 | 0 s | 2.4% of MAXHP[0] of target |
+  | 5 | 0 s | 2.7% of MAXHP[0] of target |
 
-- `500137001` **Damage** — 1段撞伤害 (伤害) · maxCount 9999, combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(7730*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#7730\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(9280*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#9280\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(11600*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#11600\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(13920*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#13920\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(15470*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#15470\|2#0\|7#10000` |
+  element `500137000` (ConfigTShieldElementParams) · combineType Cover, combineNumber -1, elementType ShieldElement
 
-- `500137005` **Damage** — 1段顶伤害 (伤害) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  shield: formula 108 `(target.MAXHP[0]*A)/10000`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(5160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#5160\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(6190*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#6190\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(7730*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#7730\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(9280*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#9280\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(10310*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#10310\|2#0\|7#10000` |
+  duration: formula 12 `B` (ms)
 
-- `500137006` **Damage** — 1段顶伤害-多段hit1 (伤害) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  Lv1: valueParam `1#160\|2#0\|7#10000`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(5160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#5160\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(6190*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#6190\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(7730*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#7730\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(9280*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#9280\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(10310*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#10310\|2#0\|7#10000` |
+  Lv2: valueParam `1#190\|2#0\|7#10000`
 
-- `500137007` **Damage** — 1段顶伤害-多段hit2 (伤害) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  Lv3: valueParam `1#220\|2#0\|7#10000`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(7730*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#7730\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(9280*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#9280\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(11600*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#11600\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(13920*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#13920\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(15470*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#15470\|2#0\|7#10000` |
+  Lv4: valueParam `1#240\|2#0\|7#10000`
 
-- `500137009` **Damage** — 2段撞伤害 (伤害) · maxCount 9999, combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  Lv5: valueParam `1#270\|2#0\|7#10000`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(5160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#5160\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(6190*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#6190\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(7730*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#7730\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(9280*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#9280\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(10310*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#10310\|2#0\|7#10000` |
+  </details>
 
-- `500137010` **Damage** — 2段顶伤害 (伤害) · maxCount 9999, combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): 1-hit collision damage — Damage*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(15470*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#15470\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(18560*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#18560\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(23200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#23200\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(27840*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#27840\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(30930*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#30930\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 77.3% of ATK[0] of self |
+  | 2 | none | 92.8% of ATK[0] of self |
+  | 3 | none | 116% of ATK[0] of self |
+  | 4 | none | 139.2% of ATK[0] of self |
+  | 5 | none | 154.7% of ATK[0] of self |
 
-- `500137013` **Damage** — 2段顶伤害-多段hit3 (伤害) · maxCount 9999, combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(7730*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#7730\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(9280*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#9280\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(11600*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#11600\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(13920*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#13920\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(15470*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#15470\|2#0\|7#10000` |
+  element `500137001` (ConfigTDamageElementParams) · maxCount 9999, combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `500137038` **ChangeProperty** — 架势击破效率增加 (40%) · combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `3500/10000` | `1#3500\|2#0\|7#10000` |
-  | 2 | 10 s | `4200/10000` | `1#4200\|2#0\|7#10000` |
-  | 3 | 10 s | `5250/10000` | `1#5250\|2#0\|7#10000` |
-  | 4 | 10 s | `6300/10000` | `1#6300\|2#0\|7#10000` |
-  | 5 | 10 s | `7000/10000` | `1#7000\|2#0\|7#10000` |
+  Lv1: valueParam `1#7730\|2#0\|7#10000`
+
+  Lv2: valueParam `1#9280\|2#0\|7#10000`
+
+  Lv3: valueParam `1#11600\|2#0\|7#10000`
+
+  Lv4: valueParam `1#13920\|2#0\|7#10000`
+
+  Lv5: valueParam `1#15470\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): 1-hit ram damage — Damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 51.6% of ATK[0] of self |
+  | 2 | none | 61.9% of ATK[0] of self |
+  | 3 | none | 77.3% of ATK[0] of self |
+  | 4 | none | 92.8% of ATK[0] of self |
+  | 5 | none | 103.1% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500137005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#5160\|2#0\|7#10000`
+
+  Lv2: valueParam `1#6190\|2#0\|7#10000`
+
+  Lv3: valueParam `1#7730\|2#0\|7#10000`
+
+  Lv4: valueParam `1#9280\|2#0\|7#10000`
+
+  Lv5: valueParam `1#10310\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): 1-hit ram damage - multi-hit hit1 — Damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 51.6% of ATK[0] of self |
+  | 2 | none | 61.9% of ATK[0] of self |
+  | 3 | none | 77.3% of ATK[0] of self |
+  | 4 | none | 92.8% of ATK[0] of self |
+  | 5 | none | 103.1% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500137006` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#5160\|2#0\|7#10000`
+
+  Lv2: valueParam `1#6190\|2#0\|7#10000`
+
+  Lv3: valueParam `1#7730\|2#0\|7#10000`
+
+  Lv4: valueParam `1#9280\|2#0\|7#10000`
+
+  Lv5: valueParam `1#10310\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): 1-hit ram damage - multi-hit hit2 — Damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 77.3% of ATK[0] of self |
+  | 2 | none | 92.8% of ATK[0] of self |
+  | 3 | none | 116% of ATK[0] of self |
+  | 4 | none | 139.2% of ATK[0] of self |
+  | 5 | none | 154.7% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500137007` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#7730\|2#0\|7#10000`
+
+  Lv2: valueParam `1#9280\|2#0\|7#10000`
+
+  Lv3: valueParam `1#11600\|2#0\|7#10000`
+
+  Lv4: valueParam `1#13920\|2#0\|7#10000`
+
+  Lv5: valueParam `1#15470\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): 2-hit collision damage — Damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 51.6% of ATK[0] of self |
+  | 2 | none | 61.9% of ATK[0] of self |
+  | 3 | none | 77.3% of ATK[0] of self |
+  | 4 | none | 92.8% of ATK[0] of self |
+  | 5 | none | 103.1% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500137009` (ConfigTDamageElementParams) · maxCount 9999, combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#5160\|2#0\|7#10000`
+
+  Lv2: valueParam `1#6190\|2#0\|7#10000`
+
+  Lv3: valueParam `1#7730\|2#0\|7#10000`
+
+  Lv4: valueParam `1#9280\|2#0\|7#10000`
+
+  Lv5: valueParam `1#10310\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): 2-hit ram damage — Damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 154.7% of ATK[0] of self |
+  | 2 | none | 185.6% of ATK[0] of self |
+  | 3 | none | 232% of ATK[0] of self |
+  | 4 | none | 278.4% of ATK[0] of self |
+  | 5 | none | 309.3% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500137010` (ConfigTDamageElementParams) · maxCount 9999, combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#15470\|2#0\|7#10000`
+
+  Lv2: valueParam `1#18560\|2#0\|7#10000`
+
+  Lv3: valueParam `1#23200\|2#0\|7#10000`
+
+  Lv4: valueParam `1#27840\|2#0\|7#10000`
+
+  Lv5: valueParam `1#30930\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): 2-hit ram damage - multi-hit hit3 — Damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 77.3% of ATK[0] of self |
+  | 2 | none | 92.8% of ATK[0] of self |
+  | 3 | none | 116% of ATK[0] of self |
+  | 4 | none | 139.2% of ATK[0] of self |
+  | 5 | none | 154.7% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500137013` (ConfigTDamageElementParams) · maxCount 9999, combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#7730\|2#0\|7#10000`
+
+  Lv2: valueParam `1#9280\|2#0\|7#10000`
+
+  Lv3: valueParam `1#11600\|2#0\|7#10000`
+
+  Lv4: valueParam `1#13920\|2#0\|7#10000`
+
+  Lv5: valueParam `1#15470\|2#0\|7#10000`
+
+  </details>
+
+- **WDM_TAG_HEAVYATTACK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Stance break efficiency increased — 40%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | 35% |
+  | 2 | 10 s | 42% |
+  | 3 | 10 s | 52.5% |
+  | 4 | 10 s | 63% |
+  | 5 | 10 s | 70% |
+
+  <details><summary>raw data</summary>
+
+  element `500137038` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#3500\|2#0\|7#10000`
+
+  Lv2: valueParam `1#4200\|2#0\|7#10000`
+
+  Lv3: valueParam `1#5250\|2#0\|7#10000`
+
+  Lv4: valueParam `1#6300\|2#0\|7#10000`
+
+  Lv5: valueParam `1#7000\|2#0\|7#10000`
+
+  </details>
 
 ## Skills
 
@@ -155,19 +311,36 @@ Raises rocks from the ground, dealing Earth DMG to enemies in a rectangular area
 
 **Cooldown in battle:** 8 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50701362` **Damage** — 【正式】裂地岩突-伤害 (35%-地属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Earthsplit Rockburst - damage — 35% - Earth Attribute - Magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*17480)/10000` | `1#17480\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*20980)/10000` | `1#20980\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*26220)/10000` | `1#26220\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*31470)/10000` | `1#31470\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*34960)/10000` | `1#34960\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 174.8% of ATK[0] of self |
+  | 2 | none | 209.8% of ATK[0] of self |
+  | 3 | none | 262.2% of ATK[0] of self |
+  | 4 | none | 314.7% of ATK[0] of self |
+  | 5 | none | 349.6% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50701362` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#17480\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#20980\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#26220\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#31470\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#34960\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ### Lock Roll — Skill
 
@@ -187,19 +360,36 @@ Rolls forward and rams enemies, dealing Earth DMG in the area.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50701360` **Damage** — 【正式】岩石滚撞-伤害 (35%-地属性-物理) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Rock Roll - Damage — 35% - Earth Attribute - Physical*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*3930)/10000` | `1#3930\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*4720)/10000` | `1#4720\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*5900)/10000` | `1#5900\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*7080)/10000` | `1#7080\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*7870)/10000` | `1#7870\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 39.3% of ATK[0] of self |
+  | 2 | none | 47.2% of ATK[0] of self |
+  | 3 | none | 59% of ATK[0] of self |
+  | 4 | none | 70.8% of ATK[0] of self |
+  | 5 | none | 78.7% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50701360` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#3930\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#4720\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#5900\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#7080\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#7870\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Co-op Attack
 
@@ -221,19 +411,36 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500137004` **Damage** — 宠物磐甲兽合击技能（击破break）伤害 · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Kibo Boulderbeast combo skill (break) damage*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(25110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25110\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(35160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35160\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(45200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#45200\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(55250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55250\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(65290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65290\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 251.1% of ATK[0] of self |
+  | 2 | none | 351.6% of ATK[0] of self |
+  | 3 | none | 452% of ATK[0] of self |
+  | 4 | none | 552.5% of ATK[0] of self |
+  | 5 | none | 652.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500137004` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#25110\|2#0\|7#10000`
+
+  Lv2: valueParam `1#35160\|2#0\|7#10000`
+
+  Lv3: valueParam `1#45200\|2#0\|7#10000`
+
+  Lv4: valueParam `1#55250\|2#0\|7#10000`
+
+  Lv5: valueParam `1#65290\|2#0\|7#10000`
+
+  </details>
 
 ## World / fixed-slot skills
 
@@ -313,14 +520,24 @@ Increases Earth allies' ATK by 30% of this Kibo's base DEF.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510130901` **ChangeProperty** — 5101309 · maxCount -1, combineType Cover, attributeID ATK, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 22 `(self.DEF[4]*A)/10000`
+- **ATK flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): 5101309*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `(self.DEF[4]*3000)/10000` | `1#3000\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 30% of DEF[4] of self |
+
+  <details><summary>raw data</summary>
+
+  element `510130901` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ATK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 22 `(self.DEF[4]*A)/10000`
+
+  Lv1: valueParam `1#3000\|2#0`
+
+  </details>
 
 [other Kibo with this trait](../traits/Bedrock_Armor.md)
 

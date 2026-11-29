@@ -26,29 +26,65 @@ Plays a melody of lightning, increasing Lightning DMG dealt by other allies. Als
 
 **Cooldown in battle:** 24 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500164004` **ChangeProperty** — 增加暴击伤害 (专属1) · combineType Cover, combineNumber 1, attributeID CRI_DMG, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **CRI_DMG +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Increase crit damage — Exclusive 1*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `990/10000` | `1#990\|2#0\|7#10000` |
-  | 2 | 10 s | `1160/10000` | `1#1160\|2#0\|7#10000` |
-  | 3 | 10 s | `1320/10000` | `1#1320\|2#0\|7#10000` |
-  | 4 | 10 s | `1490/10000` | `1#1490\|2#0\|7#10000` |
-  | 5 | 10 s | `1650/10000` | `1#1650\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | 9.9% |
+  | 2 | 10 s | 11.6% |
+  | 3 | 10 s | 13.2% |
+  | 4 | 10 s | 14.9% |
+  | 5 | 10 s | 16.5% |
 
-- `500164008` **ChangeProperty** — 增加雷属性增伤 (专属1) · combineType Overlying, combineNumber 3, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 2051 `(source.MASTERY[4]*A)/10000+H`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `(source.MASTERY[4]*4000)/10000+150` | `1#4000\|2#750\|7#10000\|8#150` |
-  | 2 | 16 s | `(source.MASTERY[4]*5000)/10000+150` | `1#5000\|2#900\|7#10000\|8#150` |
-  | 3 | 16 s | `(source.MASTERY[4]*6533)/10000+150` | `1#6533\|2#1130\|7#10000\|8#150` |
-  | 4 | 16 s | `(source.MASTERY[4]*8000)/10000+150` | `1#8000\|2#1350\|7#10000\|8#150` |
-  | 5 | 16 s | `(source.MASTERY[4]*9000)/10000+150` | `1#9000\|2#1500\|7#10000\|8#150` |
+  element `500164004` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID CRI_DMG, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#990\|2#0\|7#10000`
+
+  Lv2: valueParam `1#1160\|2#0\|7#10000`
+
+  Lv3: valueParam `1#1320\|2#0\|7#10000`
+
+  Lv4: valueParam `1#1490\|2#0\|7#10000`
+
+  Lv5: valueParam `1#1650\|2#0\|7#10000`
+
+  </details>
+
+- **ELEC_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Increase lightning-type damage bonus — Exclusive 1*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 150 + 40% of MASTERY[4] of source |
+  | 2 | 16 s | 150 + 50% of MASTERY[4] of source |
+  | 3 | 16 s | 150 + 65.33% of MASTERY[4] of source |
+  | 4 | 16 s | 150 + 80% of MASTERY[4] of source |
+  | 5 | 16 s | 150 + 90% of MASTERY[4] of source |
+
+  <details><summary>raw data</summary>
+
+  element `500164008` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 2051 `(source.MASTERY[4]*A)/10000+H`
+
+  Lv1: valueParam `1#4000\|2#750\|7#10000\|8#150`
+
+  Lv2: valueParam `1#5000\|2#900\|7#10000\|8#150`
+
+  Lv3: valueParam `1#6533\|2#1130\|7#10000\|8#150`
+
+  Lv4: valueParam `1#8000\|2#1350\|7#10000\|8#150`
+
+  Lv5: valueParam `1#9000\|2#1500\|7#10000\|8#150`
+
+  </details>
 
 ## Skills
 
@@ -70,19 +106,36 @@ Fires a series of small Thunder Balls, dealing Lightning DMG to enemies.
 
 **Cooldown in battle:** 1 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50708101` **Damage** — 【正式】浮游炮-电能射击-伤害 (7%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Floating Cannon - Electric Shot - Damage — 7%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(550*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#550\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(660*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#660\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(820*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#820\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(980*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#980\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(1090*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1090\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 5.5% of ATK[0] of self |
+  | 2 | none | 6.6% of ATK[0] of self |
+  | 3 | none | 8.2% of ATK[0] of self |
+  | 4 | none | 9.8% of ATK[0] of self |
+  | 5 | none | 10.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50708101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#550\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#660\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#820\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#980\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#1090\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Co-op Attack
 
@@ -104,19 +157,36 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500164003` **Damage** — 合击伤害 (挥砍) · combineType Cover, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Combo damage — Slash*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(25110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25110\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(35160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35160\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(45200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#45200\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(55250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55250\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(65290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65290\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 251.1% of ATK[0] of self |
+  | 2 | none | 351.6% of ATK[0] of self |
+  | 3 | none | 452% of ATK[0] of self |
+  | 4 | none | 552.5% of ATK[0] of self |
+  | 5 | none | 652.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500164003` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#25110\|2#0\|7#10000`
+
+  Lv2: valueParam `1#35160\|2#0\|7#10000`
+
+  Lv3: valueParam `1#45200\|2#0\|7#10000`
+
+  Lv4: valueParam `1#55250\|2#0\|7#10000`
+
+  Lv5: valueParam `1#65290\|2#0\|7#10000`
+
+  </details>
 
 ## World / fixed-slot skills
 
@@ -196,21 +266,41 @@ Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and par
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510131801` **ChangeProperty** — 花灵 (暴击技巧下降20%，自身及搭档的调谐强度增加30%。) · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Flower Spirit — Crit technique decreased by 20%; own and partner's tuning intensity increased by 30%.*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `-1000` | `1#-1000\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | -1000 |
 
-- `510131802` **ChangeProperty** — 花灵 (自身及搭档的调谐强度增加30%。) · maxCount -1, combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `1300/10000` | `1#1300\|2#0` |
+  element `510131801` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-1000\|2#0`
+
+  </details>
+
+- **MASTERY +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Flower Spirit — Own and partner's tuning intensity increased by 30%.*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 13% |
+
+  <details><summary>raw data</summary>
+
+  element `510131802` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#1300\|2#0`
+
+  </details>
 
 [other Kibo with this trait](../traits/Lief.md)
 

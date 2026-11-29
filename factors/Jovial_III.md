@@ -16,14 +16,24 @@ When an enemy becomes Broken, increases this Kibo's EX DMG by 100%.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `532046001` **ChangeProperty** — 攻-破界Ⅲ (目标处于break时，超限伤害提高30%) · maxCount -1, combineType Cover, attributeID MASTERY, calculateType Percentage, checkType OnCalculateDamage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **MASTERY +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Attack - Break Realm III — When the target is in break, transcendence damage increases by 30%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `10000/10000` | `1#10000\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 100% |
+
+  <details><summary>raw data</summary>
+
+  element `532046001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID MASTERY, calculateType Percentage, checkType OnCalculateDamage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#10000\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

@@ -12,15 +12,24 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `520184008` **Damage** — 被动-黄金丰穗-治疗效果 · combineType Cover, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Passive - Golden Abundant Grain - Healing effect*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.MAXHP[0]*3000)/10000` | `1#3000\|2#0` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 30% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `520184008` (ConfigTDamageElementParams) · combineType Cover, elementType DamageElement
+
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#3000\|2#0`
+
+  </details>
 
 ## Kibo with this trait
 

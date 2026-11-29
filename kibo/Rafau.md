@@ -26,19 +26,36 @@ Attacks enemies for Lightning DMG and increases their DMG Taken.
 
 **Cooldown in battle:** 18 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500167001` **Damage** — 【制作中】幼爪雷翼-雷击子弹-多段 (20%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [In production] Rafau - lightning bullet - multi-hit — 20%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(38370*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#38370\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(46040*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#46040\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(57560*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#57560\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(69070*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#69070\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(76740*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#76740\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 383.7% of ATK[0] of self |
+  | 2 | none | 460.4% of ATK[0] of self |
+  | 3 | none | 575.6% of ATK[0] of self |
+  | 4 | none | 690.7% of ATK[0] of self |
+  | 5 | none | 767.4% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500167001` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#38370\|2#0\|7#10000`
+
+  Lv2: valueParam `1#46040\|2#0\|7#10000`
+
+  Lv3: valueParam `1#57560\|2#0\|7#10000`
+
+  Lv4: valueParam `1#69070\|2#0\|7#10000`
+
+  Lv5: valueParam `1#76740\|2#0\|7#10000`
+
+  </details>
 
 ## Skills
 
@@ -60,19 +77,36 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
 
 **Cooldown in battle:** 4 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50704101` **Damage** — 【正式】落雷-伤害 (8%) · combineType Cover, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Falling Thunder - damage — 8%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(1090*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1090\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(1310*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1310\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(1640*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1640\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(1970*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1970\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(2190*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2190\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 10.9% of ATK[0] of self |
+  | 2 | none | 13.1% of ATK[0] of self |
+  | 3 | none | 16.4% of ATK[0] of self |
+  | 4 | none | 19.7% of ATK[0] of self |
+  | 5 | none | 21.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50704101` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#1090\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#1310\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#1640\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#1970\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#2190\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ### 3x Lightning Bolt — Skill
 
@@ -92,19 +126,36 @@ Calls down 3 lightning bolts in succession ahead, dealing Lightning DMG to enemi
 
 **Cooldown in battle:** 10 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50704201` **Damage** — 【正式】滚滚落雷-伤害 (15%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Rolling Thunder - damage — 15%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(2620*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2620\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(3150*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3150\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(3930*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3930\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(4720*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#4720\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(5240*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#5240\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 26.2% of ATK[0] of self |
+  | 2 | none | 31.5% of ATK[0] of self |
+  | 3 | none | 39.3% of ATK[0] of self |
+  | 4 | none | 47.2% of ATK[0] of self |
+  | 5 | none | 52.4% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50704201` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#2620\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#3150\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#3930\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#4720\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#5240\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Co-op Attack
 
@@ -126,19 +177,36 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500167002` **Damage** — 【制作中】幼爪雷翼-破 (20%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [In production] Rafau - break — 20%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(25110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25110\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(35160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35160\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(45200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#45200\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(55250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55250\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(65290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65290\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 251.1% of ATK[0] of self |
+  | 2 | none | 351.6% of ATK[0] of self |
+  | 3 | none | 452% of ATK[0] of self |
+  | 4 | none | 552.5% of ATK[0] of self |
+  | 5 | none | 652.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500167002` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#25110\|2#0\|7#10000`
+
+  Lv2: valueParam `1#35160\|2#0\|7#10000`
+
+  Lv3: valueParam `1#45200\|2#0\|7#10000`
+
+  Lv4: valueParam `1#55250\|2#0\|7#10000`
+
+  Lv5: valueParam `1#65290\|2#0\|7#10000`
+
+  </details>
 
 ## World / fixed-slot skills
 
@@ -218,147 +286,347 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510110301` **ChangeProperty** — 幻生种 (全队奇波全属性伤害增幅+15%-无 ) · maxCount -1, combineType Cover, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **NORMAL_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - none*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
 
-- `510110302` **ChangeProperty** — 幻生种 (全队奇波全属性伤害增幅+15%-火 ) · maxCount -1, combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+  element `510110301` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
-- `510110303` **ChangeProperty** — 幻生种 (全队奇波全属性伤害增幅+15%-风 ) · maxCount -1, combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  amount: formula 5 `A`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+  Lv1: valueParam `1#700\|2#0`
 
-- `510110304` **ChangeProperty** — 幻生种 (全队奇波全属性伤害增幅+15%-地 ) · maxCount -1, combineType Cover, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  </details>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+- **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - fire*
 
-- `510110305` **ChangeProperty** — 幻生种 (全队奇波全属性伤害增幅+15%-木 ) · maxCount -1, combineType Cover, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+  <details><summary>raw data</summary>
 
-- `510110306` **ChangeProperty** — 幻生种 (全队奇波全属性伤害增幅+15%-冰 ) · maxCount -1, combineType Cover, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  element `510110302` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+  amount: formula 5 `A`
 
-- `510110307` **ChangeProperty** — 幻生种 (全队奇波全属性伤害增幅+15%-水 ) · maxCount -1, combineType Cover, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  Lv1: valueParam `1#700\|2#0`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+  </details>
 
-- `510110308` **ChangeProperty** — 幻生种 (全队奇波全属性伤害增幅+15%-雷 ) · maxCount -1, combineType Cover, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - wind*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
 
-- `510110309` **ChangeProperty** — 幻生种 (全队奇波全属性伤害增幅+15%-光 ) · maxCount -1, combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+  element `510110303` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
-- `510110310` **ChangeProperty** — 幻生种 (全队奇波全属性伤害减免+15%-暗 ) · maxCount -1, combineType Cover, attributeID DARK_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  amount: formula 5 `A`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+  Lv1: valueParam `1#700\|2#0`
 
-- `510110311` **ChangeProperty** — 幻生种 (全队奇波全属性伤害减免+15%-无 ) · maxCount -1, combineType Cover, attributeID NORMAL_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  </details>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+- **EARTH_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - earth*
 
-- `510110312` **ChangeProperty** — 幻生种 (全队奇波全属性伤害减免+15%-火 ) · maxCount -1, combineType Cover, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+  <details><summary>raw data</summary>
 
-- `510110313` **ChangeProperty** — 幻生种 (全队奇波全属性伤害减免+15%-风 ) · maxCount -1, combineType Cover, attributeID WIND_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  element `510110304` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+  amount: formula 5 `A`
 
-- `510110314` **ChangeProperty** — 幻生种 (全队奇波全属性伤害减免+15%-地 ) · maxCount -1, combineType Cover, attributeID EARTH_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  Lv1: valueParam `1#700\|2#0`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+  </details>
 
-- `510110315` **ChangeProperty** — 幻生种 (全队奇波全属性伤害减免+15%-木 ) · maxCount -1, combineType Cover, attributeID WOOD_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **WOOD_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - wood*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
 
-- `510110316` **ChangeProperty** — 幻生种 (全队奇波全属性伤害减免+15%-冰 ) · maxCount -1, combineType Cover, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+  element `510110305` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
-- `510110317` **ChangeProperty** — 幻生种 (全队奇波全属性伤害减免+15%-水 ) · maxCount -1, combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  amount: formula 5 `A`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+  Lv1: valueParam `1#700\|2#0`
 
-- `510110318` **ChangeProperty** — 幻生种 (全队奇波全属性伤害减免+15%-雷 ) · maxCount -1, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  </details>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+- **ICE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - ice*
 
-- `510110319` **ChangeProperty** — 幻生种 (全队奇波全属性伤害减免+15%-光 ) · maxCount -1, combineType Cover, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+  <details><summary>raw data</summary>
 
-- `510110320` **ChangeProperty** — 幻生种 (全队奇波全属性伤害减免+15%-暗 ) · maxCount -1, combineType Cover, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  element `510110306` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `700` | `1#700\|2#0` |
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#700\|2#0`
+
+  </details>
+
+- **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - water*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
+
+  <details><summary>raw data</summary>
+
+  element `510110307` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#700\|2#0`
+
+  </details>
+
+- **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - lightning*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
+
+  <details><summary>raw data</summary>
+
+  element `510110308` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#700\|2#0`
+
+  </details>
+
+- **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - light*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
+
+  <details><summary>raw data</summary>
+
+  element `510110309` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#700\|2#0`
+
+  </details>
+
+- **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - dark*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
+
+  <details><summary>raw data</summary>
+
+  element `510110310` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DARK_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#700\|2#0`
+
+  </details>
+
+- **NORMAL_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - none*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
+
+  <details><summary>raw data</summary>
+
+  element `510110311` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID NORMAL_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#700\|2#0`
+
+  </details>
+
+- **FIRE_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - fire*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
+
+  <details><summary>raw data</summary>
+
+  element `510110312` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#700\|2#0`
+
+  </details>
+
+- **WIND_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - wind*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
+
+  <details><summary>raw data</summary>
+
+  element `510110313` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WIND_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#700\|2#0`
+
+  </details>
+
+- **EARTH_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - earth*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
+
+  <details><summary>raw data</summary>
+
+  element `510110314` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID EARTH_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#700\|2#0`
+
+  </details>
+
+- **WOOD_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - wood*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
+
+  <details><summary>raw data</summary>
+
+  element `510110315` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WOOD_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#700\|2#0`
+
+  </details>
+
+- **ICE_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - ice*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
+
+  <details><summary>raw data</summary>
+
+  element `510110316` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#700\|2#0`
+
+  </details>
+
+- **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - water*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
+
+  <details><summary>raw data</summary>
+
+  element `510110317` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#700\|2#0`
+
+  </details>
+
+- **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - lightning*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
+
+  <details><summary>raw data</summary>
+
+  element `510110318` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#700\|2#0`
+
+  </details>
+
+- **LIGHT_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - light*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
+
+  <details><summary>raw data</summary>
+
+  element `510110319` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#700\|2#0`
+
+  </details>
+
+- **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - dark*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 700 |
+
+  <details><summary>raw data</summary>
+
+  element `510110320` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#700\|2#0`
+
+  </details>
 
 [other Kibo with this trait](../traits/Elemental_Affinity.md)
 

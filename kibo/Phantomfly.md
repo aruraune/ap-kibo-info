@@ -28,41 +28,94 @@ Increases its Wind partner's EX Power and grants the party 1 Wind Mark. Then att
 
 **Cooldown in battle:** 24 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500185003` **Damage** — 森彩灵蝶-专属2-蝶舞之风伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Phantomfly - Exclusive 2 - Butterfly Dance Wind damage — 35%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(23270*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#23270\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(27920*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#27920\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(34900*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#34900\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(41880*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#41880\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(46540*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#46540\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 232.7% of ATK[0] of self |
+  | 2 | none | 279.2% of ATK[0] of self |
+  | 3 | none | 349% of ATK[0] of self |
+  | 4 | none | 418.8% of ATK[0] of self |
+  | 5 | none | 465.4% of ATK[0] of self |
 
-- `500185009` **ChangeProperty** — 专属2-蝶之磷粉-加暴击 (获得彩蝶的5%暴击率+1的暴击率) · combineType Cover, combineNumber 1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 2002 `(self.CRI[4]*B)/10000+H`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `(self.CRI[4]*0)/10000+1` | `1#990\|2#0\|7#10000` |
-  | 2 | 16 s | `(self.CRI[4]*0)/10000+1` | `1#1150\|2#0\|7#10000` |
-  | 3 | 16 s | `(self.CRI[4]*0)/10000+1` | `1#1320\|2#0\|7#10000` |
-  | 4 | 16 s | `(self.CRI[4]*0)/10000+1` | `1#1480\|2#0\|7#10000` |
-  | 5 | 16 s | `(self.CRI[4]*0)/10000+1` | `1#1650\|2#0\|7#10000` |
+  element `500185003` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `500185021` **ChangeProperty** — 森彩灵蝶-专属1-幻梦磷粉 根据超限强度加超限会心 (15%) · combineType Cover, combineNumber 1, frequency 1, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 2071 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)/10000`
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `F_MIN(1350,(source.MASTERY[4]*7200)/10000+270)/10000` | `1#7200\|2#1350\|7#10000\|8#270` |
-  | 2 | 16 s | `F_MIN(1620,(source.MASTERY[4]*9000)/10000+270)/10000` | `1#9000\|2#1620\|7#10000\|8#270` |
-  | 3 | 16 s | `F_MIN(2030,(source.MASTERY[4]*11733)/10000+270)/10000` | `1#11733\|2#2030\|7#10000\|8#270` |
-  | 4 | 16 s | `F_MIN(2430,(source.MASTERY[4]*14400)/10000+270)/10000` | `1#14400\|2#2430\|7#10000\|8#270` |
-  | 5 | 16 s | `F_MIN(2700,(source.MASTERY[4]*16200)/10000+270)/10000` | `1#16200\|2#2700\|7#10000\|8#270` |
+  Lv1: valueParam `1#23270\|2#0\|7#10000`
+
+  Lv2: valueParam `1#27920\|2#0\|7#10000`
+
+  Lv3: valueParam `1#34900\|2#0\|7#10000`
+
+  Lv4: valueParam `1#41880\|2#0\|7#10000`
+
+  Lv5: valueParam `1#46540\|2#0\|7#10000`
+
+  </details>
+
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Exclusive 2 - Butterfly Scale Powder - crit boost — Gain 5% crit rate of Rainbow Butterfly + 1 crit rate*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 1 |
+  | 2 | 16 s | 1 |
+  | 3 | 16 s | 1 |
+  | 4 | 16 s | 1 |
+  | 5 | 16 s | 1 |
+
+  <details><summary>raw data</summary>
+
+  element `500185009` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 2002 `(self.CRI[4]*B)/10000+H`
+
+  Lv1: valueParam `1#990\|2#0\|7#10000`
+
+  Lv2: valueParam `1#1150\|2#0\|7#10000`
+
+  Lv3: valueParam `1#1320\|2#0\|7#10000`
+
+  Lv4: valueParam `1#1480\|2#0\|7#10000`
+
+  Lv5: valueParam `1#1650\|2#0\|7#10000`
+
+  </details>
+
+- **MASTERY +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Phantomfly - Exclusive 1 - Dream Dust: adds Overlimit crit based on Overlimit Intensity — 15%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | min(13.5, 2.7 + 0.0072 × MASTERY[4] of source)% |
+  | 2 | 16 s | min(16.2, 2.7 + 0.009 × MASTERY[4] of source)% |
+  | 3 | 16 s | min(20.3, 2.7 + 0.011733 × MASTERY[4] of source)% |
+  | 4 | 16 s | min(24.3, 2.7 + 0.0144 × MASTERY[4] of source)% |
+  | 5 | 16 s | min(27, 2.7 + 0.0162 × MASTERY[4] of source)% |
+
+  <details><summary>raw data</summary>
+
+  element `500185021` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 2071 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)/10000`
+
+  Lv1: valueParam `1#7200\|2#1350\|7#10000\|8#270`
+
+  Lv2: valueParam `1#9000\|2#1620\|7#10000\|8#270`
+
+  Lv3: valueParam `1#11733\|2#2030\|7#10000\|8#270`
+
+  Lv4: valueParam `1#14400\|2#2430\|7#10000\|8#270`
+
+  Lv5: valueParam `1#16200\|2#2700\|7#10000\|8#270`
+
+  </details>
 
 ## Skills
 
@@ -84,31 +137,65 @@ Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing
 
 **Cooldown in battle:** 26 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50403301` **Damage** — 【正式】风神之眼-小龙卷伤害 (5%攻击) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Eye of the Wind God - small tornado damage — 5% Attack*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(1220*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1220\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(1470*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1470\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(1840*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1840\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(2200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2200\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(2450*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2450\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 12.2% of ATK[0] of self |
+  | 2 | none | 14.7% of ATK[0] of self |
+  | 3 | none | 18.4% of ATK[0] of self |
+  | 4 | none | 22% of ATK[0] of self |
+  | 5 | none | 24.5% of ATK[0] of self |
 
-- `50403302` **Damage** — 【正式】风神之眼-大龙卷伤害 (5%攻击) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(920*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#920\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(1100*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1100\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(1380*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1380\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(1650*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1650\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(1840*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1840\|2#0\|3#0\|7#10000` |
+  element `50403301` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#1220\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#1470\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#1840\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#2200\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#2450\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Eye of the Wind God - large tornado damage — 5% Attack*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 9.2% of ATK[0] of self |
+  | 2 | none | 11% of ATK[0] of self |
+  | 3 | none | 13.8% of ATK[0] of self |
+  | 4 | none | 16.5% of ATK[0] of self |
+  | 5 | none | 18.4% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50403302` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#920\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#1100\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#1380\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#1650\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#1840\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ### Light Orb Barrage — Skill
 
@@ -128,19 +215,36 @@ Fires 3 bursts of light at enemies, dealing Light DMG.
 
 **Cooldown in battle:** 10 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50802201` **Damage** —  【正式】- 宠物伤害 - 光飞弹 · combineType Cover, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] - Pet damage - Light Missile*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(1750*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1750\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(2100*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2100\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(2620*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2620\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(3150*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3150\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(3500*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3500\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 17.5% of ATK[0] of self |
+  | 2 | none | 21% of ATK[0] of self |
+  | 3 | none | 26.2% of ATK[0] of self |
+  | 4 | none | 31.5% of ATK[0] of self |
+  | 5 | none | 35% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50802201` (ConfigTDamageElementParams) · combineType Cover, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#1750\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#2100\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#2620\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#3150\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#3500\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Co-op Attack
 
@@ -162,19 +266,36 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500185002` **Damage** — 宠物合击技能伤害 + 击破break条 (单次触发，对目标造成[类型]伤害) · combineType Cover, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(25110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25110\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(35160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35160\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(45200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#45200\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(55250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55250\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(65290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65290\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 251.1% of ATK[0] of self |
+  | 2 | none | 351.6% of ATK[0] of self |
+  | 3 | none | 452% of ATK[0] of self |
+  | 4 | none | 552.5% of ATK[0] of self |
+  | 5 | none | 652.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500185002` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#25110\|2#0\|7#10000`
+
+  Lv2: valueParam `1#35160\|2#0\|7#10000`
+
+  Lv3: valueParam `1#45200\|2#0\|7#10000`
+
+  Lv4: valueParam `1#55250\|2#0\|7#10000`
+
+  Lv5: valueParam `1#65290\|2#0\|7#10000`
+
+  </details>
 
 ## Mounted Skill
 
@@ -186,14 +307,24 @@ Passive: While mounted, increases this Kibo's Movement Speed by 5% every 10s. Ma
 
 > Passive: While mounted, increases this Kibo's Movement Speed by 5% every 10s. Max 3 stacks. Dismounting removes the effect.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500185016` **ChangeProperty** — 【坐骑】-属性变更-加速 · combineType Overlying, combineNumber 3, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **SPEED_RATIO flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Mount] - Attribute change - speed up*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `500` | `1#500\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 500 |
+
+  <details><summary>raw data</summary>
+
+  element `500185016` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#500\|2#0\|7#10000`
+
+  </details>
 
 ## World / fixed-slot skills
 
@@ -293,14 +424,24 @@ After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510160102` **ChangeProperty** — 奇波和搭档角色攻击力上升2%，最多叠加6层，持续30秒。 · maxCount -1, combineType Overlying, combineNumber 6, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **ATK +%** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Kibo and partner character attack increased by 2%, stacks up to 6 times, lasts 30s.*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 30 s | `170/10000` | `1#170\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 30 s | 1.7% |
+
+  <details><summary>raw data</summary>
+
+  element `510160102` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 6, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#170\|2#0`
+
+  </details>
 
 [other Kibo with this trait](../traits/Energizing_Dust.md)
 
@@ -314,21 +455,41 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510151401` **ChangeProperty** — 幻灵 (登场时，攻击提升30%，持续5秒。) · maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `1400/10000` | `1#1400\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 14% |
 
-- `510151402` **ChangeProperty** — 幻灵 (登场时，破韧提升30%，持续5秒。) · maxCount -1, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `1400` | `1#1400\|2#0` |
+  element `510151401` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#1400\|2#0`
+
+  </details>
+
+- **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Phantom — On entry, toughness break increased by 30% for 5s.*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | 1400 |
+
+  <details><summary>raw data</summary>
+
+  element `510151402` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#1400\|2#0`
+
+  </details>
 
 [other Kibo with this trait](../traits/Clever_and_Cute.md)
 

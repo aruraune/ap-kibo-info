@@ -34,15 +34,24 @@ Fires seeds, dealing Wood DMG to enemies.
 
 > Fires seeds at enemies, dealing Wood DMG equal to 445% of ATK.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500023009` **Damage** — 【擂台】伤害元素 (单次触发，对目标造成[类型]伤害128) · combineType Cover, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Damage element — Single trigger, deal [type] damage 128 to the target*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*44500)/10000` | `1#44500\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 445% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500023009` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#44500\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -52,23 +61,51 @@ While on-field, periodically restores Deployment Cost.
 
 > While on-field, restores 1 Deployment Cost every 15s.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510200243` **ChangeKiBoVersusCost** — 【擂台】菜鸡-场上友方奇波阵亡回COST (立刻获得1COST) · combineType Cover, combineNumber -1, elementType ChangeKiBoVersusCostElement
+- **Change Ki Bo Versus Cost** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Rookie - when an allied Kibo on the field dies, restore COST — Immediately gain 1 COST*
 
-  | Lv | duration |  | valueParam |
+  | Lv | duration |  |
+  |---|---|
+  | 1 | none |  |
+
+  <details><summary>raw data</summary>
+
+  element `510200243` (ConfigTChangeKiBoVersusCostParams) · combineType Cover, combineNumber -1, elementType ChangeKiBoVersusCostElement
+
+  Lv1: valueParam `1#1\|2#0\|7#10000`
+
+  </details>
+
+- **MAXHP +%** · re-apply: block (阻挡)
+  *Developer note (machine-translated): [Arena] Rookie - HP increased by 15%*
+
+  | Lv | duration | amount |
   |---|---|---|
-  | 1 | none |  | `1#1\|2#0\|7#10000` |
+  | 1 | -0.001 s | 20% |
 
-- `510200244` **ChangeProperty** — 【擂台】菜鸡-生命值上升15% · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `2000/10000` | `1#2000\|2#0\|7#10000` |
+  element `510200244` (ConfigTChangePropertyElementParams) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
-- `510200245` **ChangeKiBoVersusCost** — 【擂台】菜鸡-回复行动点 (立刻获得1COST) · combineType Cover, combineNumber -1, elementType ChangeKiBoVersusCostElement
+  amount: formula 3 `A/10000`
 
-  | Lv | duration |  | valueParam |
-  |---|---|---|
-  | 1 | none |  | `1#1\|2#0\|7#10000` |
+  Lv1: valueParam `1#2000\|2#0\|7#10000`
+
+  </details>
+
+- **Change Ki Bo Versus Cost** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Rookie - restore action points — Immediately gain 1 COST*
+
+  | Lv | duration |  |
+  |---|---|
+  | 1 | none |  |
+
+  <details><summary>raw data</summary>
+
+  element `510200245` (ConfigTChangeKiBoVersusCostParams) · combineType Cover, combineNumber -1, elementType ChangeKiBoVersusCostElement
+
+  Lv1: valueParam `1#1\|2#0\|7#10000`
+
+  </details>

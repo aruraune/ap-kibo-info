@@ -34,19 +34,37 @@ Continuously restores Energy to allied Kibo in range. Allies below 50% Energy re
 
 > Creates a wind field at its location and stirs up tufts of down. Every 2s, restores 38 Energy to allied Kibo inside. Allied Kibo below 50% Energy recover an additional 12 Energy every 2s for 8s.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500125006` **Sp** — 【擂台】恢复能量 · combineType Cover, elementType SpElement
+- **Sp** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Energy recovery*
 
-  | Lv | duration |  | valueParam |
-  |---|---|---|
-  | 1 | none |  | `1#38\|2#0\|7#10000` |
+  | Lv | duration |  |
+  |---|---|
+  | 1 | none |  |
 
-- `500125007` **Sp** — 【擂台】低能量额外回能 · combineType Cover, elementType SpElement
+  <details><summary>raw data</summary>
 
-  | Lv | duration |  | valueParam |
-  |---|---|---|
-  | 1 | none |  | `1#12\|2#0\|7#10000` |
+  element `500125006` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
+
+  Lv1: valueParam `1#38\|2#0\|7#10000`
+
+  </details>
+
+- **Sp** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Low-energy extra energy recovery*
+
+  | Lv | duration |  |
+  |---|---|
+  | 1 | none |  |
+
+  <details><summary>raw data</summary>
+
+  element `500125007` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
+
+  Lv1: valueParam `1#12\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -56,10 +74,19 @@ While on-field, continuously restores Energy to the nearest allied Kibo. While o
 
 > While on-field, restores 100 Energy to the nearest allied Kibo every 10s. While off-field, restores 25 Energy to self every second.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510201252` **Sp** — 【擂台】岚音花-弱势补能-回能 · combineType Cover, elementType SpElement
+- **Sp** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Lanhua - weak compensation - energy recovery*
 
-  | Lv | duration |  | valueParam |
-  |---|---|---|
-  | 1 | none |  | `1#100\|2#0\|7#10000` |
+  | Lv | duration |  |
+  |---|---|
+  | 1 | none |  |
+
+  <details><summary>raw data</summary>
+
+  element `510201252` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
+
+  Lv1: valueParam `1#100\|2#0\|7#10000`
+
+  </details>

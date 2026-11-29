@@ -12,14 +12,24 @@ After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (ma
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510131302` **ChangeProperty** — 友方单位附加攻击力上升10% · maxCount -1, combineType Coexist, combineNumber 2, attributeID ATK, calculateType Percentage, checkType Away, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **ATK +%** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Allied units gain ATK increased by 10%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 24 s | `200/10000` | `1#200\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 24 s | 2% |
+
+  <details><summary>raw data</summary>
+
+  element `510131302` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Coexist, combineNumber 2, attributeID ATK, calculateType Percentage, checkType Away, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#200\|2#0`
+
+  </details>
 
 - `510131303`: no config asset
 ## Kibo with this trait

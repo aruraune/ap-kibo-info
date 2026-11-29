@@ -34,20 +34,39 @@ Restores Energy to allied Kibo and increases the Water and Light DMG of allied K
 
 > Lets out a leisurely cry, restoring 100 Energy to allied Kibo and increasing on-field allied Kibo's Water DMG by 20% and Light DMG by 20% for 10s.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500364043` **ChangeProperty** — 【擂台】水增伤增加 · combineType Cover, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Water damage bonus increase*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `2000` | `1#2000\|2#0\|7#10000` |
-
-- `500364045` **Sp** — 【擂台】阿玛尔蒂亚-能量回复 (立即加300点能量) · combineType Cover, elementType SpElement
-
-  | Lv | duration |  | valueParam |
+  | Lv | duration | amount |
   |---|---|---|
-  | 1 | none |  | `1#100\|2#0\|7#10000` |
+  | 1 | 10 s | 2000 |
+
+  <details><summary>raw data</summary>
+
+  element `500364043` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#2000\|2#0\|7#10000`
+
+  </details>
+
+- **Sp** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Amalteia - Energy recovery — Instantly gain 300 energy*
+
+  | Lv | duration |  |
+  |---|---|
+  | 1 | none |  |
+
+  <details><summary>raw data</summary>
+
+  element `500364045` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
+
+  Lv1: valueParam `1#100\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -57,11 +76,21 @@ Using a Kibo Special Skill increases the ATK of allied Kibo on the field. Contin
 
 > Using a Kibo Special Skill increases the ATK of allied Kibo on the field by 10% for 10s. While waiting to be deployed, restores 25 Energy to self every second. At the start of battle, restores an additional 20 Energy to self every second for 10s.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510203642` **ChangeProperty** — 【擂台】阿玛尓蒂亚-攻击力提升 (22%) · combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Amalteia - Attack increase — 22%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `1000/10000` | `1#1000\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | 10% |
+
+  <details><summary>raw data</summary>
+
+  element `510203642` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#1000\|2#0\|7#10000`
+
+  </details>

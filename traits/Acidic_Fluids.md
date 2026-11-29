@@ -12,14 +12,24 @@ Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510131902` **ChangeProperty** — 每秒减少目标100%自身破韧值的韧性 · maxCount -1, combineType Cover, frequency 1, attributeID BREAK_VALUE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **BREAK_VALUE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Reduce target's toughness by 100% of own toughness-break value per second*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `-10000` | `1#-10000\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | -10000 |
+
+  <details><summary>raw data</summary>
+
+  element `510131902` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, frequency 1, attributeID BREAK_VALUE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-10000\|2#0`
+
+  </details>
 
 ## Kibo with this trait
 

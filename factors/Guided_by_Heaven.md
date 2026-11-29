@@ -16,12 +16,22 @@ While a weather effect is active, increases this Kibo's ATK by 20%. This bonus e
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `536009001` **ChangeProperty** — 气象掌控 (处于任何天气状态，攻击提高20%；) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Weather Control — While in any weather state, ATK increased by 20%;*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 0 | `100/10000` | `1#100\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | none | 1% |
+
+  <details><summary>raw data</summary>
+
+  element `536009001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#100\|2#0`
+
+  </details>
 

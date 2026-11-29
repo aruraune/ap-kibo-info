@@ -18,13 +18,22 @@ This Kibo gains 4 Energy every 20s.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `532077002` **Sp** — 获得5点能量 · maxCount -1, combineType Cover, elementType SpElement
+- **Sp** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Gain 5 Energy*
 
-  | Lv | duration |  | valueParam |
-  |---|---|---|
-  | 1 | none |  | `1#4\|2#0` |
+  | Lv | duration |  |
+  |---|---|
+  | 1 | none |  |
+
+  <details><summary>raw data</summary>
+
+  element `532077002` (ConfigTSpElementParams) · maxCount -1, combineType Cover, elementType SpElement
+
+  Lv1: valueParam `1#4\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

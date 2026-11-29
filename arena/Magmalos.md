@@ -34,30 +34,58 @@ Slams enemies and sets the area alight, dealing Fire DMG and Taunting enemies in
 
 > Curls into a ball and charges enemies, dealing Fire DMG equal to 153% of ATK 3 times and Taunting enemies in the area for 6s. Sets the area ablaze for 5s, dealing Fire DMG equal to 50% of ATK to enemies every second.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500085047` **Control** — 【擂台】专属2滚球陨星-嘲讽 (4s) · combineType Cover, elementType ControlElement
-  - duration ms: formula 5 `A`
+- **Control** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Exclusive 2 Rolling Ball Meteor - Taunt — 4s*
 
-  | Lv | duration |  | valueParam |
+  | Lv | duration |  |
+  |---|---|
+  | 1 | 6 s |  |
+
+  <details><summary>raw data</summary>
+
+  element `500085047` (ConfigTControlElementParams) · combineType Cover, elementType ControlElement
+
+  duration: formula 5 `A` (ms)
+
+  Lv1: valueParam `1#6000\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Exclusive 2 Rolling Meteor - Explosion Damage — 100%*
+
+  | Lv | duration | damage |
   |---|---|---|
-  | 1 | 6 s |  | `1#6000\|2#0\|7#10000` |
+  | 1 | none | 458% of ATK[0] of self |
 
-- `500085048` **Damage** — 【擂台】专属2滚球陨星-爆炸伤害 (100%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*45800)/10000` | `1#45800\|2#0\|7#10000` |
+  element `500085048` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `500085051` **Damage** — 【擂台】专属2滚球陨星-燃烧伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  damage: formula 101 `(self.ATK[0]*A)/10000`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*5000)/10000` | `1#5000\|2#0\|7#10000` |
+  Lv1: valueParam `1#45800\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Exclusive 2 Rolling Meteor - Burn Damage — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 50% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500085051` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#5000\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -67,11 +95,21 @@ Increases DEF each time it takes DMG. Can stack.
 
 > Each time it takes DMG, increases DEF by 12% (lasts 6s, max 3 stacks).
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510200852` **ChangeProperty** — 【擂台】熔岩犰-坚韧-防御上升 (7%，最多3层) · combineType Overlying, combineNumber 3, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **DEF +%** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Arena] Lava Armadillo - Tenacity - Defense Up — 7%, max 3 stacks*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 6 s | `1200/10000` | `1#1200\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 6 s | 12% |
+
+  <details><summary>raw data</summary>
+
+  element `510200852` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#1200\|2#0\|7#10000`
+
+  </details>

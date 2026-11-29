@@ -16,19 +16,36 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `506001101` **Damage** — 【擂台】岩锥-伤害 (20%-地属性-魔法) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Rock Spike - Damage — 20% - Earth Attribute - Magic*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*2000)/10000` | `1#2000\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 20% of ATK[0] of self |
+  | 2 | none | 20% of ATK[0] of self |
+  | 3 | none | 20% of ATK[0] of self |
+  | 4 | none | 20% of ATK[0] of self |
+  | 5 | none | 20% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `506001101` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#2000\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#2000\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#2000\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#2000\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#2000\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Stone Throw — Skill
 
@@ -58,66 +75,152 @@ Deals Earth DMG to nearby enemies and increases the Earth DMG they take.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 6 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500470005` **Damage** — 挥砍伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Slash damage — 35%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*16290)/10000` | `1#16290\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*19550)/10000` | `1#19550\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*24430)/10000` | `1#24430\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*29320)/10000` | `1#29320\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*32580)/10000` | `1#32580\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 162.9% of ATK[0] of self |
+  | 2 | none | 195.5% of ATK[0] of self |
+  | 3 | none | 244.3% of ATK[0] of self |
+  | 4 | none | 293.2% of ATK[0] of self |
+  | 5 | none | 325.8% of ATK[0] of self |
 
-- `500470006` **Damage** — 挥砍伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*16290)/10000` | `1#16290\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*19550)/10000` | `1#19550\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*24430)/10000` | `1#24430\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*29320)/10000` | `1#29320\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*32580)/10000` | `1#32580\|2#0\|7#10000` |
+  element `500470005` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `500470028` **Damage** — 挥砍伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  damage: formula 101 `(self.ATK[0]*A)/10000`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*16290)/10000` | `1#16290\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*19550)/10000` | `1#19550\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*24430)/10000` | `1#24430\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*29320)/10000` | `1#29320\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*32580)/10000` | `1#32580\|2#0\|7#10000` |
+  Lv1: valueParam `1#16290\|2#0\|7#10000`
 
-- `500470035` **Damage** — 挥砍伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  Lv2: valueParam `1#19550\|2#0\|7#10000`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*32580)/10000` | `1#32580\|2#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*39090)/10000` | `1#39090\|2#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*48860)/10000` | `1#48860\|2#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*58640)/10000` | `1#58640\|2#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*65150)/10000` | `1#65150\|2#0\|7#10000` |
+  Lv3: valueParam `1#24430\|2#0\|7#10000`
 
-- `500470041` **ChangeProperty** — 地属性抗性下降10% · combineType Cover, combineNumber 1, attributeID EARTH_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  Lv4: valueParam `1#29320\|2#0\|7#10000`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 6 s | `16290` | `1#16290\|2#0\|7#10000` |
-  | 2 | 6 s | `19550` | `1#19550\|2#0\|7#10000` |
-  | 3 | 6 s | `24430` | `1#24430\|2#0\|7#10000` |
-  | 4 | 6 s | `29320` | `1#29320\|2#0\|7#10000` |
-  | 5 | 6 s | `32580` | `1#32580\|2#0\|7#10000` |
+  Lv5: valueParam `1#32580\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Slash damage — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 162.9% of ATK[0] of self |
+  | 2 | none | 195.5% of ATK[0] of self |
+  | 3 | none | 244.3% of ATK[0] of self |
+  | 4 | none | 293.2% of ATK[0] of self |
+  | 5 | none | 325.8% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500470006` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#16290\|2#0\|7#10000`
+
+  Lv2: valueParam `1#19550\|2#0\|7#10000`
+
+  Lv3: valueParam `1#24430\|2#0\|7#10000`
+
+  Lv4: valueParam `1#29320\|2#0\|7#10000`
+
+  Lv5: valueParam `1#32580\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Slash damage — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 162.9% of ATK[0] of self |
+  | 2 | none | 195.5% of ATK[0] of self |
+  | 3 | none | 244.3% of ATK[0] of self |
+  | 4 | none | 293.2% of ATK[0] of self |
+  | 5 | none | 325.8% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500470028` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#16290\|2#0\|7#10000`
+
+  Lv2: valueParam `1#19550\|2#0\|7#10000`
+
+  Lv3: valueParam `1#24430\|2#0\|7#10000`
+
+  Lv4: valueParam `1#29320\|2#0\|7#10000`
+
+  Lv5: valueParam `1#32580\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Slash damage — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 325.8% of ATK[0] of self |
+  | 2 | none | 390.9% of ATK[0] of self |
+  | 3 | none | 488.6% of ATK[0] of self |
+  | 4 | none | 586.4% of ATK[0] of self |
+  | 5 | none | 651.5% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500470035` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#32580\|2#0\|7#10000`
+
+  Lv2: valueParam `1#39090\|2#0\|7#10000`
+
+  Lv3: valueParam `1#48860\|2#0\|7#10000`
+
+  Lv4: valueParam `1#58640\|2#0\|7#10000`
+
+  Lv5: valueParam `1#65150\|2#0\|7#10000`
+
+  </details>
+
+- **EARTH_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Earth resistance -10%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 6 s | 16290 |
+  | 2 | 6 s | 19550 |
+  | 3 | 6 s | 24430 |
+  | 4 | 6 s | 29320 |
+  | 5 | 6 s | 32580 |
+
+  <details><summary>raw data</summary>
+
+  element `500470041` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID EARTH_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#16290\|2#0\|7#10000`
+
+  Lv2: valueParam `1#19550\|2#0\|7#10000`
+
+  Lv3: valueParam `1#24430\|2#0\|7#10000`
+
+  Lv4: valueParam `1#29320\|2#0\|7#10000`
+
+  Lv5: valueParam `1#32580\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -127,25 +230,55 @@ Reduces this Kibo's Max HP and increases this Kibo's ATK and CRIT Rate.
 
 > Reduces own Max HP by 10% and increases own ATK by 10% and CRIT Rate by 10%.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510204701` **ChangeProperty** — 秋日守望者-生命值下降% · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **MAXHP +%** · re-apply: block (阻挡)
+  *Developer note (machine-translated): Autumn Watcher - HP reduction %*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `-1000/10000` | `1#-1000\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | -10% |
 
-- `510204702` **ChangeProperty** — 秋日守望者-攻击力提升% · combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `1000/10000` | `1#1000\|2#0\|7#10000` |
+  element `510204701` (ConfigTChangePropertyElementParams) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
-- `510204703` **ChangeProperty** — 秋日守望者-暴击率提升% · combineType Block, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  amount: formula 3 `A/10000`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `1000` | `1#1000\|2#0\|7#10000` |
+  Lv1: valueParam `1#-1000\|2#0\|7#10000`
+
+  </details>
+
+- **ATK +%** · re-apply: block (阻挡)
+  *Developer note (machine-translated): Autumn Watcher - Attack increase %*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 10% |
+
+  <details><summary>raw data</summary>
+
+  element `510204702` (ConfigTChangePropertyElementParams) · combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#1000\|2#0\|7#10000`
+
+  </details>
+
+- **CRI flat +** · re-apply: block (阻挡)
+  *Developer note (machine-translated): Autumn Watcher - Crit rate increase %*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 1000 |
+
+  <details><summary>raw data</summary>
+
+  element `510204703` (ConfigTChangePropertyElementParams) · combineType Block, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#1000\|2#0\|7#10000`
+
+  </details>

@@ -12,22 +12,41 @@ When using a Kibo Special Skill, heals this Kibo and partner for 15% of their Ma
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510140502` **ChangeProperty** — 并获得暴击提升10%，持续5秒； · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): and gain +10% Crit Rate for 5s;*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 5 s | `400` | `1#400\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 5 s | 400 |
 
-- `510140503` **Damage** — 搭档及自身恢复25%最大生命值 · maxCount -1, combineType Coexist, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 108 `(target.MAXHP[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(target.MAXHP[0]*1500)/10000` | `1#1500\|2#0` |
+  element `510140502` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#400\|2#0`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Partner and self restore 25% Max HP*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 15% of MAXHP[0] of target |
+
+  <details><summary>raw data</summary>
+
+  element `510140503` (ConfigTDamageElementParams) · maxCount -1, combineType Coexist, elementType DamageElement
+
+  damage: formula 108 `(target.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#1500\|2#0`
+
+  </details>
 
 ## Kibo with this trait
 

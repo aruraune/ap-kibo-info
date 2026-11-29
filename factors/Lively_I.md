@@ -18,14 +18,24 @@ At the start of battle, increases all allies' CRIT Rate by 3% for 10s.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `532071002` **ChangeProperty** — 辅-增暴Ⅰ (【职业因子】战斗开始后，全队暴击提升3%，持续10秒) · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Support - Crit boost I — [Class Factor] After battle starts, whole team crit increases by 3% for 10s*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `300` | `1#300\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | 300 |
+
+  <details><summary>raw data</summary>
+
+  element `532071002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#300\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

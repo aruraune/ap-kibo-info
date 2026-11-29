@@ -14,18 +14,37 @@ Increases allied Kibo's CRIT Rate by 8% and CRIT DMG by 20%. Does not stack.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `533806001` **Buff** — 全队奇波暴击率+3.6%，暴击伤害+7.2%，不可叠加 · combineType Cover, combineNumber -1, elementType BuffElement
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): All-team Kibo crit rate +3.6%, crit damage +7.2%, non-stackable*
 
-  | Lv | duration |  | valueParam |
+  | Lv | duration |  |
+  |---|---|
+  | 1 | -0.001 s |  |
+
+  <details><summary>raw data</summary>
+
+  element `533806001` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+
+  Lv1: valueParam `1#360\|2#0`
+
+  </details>
+
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Crit rate +3.6% — Flash*
+
+  | Lv | duration | amount |
   |---|---|---|
-  | 1 | -0.001 s |  | `1#360\|2#0` |
+  | 1 | -0.001 s | 720 |
 
-- `533806002` **ChangeProperty** — 暴击率+3.6% (闪光) · combineType Cover, combineNumber -1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `720` | `1#720\|2#0` |
+  element `533806002` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#720\|2#0`
+
+  </details>
 

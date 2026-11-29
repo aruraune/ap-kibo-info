@@ -12,13 +12,22 @@ Every 20s, removes 1 damage-over-time effect each from this Kibo and partner.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510140401` **rigger** — 流体生物 (每20秒，移除自身及搭档1个负面效果。) · maxCount -1, combineType Cover, elementType TriggerElement
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Fluid creature — Every 20s, remove 1 negative effect from self and partner.*
 
-  | Lv | duration |  | valueParam |
-  |---|---|---|
-  | 1 | -0.001 s |  | `1#0\|2#0` |
+  | Lv | duration |  |
+  |---|---|
+  | 1 | -0.001 s |  |
+
+  <details><summary>raw data</summary>
+
+  element `510140401` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+
+  Lv1: valueParam `1#0\|2#0`
+
+  </details>
 
 ## Kibo with this trait
 

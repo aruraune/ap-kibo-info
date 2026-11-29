@@ -18,13 +18,22 @@ After using a Kibo Skill, restores 0.9% of this Kibo's Max Energy.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `532069002` **Sp** — 回复最大能量1.5% · maxCount -1, combineType Cover, elementType SpElement
+- **Sp** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Restore 1.5% of max energy*
 
-  | Lv | duration |  | valueParam |
-  |---|---|---|
-  | 1 | none |  | `1#90\|2#0` |
+  | Lv | duration |  |
+  |---|---|
+  | 1 | none |  |
+
+  <details><summary>raw data</summary>
+
+  element `532069002` (ConfigTSpElementParams) · maxCount -1, combineType Cover, elementType SpElement
+
+  Lv1: valueParam `1#90\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

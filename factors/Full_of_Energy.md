@@ -16,15 +16,24 @@ Every 8s, this Kibo and its partner each restore 4% of their own Max HP.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `533803002` **Damage** — 每8秒恢复自身与角色1.2%生命值 · combineType Cover, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 108 `(target.MAXHP[0]*A)/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Restore 1.2% HP for self and character every 8s*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(target.MAXHP[0]*400)/10000` | `1#400\|2#0` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 4% of MAXHP[0] of target |
+
+  <details><summary>raw data</summary>
+
+  element `533803002` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
+
+  damage: formula 108 `(target.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#400\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

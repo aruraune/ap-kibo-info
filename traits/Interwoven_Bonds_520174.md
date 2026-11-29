@@ -12,21 +12,41 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `520174002` **ChangeProperty** — 结缘-【缘】效果-火属性伤害提升 (0.3%+（每100自身调谐强度+0.18%），不超过3%) · combineType Overlying, combineNumber 9, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 2061 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)`
+- **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Bond - [Bond] Effect - Fire Attribute Damage Increase — 0.3% + (0.18% per 100 own Tuning Strength), up to 3%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `F_MIN(300,(source.MASTERY[4]*1800)/10000+30)` | `1#1800\|2#300\|7#10000\|8#30` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | min(300, 30 + 18% of MASTERY[4] of source) |
 
-- `520174003` **ChangeProperty** — 结缘-【缘结成！】效果-火属性伤害提升 (5%) · maxCount -1, combineType Overlying, combineNumber 1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `500` | `1#500\|2#0\|7#10000\|8#500` |
+  element `520174002` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 9, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 2061 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)`
+
+  Lv1: valueParam `1#1800\|2#300\|7#10000\|8#30`
+
+  </details>
+
+- **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Bond - [Bond Formed!] Effect - Fire Attribute Damage Increase — 5%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 500 |
+
+  <details><summary>raw data</summary>
+
+  element `520174003` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#500\|2#0\|7#10000\|8#500`
+
+  </details>
 
 ## Kibo with this trait
 

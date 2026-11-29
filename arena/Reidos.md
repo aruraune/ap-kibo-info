@@ -34,22 +34,41 @@ Attacks enemies, dealing Wood DMG and inflicting "Bind". "Bind": The target cann
 
 > Summons a thicket. Its vines extend to deal Wood DMG equal to 460% of ATK to enemies and inflict "Bind" for 6s. "Bind": The target cannot move.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500751007` **Damage** — 【擂台】宠物 拉缇亚 森境束缚 伤害 (246%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Pet Latia Forest Binding damage — 246%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*46000)/10000` | `1#46000\|2#0\|7#10000` |
-
-- `500751008` **Control** — 【擂台】宠物 拉缇亚 森境束缚 控制效果 (6s) · combineType Cover, elementType ControlElement
-  - duration ms: formula 11 `A`
-
-  | Lv | duration |  | valueParam |
+  | Lv | duration | damage |
   |---|---|---|
-  | 1 | 5 s |  | `1#5000\|2#0\|7#10000` |
+  | 1 | none | 460% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500751007` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#46000\|2#0\|7#10000`
+
+  </details>
+
+- **Control** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Pet Latia Forest Binding control effect — 6s*
+
+  | Lv | duration |  |
+  |---|---|
+  | 1 | 5 s |  |
+
+  <details><summary>raw data</summary>
+
+  element `500751008` (ConfigTControlElementParams) · combineType Cover, elementType ControlElement
+
+  duration: formula 11 `A` (ms)
+
+  Lv1: valueParam `1#5000\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -59,20 +78,40 @@ When using a Special Skill, grants shields to allied Kibo on the field and heals
 
 > Using a Kibo Special Skill shields allied Kibo on the field for 5% of their respective Max HP and restores 0.5% of their respective Max HP every second for 10s. While off-field, restores 25 Energy to self every second.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510207513` **Shield** — 【擂台】拉缇亚-特性护盾 (5%护盾) · combineType Coexist, combineNumber -1, elementType ShieldElement
-  - duration ms: formula 12 `B`
-  - baseIntParams[0]: formula 108 `(target.MAXHP[0]*A)/10000`
+- **Shield** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Latia - trait shield — 5% shield*
 
-  | Lv | duration | baseIntParams[0] | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `(target.MAXHP[0]*500)/10000` | `1#500\|2#10000\|7#10000` |
+  | Lv | duration | shield |
+  |---|---|---|
+  | 1 | 10 s | 5% of MAXHP[0] of target |
 
-- `510207514` **Damage** — 【擂台】拉缇亚-特性恢复 (回复1%最大生命值) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 108 `(target.MAXHP[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(target.MAXHP[0]*50)/10000` | `1#50\|2#0\|7#10000` |
+  element `510207513` (ConfigTShieldElementParams) · combineType Coexist, combineNumber -1, elementType ShieldElement
+
+  shield: formula 108 `(target.MAXHP[0]*A)/10000`
+
+  duration: formula 12 `B` (ms)
+
+  Lv1: valueParam `1#500\|2#10000\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Latia - trait recovery — Restore 1% max HP*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 0.5% of MAXHP[0] of target |
+
+  <details><summary>raw data</summary>
+
+  element `510207514` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 108 `(target.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#50\|2#0\|7#10000`
+
+  </details>

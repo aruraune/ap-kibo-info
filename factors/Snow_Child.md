@@ -16,12 +16,22 @@ When a Kibo Special Skill hits an enemy, increases that enemy's Ice DMG Taken by
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `536014002` **ChangeProperty** — 特技伤害对目标附加冰元素抗性-50% · maxCount -1, combineType Cover, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **ICE_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Skill damage applies Ice Element Resistance -50% to target*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 16 s | `-5000` | `1#-5000\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | -5000 |
+
+  <details><summary>raw data</summary>
+
+  element `536014002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-5000\|2#0`
+
+  </details>
 

@@ -16,71 +16,161 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `533817002` **ChangeProperty** — 厄运 (全元素抗性下降1%) · maxCount -1, combineType Cover, attributeID NORMAL_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **NORMAL_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `-1500` | `1#-1500\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | -1500 |
+
+  <details><summary>raw data</summary>
+
+  element `533817002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID NORMAL_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-1500\|2#0`
+
+  </details>
 
 - `533817003`: no config asset
-- `533817004` **ChangeProperty** — 厄运 (全元素抗性下降1%) · maxCount -1, combineType Cover, attributeID WIND_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **WIND_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `-1500` | `1#-1500\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | -1500 |
 
-- `533817005` **ChangeProperty** — 厄运 (全元素抗性下降1%) · maxCount -1, combineType Cover, attributeID EARTH_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `-1500` | `1#-1500\|2#0` |
+  element `533817004` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WIND_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
-- `533817006` **ChangeProperty** — 厄运 (全元素抗性下降1%) · maxCount -1, combineType Cover, attributeID WOOD_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  amount: formula 5 `A`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `-1500` | `1#-1500\|2#0` |
+  Lv1: valueParam `1#-1500\|2#0`
 
-- `533817007` **ChangeProperty** — 厄运 (全元素抗性下降1%) · maxCount -1, combineType Cover, attributeID ICE_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  </details>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `-1500` | `1#-1500\|2#0` |
+- **EARTH_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-- `533817008` **ChangeProperty** — 厄运 (全元素抗性下降1%) · maxCount -1, combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | -1500 |
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `-1500` | `1#-1500\|2#0` |
+  <details><summary>raw data</summary>
 
-- `533817009` **ChangeProperty** — 厄运 (全元素抗性下降1%) · maxCount -1, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  element `533817005` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID EARTH_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `-1500` | `1#-1500\|2#0` |
+  amount: formula 5 `A`
 
-- `533817010` **ChangeProperty** — 厄运 (全元素抗性下降1%) · maxCount -1, combineType Cover, attributeID LIGHT_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  Lv1: valueParam `1#-1500\|2#0`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `-1500` | `1#-1500\|2#0` |
+  </details>
 
-- `533817011` **ChangeProperty** — 厄运 (全元素抗性下降1%) · maxCount -1, combineType Cover, attributeID DARK_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **WOOD_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `-1500` | `1#-1500\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | -1500 |
+
+  <details><summary>raw data</summary>
+
+  element `533817006` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WOOD_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-1500\|2#0`
+
+  </details>
+
+- **ICE_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | -1500 |
+
+  <details><summary>raw data</summary>
+
+  element `533817007` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ICE_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-1500\|2#0`
+
+  </details>
+
+- **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | -1500 |
+
+  <details><summary>raw data</summary>
+
+  element `533817008` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-1500\|2#0`
+
+  </details>
+
+- **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | -1500 |
+
+  <details><summary>raw data</summary>
+
+  element `533817009` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-1500\|2#0`
+
+  </details>
+
+- **LIGHT_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | -1500 |
+
+  <details><summary>raw data</summary>
+
+  element `533817010` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID LIGHT_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-1500\|2#0`
+
+  </details>
+
+- **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | -1500 |
+
+  <details><summary>raw data</summary>
+
+  element `533817011` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DARK_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#-1500\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

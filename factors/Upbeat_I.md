@@ -18,28 +18,58 @@ Increases all allies' ATK by 1%, CRIT Rate by 1%, and CRIT DMG by 1.5%.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `532080001` **ChangeProperty** — 辅-追破Ⅰ (全队攻击+1%) · maxCount -1, combineType Coexist, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **ATK +%** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Support - Pursuit Break I — All-team ATK +1%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `100/10000` | `1#100\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 1% |
 
-- `532080002` **ChangeProperty** — 辅-追破Ⅰ (全队攻暴击+2%) · maxCount -1, combineType Coexist, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `100` | `1#100\|2#0` |
+  element `532080001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Coexist, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
-- `532080003` **ChangeProperty** — 辅-追破Ⅰ (全队暴伤+1.5%) · maxCount -1, combineType Coexist, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  amount: formula 3 `A/10000`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `150` | `1#150\|2#0` |
+  Lv1: valueParam `1#100\|2#0`
+
+  </details>
+
+- **CRI flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Support - Pursuit Break I — All-team ATK crit +2%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 100 |
+
+  <details><summary>raw data</summary>
+
+  element `532080002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Coexist, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#100\|2#0`
+
+  </details>
+
+- **CRI_DMG flat +** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Support - Pursuit Break I — All-team crit DMG +1.5%*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 150 |
+
+  <details><summary>raw data</summary>
+
+  element `532080003` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Coexist, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#150\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

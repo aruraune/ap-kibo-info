@@ -26,29 +26,65 @@ Summons a field that increases DEF and Healing Received for allies inside.
 
 **Cooldown in battle:** 24 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500752006` **ChangeProperty** — 盖娅-受到治疗增益1 (受到治疗效果提升【10%】，持续4秒) · combineType Block, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **SUFFER_HEALUP flat +** · re-apply: block (阻挡)
+  *Developer note (machine-translated): Kaea - healing received buff 1 — Healing received increased [10%], lasting 4s*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 4 s | `29250` | `1#29250\|2#2700\|7#10000\|8#360` |
-  | 2 | 4 s | `1000` | `` |
-  | 3 | 4 s | `1000` | `` |
-  | 4 | 4 s | `1000` | `` |
-  | 5 | 4 s | `1000` | `` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 4 s | 29250 |
+  | 2 | 4 s | 1000 |
+  | 3 | 4 s | 1000 |
+  | 4 | 4 s | 1000 |
+  | 5 | 4 s | 1000 |
 
-- `500752008` **ChangeProperty** — 盖娅-物理防御增益1 (物理防御提升释放者的【20%】，持续2秒) · combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 2072 `F_MIN(B,(source.DEF[4]*A)/10000+H)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 3 s | `F_MIN(1800,(source.DEF[4]*18000)/10000+360)/10000` | `1#18000\|2#1800\|7#10000\|8#360` |
-  | 2 | 3 s | `F_MIN(2160,(source.DEF[4]*22500)/10000+360)/10000` | `1#22500\|2#2160\|7#10000\|8#360` |
-  | 3 | 3 s | `F_MIN(2700,(source.DEF[4]*29250)/10000+360)/10000` | `1#29250\|2#2700\|7#10000\|8#360` |
-  | 4 | 3 s | `F_MIN(3240,(source.DEF[4]*36000)/10000+360)/10000` | `1#36000\|2#3240\|7#10000\|8#360` |
-  | 5 | 3 s | `F_MIN(3600,(source.DEF[4]*40500)/10000+360)/10000` | `1#40500\|2#3600\|7#10000\|8#360` |
+  element `500752006` (ConfigTChangePropertyElementParams) · combineType Block, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#29250\|2#2700\|7#10000\|8#360`
+
+  Lv2: valueParam ``
+
+  Lv3: valueParam ``
+
+  Lv4: valueParam ``
+
+  Lv5: valueParam ``
+
+  </details>
+
+- **DEF +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Kaea - physical defense buff 1 — Physical defense increased by [20%] of the caster, lasting 2s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 3 s | min(18, 3.6 + 0.018 × DEF[4] of source)% |
+  | 2 | 3 s | min(21.6, 3.6 + 0.0225 × DEF[4] of source)% |
+  | 3 | 3 s | min(27, 3.6 + 0.02925 × DEF[4] of source)% |
+  | 4 | 3 s | min(32.4, 3.6 + 0.036 × DEF[4] of source)% |
+  | 5 | 3 s | min(36, 3.6 + 0.0405 × DEF[4] of source)% |
+
+  <details><summary>raw data</summary>
+
+  element `500752008` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 2072 `F_MIN(B,(source.DEF[4]*A)/10000+H)/10000`
+
+  Lv1: valueParam `1#18000\|2#1800\|7#10000\|8#360`
+
+  Lv2: valueParam `1#22500\|2#2160\|7#10000\|8#360`
+
+  Lv3: valueParam `1#29250\|2#2700\|7#10000\|8#360`
+
+  Lv4: valueParam `1#36000\|2#3240\|7#10000\|8#360`
+
+  Lv5: valueParam `1#40500\|2#3600\|7#10000\|8#360`
+
+  </details>
 
 ## Skills
 
@@ -70,31 +106,65 @@ Fires a large bouncing Water Orb at enemies. It splashes and rebounds on hitting
 
 **Cooldown in battle:** 17 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50201301` **Damage** — 【正式】水弹L3-水爆弹伤害 (70%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Water Bomb L3-Water Burst Bomb Damage — 70%*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(1700*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#1700\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(2040*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2040\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(2560*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#2560\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(3070*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3070\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(3410*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#3410\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 17% of ATK[0] of self |
+  | 2 | none | 20.4% of ATK[0] of self |
+  | 3 | none | 25.6% of ATK[0] of self |
+  | 4 | none | 30.7% of ATK[0] of self |
+  | 5 | none | 34.1% of ATK[0] of self |
 
-- `50201302` **Damage** — 【正式】水弹L3-波浪伤害 (35%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*6820)/10000` | `1#6820\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*8180)/10000` | `1#8180\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*10230)/10000` | `1#10230\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*12270)/10000` | `1#12270\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*13630)/10000` | `1#13630\|2#0\|3#0\|7#10000` |
+  element `50201301` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#1700\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#2040\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#2560\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#3070\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#3410\|2#0\|3#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Final] Water Bomb L3-Wave Damage — 35%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 68.2% of ATK[0] of self |
+  | 2 | none | 81.8% of ATK[0] of self |
+  | 3 | none | 102.3% of ATK[0] of self |
+  | 4 | none | 122.7% of ATK[0] of self |
+  | 5 | none | 136.3% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50201302` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#6820\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#8180\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#10230\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#12270\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#13630\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ### Healing Bubble — Skill
 
@@ -114,19 +184,36 @@ Fires healing bubbles at allies, restoring their HP.
 
 **Cooldown in battle:** 10 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `50211201` **Damage** — 【正式】治疗水泡L2-泡泡治疗 (10% 生命值上限) · combineType Cover, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Final] Healing Bubble L2-Bubble Heal — 10% Max HP*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.MAXHP[0]*210)/10000` | `1#210\|2#0\|3#0\|7#10000` |
-  | 2 | none | `10000/10000` | `(self.MAXHP[0]*250)/10000` | `1#250\|2#0\|3#0\|7#10000` |
-  | 3 | none | `10000/10000` | `(self.MAXHP[0]*320)/10000` | `1#320\|2#0\|3#0\|7#10000` |
-  | 4 | none | `10000/10000` | `(self.MAXHP[0]*380)/10000` | `1#380\|2#0\|3#0\|7#10000` |
-  | 5 | none | `10000/10000` | `(self.MAXHP[0]*420)/10000` | `1#420\|2#0\|3#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 2.1% of MAXHP[0] of self |
+  | 2 | none | 2.5% of MAXHP[0] of self |
+  | 3 | none | 3.2% of MAXHP[0] of self |
+  | 4 | none | 3.8% of MAXHP[0] of self |
+  | 5 | none | 4.2% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `50211201` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
+
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#210\|2#0\|3#0\|7#10000`
+
+  Lv2: valueParam `1#250\|2#0\|3#0\|7#10000`
+
+  Lv3: valueParam `1#320\|2#0\|3#0\|7#10000`
+
+  Lv4: valueParam `1#380\|2#0\|3#0\|7#10000`
+
+  Lv5: valueParam `1#420\|2#0\|3#0\|7#10000`
+
+  </details>
 
 ## Co-op Attack
 
@@ -148,19 +235,36 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500752001` **Damage** — 宠物合击技能伤害 + 击破break条 (单次触发，对目标造成[类型]伤害) · combineType Cover, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(25110*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#25110\|2#0` |
-  | 2 | none | `10000/10000` | `(self.ATK[0]*(35160*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35160\|2#0` |
-  | 3 | none | `10000/10000` | `(self.ATK[0]*(45200*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#45200\|2#0` |
-  | 4 | none | `10000/10000` | `(self.ATK[0]*(55250*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#55250\|2#0` |
-  | 5 | none | `10000/10000` | `(self.ATK[0]*(65290*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#65290\|2#0` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 251.1% of ATK[0] of self |
+  | 2 | none | 351.6% of ATK[0] of self |
+  | 3 | none | 452% of ATK[0] of self |
+  | 4 | none | 552.5% of ATK[0] of self |
+  | 5 | none | 652.9% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500752001` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#25110\|2#0`
+
+  Lv2: valueParam `1#35160\|2#0`
+
+  Lv3: valueParam `1#45200\|2#0`
+
+  Lv4: valueParam `1#55250\|2#0`
+
+  Lv5: valueParam `1#65290\|2#0`
+
+  </details>
 
 ## Mounted Skill
 
@@ -178,21 +282,41 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Incre
 
 **Cooldown in battle:** 30 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500752016` **ChangeProperty** — 盖娅-受到治疗增益1 (受到治疗效果提升【10%】，持续4秒) · combineType Block, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 2063 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)`
+- **SUFFER_HEALUP flat +** · re-apply: block (阻挡)
+  *Developer note (machine-translated): Kaea - healing received buff 1 — Healing received increased [10%], lasting 4s*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 4 s | `F_MIN(2700,(source.MAXHP[4]*669)/10000+360)` | `1#669\|2#2700\|7#10000\|8#360` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 4 s | min(2700, 360 + 6.69% of MAXHP[4] of source) |
 
-- `500752017` **ChangeProperty** — 坐骑盖娅-物理防御增益1 (物理防御提升释放者的【20%】，持续4秒) · combineType Block, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 2073 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 4 s | `F_MIN(2700,(source.MAXHP[4]*669)/10000+360)/10000` | `1#669\|2#2700\|7#10000\|8#360` |
+  element `500752016` (ConfigTChangePropertyElementParams) · combineType Block, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 2063 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)`
+
+  Lv1: valueParam `1#669\|2#2700\|7#10000\|8#360`
+
+  </details>
+
+- **DEF +%** · re-apply: block (阻挡)
+  *Developer note (machine-translated): Mount Kaea - physical defense buff 1 — Physical defense increased by [20%] of the caster, lasting 4s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 4 s | min(27, 3.6 + 0.000669 × MAXHP[4] of source)% |
+
+  <details><summary>raw data</summary>
+
+  element `500752017` (ConfigTChangePropertyElementParams) · combineType Block, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 2073 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)/10000`
+
+  Lv1: valueParam `1#669\|2#2700\|7#10000\|8#360`
+
+  </details>
 
 ## World / fixed-slot skills
 
@@ -270,14 +394,24 @@ After using a Kibo Special Skill, increases Water DMG dealt by all allies by 2.9
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510130802` **ChangeProperty** — 全队水属性伤害提高2%，最高提高20% · maxCount -1, combineType Overlying, combineNumber 10, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **WATER_SHOOTDMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): All-team water attribute damage increased by 2%, up to a maximum of 20%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `290` | `1#290\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 290 |
+
+  <details><summary>raw data</summary>
+
+  element `510130802` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#290\|2#0`
+
+  </details>
 
 [other Kibo with this trait](../traits/Water_Spray.md)
 

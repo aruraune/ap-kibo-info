@@ -16,14 +16,24 @@ Increases this Kibo's Kibo Special Skill CRIT Rate by 20%.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `532040001` **ChangeProperty** — 攻-锋芒Ⅲ (【职业因子】特技伤害的暴击率提升8%) · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, checkType Away, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **CRI flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Attack - Edge III — [Class Factor] Crit rate of skill damage increased by 8%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `2000` | `1#2000\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 2000 |
+
+  <details><summary>raw data</summary>
+
+  element `532040001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, checkType Away, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#2000\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

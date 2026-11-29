@@ -34,38 +34,75 @@ Attacks enemies, dealing Ice DMG and inflicting "Freeze". "Freeze": The target c
 
 > Spins and attacks ahead, firing icicles and dealing up to 387% of ATK as Ice DMG on hit. Each 1 icicle stays on the ground for 5s. On hit, deals Ice DMG equal to 130% of ATK and inflicts "Freeze" for 3s. "Freeze": The target cannot act.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500714007` **Damage** — 【擂台】蓝角刺冲撞-伤害 · combineType Cover, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Sapphiras Blue Horn Charge - Damage*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*16500)/10000` | `1#16500\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 165% of ATK[0] of self |
 
-- `500714008` **Damage** — 【擂台】蓝角刺尖刺发射-伤害 · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(13000*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#13000\|2#0\|7#10000` |
+  element `500714007` (ConfigTDamageElementParams) · combineType Cover, elementType DamageElement
 
-- `500714009` **ChangeProperty** — 【擂台】降低目标攻击力debuff · maxCount -1, combineType Cover, combineNumber 3, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+  damage: formula 101 `(self.ATK[0]*A)/10000`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `-500/10000` | `1#-500\|2#0\|7#10000` |
+  Lv1: valueParam `1#16500\|2#0\|7#10000`
 
-- `500714011` **Damage** — 【擂台】蓝角刺冲撞-爆伤害 · combineType Cover, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  </details>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*22200)/10000` | `1#22200\|2#0\|7#10000` |
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Sapphiras Blue Horn Spike Shot - Damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 130% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500714008` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#13000\|2#0\|7#10000`
+
+  </details>
+
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Reduce target's ATK debuff*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | -5% |
+
+  <details><summary>raw data</summary>
+
+  element `500714009` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 3, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#-500\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Sapphiras Blue Horn Charge - Explosion Damage*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 222% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500714011` (ConfigTDamageElementParams) · combineType Cover, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#22200\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -75,27 +112,57 @@ When taking DMG, deals Ice DMG to nearby enemies and inflicts "Frostbite". "Fros
 
 > When taking DMG, deals Ice DMG equal to 50% of ATK to nearby enemies and inflicts 5 stacks of "Frostbite". Can trigger up to 1 time every 5s. "Frostbite": Reduces the bearer's Healing Received by 1.6% per 1 stack. Lasts 12s, max 50 stacks.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510203563` **ChangeProperty** — 【擂台】寒冷-受治疗效果降低 (1%) · maxCount -1, combineType Overlying, combineNumber 50, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+- **SUFFER_HEALUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): [Arena] Chill - healing received reduced — 1%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 12 s | `-160` | `1#-160\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 12 s | -160 |
 
-- `510207152` **Shield** — 【擂台】蓝晶刺-共鸣之盾-加护盾 (5%生命上限护盾) · combineType Cover, combineNumber -1, elementType ShieldElement
-  - duration ms: formula 12 `B`
-  - baseIntParams[0]: formula 108 `(target.MAXHP[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | baseIntParams[0] | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `(target.MAXHP[0]*600)/10000` | `1#600\|2#10000\|7#10000` |
+  element `510203563` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 50, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
 
-- `510207154` **Damage** — 【擂台】蓝晶刺-特性冰刺爆炸伤害 (50%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+  amount: formula 5 `A`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*5000)/10000` | `1#5000\|2#0\|7#10000` |
+  Lv1: valueParam `1#-160\|2#0\|7#10000`
+
+  </details>
+
+- **Shield** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Cobaltag - Resonance Shield - add shield — Shield equal to 5% Max HP*
+
+  | Lv | duration | shield |
+  |---|---|---|
+  | 1 | 10 s | 6% of MAXHP[0] of target |
+
+  <details><summary>raw data</summary>
+
+  element `510207152` (ConfigTShieldElementParams) · combineType Cover, combineNumber -1, elementType ShieldElement
+
+  shield: formula 108 `(target.MAXHP[0]*A)/10000`
+
+  duration: formula 12 `B` (ms)
+
+  Lv1: valueParam `1#600\|2#10000\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Cobaltag - trait Ice Spike explosion damage — 50%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 50% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `510207154` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 101 `(self.ATK[0]*A)/10000`
+
+  Lv1: valueParam `1#5000\|2#0\|7#10000`
+
+  </details>

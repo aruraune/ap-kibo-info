@@ -12,14 +12,24 @@ Increases Earth allies' ATK by 30% of this Kibo's base DEF.
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510130901` **ChangeProperty** — 5101309 · maxCount -1, combineType Cover, attributeID ATK, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 22 `(self.DEF[4]*A)/10000`
+- **ATK flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): 5101309*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `(self.DEF[4]*3000)/10000` | `1#3000\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 30% of DEF[4] of self |
+
+  <details><summary>raw data</summary>
+
+  element `510130901` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ATK, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 22 `(self.DEF[4]*A)/10000`
+
+  Lv1: valueParam `1#3000\|2#0`
+
+  </details>
 
 ## Kibo with this trait
 

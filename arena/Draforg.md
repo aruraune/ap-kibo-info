@@ -36,39 +36,75 @@ Hits enemies repeatedly, dealing Fire DMG. Enhances this skill once "Ragefire" r
 
 **Cooldown in the Kibo Arena:** 5.26 s
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500765076` **Damage** — 【擂台】喷射火焰伤害 (10%最大生命) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Flamethrower Damage — 10% Max HP*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.MAXHP[0]*720)/10000` | `1#720\|2#0` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 7.2% of MAXHP[0] of self |
 
-- `500765077` **Damage** — 【擂台】喷射火焰伤害（强化真伤） (真伤由于功能限制吃不到部分增伤，先用100%防御穿透的方式做真伤) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.MAXHP[0]*720)/10000` | `1#720\|2#0` |
+  element `500765076` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `500765080` **Damage** — 【擂台】爆炸-伤害 (70%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.MAXHP[0]*1600)/10000` | `1#1600\|2#0` |
+  Lv1: valueParam `1#720\|2#0`
 
-- `500765081` **Damage** — 【擂台】爆炸-伤害（强化真伤） (真伤由于功能限制吃不到部分增伤，先用100%防御穿透的方式做真伤) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 104 `(self.MAXHP[0]*A)/10000`
+  </details>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.MAXHP[0]*1600)/10000` | `1#1600\|2#0` |
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Flamethrower Damage (Enhanced True Damage) — Due to functional limitations, True Damage cannot receive some damage bonuses; for now, implement True Damage via 100% Defense Penetration*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 7.2% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500765077` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#720\|2#0`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Explosion - Damage — 70%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 16% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500765080` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#1600\|2#0`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Explosion - Damage (Enhanced True Damage) — Due to functional limitations, True Damage cannot receive some damage bonuses; for now, implement True Damage via 100% Defense Penetration*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 16% of MAXHP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500765081` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#1600\|2#0`
+
+  </details>
 
 ## Trait — Arena Trait
 

@@ -16,21 +16,41 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `533824002` **ChangeProperty** — 超限强度提高10%，持续10秒 · combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **MASTERY +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Transcendence intensity increases by 10% for 10s*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `3000/10000` | `1#3000\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | 30% |
 
-- `533824003` **ChangeProperty** — 爆伤提高10%，持续10秒 · combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
-  - amount: formula 5 `A`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `3000` | `1#3000\|2#0` |
+  element `533824002` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#3000\|2#0`
+
+  </details>
+
+- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Crit damage increases by 10% for 10s*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | 3000 |
+
+  <details><summary>raw data</summary>
+
+  element `533824003` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  Lv1: valueParam `1#3000\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

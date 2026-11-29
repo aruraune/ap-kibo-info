@@ -18,14 +18,24 @@ Every 10 times this Kibo deals DMG, increases its ATK by 8.7% for 8s. Does not s
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `532059002` **ChangeProperty** — 攻击力上升20%，持续到战斗结束 · maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Attack +20%, lasts until the end of battle*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 8 s | `870/10000` | `1#870\|2#0` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 8 s | 8.7% |
+
+  <details><summary>raw data</summary>
+
+  element `532059002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#870\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

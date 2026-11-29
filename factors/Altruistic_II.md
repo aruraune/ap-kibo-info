@@ -18,15 +18,24 @@ When this Kibo uses its Kibo Special Skill, restores 1.5% of all allies' respect
 
 **Cooldown in battle:** none set (the table holds 200,000,000 ms, i.e. never recast)
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `532102002` **Damage** — 全队恢复2%最大生命 · maxCount -1, combineType Cover, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 108 `(target.MAXHP[0]*A)/10000`
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Restore 2% Max HP to all allies*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(target.MAXHP[0]*150)/10000` | `1#150\|2#0` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 1.5% of MAXHP[0] of target |
+
+  <details><summary>raw data</summary>
+
+  element `532102002` (ConfigTDamageElementParams) · maxCount -1, combineType Cover, combineNumber -1, elementType DamageElement
+
+  damage: formula 108 `(target.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#150\|2#0`
+
+  </details>
 
 ## Kibo that list it
 

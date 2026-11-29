@@ -34,30 +34,58 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
 
 > Continuously breathes mist forward, dealing up to 164% of ATK as Dark DMG to enemies inside and increasing the Dark DMG they take by 20%. Also inflicts "Slow" for 10s. When the mist clears, deals Dark DMG equal to 357% of ATK to enemies still inside. "Slow": Reduces the bearer's Movement Speed by 20%.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500602021` **Damage** — 雾气-伤害 (45.4%，一共五次，共227) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 101 `(self.ATK[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Mist - Damage — 45.4%, five times total, 227 total*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*8200)/10000` | `1#8200\|2#0\|7#10000` |
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 82% of ATK[0] of self |
 
-- `500602023` **Damage** — 【擂台】雾气-爆发伤害 (143%) · combineType Coexist, combineNumber -1, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  <details><summary>raw data</summary>
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(self.ATK[0]*(35700*(10000+IF(source.HERO_GRADE>=1,0,0)+IF(source.HERO_GRADE>=2,0,0)+IF(source.HERO_GRADE>=4,0,0)+IF(source.HERO_GRADE>=6,0,0))/10000))/10000` | `1#35700\|2#0\|7#10000` |
+  element `500602021` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
-- `500602034` **ChangeProperty** — 【擂台】宝箱怪 雾气 降暗抗 · combineType Cover, combineNumber 1, attributeID DARK_DEFENSE, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+  damage: formula 101 `(self.ATK[0]*A)/10000`
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 10 s | `-2000/10000` | `1#-2000\|2#0\|7#10000` |
+  Lv1: valueParam `1#8200\|2#0\|7#10000`
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Mist - Burst Damage — 143%*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 357% of ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500602023` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#35700\|2#0\|7#10000`
+
+  </details>
+
+- **DARK_DEFENSE +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Mimic Mist - Dark Resist Down*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 10 s | -20% |
+
+  <details><summary>raw data</summary>
+
+  element `500602034` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID DARK_DEFENSE, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#-2000\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -67,17 +95,36 @@ While on-field, increases the DEF of allied Kibo on the field. When near death, 
 
 > While on-field, increases DEF of on-field allied Kibo by 15%. When near defeat, restores 100 Energy to allied Kibo.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510468029` **ChangeProperty** — 【擂台】宝箱怪-范围内友方防御力增加 (10%) · combineType Cover, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **DEF +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Mimic - Defense increase for allies within range — 10%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | 1 s | `1500/10000` | `1#1500\|2#0\|7#10000` |
-
-- `510602014` **Sp** — 【擂台】宝箱怪-死亡回能 (立即加200点能量) · combineType Cover, elementType SpElement
-
-  | Lv | duration |  | valueParam |
+  | Lv | duration | amount |
   |---|---|---|
-  | 1 | none |  | `1#100\|2#0\|7#10000` |
+  | 1 | 1 s | 15% |
+
+  <details><summary>raw data</summary>
+
+  element `510468029` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#1500\|2#0\|7#10000`
+
+  </details>
+
+- **Sp** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): [Arena] Mimic - Energy on Death — Immediately gain 200 energy*
+
+  | Lv | duration |  |
+  |---|---|
+  | 1 | none |  |
+
+  <details><summary>raw data</summary>
+
+  element `510602014` (ConfigTSpElementParams) · combineType Cover, elementType SpElement
+
+  Lv1: valueParam `1#100\|2#0\|7#10000`
+
+  </details>

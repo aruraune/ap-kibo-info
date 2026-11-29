@@ -34,21 +34,39 @@ Grants allied Kibo on the field effects that continuously restore HP and Energy.
 
 > Grants allied Kibo on the field continuous healing for 12s, restoring 0.3% of their respective Max HP 1 time per second. Max 3 stacks. Also grants allied Kibo continuous Energy recovery for 12s, restoring 6 Energy 1 time per second. Max 3 stacks.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `500358007` **Damage** — 【擂台】风绒守护增益  恢复 · combineType Coexist, combineNumber 99999, elementType DamageElement
-  - function_1: formula 1 `G/10000`
-  - function_2: formula 108 `(target.MAXHP[0]*A)/10000`
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Popoty Guard buff - recovery*
 
-  | Lv | duration | function_1 | function_2 | valueParam |
-  |---|---|---|---|---|
-  | 1 | none | `10000/10000` | `(target.MAXHP[0]*30)/10000` | `1#30\|2#0\|7#10000` |
-
-- `500358014` **Sp** — 【擂台】风绒守护增益-回能 · combineType Coexist, combineNumber 999999, elementType SpElement
-
-  | Lv | duration |  | valueParam |
+  | Lv | duration | damage |
   |---|---|---|
-  | 1 | none |  | `1#6\|2#0\|7#10000` |
+  | 1 | none | 0.3% of MAXHP[0] of target |
+
+  <details><summary>raw data</summary>
+
+  element `500358007` (ConfigTDamageElementParams) · combineType Coexist, combineNumber 99999, elementType DamageElement
+
+  damage: formula 108 `(target.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#30\|2#0\|7#10000`
+
+  </details>
+
+- **Sp** · re-apply: coexist (共存)
+  *Developer note (machine-translated): [Arena] Popoty Guard buff - energy regen*
+
+  | Lv | duration |  |
+  |---|---|
+  | 1 | none |  |
+
+  <details><summary>raw data</summary>
+
+  element `500358014` (ConfigTSpElementParams) · combineType Coexist, combineNumber 999999, elementType SpElement
+
+  Lv1: valueParam `1#6\|2#0\|7#10000`
+
+  </details>
 
 ## Trait — Arena Trait
 
@@ -58,11 +76,21 @@ Increases the ATK of allied Kibo on the field.
 
 > Increases ATK of allied Kibo on the field by 12%.
 
-**Effect elements** (from the battle config; formulas from `element_formula` with this level's values filled in: `valueParam` key *k* replaces formula letter A, B, … in position *k*)
+**Effects** (battle config; amounts are the game formula for that level, stats named as in the formula: `ATK[0] of self` etc.)
 
-- `510203582` **ChangeProperty** — 绒绒云-被动加攻 (攻击力上升20%) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
-  - amount: formula 3 `A/10000`
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Fluffcloud - passive attack boost — Attack +20%*
 
-  | Lv | duration | amount | valueParam |
-  |---|---|---|---|
-  | 1 | -0.001 s | `1200/10000` | `1#1200\|2#0\|7#10000` |
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | -0.001 s | 12% |
+
+  <details><summary>raw data</summary>
+
+  element `510203582` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  Lv1: valueParam `1#1200\|2#0\|7#10000`
+
+  </details>
