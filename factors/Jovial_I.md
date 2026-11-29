@@ -1,0 +1,37 @@
+# Jovial I
+
+[← factors](README.md)
+
+JP 愉快・普通 · id `532044` · rarity 3 · type Damage Boost · innate type 1 · grade score 257
+
+Mutates into: [Jovial II](Jovial_II.md)
+
+## Jovial I
+
+id `532044` · JP 愉快・普通 · internal (CN) 愉快·普通
+
+When an enemy becomes Broken, increases this Kibo's EX DMG by 50%.
+
+> When an enemy becomes Broken, increases this Kibo's EX DMG by 50%.
+
+**Cooldown: — (passive)**
+
+**Logic** — logic type (6 = passive): 6 · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 4 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+
+**Element values** (valueParam `key#value`, values usually ×1/10000)
+
+| element | Lv1 |
+|---|---|
+| `532044001` | `1#5000\|2#0` |
+
+## Kibo that can have it
+
+- [Breios](../kibo/Breios.md) — Innate factor pool
+- [Flamme](../kibo/Flamme.md) — Innate factor pool
+- [Flyly](../kibo/Flyly.md) — Innate factor pool
+- [Harcha](../kibo/Harcha.md) — Innate factor pool
+- [Igneep](../kibo/Igneep.md) — Innate factor pool
+- [Pyonru](../kibo/Pyonru.md) — Innate factor pool
+- [Raithump](../kibo/Raithump.md) — Innate factor pool
+- [Staray](../kibo/Staray.md) — Innate factor pool
+- [Sweega](../kibo/Sweega.md) — Innate factor pool

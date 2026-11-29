@@ -1,0 +1,364 @@
+# Halu
+
+JP ハルウ · pet id `500043` · unit `200202` · element Wind, Light · tier (petrare) 5 · race Fantasy, Spirit · role Attack
+
+Variant name: 2147668331603968|2147668331603969|2147668331603970
+
+> Halu loves to sleep and spends most of her day sleeping. She has a pure curiosity about everything in the forest and is usually very quiet and quiet. However, when her sleeping position is disturbed, she becomes very upset and reveals her aggression.
+
+[← index](../README.md)
+
+## Special Skill
+
+### Halu's Phosphor — Special Skill
+
+id `50004302` · JP ハルウの燐粉 · internal (CN) 蝶磷粉 · element Wind
+
+*Special Skill*  
+Attacks enemies for Wind DMG.
+
+> Sends a whirlwind at enemies, dealing {0} of ATK as Wind DMG.
+
+| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
+|---|---|---|---|---|
+| 1 | 1221.6% | 210 | 0 | 0 |
+| 2 | 1465.9% | 210 | 0 | 0 |
+| 3 | 1832.4% | 210 | 0 | 0 |
+| 4 | 2198.9% | 210 | 0 | 0 |
+| 5 | 2443.2% | 210 | 0 | 0 |
+
+**Cooldown: Kibo 8 s / base 24 s / Kibo Arena 3 s / mounted 1.75 s · SP 100/100**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 24 s · Kibo vs. CD: 3 s · mount CD: 1.75 s · SP cost: 100 · Kibo SP max: 100 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
+
+**Element values** (valueParam `key#value`, values usually ×1/10000)
+
+| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
+|---|---|---|---|---|---|
+| `500043001` | `1#350\|2#0\|7#10000` | `1#410\|2#0\|7#10000` | `1#470\|2#0\|7#10000` | `1#530\|2#0\|7#10000` | `1#590\|2#0\|7#10000` |
+| `500043007` | `1#122160\|2#0\|7#10000` | `1#146590\|2#0\|7#10000` | `1#183240\|2#0\|7#10000` | `1#219890\|2#0\|7#10000` | `1#244320\|2#0\|7#10000` |
+
+## Skills
+
+### Wind Scattershot — Skill
+
+id `504066` · JP 風弾の散弾 · internal (CN) 风弹散射 · element Wind
+
+*Skill*  
+Fires 3 Wind Shots, dealing Wind DMG to enemies.
+
+> Fires 3 Wind Shots forward, dealing {0} of ATK as Wind DMG per 1 shot to enemies.
+
+| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
+|---|---|---|---|---|
+| 1 | 5.5%\|0%\|0% | 15 | 0 | 0 |
+| 2 | 6.6%\|0%\|0% | 15 | 0 | 0 |
+| 3 | 8.2%\|0%\|0% | 15 | 0 | 0 |
+| 4 | 9.8%\|0%\|0% | 15 | 0 | 0 |
+| 5 | 10.9%\|0%\|0% | 15 | 0 | 0 |
+
+**Cooldown: Kibo 4 s / base 6 s / Kibo Arena 6 s / mounted 8 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 4 s · CD: 6 s · Kibo vs. CD: 6 s · mount CD: 8 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · pet logic tag: 80 · cast priority: 4
+
+**Element values** (valueParam `key#value`, values usually ×1/10000)
+
+| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
+|---|---|---|---|---|---|
+| `50406601` | `1#550\|2#0\|3#0\|7#10000` | `1#660\|2#0\|3#0\|7#10000` | `1#820\|2#0\|3#0\|7#10000` | `1#980\|2#0\|3#0\|7#10000` | `1#1090\|2#0\|3#0\|7#10000` |
+
+### Spiral Wind Shot — Skill
+
+id `504061` · JP 螺旋風弾 · internal (CN) 螺旋风弹 · element Wind
+
+*Skill*  
+Fires 1 spiraling wind shot, dealing Wind DMG to enemies.
+
+> Fires 1 Spiral Wind Shot at enemies, dealing up to {0} of ATK as Wind DMG every 1s for 3.5s.
+
+| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
+|---|---|---|---|---|
+| 1 | 21.9%\|0%\|0% | 15 | 0 | 0 |
+| 2 | 26.1%\|0%\|0% | 15 | 0 | 0 |
+| 3 | 32.7%\|0%\|0% | 15 | 0 | 0 |
+| 4 | 39.3%\|0%\|0% | 15 | 0 | 0 |
+| 5 | 43.8%\|0%\|0% | 15 | 0 | 0 |
+
+**Cooldown: Kibo 1.5 s / base 1 s / Kibo Arena 1.5 s / mounted 1 s · Duration (text): 1 s, 3.5 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1.5 s · CD: 1 s · Kibo vs. CD: 1.5 s · mount CD: 1 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · pet logic tag: 10|7 · cast priority: 2
+
+**Element values** (valueParam `key#value`, values usually ×1/10000)
+
+| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
+|---|---|---|---|---|---|
+| `50406101` | `1#730\|2#0\|3#0\|7#10000` | `1#870\|2#0\|3#0\|7#10000` | `1#1090\|2#0\|3#0\|7#10000` | `1#1310\|2#0\|3#0\|7#10000` | `1#1460\|2#0\|3#0\|7#10000` |
+
+## Co-op Attack
+
+### Halu's Dance — Co-op Attack
+
+id `50004305` · JP ハルウの舞 · internal (CN) 小蝶舞 · element Wind
+
+*Co-op Attack*  
+Attacks the enemy, dealing heavy damage to its Posture Gauge.
+
+> Attacks the enemy, dealing {0} of ATK as Wind DMG and heavy damage to its Posture Gauge.
+
+| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
+|---|---|---|---|---|
+| 1 | 251.1% | 10 | 0 | 0 |
+| 2 | 351.6% | 10 | 0 | 0 |
+| 3 | 452% | 10 | 0 | 0 |
+| 4 | 552.5% | 10 | 0 | 0 |
+| 5 | 652.9% | 10 | 0 | 0 |
+
+**Cooldown: Kibo 2.5 s / base 5 s / Kibo Arena 5 s / mounted 2.5 s · GCD 6 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2.5 s · CD: 5 s · Kibo vs. CD: 5 s · mount CD: 2.5 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 15 · cast priority: 2
+
+**Element values** (valueParam `key#value`, values usually ×1/10000)
+
+| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
+|---|---|---|---|---|---|
+| `500043002` | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
+
+## Helper skills
+
+### 宠物大招瞬移 — Blink (helper)
+
+id `50004304` · internal (CN) 宠物大招瞬移
+
+**Cooldown: none · GCD 6 s**
+
+**Logic** — logic type (6 = passive): 0 · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
+
+## Fixed-slot / world skills
+
+### 家园交互 — slot 50206
+
+id `50004301` · internal (CN) 家园交互 · element Wind
+
+**Cooldown: Kibo 0.05 s / base 0.1 s / Kibo Arena 0.1 s / mounted 0.05 s · GCD 6 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 0.05 s · CD: 0.1 s · Kibo vs. CD: 0.1 s · mount CD: 0.05 s · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 4
+
+### 2165097308882176 — World skill: Attack
+
+id `504101` · JP 2165097308882176 · internal (CN) 风-解密技能 · element Wind
+
+*Skill*  
+Wind Puzzle Skill
+
+> Wind Puzzle Skill
+
+**Cooldown: Kibo 1.25 s / base 2.5 s / Kibo Arena 2.5 s / mounted 2.5 s · GCD 2 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1.25 s · CD: 2.5 s · Kibo vs. CD: 2.5 s · mount CD: 2.5 s · self CD: 2 s · GCD: 2 s · target type: 1 · lock range: 20.0 · skill tag: 102 · cast priority: 2
+
+### 关卡解密瞬移 — World skill: Support
+
+id `50004505` · internal (CN) 关卡解密瞬移
+
+**Cooldown: Kibo 0.005 s / base 0.01 s / Kibo Arena 0.01 s / mounted 0.005 s · GCD 6 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 0.005 s · CD: 0.01 s · Kibo vs. CD: 0.01 s · mount CD: 0.005 s · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
+
+### 3006919488832768 — World skill: Mining
+
+id `700103` · JP 3006919488832768 · internal (CN) 关卡-沟通-风
+
+**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 102 · cast priority: 2
+
+### 3007348985562368 — World skill: Swift Step
+
+id `700203` · JP 3007348985562368 · internal (CN) 关卡-开心-风
+
+**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 102 · cast priority: 2
+
+### 3007778482291968 — slot 506
+
+id `700303` · JP 3007778482291968 · internal (CN) 关卡-伤心-风
+
+**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 102 · cast priority: 2
+
+### 2182277178066176 — slot 507
+
+id `508101` · JP 2182277178066176 · internal (CN) 光-解密技能 · element Light
+
+*Skill*  
+Light Puzzle Skill
+
+> Light Puzzle Skill
+
+**Cooldown: Kibo 2 s / base 4 s / Kibo Arena 4 s / mounted 4 s · GCD 2 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2 s · CD: 4 s · Kibo vs. CD: 4 s · mount CD: 4 s · self CD: 2 s · GCD: 2 s · target type: 1 · lock range: 20.0 · skill tag: 108 · cast priority: 2
+
+### 3006940963669248 — slot 508
+
+id `700108` · JP 3006940963669248 · internal (CN) 关卡-沟通-光
+
+**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 108 · cast priority: 2
+
+### 2147917439698176 — Fixed slot 602
+
+id `500101` · JP 2147917439698176 · internal (CN) 宠物近战攻击通用瞬移技能
+
+**Cooldown: none**
+
+**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+
+### 2147921734665472 — Fixed slot 604
+
+id `500102` · JP 2147921734665472 · internal (CN) 宠物通用瞬移技能-行为树黑板传送
+
+**Cooldown: none**
+
+**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+
+## Kibo Arena skills
+
+### Wind Shot — Skill
+
+id `5040012` · JP 風弾 · internal (CN) 风弹 · element Wind
+
+*Skill*  
+Fires 3 Breeze Shots, dealing Wind DMG to enemies.
+
+> Fires 3 Breeze Shots at enemies, dealing Wind DMG equal to 20% of ATK per 1 shot.
+
+**Cooldown: Kibo 1 s / base 5 s / Kibo Arena 3 s / mounted 5 s · GCD 2 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 5 s · Kibo vs. CD: 3 s · mount CD: 5 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
+
+### Light Orb Follow-Up — Skill
+
+id `5080013` · JP 光体追撃 · internal (CN) 光体追击 · element Light
+
+*Skill*  
+Fires a homing light orb at the enemy, dealing Light DMG.
+
+> Focuses radiant energy and fires a homing orb at enemies, dealing up to 160% of ATK as Light DMG on hit.
+
+**Cooldown: Kibo 8 s / base 3 s / Kibo Arena 8 s / mounted 3 s · GCD 2 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 3 s · Kibo vs. CD: 8 s · mount CD: 3 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 110.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 3
+
+### Halu's Phosphor — Arena Special
+
+id `50004306` · JP ハルウの燐粉 · internal (CN) 蝶磷粉 · element Wind
+
+*Special Skill*  
+Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearby Kibo. Based on the number of stacks removed, deals Wind DMG to enemy Kibo and heals allied Kibo. "Corrosion": Deals Non-elemental DMG and True DMG to the bearer every second. Stacks.
+
+> Releases pollen to deal Wind DMG equal to 130% of ATK and removes "Corrosion" stacks from nearby Kibo. Per 1 stack of "Corrosion" removed, deals Wind DMG equal to 20% of ATK to enemy Kibo and heals allied Kibo for 8% of ATK. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s).
+
+**Cooldown: base 24 s / mounted 1.75 s · SP 100/560 · Duration (text): 10 s**
+
+**Logic** — logic type (6 = passive): 0 · CD: 24 s · mount CD: 1.75 s · SP cost: 100 · Kibo SP max: 560 · target type: 3 · lock range: 20.0 · skill tag: 14 · cast priority: 99
+
+**Element values** (valueParam `key#value`, values usually ×1/10000)
+
+| element | Lv1 |
+|---|---|
+| `500043006` | `1#2400\|2#0\|7#10000` |
+| `500043008` | `1#13000\|2#0\|7#10000` |
+| `500043009` | `1#2000\|2#0\|7#10000\|8#500360317\|9#2000` |
+| `500043011` | `1#800\|2#0\|7#10000\|8#500360317\|9#800` |
+
+## Traits
+
+### Energizing Dust — Trait (fixed)
+
+id `5101601` · JP 活性燐粉 · internal (CN) 活性磷粉
+
+After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7% for 30s. Max 6 stacks.
+
+> After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7% for 30s. Max 6 stacks.
+
+**Cooldown: — (passive) · Duration (text): 30 s**
+
+**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+
+**Element values** (valueParam `key#value`, values usually ×1/10000)
+
+| element | Lv1 |
+|---|---|
+| `510160102` | `1#170\|2#0` |
+
+[trait page / other Kibo with it](../traits/Energizing_Dust.md)
+
+### Trait — Arena Trait (fixed)
+
+id `51020185` · JP 特性 · internal (CN) 蝶舞
+
+*Trait*  
+Each time "Corrosion" is removed, increases this Kibo's ATK. Can stack. While off-field, continuously restores this Kibo's Energy. "Corrosion": Deals Non-elemental DMG and guaranteed DMG to the target every second.
+
+> Each 1 time "Corrosion" is removed, increases own ATK by 2% (max 20 stacks). While off-field, restores 25 own Energy per second. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s).
+
+**Cooldown: — (passive) · Duration (text): 10 s**
+
+**Logic** — logic type (6 = passive): 6 · GCD: 6 s · target type: 3 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+
+**Element values** (valueParam `key#value`, values usually ×1/10000)
+
+| element | Lv1 |
+|---|---|
+| `510201851` | `1#-1500\|2#0\|7#10000` |
+| `510201852` | `1#3000\|2#0\|7#10000` |
+| `510201854` | `1#200\|2#0\|7#10000` |
+
+[trait page / other Kibo with it](../traits/Trait_51020185.md)
+
+## Factors
+
+- Shiny factor pool: [All-Powerful](../factors/All-Powerful.md) (`533821`)
+- Shiny factor pool: [Shrewd](../factors/Shrewd.md) (`533815`)
+- Shiny factor pool: [Unorthodox](../factors/Unorthodox.md) (`533810`)
+- Shiny factor pool: [Strong](../factors/Strong.md) (`533818`)
+- Shiny factor pool: [Lucky](../factors/Lucky.md) (`533824`)
+- Shiny factor pool: [Exceptional](../factors/Exceptional.md) (`533825`)
+- Innate factor pool: [Unstoppable Momentum](../factors/Unstoppable_Momentum.md) (`536026`)
+- Recommended: [Unruffled I](../factors/Unruffled_I.md) (`533031`)
+- Recommended: [Unruffled II](../factors/Unruffled_II.md) (`533032`)
+- Recommended: [Unruffled III](../factors/Unruffled_III.md) (`533033`)
+- Recommended: [Sincere I](../factors/Sincere_I.md) (`533019`)
+- Recommended: [Sincere II](../factors/Sincere_II.md) (`533020`)
+- Recommended: [Sincere III](../factors/Sincere_III.md) (`533021`)
+- Recommended: [Agile I](../factors/Agile_I.md) (`533001`)
+- Recommended: [Agile II](../factors/Agile_II.md) (`533002`)
+- Recommended: [Agile III](../factors/Agile_III.md) (`533003`)
+- Recommended: [Perceptive I](../factors/Perceptive_I.md) (`533076`)
+- Recommended: [Perceptive II](../factors/Perceptive_II.md) (`533077`)
+- Recommended: [Perceptive III](../factors/Perceptive_III.md) (`533078`)
+- Recommended: [Competitive I](../factors/Competitive_I.md) (`533010`)
+- Recommended: [Competitive II](../factors/Competitive_II.md) (`533011`)
+- Recommended: [Competitive III](../factors/Competitive_III.md) (`533012`)
+- Recommended: [Formidable I](../factors/Formidable_I.md) (`533034`)
+- Recommended: [Formidable II](../factors/Formidable_II.md) (`533035`)
+- Recommended: [Formidable III](../factors/Formidable_III.md) (`533036`)
+- Recommended: [Compassionate I](../factors/Compassionate_I.md) (`533082`)
+- Recommended: [Compassionate II](../factors/Compassionate_II.md) (`533083`)
+- Recommended: [Compassionate III](../factors/Compassionate_III.md) (`533084`)
+- Recommended: [Vigorous I](../factors/Vigorous_I.md) (`533085`)
+- Recommended: [Vigorous II](../factors/Vigorous_II.md) (`533086`)
+- Recommended: [Vigorous III](../factors/Vigorous_III.md) (`533087`)
+
+## Skill level unlocks (pet_skill)
+
+| pet Lv | skill Lv |
+|---|---|
+| 21 | 2 |
+| 41 | 3 |
+| 61 | 4 |
+| 81 | 5 |

@@ -1,0 +1,347 @@
+# Crimzol
+
+JP クリムゾル · pet id `500140` · unit `200209` · element Fire Attribute, Earth · tier (petrare) 4 · race Unique, Molt · role Support
+
+> This Kibo is most active underground and in dark places. It has lost nearly all its sight, but its ears have grown remarkably sensitive. It can pick out distant sounds from tiny vibrations traveling through nearby objects.
+
+[← index](../README.md)
+
+## Special Skill
+
+### Flame Crystal Bombardment — Special Skill
+
+id `50014001` · JP 焔晶爆撃 · internal (CN) 炎晶爆袭 · element Fire Attribute
+
+*Special Skill*  
+Attacks enemies, dealing Fire DMG and increasing Fire allies' EX Power. Also grants all allies 1 Fire Mark.
+
+> Throws 12 flame crystal shards ahead, dealing {0} of ATK as Fire DMG per 1 shard. Also increases Fire allies' EX Power by {1} for 16s. The bonus rises by {2} per 1000 of this Kibo's base Max HP, up to {3}. Grants all allies 1 Fire Mark.
+
+| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
+|---|---|---|---|---|
+| 1 | 156.6%\|1.5%\|0.2%\|7.5% | 350 | 0 | 0 |
+| 2 | 187.9%\|1.5%\|0.2%\|9% | 350 | 0 | 0 |
+| 3 | 234.9%\|1.5%\|0.3%\|11.3% | 350 | 0 | 0 |
+| 4 | 281.9%\|1.5%\|0.3%\|13.5% | 350 | 0 | 0 |
+| 5 | 313.2%\|1.5%\|0.4%\|15% | 350 | 0 | 0 |
+
+**Cooldown: Kibo 8 s / base 24 s / Kibo Arena 3 s / mounted 12 s · SP 100/100 · Duration (text): 16 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 24 s · Kibo vs. CD: 3 s · mount CD: 12 s · SP cost: 100 · Kibo SP max: 100 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
+
+**Element values** (valueParam `key#value`, values usually ×1/10000)
+
+| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
+|---|---|---|---|---|---|
+| `500140001` | `1#140\|2#0\|7#10000` | `1#160\|2#0\|7#10000` | `1#180\|2#0\|7#10000` | `1#210\|2#0\|7#10000` | `1#230\|2#0\|7#10000` |
+| `500140012` | `1#15660\|2#0\|7#10000` | `1#18790\|2#0\|7#10000` | `1#23490\|2#0\|7#10000` | `1#28190\|2#0\|7#10000` | `1#31320\|2#0\|7#10000` |
+| `500140018` | `1#171\|2#750\|7#10000\|8#150` | `1#214\|2#900\|7#10000\|8#150` | `1#280\|2#1130\|7#10000\|8#150` | `1#343\|2#1350\|7#10000\|8#150` | `1#386\|2#1500\|7#10000\|8#150` |
+
+## Skills
+
+### Focused Laser — Skill
+
+id `501042` · JP 集束レーザー · internal (CN) 集束射线 · element Fire Attribute
+
+*Skill*  
+Fires a continuous beam forward, dealing Fire DMG.
+
+> Fires a continuous beam forward, dealing up to {0} of ATK as Fire DMG.
+
+| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
+|---|---|---|---|---|
+| 1 | 85.2% | 80 | 0 | 0 |
+| 2 | 102.3% | 80 | 0 | 0 |
+| 3 | 127.8% | 80 | 0 | 0 |
+| 4 | 153.3% | 80 | 0 | 0 |
+| 5 | 170.4% | 80 | 0 | 0 |
+
+**Cooldown: Kibo 7 s / base 17 s / Kibo Arena 15 s / mounted 17 s · GCD 2 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 7 s · CD: 17 s · Kibo vs. CD: 15 s · mount CD: 17 s · self CD: 13 s · public CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 3
+
+**Element values** (valueParam `key#value`, values usually ×1/10000)
+
+| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
+|---|---|---|---|---|---|
+| `50104201` | `1#2840\|2#0\|3#0\|7#10000` | `1#3410\|2#0\|3#0\|7#10000` | `1#4260\|2#0\|3#0\|7#10000` | `1#5110\|2#0\|3#0\|7#10000` | `1#5680\|2#0\|3#0\|7#10000` |
+
+### Rockfall Rain — Skill
+
+id `506022` · JP 落石の雨 · internal (CN) 落石雨 · element Earth
+
+*Skill*  
+Summons 3 falling rocks above the target location, dealing Earth DMG to enemies.
+
+> Summons 3 falling rocks above the target location, dealing {0} of ATK as Earth DMG to enemies in the area per 1 rock.
+
+| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
+|---|---|---|---|---|
+| 1 | 17.5%\|0%\|0% | 45 | 0 | 0 |
+| 2 | 21%\|0%\|0% | 45 | 0 | 0 |
+| 3 | 26.2%\|0%\|0% | 45 | 0 | 0 |
+| 4 | 31.5%\|0%\|0% | 45 | 0 | 0 |
+| 5 | 35%\|0%\|0% | 45 | 0 | 0 |
+
+**Cooldown: Kibo 4 s / base 10 s / Kibo Arena 12 s / mounted 3 s · GCD 2 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 4 s · CD: 10 s · Kibo vs. CD: 12 s · mount CD: 3 s · self CD: 10 s · public CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
+
+**Element values** (valueParam `key#value`, values usually ×1/10000)
+
+| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
+|---|---|---|---|---|---|
+| `50602201` | `1#1750\|2#0\|3#0\|7#10000` | `1#2100\|2#0\|3#0\|7#10000` | `1#2620\|2#0\|3#0\|7#10000` | `1#3150\|2#0\|3#0\|7#10000` | `1#3500\|2#0\|3#0\|7#10000` |
+
+## Co-op Attack
+
+### Crimzol's Ambush — Co-op Attack
+
+id `50014004` · JP クリムゾルの突襲 · internal (CN) 炎晶突袭 · element Fire Attribute
+
+*Co-op Attack*  
+Attacks the enemy, dealing heavy damage to its Posture Gauge.
+
+> Rams enemies, dealing {0} of ATK as Fire DMG and heavy damage to their Posture Gauge.
+
+| Lv | values ({0}\|{1}\|…) | power | CD shown | SP shown |
+|---|---|---|---|---|
+| 1 | 251.1% | 10 | 0 | 0 |
+| 2 | 351.6% | 10 | 0 | 0 |
+| 3 | 452% | 10 | 0 | 0 |
+| 4 | 552.5% | 10 | 0 | 0 |
+| 5 | 652.9% | 10 | 0 | 0 |
+
+**Cooldown: Kibo 2.5 s / base 5 s / Kibo Arena 5 s / mounted 2.5 s · GCD 6 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2.5 s · CD: 5 s · Kibo vs. CD: 5 s · mount CD: 2.5 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 15 · cast priority: 3
+
+**Element values** (valueParam `key#value`, values usually ×1/10000)
+
+| element | Lv1 | Lv2 | Lv3 | Lv4 | Lv5 |
+|---|---|---|---|---|---|
+| `500140000` | `1#25110\|2#0\|7#10000` | `1#35160\|2#0\|7#10000` | `1#45200\|2#0\|7#10000` | `1#55250\|2#0\|7#10000` | `1#65290\|2#0\|7#10000` |
+
+## Helper skills
+
+### 宠物大招瞬移 — Blink (helper)
+
+id `50014003` · internal (CN) 宠物大招瞬移
+
+**Cooldown: none · GCD 6 s**
+
+**Logic** — logic type (6 = passive): 0 · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
+
+## Fixed-slot / world skills
+
+### 2152212406994176 — World skill: Attack
+
+id `501101` · JP 2152212406994176 · internal (CN) 火-解密技能 · element Fire Attribute
+
+*Skill*  
+Fire Puzzle Skill
+
+**Cooldown: Kibo 2 s / base 4 s / Kibo Arena 4 s / mounted 4 s · GCD 2 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 2 s · CD: 4 s · Kibo vs. CD: 4 s · mount CD: 4 s · self CD: 2 s · GCD: 2 s · target type: 1 · lock range: 20.0 · skill tag: 101 · cast priority: 2
+
+### 关卡解密瞬移 — World skill: Support
+
+id `50004505` · internal (CN) 关卡解密瞬移
+
+**Cooldown: Kibo 0.005 s / base 0.01 s / Kibo Arena 0.01 s / mounted 0.005 s · GCD 6 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 0.005 s · CD: 0.01 s · Kibo vs. CD: 0.01 s · mount CD: 0.005 s · GCD: 6 s · target type: 1 · lock range: 20.0 · cast priority: 3
+
+### 3006910898898176 — World skill: Mining
+
+id `700101` · JP 3006910898898176 · internal (CN) 关卡-沟通-火
+
+**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 101 · cast priority: 2
+
+### 3007340395627776 — World skill: Swift Step
+
+id `700201` · JP 3007340395627776 · internal (CN) 关卡-开心-火
+
+**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 101 · cast priority: 2
+
+### 3007769892357376 — slot 506
+
+id `700301` · JP 3007769892357376 · internal (CN) 关卡-伤心-火
+
+**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 101 · cast priority: 2
+
+### 2174073790530816 — slot 507
+
+id `506191` · JP 2174073790530816 · internal (CN) 地-解密技能 · element Earth
+
+*Skill*  
+Earth Puzzle Skill
+
+> Earth Puzzle Skill
+
+**Cooldown: Kibo 1.25 s / base 2.5 s / Kibo Arena 2.5 s / mounted 2.5 s · GCD 2 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1.25 s · CD: 2.5 s · Kibo vs. CD: 2.5 s · mount CD: 2.5 s · self CD: 2 s · GCD: 2 s · target type: 1 · lock range: 20.0 · skill tag: 103 · cast priority: 2
+
+### 3006923783800064 — slot 508
+
+id `700104` · JP 3006923783800064 · internal (CN) 关卡-沟通-地
+
+**Cooldown: Kibo 1 s / base 2 s / Kibo Arena 2 s / mounted 2 s · GCD 6 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 2 s · Kibo vs. CD: 2 s · mount CD: 2 s · GCD: 6 s · target type: 1 · lock range: 20.0 · skill tag: 103 · cast priority: 2
+
+### 2147917439698176 — Fixed slot 602
+
+id `500101` · JP 2147917439698176 · internal (CN) 宠物近战攻击通用瞬移技能
+
+**Cooldown: none**
+
+**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+
+### 2147921734665472 — Fixed slot 604
+
+id `500102` · JP 2147921734665472 · internal (CN) 宠物通用瞬移技能-行为树黑板传送
+
+**Cooldown: none**
+
+**Logic** — logic type (6 = passive): 0 · target type: 1 · lock range: 20.0 · cast priority: 3
+
+## Kibo Arena skills
+
+### Fireball — Skill
+
+id `5010012` · JP ファイアボール · internal (CN) 火球 · element Fire Attribute
+
+*Skill*  
+Launches a small homing Fireball that deals Fire DMG.
+
+> Fires 3 small homing Fireballs, dealing Fire DMG equal to 20% of ATK per 1 Fireball.
+
+**Cooldown: Kibo 1 s / base 3 s / Kibo Arena 3 s / mounted 3 s · GCD 2 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 1 s · CD: 3 s · Kibo vs. CD: 3 s · mount CD: 3 s · self CD: 2 s · GCD: 2 s · Kibo SP per attack: 40.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
+
+### Stone Throw — Skill
+
+id `5060012` · JP 投石 · internal (CN) 投石 · element Earth
+
+*Skill*  
+Throws floating rocks, dealing Earth DMG to enemies hit.
+
+> Throws 1 floating rock at the enemy, dealing Earth DMG equal to 160% of ATK on hit.
+
+**Cooldown: Kibo 8 s / base 8 s / Kibo Arena 8 s / mounted 5 s · GCD 2 s**
+
+**Logic** — logic type (6 = passive): 0 · Kibo CD (default): 8 s · CD: 8 s · Kibo vs. CD: 8 s · mount CD: 5 s · self CD: 2 s · public CD: 2 s · GCD: 2 s · Kibo SP per attack: 110.0 · target type: 1 · lock range: 20.0 · skill tag: 13 · cast priority: 2
+
+### Flame Crystal Bombardment — Arena Special
+
+id `50014005` · JP 焔晶爆撃 · internal (CN) 炎晶爆袭 · element Fire Attribute
+
+*Special Skill*  
+Fires red crystal shards ahead. They explode on landing, dealing Fire DMG. Also reduces this Kibo's DMG Taken for a short time.
+
+> Scatters 12 flame crystal shards around self, dealing Fire DMG equal to 34% of ATK per 1 shard. Reduces own DMG Taken by 20% for 16s.
+
+**Cooldown: base 24 s / mounted 12 s · SP 100/600 · Duration (text): 16 s**
+
+**Logic** — logic type (6 = passive): 0 · CD: 24 s · mount CD: 12 s · SP cost: 100 · Kibo SP max: 600 · target type: 1 · lock range: 20.0 · skill tag: 14 · cast priority: 99
+
+**Element values** (valueParam `key#value`, values usually ×1/10000)
+
+| element | Lv1 |
+|---|---|
+| `500140014` | `1#3400\|2#0\|7#10000` |
+| `500140016` | `1#2000\|2#0\|7#10000` |
+
+## Traits
+
+### Charge Crystal — Trait (fixed)
+
+id `5101304` · JP チャージ結晶 · internal (CN) 蓄能结晶
+
+Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, lasts 30s).
+
+> Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, lasts 30s).
+
+**Cooldown: — (passive) · Duration (text): 30 s**
+
+**Logic** — logic type (6 = passive): 6 · Kibo CD (default): 100000000 (never: passive placeholder) · CD: 200000000 (never: passive placeholder) · Kibo vs. CD: 200000000 (never: passive placeholder) · mount CD: 200000000 (never: passive placeholder) · GCD: 6 s · target type: 3 · lock range: 20.0 · skill tag: 21 · validity condition: 3 · cast priority: 4
+
+**Element values** (valueParam `key#value`, values usually ×1/10000)
+
+| element | Lv1 |
+|---|---|
+| `510130402` | `1#130\|2#0` |
+
+[trait page / other Kibo with it](../traits/Charge_Crystal.md)
+
+### Trait — Arena Trait (fixed)
+
+id `51020140` · JP 特性 · internal (CN) 宝石身躯
+
+*Trait*  
+Each time it takes DMG, reduces its subsequent DMG Taken. Can stack.
+
+> Each time it takes DMG, reduces subsequent DMG Taken by 0.5% (max 50 stacks).
+
+**Cooldown: — (passive)**
+
+**Logic** — logic type (6 = passive): 6 · GCD: 6 s · target type: 3 · lock range: 20.0 · validity condition: 3 · cast priority: 4
+
+**Element values** (valueParam `key#value`, values usually ×1/10000)
+
+| element | Lv1 |
+|---|---|
+| `510201401` | `1#50\|2#0\|7#10000` |
+
+[trait page / other Kibo with it](../traits/Trait_51020140.md)
+
+## Factors
+
+- Shiny factor pool: [Quick and Decisive](../factors/Quick_and_Decisive.md) (`533809`)
+- Shiny factor pool: [Sharp Mind](../factors/Sharp_Mind.md) (`533817`)
+- Shiny factor pool: [Restless](../factors/Restless.md) (`533823`)
+- Shiny factor pool: [Lucky](../factors/Lucky.md) (`533824`)
+- Shiny factor pool: [Exceptional](../factors/Exceptional.md) (`533825`)
+- Innate factor pool: [Frugal I](../factors/Frugal_I.md) (`532068`)
+- Innate factor pool: [Frugal II](../factors/Frugal_II.md) (`532069`)
+- Innate factor pool: [Frugal III](../factors/Frugal_III.md) (`532070`)
+- Innate factor pool: [Unhurried I](../factors/Unhurried_I.md) (`532077`)
+- Innate factor pool: [Unhurried II](../factors/Unhurried_II.md) (`532078`)
+- Innate factor pool: [Unhurried III](../factors/Unhurried_III.md) (`532079`)
+- Recommended: [Passionate I](../factors/Passionate_I.md) (`533043`)
+- Recommended: [Passionate II](../factors/Passionate_II.md) (`533044`)
+- Recommended: [Passionate III](../factors/Passionate_III.md) (`533045`)
+- Recommended: [Composed I](../factors/Composed_I.md) (`533049`)
+- Recommended: [Composed II](../factors/Composed_II.md) (`533050`)
+- Recommended: [Composed III](../factors/Composed_III.md) (`533051`)
+- Recommended: [Down-to-Earth I](../factors/Down-to-Earth_I.md) (`533061`)
+- Recommended: [Down-to-Earth II](../factors/Down-to-Earth_II.md) (`533062`)
+- Recommended: [Down-to-Earth III](../factors/Down-to-Earth_III.md) (`533063`)
+- Recommended: [Hardy I](../factors/Hardy_I.md) (`533064`)
+- Recommended: [Hardy II](../factors/Hardy_II.md) (`533065`)
+- Recommended: [Hardy III](../factors/Hardy_III.md) (`533066`)
+- Recommended: [Commanding I](../factors/Commanding_I.md) (`533013`)
+- Recommended: [Commanding II](../factors/Commanding_II.md) (`533014`)
+- Recommended: [Commanding III](../factors/Commanding_III.md) (`533015`)
+- Recommended: [Enterprising I](../factors/Enterprising_I.md) (`533016`)
+- Recommended: [Enterprising II](../factors/Enterprising_II.md) (`533017`)
+- Recommended: [Enterprising III](../factors/Enterprising_III.md) (`533018`)
+
+## Skill level unlocks (pet_skill)
+
+| pet Lv | skill Lv |
+|---|---|
+| 21 | 2 |
+| 41 | 3 |
+| 61 | 4 |
+| 81 | 5 |
