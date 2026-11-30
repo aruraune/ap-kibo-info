@@ -26,7 +26,7 @@ Attacks enemies for Lightning DMG and increases their DMG Taken.
 
 **Cooldown in battle:** 18 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
@@ -139,11 +139,11 @@ Attacks enemies for Lightning DMG and increases their DMG Taken.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 383.7% of current ATK of self |
-  | 2 | none | 460.4% of current ATK of self |
-  | 3 | none | 575.6% of current ATK of self |
-  | 4 | none | 690.7% of current ATK of self |
-  | 5 | none | 767.4% of current ATK of self |
+  | 1 | none | 383.7% of current ATK[0] of self |
+  | 2 | none | 460.4% of current ATK[0] of self |
+  | 3 | none | 575.6% of current ATK[0] of self |
+  | 4 | none | 690.7% of current ATK[0] of self |
+  | 5 | none | 767.4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -202,7 +202,7 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -226,11 +226,11 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.9% of current ATK of self |
-  | 2 | none | 13.1% of current ATK of self |
-  | 3 | none | 16.4% of current ATK of self |
-  | 4 | none | 19.7% of current ATK of self |
-  | 5 | none | 21.9% of current ATK of self |
+  | 1 | none | 10.9% of current ATK[0] of self |
+  | 2 | none | 13.1% of current ATK[0] of self |
+  | 3 | none | 16.4% of current ATK[0] of self |
+  | 4 | none | 19.7% of current ATK[0] of self |
+  | 5 | none | 21.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -268,7 +268,7 @@ Calls down 3 lightning bolts in succession ahead, dealing Lightning DMG to enemi
 
 **Cooldown in battle:** 10 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
@@ -292,11 +292,11 @@ Calls down 3 lightning bolts in succession ahead, dealing Lightning DMG to enemi
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 26.2% of current ATK of self |
-  | 2 | none | 31.5% of current ATK of self |
-  | 3 | none | 39.3% of current ATK of self |
-  | 4 | none | 47.2% of current ATK of self |
-  | 5 | none | 52.4% of current ATK of self |
+  | 1 | none | 26.2% of current ATK[0] of self |
+  | 2 | none | 31.5% of current ATK[0] of self |
+  | 3 | none | 39.3% of current ATK[0] of self |
+  | 4 | none | 47.2% of current ATK[0] of self |
+  | 5 | none | 52.4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -353,18 +353,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [In production] Rafau - break — 20%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -460,7 +460,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 
 > Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All Elemental DMG dealt by 7%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **NORMAL_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - none*

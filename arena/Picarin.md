@@ -16,14 +16,14 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -70,14 +70,14 @@ Continuously restores HP to allied Kibo in the area. When the effect ends, resto
 
 **Cooldown in the Kibo Arena:** 6.3 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Recovery — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 23% of current ATK of self |
+  | 1 | none | 23% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -94,7 +94,7 @@ Continuously restores HP to allied Kibo in the area. When the effect ends, resto
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 124% of current ATK of self |
+  | 1 | none | 124% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -114,7 +114,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
 
 > After an allied Kibo uses a Special Skill, restores HP to that Kibo equal to 15% of this Kibo's ATK. While waiting to be deployed, restores 25 Energy to self every second.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*
@@ -208,7 +208,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 15% of current ATK of self |
+  | 1 | none | 15% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 

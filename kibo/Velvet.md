@@ -26,7 +26,7 @@ Attacks enemies, dealing Light DMG. Increases this Kibo's ATK based on the numbe
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
@@ -181,11 +181,11 @@ Attacks enemies, dealing Light DMG. Increases this Kibo's ATK based on the numbe
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 439.8% of current ATK of self |
-  | 2 | none | 527.7% of current ATK of self |
-  | 3 | none | 659.7% of current ATK of self |
-  | 4 | none | 791.6% of current ATK of self |
-  | 5 | none | 879.5% of current ATK of self |
+  | 1 | none | 439.8% of current ATK[0] of self |
+  | 2 | none | 527.7% of current ATK[0] of self |
+  | 3 | none | 659.7% of current ATK[0] of self |
+  | 4 | none | 791.6% of current ATK[0] of self |
+  | 5 | none | 879.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -210,11 +210,11 @@ Attacks enemies, dealing Light DMG. Increases this Kibo's ATK based on the numbe
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 549.7% of current ATK of self |
-  | 2 | none | 35% of current ATK of self |
-  | 3 | none | 35% of current ATK of self |
-  | 4 | none | 35% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 549.7% of current ATK[0] of self |
+  | 2 | none | 35% of current ATK[0] of self |
+  | 3 | none | 35% of current ATK[0] of self |
+  | 4 | none | 35% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -246,7 +246,7 @@ Fires a homing radiant star at enemies, dealing Light DMG. After every 6 uses of
 
 **Cooldown in battle:** 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Light Bullet - Trigger*
@@ -309,11 +309,11 @@ Fires a homing radiant star at enemies, dealing Light DMG. After every 6 uses of
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 13.1% of current ATK of self |
-  | 2 | none | 15.7% of current ATK of self |
-  | 3 | none | 19.7% of current ATK of self |
-  | 4 | none | 23.6% of current ATK of self |
-  | 5 | none | 26.2% of current ATK of self |
+  | 1 | none | 13.1% of current ATK[0] of self |
+  | 2 | none | 15.7% of current ATK[0] of self |
+  | 3 | none | 19.7% of current ATK[0] of self |
+  | 4 | none | 23.6% of current ATK[0] of self |
+  | 5 | none | 26.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -338,11 +338,11 @@ Fires a homing radiant star at enemies, dealing Light DMG. After every 6 uses of
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 13.1% of current ATK of self |
-  | 2 | none | 15.7% of current ATK of self |
-  | 3 | none | 19.7% of current ATK of self |
-  | 4 | none | 23.6% of current ATK of self |
-  | 5 | none | 26.2% of current ATK of self |
+  | 1 | none | 13.1% of current ATK[0] of self |
+  | 2 | none | 15.7% of current ATK[0] of self |
+  | 3 | none | 19.7% of current ATK[0] of self |
+  | 4 | none | 23.6% of current ATK[0] of self |
+  | 5 | none | 26.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -399,18 +399,18 @@ Summons spears of light above the enemy and turns them into a whirlwind of light
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Floating Cannon - Light Spear - L3*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 6.4% of current ATK of self |
-  | 2 | none | 7.7% of current ATK of self |
-  | 3 | none | 9.6% of current ATK of self |
-  | 4 | none | 11.5% of current ATK of self |
-  | 5 | none | 12.8% of current ATK of self |
+  | 1 | none | 6.4% of current ATK[0] of self |
+  | 2 | none | 7.7% of current ATK[0] of self |
+  | 3 | none | 9.6% of current ATK[0] of self |
+  | 4 | none | 11.5% of current ATK[0] of self |
+  | 5 | none | 12.8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -435,11 +435,11 @@ Summons spears of light above the enemy and turns them into a whirlwind of light
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 6% of current ATK of self |
-  | 2 | none | 7.2% of current ATK of self |
-  | 3 | none | 8.9% of current ATK of self |
-  | 4 | none | 10.7% of current ATK of self |
-  | 5 | none | 11.9% of current ATK of self |
+  | 1 | none | 6% of current ATK[0] of self |
+  | 2 | none | 7.2% of current ATK[0] of self |
+  | 3 | none | 8.9% of current ATK[0] of self |
+  | 4 | none | 10.7% of current ATK[0] of self |
+  | 5 | none | 11.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -464,11 +464,11 @@ Summons spears of light above the enemy and turns them into a whirlwind of light
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of current ATK of self |
-  | 2 | none | 10% of current ATK of self |
-  | 3 | none | 10% of current ATK of self |
-  | 4 | none | 10% of current ATK of self |
-  | 5 | none | 10% of current ATK of self |
+  | 1 | none | 10% of current ATK[0] of self |
+  | 2 | none | 10% of current ATK[0] of self |
+  | 3 | none | 10% of current ATK[0] of self |
+  | 4 | none | 10% of current ATK[0] of self |
+  | 5 | none | 10% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -483,11 +483,11 @@ Summons spears of light above the enemy and turns them into a whirlwind of light
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of current ATK of self |
-  | 2 | none | 10% of current ATK of self |
-  | 3 | none | 10% of current ATK of self |
-  | 4 | none | 10% of current ATK of self |
-  | 5 | none | 10% of current ATK of self |
+  | 1 | none | 10% of current ATK[0] of self |
+  | 2 | none | 10% of current ATK[0] of self |
+  | 3 | none | 10% of current ATK[0] of self |
+  | 4 | none | 10% of current ATK[0] of self |
+  | 5 | none | 10% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -517,18 +517,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Combo damage — Slash*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -579,14 +579,14 @@ Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -638,14 +638,14 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -681,7 +681,7 @@ Gaining a Mark restores 1 Energy to this Kibo.
 
 > Gaining a Mark restores 1 Energy to this Kibo.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Soul Burn — When obtaining a mark, own energy increases by 5*
@@ -725,7 +725,7 @@ Increases DMG dealt by its Kibo Skills by 80%.
 
 > Increases DMG dealt by its Kibo Skills by 80%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Condensed Light Fluff Feather — Kibo skill (non-special skill) damage increased by 50%.*

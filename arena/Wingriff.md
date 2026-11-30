@@ -16,14 +16,14 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -68,7 +68,7 @@ Fires a barrage of feathers ahead and detonates them, dealing Wind DMG repeatedl
 
 > Fires 9 feathers forward, dealing Wind DMG equal to 78% of ATK per 1 feather. Also detonates the remaining feathers, dealing Wind DMG equal to 62.4% of ATK. Restores 100 Energy to self.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Wingriff - ultimate energy recovery*
@@ -105,7 +105,7 @@ Fires a barrage of feathers ahead and detonates them, dealing Wind DMG repeatedl
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 78% of current ATK of self |
+  | 1 | none | 78% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -122,7 +122,7 @@ Fires a barrage of feathers ahead and detonates them, dealing Wind DMG repeatedl
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 62.4% of current ATK of self |
+  | 1 | none | 62.4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -139,7 +139,7 @@ Fires a barrage of feathers ahead and detonates them, dealing Wind DMG repeatedl
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -169,7 +169,7 @@ Fires a barrage of feathers ahead and detonates them, dealing Wind DMG repeatedl
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -187,7 +187,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
 
 > Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used (max 20 stacks). At certain stack counts, "Stored Wind" enhances that Kibo Special Skill: 5 stacks: When using a Special Skill, summons 1 additional tornado that moves toward the target, dealing Wind DMG equal to 160% of ATK. 10 stacks: When using a Special Skill, summons 1 additional tornado that moves toward the target, dealing Wind DMG equal to 160% of ATK. 15 stacks: All DMG dealt gains 20% DEF Penetration. "Stored Wind": Each 1 stack increases Kibo Special Skill DMG by 1.5% and Energy recovery by 10%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Windwing Griffin - Relentless Gale - buff trigger*
@@ -228,7 +228,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
 
   | Lv | duration | cooldown change (SetCoolDown) |
   |---|---|---|
-  | 1 | none | 1000 × [510200562] ELEMENT_LAYERS of target% |
+  | 1 | none | 1000 × ELEMENT_LAYERS[510200562] of target% |
 
   <details><summary>raw data</summary>
 
@@ -352,7 +352,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 40% of current ATK of self |
+  | 1 | none | 40% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 

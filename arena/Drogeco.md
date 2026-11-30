@@ -16,14 +16,14 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Fireball (Dark) - damage — 20% - Dark - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame bullet (Dark attribute) - damage — 160%-Dark attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -68,14 +68,14 @@ Hits enemies ahead repeatedly, dealing Dark DMG and repeatedly pushing them back
 
 > Extends its tongue and hits enemies repeatedly, dealing up to 419% of ATK as Dark DMG and repeatedly knocking them back.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Mist Ball Poison Strike — 70%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 419% of current ATK of self |
+  | 1 | none | 419% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -151,7 +151,7 @@ Reduces Max HP and increases Kibo Special Skill DMG. Continuously restores this 
 
 > Reduces own Max HP by 10% and increases Kibo Special Skill DMG by 20%. While off-field, restores 25 own Energy per second.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*

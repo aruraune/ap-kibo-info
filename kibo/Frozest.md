@@ -26,18 +26,18 @@ Attacks enemies for Ice DMG and increases their Ice DMG Taken. Also grants all a
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Frozest - Exclusive 2 — 70%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 1550.5% of current ATK of self |
-  | 2 | none | 1860.5% of current ATK of self |
-  | 3 | none | 2325.7% of current ATK of self |
-  | 4 | none | 2790.8% of current ATK of self |
-  | 5 | none | 3100.9% of current ATK of self |
+  | 1 | none | 1550.5% of current ATK[0] of self |
+  | 2 | none | 1860.5% of current ATK[0] of self |
+  | 3 | none | 2325.7% of current ATK[0] of self |
+  | 4 | none | 2790.8% of current ATK[0] of self |
+  | 5 | none | 3100.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -206,7 +206,7 @@ Rapidly fires several small Ice Pillars. After 2 attacks, the next attack fires 
 
 **Cooldown in battle:** 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Testing] L2 version - Ice Drone - trigger*
@@ -286,11 +286,11 @@ Rapidly fires several small Ice Pillars. After 2 attacks, the next attack fires 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 5.2% of current ATK of self |
-  | 2 | none | 6.3% of current ATK of self |
-  | 3 | none | 7.9% of current ATK of self |
-  | 4 | none | 9.4% of current ATK of self |
-  | 5 | none | 10.5% of current ATK of self |
+  | 1 | none | 5.2% of current ATK[0] of self |
+  | 2 | none | 6.3% of current ATK[0] of self |
+  | 3 | none | 7.9% of current ATK[0] of self |
+  | 4 | none | 9.4% of current ATK[0] of self |
+  | 5 | none | 10.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -334,11 +334,11 @@ Rapidly fires several small Ice Pillars. After 2 attacks, the next attack fires 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 5.2% of current ATK of self |
-  | 2 | none | 6.3% of current ATK of self |
-  | 3 | none | 7.9% of current ATK of self |
-  | 4 | none | 9.4% of current ATK of self |
-  | 5 | none | 10.5% of current ATK of self |
+  | 1 | none | 5.2% of current ATK[0] of self |
+  | 2 | none | 6.3% of current ATK[0] of self |
+  | 3 | none | 7.9% of current ATK[0] of self |
+  | 4 | none | 9.4% of current ATK[0] of self |
+  | 5 | none | 10.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -363,11 +363,11 @@ Rapidly fires several small Ice Pillars. After 2 attacks, the next attack fires 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 15.7% of current ATK of self |
-  | 2 | none | 18.9% of current ATK of self |
-  | 3 | none | 23.6% of current ATK of self |
-  | 4 | none | 28.3% of current ATK of self |
-  | 5 | none | 31.5% of current ATK of self |
+  | 1 | none | 15.7% of current ATK[0] of self |
+  | 2 | none | 18.9% of current ATK[0] of self |
+  | 3 | none | 23.6% of current ATK[0] of self |
+  | 4 | none | 28.3% of current ATK[0] of self |
+  | 5 | none | 31.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -409,11 +409,11 @@ Rapidly fires several small Ice Pillars. After 2 attacks, the next attack fires 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7% of current ATK of self |
-  | 2 | none | 7% of current ATK of self |
-  | 3 | none | 7% of current ATK of self |
-  | 4 | none | 7% of current ATK of self |
-  | 5 | none | 7% of current ATK of self |
+  | 1 | none | 7% of current ATK[0] of self |
+  | 2 | none | 7% of current ATK[0] of self |
+  | 3 | none | 7% of current ATK[0] of self |
+  | 4 | none | 7% of current ATK[0] of self |
+  | 5 | none | 7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -428,11 +428,11 @@ Rapidly fires several small Ice Pillars. After 2 attacks, the next attack fires 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of current ATK of self |
-  | 2 | none | 70% of current ATK of self |
-  | 3 | none | 70% of current ATK of self |
-  | 4 | none | 70% of current ATK of self |
-  | 5 | none | 70% of current ATK of self |
+  | 1 | none | 70% of current ATK[0] of self |
+  | 2 | none | 70% of current ATK[0] of self |
+  | 3 | none | 70% of current ATK[0] of self |
+  | 4 | none | 70% of current ATK[0] of self |
+  | 5 | none | 70% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -556,11 +556,11 @@ Rapidly fires several small Ice Pillars. After 2 attacks, the next attack fires 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of current ATK of self |
-  | 2 | none | 70% of current ATK of self |
-  | 3 | none | 70% of current ATK of self |
-  | 4 | none | 70% of current ATK of self |
-  | 5 | none | 70% of current ATK of self |
+  | 1 | none | 70% of current ATK[0] of self |
+  | 2 | none | 70% of current ATK[0] of self |
+  | 3 | none | 70% of current ATK[0] of self |
+  | 4 | none | 70% of current ATK[0] of self |
+  | 5 | none | 70% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -575,11 +575,11 @@ Rapidly fires several small Ice Pillars. After 2 attacks, the next attack fires 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of current ATK of self |
-  | 2 | none | 70% of current ATK of self |
-  | 3 | none | 70% of current ATK of self |
-  | 4 | none | 70% of current ATK of self |
-  | 5 | none | 70% of current ATK of self |
+  | 1 | none | 70% of current ATK[0] of self |
+  | 2 | none | 70% of current ATK[0] of self |
+  | 3 | none | 70% of current ATK[0] of self |
+  | 4 | none | 70% of current ATK[0] of self |
+  | 5 | none | 70% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -628,11 +628,11 @@ Rapidly fires several small Ice Pillars. After 2 attacks, the next attack fires 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7% of current ATK of self |
-  | 2 | none | 7% of current ATK of self |
-  | 3 | none | 7% of current ATK of self |
-  | 4 | none | 7% of current ATK of self |
-  | 5 | none | 7% of current ATK of self |
+  | 1 | none | 7% of current ATK[0] of self |
+  | 2 | none | 7% of current ATK[0] of self |
+  | 3 | none | 7% of current ATK[0] of self |
+  | 4 | none | 7% of current ATK[0] of self |
+  | 5 | none | 7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -647,11 +647,11 @@ Rapidly fires several small Ice Pillars. After 2 attacks, the next attack fires 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of current ATK of self |
-  | 2 | none | 70% of current ATK of self |
-  | 3 | none | 70% of current ATK of self |
-  | 4 | none | 70% of current ATK of self |
-  | 5 | none | 70% of current ATK of self |
+  | 1 | none | 70% of current ATK[0] of self |
+  | 2 | none | 70% of current ATK[0] of self |
+  | 3 | none | 70% of current ATK[0] of self |
+  | 4 | none | 70% of current ATK[0] of self |
+  | 5 | none | 70% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -666,11 +666,11 @@ Rapidly fires several small Ice Pillars. After 2 attacks, the next attack fires 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of current ATK of self |
-  | 2 | none | 70% of current ATK of self |
-  | 3 | none | 70% of current ATK of self |
-  | 4 | none | 70% of current ATK of self |
-  | 5 | none | 70% of current ATK of self |
+  | 1 | none | 70% of current ATK[0] of self |
+  | 2 | none | 70% of current ATK[0] of self |
+  | 3 | none | 70% of current ATK[0] of self |
+  | 4 | none | 70% of current ATK[0] of self |
+  | 5 | none | 70% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -685,11 +685,11 @@ Rapidly fires several small Ice Pillars. After 2 attacks, the next attack fires 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of current ATK of self |
-  | 2 | none | 70% of current ATK of self |
-  | 3 | none | 70% of current ATK of self |
-  | 4 | none | 70% of current ATK of self |
-  | 5 | none | 70% of current ATK of self |
+  | 1 | none | 70% of current ATK[0] of self |
+  | 2 | none | 70% of current ATK[0] of self |
+  | 3 | none | 70% of current ATK[0] of self |
+  | 4 | none | 70% of current ATK[0] of self |
+  | 5 | none | 70% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -717,18 +717,18 @@ Summons 1 Ice Pillar nearby that fires a beam at enemies. When the beam hits, su
 
 **Cooldown in battle:** 6 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Winter Spear Strike - damage — 70% - Ice element - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of current ATK of self |
-  | 2 | none | 70% of current ATK of self |
-  | 3 | none | 70% of current ATK of self |
-  | 4 | none | 70% of current ATK of self |
-  | 5 | none | 70% of current ATK of self |
+  | 1 | none | 70% of current ATK[0] of self |
+  | 2 | none | 70% of current ATK[0] of self |
+  | 3 | none | 70% of current ATK[0] of self |
+  | 4 | none | 70% of current ATK[0] of self |
+  | 5 | none | 70% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -815,11 +815,11 @@ Summons 1 Ice Pillar nearby that fires a beam at enemies. When the beam hits, su
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 14.2% of current ATK of self |
-  | 2 | none | 17% of current ATK of self |
-  | 3 | none | 21.3% of current ATK of self |
-  | 4 | none | 25.6% of current ATK of self |
-  | 5 | none | 28.4% of current ATK of self |
+  | 1 | none | 14.2% of current ATK[0] of self |
+  | 2 | none | 17% of current ATK[0] of self |
+  | 3 | none | 21.3% of current ATK[0] of self |
+  | 4 | none | 25.6% of current ATK[0] of self |
+  | 5 | none | 28.4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -844,11 +844,11 @@ Summons 1 Ice Pillar nearby that fires a beam at enemies. When the beam hits, su
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 4.7% of current ATK of self |
-  | 2 | none | 5.7% of current ATK of self |
-  | 3 | none | 7.1% of current ATK of self |
-  | 4 | none | 8.5% of current ATK of self |
-  | 5 | none | 9.5% of current ATK of self |
+  | 1 | none | 4.7% of current ATK[0] of self |
+  | 2 | none | 5.7% of current ATK[0] of self |
+  | 3 | none | 7.1% of current ATK[0] of self |
+  | 4 | none | 8.5% of current ATK[0] of self |
+  | 5 | none | 9.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -888,18 +888,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -933,14 +933,14 @@ Ice Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -966,14 +966,14 @@ id `700106`
 
 **Cooldown in battle:** 2 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -1029,7 +1029,7 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
 
 > Increases this Kibo's and partner Energy recovery rate by 12%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **SPGETUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*

@@ -26,7 +26,7 @@ Attacks enemies, dealing Water DMG and granting all allies 1 Water Mark. While "
 
 **Cooldown in battle:** 16 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
@@ -139,11 +139,11 @@ Attacks enemies, dealing Water DMG and granting all allies 1 Water Mark. While "
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 271.5% of current ATK of self |
-  | 2 | none | 325.8% of current ATK of self |
-  | 3 | none | 407.2% of current ATK of self |
-  | 4 | none | 488.6% of current ATK of self |
-  | 5 | none | 542.9% of current ATK of self |
+  | 1 | none | 271.5% of current ATK[0] of self |
+  | 2 | none | 325.8% of current ATK[0] of self |
+  | 3 | none | 407.2% of current ATK[0] of self |
+  | 4 | none | 488.6% of current ATK[0] of self |
+  | 5 | none | 542.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -293,18 +293,18 @@ Fires a large water ball at enemies, dealing Water DMG.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Water Bomb L2-Water orb damage — 70%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 52.4% of current ATK of self |
-  | 2 | none | 62.9% of current ATK of self |
-  | 3 | none | 78.7% of current ATK of self |
-  | 4 | none | 94.4% of current ATK of self |
-  | 5 | none | 104.9% of current ATK of self |
+  | 1 | none | 52.4% of current ATK[0] of self |
+  | 2 | none | 62.9% of current ATK[0] of self |
+  | 3 | none | 78.7% of current ATK[0] of self |
+  | 4 | none | 94.4% of current ATK[0] of self |
+  | 5 | none | 104.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -342,18 +342,18 @@ Fires small bubbles at enemies, dealing Water DMG and reducing enemy ATK.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Bubble L1 - bubble damage — 17%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 4.4% of current ATK of self |
-  | 2 | none | 5.3% of current ATK of self |
-  | 3 | none | 6.6% of current ATK of self |
-  | 4 | none | 8% of current ATK of self |
-  | 5 | none | 8.9% of current ATK of self |
+  | 1 | none | 4.4% of current ATK[0] of self |
+  | 2 | none | 5.3% of current ATK[0] of self |
+  | 3 | none | 6.6% of current ATK[0] of self |
+  | 4 | none | 8% of current ATK[0] of self |
+  | 5 | none | 8.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -412,18 +412,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -455,14 +455,14 @@ Water Element Puzzle Skill
 
 **Cooldown in battle:** 4.5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -514,14 +514,14 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -569,7 +569,7 @@ id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
 
 > 20s after combat starts, gains "Low Heat", increasing CRIT Rate by 5%. At 40s, gains "High Heat", raising that CRIT Rate bonus to 10%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Slow Burn - main element — Trigger on battle start*

@@ -28,7 +28,7 @@ Deals Light DMG to nearby enemies and increases all allies' ATK. Also grants all
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Taurick Echo buff*
@@ -52,11 +52,11 @@ Deals Light DMG to nearby enemies and increases all allies' ATK. Also grants all
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 8 s | min(4.5, 0.9 + 0.000103 × base Max HP of source)% |
-  | 2 | 8 s | min(5.4, 0.9 + 0.000129 × base Max HP of source)% |
-  | 3 | 8 s | min(6.8, 0.9 + 0.000169 × base Max HP of source)% |
-  | 4 | 8 s | min(8.1, 0.9 + 0.000206 × base Max HP of source)% |
-  | 5 | 8 s | min(9, 0.9 + 0.000231 × base Max HP of source)% |
+  | 1 | 8 s | min(4.5, 0.9 + 0.000103 × base Max HP[4] of source)% |
+  | 2 | 8 s | min(5.4, 0.9 + 0.000129 × base Max HP[4] of source)% |
+  | 3 | 8 s | min(6.8, 0.9 + 0.000169 × base Max HP[4] of source)% |
+  | 4 | 8 s | min(8.1, 0.9 + 0.000206 × base Max HP[4] of source)% |
+  | 5 | 8 s | min(9, 0.9 + 0.000231 × base Max HP[4] of source)% |
 
   <details><summary>raw data</summary>
 
@@ -81,11 +81,11 @@ Deals Light DMG to nearby enemies and increases all allies' ATK. Also grants all
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 52.4% of current ATK of self |
-  | 2 | none | 62.9% of current ATK of self |
-  | 3 | none | 78.6% of current ATK of self |
-  | 4 | none | 94.3% of current ATK of self |
-  | 5 | none | 104.8% of current ATK of self |
+  | 1 | none | 52.4% of current ATK[0] of self |
+  | 2 | none | 62.9% of current ATK[0] of self |
+  | 3 | none | 78.6% of current ATK[0] of self |
+  | 4 | none | 94.3% of current ATK[0] of self |
+  | 5 | none | 104.8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -218,11 +218,11 @@ Deals Light DMG to nearby enemies and increases all allies' ATK. Also grants all
 
   | Lv | duration | shield |
   |---|---|---|
-  | 1 | 10 s | 2.7% of current Max HP of self |
-  | 2 | 10 s | 3.1% of current Max HP of self |
-  | 3 | 10 s | 3.5% of current Max HP of self |
-  | 4 | 10 s | 4% of current Max HP of self |
-  | 5 | 10 s | 4.4% of current Max HP of self |
+  | 1 | 10 s | 2.7% of current Max HP[0] of self |
+  | 2 | 10 s | 3.1% of current Max HP[0] of self |
+  | 3 | 10 s | 3.5% of current Max HP[0] of self |
+  | 4 | 10 s | 4% of current Max HP[0] of self |
+  | 5 | 10 s | 4.4% of current Max HP[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -293,18 +293,18 @@ Fires 3 bursts of light at enemies, dealing Light DMG.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] - Pet damage - Light Missile*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17.5% of current ATK of self |
-  | 2 | none | 21% of current ATK of self |
-  | 3 | none | 26.2% of current ATK of self |
-  | 4 | none | 31.5% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 17.5% of current ATK[0] of self |
+  | 2 | none | 21% of current ATK[0] of self |
+  | 3 | none | 26.2% of current ATK[0] of self |
+  | 4 | none | 31.5% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -342,7 +342,7 @@ Fires a Piercing Laser at enemies, dealing Light DMG.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Freeze Frame** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Light attribute] - freeze frame - 2f — [Final]*
@@ -366,11 +366,11 @@ Fires a Piercing Laser at enemies, dealing Light DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.9% of current ATK of self |
-  | 2 | none | 26.2% of current ATK of self |
-  | 3 | none | 32.8% of current ATK of self |
-  | 4 | none | 39.3% of current ATK of self |
-  | 5 | none | 43.7% of current ATK of self |
+  | 1 | none | 21.9% of current ATK[0] of self |
+  | 2 | none | 26.2% of current ATK[0] of self |
+  | 3 | none | 32.8% of current ATK[0] of self |
+  | 4 | none | 39.3% of current ATK[0] of self |
+  | 5 | none | 43.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -395,11 +395,11 @@ Fires a Piercing Laser at enemies, dealing Light DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of current ATK of self |
-  | 2 | none | 17% of current ATK of self |
-  | 3 | none | 17% of current ATK of self |
-  | 4 | none | 17% of current ATK of self |
-  | 5 | none | 17% of current ATK of self |
+  | 1 | none | 17% of current ATK[0] of self |
+  | 2 | none | 17% of current ATK[0] of self |
+  | 3 | none | 17% of current ATK[0] of self |
+  | 4 | none | 17% of current ATK[0] of self |
+  | 5 | none | 17% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -429,18 +429,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -501,14 +501,14 @@ Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -580,7 +580,7 @@ Increases all allies' Light EX DMG by 22%.
 
 > Increases all allies' Light EX DMG by 22%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Refractive Fur — All-team Light transcend damage increased by 20%.*

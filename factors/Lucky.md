@@ -14,7 +14,7 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
 
 > When using a Kibo Special Skill or Kibo Skill, has a 30% chance to increase own EX Power by 55% and CRIT DMG by 55% for 10s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): When casting a skill, 10% chance to increase own Overlimit Intensity and Crit Damage by 10% for 10s*

@@ -26,7 +26,7 @@ Rolls into the enemy, dealing Fire DMG and increasing Break Efficiency against t
 
 **Cooldown in battle:** 18 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
@@ -88,11 +88,11 @@ Rolls into the enemy, dealing Fire DMG and increasing Break Efficiency against t
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 274.6% of current ATK of self |
-  | 2 | none | 329.5% of current ATK of self |
-  | 3 | none | 411.8% of current ATK of self |
-  | 4 | none | 494.2% of current ATK of self |
-  | 5 | none | 549.1% of current ATK of self |
+  | 1 | none | 274.6% of current ATK[0] of self |
+  | 2 | none | 329.5% of current ATK[0] of self |
+  | 3 | none | 411.8% of current ATK[0] of self |
+  | 4 | none | 494.2% of current ATK[0] of self |
+  | 5 | none | 549.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -153,11 +153,11 @@ Rolls into the enemy, dealing Fire DMG and increasing Break Efficiency against t
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 205.9% of current ATK of self |
-  | 2 | none | 247.1% of current ATK of self |
-  | 3 | none | 308.9% of current ATK of self |
-  | 4 | none | 370.6% of current ATK of self |
-  | 5 | none | 411.8% of current ATK of self |
+  | 1 | none | 205.9% of current ATK[0] of self |
+  | 2 | none | 247.1% of current ATK[0] of self |
+  | 3 | none | 308.9% of current ATK[0] of self |
+  | 4 | none | 370.6% of current ATK[0] of self |
+  | 5 | none | 411.8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -282,7 +282,7 @@ Rains meteors near enemies in succession. On landing, they roll forward, then ex
 
 **Cooldown in battle:** 26 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -306,11 +306,11 @@ Rains meteors near enemies in succession. On landing, they roll forward, then ex
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 24.5% of current ATK of self |
-  | 2 | none | 29.4% of current ATK of self |
-  | 3 | none | 36.7% of current ATK of self |
-  | 4 | none | 44.1% of current ATK of self |
-  | 5 | none | 48.9% of current ATK of self |
+  | 1 | none | 24.5% of current ATK[0] of self |
+  | 2 | none | 29.4% of current ATK[0] of self |
+  | 3 | none | 36.7% of current ATK[0] of self |
+  | 4 | none | 44.1% of current ATK[0] of self |
+  | 5 | none | 48.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -335,11 +335,11 @@ Rains meteors near enemies in succession. On landing, they roll forward, then ex
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 30.6% of current ATK of self |
-  | 2 | none | 36.7% of current ATK of self |
-  | 3 | none | 45.9% of current ATK of self |
-  | 4 | none | 55.1% of current ATK of self |
-  | 5 | none | 61.2% of current ATK of self |
+  | 1 | none | 30.6% of current ATK[0] of self |
+  | 2 | none | 36.7% of current ATK[0] of self |
+  | 3 | none | 45.9% of current ATK[0] of self |
+  | 4 | none | 55.1% of current ATK[0] of self |
+  | 5 | none | 61.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -364,11 +364,11 @@ Rains meteors near enemies in succession. On landing, they roll forward, then ex
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | 16 s | 4% of current ATK of self |
-  | 2 | 16 s | 4% of current ATK of self |
-  | 3 | 16 s | 4% of current ATK of self |
-  | 4 | 16 s | 4% of current ATK of self |
-  | 5 | 16 s | 4% of current ATK of self |
+  | 1 | 16 s | 4% of current ATK[0] of self |
+  | 2 | 16 s | 4% of current ATK[0] of self |
+  | 3 | 16 s | 4% of current ATK[0] of self |
+  | 4 | 16 s | 4% of current ATK[0] of self |
+  | 5 | 16 s | 4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -383,11 +383,11 @@ Rains meteors near enemies in succession. On landing, they roll forward, then ex
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 36.7% of current ATK of self |
-  | 2 | none | 44.1% of current ATK of self |
-  | 3 | none | 55.1% of current ATK of self |
-  | 4 | none | 66.1% of current ATK of self |
-  | 5 | none | 73.4% of current ATK of self |
+  | 1 | none | 36.7% of current ATK[0] of self |
+  | 2 | none | 44.1% of current ATK[0] of self |
+  | 3 | none | 55.1% of current ATK[0] of self |
+  | 4 | none | 66.1% of current ATK[0] of self |
+  | 5 | none | 73.4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -412,11 +412,11 @@ Rains meteors near enemies in succession. On landing, they roll forward, then ex
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 5.1% of current ATK of self |
-  | 2 | none | 7.1% of current ATK of self |
-  | 3 | none | 9.1% of current ATK of self |
-  | 4 | none | 11.2% of current ATK of self |
-  | 5 | none | 13.2% of current ATK of self |
+  | 1 | none | 5.1% of current ATK[0] of self |
+  | 2 | none | 7.1% of current ATK[0] of self |
+  | 3 | none | 9.1% of current ATK[0] of self |
+  | 4 | none | 11.2% of current ATK[0] of self |
+  | 5 | none | 13.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -441,11 +441,11 @@ Rains meteors near enemies in succession. On landing, they roll forward, then ex
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 5.1% of current ATK of self |
-  | 2 | none | 7.1% of current ATK of self |
-  | 3 | none | 9.1% of current ATK of self |
-  | 4 | none | 11.2% of current ATK of self |
-  | 5 | none | 13.2% of current ATK of self |
+  | 1 | none | 5.1% of current ATK[0] of self |
+  | 2 | none | 7.1% of current ATK[0] of self |
+  | 3 | none | 9.1% of current ATK[0] of self |
+  | 4 | none | 11.2% of current ATK[0] of self |
+  | 5 | none | 13.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -483,7 +483,7 @@ Raises 1 Flame Pillar at the target location, dealing Fire DMG.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
@@ -524,11 +524,11 @@ Raises 1 Flame Pillar at the target location, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.9% of current ATK of self |
-  | 2 | none | 26.2% of current ATK of self |
-  | 3 | none | 32.8% of current ATK of self |
-  | 4 | none | 39.3% of current ATK of self |
-  | 5 | none | 43.7% of current ATK of self |
+  | 1 | none | 21.9% of current ATK[0] of self |
+  | 2 | none | 26.2% of current ATK[0] of self |
+  | 3 | none | 32.8% of current ATK[0] of self |
+  | 4 | none | 39.3% of current ATK[0] of self |
+  | 5 | none | 43.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -568,18 +568,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Combined attack damage + break — 15%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -611,14 +611,14 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -672,14 +672,14 @@ Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -727,7 +727,7 @@ Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG e
 
 > Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG equal to 4% of ATK every 1s for 16s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ignite — Special skill damage has a 30% chance to apply Burn.*
@@ -751,7 +751,7 @@ Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG e
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | 16 s | 4% of current ATK of self |
+  | 1 | 16 s | 4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 

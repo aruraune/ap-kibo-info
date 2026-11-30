@@ -10,7 +10,7 @@ After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dea
 
 > After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dealt by 14% for 15s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dark Matter — After using a special skill, self and partner gain minor Dark damage boost.*

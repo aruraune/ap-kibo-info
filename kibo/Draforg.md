@@ -26,7 +26,7 @@ Repeatedly attacks enemies, dealing Fire DMG.
 
 **Cooldown in battle:** 16 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -105,11 +105,11 @@ Repeatedly attacks enemies, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 135.7% of current ATK of self |
-  | 2 | none | 162.9% of current ATK of self |
-  | 3 | none | 203.6% of current ATK of self |
-  | 4 | none | 244.3% of current ATK of self |
-  | 5 | none | 271.5% of current ATK of self |
+  | 1 | none | 135.7% of current ATK[0] of self |
+  | 2 | none | 162.9% of current ATK[0] of self |
+  | 3 | none | 203.6% of current ATK[0] of self |
+  | 4 | none | 244.3% of current ATK[0] of self |
+  | 5 | none | 271.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -151,11 +151,11 @@ Repeatedly attacks enemies, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 339.3% of current ATK of self |
-  | 2 | none | 407.2% of current ATK of self |
-  | 3 | none | 509% of current ATK of self |
-  | 4 | none | 610.8% of current ATK of self |
-  | 5 | none | 678.7% of current ATK of self |
+  | 1 | none | 339.3% of current ATK[0] of self |
+  | 2 | none | 407.2% of current ATK[0] of self |
+  | 3 | none | 509% of current ATK[0] of self |
+  | 4 | none | 610.8% of current ATK[0] of self |
+  | 5 | none | 678.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -197,11 +197,11 @@ Repeatedly attacks enemies, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20.4% of current ATK of self |
-  | 2 | none | 24.4% of current ATK of self |
-  | 3 | none | 30.5% of current ATK of self |
-  | 4 | none | 36.6% of current ATK of self |
-  | 5 | none | 40.7% of current ATK of self |
+  | 1 | none | 20.4% of current ATK[0] of self |
+  | 2 | none | 24.4% of current ATK[0] of self |
+  | 3 | none | 30.5% of current ATK[0] of self |
+  | 4 | none | 36.6% of current ATK[0] of self |
+  | 5 | none | 40.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -226,11 +226,11 @@ Repeatedly attacks enemies, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 81.4% of current ATK of self |
-  | 2 | none | 97.7% of current ATK of self |
-  | 3 | none | 122.2% of current ATK of self |
-  | 4 | none | 146.6% of current ATK of self |
-  | 5 | none | 162.9% of current ATK of self |
+  | 1 | none | 81.4% of current ATK[0] of self |
+  | 2 | none | 97.7% of current ATK[0] of self |
+  | 3 | none | 122.2% of current ATK[0] of self |
+  | 4 | none | 146.6% of current ATK[0] of self |
+  | 5 | none | 162.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -255,11 +255,11 @@ Repeatedly attacks enemies, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 45.2% of current ATK of self |
-  | 2 | none | 54.3% of current ATK of self |
-  | 3 | none | 67.9% of current ATK of self |
-  | 4 | none | 81.4% of current ATK of self |
-  | 5 | none | 90.5% of current ATK of self |
+  | 1 | none | 45.2% of current ATK[0] of self |
+  | 2 | none | 54.3% of current ATK[0] of self |
+  | 3 | none | 67.9% of current ATK[0] of self |
+  | 4 | none | 81.4% of current ATK[0] of self |
+  | 5 | none | 90.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -350,7 +350,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
@@ -374,11 +374,11 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of current ATK of self |
-  | 2 | none | 8.7% of current ATK of self |
-  | 3 | none | 10.9% of current ATK of self |
-  | 4 | none | 13.1% of current ATK of self |
-  | 5 | none | 14.6% of current ATK of self |
+  | 1 | none | 7.3% of current ATK[0] of self |
+  | 2 | none | 8.7% of current ATK[0] of self |
+  | 3 | none | 10.9% of current ATK[0] of self |
+  | 4 | none | 13.1% of current ATK[0] of self |
+  | 5 | none | 14.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -403,11 +403,11 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 19.4% of current ATK of self |
-  | 2 | none | 23.3% of current ATK of self |
-  | 3 | none | 29.1% of current ATK of self |
-  | 4 | none | 35% of current ATK of self |
-  | 5 | none | 38.8% of current ATK of self |
+  | 1 | none | 19.4% of current ATK[0] of self |
+  | 2 | none | 23.3% of current ATK[0] of self |
+  | 3 | none | 29.1% of current ATK[0] of self |
+  | 4 | none | 35% of current ATK[0] of self |
+  | 5 | none | 38.8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -467,11 +467,11 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of current ATK of self |
-  | 2 | none | 10% of current ATK of self |
-  | 3 | none | 10% of current ATK of self |
-  | 4 | none | 10% of current ATK of self |
-  | 5 | none | 10% of current ATK of self |
+  | 1 | none | 10% of current ATK[0] of self |
+  | 2 | none | 10% of current ATK[0] of self |
+  | 3 | none | 10% of current ATK[0] of self |
+  | 4 | none | 10% of current ATK[0] of self |
+  | 5 | none | 10% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -499,7 +499,7 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
@@ -540,11 +540,11 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 52.4% of current ATK of self |
-  | 2 | none | 62.9% of current ATK of self |
-  | 3 | none | 78.7% of current ATK of self |
-  | 4 | none | 94.4% of current ATK of self |
-  | 5 | none | 104.9% of current ATK of self |
+  | 1 | none | 52.4% of current ATK[0] of self |
+  | 2 | none | 62.9% of current ATK[0] of self |
+  | 3 | none | 78.7% of current ATK[0] of self |
+  | 4 | none | 94.4% of current ATK[0] of self |
+  | 5 | none | 104.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -569,11 +569,11 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 8.7% of current ATK of self |
-  | 2 | none | 10.5% of current ATK of self |
-  | 3 | none | 13.1% of current ATK of self |
-  | 4 | none | 15.7% of current ATK of self |
-  | 5 | none | 17.5% of current ATK of self |
+  | 1 | none | 8.7% of current ATK[0] of self |
+  | 2 | none | 10.5% of current ATK[0] of self |
+  | 3 | none | 13.1% of current ATK[0] of self |
+  | 4 | none | 15.7% of current ATK[0] of self |
+  | 5 | none | 17.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -613,7 +613,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Freeze Frame** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Pet] Ultimate frame freeze — 4-frame freeze*
@@ -654,11 +654,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -707,14 +707,14 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -786,7 +786,7 @@ At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus d
 
 > At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus drops by 18% after each use of the Kibo Special Skill, up to 3 times.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack reduction trigger*
@@ -847,7 +847,7 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
 > Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dragon Bloodline — Attack and HP increased by 20%*

@@ -18,7 +18,7 @@ Reduces this Kibo's DMG Taken by 4.2%.
 
 - **SUFFER_DMGDOWN +420** (受伤减免) — `skillsub_attrup` `22#420`
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **SUFFER_DMGDOWN set to** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Reduction I — Damage Reduction +10%*

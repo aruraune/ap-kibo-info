@@ -16,14 +16,14 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -65,7 +65,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 12.5% of current ATK of self |
+  | 1 | none | 12.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -98,7 +98,7 @@ Creates a field of abundance, continuously restoring HP to allied Kibo inside an
 
 **Cooldown in the Kibo Arena:** 13.8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] [Goddess of Harvest] - Golden Domain*
@@ -131,7 +131,7 @@ Creates a field of abundance, continuously restoring HP to allied Kibo inside an
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 2% of current Max HP of target |
+  | 1 | none | 2% of current Max HP[0] of target |
 
   <details><summary>raw data</summary>
 
@@ -185,7 +185,7 @@ Increases this Kibo's Healing Bonus and reduces this Kibo's Max HP. Continuously
 
 > Increases own Healing Bonus by 30% and reduces Max HP by 10%. While off-field, restores 25 own Energy per second.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*

@@ -16,7 +16,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -36,7 +36,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -56,14 +56,14 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -78,7 +78,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 12.5% of current ATK of self |
+  | 1 | none | 12.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -109,7 +109,7 @@ Creates a beam of Wood energy at the target location, dealing Wood DMG to nearby
 
 > Creates a beam of Wood energy at the target location, dealing Wood DMG equal to 229% of ATK to nearby enemies. After the first use of a Kibo Special Skill, this skill deals 25% more DMG, covers a wider area, and hits more times.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Verdant Crown Words - Exclusive 1 - Petal Fall Star screen shake — One*
@@ -172,7 +172,7 @@ Creates a beam of Wood energy at the target location, dealing Wood DMG to nearby
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 229% of current ATK of self |
+  | 1 | none | 229% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -261,7 +261,7 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
 
 > Increases nearby allied Kibo's ATK by 10%. Allied Wood Kibo also gain 15% Healing Received.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Luo Crown Spirit Fox - Unity Aura*

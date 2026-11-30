@@ -19,7 +19,7 @@ Increases this Kibo's ATK by 3% and CRIT DMG by 8.8%.
 - **CRI_DMG +880** (暴击伤害) — `skillsub_attrup` `8#880`
 - **PER_ATK +3%** (攻击_百分比) — `skillsub_attrup` `1001#300`
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack Crit Enhancement I — Crit DMG +5%, Attack +0.5%*

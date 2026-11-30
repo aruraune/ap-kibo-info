@@ -26,18 +26,18 @@ Repeatedly attacks enemies, dealing Lightning DMG and increasing this Kibo's CRI
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive - Gurumonk claw strike (weak) (left) — 20%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 148.1% of current ATK of self |
-  | 2 | none | 177.7% of current ATK of self |
-  | 3 | none | 222.1% of current ATK of self |
-  | 4 | none | 266.5% of current ATK of self |
-  | 5 | none | 296.1% of current ATK of self |
+  | 1 | none | 148.1% of current ATK[0] of self |
+  | 2 | none | 177.7% of current ATK[0] of self |
+  | 3 | none | 222.1% of current ATK[0] of self |
+  | 4 | none | 266.5% of current ATK[0] of self |
+  | 5 | none | 296.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -170,11 +170,11 @@ Repeatedly attacks enemies, dealing Lightning DMG and increasing this Kibo's CRI
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 148.1% of current ATK of self |
-  | 2 | none | 177.7% of current ATK of self |
-  | 3 | none | 222.1% of current ATK of self |
-  | 4 | none | 266.5% of current ATK of self |
-  | 5 | none | 296.1% of current ATK of self |
+  | 1 | none | 148.1% of current ATK[0] of self |
+  | 2 | none | 177.7% of current ATK[0] of self |
+  | 3 | none | 222.1% of current ATK[0] of self |
+  | 4 | none | 266.5% of current ATK[0] of self |
+  | 5 | none | 296.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -199,11 +199,11 @@ Repeatedly attacks enemies, dealing Lightning DMG and increasing this Kibo's CRI
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 148.1% of current ATK of self |
-  | 2 | none | 177.7% of current ATK of self |
-  | 3 | none | 222.1% of current ATK of self |
-  | 4 | none | 266.5% of current ATK of self |
-  | 5 | none | 296.1% of current ATK of self |
+  | 1 | none | 148.1% of current ATK[0] of self |
+  | 2 | none | 177.7% of current ATK[0] of self |
+  | 3 | none | 222.1% of current ATK[0] of self |
+  | 4 | none | 266.5% of current ATK[0] of self |
+  | 5 | none | 296.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -245,11 +245,11 @@ Repeatedly attacks enemies, dealing Lightning DMG and increasing this Kibo's CRI
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 148.1% of current ATK of self |
-  | 2 | none | 177.7% of current ATK of self |
-  | 3 | none | 222.1% of current ATK of self |
-  | 4 | none | 266.5% of current ATK of self |
-  | 5 | none | 296.1% of current ATK of self |
+  | 1 | none | 148.1% of current ATK[0] of self |
+  | 2 | none | 177.7% of current ATK[0] of self |
+  | 3 | none | 222.1% of current ATK[0] of self |
+  | 4 | none | 266.5% of current ATK[0] of self |
+  | 5 | none | 296.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -380,7 +380,7 @@ Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enem
 
 **Cooldown in battle:** 17 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
@@ -404,11 +404,11 @@ Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enem
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 42.6% of current ATK of self |
-  | 2 | none | 51.1% of current ATK of self |
-  | 3 | none | 63.9% of current ATK of self |
-  | 4 | none | 76.7% of current ATK of self |
-  | 5 | none | 85.2% of current ATK of self |
+  | 1 | none | 42.6% of current ATK[0] of self |
+  | 2 | none | 51.1% of current ATK[0] of self |
+  | 3 | none | 63.9% of current ATK[0] of self |
+  | 4 | none | 76.7% of current ATK[0] of self |
+  | 5 | none | 85.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -446,7 +446,7 @@ Releases Chain Lightning, dealing Lightning DMG to 1 enemy and inflicting "Shock
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Link** · re-apply: mutually exclusive (互斥)
   *Developer note (machine-translated): [Final] Discharge - chain*
@@ -470,11 +470,11 @@ Releases Chain Lightning, dealing Lightning DMG to 1 enemy and inflicting "Shock
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 4.4% of current ATK of self |
-  | 2 | none | 5.2% of current ATK of self |
-  | 3 | none | 6.6% of current ATK of self |
-  | 4 | none | 7.9% of current ATK of self |
-  | 5 | none | 8.7% of current ATK of self |
+  | 1 | none | 4.4% of current ATK[0] of self |
+  | 2 | none | 5.2% of current ATK[0] of self |
+  | 3 | none | 6.6% of current ATK[0] of self |
+  | 4 | none | 7.9% of current ATK[0] of self |
+  | 5 | none | 8.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -514,18 +514,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet Gurumonk combo skill (break) damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -561,7 +561,7 @@ Pounces forward and claws enemies, dealing up to {0} of ATK as Lightning DMG. De
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -581,7 +581,7 @@ Pounces forward and claws enemies, dealing up to {0} of ATK as Lightning DMG. De
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 244.3% of current ATK of self |
+  | 1 | none | 244.3% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -598,7 +598,7 @@ Pounces forward and claws enemies, dealing up to {0} of ATK as Lightning DMG. De
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of current ATK of self |
+  | 1 | none | 10% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -697,7 +697,7 @@ Critical hits inflict "Laceration" on enemies, dealing Non-elemental DMG equal t
 
 > Critical hits inflict "Laceration" on enemies, dealing Non-elemental DMG equal to 2% of ATK every 1s (max 3 stacks, lasts 30s).
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Blade Tail — On crit, apply Bleed to the target, dealing 20% of ATK as non-elemental true damage, lasting 15s, stacking up to 3 times;*

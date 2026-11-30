@@ -10,7 +10,7 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
 
 > Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlight" adds 3 starlight projectiles when using a Kibo Special Skill. After using the Kibo Special Skill, removes all "Starlight".
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight (small) - encapsulation — Contains 3 buffs*

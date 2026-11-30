@@ -10,7 +10,7 @@ Increases this Kibo's DEF by 18%. When taking DMG, has a 10% chance to inflict "
 
 > Increases this Kibo's DEF by 18%. When taking DMG, has a 10% chance to inflict "Burn" on enemies, dealing Fire DMG equal to 4% of ATK every 1s for 16s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Burning Shell — Defense increased by 30%, when taking damage, chance to apply Burn to target*
@@ -32,7 +32,7 @@ Increases this Kibo's DEF by 18%. When taking DMG, has a 10% chance to inflict "
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | 16 s | 4% of current ATK of self |
+  | 1 | 16 s | 4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 

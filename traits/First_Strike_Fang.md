@@ -10,7 +10,7 @@ After entering combat, increases DEF Penetration by 40% for 16s.
 
 > After entering combat, increases DEF Penetration by 40% for 16s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Add trigger to monster*

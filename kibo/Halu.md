@@ -28,7 +28,7 @@ Attacks enemies for Wind DMG.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -124,11 +124,11 @@ Attacks enemies for Wind DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 1221.6% of current ATK of self |
-  | 2 | none | 1465.9% of current ATK of self |
-  | 3 | none | 1832.4% of current ATK of self |
-  | 4 | none | 2198.9% of current ATK of self |
-  | 5 | none | 2443.2% of current ATK of self |
+  | 1 | none | 1221.6% of current ATK[0] of self |
+  | 2 | none | 1465.9% of current ATK[0] of self |
+  | 3 | none | 1832.4% of current ATK[0] of self |
+  | 4 | none | 2198.9% of current ATK[0] of self |
+  | 5 | none | 2443.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -286,18 +286,18 @@ Fires 3 Wind Shots, dealing Wind DMG to enemies.
 
 **Cooldown in battle:** 6 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wind Shotgun - Damage — 70% - Wind attribute*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 5.5% of current ATK of self |
-  | 2 | none | 6.6% of current ATK of self |
-  | 3 | none | 8.2% of current ATK of self |
-  | 4 | none | 9.8% of current ATK of self |
-  | 5 | none | 10.9% of current ATK of self |
+  | 1 | none | 5.5% of current ATK[0] of self |
+  | 2 | none | 6.6% of current ATK[0] of self |
+  | 3 | none | 8.2% of current ATK[0] of self |
+  | 4 | none | 9.8% of current ATK[0] of self |
+  | 5 | none | 10.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -335,18 +335,18 @@ Fires 1 spiraling wind shot, dealing Wind DMG to enemies.
 
 **Cooldown in battle:** 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wind Bullet - damage — 35% - Wind attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of current ATK of self |
-  | 2 | none | 8.7% of current ATK of self |
-  | 3 | none | 10.9% of current ATK of self |
-  | 4 | none | 13.1% of current ATK of self |
-  | 5 | none | 14.6% of current ATK of self |
+  | 1 | none | 7.3% of current ATK[0] of self |
+  | 2 | none | 8.7% of current ATK[0] of self |
+  | 3 | none | 10.9% of current ATK[0] of self |
+  | 4 | none | 13.1% of current ATK[0] of self |
+  | 5 | none | 14.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -386,7 +386,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): Halu - Exclusive 1 - Skill Screen Shake*
@@ -410,11 +410,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -500,14 +500,14 @@ Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -555,7 +555,7 @@ After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7
 
 > After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7% for 30s. Max 6 stacks.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Active Phosphor Powder — After casting a skill, Kibo and partner character ATK increases by 2%, stacking up to 6 times, lasting 30s.*

@@ -26,7 +26,7 @@ Immediately removes damage-over-time effects from all allies and increases their
 
 **Cooldown in battle:** 18 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wood-attribute resonance — Self*
@@ -180,11 +180,11 @@ Immediately removes damage-over-time effects from all allies and increases their
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 2% of current Max HP of target |
-  | 2 | none | 2% of current Max HP of target |
-  | 3 | none | 2% of current Max HP of target |
-  | 4 | none | 2% of current Max HP of target |
-  | 5 | none | 2% of current Max HP of target |
+  | 1 | none | 2% of current Max HP[0] of target |
+  | 2 | none | 2% of current Max HP[0] of target |
+  | 3 | none | 2% of current Max HP[0] of target |
+  | 4 | none | 2% of current Max HP[0] of target |
+  | 5 | none | 2% of current Max HP[0] of target |
 
   <details><summary>raw data</summary>
 
@@ -199,11 +199,11 @@ Immediately removes damage-over-time effects from all allies and increases their
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(750, 150 + 40% of base MASTERY of source) |
-  | 2 | 16 s | min(900, 150 + 50% of base MASTERY of source) |
-  | 3 | 16 s | min(1130, 150 + 65.33% of base MASTERY of source) |
-  | 4 | 16 s | min(1350, 150 + 80% of base MASTERY of source) |
-  | 5 | 16 s | min(1500, 150 + 90% of base MASTERY of source) |
+  | 1 | 16 s | min(750, 150 + 40% of base MASTERY[4] of source) |
+  | 2 | 16 s | min(900, 150 + 50% of base MASTERY[4] of source) |
+  | 3 | 16 s | min(1130, 150 + 65.33% of base MASTERY[4] of source) |
+  | 4 | 16 s | min(1350, 150 + 80% of base MASTERY[4] of source) |
+  | 5 | 16 s | min(1500, 150 + 90% of base MASTERY[4] of source) |
 
   <details><summary>raw data</summary>
 
@@ -264,11 +264,11 @@ Immediately removes damage-over-time effects from all allies and increases their
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of current ATK of self |
-  | 2 | none | 10% of current ATK of self |
-  | 3 | none | 10% of current ATK of self |
-  | 4 | none | 10% of current ATK of self |
-  | 5 | none | 10% of current ATK of self |
+  | 1 | none | 10% of current ATK[0] of self |
+  | 2 | none | 10% of current ATK[0] of self |
+  | 3 | none | 10% of current ATK[0] of self |
+  | 4 | none | 10% of current ATK[0] of self |
+  | 5 | none | 10% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -298,7 +298,7 @@ Fires 3 homing thorns that explode on hit and raise spikes from the ground, deal
 
 **Cooldown in battle:** 17 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -322,11 +322,11 @@ Fires 3 homing thorns that explode on hit and raise spikes from the ground, deal
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 28.4% of current ATK of self |
-  | 2 | none | 34.1% of current ATK of self |
-  | 3 | none | 42.6% of current ATK of self |
-  | 4 | none | 51.1% of current ATK of self |
-  | 5 | none | 56.8% of current ATK of self |
+  | 1 | none | 28.4% of current ATK[0] of self |
+  | 2 | none | 34.1% of current ATK[0] of self |
+  | 3 | none | 42.6% of current ATK[0] of self |
+  | 4 | none | 51.1% of current ATK[0] of self |
+  | 5 | none | 56.8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -400,7 +400,7 @@ Fires 6 enhanced Energy Shots in succession. They slowly home in on enemies and 
 
 **Cooldown in battle:** 10 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
@@ -424,11 +424,11 @@ Fires 6 enhanced Energy Shots in succession. They slowly home in on enemies and 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 8.7% of current ATK of source |
-  | 2 | none | 10.5% of current ATK of source |
-  | 3 | none | 13.1% of current ATK of source |
-  | 4 | none | 15.7% of current ATK of source |
-  | 5 | none | 17.5% of current ATK of source |
+  | 1 | none | 8.7% of current ATK[0] of source |
+  | 2 | none | 10.5% of current ATK[0] of source |
+  | 3 | none | 13.1% of current ATK[0] of source |
+  | 4 | none | 15.7% of current ATK[0] of source |
+  | 5 | none | 17.5% of current ATK[0] of source |
 
   <details><summary>raw data</summary>
 
@@ -468,18 +468,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Kibo Forestdeer combo skill (break) damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -513,14 +513,14 @@ Wood Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -592,7 +592,7 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
 
 > Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all allies' CRIT DMG by 6.5% and EX CRIT Rate by 6.5% for 15s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Luxurious Fur — Unaffected by abnormal status; after casting a special skill, whole team's crit damage and overlimit crit increased by 15%, lasting 15s*

@@ -26,7 +26,7 @@ Slams the ground, dealing Fire DMG to enemies and creating a shield that counter
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
@@ -88,11 +88,11 @@ Slams the ground, dealing Fire DMG to enemies and creating a shield that counter
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 97.3% of current ATK of self |
-  | 2 | none | 116.7% of current ATK of self |
-  | 3 | none | 145.9% of current ATK of self |
-  | 4 | none | 175.1% of current ATK of self |
-  | 5 | none | 194.5% of current ATK of self |
+  | 1 | none | 97.3% of current ATK[0] of self |
+  | 2 | none | 116.7% of current ATK[0] of self |
+  | 3 | none | 145.9% of current ATK[0] of self |
+  | 4 | none | 175.1% of current ATK[0] of self |
+  | 5 | none | 194.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -221,7 +221,7 @@ Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars ou
 
 **Cooldown in battle:** 17 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
@@ -262,11 +262,11 @@ Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars ou
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of current ATK of self |
-  | 2 | none | 20.5% of current ATK of self |
-  | 3 | none | 25.6% of current ATK of self |
-  | 4 | none | 30.7% of current ATK of self |
-  | 5 | none | 34.1% of current ATK of self |
+  | 1 | none | 17% of current ATK[0] of self |
+  | 2 | none | 20.5% of current ATK[0] of self |
+  | 3 | none | 25.6% of current ATK[0] of self |
+  | 4 | none | 30.7% of current ATK[0] of self |
+  | 5 | none | 34.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -291,11 +291,11 @@ Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars ou
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.7% of current ATK of self |
-  | 2 | none | 12.8% of current ATK of self |
-  | 3 | none | 16% of current ATK of self |
-  | 4 | none | 19.2% of current ATK of self |
-  | 5 | none | 21.3% of current ATK of self |
+  | 1 | none | 10.7% of current ATK[0] of self |
+  | 2 | none | 12.8% of current ATK[0] of self |
+  | 3 | none | 16% of current ATK[0] of self |
+  | 4 | none | 19.2% of current ATK[0] of self |
+  | 5 | none | 21.3% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -337,11 +337,11 @@ Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars ou
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 6.4% of current ATK of self |
-  | 2 | none | 7.7% of current ATK of self |
-  | 3 | none | 9.6% of current ATK of self |
-  | 4 | none | 11.5% of current ATK of self |
-  | 5 | none | 12.8% of current ATK of self |
+  | 1 | none | 6.4% of current ATK[0] of self |
+  | 2 | none | 7.7% of current ATK[0] of self |
+  | 3 | none | 9.6% of current ATK[0] of self |
+  | 4 | none | 11.5% of current ATK[0] of self |
+  | 5 | none | 12.8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -379,18 +379,18 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
 **Cooldown in battle:** 10 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Split Great Fireball - Collision Damage — 25%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.5% of current ATK of self |
-  | 2 | none | 12.6% of current ATK of self |
-  | 3 | none | 15.7% of current ATK of self |
-  | 4 | none | 18.9% of current ATK of self |
-  | 5 | none | 21% of current ATK of self |
+  | 1 | none | 10.5% of current ATK[0] of self |
+  | 2 | none | 12.6% of current ATK[0] of self |
+  | 3 | none | 15.7% of current ATK[0] of self |
+  | 4 | none | 18.9% of current ATK[0] of self |
+  | 5 | none | 21% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -449,11 +449,11 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 13.1% of current ATK of self |
-  | 2 | none | 15.7% of current ATK of self |
-  | 3 | none | 19.7% of current ATK of self |
-  | 4 | none | 23.6% of current ATK of self |
-  | 5 | none | 26.2% of current ATK of self |
+  | 1 | none | 13.1% of current ATK[0] of self |
+  | 2 | none | 15.7% of current ATK[0] of self |
+  | 3 | none | 19.7% of current ATK[0] of self |
+  | 4 | none | 23.6% of current ATK[0] of self |
+  | 5 | none | 26.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -478,11 +478,11 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 13.1% of current ATK of self |
-  | 2 | none | 15.7% of current ATK of self |
-  | 3 | none | 19.7% of current ATK of self |
-  | 4 | none | 23.6% of current ATK of self |
-  | 5 | none | 26.2% of current ATK of self |
+  | 1 | none | 13.1% of current ATK[0] of self |
+  | 2 | none | 15.7% of current ATK[0] of self |
+  | 3 | none | 19.7% of current ATK[0] of self |
+  | 4 | none | 23.6% of current ATK[0] of self |
+  | 5 | none | 26.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -507,11 +507,11 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 15.7% of current ATK of self |
-  | 2 | none | 18.9% of current ATK of self |
-  | 3 | none | 23.6% of current ATK of self |
-  | 4 | none | 28.3% of current ATK of self |
-  | 5 | none | 31.5% of current ATK of self |
+  | 1 | none | 15.7% of current ATK[0] of self |
+  | 2 | none | 18.9% of current ATK[0] of self |
+  | 3 | none | 23.6% of current ATK[0] of self |
+  | 4 | none | 28.3% of current ATK[0] of self |
+  | 5 | none | 31.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -553,11 +553,11 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
-  | 2 | none | 42% of current ATK of self |
-  | 3 | none | 52.4% of current ATK of self |
-  | 4 | none | 62.9% of current ATK of self |
-  | 5 | none | 69.9% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
+  | 2 | none | 42% of current ATK[0] of self |
+  | 3 | none | 52.4% of current ATK[0] of self |
+  | 4 | none | 62.9% of current ATK[0] of self |
+  | 5 | none | 69.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -614,7 +614,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1 - Rock Flow Whirlwind - skill screen shake*
@@ -638,11 +638,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -678,7 +678,7 @@ Dismounts on activation. Charges forward and rams enemies, dealing up to {0} of 
 
 **Cooldown in battle:** 30 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
@@ -741,7 +741,7 @@ Dismounts on activation. Charges forward and rams enemies, dealing up to {0} of 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 133% of current ATK of self |
+  | 1 | none | 133% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -791,14 +791,14 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -870,7 +870,7 @@ Increases own DEF by 28%.
 
 > Increases own DEF by 28%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Rock Armor — Own Defense increases by 50%.*

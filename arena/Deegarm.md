@@ -24,18 +24,18 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
 **Cooldown in the Kibo Arena:** 4.5 s · starts on cooldown for 1.5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Dark Soul Shadow - Damage — 35% - Dark attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of current ATK of self |
-  | 2 | none | 8.7% of current ATK of self |
-  | 3 | none | 10.9% of current ATK of self |
-  | 4 | none | 13.1% of current ATK of self |
-  | 5 | none | 14.6% of current ATK of self |
+  | 1 | none | 7.3% of current ATK[0] of self |
+  | 2 | none | 8.7% of current ATK[0] of self |
+  | 3 | none | 10.9% of current ATK[0] of self |
+  | 4 | none | 13.1% of current ATK[0] of self |
+  | 5 | none | 14.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -90,7 +90,7 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
 **Cooldown in the Kibo Arena:** 12 s · starts on cooldown for 2.5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -114,11 +114,11 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 52.4% of current ATK of self |
-  | 2 | none | 62.9% of current ATK of self |
-  | 3 | none | 78.7% of current ATK of self |
-  | 4 | none | 94.4% of current ATK of self |
-  | 5 | none | 104.9% of current ATK of self |
+  | 1 | none | 52.4% of current ATK[0] of self |
+  | 2 | none | 62.9% of current ATK[0] of self |
+  | 3 | none | 78.7% of current ATK[0] of self |
+  | 4 | none | 94.4% of current ATK[0] of self |
+  | 5 | none | 104.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 

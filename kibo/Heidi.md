@@ -26,7 +26,7 @@ Attacks enemies for Wind DMG and increases all allies' Movement Speed.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
@@ -141,11 +141,11 @@ Attacks enemies for Wind DMG and increases all allies' Movement Speed.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 407.2% of current ATK of self |
-  | 2 | none | 488.6% of current ATK of self |
-  | 3 | none | 610.8% of current ATK of self |
-  | 4 | none | 733% of current ATK of self |
-  | 5 | none | 814.4% of current ATK of self |
+  | 1 | none | 407.2% of current ATK[0] of self |
+  | 2 | none | 488.6% of current ATK[0] of self |
+  | 3 | none | 610.8% of current ATK[0] of self |
+  | 4 | none | 733% of current ATK[0] of self |
+  | 5 | none | 814.4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -202,18 +202,18 @@ Fires a barrage of Wind Shots, dealing Wind DMG to enemies.
 
 **Cooldown in battle:** 6 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wind Shotgun - Damage — 70% - Wind attribute*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 56.8% of current ATK of self |
-  | 2 | none | 68.2% of current ATK of self |
-  | 3 | none | 85.2% of current ATK of self |
-  | 4 | none | 102.3% of current ATK of self |
-  | 5 | none | 113.6% of current ATK of self |
+  | 1 | none | 56.8% of current ATK[0] of self |
+  | 2 | none | 68.2% of current ATK[0] of self |
+  | 3 | none | 85.2% of current ATK[0] of self |
+  | 4 | none | 102.3% of current ATK[0] of self |
+  | 5 | none | 113.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -251,18 +251,18 @@ Fires 1 spiraling wind shot, dealing Wind DMG to enemies.
 
 **Cooldown in battle:** 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wind Bullet - damage — 35% - Wind attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of current ATK of self |
-  | 2 | none | 8.7% of current ATK of self |
-  | 3 | none | 10.9% of current ATK of self |
-  | 4 | none | 13.1% of current ATK of self |
-  | 5 | none | 14.6% of current ATK of self |
+  | 1 | none | 7.3% of current ATK[0] of self |
+  | 2 | none | 8.7% of current ATK[0] of self |
+  | 3 | none | 10.9% of current ATK[0] of self |
+  | 4 | none | 13.1% of current ATK[0] of self |
+  | 5 | none | 14.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -302,18 +302,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive - Griffa beak beast break — 20%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -408,14 +408,14 @@ Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -463,7 +463,7 @@ After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and part
 
 > After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and partner by 9% for 8s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wind Pressure — After using a skill, self and partner gain small Wind attribute damage increase.*

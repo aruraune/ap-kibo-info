@@ -14,7 +14,7 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 
 > After defeating an enemy, reduces All Elemental DMG by 2.5%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor Effect - Kill - Fire Attribute DMG Bonus - X — Crimson*

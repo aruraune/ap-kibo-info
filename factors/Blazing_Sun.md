@@ -14,7 +14,7 @@ Increases all allies' Fire DMG by 5%, and increases their CRIT Rate and ATK by 5
 
 > Increases all allies' Fire DMG by 5%, and increases their CRIT Rate and ATK by 5% each. Does not stack.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Disenchant — Team Fire Element Damage increased by 6*

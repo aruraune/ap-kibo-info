@@ -26,7 +26,7 @@ Releases a sound wave that deals Dark DMG to enemies and increases Dark allies' 
 
 **Cooldown in battle:** 18 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -50,11 +50,11 @@ Releases a sound wave that deals Dark DMG to enemies and increases Dark allies' 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 25.8% of current ATK of self |
-  | 2 | none | 31% of current ATK of self |
-  | 3 | none | 38.7% of current ATK of self |
-  | 4 | none | 46.4% of current ATK of self |
-  | 5 | none | 51.6% of current ATK of self |
+  | 1 | none | 25.8% of current ATK[0] of self |
+  | 2 | none | 31% of current ATK[0] of self |
+  | 3 | none | 38.7% of current ATK[0] of self |
+  | 4 | none | 46.4% of current ATK[0] of self |
+  | 5 | none | 51.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -96,11 +96,11 @@ Releases a sound wave that deals Dark DMG to enemies and increases Dark allies' 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 25.8% of current ATK of self |
-  | 2 | none | 31% of current ATK of self |
-  | 3 | none | 38.7% of current ATK of self |
-  | 4 | none | 46.4% of current ATK of self |
-  | 5 | none | 51.6% of current ATK of self |
+  | 1 | none | 25.8% of current ATK[0] of self |
+  | 2 | none | 31% of current ATK[0] of self |
+  | 3 | none | 38.7% of current ATK[0] of self |
+  | 4 | none | 46.4% of current ATK[0] of self |
+  | 5 | none | 51.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -159,11 +159,11 @@ Releases a sound wave that deals Dark DMG to enemies and increases Dark allies' 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 6.3% of current ATK of self |
-  | 2 | none | 7.6% of current ATK of self |
-  | 3 | none | 9.5% of current ATK of self |
-  | 4 | none | 11.4% of current ATK of self |
-  | 5 | none | 12.6% of current ATK of self |
+  | 1 | none | 6.3% of current ATK[0] of self |
+  | 2 | none | 7.6% of current ATK[0] of self |
+  | 3 | none | 9.5% of current ATK[0] of self |
+  | 4 | none | 11.4% of current ATK[0] of self |
+  | 5 | none | 12.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -207,11 +207,11 @@ Releases a sound wave that deals Dark DMG to enemies and increases Dark allies' 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 6.3% of current ATK of self |
-  | 2 | none | 7.6% of current ATK of self |
-  | 3 | none | 9.5% of current ATK of self |
-  | 4 | none | 11.4% of current ATK of self |
-  | 5 | none | 12.6% of current ATK of self |
+  | 1 | none | 6.3% of current ATK[0] of self |
+  | 2 | none | 7.6% of current ATK[0] of self |
+  | 3 | none | 9.5% of current ATK[0] of self |
+  | 4 | none | 11.4% of current ATK[0] of self |
+  | 5 | none | 12.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -329,11 +329,11 @@ Releases a sound wave that deals Dark DMG to enemies and increases Dark allies' 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(4.5, 0.9 + 0.001385 × base ATK of source)% |
-  | 2 | 16 s | min(5.4, 0.9 + 0.001731 × base ATK of source)% |
-  | 3 | 16 s | min(6.8, 0.9 + 0.002269 × base ATK of source)% |
-  | 4 | 16 s | min(8.1, 0.9 + 0.002769 × base ATK of source)% |
-  | 5 | 16 s | min(9, 0.9 + 0.003115 × base ATK of source)% |
+  | 1 | 16 s | min(4.5, 0.9 + 0.001385 × base ATK[4] of source)% |
+  | 2 | 16 s | min(5.4, 0.9 + 0.001731 × base ATK[4] of source)% |
+  | 3 | 16 s | min(6.8, 0.9 + 0.002269 × base ATK[4] of source)% |
+  | 4 | 16 s | min(8.1, 0.9 + 0.002769 × base ATK[4] of source)% |
+  | 5 | 16 s | min(9, 0.9 + 0.003115 × base ATK[4] of source)% |
 
   <details><summary>raw data</summary>
 
@@ -373,7 +373,7 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
 
 **Cooldown in battle:** 3 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (very weak)*
@@ -397,11 +397,11 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 2.2% of current ATK of self |
-  | 2 | none | 2.6% of current ATK of self |
-  | 3 | none | 3.3% of current ATK of self |
-  | 4 | none | 3.9% of current ATK of self |
-  | 5 | none | 4.4% of current ATK of self |
+  | 1 | none | 2.2% of current ATK[0] of self |
+  | 2 | none | 2.6% of current ATK[0] of self |
+  | 3 | none | 3.3% of current ATK[0] of self |
+  | 4 | none | 3.9% of current ATK[0] of self |
+  | 5 | none | 4.4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -461,11 +461,11 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 4.4% of current ATK of source |
-  | 2 | none | 5.2% of current ATK of source |
-  | 3 | none | 6.6% of current ATK of source |
-  | 4 | none | 7.9% of current ATK of source |
-  | 5 | none | 8.7% of current ATK of source |
+  | 1 | none | 4.4% of current ATK[0] of source |
+  | 2 | none | 5.2% of current ATK[0] of source |
+  | 3 | none | 6.6% of current ATK[0] of source |
+  | 4 | none | 7.9% of current ATK[0] of source |
+  | 5 | none | 8.7% of current ATK[0] of source |
 
   <details><summary>raw data</summary>
 
@@ -490,11 +490,11 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 2.2% of current ATK of source |
-  | 2 | none | 2.6% of current ATK of source |
-  | 3 | none | 3.3% of current ATK of source |
-  | 4 | none | 3.9% of current ATK of source |
-  | 5 | none | 4.4% of current ATK of source |
+  | 1 | none | 2.2% of current ATK[0] of source |
+  | 2 | none | 2.6% of current ATK[0] of source |
+  | 3 | none | 3.3% of current ATK[0] of source |
+  | 4 | none | 3.9% of current ATK[0] of source |
+  | 5 | none | 4.4% of current ATK[0] of source |
 
   <details><summary>raw data</summary>
 
@@ -532,7 +532,7 @@ Fires 1 large shadow ball at enemies, dealing Dark DMG. Then creates a shadow vo
 
 **Cooldown in battle:** 16 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Giant Dark Orb attraction*
@@ -556,11 +556,11 @@ Fires 1 large shadow ball at enemies, dealing Dark DMG. Then creates a shadow vo
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 51.1% of current ATK of self |
-  | 2 | none | 61.4% of current ATK of self |
-  | 3 | none | 76.7% of current ATK of self |
-  | 4 | none | 92% of current ATK of self |
-  | 5 | none | 102.3% of current ATK of self |
+  | 1 | none | 51.1% of current ATK[0] of self |
+  | 2 | none | 61.4% of current ATK[0] of self |
+  | 3 | none | 76.7% of current ATK[0] of self |
+  | 4 | none | 92% of current ATK[0] of self |
+  | 5 | none | 102.3% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -602,11 +602,11 @@ Fires 1 large shadow ball at enemies, dealing Dark DMG. Then creates a shadow vo
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 34.1% of current ATK of self |
-  | 2 | none | 40.9% of current ATK of self |
-  | 3 | none | 51.1% of current ATK of self |
-  | 4 | none | 61.4% of current ATK of self |
-  | 5 | none | 68.2% of current ATK of self |
+  | 1 | none | 34.1% of current ATK[0] of self |
+  | 2 | none | 40.9% of current ATK[0] of self |
+  | 3 | none | 51.1% of current ATK[0] of self |
+  | 4 | none | 61.4% of current ATK[0] of self |
+  | 5 | none | 68.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -663,7 +663,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Freeze Frame** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet combo attack freeze frame*
@@ -704,11 +704,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -744,7 +744,7 @@ Sweeps the area ahead with sound waves, dealing up to {0} of ATK as Dark DMG to 
 
 **Cooldown in battle:** 10 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
@@ -790,7 +790,7 @@ Sweeps the area ahead with sound waves, dealing up to {0} of ATK as Dark DMG to 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 305.4% of current ATK of self |
+  | 1 | none | 305.4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -900,7 +900,7 @@ Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental
 
 > Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental DMG equal to 4% of this Kibo's ATK every 2s and, after 10s, deals 1 additional instance of DMG equal to 12% of this Kibo's ATK. Lasts 10s. Only 1 instance of this effect can be active at a time.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Strong acid body fluid — When dealing damage, 30% chance to apply Corrosion to the target, reducing the target's toughness by 100% of your own toughness-break value per second, lasting 10s, stackable up to 5 layers.*
@@ -922,7 +922,7 @@ Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | 10 s | 4% of current ATK of self |
+  | 1 | 10 s | 4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 

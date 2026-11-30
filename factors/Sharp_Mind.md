@@ -14,7 +14,7 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 
 > When dealing DMG, increases the enemy's All Elemental DMG Taken by 25% for 10s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — On attack, applies All Elemental RES Down 1%.*

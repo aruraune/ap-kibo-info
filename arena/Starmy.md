@@ -16,14 +16,14 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -70,14 +70,14 @@ Fires a barrage of starlight shots, dealing Light DMG to enemies. Deals addition
 
 **Cooldown in the Kibo Arena:** 8.833 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Starmy exclusive skill damage (small) — 6%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 25% of current ATK of self |
+  | 1 | none | 25% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -111,7 +111,7 @@ Fires a barrage of starlight shots, dealing Light DMG to enemies. Deals addition
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 92% of current ATK of self |
+  | 1 | none | 92% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -148,7 +148,7 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
 
 > Dealing DMG to an enemy has a 30% chance to inflict "Corrosion". While off-field, restores 25 Energy to self every second. "Corrosion": Each second, deals Non-elemental DMG equal to 0.4% of the target's Max HP, 20% of which is True DMG. Lasts 10s, max 20 stacks.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] - Falling Star Cat - chance to apply Corrosion on attack — On attack hit, 30% chance to inject Corrosion into the target*

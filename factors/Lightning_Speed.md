@@ -16,7 +16,7 @@ Increases this Kibo's ATK by 9% and Skill Cooldown Efficiency by 10%.
 
 - **PER_ATK +9%** (攻击_百分比) — `skillsub_attrup` `1001#900`
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **CD_SKILL +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack +5%, Cooldown Reduction +5%*

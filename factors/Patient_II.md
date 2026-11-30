@@ -16,7 +16,7 @@ Each time this Kibo uses a Skill, increases its Healing Bonus by 4% for 10s. Max
 
 > Each time this Kibo uses a Skill, increases its Healing Bonus by 4% for 10s. Max 5 stacks.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Heal - Accumulated Healing II — Each time a skill is used, healing effect +7%, stacks 5 times, lasts 10s;*

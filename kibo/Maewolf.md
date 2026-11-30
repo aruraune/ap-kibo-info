@@ -26,18 +26,18 @@ Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1 - Sand Toss damage — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 81.4% of current ATK of self |
-  | 2 | none | 97.7% of current ATK of self |
-  | 3 | none | 122.2% of current ATK of self |
-  | 4 | none | 146.6% of current ATK of self |
-  | 5 | none | 162.9% of current ATK of self |
+  | 1 | none | 81.4% of current ATK[0] of self |
+  | 2 | none | 97.7% of current ATK[0] of self |
+  | 3 | none | 122.2% of current ATK[0] of self |
+  | 4 | none | 146.6% of current ATK[0] of self |
+  | 5 | none | 162.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -79,11 +79,11 @@ Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 162.9% of current ATK of self |
-  | 2 | none | 195.5% of current ATK of self |
-  | 3 | none | 244.3% of current ATK of self |
-  | 4 | none | 293.2% of current ATK of self |
-  | 5 | none | 325.8% of current ATK of self |
+  | 1 | none | 162.9% of current ATK[0] of self |
+  | 2 | none | 195.5% of current ATK[0] of self |
+  | 3 | none | 244.3% of current ATK[0] of self |
+  | 4 | none | 293.2% of current ATK[0] of self |
+  | 5 | none | 325.8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -182,11 +182,11 @@ Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 162.9% of current ATK of self |
-  | 2 | none | 195.5% of current ATK of self |
-  | 3 | none | 244.3% of current ATK of self |
-  | 4 | none | 293.2% of current ATK of self |
-  | 5 | none | 325.8% of current ATK of self |
+  | 1 | none | 162.9% of current ATK[0] of self |
+  | 2 | none | 195.5% of current ATK[0] of self |
+  | 3 | none | 244.3% of current ATK[0] of self |
+  | 4 | none | 293.2% of current ATK[0] of self |
+  | 5 | none | 325.8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -228,11 +228,11 @@ Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 407.2% of current ATK of self |
-  | 2 | none | 488.6% of current ATK of self |
-  | 3 | none | 610.8% of current ATK of self |
-  | 4 | none | 733% of current ATK of self |
-  | 5 | none | 814.4% of current ATK of self |
+  | 1 | none | 407.2% of current ATK[0] of self |
+  | 2 | none | 488.6% of current ATK[0] of self |
+  | 3 | none | 610.8% of current ATK[0] of self |
+  | 4 | none | 733% of current ATK[0] of self |
+  | 5 | none | 814.4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -274,11 +274,11 @@ Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 108.6% of current ATK of self |
-  | 2 | none | 130.3% of current ATK of self |
-  | 3 | none | 162.9% of current ATK of self |
-  | 4 | none | 195.5% of current ATK of self |
-  | 5 | none | 217.2% of current ATK of self |
+  | 1 | none | 108.6% of current ATK[0] of self |
+  | 2 | none | 130.3% of current ATK[0] of self |
+  | 3 | none | 162.9% of current ATK[0] of self |
+  | 4 | none | 195.5% of current ATK[0] of self |
+  | 5 | none | 217.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -320,11 +320,11 @@ Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 81.4% of current ATK of self |
-  | 2 | none | 97.7% of current ATK of self |
-  | 3 | none | 122.2% of current ATK of self |
-  | 4 | none | 146.6% of current ATK of self |
-  | 5 | none | 162.9% of current ATK of self |
+  | 1 | none | 81.4% of current ATK[0] of self |
+  | 2 | none | 97.7% of current ATK[0] of self |
+  | 3 | none | 122.2% of current ATK[0] of self |
+  | 4 | none | 146.6% of current ATK[0] of self |
+  | 5 | none | 162.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -404,11 +404,11 @@ Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
-  | 2 | none | 35% of current ATK of self |
-  | 3 | none | 35% of current ATK of self |
-  | 4 | none | 35% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
+  | 2 | none | 35% of current ATK[0] of self |
+  | 3 | none | 35% of current ATK[0] of self |
+  | 4 | none | 35% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -423,11 +423,11 @@ Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
-  | 2 | none | 35% of current ATK of self |
-  | 3 | none | 35% of current ATK of self |
-  | 4 | none | 35% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
+  | 2 | none | 35% of current ATK[0] of self |
+  | 3 | none | 35% of current ATK[0] of self |
+  | 4 | none | 35% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -442,11 +442,11 @@ Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
-  | 2 | none | 35% of current ATK of self |
-  | 3 | none | 35% of current ATK of self |
-  | 4 | none | 35% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
+  | 2 | none | 35% of current ATK[0] of self |
+  | 3 | none | 35% of current ATK[0] of self |
+  | 4 | none | 35% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -476,18 +476,18 @@ Repeatedly summons slabs of rock that crush enemies from both sides, dealing Ear
 
 **Cooldown in battle:** 17 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Stone Slab L3 - Pincer damage (Pet) — 35% - Earth Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 25.6% of current ATK of self |
-  | 2 | none | 30.7% of current ATK of self |
-  | 3 | none | 38.3% of current ATK of self |
-  | 4 | none | 46% of current ATK of self |
-  | 5 | none | 51.1% of current ATK of self |
+  | 1 | none | 25.6% of current ATK[0] of self |
+  | 2 | none | 30.7% of current ATK[0] of self |
+  | 3 | none | 38.3% of current ATK[0] of self |
+  | 4 | none | 46% of current ATK[0] of self |
+  | 5 | none | 51.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -529,11 +529,11 @@ Repeatedly summons slabs of rock that crush enemies from both sides, dealing Ear
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 34.1% of current ATK of self |
-  | 2 | none | 40.9% of current ATK of self |
-  | 3 | none | 51.1% of current ATK of self |
-  | 4 | none | 61.4% of current ATK of self |
-  | 5 | none | 68.2% of current ATK of self |
+  | 1 | none | 34.1% of current ATK[0] of self |
+  | 2 | none | 40.9% of current ATK[0] of self |
+  | 3 | none | 51.1% of current ATK[0] of self |
+  | 4 | none | 61.4% of current ATK[0] of self |
+  | 5 | none | 68.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -571,18 +571,18 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] L1 Rock Throw - damage — 35% - Earth Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.9% of current ATK of self |
-  | 2 | none | 26.2% of current ATK of self |
-  | 3 | none | 32.8% of current ATK of self |
-  | 4 | none | 39.3% of current ATK of self |
-  | 5 | none | 43.7% of current ATK of self |
+  | 1 | none | 21.9% of current ATK[0] of self |
+  | 2 | none | 26.2% of current ATK[0] of self |
+  | 3 | none | 32.8% of current ATK[0] of self |
+  | 4 | none | 39.3% of current ATK[0] of self |
+  | 5 | none | 43.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -639,18 +639,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] pet combo skill damage + break bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -701,14 +701,14 @@ Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -780,7 +780,7 @@ When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-e
 
 > When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-elemental DMG equal to 46% of ATK.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Rending Claw — 20% chance on hit to deal additional 10% ATK non-elemental damage*
@@ -802,7 +802,7 @@ When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-e
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 46% of current ATK of self |
+  | 1 | none | 46% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 

@@ -26,7 +26,7 @@ Increases this Kibo's Break Efficiency and attacks enemies, dealing Earth DMG.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -104,11 +104,11 @@ Increases this Kibo's Break Efficiency and attacks enemies, dealing Earth DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 309.3% of current ATK of self |
-  | 2 | none | 371.2% of current ATK of self |
-  | 3 | none | 464% of current ATK of self |
-  | 4 | none | 556.8% of current ATK of self |
-  | 5 | none | 618.6% of current ATK of self |
+  | 1 | none | 309.3% of current ATK[0] of self |
+  | 2 | none | 371.2% of current ATK[0] of self |
+  | 3 | none | 464% of current ATK[0] of self |
+  | 4 | none | 556.8% of current ATK[0] of self |
+  | 5 | none | 618.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -150,11 +150,11 @@ Increases this Kibo's Break Efficiency and attacks enemies, dealing Earth DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 154.7% of current ATK of self |
-  | 2 | none | 185.6% of current ATK of self |
-  | 3 | none | 232% of current ATK of self |
-  | 4 | none | 278.4% of current ATK of self |
-  | 5 | none | 309.3% of current ATK of self |
+  | 1 | none | 154.7% of current ATK[0] of self |
+  | 2 | none | 185.6% of current ATK[0] of self |
+  | 3 | none | 232% of current ATK[0] of self |
+  | 4 | none | 278.4% of current ATK[0] of self |
+  | 5 | none | 309.3% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -279,18 +279,18 @@ Rolls forward and rams enemies, dealing Earth DMG in the area.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Rock Roll - Damage — 35% - Earth Attribute - Physical*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 39.3% of current ATK of self |
-  | 2 | none | 47.2% of current ATK of self |
-  | 3 | none | 59% of current ATK of self |
-  | 4 | none | 70.8% of current ATK of self |
-  | 5 | none | 78.7% of current ATK of self |
+  | 1 | none | 39.3% of current ATK[0] of self |
+  | 2 | none | 47.2% of current ATK[0] of self |
+  | 3 | none | 59% of current ATK[0] of self |
+  | 4 | none | 70.8% of current ATK[0] of self |
+  | 5 | none | 78.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -347,7 +347,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Universal Combo screen shake*
@@ -371,11 +371,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -409,14 +409,14 @@ Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -488,7 +488,7 @@ Increases Earth allies' ATK by 30% of this Kibo's base DEF.
 
 > Increases Earth allies' ATK by 30% of this Kibo's base DEF.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trigger*
@@ -508,7 +508,7 @@ Increases Earth allies' ATK by 30% of this Kibo's base DEF.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -1 (as stored) | 30% of base DEF of self |
+  | 1 | -1 (as stored) | 30% of base DEF[4] of self |
 
   <details><summary>raw data</summary>
 

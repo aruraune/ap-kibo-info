@@ -16,14 +16,14 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires a large water ball at enemies, dealing Water DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Water Attribute) - Damage — 160% - Water Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -68,7 +68,7 @@ Restores HP to allied Kibo on the field, then changes the weather to "Rain". "Ra
 
 > Creates 1 ripple that heals on-field allied Kibo for 50% of this Kibo's ATK, then restores HP equal to 1% of own Max HP every 2s for 10s. Then resonates with the Star Vessel to change the weather to "Overcast Rain" for 30s. "Overcast Rain": Increases Water DMG dealt by all on-field Water Kibo by 30% and applies "Soaked" to all on-field Kibo every second. "Soaked": A general Water effect. Some Kibo can use it to trigger other powerful effects.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] triggers once every 2s — Restore HP*
@@ -89,7 +89,7 @@ Restores HP to allied Kibo on the field, then changes the weather to "Rain". "Ra
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 1% of current Max HP of target |
+  | 1 | none | 1% of current Max HP[0] of target |
 
   <details><summary>raw data</summary>
 
@@ -106,7 +106,7 @@ Restores HP to allied Kibo on the field, then changes the weather to "Rain". "Ra
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 50% of current ATK of self |
+  | 1 | none | 50% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -123,7 +123,7 @@ Restores HP to allied Kibo on the field, then changes the weather to "Rain". "Ra
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of current Max HP of self |
+  | 1 | none | 10% of current Max HP[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -167,7 +167,7 @@ While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the
 
 > While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the field by 20%. When near defeat, restores 300 Energy to allied Water Kibo. While off-field, restores 25 own Energy per second. At the start of combat, also restores 20 own Energy per second for 10s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Tidalest - Energy Full - on death trigger — All allied Water Kibo restore 300 energy*

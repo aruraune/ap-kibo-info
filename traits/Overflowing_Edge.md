@@ -10,7 +10,7 @@ Increases this Kibo's DEF Penetration by 12%.
 
 > Increases this Kibo's DEF Penetration by 12%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Blade — Self gains 20% Defense Penetration*

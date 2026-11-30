@@ -16,14 +16,14 @@ Launches a small homing Fireball that deals Fire DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Final] Fireball-Damage — 20% - Fire attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -51,7 +51,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of current ATK of self |
+  | 1 | none | 17% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -93,7 +93,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of current ATK of self |
+  | 1 | none | 10% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -113,14 +113,14 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -135,7 +135,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -168,14 +168,14 @@ Slams the ground, dealing Fire DMG to enemies and creating a shield that counter
 
 **Cooldown in the Kibo Arena:** 9.15 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Fire Rock Shield Slam Damage — 70%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 522% of current ATK of self |
+  | 1 | none | 522% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -195,7 +195,7 @@ When using a Special Skill, increases DEF of allied Kibo on the field. While off
 
 > When using a Special Skill, increases DEF of allied Kibo on the field by 20% for 5s. While waiting to deploy, restores 25 own Energy per second.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Fire Rock Guard - trigger on ultimate cast*

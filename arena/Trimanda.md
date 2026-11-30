@@ -16,18 +16,18 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Spike - Damage — 20% - Earth Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
-  | 2 | none | 20% of current ATK of self |
-  | 3 | none | 20% of current ATK of self |
-  | 4 | none | 20% of current ATK of self |
-  | 5 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
+  | 2 | none | 20% of current ATK[0] of self |
+  | 3 | none | 20% of current ATK[0] of self |
+  | 4 | none | 20% of current ATK[0] of self |
+  | 5 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -69,11 +69,11 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
-  | 2 | none | 35% of current ATK of self |
-  | 3 | none | 35% of current ATK of self |
-  | 4 | none | 35% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
+  | 2 | none | 35% of current ATK[0] of self |
+  | 3 | none | 35% of current ATK[0] of self |
+  | 4 | none | 35% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -93,14 +93,14 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -118,14 +118,14 @@ Slams the target area, dealing Earth DMG to nearby enemies.
 
 > Slams down on the target area, dealing up to 463% of ATK as Earth DMG to nearby enemies.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Trimanda - Exclusive 2 - Bloodburn Hammer damage — 202%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 463% of current ATK of self |
+  | 1 | none | 463% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -145,7 +145,7 @@ Deals more DMG to enemies under crowd control. Continuously restores this Kibo's
 
 > Deals 40% more DMG to enemies under crowd control. While off-field, restores 25 own Energy per second.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Gladiator Lizard - Suppression — Damage dealt to enemies in a controlled state increases by 38%*

@@ -16,7 +16,7 @@ Every 10s, increases this Kibo's ATK and DEF by 7.5% each for 5s.
 
 > Every 10s, increases this Kibo's ATK and DEF by 7.5% each for 5s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Break - Charge II — [Class Factor] Every 3 times damage is dealt, the next damage's break efficiency increases by 20%*

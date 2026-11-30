@@ -26,7 +26,7 @@ Attacks enemies, dealing Wood DMG. Consumes 1 Wood Mark to inflict "Bind" on ene
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -50,11 +50,11 @@ Attacks enemies, dealing Wood DMG. Consumes 1 Wood Mark to inflict "Bind" on ene
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 315.4% of current ATK of self |
-  | 2 | none | 378.5% of current ATK of self |
-  | 3 | none | 473.1% of current ATK of self |
-  | 4 | none | 567.7% of current ATK of self |
-  | 5 | none | 630.8% of current ATK of self |
+  | 1 | none | 315.4% of current ATK[0] of self |
+  | 2 | none | 378.5% of current ATK[0] of self |
+  | 3 | none | 473.1% of current ATK[0] of self |
+  | 4 | none | 567.7% of current ATK[0] of self |
+  | 5 | none | 630.8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -202,18 +202,18 @@ Summons 3 Flower Cannons nearby. They fire missiles at enemies in several volley
 
 **Cooldown in battle:** 6 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): 500047009*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 4.4% of current ATK of self |
-  | 2 | none | 5.2% of current ATK of self |
-  | 3 | none | 6.6% of current ATK of self |
-  | 4 | none | 7.9% of current ATK of self |
-  | 5 | none | 8.7% of current ATK of self |
+  | 1 | none | 4.4% of current ATK[0] of self |
+  | 2 | none | 5.2% of current ATK[0] of self |
+  | 3 | none | 6.6% of current ATK[0] of self |
+  | 4 | none | 7.9% of current ATK[0] of self |
+  | 5 | none | 8.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -251,18 +251,18 @@ Fires multiple energy missiles in succession, dealing Wood DMG to enemies. On th
 
 **Cooldown in battle:** 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon - five-shot mini tracking - damage*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 2% of current ATK of self |
-  | 2 | none | 2.4% of current ATK of self |
-  | 3 | none | 2.9% of current ATK of self |
-  | 4 | none | 3.5% of current ATK of self |
-  | 5 | none | 3.9% of current ATK of self |
+  | 1 | none | 2% of current ATK[0] of self |
+  | 2 | none | 2.4% of current ATK[0] of self |
+  | 3 | none | 2.9% of current ATK[0] of self |
+  | 4 | none | 3.5% of current ATK[0] of self |
+  | 5 | none | 3.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -304,11 +304,11 @@ Fires multiple energy missiles in succession, dealing Wood DMG to enemies. On th
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21% of current ATK of self |
-  | 2 | none | 25.2% of current ATK of self |
-  | 3 | none | 31.5% of current ATK of self |
-  | 4 | none | 37.8% of current ATK of self |
-  | 5 | none | 42% of current ATK of self |
+  | 1 | none | 21% of current ATK[0] of self |
+  | 2 | none | 25.2% of current ATK[0] of self |
+  | 3 | none | 31.5% of current ATK[0] of self |
+  | 4 | none | 37.8% of current ATK[0] of self |
+  | 5 | none | 42% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -348,18 +348,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Vinewood Sprite - break damage — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -393,14 +393,14 @@ Wood Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -474,7 +474,7 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
 
 > Increases this Kibo's and partner Energy recovery rate by 12%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **SPGETUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*

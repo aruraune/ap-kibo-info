@@ -28,7 +28,7 @@ Creates a field that increases DEF for allies in range. Grants all allies 1 Eart
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -145,11 +145,11 @@ Creates a field that increases DEF for allies in range. Grants all allies 1 Eart
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 15 s | min(18, 3.6 + 0.018 × base DEF of source)% |
-  | 2 | 15 s | min(21.6, 3.6 + 0.0225 × base DEF of source)% |
-  | 3 | 15 s | min(27, 3.6 + 0.02925 × base DEF of source)% |
-  | 4 | 15 s | min(32.4, 3.6 + 0.036 × base DEF of source)% |
-  | 5 | 15 s | min(36, 3.6 + 0.0405 × base DEF of source)% |
+  | 1 | 15 s | min(18, 3.6 + 0.018 × base DEF[4] of source)% |
+  | 2 | 15 s | min(21.6, 3.6 + 0.0225 × base DEF[4] of source)% |
+  | 3 | 15 s | min(27, 3.6 + 0.02925 × base DEF[4] of source)% |
+  | 4 | 15 s | min(32.4, 3.6 + 0.036 × base DEF[4] of source)% |
+  | 5 | 15 s | min(36, 3.6 + 0.0405 × base DEF[4] of source)% |
 
   <details><summary>raw data</summary>
 
@@ -218,18 +218,18 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] L1 Rock Throw - damage — 35% - Earth Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.9% of current ATK of self |
-  | 2 | none | 26.2% of current ATK of self |
-  | 3 | none | 32.8% of current ATK of self |
-  | 4 | none | 39.3% of current ATK of self |
-  | 5 | none | 43.7% of current ATK of self |
+  | 1 | none | 21.9% of current ATK[0] of self |
+  | 2 | none | 26.2% of current ATK[0] of self |
+  | 3 | none | 32.8% of current ATK[0] of self |
+  | 4 | none | 39.3% of current ATK[0] of self |
+  | 5 | none | 43.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -284,7 +284,7 @@ Creates a wave of stored energy, then releases a shockwave that deals Earth DMG 
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
@@ -308,11 +308,11 @@ Creates a wave of stored energy, then releases a shockwave that deals Earth DMG 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.9% of current ATK of self |
-  | 2 | none | 13.1% of current ATK of self |
-  | 3 | none | 16.4% of current ATK of self |
-  | 4 | none | 19.7% of current ATK of self |
-  | 5 | none | 21.9% of current ATK of self |
+  | 1 | none | 10.9% of current ATK[0] of self |
+  | 2 | none | 13.1% of current ATK[0] of self |
+  | 3 | none | 16.4% of current ATK[0] of self |
+  | 4 | none | 19.7% of current ATK[0] of self |
+  | 5 | none | 21.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -337,11 +337,11 @@ Creates a wave of stored energy, then releases a shockwave that deals Earth DMG 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 8.7% of current ATK of self |
-  | 2 | none | 10.5% of current ATK of self |
-  | 3 | none | 13.1% of current ATK of self |
-  | 4 | none | 15.7% of current ATK of self |
-  | 5 | none | 17.5% of current ATK of self |
+  | 1 | none | 8.7% of current ATK[0] of self |
+  | 2 | none | 10.5% of current ATK[0] of self |
+  | 3 | none | 13.1% of current ATK[0] of self |
+  | 4 | none | 15.7% of current ATK[0] of self |
+  | 5 | none | 17.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -381,18 +381,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -426,14 +426,14 @@ Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -505,7 +505,7 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 
 > This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other elements.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **FIRE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fire damage taken increased 30% — Fire damage taken increased 30%*

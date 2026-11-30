@@ -26,18 +26,18 @@ Attacks enemies for Dark DMG and increases their Dark DMG Taken.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Owlnighter Night Cat Owl Shadow Slam Damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 189.4% of current ATK of self |
-  | 2 | none | 227.3% of current ATK of self |
-  | 3 | none | 284.1% of current ATK of self |
-  | 4 | none | 341% of current ATK of self |
-  | 5 | none | 378.8% of current ATK of self |
+  | 1 | none | 189.4% of current ATK[0] of self |
+  | 2 | none | 227.3% of current ATK[0] of self |
+  | 3 | none | 284.1% of current ATK[0] of self |
+  | 4 | none | 341% of current ATK[0] of self |
+  | 5 | none | 378.8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -62,11 +62,11 @@ Attacks enemies for Dark DMG and increases their Dark DMG Taken.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | max(-750, -150 − 40% of base MASTERY of source) |
-  | 2 | 16 s | max(-900, -150 − 50% of base MASTERY of source) |
-  | 3 | 16 s | max(-1130, -150 − 65.33% of base MASTERY of source) |
-  | 4 | 16 s | max(-1350, -150 − 80% of base MASTERY of source) |
-  | 5 | 16 s | max(-1500, -150 − 90% of base MASTERY of source) |
+  | 1 | 16 s | max(-750, -150 − 40% of base MASTERY[4] of source) |
+  | 2 | 16 s | max(-900, -150 − 50% of base MASTERY[4] of source) |
+  | 3 | 16 s | max(-1130, -150 − 65.33% of base MASTERY[4] of source) |
+  | 4 | 16 s | max(-1350, -150 − 80% of base MASTERY[4] of source) |
+  | 5 | 16 s | max(-1500, -150 − 90% of base MASTERY[4] of source) |
 
   <details><summary>raw data</summary>
 
@@ -108,11 +108,11 @@ Attacks enemies for Dark DMG and increases their Dark DMG Taken.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 210.5% of current ATK of self |
-  | 2 | none | 252.6% of current ATK of self |
-  | 3 | none | 315.7% of current ATK of self |
-  | 4 | none | 378.8% of current ATK of self |
-  | 5 | none | 420.9% of current ATK of self |
+  | 1 | none | 210.5% of current ATK[0] of self |
+  | 2 | none | 252.6% of current ATK[0] of self |
+  | 3 | none | 315.7% of current ATK[0] of self |
+  | 4 | none | 378.8% of current ATK[0] of self |
+  | 5 | none | 420.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -279,7 +279,7 @@ Summons an array of dark lasers above the enemy, dealing Dark DMG.
 
 **Cooldown in battle:** 18 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (extremely strong and extremely long)*
@@ -303,11 +303,11 @@ Summons an array of dark lasers above the enemy, dealing Dark DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 85.2% of current ATK of self |
-  | 2 | none | 102.3% of current ATK of self |
-  | 3 | none | 127.8% of current ATK of self |
-  | 4 | none | 153.4% of current ATK of self |
-  | 5 | none | 170.4% of current ATK of self |
+  | 1 | none | 85.2% of current ATK[0] of self |
+  | 2 | none | 102.3% of current ATK[0] of self |
+  | 3 | none | 127.8% of current ATK[0] of self |
+  | 4 | none | 153.4% of current ATK[0] of self |
+  | 5 | none | 170.4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -362,18 +362,18 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Dark Soul Shadow - Damage — 35% - Dark attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of current ATK of self |
-  | 2 | none | 8.7% of current ATK of self |
-  | 3 | none | 10.9% of current ATK of self |
-  | 4 | none | 13.1% of current ATK of self |
-  | 5 | none | 14.6% of current ATK of self |
+  | 1 | none | 7.3% of current ATK[0] of self |
+  | 2 | none | 8.7% of current ATK[0] of self |
+  | 3 | none | 10.9% of current ATK[0] of self |
+  | 4 | none | 13.1% of current ATK[0] of self |
+  | 5 | none | 14.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -430,18 +430,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Nyahoo Combo Skill (Break) Damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -477,7 +477,7 @@ Dismounts on activation. Leaps high and crashes down at the target location, dea
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
@@ -510,7 +510,7 @@ Dismounts on activation. Leaps high and crashes down at the target location, dea
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 977.3% of current ATK of self |
+  | 1 | none | 977.3% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -663,7 +663,7 @@ When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-e
 
 > When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-elemental DMG equal to 46% of ATK.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Rending Claw — 20% chance on hit to deal additional 10% ATK non-elemental damage*
@@ -685,7 +685,7 @@ When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-e
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 46% of current ATK of self |
+  | 1 | none | 46% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 

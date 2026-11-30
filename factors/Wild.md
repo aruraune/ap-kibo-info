@@ -12,7 +12,7 @@ Increases this Kibo's Kibo Special Skill DMG by 37.5%. Using a Kibo Special Skil
 
 > Increases this Kibo's Kibo Special Skill DMG by 37.5%. Using a Kibo Special Skill consumes 4% of current HP.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Skill damage increased by 15%; casting a skill consumes 4% of current HP*
@@ -34,7 +34,7 @@ Increases this Kibo's Kibo Special Skill DMG by 37.5%. Using a Kibo Special Skil
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | -4% of current Max HP of target |
+  | 1 | none | -4% of current Max HP[0] of target |
 
   <details><summary>raw data</summary>
 

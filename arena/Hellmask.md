@@ -16,14 +16,14 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Fireball (Dark) - damage — 20% - Dark - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -65,7 +65,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -96,14 +96,14 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 
 > Detonates energy around self, dashes forward, and slashes enemies for up to 341% of ATK as Dark DMG. Finishes by detonating nearby flames for up to 121% of ATK as Dark DMG and increasing enemy Dark DMG Taken by 20% for 16s. On hit, if the enemy has at least 10 stacks of "Corrosion", removes all "Corrosion" stacks and deals DMG equal to 25% of the target's Max HP. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s).
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Dash Damage*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 84% of current ATK of self |
+  | 1 | none | 84% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -137,7 +137,7 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 121% of current ATK of self |
+  | 1 | none | 121% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -167,7 +167,7 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 68% of current ATK of self |
+  | 1 | none | 68% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -184,7 +184,7 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 121% of current ATK of self |
+  | 1 | none | 121% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -304,7 +304,7 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 25% of current Max HP of self |
+  | 1 | none | 25% of current Max HP[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -347,7 +347,7 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 62% of current ATK of self |
+  | 1 | none | 62% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -364,7 +364,7 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -384,7 +384,7 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
 
 > On hit, has a 30% chance to inflict 1 stack of "Corrosion" on enemies. While off-field, restores 25 own Energy per second. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (lasts 10s, max 20 stacks).
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] - chance to apply Corrosion on attack — On attack hit, 30% chance to inject Corrosion into the target*

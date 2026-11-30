@@ -16,7 +16,7 @@ Every 10 times this Kibo deals DMG, increases its ATK by 13.1% for 8s. Does not 
 
 > Every 10 times this Kibo deals DMG, increases its ATK by 13.1% for 8s. Does not stack.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): After triggering Break, ATK increases by 30%, lasts until the end of battle, does not stack*

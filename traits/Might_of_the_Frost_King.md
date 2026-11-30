@@ -10,7 +10,7 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
 
 > When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases enemy Ice DMG Taken by 0.5% (max 5 stacks, lasts 16s). The increase rises by 0.2% per 100 of this Kibo's base EX Power, up to 2.7%. At 5 stacks, inflicts "Freeze", preventing the enemy from acting for 2s (Cooldown: 30s per enemy).
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Glacier Curse - Trigger*
@@ -35,7 +35,7 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(-270, -50 − 14.67% of base MASTERY of source) |
+  | 1 | 16 s | min(-270, -50 − 14.67% of base MASTERY[4] of source) |
 
   <details><summary>raw data</summary>
 

@@ -16,14 +16,14 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -68,7 +68,7 @@ Dashes forward and calls down lightning, dealing Lightning DMG.
 
 > Charges forward 3 times, dealing Lightning DMG equal to 144% of ATK per 1 charge. Then channels lightning to attack enemies ahead, dealing up to 537% of ATK as Lightning DMG.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Special** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Untargetable State*
@@ -88,7 +88,7 @@ Dashes forward and calls down lightning, dealing Lightning DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 144% of current ATK of self |
+  | 1 | none | 144% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -118,7 +118,7 @@ Dashes forward and calls down lightning, dealing Lightning DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 537% of current ATK of self |
+  | 1 | none | 537% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -165,7 +165,7 @@ Dashes forward and calls down lightning, dealing Lightning DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of current ATK of self |
+  | 1 | none | 70% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -185,7 +185,7 @@ On first deployment, increases own CRIT Rate and CRIT DMG.
 
 > On first deployment, increases own CRIT Rate by 10% and CRIT DMG by 20% for 15s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Thunderfeather Beast trait trigger*

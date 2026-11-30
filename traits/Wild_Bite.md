@@ -10,7 +10,7 @@ Grants this Kibo 7% Lifesteal.
 
 > Grants this Kibo 7% Lifesteal.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **LEECH flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Vampiric Fang — Own lifesteal increased by 15%*

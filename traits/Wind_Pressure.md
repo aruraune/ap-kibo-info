@@ -10,7 +10,7 @@ After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and part
 
 > After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and partner by 9% for 8s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wind Pressure — After using a skill, self and partner gain small Wind attribute damage increase.*

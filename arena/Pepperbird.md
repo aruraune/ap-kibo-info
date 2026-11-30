@@ -16,14 +16,14 @@ Launches a small homing Fireball that deals Fire DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Final] Fireball-Damage — 20% - Fire attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -51,7 +51,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of current ATK of self |
+  | 1 | none | 17% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -93,7 +93,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of current ATK of self |
+  | 1 | none | 10% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -113,14 +113,14 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -135,7 +135,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -166,14 +166,14 @@ Deals Fire DMG to enemies and increases their Fire DMG Taken.
 
 > Pounces forward after enemies, gathering the flames within and igniting them in a flash. The explosion deals Fire DMG equal to 434% of ATK to enemies and increases the Fire DMG they take by 20% for 16s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Ultimate Damage - Explosion — 70%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 434% of current ATK of self |
+  | 1 | none | 434% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -210,7 +210,7 @@ After using a Kibo Special Skill, restores Deployment Cost. While off-field, con
 
 > After using a Kibo Special Skill, restores 1 Deployment Cost, up to 5 per 1 battle. While waiting to be deployed, restores 25 Energy to self every second. At the start of battle, restores an additional 20 Energy to self every second for 10s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Surprise Attack - (Opening) Restores energy per second while in hand — 30 points per second, lasting 10s*

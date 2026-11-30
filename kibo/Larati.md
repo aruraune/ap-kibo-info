@@ -26,7 +26,7 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
 
 **Cooldown in battle:** 30 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
@@ -141,11 +141,11 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 363.4% of current ATK of self |
-  | 2 | none | 436.1% of current ATK of self |
-  | 3 | none | 545.1% of current ATK of self |
-  | 4 | none | 654.1% of current ATK of self |
-  | 5 | none | 726.8% of current ATK of self |
+  | 1 | none | 363.4% of current ATK[0] of self |
+  | 2 | none | 436.1% of current ATK[0] of self |
+  | 3 | none | 545.1% of current ATK[0] of self |
+  | 4 | none | 654.1% of current ATK[0] of self |
+  | 5 | none | 726.8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -170,11 +170,11 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | max(-750, -150 − 23.08% of base ATK of source) |
-  | 2 | 16 s | max(-900, -150 − 28.85% of base ATK of source) |
-  | 3 | 16 s | max(-1130, -150 − 37.69% of base ATK of source) |
-  | 4 | 16 s | max(-1350, -150 − 46.15% of base ATK of source) |
-  | 5 | 16 s | max(-1500, -150 − 51.92% of base ATK of source) |
+  | 1 | 16 s | max(-750, -150 − 23.08% of base ATK[4] of source) |
+  | 2 | 16 s | max(-900, -150 − 28.85% of base ATK[4] of source) |
+  | 3 | 16 s | max(-1130, -150 − 37.69% of base ATK[4] of source) |
+  | 4 | 16 s | max(-1350, -150 − 46.15% of base ATK[4] of source) |
+  | 5 | 16 s | max(-1500, -150 − 51.92% of base ATK[4] of source) |
 
   <details><summary>raw data</summary>
 
@@ -214,7 +214,7 @@ Launches small Thunder Balls in quick succession over 2 volleys, dealing Lightni
 
 **Cooldown in battle:** 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Count Trigger*
@@ -294,11 +294,11 @@ Launches small Thunder Balls in quick succession over 2 volleys, dealing Lightni
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 5.8% of current ATK of self |
-  | 2 | none | 7% of current ATK of self |
-  | 3 | none | 8.7% of current ATK of self |
-  | 4 | none | 10.5% of current ATK of self |
-  | 5 | none | 11.7% of current ATK of self |
+  | 1 | none | 5.8% of current ATK[0] of self |
+  | 2 | none | 7% of current ATK[0] of self |
+  | 3 | none | 8.7% of current ATK[0] of self |
+  | 4 | none | 10.5% of current ATK[0] of self |
+  | 5 | none | 11.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -357,18 +357,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Co-op skill damage + break gauge depletion*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -464,7 +464,7 @@ After using a Kibo Special Skill, increases Lightning allies' CRIT DMG by 22% fo
 
 > After using a Kibo Special Skill, increases Lightning allies' CRIT DMG by 22% for 16s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): After casting a special skill, all Electric-attribute allies in the team gain +15% crit damage for 16s;*

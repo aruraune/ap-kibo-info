@@ -26,7 +26,7 @@ Fires starlight shots, dealing Light DMG to enemies. Consumes 1 Light Mark to de
 
 **Cooldown in battle:** 18 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -304,11 +304,11 @@ Fires starlight shots, dealing Light DMG to enemies. Consumes 1 Light Mark to de
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 81.4% of current ATK of self |
-  | 2 | none | 97.7% of current ATK of self |
-  | 3 | none | 122.2% of current ATK of self |
-  | 4 | none | 146.6% of current ATK of self |
-  | 5 | none | 162.9% of current ATK of self |
+  | 1 | none | 81.4% of current ATK[0] of self |
+  | 2 | none | 97.7% of current ATK[0] of self |
+  | 3 | none | 122.2% of current ATK[0] of self |
+  | 4 | none | 146.6% of current ATK[0] of self |
+  | 5 | none | 162.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -333,11 +333,11 @@ Fires starlight shots, dealing Light DMG to enemies. Consumes 1 Light Mark to de
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of current ATK of self |
-  | 2 | none | 70% of current ATK of self |
-  | 3 | none | 70% of current ATK of self |
-  | 4 | none | 70% of current ATK of self |
-  | 5 | none | 70% of current ATK of self |
+  | 1 | none | 70% of current ATK[0] of self |
+  | 2 | none | 70% of current ATK[0] of self |
+  | 3 | none | 70% of current ATK[0] of self |
+  | 4 | none | 70% of current ATK[0] of self |
+  | 5 | none | 70% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -352,11 +352,11 @@ Fires starlight shots, dealing Light DMG to enemies. Consumes 1 Light Mark to de
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 488.6% of current ATK of self |
-  | 2 | none | 586.4% of current ATK of self |
-  | 3 | none | 733% of current ATK of self |
-  | 4 | none | 879.6% of current ATK of self |
-  | 5 | none | 977.3% of current ATK of self |
+  | 1 | none | 488.6% of current ATK[0] of self |
+  | 2 | none | 586.4% of current ATK[0] of self |
+  | 3 | none | 733% of current ATK[0] of self |
+  | 4 | none | 879.6% of current ATK[0] of self |
+  | 5 | none | 977.3% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -523,7 +523,7 @@ Rains down beams of light, dealing Light DMG.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Freeze Frame** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Light attribute] - freeze frame - 2f — [Final]*
@@ -564,11 +564,11 @@ Rains down beams of light, dealing Light DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 52.4% of current ATK of self |
-  | 2 | none | 62.9% of current ATK of self |
-  | 3 | none | 78.7% of current ATK of self |
-  | 4 | none | 94.4% of current ATK of self |
-  | 5 | none | 104.9% of current ATK of self |
+  | 1 | none | 52.4% of current ATK[0] of self |
+  | 2 | none | 62.9% of current ATK[0] of self |
+  | 3 | none | 78.7% of current ATK[0] of self |
+  | 4 | none | 94.4% of current ATK[0] of self |
+  | 5 | none | 104.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -606,18 +606,18 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] - Kibo damage - light orb*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.9% of current ATK of self |
-  | 2 | none | 26.2% of current ATK of self |
-  | 3 | none | 32.8% of current ATK of self |
-  | 4 | none | 39.3% of current ATK of self |
-  | 5 | none | 43.7% of current ATK of self |
+  | 1 | none | 21.9% of current ATK[0] of self |
+  | 2 | none | 26.2% of current ATK[0] of self |
+  | 3 | none | 32.8% of current ATK[0] of self |
+  | 4 | none | 39.3% of current ATK[0] of self |
+  | 5 | none | 43.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -674,18 +674,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Kirami combo damage*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -892,11 +892,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of current ATK of self |
-  | 2 | none | 70% of current ATK of self |
-  | 3 | none | 70% of current ATK of self |
-  | 4 | none | 70% of current ATK of self |
-  | 5 | none | 70% of current ATK of self |
+  | 1 | none | 70% of current ATK[0] of self |
+  | 2 | none | 70% of current ATK[0] of self |
+  | 3 | none | 70% of current ATK[0] of self |
+  | 4 | none | 70% of current ATK[0] of self |
+  | 5 | none | 70% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -911,11 +911,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of current ATK of self |
-  | 2 | none | 70% of current ATK of self |
-  | 3 | none | 70% of current ATK of self |
-  | 4 | none | 70% of current ATK of self |
-  | 5 | none | 70% of current ATK of self |
+  | 1 | none | 70% of current ATK[0] of self |
+  | 2 | none | 70% of current ATK[0] of self |
+  | 3 | none | 70% of current ATK[0] of self |
+  | 4 | none | 70% of current ATK[0] of self |
+  | 5 | none | 70% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -1002,11 +1002,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of current ATK of self |
-  | 2 | none | 70% of current ATK of self |
-  | 3 | none | 70% of current ATK of self |
-  | 4 | none | 70% of current ATK of self |
-  | 5 | none | 70% of current ATK of self |
+  | 1 | none | 70% of current ATK[0] of self |
+  | 2 | none | 70% of current ATK[0] of self |
+  | 3 | none | 70% of current ATK[0] of self |
+  | 4 | none | 70% of current ATK[0] of self |
+  | 5 | none | 70% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -1030,14 +1030,14 @@ Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -1109,7 +1109,7 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
 
 > Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlight" adds 3 starlight projectiles when using a Kibo Special Skill. After using the Kibo Special Skill, removes all "Starlight".
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight (small) - encapsulation — Contains 3 buffs*

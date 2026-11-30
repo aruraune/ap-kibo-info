@@ -16,14 +16,14 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame bullet (Dark attribute) - damage — 160%-Dark attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -70,14 +70,14 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 
 **Cooldown in the Kibo Arena:** 6 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Bat - Rapid Triple Claw - Claw Strike 1 (pet) — 30% ATK, knockback 2*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 63% of current ATK of self |
+  | 1 | none | 63% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -137,7 +137,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 146% of current ATK of self |
+  | 1 | none | 146% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -180,7 +180,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 78% of current ATK of self |
+  | 1 | none | 78% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -262,7 +262,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 15% of current ATK of self |
+  | 1 | none | 15% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -290,7 +290,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 15% of current ATK of self |
+  | 1 | none | 15% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -305,7 +305,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 15% of current ATK of self |
+  | 1 | none | 15% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -333,7 +333,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of current ATK of self |
+  | 1 | none | 70% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -364,7 +364,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 
 > Increases own ATK by 0.3% for every 1% HP lost. While off-field, restores 25 Energy to self every second. When dealing Dark DMG to an enemy, inflicts 1 stack of "Corrosion" on self and enemy. "Corrosion": Each second, deals Non-elemental DMG equal to 0.4% of the target's Max HP, 20% of which is True DMG. Lasts 10s, max 20 stacks.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): Wing of the Timid Shadow - gains attack each second based on HP*

@@ -16,14 +16,14 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ice Spike - Damage — 20% - Ice Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires an Ice Spear at enemies, dealing Ice DMG on hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Ice Attribute) - Damage — 160% - Ice Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -68,7 +68,7 @@ Attacks with ice pillars multiple times, dealing Ice DMG and inflicting "Freeze"
 
 > Conjures an Ice Pillar Tempest and fires 3 waves of pillars. Each wave deals Ice DMG equal to 24% of ATK 9 times. Then fires a giant ice pillar, dealing Ice DMG equal to 137% of ATK and inflicting "Freeze" for 3s on enemies hit. When the giant pillar bursts, it deals Ice DMG equal to 152% of ATK. "Freeze": The target cannot act.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Freeze Frame** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Great Wolf Ur - big bullet freeze frame — Freeze*
@@ -101,7 +101,7 @@ Attacks with ice pillars multiple times, dealing Ice DMG and inflicting "Freeze"
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 24% of current ATK of self |
+  | 1 | none | 24% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -144,7 +144,7 @@ Attacks with ice pillars multiple times, dealing Ice DMG and inflicting "Freeze"
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 137% of current ATK of self |
+  | 1 | none | 137% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -189,7 +189,7 @@ Attacks with ice pillars multiple times, dealing Ice DMG and inflicting "Freeze"
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 152% of current ATK of self |
+  | 1 | none | 152% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -209,7 +209,7 @@ Continuously restores this Kibo's Energy while off-field. Dealing DMG to enemies
 
 > While off-field, restores 25 Energy to self every second. Dealing DMG to an enemy inflicts 1 stack of "Frostbite". "Frostbite": Reduces the bearer's Healing Received by 1.6% per 1 stack. Lasts 12s, max 50 stacks.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Ur - Wolf God Descent - attack trigger — Apply 1 stack of Chill to the target*

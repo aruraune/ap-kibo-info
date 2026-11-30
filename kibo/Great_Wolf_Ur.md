@@ -26,7 +26,7 @@ Fires several Ice Pillars at the target enemy, dealing Ice DMG and inflicting "F
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **ICE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ice element damage bonus increased by 1 — Ice element damage increased by [4.5%], lasting 16s*
@@ -124,11 +124,11 @@ Fires several Ice Pillars at the target enemy, dealing Ice DMG and inflicting "F
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 45.2% of current ATK of self |
-  | 2 | none | 54.3% of current ATK of self |
-  | 3 | none | 67.9% of current ATK of self |
-  | 4 | none | 81.4% of current ATK of self |
-  | 5 | none | 90.5% of current ATK of self |
+  | 1 | none | 45.2% of current ATK[0] of self |
+  | 2 | none | 54.3% of current ATK[0] of self |
+  | 3 | none | 67.9% of current ATK[0] of self |
+  | 4 | none | 81.4% of current ATK[0] of self |
+  | 5 | none | 90.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -204,11 +204,11 @@ Fires several Ice Pillars at the target enemy, dealing Ice DMG and inflicting "F
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 162.9% of current ATK of self |
-  | 2 | none | 195.5% of current ATK of self |
-  | 3 | none | 244.3% of current ATK of self |
-  | 4 | none | 293.2% of current ATK of self |
-  | 5 | none | 325.8% of current ATK of self |
+  | 1 | none | 162.9% of current ATK[0] of self |
+  | 2 | none | 195.5% of current ATK[0] of self |
+  | 3 | none | 244.3% of current ATK[0] of self |
+  | 4 | none | 293.2% of current ATK[0] of self |
+  | 5 | none | 325.8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -269,11 +269,11 @@ Fires several Ice Pillars at the target enemy, dealing Ice DMG and inflicting "F
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 244.3% of current ATK of self |
-  | 2 | none | 293.2% of current ATK of self |
-  | 3 | none | 366.5% of current ATK of self |
-  | 4 | none | 439.8% of current ATK of self |
-  | 5 | none | 488.6% of current ATK of self |
+  | 1 | none | 244.3% of current ATK[0] of self |
+  | 2 | none | 293.2% of current ATK[0] of self |
+  | 3 | none | 366.5% of current ATK[0] of self |
+  | 4 | none | 439.8% of current ATK[0] of self |
+  | 5 | none | 488.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -330,18 +330,18 @@ Fires several ice pillars at the target, dealing Ice DMG.
 
 **Cooldown in battle:** 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ice Spear Barrage - damage — 17% - Ice attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17.5% of current ATK of self |
-  | 2 | none | 21% of current ATK of self |
-  | 3 | none | 26.2% of current ATK of self |
-  | 4 | none | 31.5% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 17.5% of current ATK[0] of self |
+  | 2 | none | 21% of current ATK[0] of self |
+  | 3 | none | 26.2% of current ATK[0] of self |
+  | 4 | none | 31.5% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -379,18 +379,18 @@ Fires a continuous, long beam at enemies while also launching ice pillars. Both 
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Super Ice Laser - base damage — 35%-ice attribute*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 18.4% of current ATK of self |
-  | 2 | none | 22% of current ATK of self |
-  | 3 | none | 27.5% of current ATK of self |
-  | 4 | none | 33% of current ATK of self |
-  | 5 | none | 36.7% of current ATK of self |
+  | 1 | none | 18.4% of current ATK[0] of self |
+  | 2 | none | 22% of current ATK[0] of self |
+  | 3 | none | 27.5% of current ATK[0] of self |
+  | 4 | none | 33% of current ATK[0] of self |
+  | 5 | none | 36.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -415,11 +415,11 @@ Fires a continuous, long beam at enemies while also launching ice pillars. Both 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.9% of current ATK of self |
-  | 2 | none | 13.1% of current ATK of self |
-  | 3 | none | 16.3% of current ATK of self |
-  | 4 | none | 19.6% of current ATK of self |
-  | 5 | none | 21.8% of current ATK of self |
+  | 1 | none | 10.9% of current ATK[0] of self |
+  | 2 | none | 13.1% of current ATK[0] of self |
+  | 3 | none | 16.3% of current ATK[0] of self |
+  | 4 | none | 19.6% of current ATK[0] of self |
+  | 5 | none | 21.8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -459,18 +459,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -510,14 +510,14 @@ Ice Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -543,14 +543,14 @@ id `700106`
 
 **Cooldown in battle:** 2 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -606,7 +606,7 @@ Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases
 
 > Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases ATK by 1% (max 6 stacks, lasts 40s).
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wolf God Descent - main buff*

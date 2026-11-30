@@ -10,7 +10,7 @@ Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% fo
 
 > Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% for 5s, up to 7%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Rippling Waves — Each time damage is dealt, increases the whole team's Water and Ice DMG by 0.25%, up to 25%.*

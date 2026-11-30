@@ -26,7 +26,7 @@ Rains ice pillars ahead, dealing Ice DMG to enemies in range and deploying an ar
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
@@ -126,11 +126,11 @@ Rains ice pillars ahead, dealing Ice DMG to enemies in range and deploying an ar
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 285% of current ATK of self |
-  | 2 | none | 342% of current ATK of self |
-  | 3 | none | 427.6% of current ATK of self |
-  | 4 | none | 513.1% of current ATK of self |
-  | 5 | none | 570.1% of current ATK of self |
+  | 1 | none | 285% of current ATK[0] of self |
+  | 2 | none | 342% of current ATK[0] of self |
+  | 3 | none | 427.6% of current ATK[0] of self |
+  | 4 | none | 513.1% of current ATK[0] of self |
+  | 5 | none | 570.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -172,11 +172,11 @@ Rains ice pillars ahead, dealing Ice DMG to enemies in range and deploying an ar
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 131.6% of current ATK of self |
-  | 2 | none | 157.9% of current ATK of self |
-  | 3 | none | 197.3% of current ATK of self |
-  | 4 | none | 236.8% of current ATK of self |
-  | 5 | none | 263.1% of current ATK of self |
+  | 1 | none | 131.6% of current ATK[0] of self |
+  | 2 | none | 157.9% of current ATK[0] of self |
+  | 3 | none | 197.3% of current ATK[0] of self |
+  | 4 | none | 236.8% of current ATK[0] of self |
+  | 5 | none | 263.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -201,11 +201,11 @@ Rains ice pillars ahead, dealing Ice DMG to enemies in range and deploying an ar
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 855.1% of current ATK of self |
-  | 2 | none | 1026.1% of current ATK of self |
-  | 3 | none | 1282.7% of current ATK of self |
-  | 4 | none | 1539.2% of current ATK of self |
-  | 5 | none | 1710.2% of current ATK of self |
+  | 1 | none | 855.1% of current ATK[0] of self |
+  | 2 | none | 1026.1% of current ATK[0] of self |
+  | 3 | none | 1282.7% of current ATK[0] of self |
+  | 4 | none | 1539.2% of current ATK[0] of self |
+  | 5 | none | 1710.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -230,11 +230,11 @@ Rains ice pillars ahead, dealing Ice DMG to enemies in range and deploying an ar
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 15% of current ATK of self |
-  | 2 | none | 15% of current ATK of self |
-  | 3 | none | 15% of current ATK of self |
-  | 4 | none | 15% of current ATK of self |
-  | 5 | none | 15% of current ATK of self |
+  | 1 | none | 15% of current ATK[0] of self |
+  | 2 | none | 15% of current ATK[0] of self |
+  | 3 | none | 15% of current ATK[0] of self |
+  | 4 | none | 15% of current ATK[0] of self |
+  | 5 | none | 15% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -249,11 +249,11 @@ Rains ice pillars ahead, dealing Ice DMG to enemies in range and deploying an ar
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | max(-1500, -500 − 2% of base MASTERY of source) |
-  | 2 | 16 s | max(-1500, -500 − 2% of base MASTERY of source) |
-  | 3 | 16 s | max(-1500, -500 − 2% of base MASTERY of source) |
-  | 4 | 16 s | max(-1500, -500 − 2% of base MASTERY of source) |
-  | 5 | 16 s | max(-1500, -500 − 2% of base MASTERY of source) |
+  | 1 | 16 s | max(-1500, -500 − 2% of base MASTERY[4] of source) |
+  | 2 | 16 s | max(-1500, -500 − 2% of base MASTERY[4] of source) |
+  | 3 | 16 s | max(-1500, -500 − 2% of base MASTERY[4] of source) |
+  | 4 | 16 s | max(-1500, -500 − 2% of base MASTERY[4] of source) |
+  | 5 | 16 s | max(-1500, -500 − 2% of base MASTERY[4] of source) |
 
   <details><summary>raw data</summary>
 
@@ -302,18 +302,18 @@ Fires multiple Ice Pillars at enemies, dealing Ice DMG on hit.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ice Spike - Damage — 35% - Ice attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of current ATK of self |
-  | 2 | none | 8.7% of current ATK of self |
-  | 3 | none | 10.9% of current ATK of self |
-  | 4 | none | 13.1% of current ATK of self |
-  | 5 | none | 14.6% of current ATK of self |
+  | 1 | none | 7.3% of current ATK[0] of self |
+  | 2 | none | 8.7% of current ATK[0] of self |
+  | 3 | none | 10.9% of current ATK[0] of self |
+  | 4 | none | 13.1% of current ATK[0] of self |
+  | 5 | none | 14.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -351,18 +351,18 @@ Fires a continuous, long beam at enemies, dealing Ice DMG on hit.
 
 **Cooldown in battle:** 16 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ice Laser - Damage — 35%-ice attribute-physical*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.3% of current ATK of self |
-  | 2 | none | 25.6% of current ATK of self |
-  | 3 | none | 32% of current ATK of self |
-  | 4 | none | 38.3% of current ATK of self |
-  | 5 | none | 42.6% of current ATK of self |
+  | 1 | none | 21.3% of current ATK[0] of self |
+  | 2 | none | 25.6% of current ATK[0] of self |
+  | 3 | none | 32% of current ATK[0] of self |
+  | 4 | none | 38.3% of current ATK[0] of self |
+  | 5 | none | 42.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -419,18 +419,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -470,14 +470,14 @@ Ice Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -503,14 +503,14 @@ id `700106`
 
 **Cooldown in battle:** 2 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -566,7 +566,7 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
 
 > When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases enemy Ice DMG Taken by 0.5% (max 5 stacks, lasts 16s). The increase rises by 0.2% per 100 of this Kibo's base EX Power, up to 2.7%. At 5 stacks, inflicts "Freeze", preventing the enemy from acting for 2s (Cooldown: 30s per enemy).
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Glacier Curse - Trigger*
@@ -591,7 +591,7 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(-270, -50 − 14.67% of base MASTERY of source) |
+  | 1 | 16 s | min(-270, -50 − 14.67% of base MASTERY[4] of source) |
 
   <details><summary>raw data</summary>
 
@@ -628,7 +628,7 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
 > Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dragon Bloodline — Attack and HP increased by 20%*

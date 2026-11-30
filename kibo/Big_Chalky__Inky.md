@@ -26,7 +26,7 @@ Deals Dark DMG to enemies multiple times and reduces their ATK.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
@@ -105,11 +105,11 @@ Deals Dark DMG to enemies multiple times and reduces their ATK.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 219.6% of current ATK of self |
-  | 2 | none | 263.6% of current ATK of self |
-  | 3 | none | 329.5% of current ATK of self |
-  | 4 | none | 395.4% of current ATK of self |
-  | 5 | none | 439.3% of current ATK of self |
+  | 1 | none | 219.6% of current ATK[0] of self |
+  | 2 | none | 263.6% of current ATK[0] of self |
+  | 3 | none | 329.5% of current ATK[0] of self |
+  | 4 | none | 395.4% of current ATK[0] of self |
+  | 5 | none | 439.3% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -168,18 +168,18 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Dark Soul Shadow - Damage — 35% - Dark attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of current ATK of self |
-  | 2 | none | 8.7% of current ATK of self |
-  | 3 | none | 10.9% of current ATK of self |
-  | 4 | none | 13.1% of current ATK of self |
-  | 5 | none | 14.6% of current ATK of self |
+  | 1 | none | 7.3% of current ATK[0] of self |
+  | 2 | none | 8.7% of current ATK[0] of self |
+  | 3 | none | 10.9% of current ATK[0] of self |
+  | 4 | none | 13.1% of current ATK[0] of self |
+  | 5 | none | 14.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -234,7 +234,7 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
 
 **Cooldown in battle:** 3 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (very weak)*
@@ -258,11 +258,11 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 2.2% of current ATK of self |
-  | 2 | none | 2.6% of current ATK of self |
-  | 3 | none | 3.3% of current ATK of self |
-  | 4 | none | 3.9% of current ATK of self |
-  | 5 | none | 4.4% of current ATK of self |
+  | 1 | none | 2.2% of current ATK[0] of self |
+  | 2 | none | 2.6% of current ATK[0] of self |
+  | 3 | none | 3.3% of current ATK[0] of self |
+  | 4 | none | 3.9% of current ATK[0] of self |
+  | 5 | none | 4.4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -322,11 +322,11 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 4.4% of current ATK of source |
-  | 2 | none | 5.2% of current ATK of source |
-  | 3 | none | 6.6% of current ATK of source |
-  | 4 | none | 7.9% of current ATK of source |
-  | 5 | none | 8.7% of current ATK of source |
+  | 1 | none | 4.4% of current ATK[0] of source |
+  | 2 | none | 5.2% of current ATK[0] of source |
+  | 3 | none | 6.6% of current ATK[0] of source |
+  | 4 | none | 7.9% of current ATK[0] of source |
+  | 5 | none | 8.7% of current ATK[0] of source |
 
   <details><summary>raw data</summary>
 
@@ -351,11 +351,11 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 2.2% of current ATK of source |
-  | 2 | none | 2.6% of current ATK of source |
-  | 3 | none | 3.3% of current ATK of source |
-  | 4 | none | 3.9% of current ATK of source |
-  | 5 | none | 4.4% of current ATK of source |
+  | 1 | none | 2.2% of current ATK[0] of source |
+  | 2 | none | 2.6% of current ATK[0] of source |
+  | 3 | none | 3.3% of current ATK[0] of source |
+  | 4 | none | 3.9% of current ATK[0] of source |
+  | 5 | none | 4.4% of current ATK[0] of source |
 
   <details><summary>raw data</summary>
 
@@ -395,18 +395,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Big Chalky & Inky combo attack — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -498,7 +498,7 @@ After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dea
 
 > After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dealt by 14% for 15s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dark Matter — After using a special skill, self and partner gain minor Dark damage boost.*

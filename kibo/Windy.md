@@ -26,7 +26,7 @@ Conjures a whirlwind that pulls in nearby enemies and deals Wind DMG. Also grant
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -160,11 +160,11 @@ Conjures a whirlwind that pulls in nearby enemies and deals Wind DMG. Also grant
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 271.5% of current ATK of self |
-  | 2 | none | 325.8% of current ATK of self |
-  | 3 | none | 407.2% of current ATK of self |
-  | 4 | none | 488.6% of current ATK of self |
-  | 5 | none | 542.9% of current ATK of self |
+  | 1 | none | 271.5% of current ATK[0] of self |
+  | 2 | none | 325.8% of current ATK[0] of self |
+  | 3 | none | 407.2% of current ATK[0] of self |
+  | 4 | none | 488.6% of current ATK[0] of self |
+  | 5 | none | 542.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -221,18 +221,18 @@ Fires a wind shot at the target, dealing Wind DMG.
 
 **Cooldown in battle:** 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Turret - Small Wind Bomb - damage*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 2.9% of current ATK of self |
-  | 2 | none | 3.5% of current ATK of self |
-  | 3 | none | 4.4% of current ATK of self |
-  | 4 | none | 5.2% of current ATK of self |
-  | 5 | none | 5.8% of current ATK of self |
+  | 1 | none | 2.9% of current ATK[0] of self |
+  | 2 | none | 3.5% of current ATK[0] of self |
+  | 3 | none | 4.4% of current ATK[0] of self |
+  | 4 | none | 5.2% of current ATK[0] of self |
+  | 5 | none | 5.8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -287,18 +287,18 @@ Fires 3 Wind Shots, dealing Wind DMG to enemies.
 
 **Cooldown in battle:** 6 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wind Shotgun - Damage — 70% - Wind attribute*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 5.5% of current ATK of self |
-  | 2 | none | 6.6% of current ATK of self |
-  | 3 | none | 8.2% of current ATK of self |
-  | 4 | none | 9.8% of current ATK of self |
-  | 5 | none | 10.9% of current ATK of self |
+  | 1 | none | 5.5% of current ATK[0] of self |
+  | 2 | none | 6.6% of current ATK[0] of self |
+  | 3 | none | 8.2% of current ATK[0] of self |
+  | 4 | none | 9.8% of current ATK[0] of self |
+  | 5 | none | 10.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -338,18 +338,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Tempest combo skill (break) damage — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -462,7 +462,7 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
 
 > Increases this Kibo's and partner Energy recovery rate by 12%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **SPGETUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*

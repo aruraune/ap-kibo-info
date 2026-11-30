@@ -16,7 +16,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -36,7 +36,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -56,14 +56,14 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -78,7 +78,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 12.5% of current ATK of self |
+  | 1 | none | 12.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -109,7 +109,7 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
 
 > Grants allied Kibo on the field 1 stack of an effect that restores 10 of their own Energy every 1s while waiting to deploy (max 3 stacks). Then resonates with the Star Vessels to change the weather to "Breath of the Forest" for 30s. "Breath of the Forest": All on-field Kibo deal 30% more Wood DMG and recover 0.2% of their Max HP every 2s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Weather Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Weather Control - Wood attribute*
@@ -215,7 +215,7 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 0.2% of current Max HP of target |
+  | 1 | none | 0.2% of current Max HP[0] of target |
 
   <details><summary>raw data</summary>
 
@@ -232,7 +232,7 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 39% of current ATK of self |
+  | 1 | none | 39% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -252,7 +252,7 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
 
 > Increases nearby allied Kibo's ATK by 10%. Allied Wood Kibo also gain 15% Healing Received. While waiting to deploy, restores 25 own Energy per second.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*

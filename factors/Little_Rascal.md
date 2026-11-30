@@ -12,7 +12,7 @@ Every 10s, randomly applies a debuff to enemies for 16s: DEF -480, ATK -260, or 
 
 > Every 10s, randomly applies a debuff to enemies for 16s: DEF -480, ATK -260, or All Elemental DMG Taken +10%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mischief — Every 10s, randomly apply one debuff to the target: Defense -70; Attack -200; All-Type Damage Reduction -1.0%*

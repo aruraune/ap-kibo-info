@@ -18,7 +18,7 @@ Increases this Kibo's Healing Bonus by 20%.
 
 - **SHOOT_HEALUP +2000** (治疗加成) — `skillsub_attrup` `23#2000`
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **SHOOT_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Healing Bonus III — Healing Bonus +15%*

@@ -18,7 +18,7 @@ Increases this Kibo's Earth DMG by 20%.
 
 - **EARTH_SHOOTDMGUP +2000** (地属性伤害增幅) — `skillsub_attrup` `54#2000`
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **EARTH_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Rock Assault III — Earth damage +15%*

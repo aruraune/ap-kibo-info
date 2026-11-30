@@ -16,14 +16,14 @@ Launches a small homing Fireball that deals Fire DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Final] Fireball-Damage — 20% - Fire attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -51,7 +51,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of current ATK of self |
+  | 1 | none | 17% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -93,7 +93,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of current ATK of self |
+  | 1 | none | 10% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -113,14 +113,14 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -135,7 +135,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -166,7 +166,7 @@ Sweeps ahead, dealing Fire DMG to enemies and inflicting "Ignite". "Ignite": Eac
 
 > Builds up power and punches forward, dealing up to 546% of ATK as Fire DMG to enemies and inflicting "Ignite". "Ignite": Every time the target takes Fire DMG, it takes 1 additional hit of Fire DMG equal to 50% of the inflicting Kibo's ATK.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Freeze Frame** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Blaze Fury - Exclusive 1 - Blaze Rush Fist - freeze frame — Freeze*
@@ -186,7 +186,7 @@ Sweeps ahead, dealing Fire DMG to enemies and inflicting "Ignite". "Ignite": Eac
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 182% of current ATK of self |
+  | 1 | none | 182% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -231,7 +231,7 @@ Sweeps ahead, dealing Fire DMG to enemies and inflicting "Ignite". "Ignite": Eac
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 50% of current ATK of self |
+  | 1 | none | 50% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -288,7 +288,7 @@ Increases its Kibo Special Skill DMG, but takes DMG each time a Kibo Special Ski
 
 > Increases own Kibo Special Skill DMG by 30%. Each use of a Kibo Special Skill deals damage to this Kibo equal to 10% of its Max HP. While waiting to be deployed, restores 25 Energy to self every second. At the start of battle, restores an additional 20 Energy to self every second for 10s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mighty Flame III - Ultimate damage increased — 40%*
@@ -327,7 +327,7 @@ Increases its Kibo Special Skill DMG, but takes DMG each time a Kibo Special Ski
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of current Max HP of self |
+  | 1 | none | 10% of current Max HP[0] of self |
 
   <details><summary>raw data</summary>
 

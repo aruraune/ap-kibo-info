@@ -26,7 +26,7 @@ Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rat
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -50,11 +50,11 @@ Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rat
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 320.3% of current ATK of self |
-  | 2 | none | 384.4% of current ATK of self |
-  | 3 | none | 480.5% of current ATK of self |
-  | 4 | none | 576.6% of current ATK of self |
-  | 5 | none | 640.6% of current ATK of self |
+  | 1 | none | 320.3% of current ATK[0] of self |
+  | 2 | none | 384.4% of current ATK[0] of self |
+  | 3 | none | 480.5% of current ATK[0] of self |
+  | 4 | none | 576.6% of current ATK[0] of self |
+  | 5 | none | 640.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -113,11 +113,11 @@ Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rat
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 549.1% of current ATK of self |
-  | 2 | none | 658.9% of current ATK of self |
-  | 3 | none | 823.7% of current ATK of self |
-  | 4 | none | 988.4% of current ATK of self |
-  | 5 | none | 1098.2% of current ATK of self |
+  | 1 | none | 549.1% of current ATK[0] of self |
+  | 2 | none | 658.9% of current ATK[0] of self |
+  | 3 | none | 823.7% of current ATK[0] of self |
+  | 4 | none | 988.4% of current ATK[0] of self |
+  | 5 | none | 1098.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -233,11 +233,11 @@ Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rat
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(900, 150 + 50% of base MASTERY of source) |
-  | 2 | 16 s | min(1080, 150 + 62% of base MASTERY of source) |
-  | 3 | 16 s | min(1350, 150 + 80% of base MASTERY of source) |
-  | 4 | 16 s | min(1620, 150 + 98% of base MASTERY of source) |
-  | 5 | 16 s | min(1800, 150 + 110% of base MASTERY of source) |
+  | 1 | 16 s | min(900, 150 + 50% of base MASTERY[4] of source) |
+  | 2 | 16 s | min(1080, 150 + 62% of base MASTERY[4] of source) |
+  | 3 | 16 s | min(1350, 150 + 80% of base MASTERY[4] of source) |
+  | 4 | 16 s | min(1620, 150 + 98% of base MASTERY[4] of source) |
+  | 5 | 16 s | min(1800, 150 + 110% of base MASTERY[4] of source) |
 
   <details><summary>raw data</summary>
 
@@ -306,18 +306,18 @@ Throws 1 lightning spear at the enemy, dealing Lightning DMG on hit and sticking
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Lightning Spear - Spear Drop Damage — 5%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 6.6% of current ATK of self |
-  | 2 | none | 7.9% of current ATK of self |
-  | 3 | none | 9.8% of current ATK of self |
-  | 4 | none | 11.8% of current ATK of self |
-  | 5 | none | 13.1% of current ATK of self |
+  | 1 | none | 6.6% of current ATK[0] of self |
+  | 2 | none | 7.9% of current ATK[0] of self |
+  | 3 | none | 9.8% of current ATK[0] of self |
+  | 4 | none | 11.8% of current ATK[0] of self |
+  | 5 | none | 13.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -359,11 +359,11 @@ Throws 1 lightning spear at the enemy, dealing Lightning DMG on hit and sticking
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 2.9% of current ATK of self |
-  | 2 | none | 3.5% of current ATK of self |
-  | 3 | none | 4.4% of current ATK of self |
-  | 4 | none | 5.2% of current ATK of self |
-  | 5 | none | 5.8% of current ATK of self |
+  | 1 | none | 2.9% of current ATK[0] of self |
+  | 2 | none | 3.5% of current ATK[0] of self |
+  | 3 | none | 4.4% of current ATK[0] of self |
+  | 4 | none | 5.2% of current ATK[0] of self |
+  | 5 | none | 5.8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -496,11 +496,11 @@ Throws 1 lightning spear at the enemy, dealing Lightning DMG on hit and sticking
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 8% of current ATK of self |
-  | 2 | none | 8% of current ATK of self |
-  | 3 | none | 8% of current ATK of self |
-  | 4 | none | 8% of current ATK of self |
-  | 5 | none | 8% of current ATK of self |
+  | 1 | none | 8% of current ATK[0] of self |
+  | 2 | none | 8% of current ATK[0] of self |
+  | 3 | none | 8% of current ATK[0] of self |
+  | 4 | none | 8% of current ATK[0] of self |
+  | 5 | none | 8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -528,18 +528,18 @@ Fires 1 Thunder Ball. It explodes on hitting an enemy, dealing Lightning DMG to 
 
 **Cooldown in battle:** 10 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Lightning Bomb - Damage — 15%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 26.2% of current ATK of self |
-  | 2 | none | 31.5% of current ATK of self |
-  | 3 | none | 39.3% of current ATK of self |
-  | 4 | none | 47.2% of current ATK of self |
-  | 5 | none | 52.4% of current ATK of self |
+  | 1 | none | 26.2% of current ATK[0] of self |
+  | 2 | none | 31.5% of current ATK[0] of self |
+  | 3 | none | 39.3% of current ATK[0] of self |
+  | 4 | none | 47.2% of current ATK[0] of self |
+  | 5 | none | 52.4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -596,18 +596,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Combined Skill (Break) Damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -685,14 +685,14 @@ Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -740,7 +740,7 @@ Increases Lightning DMG dealt by Lightning allies by 14%.
 
 > Increases Lightning DMG dealt by Lightning allies by 14%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Conductor — All Lightning-attribute characters and Kibo in the team gain 13% increased Lightning damage.*

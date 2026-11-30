@@ -10,7 +10,7 @@ Increases this Kibo's Water DMG by 14%.
 
 > Increases this Kibo's Water DMG by 14%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Water Storage Throat — Every 20s, self gains large Water attribute damage increase, lasting 5s*

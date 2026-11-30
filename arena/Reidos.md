@@ -16,7 +16,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -36,7 +36,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -56,14 +56,14 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -78,7 +78,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 12.5% of current ATK of self |
+  | 1 | none | 12.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -109,7 +109,7 @@ Attacks enemies, dealing Wood DMG and inflicting "Bind". "Bind": The target cann
 
 > Summons a thicket. Its vines extend to deal Wood DMG equal to 460% of ATK to enemies and inflict "Bind" for 6s. "Bind": The target cannot move.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Pet Latia Forest Binding control effect — 6s*
@@ -133,7 +133,7 @@ Attacks enemies, dealing Wood DMG and inflicting "Bind". "Bind": The target cann
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 460% of current ATK of self |
+  | 1 | none | 460% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -153,7 +153,7 @@ When using a Special Skill, grants shields to allied Kibo on the field and heals
 
 > Using a Kibo Special Skill shields allied Kibo on the field for 5% of their respective Max HP and restores 0.5% of their respective Max HP every second for 10s. While off-field, restores 25 Energy to self every second.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*
@@ -248,7 +248,7 @@ When using a Special Skill, grants shields to allied Kibo on the field and heals
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 0.5% of current Max HP of target |
+  | 1 | none | 0.5% of current Max HP[0] of target |
 
   <details><summary>raw data</summary>
 
@@ -265,7 +265,7 @@ When using a Special Skill, grants shields to allied Kibo on the field and heals
 
   | Lv | duration | shield |
   |---|---|---|
-  | 1 | 10 s | 5% of current Max HP of target |
+  | 1 | 10 s | 5% of current Max HP[0] of target |
 
   <details><summary>raw data</summary>
 

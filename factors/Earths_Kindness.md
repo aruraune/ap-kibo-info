@@ -14,7 +14,7 @@ Increases all allies' Healing Received by 20%. Does not stack.
 
 > Increases all allies' Healing Received by 20%. Does not stack.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Divine Blessing of Abundance — Whole team's healing received increases by 10%;*

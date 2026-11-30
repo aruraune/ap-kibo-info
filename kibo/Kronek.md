@@ -26,7 +26,7 @@ Deals Wood DMG to nearby enemies and increases all allies' CRIT Rate. Also grant
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -228,11 +228,11 @@ Deals Wood DMG to nearby enemies and increases all allies' CRIT Rate. Also grant
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(450, 90 + 5.14% of base Crit Rate of source) |
-  | 2 | 16 s | min(540, 90 + 6.43% of base Crit Rate of source) |
-  | 3 | 16 s | min(680, 90 + 8.43% of base Crit Rate of source) |
-  | 4 | 16 s | min(810, 90 + 10.29% of base Crit Rate of source) |
-  | 5 | 16 s | min(900, 90 + 11.57% of base Crit Rate of source) |
+  | 1 | 16 s | min(450, 90 + 5.14% of base Crit Rate[4] of source) |
+  | 2 | 16 s | min(540, 90 + 6.43% of base Crit Rate[4] of source) |
+  | 3 | 16 s | min(680, 90 + 8.43% of base Crit Rate[4] of source) |
+  | 4 | 16 s | min(810, 90 + 10.29% of base Crit Rate[4] of source) |
+  | 5 | 16 s | min(900, 90 + 11.57% of base Crit Rate[4] of source) |
 
   <details><summary>raw data</summary>
 
@@ -257,11 +257,11 @@ Deals Wood DMG to nearby enemies and increases all allies' CRIT Rate. Also grant
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 24.3% of current ATK of self |
-  | 2 | none | 29.1% of current ATK of self |
-  | 3 | none | 36.4% of current ATK of self |
-  | 4 | none | 43.7% of current ATK of self |
-  | 5 | none | 48.6% of current ATK of self |
+  | 1 | none | 24.3% of current ATK[0] of self |
+  | 2 | none | 29.1% of current ATK[0] of self |
+  | 3 | none | 36.4% of current ATK[0] of self |
+  | 4 | none | 43.7% of current ATK[0] of self |
+  | 5 | none | 48.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -318,7 +318,7 @@ Builds up power and fires a strong beam forward, dealing continuous Wood DMG to 
 
 **Cooldown in battle:** 17 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -342,11 +342,11 @@ Builds up power and fires a strong beam forward, dealing continuous Wood DMG to 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of current ATK of self |
-  | 2 | none | 20.5% of current ATK of self |
-  | 3 | none | 25.6% of current ATK of self |
-  | 4 | none | 30.7% of current ATK of self |
-  | 5 | none | 34.1% of current ATK of self |
+  | 1 | none | 17% of current ATK[0] of self |
+  | 2 | none | 20.5% of current ATK[0] of self |
+  | 3 | none | 25.6% of current ATK[0] of self |
+  | 4 | none | 30.7% of current ATK[0] of self |
+  | 5 | none | 34.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -418,18 +418,18 @@ Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Seed Barrage - damage — 7% - Wood attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 4.4% of current ATK of self |
-  | 2 | none | 5.2% of current ATK of self |
-  | 3 | none | 6.6% of current ATK of self |
-  | 4 | none | 7.9% of current ATK of self |
-  | 5 | none | 8.7% of current ATK of self |
+  | 1 | none | 4.4% of current ATK[0] of self |
+  | 2 | none | 5.2% of current ATK[0] of self |
+  | 3 | none | 6.6% of current ATK[0] of self |
+  | 4 | none | 7.9% of current ATK[0] of self |
+  | 5 | none | 8.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -486,18 +486,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -550,7 +550,7 @@ Swings its tail in place, dealing {0} of ATK as Wood DMG to enemies. Deals 3600 
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -570,7 +570,7 @@ Swings its tail in place, dealing {0} of ATK as Wood DMG to enemies. Deals 3600 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 1% of current ATK of self |
+  | 1 | none | 1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -585,7 +585,7 @@ Swings its tail in place, dealing {0} of ATK as Wood DMG to enemies. Deals 3600 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 108.6% of current ATK of self |
+  | 1 | none | 108.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -611,14 +611,14 @@ Wood Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -690,7 +690,7 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
 
 > Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all allies' CRIT DMG by 6.5% and EX CRIT Rate by 6.5% for 15s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Luxurious Fur — Unaffected by abnormal status; after casting a special skill, whole team's crit damage and overlimit crit increased by 15%, lasting 15s*

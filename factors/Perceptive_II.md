@@ -19,7 +19,7 @@ Increases this Kibo's CRIT Rate by 4.5% and CRIT DMG by 12.5%.
 - **CRI +450** (暴击率) — `skillsub_attrup` `7#450`
 - **CRI_DMG +1250** (暴击伤害) — `skillsub_attrup` `8#1250`
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit Enhancement II — Crit +2%, Crit DMG +7%*

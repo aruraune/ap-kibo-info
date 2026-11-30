@@ -26,7 +26,7 @@ Attacks enemies for Earth DMG and increases all allies' DEF.
 
 **Cooldown in battle:** 18 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -50,11 +50,11 @@ Attacks enemies for Earth DMG and increases all allies' DEF.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 130.7% of current ATK of self |
-  | 2 | none | 156.8% of current ATK of self |
-  | 3 | none | 196% of current ATK of self |
-  | 4 | none | 235.2% of current ATK of self |
-  | 5 | none | 261.3% of current ATK of self |
+  | 1 | none | 130.7% of current ATK[0] of self |
+  | 2 | none | 156.8% of current ATK[0] of self |
+  | 3 | none | 196% of current ATK[0] of self |
+  | 4 | none | 235.2% of current ATK[0] of self |
+  | 5 | none | 261.3% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -113,11 +113,11 @@ Attacks enemies for Earth DMG and increases all allies' DEF.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(18, 3.6 + 0.000411 × base Max HP of source)% |
-  | 2 | 16 s | min(21.6, 3.6 + 0.000514 × base Max HP of source)% |
-  | 3 | 16 s | min(27, 3.6 + 0.000669 × base Max HP of source)% |
-  | 4 | 16 s | min(32.4, 3.6 + 0.000823 × base Max HP of source)% |
-  | 5 | 16 s | min(36, 3.6 + 0.000926 × base Max HP of source)% |
+  | 1 | 16 s | min(18, 3.6 + 0.000411 × base Max HP[4] of source)% |
+  | 2 | 16 s | min(21.6, 3.6 + 0.000514 × base Max HP[4] of source)% |
+  | 3 | 16 s | min(27, 3.6 + 0.000669 × base Max HP[4] of source)% |
+  | 4 | 16 s | min(32.4, 3.6 + 0.000823 × base Max HP[4] of source)% |
+  | 5 | 16 s | min(36, 3.6 + 0.000926 × base Max HP[4] of source)% |
 
   <details><summary>raw data</summary>
 
@@ -212,7 +212,7 @@ Creates a wave of stored energy, then releases a shockwave that deals Earth DMG 
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
@@ -236,11 +236,11 @@ Creates a wave of stored energy, then releases a shockwave that deals Earth DMG 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.9% of current ATK of self |
-  | 2 | none | 13.1% of current ATK of self |
-  | 3 | none | 16.4% of current ATK of self |
-  | 4 | none | 19.7% of current ATK of self |
-  | 5 | none | 21.9% of current ATK of self |
+  | 1 | none | 10.9% of current ATK[0] of self |
+  | 2 | none | 13.1% of current ATK[0] of self |
+  | 3 | none | 16.4% of current ATK[0] of self |
+  | 4 | none | 19.7% of current ATK[0] of self |
+  | 5 | none | 21.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -265,11 +265,11 @@ Creates a wave of stored energy, then releases a shockwave that deals Earth DMG 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 8.7% of current ATK of self |
-  | 2 | none | 10.5% of current ATK of self |
-  | 3 | none | 13.1% of current ATK of self |
-  | 4 | none | 15.7% of current ATK of self |
-  | 5 | none | 17.5% of current ATK of self |
+  | 1 | none | 8.7% of current ATK[0] of self |
+  | 2 | none | 10.5% of current ATK[0] of self |
+  | 3 | none | 13.1% of current ATK[0] of self |
+  | 4 | none | 15.7% of current ATK[0] of self |
+  | 5 | none | 17.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -307,18 +307,18 @@ Uses Rock Pillar Thrust, dealing Earth DMG to enemies in range.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Earth Spike L1 - Damage — 35% - Earth Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.9% of current ATK of self |
-  | 2 | none | 26.2% of current ATK of self |
-  | 3 | none | 32.8% of current ATK of self |
-  | 4 | none | 39.3% of current ATK of self |
-  | 5 | none | 43.7% of current ATK of self |
+  | 1 | none | 21.9% of current ATK[0] of self |
+  | 2 | none | 26.2% of current ATK[0] of self |
+  | 3 | none | 32.8% of current ATK[0] of self |
+  | 4 | none | 39.3% of current ATK[0] of self |
+  | 5 | none | 43.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -375,18 +375,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -420,14 +420,14 @@ Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -499,7 +499,7 @@ While above 80% HP, reduces DMG Taken by 60%.
 
 > While above 80% HP, reduces DMG Taken by 60%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Layered Keratin — When HP is above 80%, Damage Reduction increased by 200%.*

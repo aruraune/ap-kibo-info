@@ -16,14 +16,14 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -65,7 +65,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -96,7 +96,7 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
 
 > Swims forward just above the ground, then leaps out and slams into enemies, dealing up to 204% of ATK as Water DMG. For a short time afterward, dealing DMG to an enemy afflicted with "Soaked" removes "Soaked" and deals additional Water DMG equal to 70% of ATK. "Soaked": A common Water effect. Some Kibo can use it to trigger more powerful effects.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Freeze Frame** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill Freeze*
@@ -129,7 +129,7 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 204% of current ATK of self |
+  | 1 | none | 204% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -190,7 +190,7 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of current ATK of self |
+  | 1 | none | 70% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -240,7 +240,7 @@ Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously
 
 > Each use of a Kibo Special Skill increases own ATK by 5% (max 10 stacks, lasts 15s). While waiting to deploy, restores 25 own Energy per second.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*
@@ -337,7 +337,7 @@ Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 

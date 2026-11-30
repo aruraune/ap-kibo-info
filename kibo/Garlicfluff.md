@@ -26,7 +26,7 @@ Charges up in the air and rushes forward, dealing Wood DMG to enemies in its pat
 
 **Cooldown in battle:** 12 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -105,11 +105,11 @@ Charges up in the air and rushes forward, dealing Wood DMG to enemies in its pat
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 498.4% of current ATK of self |
-  | 2 | none | 598.1% of current ATK of self |
-  | 3 | none | 747.6% of current ATK of self |
-  | 4 | none | 897.2% of current ATK of self |
-  | 5 | none | 996.8% of current ATK of self |
+  | 1 | none | 498.4% of current ATK[0] of self |
+  | 2 | none | 598.1% of current ATK[0] of self |
+  | 3 | none | 747.6% of current ATK[0] of self |
+  | 4 | none | 897.2% of current ATK[0] of self |
+  | 5 | none | 996.8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -163,11 +163,11 @@ Charges up in the air and rushes forward, dealing Wood DMG to enemies in its pat
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 1 s | min(3750, 750 + 250% of base BREAK_VALUE of source) |
-  | 2 | 1 s | min(4500, 750 + 312.5% of base BREAK_VALUE of source) |
-  | 3 | 1 s | min(5630, 750 + 406.67% of base BREAK_VALUE of source) |
-  | 4 | 1 s | min(6750, 750 + 500% of base BREAK_VALUE of source) |
-  | 5 | 1 s | min(7500, 750 + 562.5% of base BREAK_VALUE of source) |
+  | 1 | 1 s | min(3750, 750 + 250% of base BREAK_VALUE[4] of source) |
+  | 2 | 1 s | min(4500, 750 + 312.5% of base BREAK_VALUE[4] of source) |
+  | 3 | 1 s | min(5630, 750 + 406.67% of base BREAK_VALUE[4] of source) |
+  | 4 | 1 s | min(6750, 750 + 500% of base BREAK_VALUE[4] of source) |
+  | 5 | 1 s | min(7500, 750 + 562.5% of base BREAK_VALUE[4] of source) |
 
   <details><summary>raw data</summary>
 
@@ -207,7 +207,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -248,11 +248,11 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of current ATK of self |
-  | 2 | none | 8.7% of current ATK of self |
-  | 3 | none | 10.9% of current ATK of self |
-  | 4 | none | 13.1% of current ATK of self |
-  | 5 | none | 14.6% of current ATK of self |
+  | 1 | none | 7.3% of current ATK[0] of self |
+  | 2 | none | 8.7% of current ATK[0] of self |
+  | 3 | none | 10.9% of current ATK[0] of self |
+  | 4 | none | 13.1% of current ATK[0] of self |
+  | 5 | none | 14.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -292,7 +292,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Freeze Frame** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet combo attack freeze frame*
@@ -316,11 +316,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -352,7 +352,7 @@ Flaps hard to rise a short distance straight up.
 
 **Cooldown in battle:** 16 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -381,14 +381,14 @@ Wood Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -464,7 +464,7 @@ When dealing Wood DMG, has a 15% chance to inflict "Poison" on enemies (max 9 st
 
 > When dealing Wood DMG, has a 15% chance to inflict "Poison" on enemies (max 9 stacks, lasts 30s). Deals DMG equal to 0.4% of this Kibo's ATK every 1s. This DMG has 100% DEF Penetration.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Plant Toxin — When dealing Wood-attribute damage, 15% chance to apply Poison*

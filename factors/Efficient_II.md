@@ -16,7 +16,7 @@ At the start of battle, increases this Kibo's ATK and DEF by 7.5% each for 15s.
 
 > At the start of battle, increases this Kibo's ATK and DEF by 7.5% each for 15s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Break-Rend II — [Class Factor] Within 15s of battle start, toughness-break efficiency +10%*

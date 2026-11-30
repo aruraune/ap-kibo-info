@@ -16,14 +16,14 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Fireball (Dark) - damage — 20% - Dark - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame bullet (Dark attribute) - damage — 160%-Dark attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -68,7 +68,7 @@ Deals Dark DMG to nearby enemies and Taunts them, then increases this Kibo's DEF
 
 > Releases gas around self, dealing Dark DMG equal to 162% of ATK and Taunting enemies hit for 6s. Also increases own DEF by 10% (lasts 16s, max 3 stacks).
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Control** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Gururu - Taunt, lasting 5s — 5s*
@@ -90,7 +90,7 @@ Deals Dark DMG to nearby enemies and Taunts them, then increases this Kibo's DEF
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 162% of current ATK of self |
+  | 1 | none | 162% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -127,7 +127,7 @@ When taking DMG, has a chance to inflict "Corrosion" on nearby enemies. "Corrosi
 
 > When taking DMG, has a 30% chance to inflict 1 stack of "Corrosion" on nearby enemies. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (lasts 10s, max 20 stacks).
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] - Gururu - Hit-triggered 1 — When attacked, 30% chance to inject [Corrosion] into the attacker*

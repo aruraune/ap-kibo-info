@@ -10,7 +10,7 @@ Increases this Kibo's ATK by 15% when attacking a Broken enemy.
 
 > Increases this Kibo's ATK by 15% when attacking a Broken enemy.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bad Temper — When attacking a Break enemy, attack increases by 30%.*

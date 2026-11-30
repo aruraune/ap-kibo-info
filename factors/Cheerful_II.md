@@ -18,7 +18,7 @@ Increases this Kibo's Lightning DMG by 15%.
 
 - **ELEC_SHOOTDMGUP +1500** (雷属性伤害增幅) — `skillsub_attrup` `58#1500`
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Lightning Offensive II — Lightning DMG +10%*

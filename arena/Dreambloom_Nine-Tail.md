@@ -16,14 +16,14 @@ Launches a small homing Fireball that deals Fire DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Final] Fireball-Damage — 20% - Fire attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -51,7 +51,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of current ATK of self |
+  | 1 | none | 17% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -93,7 +93,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of current ATK of self |
+  | 1 | none | 10% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -113,14 +113,14 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -138,14 +138,14 @@ Gathers flames and deals Fire DMG to enemies. While "Interwoven Bonds" is active
 
 > Gathers 9 spirit fox flames to attack enemies, dealing up to 540% of ATK as Fire DMG. While "Gathered Bonds" is active, fires 3 additional enhanced spirit fox flames, dealing up to 273% of ATK as Fire DMG. "Gathered Bonds": The bearer deals an additional 20% Fire DMG.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Dreambloom Nine-Tail - Crimson Blaze Fireball - Damage — 35% - fire attribute - magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 60% of current ATK of self |
+  | 1 | none | 60% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -175,7 +175,7 @@ Gathers flames and deals Fire DMG to enemies. While "Interwoven Bonds" is active
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -203,7 +203,7 @@ Gathers flames and deals Fire DMG to enemies. While "Interwoven Bonds" is active
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -218,7 +218,7 @@ Gathers flames and deals Fire DMG to enemies. While "Interwoven Bonds" is active
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 91% of current ATK of self |
+  | 1 | none | 91% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -238,7 +238,7 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 
 > Each use of a Kibo Special Skill grants allied Kibo 3 stacks of "Bond". "Bond": Increases the bearer's Fire DMG by 3% per 1 stack. Lasts 16s, max 9 stacks. At 9 stacks, also gains "Gathered Bonds" for 16s. "Gathered Bonds": The bearer deals an additional 20% Fire DMG.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Immune to Overworld Bond effect*
@@ -260,7 +260,7 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -1 (as stored) | min(300, 30 + 18% of base MASTERY of source) |
+  | 1 | -1 (as stored) | min(300, 30 + 18% of base MASTERY[4] of source) |
 
   <details><summary>raw data</summary>
 
@@ -411,7 +411,7 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 

@@ -14,7 +14,7 @@ When this Kibo uses its Kibo Special Skill, increases its CRIT Rate by 3.8% for 
 
 > When this Kibo uses its Kibo Special Skill, increases its CRIT Rate by 3.8% for 30s. Max 5 stacks.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Sweetheart Crit — When casting a Kibo skill, Crit increases by 1%, stacking up to 15 times;*

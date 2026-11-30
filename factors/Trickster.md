@@ -14,7 +14,7 @@ When this Kibo deals DMG, has a 5% chance to reduce enemy DEF by 17% for 10s.
 
 > When this Kibo deals DMG, has a 5% chance to reduce enemy DEF by 17% for 10s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Nourish — When dealing damage, 5% chance to apply Defense Down to the target;*

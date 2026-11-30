@@ -24,18 +24,18 @@ Fires a Spiritwood Shot at the target, dealing Wood DMG.
 
 **Cooldown in the Kibo Arena:** 4.5 s · starts on cooldown for 1.5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Spirit Wood Bullet - Damage — 35% - Wood attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 8.7% of current ATK of self |
-  | 2 | none | 10.5% of current ATK of self |
-  | 3 | none | 13.1% of current ATK of self |
-  | 4 | none | 15.7% of current ATK of self |
-  | 5 | none | 17.5% of current ATK of self |
+  | 1 | none | 8.7% of current ATK[0] of self |
+  | 2 | none | 10.5% of current ATK[0] of self |
+  | 3 | none | 13.1% of current ATK[0] of self |
+  | 4 | none | 15.7% of current ATK[0] of self |
+  | 5 | none | 17.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -90,18 +90,18 @@ Continuously fires leaves into a rectangular area ahead, dealing Wood DMG.
 
 **Cooldown in the Kibo Arena:** 12 s · starts on cooldown for 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Drifting Leaf Scatter - Damage — 7% - Wood attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 15.5% of current ATK of self |
-  | 2 | none | 18.6% of current ATK of self |
-  | 3 | none | 23.3% of current ATK of self |
-  | 4 | none | 28% of current ATK of self |
-  | 5 | none | 31.1% of current ATK of self |
+  | 1 | none | 15.5% of current ATK[0] of self |
+  | 2 | none | 18.6% of current ATK[0] of self |
+  | 3 | none | 23.3% of current ATK[0] of self |
+  | 4 | none | 28% of current ATK[0] of self |
+  | 5 | none | 31.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -145,11 +145,11 @@ Continuously fires leaves into a rectangular area ahead, dealing Wood DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
-  | 2 | none | 35% of current ATK of self |
-  | 3 | none | 35% of current ATK of self |
-  | 4 | none | 35% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
+  | 2 | none | 35% of current ATK[0] of self |
+  | 3 | none | 35% of current ATK[0] of self |
+  | 4 | none | 35% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -194,18 +194,18 @@ Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 6 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage element — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 121.6% of current ATK of self |
-  | 2 | none | 145.9% of current ATK of self |
-  | 3 | none | 182.4% of current ATK of self |
-  | 4 | none | 218.8% of current ATK of self |
-  | 5 | none | 243.1% of current ATK of self |
+  | 1 | none | 121.6% of current ATK[0] of self |
+  | 2 | none | 145.9% of current ATK[0] of self |
+  | 3 | none | 182.4% of current ATK[0] of self |
+  | 4 | none | 218.8% of current ATK[0] of self |
+  | 5 | none | 243.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 

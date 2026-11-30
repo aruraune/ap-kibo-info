@@ -26,7 +26,7 @@ Attacks enemies, dealing Light DMG.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **InterruptionLevel set to** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Knockback resistance modifier — 50*
@@ -141,11 +141,11 @@ Attacks enemies, dealing Light DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20.6% of current ATK of self |
-  | 2 | none | 24.7% of current ATK of self |
-  | 3 | none | 30.9% of current ATK of self |
-  | 4 | none | 37.1% of current ATK of self |
-  | 5 | none | 41.2% of current ATK of self |
+  | 1 | none | 20.6% of current ATK[0] of self |
+  | 2 | none | 24.7% of current ATK[0] of self |
+  | 3 | none | 30.9% of current ATK[0] of self |
+  | 4 | none | 37.1% of current ATK[0] of self |
+  | 5 | none | 41.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -170,11 +170,11 @@ Attacks enemies, dealing Light DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 41.2% of current ATK of self |
-  | 2 | none | 49.4% of current ATK of self |
-  | 3 | none | 61.8% of current ATK of self |
-  | 4 | none | 74.2% of current ATK of self |
-  | 5 | none | 82.4% of current ATK of self |
+  | 1 | none | 41.2% of current ATK[0] of self |
+  | 2 | none | 49.4% of current ATK[0] of self |
+  | 3 | none | 61.8% of current ATK[0] of self |
+  | 4 | none | 74.2% of current ATK[0] of self |
+  | 5 | none | 82.4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -216,11 +216,11 @@ Attacks enemies, dealing Light DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 8.2% of current ATK of self |
-  | 2 | none | 9.9% of current ATK of self |
-  | 3 | none | 12.4% of current ATK of self |
-  | 4 | none | 14.8% of current ATK of self |
-  | 5 | none | 16.5% of current ATK of self |
+  | 1 | none | 8.2% of current ATK[0] of self |
+  | 2 | none | 9.9% of current ATK[0] of self |
+  | 3 | none | 12.4% of current ATK[0] of self |
+  | 4 | none | 14.8% of current ATK[0] of self |
+  | 5 | none | 16.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -300,11 +300,11 @@ Attacks enemies, dealing Light DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of current ATK of self |
-  | 2 | none | 10% of current ATK of self |
-  | 3 | none | 10% of current ATK of self |
-  | 4 | none | 10% of current ATK of self |
-  | 5 | none | 10% of current ATK of self |
+  | 1 | none | 10% of current ATK[0] of self |
+  | 2 | none | 10% of current ATK[0] of self |
+  | 3 | none | 10% of current ATK[0] of self |
+  | 4 | none | 10% of current ATK[0] of self |
+  | 5 | none | 10% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -368,18 +368,18 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] - Kibo damage - light orb*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.9% of current ATK of self |
-  | 2 | none | 26.2% of current ATK of self |
-  | 3 | none | 32.8% of current ATK of self |
-  | 4 | none | 39.3% of current ATK of self |
-  | 5 | none | 43.7% of current ATK of self |
+  | 1 | none | 21.9% of current ATK[0] of self |
+  | 2 | none | 26.2% of current ATK[0] of self |
+  | 3 | none | 32.8% of current ATK[0] of self |
+  | 4 | none | 39.3% of current ATK[0] of self |
+  | 5 | none | 43.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -434,18 +434,18 @@ Continuously fires a beam at enemies, dealing Light DMG.
 
 **Cooldown in battle:** 17 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final Version] - Piercing Laser - laser hit*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.7% of current ATK of self |
-  | 2 | none | 9.3% of current ATK of self |
-  | 3 | none | 11.6% of current ATK of self |
-  | 4 | none | 13.9% of current ATK of self |
-  | 5 | none | 15.5% of current ATK of self |
+  | 1 | none | 7.7% of current ATK[0] of self |
+  | 2 | none | 9.3% of current ATK[0] of self |
+  | 3 | none | 11.6% of current ATK[0] of self |
+  | 4 | none | 13.9% of current ATK[0] of self |
+  | 5 | none | 15.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -504,11 +504,11 @@ Continuously fires a beam at enemies, dealing Light DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 4.5% of current ATK of self |
-  | 2 | none | 4.5% of current ATK of self |
-  | 3 | none | 4.5% of current ATK of self |
-  | 4 | none | 4.5% of current ATK of self |
-  | 5 | none | 4.5% of current ATK of self |
+  | 1 | none | 4.5% of current ATK[0] of self |
+  | 2 | none | 4.5% of current ATK[0] of self |
+  | 3 | none | 4.5% of current ATK[0] of self |
+  | 4 | none | 4.5% of current ATK[0] of self |
+  | 5 | none | 4.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -538,18 +538,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Combo damage — Slash*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -598,7 +598,7 @@ Receives light's blessing, increasing this Kibo's Movement Speed by 15% for 9s.
 
 **Cooldown in battle:** 16 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -644,14 +644,14 @@ Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -723,7 +723,7 @@ Enemies hit by its Kibo Special Skill take 1.4% more Light DMG for 24s. Max 10 s
 
 > Enemies hit by its Kibo Special Skill take 1.4% more Light DMG for 24s. Max 10 stacks.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Divine Retribution — Reduce Light resistance of enemies hit by Exclusive Skill by 4.3%, stacks up to 10 times, lasts 5s*

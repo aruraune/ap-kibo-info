@@ -16,14 +16,14 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -68,14 +68,14 @@ Fires 1 Spiral Wind Blade that repeatedly attacks the same enemy, dealing Wind D
 
 > Swings its tail to fire 1 Spiral Wind Blade that repeatedly hits the same enemy. Each blade deals Wind DMG equal to 53% of ATK every 0.5s for 3s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Sweega - exclusive - bullet damage — Damage base*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 53% of current ATK of self |
+  | 1 | none | 53% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -95,7 +95,7 @@ After an allied Kibo uses a Kibo Special Skill, this Kibo's next Kibo Special Sk
 
 > When an allied Kibo uses a Kibo Special Skill, this Kibo fires 1 additional Spiral Wind Blade the next time it uses a Kibo Special Skill. Stacks up to 3 times. The count resets when this Kibo uses its Special Skill. Each blade deals Wind DMG equal to 30% of ATK every 0.5s for 3s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Swift Wolf - Wolf Pack - immune to own ultimate triggering wind blades*
@@ -226,7 +226,7 @@ After an allied Kibo uses a Kibo Special Skill, this Kibo's next Kibo Special Sk
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 30% of current ATK of self |
+  | 1 | none | 30% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 

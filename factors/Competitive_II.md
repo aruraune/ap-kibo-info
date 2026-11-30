@@ -18,7 +18,7 @@ Increases this Kibo's ATK by 200.
 
 - **EXTRA_ATK +200** (攻击_额外值) — `skillsub_attrup` `2001#200`
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **ATK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fighter II — Attack +200*

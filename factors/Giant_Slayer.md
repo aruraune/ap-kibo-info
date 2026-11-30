@@ -12,7 +12,7 @@ Deals 25% more DMG to bosses.
 
 > Deals 25% more DMG to bosses.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage to Boss Kibo increased by 10% — Flash*

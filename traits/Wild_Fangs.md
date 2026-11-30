@@ -10,7 +10,7 @@ Increases CRIT DMG by 32% when dealing DMG to Broken enemies.
 
 > Increases CRIT DMG by 32% when dealing DMG to Broken enemies.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): When attacking a Break enemy, crit damage increased 20%*

@@ -18,7 +18,7 @@ Increases this Kibo's Skill Cooldown Efficiency and CRIT Rate by 7.5%.
 
 - **CRI +750** (暴击率) — `skillsub_attrup` `7#750`
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **CD_SKILL +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Agile Colossus — Cooldown reduction and crit rate increased by 25%;*

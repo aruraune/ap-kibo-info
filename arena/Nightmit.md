@@ -16,14 +16,14 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Fireball (Dark) - damage — 20% - Dark - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -68,7 +68,7 @@ Hits enemies repeatedly for Dark DMG. The final hit deals additional DMG based o
 
 > Hits an enemy repeatedly for up to 165% of ATK as Dark DMG. Follows up with the scythe, dealing Dark DMG equal to 174% of ATK 1 time and Dark DMG equal to 33% of the enemy's missing HP 1 time.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -88,7 +88,7 @@ Hits enemies repeatedly for Dark DMG. The final hit deals additional DMG based o
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 55% of current ATK of self |
+  | 1 | none | 55% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -118,7 +118,7 @@ Hits enemies repeatedly for Dark DMG. The final hit deals additional DMG based o
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 87% of current ATK of self |
+  | 1 | none | 87% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -148,7 +148,7 @@ Hits enemies repeatedly for Dark DMG. The final hit deals additional DMG based o
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | min(0, -33% of CURRENT_HEALTH of target + 33% of current Max HP of target) |
+  | 1 | none | min(0, -33% of CURRENT_HEALTH of target + 33% of current Max HP[0] of target) |
 
   <details><summary>raw data</summary>
 
@@ -194,7 +194,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 
 > Increases own ATK by 10% and CRIT Rate by 10%, and reduces own Max HP by 10%. While off-field, restores 25 Energy to self every second.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Night Watcher - Crit Rate Increase — 20%.*

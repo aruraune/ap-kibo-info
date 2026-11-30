@@ -16,7 +16,7 @@ When this Kibo uses its Kibo Special Skill, restores 1% of each ally's Max HP to
 
 > When this Kibo uses its Kibo Special Skill, restores 1% of each ally's Max HP to that ally.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Heal - Final Healing I — When using ultimate, restore 1% max HP to the whole team*
@@ -39,7 +39,7 @@ When this Kibo uses its Kibo Special Skill, restores 1% of each ally's Max HP to
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 1% of current Max HP of target |
+  | 1 | none | 1% of current Max HP[0] of target |
 
   <details><summary>raw data</summary>
 

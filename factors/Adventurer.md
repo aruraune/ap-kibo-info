@@ -25,7 +25,7 @@ At 100% HP, reduces this Kibo's DEF by 75 and increases All Elemental DMG by 40%
 - **LIGHT_SHOOTDMGUP +2110** (光属性伤害增幅) — `skillsub_attrup` `59#2110`
 - **DARK_SHOOTDMGUP +2110** (暗属性伤害增幅) — `skillsub_attrup` `60#2110`
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Glass Cannon — Full HP Defense -30, All Element Damage +21.1%*

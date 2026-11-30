@@ -10,7 +10,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 
 > When its partner is downed, revives them and restores HP equal to 30% of this Kibo's base Max HP (up to 1 time per battle).
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive trait - Golden Abundant Grain - main buff*
@@ -88,7 +88,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 30% of current Max HP of self |
+  | 1 | none | 30% of current Max HP[0] of self |
 
   <details><summary>raw data</summary>
 

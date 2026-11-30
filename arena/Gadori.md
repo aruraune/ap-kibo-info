@@ -16,18 +16,18 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Spike - Damage — 20% - Earth Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
-  | 2 | none | 20% of current ATK of self |
-  | 3 | none | 20% of current ATK of self |
-  | 4 | none | 20% of current ATK of self |
-  | 5 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
+  | 2 | none | 20% of current ATK[0] of self |
+  | 3 | none | 20% of current ATK[0] of self |
+  | 4 | none | 20% of current ATK[0] of self |
+  | 5 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -69,11 +69,11 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
-  | 2 | none | 35% of current ATK of self |
-  | 3 | none | 35% of current ATK of self |
-  | 4 | none | 35% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
+  | 2 | none | 35% of current ATK[0] of self |
+  | 3 | none | 35% of current ATK[0] of self |
+  | 4 | none | 35% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -93,14 +93,14 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -118,7 +118,7 @@ Grants a shield to allied Kibo in range. If no other allied Kibo are in range, g
 
 > Shields allied Kibo in the area for 10% of this Kibo's Max HP for 10s. If there are no other allied Kibo in the area, grants self an additional shield equal to 16% of Max HP for 10s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
@@ -168,7 +168,7 @@ Grants a shield to allied Kibo in range. If no other allied Kibo are in range, g
 
   | Lv | duration | shield |
   |---|---|---|
-  | 1 | 10 s | 10% of current Max HP of self |
+  | 1 | 10 s | 10% of current Max HP[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -187,7 +187,7 @@ Grants a shield to allied Kibo in range. If no other allied Kibo are in range, g
 
   | Lv | duration | shield |
   |---|---|---|
-  | 1 | 10 s | 16% of current Max HP of target |
+  | 1 | 10 s | 16% of current Max HP[0] of target |
 
   <details><summary>raw data</summary>
 
@@ -206,7 +206,7 @@ Grants a shield to allied Kibo in range. If no other allied Kibo are in range, g
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 15 s | min(200, 0.00024 × base DEF of source)% |
+  | 1 | 15 s | min(200, 0.00024 × base DEF[4] of source)% |
 
   <details><summary>raw data</summary>
 
@@ -253,7 +253,7 @@ Increases the effectiveness of shields this Kibo receives.
 
 > Increases the strength of shields granted to self by 40%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **SUFFER_SHIELDUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Gadori - Passive — Apply shield amplification 60%*

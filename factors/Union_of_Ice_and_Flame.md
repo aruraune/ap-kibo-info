@@ -14,7 +14,7 @@ While holding a Fire Mark, increases this Kibo's CRIT Rate by 7%. While holding 
 
 > While holding a Fire Mark, increases this Kibo's CRIT Rate by 7%. While holding an Ice Mark, increases this Kibo's ATK by 7%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Twin Blaze and Frost — When possessing Fire Tuning, crit increases by 5%*

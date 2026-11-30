@@ -26,7 +26,7 @@ Increases Ice allies' Break Efficiency, then repeatedly deals Ice DMG to enemies
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
@@ -179,11 +179,11 @@ Increases Ice allies' Break Efficiency, then repeatedly deals Ice DMG to enemies
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 75.8% of current ATK of self |
-  | 2 | none | 90.9% of current ATK of self |
-  | 3 | none | 113.6% of current ATK of self |
-  | 4 | none | 136.4% of current ATK of self |
-  | 5 | none | 151.5% of current ATK of self |
+  | 1 | none | 75.8% of current ATK[0] of self |
+  | 2 | none | 90.9% of current ATK[0] of self |
+  | 3 | none | 113.6% of current ATK[0] of self |
+  | 4 | none | 136.4% of current ATK[0] of self |
+  | 5 | none | 151.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -269,7 +269,7 @@ Rapidly fires multiple small Ice Pillars, dealing Ice DMG on hit.
 
 **Cooldown in battle:** 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
@@ -293,11 +293,11 @@ Rapidly fires multiple small Ice Pillars, dealing Ice DMG on hit.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of current ATK of self |
-  | 2 | none | 8.7% of current ATK of self |
-  | 3 | none | 10.9% of current ATK of self |
-  | 4 | none | 13.1% of current ATK of self |
-  | 5 | none | 14.6% of current ATK of self |
+  | 1 | none | 7.3% of current ATK[0] of self |
+  | 2 | none | 8.7% of current ATK[0] of self |
+  | 3 | none | 10.9% of current ATK[0] of self |
+  | 4 | none | 13.1% of current ATK[0] of self |
+  | 5 | none | 14.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -335,7 +335,7 @@ Summons 1 small Ice Pillar nearby. It fires 1 small beam at enemies, then disapp
 
 **Cooldown in battle:** 6 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
@@ -359,11 +359,11 @@ Summons 1 small Ice Pillar nearby. It fires 1 small beam at enemies, then disapp
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7% of current ATK of self |
-  | 2 | none | 7% of current ATK of self |
-  | 3 | none | 7% of current ATK of self |
-  | 4 | none | 7% of current ATK of self |
-  | 5 | none | 7% of current ATK of self |
+  | 1 | none | 7% of current ATK[0] of self |
+  | 2 | none | 7% of current ATK[0] of self |
+  | 3 | none | 7% of current ATK[0] of self |
+  | 4 | none | 7% of current ATK[0] of self |
+  | 5 | none | 7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -378,11 +378,11 @@ Summons 1 small Ice Pillar nearby. It fires 1 small beam at enemies, then disapp
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 70% of current ATK of self |
-  | 2 | none | 70% of current ATK of self |
-  | 3 | none | 70% of current ATK of self |
-  | 4 | none | 70% of current ATK of self |
-  | 5 | none | 70% of current ATK of self |
+  | 1 | none | 70% of current ATK[0] of self |
+  | 2 | none | 70% of current ATK[0] of self |
+  | 3 | none | 70% of current ATK[0] of self |
+  | 4 | none | 70% of current ATK[0] of self |
+  | 5 | none | 70% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -469,11 +469,11 @@ Summons 1 small Ice Pillar nearby. It fires 1 small beam at enemies, then disapp
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17.5% of current ATK of self |
-  | 2 | none | 21% of current ATK of self |
-  | 3 | none | 26.2% of current ATK of self |
-  | 4 | none | 31.5% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 17.5% of current ATK[0] of self |
+  | 2 | none | 21% of current ATK[0] of self |
+  | 3 | none | 26.2% of current ATK[0] of self |
+  | 4 | none | 31.5% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -498,11 +498,11 @@ Summons 1 small Ice Pillar nearby. It fires 1 small beam at enemies, then disapp
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 15% of current ATK of self |
-  | 2 | none | 15% of current ATK of self |
-  | 3 | none | 15% of current ATK of self |
-  | 4 | none | 15% of current ATK of self |
-  | 5 | none | 15% of current ATK of self |
+  | 1 | none | 15% of current ATK[0] of self |
+  | 2 | none | 15% of current ATK[0] of self |
+  | 3 | none | 15% of current ATK[0] of self |
+  | 4 | none | 15% of current ATK[0] of self |
+  | 5 | none | 15% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -532,18 +532,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -577,14 +577,14 @@ Ice Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -610,14 +610,14 @@ id `700106`
 
 **Cooldown in battle:** 2 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -673,7 +673,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 
 > When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for 16s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): On entry, ATK increased by 30% for 5s.*

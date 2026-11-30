@@ -16,14 +16,14 @@ Launches a small homing Fireball that deals Fire DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Final] Fireball-Damage — 20% - Fire attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -51,7 +51,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of current ATK of self |
+  | 1 | none | 17% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -93,7 +93,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of current ATK of self |
+  | 1 | none | 10% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -113,14 +113,14 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -138,7 +138,7 @@ Rolls into enemies, dealing Fire DMG and inflicting "Burn". "Burn": Deals Fire D
 
 > Rolls into enemies, dealing up to 316% of ATK as Fire DMG. Finishes with a body slam, dealing up to 336% of ATK as Fire DMG and inflicting "Scorch" for 16s. "Scorch": Deals Fire DMG equal to 4% of the source's ATK every 1s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Freeze Frame** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
@@ -158,7 +158,7 @@ Rolls into enemies, dealing Fire DMG and inflicting "Burn". "Burn": Deals Fire D
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 336% of current ATK of self |
+  | 1 | none | 336% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -175,7 +175,7 @@ Rolls into enemies, dealing Fire DMG and inflicting "Burn". "Burn": Deals Fire D
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | 16 s | 4% of current ATK of self |
+  | 1 | 16 s | 4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -203,7 +203,7 @@ Rolls into enemies, dealing Fire DMG and inflicting "Burn". "Burn": Deals Fire D
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 316% of current ATK of self |
+  | 1 | none | 316% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -236,7 +236,7 @@ Deals more DMG to enemies afflicted with "Burn". "Burn": Deals Fire DMG every 1s
 
 > Deals 50% more DMG to enemies afflicted with "Burn". "Burn": Deals Fire DMG equal to 4% of the inflicter's ATK every second.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage dealt to enemies in Burning state increased by 50%;*

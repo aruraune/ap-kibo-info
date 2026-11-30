@@ -18,7 +18,7 @@ Increases this Kibo's Energy recovery rate by 16.8%. This Factor has no effect i
 
 - **SPGETUP +1680** (能量回复增幅) — `skillsub_attrup` `105#1680`
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **SPGETUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Energy Regen III — Energy recovery +20%*

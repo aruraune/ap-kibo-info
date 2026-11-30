@@ -26,18 +26,18 @@ Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 
 **Cooldown in battle:** 18 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage element — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 121.6% of current ATK of self |
-  | 2 | none | 145.9% of current ATK of self |
-  | 3 | none | 182.4% of current ATK of self |
-  | 4 | none | 218.8% of current ATK of self |
-  | 5 | none | 243.1% of current ATK of self |
+  | 1 | none | 121.6% of current ATK[0] of self |
+  | 2 | none | 145.9% of current ATK[0] of self |
+  | 3 | none | 182.4% of current ATK[0] of self |
+  | 4 | none | 218.8% of current ATK[0] of self |
+  | 5 | none | 243.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -204,18 +204,18 @@ Fires a Spiritwood Shot at the target, dealing Wood DMG.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Spirit Wood Bullet - Damage — 35% - Wood attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 8.7% of current ATK of self |
-  | 2 | none | 10.5% of current ATK of self |
-  | 3 | none | 13.1% of current ATK of self |
-  | 4 | none | 15.7% of current ATK of self |
-  | 5 | none | 17.5% of current ATK of self |
+  | 1 | none | 8.7% of current ATK[0] of self |
+  | 2 | none | 10.5% of current ATK[0] of self |
+  | 3 | none | 13.1% of current ATK[0] of self |
+  | 4 | none | 15.7% of current ATK[0] of self |
+  | 5 | none | 17.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -270,18 +270,18 @@ Continuously fires leaves into a rectangular area ahead, dealing Wood DMG.
 
 **Cooldown in battle:** 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Drifting Leaf Scatter - Damage — 7% - Wood attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 15.5% of current ATK of self |
-  | 2 | none | 18.6% of current ATK of self |
-  | 3 | none | 23.3% of current ATK of self |
-  | 4 | none | 28% of current ATK of self |
-  | 5 | none | 31.1% of current ATK of self |
+  | 1 | none | 15.5% of current ATK[0] of self |
+  | 2 | none | 18.6% of current ATK[0] of self |
+  | 3 | none | 23.3% of current ATK[0] of self |
+  | 4 | none | 28% of current ATK[0] of self |
+  | 5 | none | 31.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -325,11 +325,11 @@ Continuously fires leaves into a rectangular area ahead, dealing Wood DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
-  | 2 | none | 35% of current ATK of self |
-  | 3 | none | 35% of current ATK of self |
-  | 4 | none | 35% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
+  | 2 | none | 35% of current ATK[0] of self |
+  | 3 | none | 35% of current ATK[0] of self |
+  | 4 | none | 35% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -374,7 +374,7 @@ Extends thorny vines forward, dealing Wood DMG to enemies at the target location
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -412,7 +412,7 @@ Fires multiple Spiritwood Shots in a cone ahead, dealing Wood DMG.
 
 **Cooldown in battle:** 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (long duration)*
@@ -436,11 +436,11 @@ Fires multiple Spiritwood Shots in a cone ahead, dealing Wood DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 14.6% of current ATK of self |
-  | 2 | none | 17.5% of current ATK of self |
-  | 3 | none | 21.9% of current ATK of self |
-  | 4 | none | 26.2% of current ATK of self |
-  | 5 | none | 29.1% of current ATK of self |
+  | 1 | none | 14.6% of current ATK[0] of self |
+  | 2 | none | 17.5% of current ATK[0] of self |
+  | 3 | none | 21.9% of current ATK[0] of self |
+  | 4 | none | 26.2% of current ATK[0] of self |
+  | 5 | none | 29.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -478,18 +478,18 @@ Rams forward, dealing Wood DMG to enemies in range.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Surging Forest Waves - Damage — 35% - Wood attribute - Physical*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 39.3% of current ATK of self |
-  | 2 | none | 47.2% of current ATK of self |
-  | 3 | none | 59% of current ATK of self |
-  | 4 | none | 70.8% of current ATK of self |
-  | 5 | none | 78.7% of current ATK of self |
+  | 1 | none | 39.3% of current ATK[0] of self |
+  | 2 | none | 47.2% of current ATK[0] of self |
+  | 3 | none | 59% of current ATK[0] of self |
+  | 4 | none | 70.8% of current ATK[0] of self |
+  | 5 | none | 78.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -561,18 +561,18 @@ Fires multiple Spiritwood Shots at the target, dealing Wood DMG.
 
 **Cooldown in battle:** 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Spirit Wood Starfall - Damage — 7% - Wood attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17.5% of current ATK of self |
-  | 2 | none | 21% of current ATK of self |
-  | 3 | none | 26.2% of current ATK of self |
-  | 4 | none | 31.5% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 17.5% of current ATK[0] of self |
+  | 2 | none | 21% of current ATK[0] of self |
+  | 3 | none | 26.2% of current ATK[0] of self |
+  | 4 | none | 31.5% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -650,11 +650,11 @@ Fires multiple Spiritwood Shots at the target, dealing Wood DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7% of current ATK of self |
-  | 2 | none | 7% of current ATK of self |
-  | 3 | none | 7% of current ATK of self |
-  | 4 | none | 7% of current ATK of self |
-  | 5 | none | 7% of current ATK of self |
+  | 1 | none | 7% of current ATK[0] of self |
+  | 2 | none | 7% of current ATK[0] of self |
+  | 3 | none | 7% of current ATK[0] of self |
+  | 4 | none | 7% of current ATK[0] of self |
+  | 5 | none | 7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -682,7 +682,7 @@ Uses "Withering Branches" on the target enemy, reducing Physical DEF and Magic D
 
 **Cooldown in battle:** 12 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -777,7 +777,7 @@ Scatters pollen on allies on the field, increasing their ATK. Wood allies gain a
 
 **Cooldown in battle:** 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Blessing Pollen - Increase ATK — Attribute change base*
@@ -855,7 +855,7 @@ Deals Wood DMG to the target enemy.
 
 **Cooldown in battle:** 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Pet] Cabbird - Ultimate instant - Horizontal Slash — 14%*
@@ -902,7 +902,7 @@ Uses "Life-Giving Stump" on the target enemy, dealing continuous Wood DMG. Also 
 
 **Cooldown in battle:** 12 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - `50701344`: no config asset
 - `50701345`: no config asset
@@ -924,7 +924,7 @@ Protects allies on the field by reducing their DMG Taken.
 
 **Cooldown in battle:** 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Forest Guardian - Damage reduction — Damage reduction*
@@ -973,18 +973,18 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Dark Soul Shadow - Damage — 35% - Dark attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of current ATK of self |
-  | 2 | none | 8.7% of current ATK of self |
-  | 3 | none | 10.9% of current ATK of self |
-  | 4 | none | 13.1% of current ATK of self |
-  | 5 | none | 14.6% of current ATK of self |
+  | 1 | none | 7.3% of current ATK[0] of self |
+  | 2 | none | 8.7% of current ATK[0] of self |
+  | 3 | none | 10.9% of current ATK[0] of self |
+  | 4 | none | 13.1% of current ATK[0] of self |
+  | 5 | none | 14.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -1039,7 +1039,7 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
 **Cooldown in battle:** 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -1063,11 +1063,11 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 52.4% of current ATK of self |
-  | 2 | none | 62.9% of current ATK of self |
-  | 3 | none | 78.7% of current ATK of self |
-  | 4 | none | 94.4% of current ATK of self |
-  | 5 | none | 104.9% of current ATK of self |
+  | 1 | none | 52.4% of current ATK[0] of self |
+  | 2 | none | 62.9% of current ATK[0] of self |
+  | 3 | none | 78.7% of current ATK[0] of self |
+  | 4 | none | 94.4% of current ATK[0] of self |
+  | 5 | none | 104.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -1105,18 +1105,18 @@ Bites ahead, dealing Dark DMG to enemies in range.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wicked Night Bite - Damage — 35% - Dark attribute - Physical*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 39.3% of current ATK of self |
-  | 2 | none | 47.2% of current ATK of self |
-  | 3 | none | 59% of current ATK of self |
-  | 4 | none | 70.8% of current ATK of self |
-  | 5 | none | 78.7% of current ATK of self |
+  | 1 | none | 39.3% of current ATK[0] of self |
+  | 2 | none | 47.2% of current ATK[0] of self |
+  | 3 | none | 59% of current ATK[0] of self |
+  | 4 | none | 70.8% of current ATK[0] of self |
+  | 5 | none | 78.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -1188,18 +1188,18 @@ Summons Eye in the Mist at the enemy's location. It continuously draws in nearby
 
 **Cooldown in battle:** 16 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Mist Eye - damage — 35% - Dark attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
-  | 2 | none | 35% of current ATK of self |
-  | 3 | none | 35% of current ATK of self |
-  | 4 | none | 35% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
+  | 2 | none | 35% of current ATK[0] of self |
+  | 3 | none | 35% of current ATK[0] of self |
+  | 4 | none | 35% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -1229,18 +1229,18 @@ Launches a radiant orb at the target, dealing Light DMG.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Radiant Orb - Damage — 35% - Light attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 13.1% of current ATK of self |
-  | 2 | none | 15.7% of current ATK of self |
-  | 3 | none | 19.7% of current ATK of self |
-  | 4 | none | 23.6% of current ATK of self |
-  | 5 | none | 26.2% of current ATK of self |
+  | 1 | none | 13.1% of current ATK[0] of self |
+  | 2 | none | 15.7% of current ATK[0] of self |
+  | 3 | none | 19.7% of current ATK[0] of self |
+  | 4 | none | 23.6% of current ATK[0] of self |
+  | 5 | none | 26.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -1295,18 +1295,18 @@ Fires a continuous beam forward, dealing Light DMG.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Radiant Shine - Damage — 7% - Light attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17.5% of current ATK of self |
-  | 2 | none | 21% of current ATK of self |
-  | 3 | none | 26.2% of current ATK of self |
-  | 4 | none | 31.5% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 17.5% of current ATK[0] of self |
+  | 2 | none | 21% of current ATK[0] of self |
+  | 3 | none | 26.2% of current ATK[0] of self |
+  | 4 | none | 31.5% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -1344,18 +1344,18 @@ Fires a series of homing light orbs at the target, dealing Light DMG.
 
 **Cooldown in battle:** 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Radiant Orb - Damage — 35% - Light attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 25% of current ATK of self |
-  | 2 | none | 30% of current ATK of self |
-  | 3 | none | 37.5% of current ATK of self |
-  | 4 | none | 44.9% of current ATK of self |
-  | 5 | none | 49.9% of current ATK of self |
+  | 1 | none | 25% of current ATK[0] of self |
+  | 2 | none | 30% of current ATK[0] of self |
+  | 3 | none | 37.5% of current ATK[0] of self |
+  | 4 | none | 44.9% of current ATK[0] of self |
+  | 5 | none | 49.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -1393,18 +1393,18 @@ Charges forward, dealing Light DMG to enemies ahead.
 
 **Cooldown in battle:** 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Radiant Descent - Damage — 35% - Light attribute - Physical*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 39.3% of current ATK of self |
-  | 2 | none | 47.2% of current ATK of self |
-  | 3 | none | 59% of current ATK of self |
-  | 4 | none | 70.8% of current ATK of self |
-  | 5 | none | 78.7% of current ATK of self |
+  | 1 | none | 39.3% of current ATK[0] of self |
+  | 2 | none | 47.2% of current ATK[0] of self |
+  | 3 | none | 59% of current ATK[0] of self |
+  | 4 | none | 70.8% of current ATK[0] of self |
+  | 5 | none | 78.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -1459,18 +1459,18 @@ Slashes ahead, dealing Light DMG to enemies in range.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Radiant Slash - Damage — 35% - Light attribute - Physical*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 39.3% of current ATK of self |
-  | 2 | none | 47.2% of current ATK of self |
-  | 3 | none | 59% of current ATK of self |
-  | 4 | none | 70.8% of current ATK of self |
-  | 5 | none | 78.7% of current ATK of self |
+  | 1 | none | 39.3% of current ATK[0] of self |
+  | 2 | none | 47.2% of current ATK[0] of self |
+  | 3 | none | 59% of current ATK[0] of self |
+  | 4 | none | 70.8% of current ATK[0] of self |
+  | 5 | none | 78.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -1527,18 +1527,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 

@@ -16,7 +16,7 @@ After this Kibo deals DMG, increases its ATK by 0.6%, up to 12%, for 16s.
 
 > After this Kibo deals DMG, increases its ATK by 0.6%, up to 12%, for 16s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK - Break Toughness II — After dealing damage, ATK increases by 1.5% for 16s, up to a maximum of 30%*

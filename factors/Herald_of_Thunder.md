@@ -14,7 +14,7 @@ When gaining a Lightning Mark, increases this Kibo's ATK by 13.5% for 16s.
 
 > When gaining a Lightning Mark, increases this Kibo's ATK by 13.5% for 16s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Electromagnetic Storm — Lightning damage over-crit +20%*

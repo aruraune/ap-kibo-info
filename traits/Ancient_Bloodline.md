@@ -10,7 +10,7 @@ All allies become immune to "Laceration" and "Poison".
 
 > All allies become immune to "Laceration" and "Poison".
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ancient Bloodline — All allies immune to bleed and poison effects.*

@@ -16,18 +16,18 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Spike - Damage — 20% - Earth Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
-  | 2 | none | 20% of current ATK of self |
-  | 3 | none | 20% of current ATK of self |
-  | 4 | none | 20% of current ATK of self |
-  | 5 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
+  | 2 | none | 20% of current ATK[0] of self |
+  | 3 | none | 20% of current ATK[0] of self |
+  | 4 | none | 20% of current ATK[0] of self |
+  | 5 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -69,11 +69,11 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
-  | 2 | none | 35% of current ATK of self |
-  | 3 | none | 35% of current ATK of self |
-  | 4 | none | 35% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
+  | 2 | none | 35% of current ATK[0] of self |
+  | 3 | none | 35% of current ATK[0] of self |
+  | 4 | none | 35% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -93,14 +93,14 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -118,14 +118,14 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 
 > Whips up dust to attack enemies ahead, dealing up to 430% of ATK as Earth DMG and inflicting "Feast" for 10s. "Feast": When the target is near defeat, heals the nearest opposing Kibo for 25% of that Kibo's Max HP.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - First-hit damage — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 112% of current ATK of self |
+  | 1 | none | 112% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -182,7 +182,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 25% of current Max HP of target |
+  | 1 | none | 25% of current Max HP[0] of target |
 
   <details><summary>raw data</summary>
 
@@ -199,7 +199,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 136% of current ATK of self |
+  | 1 | none | 136% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -216,7 +216,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 182% of current ATK of self |
+  | 1 | none | 182% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -233,7 +233,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -261,7 +261,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -276,7 +276,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -291,7 +291,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -306,7 +306,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -321,7 +321,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -336,7 +336,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -351,7 +351,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -366,7 +366,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -381,7 +381,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -396,7 +396,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 144% of current ATK of self |
+  | 1 | none | 144% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -433,7 +433,7 @@ Reduces this Kibo's DEF and increases this Kibo's ATK. Continuously restores thi
 
 > Reduces own DEF by 10% and increases own ATK by 20%. While off-field, restores 25 Energy to self every second.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*

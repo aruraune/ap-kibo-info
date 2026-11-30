@@ -26,7 +26,7 @@ Attacks enemies for Wind DMG and increases this Kibo's and partner CRIT Rate. Af
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
@@ -158,11 +158,11 @@ Attacks enemies for Wind DMG and increases this Kibo's and partner CRIT Rate. Af
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 377.8% of current ATK of self |
-  | 2 | none | 453.4% of current ATK of self |
-  | 3 | none | 566.7% of current ATK of self |
-  | 4 | none | 680.1% of current ATK of self |
-  | 5 | none | 755.6% of current ATK of self |
+  | 1 | none | 377.8% of current ATK[0] of self |
+  | 2 | none | 453.4% of current ATK[0] of self |
+  | 3 | none | 566.7% of current ATK[0] of self |
+  | 4 | none | 680.1% of current ATK[0] of self |
+  | 5 | none | 755.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -187,11 +187,11 @@ Attacks enemies for Wind DMG and increases this Kibo's and partner CRIT Rate. Af
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 84% of current ATK of self |
-  | 2 | none | 100.8% of current ATK of self |
-  | 3 | none | 125.9% of current ATK of self |
-  | 4 | none | 151.1% of current ATK of self |
-  | 5 | none | 167.9% of current ATK of self |
+  | 1 | none | 84% of current ATK[0] of self |
+  | 2 | none | 100.8% of current ATK[0] of self |
+  | 3 | none | 125.9% of current ATK[0] of self |
+  | 4 | none | 151.1% of current ATK[0] of self |
+  | 5 | none | 167.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -260,18 +260,18 @@ Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing
 
 **Cooldown in battle:** 26 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Eye of the Wind God - large tornado damage — 5% Attack*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 9.2% of current ATK of self |
-  | 2 | none | 11% of current ATK of self |
-  | 3 | none | 13.8% of current ATK of self |
-  | 4 | none | 16.5% of current ATK of self |
-  | 5 | none | 18.4% of current ATK of self |
+  | 1 | none | 9.2% of current ATK[0] of self |
+  | 2 | none | 11% of current ATK[0] of self |
+  | 3 | none | 13.8% of current ATK[0] of self |
+  | 4 | none | 16.5% of current ATK[0] of self |
+  | 5 | none | 18.4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -296,11 +296,11 @@ Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 12.2% of current ATK of self |
-  | 2 | none | 14.7% of current ATK of self |
-  | 3 | none | 18.4% of current ATK of self |
-  | 4 | none | 22% of current ATK of self |
-  | 5 | none | 24.5% of current ATK of self |
+  | 1 | none | 12.2% of current ATK[0] of self |
+  | 2 | none | 14.7% of current ATK[0] of self |
+  | 3 | none | 18.4% of current ATK[0] of self |
+  | 4 | none | 22% of current ATK[0] of self |
+  | 5 | none | 24.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -338,18 +338,18 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wind Blade - damage — 35% - Wind attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.9% of current ATK of self |
-  | 2 | none | 26.2% of current ATK of self |
-  | 3 | none | 32.8% of current ATK of self |
-  | 4 | none | 39.3% of current ATK of self |
-  | 5 | none | 43.7% of current ATK of self |
+  | 1 | none | 21.9% of current ATK[0] of self |
+  | 2 | none | 26.2% of current ATK[0] of self |
+  | 3 | none | 32.8% of current ATK[0] of self |
+  | 4 | none | 39.3% of current ATK[0] of self |
+  | 5 | none | 43.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -423,18 +423,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wingriff Break — 20%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -487,7 +487,7 @@ Fires a barrage of feathers forward, dealing {0} of ATK as Wind DMG per 1 feathe
 
 **Cooldown in battle:** 18 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -533,7 +533,7 @@ Fires a barrage of feathers forward, dealing {0} of ATK as Wind DMG per 1 feathe
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 32.6% of current ATK of self |
+  | 1 | none | 32.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -550,7 +550,7 @@ Fires a barrage of feathers forward, dealing {0} of ATK as Wind DMG per 1 feathe
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 48.9% of current ATK of self |
+  | 1 | none | 48.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -567,7 +567,7 @@ Fires a barrage of feathers forward, dealing {0} of ATK as Wind DMG per 1 feathe
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -597,7 +597,7 @@ Fires a barrage of feathers forward, dealing {0} of ATK as Wind DMG per 1 feathe
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -665,14 +665,14 @@ Light Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -720,7 +720,7 @@ When using a Kibo Special Skill, increases this Kibo's DEF Penetration by 18% fo
 
 > When using a Kibo Special Skill, increases this Kibo's DEF Penetration by 18% for 16s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Sky Lord — When using a skill, increase own defense penetration by 30%, lasting 16s*
@@ -747,7 +747,7 @@ After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and part
 
 > After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and partner by 9% for 8s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wind Pressure — After using a skill, self and partner gain small Wind attribute damage increase.*

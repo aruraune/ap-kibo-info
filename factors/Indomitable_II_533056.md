@@ -19,7 +19,7 @@ Increases this Kibo's ATK by 6% and HP by 1.5%.
 - **PER_ATK +6%** (攻击_百分比) — `skillsub_attrup` `1001#600`
 - **PER_MAXHP +1.5%** (生命上限_百分比) — `skillsub_attrup` `1005#150`
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **WDM_TAG_HEAVYATTACK set to** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Break II — Toughness Break +10%*

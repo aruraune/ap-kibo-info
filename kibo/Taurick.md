@@ -26,7 +26,7 @@ Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
 
 **Cooldown in battle:** 18 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Freeze Frame** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Blaze Fury - Exclusive 1 - Blaze Rush Fist - freeze frame — Freeze*
@@ -50,11 +50,11 @@ Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 197.2% of current ATK of self |
-  | 2 | none | 236.6% of current ATK of self |
-  | 3 | none | 295.8% of current ATK of self |
-  | 4 | none | 354.9% of current ATK of self |
-  | 5 | none | 394.3% of current ATK of self |
+  | 1 | none | 197.2% of current ATK[0] of self |
+  | 2 | none | 236.6% of current ATK[0] of self |
+  | 3 | none | 295.8% of current ATK[0] of self |
+  | 4 | none | 354.9% of current ATK[0] of self |
+  | 5 | none | 394.3% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -147,11 +147,11 @@ Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(4.5, 0.9 + 0.001385 × base ATK of source)% |
-  | 2 | 16 s | min(5.4, 0.9 + 0.001731 × base ATK of source)% |
-  | 3 | 16 s | min(6.8, 0.9 + 0.002269 × base ATK of source)% |
-  | 4 | 16 s | min(8.1, 0.9 + 0.002769 × base ATK of source)% |
-  | 5 | 16 s | min(9, 0.9 + 0.003115 × base ATK of source)% |
+  | 1 | 16 s | min(4.5, 0.9 + 0.001385 × base ATK[4] of source)% |
+  | 2 | 16 s | min(5.4, 0.9 + 0.001731 × base ATK[4] of source)% |
+  | 3 | 16 s | min(6.8, 0.9 + 0.002269 × base ATK[4] of source)% |
+  | 4 | 16 s | min(8.1, 0.9 + 0.002769 × base ATK[4] of source)% |
+  | 5 | 16 s | min(9, 0.9 + 0.003115 × base ATK[4] of source)% |
 
   <details><summary>raw data</summary>
 
@@ -246,7 +246,7 @@ Rains multiple meteors near the target location, dealing Fire DMG.
 
 **Cooldown in battle:** 17 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -270,11 +270,11 @@ Rains multiple meteors near the target location, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.3% of current ATK of self |
-  | 2 | none | 25.6% of current ATK of self |
-  | 3 | none | 32% of current ATK of self |
-  | 4 | none | 38.3% of current ATK of self |
-  | 5 | none | 42.6% of current ATK of self |
+  | 1 | none | 21.3% of current ATK[0] of self |
+  | 2 | none | 25.6% of current ATK[0] of self |
+  | 3 | none | 32% of current ATK[0] of self |
+  | 4 | none | 38.3% of current ATK[0] of self |
+  | 5 | none | 42.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -299,11 +299,11 @@ Rains multiple meteors near the target location, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 65.6% of current ATK of self |
-  | 2 | none | 78.7% of current ATK of self |
-  | 3 | none | 98.3% of current ATK of self |
-  | 4 | none | 118% of current ATK of self |
-  | 5 | none | 131.1% of current ATK of self |
+  | 1 | none | 65.6% of current ATK[0] of self |
+  | 2 | none | 78.7% of current ATK[0] of self |
+  | 3 | none | 98.3% of current ATK[0] of self |
+  | 4 | none | 118% of current ATK[0] of self |
+  | 5 | none | 131.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -341,18 +341,18 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ring Flame Burst Impact - damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.5% of current ATK of self |
-  | 2 | none | 12.6% of current ATK of self |
-  | 3 | none | 15.7% of current ATK of self |
-  | 4 | none | 18.9% of current ATK of self |
-  | 5 | none | 21% of current ATK of self |
+  | 1 | none | 10.5% of current ATK[0] of self |
+  | 2 | none | 12.6% of current ATK[0] of self |
+  | 3 | none | 15.7% of current ATK[0] of self |
+  | 4 | none | 18.9% of current ATK[0] of self |
+  | 5 | none | 21% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -411,11 +411,11 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 15.7% of current ATK of self |
-  | 2 | none | 18.9% of current ATK of self |
-  | 3 | none | 23.6% of current ATK of self |
-  | 4 | none | 28.3% of current ATK of self |
-  | 5 | none | 31.5% of current ATK of self |
+  | 1 | none | 15.7% of current ATK[0] of self |
+  | 2 | none | 18.9% of current ATK[0] of self |
+  | 3 | none | 23.6% of current ATK[0] of self |
+  | 4 | none | 28.3% of current ATK[0] of self |
+  | 5 | none | 31.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -440,11 +440,11 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
-  | 2 | none | 35% of current ATK of self |
-  | 3 | none | 35% of current ATK of self |
-  | 4 | none | 35% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
+  | 2 | none | 35% of current ATK[0] of self |
+  | 3 | none | 35% of current ATK[0] of self |
+  | 4 | none | 35% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -476,11 +476,11 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
-  | 2 | none | 35% of current ATK of self |
-  | 3 | none | 35% of current ATK of self |
-  | 4 | none | 35% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
+  | 2 | none | 35% of current ATK[0] of self |
+  | 3 | none | 35% of current ATK[0] of self |
+  | 4 | none | 35% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -510,18 +510,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Taurick combo skill (break) damage — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -574,7 +574,7 @@ Unleashes a heavy strike ahead, dealing up to {0} of ATK as Fire DMG to enemies.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
@@ -620,7 +620,7 @@ Unleashes a heavy strike ahead, dealing up to {0} of ATK as Fire DMG to enemies.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 67.9% of current ATK of self |
+  | 1 | none | 67.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -657,14 +657,14 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -736,7 +736,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 
 > Increases this Kibo's All Elemental DMG dealt by 14%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*

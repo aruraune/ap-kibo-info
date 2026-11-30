@@ -14,7 +14,7 @@ While this Kibo is below 50% HP, increases its ATK by 28.5%.
 
 > While this Kibo is below 50% HP, increases its ATK by 28.5%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fighter's Will — When HP is below 50%, ATK increases by 30%*

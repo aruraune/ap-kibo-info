@@ -16,14 +16,14 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -68,14 +68,14 @@ Slams the ground, dealing Lightning DMG to enemies and granting this Kibo a shie
 
 > Slams the ground, dealing up to 256% of ATK as Lightning DMG and gaining a shield equal to 10% of Max HP for 10s. Also summons several orbiting Lightning Orbs for 5s that deal Lightning DMG equal to 60% of ATK on hit.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Raikaumo - Exclusive 1 - Thunderfall Power stomp damage — 60%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 256% of current ATK of self |
+  | 1 | none | 256% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -118,7 +118,7 @@ Slams the ground, dealing Lightning DMG to enemies and granting this Kibo a shie
 
   | Lv | duration | shield |
   |---|---|---|
-  | 1 | 10 s | 10% of current Max HP of self |
+  | 1 | 10 s | 10% of current Max HP[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -150,7 +150,7 @@ Slams the ground, dealing Lightning DMG to enemies and granting this Kibo a shie
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 60% of current ATK of self |
+  | 1 | none | 60% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -167,7 +167,7 @@ Slams the ground, dealing Lightning DMG to enemies and granting this Kibo a shie
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -219,7 +219,7 @@ Increases this Kibo's Max HP. Increases this Kibo's CRIT Rate each time it takes
 
 > Increases own Max HP by 10%. Taking DMG increases own CRIT Rate by 2% for 10s. Max 10 stacks.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **MAXHP +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Raikaumo - HP increased — 10%*

@@ -14,7 +14,7 @@ Increases this Kibo's Kibo Skill Cooldown Efficiency by 16.8%.
 
 > Increases this Kibo's Kibo Skill Cooldown Efficiency by 16.8%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **CD_SKILL +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Cooldown Reduction III — Kibo skill cooldown reduction +16.8%*

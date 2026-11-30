@@ -19,7 +19,7 @@ Increases this Kibo's EX CRIT Rate by 5% and ATK by 7.2%.
 - **MASTERY_INC +500** (超限会心率) — `skillsub_attrup` `231#500`
 - **PER_ATK +7.2%** (攻击_百分比) — `skillsub_attrup` `1001#720`
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **MASTERY_INC set to** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning ATK Boost III — Tuning Sync +15%, ATK +7%*

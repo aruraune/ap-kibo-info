@@ -10,7 +10,7 @@ Enemies hit by its Kibo Special Skill take 1.4% more Light DMG for 24s. Max 10 s
 
 > Enemies hit by its Kibo Special Skill take 1.4% more Light DMG for 24s. Max 10 stacks.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Divine Retribution — Reduce Light resistance of enemies hit by Exclusive Skill by 4.3%, stacks up to 10 times, lasts 5s*

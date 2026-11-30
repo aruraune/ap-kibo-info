@@ -26,7 +26,7 @@ Plays a melody of lightning, increasing Lightning DMG dealt by other allies. Als
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to own attack buff*
@@ -52,11 +52,11 @@ Plays a melody of lightning, increasing Lightning DMG dealt by other allies. Als
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | 150 + 40% of base MASTERY of source |
-  | 2 | 16 s | 150 + 50% of base MASTERY of source |
-  | 3 | 16 s | 150 + 65.33% of base MASTERY of source |
-  | 4 | 16 s | 150 + 80% of base MASTERY of source |
-  | 5 | 16 s | 150 + 90% of base MASTERY of source |
+  | 1 | 16 s | 150 + 40% of base MASTERY[4] of source |
+  | 2 | 16 s | 150 + 50% of base MASTERY[4] of source |
+  | 3 | 16 s | 150 + 65.33% of base MASTERY[4] of source |
+  | 4 | 16 s | 150 + 80% of base MASTERY[4] of source |
+  | 5 | 16 s | 150 + 90% of base MASTERY[4] of source |
 
   <details><summary>raw data</summary>
 
@@ -254,7 +254,7 @@ Fires a series of small Thunder Balls, dealing Lightning DMG to enemies.
 
 **Cooldown in battle:** 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
@@ -278,11 +278,11 @@ Fires a series of small Thunder Balls, dealing Lightning DMG to enemies.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 5.5% of current ATK of self |
-  | 2 | none | 6.6% of current ATK of self |
-  | 3 | none | 8.2% of current ATK of self |
-  | 4 | none | 9.8% of current ATK of self |
-  | 5 | none | 10.9% of current ATK of self |
+  | 1 | none | 5.5% of current ATK[0] of self |
+  | 2 | none | 6.6% of current ATK[0] of self |
+  | 3 | none | 8.2% of current ATK[0] of self |
+  | 4 | none | 9.8% of current ATK[0] of self |
+  | 5 | none | 10.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -322,18 +322,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Combo damage — Slash*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -429,7 +429,7 @@ Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and par
 
 > Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and partner by 13%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Flower Spirit — Crit technique decreased by 20%; own and partner's tuning intensity increased by 30%.*

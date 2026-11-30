@@ -16,7 +16,7 @@ When this Kibo heals with its Kibo Special Skill, increases its Healing Bonus by
 
 > When this Kibo heals with its Kibo Special Skill, increases its Healing Bonus by 15%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Heal - Overflow II — When a skill heals, additionally heal for 1.15x% of the healing effect*

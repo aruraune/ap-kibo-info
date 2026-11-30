@@ -26,7 +26,7 @@ Charges at enemies for Fire DMG and increases their Break Efficiency Taken.
 
 **Cooldown in battle:** 18 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Freeze Frame** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
@@ -69,11 +69,11 @@ Charges at enemies for Fire DMG and increases their Break Efficiency Taken.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 120.8% of current ATK of self |
-  | 2 | none | 145% of current ATK of self |
-  | 3 | none | 181.2% of current ATK of self |
-  | 4 | none | 217.5% of current ATK of self |
-  | 5 | none | 241.6% of current ATK of self |
+  | 1 | none | 120.8% of current ATK[0] of self |
+  | 2 | none | 145% of current ATK[0] of self |
+  | 3 | none | 181.2% of current ATK[0] of self |
+  | 4 | none | 217.5% of current ATK[0] of self |
+  | 5 | none | 241.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -115,11 +115,11 @@ Charges at enemies for Fire DMG and increases their Break Efficiency Taken.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 181.2% of current ATK of self |
-  | 2 | none | 217.5% of current ATK of self |
-  | 3 | none | 271.8% of current ATK of self |
-  | 4 | none | 326.2% of current ATK of self |
-  | 5 | none | 362.5% of current ATK of self |
+  | 1 | none | 181.2% of current ATK[0] of self |
+  | 2 | none | 217.5% of current ATK[0] of self |
+  | 3 | none | 271.8% of current ATK[0] of self |
+  | 4 | none | 326.2% of current ATK[0] of self |
+  | 5 | none | 362.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -265,7 +265,7 @@ Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars ou
 
 **Cooldown in battle:** 17 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
@@ -306,11 +306,11 @@ Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars ou
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of current ATK of self |
-  | 2 | none | 20.5% of current ATK of self |
-  | 3 | none | 25.6% of current ATK of self |
-  | 4 | none | 30.7% of current ATK of self |
-  | 5 | none | 34.1% of current ATK of self |
+  | 1 | none | 17% of current ATK[0] of self |
+  | 2 | none | 20.5% of current ATK[0] of self |
+  | 3 | none | 25.6% of current ATK[0] of self |
+  | 4 | none | 30.7% of current ATK[0] of self |
+  | 5 | none | 34.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -335,11 +335,11 @@ Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars ou
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.7% of current ATK of self |
-  | 2 | none | 12.8% of current ATK of self |
-  | 3 | none | 16% of current ATK of self |
-  | 4 | none | 19.2% of current ATK of self |
-  | 5 | none | 21.3% of current ATK of self |
+  | 1 | none | 10.7% of current ATK[0] of self |
+  | 2 | none | 12.8% of current ATK[0] of self |
+  | 3 | none | 16% of current ATK[0] of self |
+  | 4 | none | 19.2% of current ATK[0] of self |
+  | 5 | none | 21.3% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -381,11 +381,11 @@ Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars ou
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 6.4% of current ATK of self |
-  | 2 | none | 7.7% of current ATK of self |
-  | 3 | none | 9.6% of current ATK of self |
-  | 4 | none | 11.5% of current ATK of self |
-  | 5 | none | 12.8% of current ATK of self |
+  | 1 | none | 6.4% of current ATK[0] of self |
+  | 2 | none | 7.7% of current ATK[0] of self |
+  | 3 | none | 9.6% of current ATK[0] of self |
+  | 4 | none | 11.5% of current ATK[0] of self |
+  | 5 | none | 12.8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -423,18 +423,18 @@ Uses Rock Pillar Thrust, dealing Earth DMG to enemies in range.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Earth Spike L1 - Damage — 35% - Earth Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.9% of current ATK of self |
-  | 2 | none | 26.2% of current ATK of self |
-  | 3 | none | 32.8% of current ATK of self |
-  | 4 | none | 39.3% of current ATK of self |
-  | 5 | none | 43.7% of current ATK of self |
+  | 1 | none | 21.9% of current ATK[0] of self |
+  | 2 | none | 26.2% of current ATK[0] of self |
+  | 3 | none | 32.8% of current ATK[0] of self |
+  | 4 | none | 39.3% of current ATK[0] of self |
+  | 5 | none | 43.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -491,18 +491,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [In Production] Combo - damage — 15%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -534,14 +534,14 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -595,14 +595,14 @@ Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -650,7 +650,7 @@ Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG e
 
 > Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG equal to 4% of ATK every 1s for 16s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ignite — Special skill damage has a 30% chance to apply Burn.*
@@ -674,7 +674,7 @@ Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG e
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | 16 s | 4% of current ATK of self |
+  | 1 | 16 s | 4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 

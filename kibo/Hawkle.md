@@ -26,7 +26,7 @@ Increases this Kibo's Break Efficiency, then charges forward, dealing Wind DMG t
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -50,11 +50,11 @@ Increases this Kibo's Break Efficiency, then charges forward, dealing Wind DMG t
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 1159.9% of current ATK of self |
-  | 2 | none | 1391.9% of current ATK of self |
-  | 3 | none | 1739.9% of current ATK of self |
-  | 4 | none | 2087.8% of current ATK of self |
-  | 5 | none | 2319.8% of current ATK of self |
+  | 1 | none | 1159.9% of current ATK[0] of self |
+  | 2 | none | 1391.9% of current ATK[0] of self |
+  | 3 | none | 1739.9% of current ATK[0] of self |
+  | 4 | none | 2087.8% of current ATK[0] of self |
+  | 5 | none | 2319.8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -214,18 +214,18 @@ Summons 1 cyclone, dealing Wind DMG to enemies.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Cyclone - Damage — 17%-Wind attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of current ATK of self |
-  | 2 | none | 8.7% of current ATK of self |
-  | 3 | none | 10.9% of current ATK of self |
-  | 4 | none | 13.1% of current ATK of self |
-  | 5 | none | 14.6% of current ATK of self |
+  | 1 | none | 7.3% of current ATK[0] of self |
+  | 2 | none | 8.7% of current ATK[0] of self |
+  | 3 | none | 10.9% of current ATK[0] of self |
+  | 4 | none | 13.1% of current ATK[0] of self |
+  | 5 | none | 14.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -297,18 +297,18 @@ Launches 3 successive wind blades forward, dealing Wind DMG to enemies.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wind Blade - damage — 35% - Wind attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 15.7% of current ATK of self |
-  | 2 | none | 18.9% of current ATK of self |
-  | 3 | none | 23.6% of current ATK of self |
-  | 4 | none | 28.3% of current ATK of self |
-  | 5 | none | 31.5% of current ATK of self |
+  | 1 | none | 15.7% of current ATK[0] of self |
+  | 2 | none | 18.9% of current ATK[0] of self |
+  | 3 | none | 23.6% of current ATK[0] of self |
+  | 4 | none | 28.3% of current ATK[0] of self |
+  | 5 | none | 31.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -350,11 +350,11 @@ Launches 3 successive wind blades forward, dealing Wind DMG to enemies.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 15.7% of current ATK of self |
-  | 2 | none | 18.9% of current ATK of self |
-  | 3 | none | 23.6% of current ATK of self |
-  | 4 | none | 28.3% of current ATK of self |
-  | 5 | none | 31.5% of current ATK of self |
+  | 1 | none | 15.7% of current ATK[0] of self |
+  | 2 | none | 18.9% of current ATK[0] of self |
+  | 3 | none | 23.6% of current ATK[0] of self |
+  | 4 | none | 28.3% of current ATK[0] of self |
+  | 5 | none | 31.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -379,11 +379,11 @@ Launches 3 successive wind blades forward, dealing Wind DMG to enemies.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21% of current ATK of self |
-  | 2 | none | 25.2% of current ATK of self |
-  | 3 | none | 31.5% of current ATK of self |
-  | 4 | none | 37.8% of current ATK of self |
-  | 5 | none | 42% of current ATK of self |
+  | 1 | none | 21% of current ATK[0] of self |
+  | 2 | none | 25.2% of current ATK[0] of self |
+  | 3 | none | 31.5% of current ATK[0] of self |
+  | 4 | none | 37.8% of current ATK[0] of self |
+  | 5 | none | 42% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -423,18 +423,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -459,11 +459,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
-  | 2 | none | 35% of current ATK of self |
-  | 3 | none | 35% of current ATK of self |
-  | 4 | none | 35% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
+  | 2 | none | 35% of current ATK[0] of self |
+  | 3 | none | 35% of current ATK[0] of self |
+  | 4 | none | 35% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -549,7 +549,7 @@ Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
 > Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Eagle Eye — Own crit rate increased by 25%, toughness break efficiency increased by 25%*

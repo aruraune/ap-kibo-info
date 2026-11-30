@@ -26,7 +26,7 @@ Deals Earth DMG to nearby enemies.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -50,11 +50,11 @@ Deals Earth DMG to nearby enemies.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 122.2% of current ATK of self |
-  | 2 | none | 146.6% of current ATK of self |
-  | 3 | none | 183.2% of current ATK of self |
-  | 4 | none | 219.9% of current ATK of self |
-  | 5 | none | 244.3% of current ATK of self |
+  | 1 | none | 122.2% of current ATK[0] of self |
+  | 2 | none | 146.6% of current ATK[0] of self |
+  | 3 | none | 183.2% of current ATK[0] of self |
+  | 4 | none | 219.9% of current ATK[0] of self |
+  | 5 | none | 244.3% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -96,11 +96,11 @@ Deals Earth DMG to nearby enemies.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 244.3% of current ATK of self |
-  | 2 | none | 293.2% of current ATK of self |
-  | 3 | none | 366.5% of current ATK of self |
-  | 4 | none | 439.8% of current ATK of self |
-  | 5 | none | 488.6% of current ATK of self |
+  | 1 | none | 244.3% of current ATK[0] of self |
+  | 2 | none | 293.2% of current ATK[0] of self |
+  | 3 | none | 366.5% of current ATK[0] of self |
+  | 4 | none | 439.8% of current ATK[0] of self |
+  | 5 | none | 488.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -142,11 +142,11 @@ Deals Earth DMG to nearby enemies.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 183.2% of current ATK of self |
-  | 2 | none | 219.9% of current ATK of self |
-  | 3 | none | 274.9% of current ATK of self |
-  | 4 | none | 329.8% of current ATK of self |
-  | 5 | none | 366.5% of current ATK of self |
+  | 1 | none | 183.2% of current ATK[0] of self |
+  | 2 | none | 219.9% of current ATK[0] of self |
+  | 3 | none | 274.9% of current ATK[0] of self |
+  | 4 | none | 329.8% of current ATK[0] of self |
+  | 5 | none | 366.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -241,7 +241,7 @@ Uses Rock Pillar Thrust 3 times in succession, dealing Earth DMG to enemies in r
 
 **Cooldown in battle:** 10 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -265,11 +265,11 @@ Uses Rock Pillar Thrust 3 times in succession, dealing Earth DMG to enemies in r
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17.5% of current ATK of self |
-  | 2 | none | 21% of current ATK of self |
-  | 3 | none | 26.2% of current ATK of self |
-  | 4 | none | 31.5% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 17.5% of current ATK[0] of self |
+  | 2 | none | 21% of current ATK[0] of self |
+  | 3 | none | 26.2% of current ATK[0] of self |
+  | 4 | none | 31.5% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -307,18 +307,18 @@ Slashes forward, dealing Earth DMG to enemies in the area.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Rock Tenacity Slash - Damage — 35% - Earth Attribute - Physical*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 13.1% of current ATK of self |
-  | 2 | none | 15.7% of current ATK of self |
-  | 3 | none | 19.7% of current ATK of self |
-  | 4 | none | 23.6% of current ATK of self |
-  | 5 | none | 26.2% of current ATK of self |
+  | 1 | none | 13.1% of current ATK[0] of self |
+  | 2 | none | 15.7% of current ATK[0] of self |
+  | 3 | none | 19.7% of current ATK[0] of self |
+  | 4 | none | 23.6% of current ATK[0] of self |
+  | 5 | none | 26.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -375,18 +375,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Pet Swift Wolf combo skill (break) bullet*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -420,14 +420,14 @@ Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -499,7 +499,7 @@ Increases this Kibo's CRIT DMG by 22%.
 
 > Increases this Kibo's CRIT DMG by 22%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mind's Eye — Critical damage increased by 20%*

@@ -16,14 +16,14 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -68,14 +68,14 @@ Hits enemies repeatedly for Light DMG.
 
 > Launches the enemy with an uppercut, dealing Light DMG equal to 180% of ATK. Then drops and slams the ground, dealing Light DMG equal to 297% of ATK and creating a Light Sigil. After a short delay, the Sigil explodes, dealing Light DMG equal to 396% of ATK.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Yellow Albi Strike — 20%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 180% of current ATK of self |
+  | 1 | none | 180% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -131,7 +131,7 @@ Hits enemies repeatedly for Light DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 297% of current ATK of self |
+  | 1 | none | 297% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -161,7 +161,7 @@ Hits enemies repeatedly for Light DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 396% of current ATK of self |
+  | 1 | none | 396% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -181,7 +181,7 @@ Increases this Kibo's Light DMG. Takes more Dark DMG and less DMG from other ele
 
 > Increases own Light DMG by 20%, reduces non-Dark DMG taken by 10%, and increases Dark DMG taken by 10%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **FIRE_DEFENSE flat +** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Yellow Albi - Damage taken from non-dark attributes reduced, dark attribute damage increased*

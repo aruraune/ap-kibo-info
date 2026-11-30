@@ -10,7 +10,7 @@ Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% fo
 
 > Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% for 16s. Max 5 stacks.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): For each Water mark, ATK and break increase by 10%*

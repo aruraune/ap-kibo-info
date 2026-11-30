@@ -26,18 +26,18 @@ Fires a series of wind blades at the target, dealing Wind DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
-  | 2 | none | 20% of current ATK of self |
-  | 3 | none | 20% of current ATK of self |
-  | 4 | none | 20% of current ATK of self |
-  | 5 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
+  | 2 | none | 20% of current ATK[0] of self |
+  | 3 | none | 20% of current ATK[0] of self |
+  | 4 | none | 20% of current ATK[0] of self |
+  | 5 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -52,11 +52,11 @@ Fires a series of wind blades at the target, dealing Wind DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
-  | 2 | none | 20% of current ATK of self |
-  | 3 | none | 20% of current ATK of self |
-  | 4 | none | 20% of current ATK of self |
-  | 5 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
+  | 2 | none | 20% of current ATK[0] of self |
+  | 3 | none | 20% of current ATK[0] of self |
+  | 4 | none | 20% of current ATK[0] of self |
+  | 5 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -84,18 +84,18 @@ id `5080051` · element Light
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
-  | 2 | none | 160% of current ATK of self |
-  | 3 | none | 160% of current ATK of self |
-  | 4 | none | 160% of current ATK of self |
-  | 5 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
+  | 2 | none | 160% of current ATK[0] of self |
+  | 3 | none | 160% of current ATK[0] of self |
+  | 4 | none | 160% of current ATK[0] of self |
+  | 5 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -133,7 +133,7 @@ Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -212,11 +212,11 @@ Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(450, 90 + 5.14% of base Crit Rate of source) |
-  | 2 | 16 s | min(540, 90 + 6.43% of base Crit Rate of source) |
-  | 3 | 16 s | min(680, 90 + 8.43% of base Crit Rate of source) |
-  | 4 | 16 s | min(810, 90 + 10.29% of base Crit Rate of source) |
-  | 5 | 16 s | min(900, 90 + 11.57% of base Crit Rate of source) |
+  | 1 | 16 s | min(450, 90 + 5.14% of base Crit Rate[4] of source) |
+  | 2 | 16 s | min(540, 90 + 6.43% of base Crit Rate[4] of source) |
+  | 3 | 16 s | min(680, 90 + 8.43% of base Crit Rate[4] of source) |
+  | 4 | 16 s | min(810, 90 + 10.29% of base Crit Rate[4] of source) |
+  | 5 | 16 s | min(900, 90 + 11.57% of base Crit Rate[4] of source) |
 
   <details><summary>raw data</summary>
 
@@ -296,11 +296,11 @@ Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.1% of current ATK of self |
-  | 2 | none | 12.1% of current ATK of self |
-  | 3 | none | 15.2% of current ATK of self |
-  | 4 | none | 18.2% of current ATK of self |
-  | 5 | none | 20.2% of current ATK of self |
+  | 1 | none | 10.1% of current ATK[0] of self |
+  | 2 | none | 12.1% of current ATK[0] of self |
+  | 3 | none | 15.2% of current ATK[0] of self |
+  | 4 | none | 18.2% of current ATK[0] of self |
+  | 5 | none | 20.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -324,7 +324,7 @@ Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants
 
 id `51020259` · JP 特性 · internal 萝冠Ⅱ
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unity - Attack buff effect — Attack increased by 10%*

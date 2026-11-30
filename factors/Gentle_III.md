@@ -18,7 +18,7 @@ Increases this Kibo's Water DMG by 20%.
 
 - **WATER_SHOOTDMGUP +2000** (水属性伤害增幅) — `skillsub_attrup` `57#2000`
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Flowing Offensive III — Water attribute damage +15%*

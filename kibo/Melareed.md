@@ -26,7 +26,7 @@ Attacks enemies for Fire DMG.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -50,11 +50,11 @@ Attacks enemies for Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 542.9% of current ATK of self |
-  | 2 | none | 651.5% of current ATK of self |
-  | 3 | none | 814.4% of current ATK of self |
-  | 4 | none | 977.3% of current ATK of self |
-  | 5 | none | 1085.9% of current ATK of self |
+  | 1 | none | 542.9% of current ATK[0] of self |
+  | 2 | none | 651.5% of current ATK[0] of self |
+  | 3 | none | 814.4% of current ATK[0] of self |
+  | 4 | none | 977.3% of current ATK[0] of self |
+  | 5 | none | 1085.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -200,18 +200,18 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
 **Cooldown in battle:** 10 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Split Great Fireball - Collision Damage — 25%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.5% of current ATK of self |
-  | 2 | none | 12.6% of current ATK of self |
-  | 3 | none | 15.7% of current ATK of self |
-  | 4 | none | 18.9% of current ATK of self |
-  | 5 | none | 21% of current ATK of self |
+  | 1 | none | 10.5% of current ATK[0] of self |
+  | 2 | none | 12.6% of current ATK[0] of self |
+  | 3 | none | 15.7% of current ATK[0] of self |
+  | 4 | none | 18.9% of current ATK[0] of self |
+  | 5 | none | 21% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -270,11 +270,11 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 13.1% of current ATK of self |
-  | 2 | none | 15.7% of current ATK of self |
-  | 3 | none | 19.7% of current ATK of self |
-  | 4 | none | 23.6% of current ATK of self |
-  | 5 | none | 26.2% of current ATK of self |
+  | 1 | none | 13.1% of current ATK[0] of self |
+  | 2 | none | 15.7% of current ATK[0] of self |
+  | 3 | none | 19.7% of current ATK[0] of self |
+  | 4 | none | 23.6% of current ATK[0] of self |
+  | 5 | none | 26.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -299,11 +299,11 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 13.1% of current ATK of self |
-  | 2 | none | 15.7% of current ATK of self |
-  | 3 | none | 19.7% of current ATK of self |
-  | 4 | none | 23.6% of current ATK of self |
-  | 5 | none | 26.2% of current ATK of self |
+  | 1 | none | 13.1% of current ATK[0] of self |
+  | 2 | none | 15.7% of current ATK[0] of self |
+  | 3 | none | 19.7% of current ATK[0] of self |
+  | 4 | none | 23.6% of current ATK[0] of self |
+  | 5 | none | 26.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -328,11 +328,11 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 15.7% of current ATK of self |
-  | 2 | none | 18.9% of current ATK of self |
-  | 3 | none | 23.6% of current ATK of self |
-  | 4 | none | 28.3% of current ATK of self |
-  | 5 | none | 31.5% of current ATK of self |
+  | 1 | none | 15.7% of current ATK[0] of self |
+  | 2 | none | 18.9% of current ATK[0] of self |
+  | 3 | none | 23.6% of current ATK[0] of self |
+  | 4 | none | 28.3% of current ATK[0] of self |
+  | 5 | none | 31.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -374,11 +374,11 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
-  | 2 | none | 42% of current ATK of self |
-  | 3 | none | 52.4% of current ATK of self |
-  | 4 | none | 62.9% of current ATK of self |
-  | 5 | none | 69.9% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
+  | 2 | none | 42% of current ATK[0] of self |
+  | 3 | none | 52.4% of current ATK[0] of self |
+  | 4 | none | 62.9% of current ATK[0] of self |
+  | 5 | none | 69.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -433,18 +433,18 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ring Flame Burst Impact - damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.5% of current ATK of self |
-  | 2 | none | 12.6% of current ATK of self |
-  | 3 | none | 15.7% of current ATK of self |
-  | 4 | none | 18.9% of current ATK of self |
-  | 5 | none | 21% of current ATK of self |
+  | 1 | none | 10.5% of current ATK[0] of self |
+  | 2 | none | 12.6% of current ATK[0] of self |
+  | 3 | none | 15.7% of current ATK[0] of self |
+  | 4 | none | 18.9% of current ATK[0] of self |
+  | 5 | none | 21% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -503,11 +503,11 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 15.7% of current ATK of self |
-  | 2 | none | 18.9% of current ATK of self |
-  | 3 | none | 23.6% of current ATK of self |
-  | 4 | none | 28.3% of current ATK of self |
-  | 5 | none | 31.5% of current ATK of self |
+  | 1 | none | 15.7% of current ATK[0] of self |
+  | 2 | none | 18.9% of current ATK[0] of self |
+  | 3 | none | 23.6% of current ATK[0] of self |
+  | 4 | none | 28.3% of current ATK[0] of self |
+  | 5 | none | 31.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -532,11 +532,11 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
-  | 2 | none | 35% of current ATK of self |
-  | 3 | none | 35% of current ATK of self |
-  | 4 | none | 35% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
+  | 2 | none | 35% of current ATK[0] of self |
+  | 3 | none | 35% of current ATK[0] of self |
+  | 4 | none | 35% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -568,11 +568,11 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
-  | 2 | none | 35% of current ATK of self |
-  | 3 | none | 35% of current ATK of self |
-  | 4 | none | 35% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
+  | 2 | none | 35% of current ATK[0] of self |
+  | 3 | none | 35% of current ATK[0] of self |
+  | 4 | none | 35% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -602,18 +602,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Combo Skill (break) Damage — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -662,14 +662,14 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -741,7 +741,7 @@ Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG e
 
 > Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG equal to 4% of ATK every 1s for 16s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ignite — Special skill damage has a 30% chance to apply Burn.*
@@ -765,7 +765,7 @@ Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG e
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | 16 s | 4% of current ATK of self |
+  | 1 | 16 s | 4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 

@@ -16,14 +16,14 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -65,7 +65,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 12.5% of current ATK of self |
+  | 1 | none | 12.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -96,7 +96,7 @@ Attacks enemies for Water DMG and increases their Water DMG Taken. This Kibo Spe
 
 > Fires 2 jets of water in succession, dealing up to 588% of ATK as Water DMG to enemies hit and increasing the Water DMG they take by 10% for 6s. While above 80% HP, this Kibo Special Skill deals 20% more DMG.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Freeze Frame** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Jade Feather Spirit Dragon - Exclusive 1 - Water Dragon Torrent - freeze frame large — Freeze*
@@ -116,7 +116,7 @@ Attacks enemies for Water DMG and increases their Water DMG Taken. This Kibo Spe
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 294% of current ATK of self |
+  | 1 | none | 294% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -235,7 +235,7 @@ Attacks enemies for Water DMG and increases their Water DMG Taken. This Kibo Spe
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 4.12% of current ATK of self |
+  | 1 | none | 4.12% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -263,7 +263,7 @@ Attacks enemies for Water DMG and increases their Water DMG Taken. This Kibo Spe
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 339.5% of current ATK of self |
+  | 1 | none | 339.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -283,7 +283,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" to create 1 water t
 
 > When dealing DMG while "Soaked", consumes "Soaked" to create a water tornado at its location that moves toward the target. Deals Water DMG equal to 50% of ATK to enemies every 1s. Can trigger up to 1 time every 4s. "Soaked": A common Water effect. Some Kibo can use it to trigger more powerful effects.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Jade Feather Spirit Dragon - trigger — After dealing damage to units with Wet buff, generate a water tornado*
@@ -346,7 +346,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" to create 1 water t
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10% of current ATK of self |
+  | 1 | none | 10% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 

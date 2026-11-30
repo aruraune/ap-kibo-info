@@ -28,7 +28,7 @@ Creates a field of Wood energy that continuously restores HP to allies in range.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): 500047010*
@@ -124,11 +124,11 @@ Creates a field of Wood energy that continuously restores HP to allies in range.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 1.1% of current Max HP of self |
-  | 2 | none | 1.3% of current Max HP of self |
-  | 3 | none | 1.6% of current Max HP of self |
-  | 4 | none | 2% of current Max HP of self |
-  | 5 | none | 2.2% of current Max HP of self |
+  | 1 | none | 1.1% of current Max HP[0] of self |
+  | 2 | none | 1.3% of current Max HP[0] of self |
+  | 3 | none | 1.6% of current Max HP[0] of self |
+  | 4 | none | 2% of current Max HP[0] of self |
+  | 5 | none | 2.2% of current Max HP[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -168,18 +168,18 @@ Summons 1 Flower Cannon nearby. It fires missiles at enemies in several volleys,
 
 **Cooldown in battle:** 6 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): 500047009*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 5.5% of current ATK of self |
-  | 2 | none | 6.6% of current ATK of self |
-  | 3 | none | 8.2% of current ATK of self |
-  | 4 | none | 9.8% of current ATK of self |
-  | 5 | none | 10.9% of current ATK of self |
+  | 1 | none | 5.5% of current ATK[0] of self |
+  | 2 | none | 6.6% of current ATK[0] of self |
+  | 3 | none | 8.2% of current ATK[0] of self |
+  | 4 | none | 9.8% of current ATK[0] of self |
+  | 5 | none | 10.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -217,18 +217,18 @@ Fires multiple energy missiles in succession, dealing Wood DMG to enemies. On th
 
 **Cooldown in battle:** 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon - five-shot mini tracking - damage*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 2% of current ATK of self |
-  | 2 | none | 2.4% of current ATK of self |
-  | 3 | none | 2.9% of current ATK of self |
-  | 4 | none | 3.5% of current ATK of self |
-  | 5 | none | 3.9% of current ATK of self |
+  | 1 | none | 2% of current ATK[0] of self |
+  | 2 | none | 2.4% of current ATK[0] of self |
+  | 3 | none | 2.9% of current ATK[0] of self |
+  | 4 | none | 3.5% of current ATK[0] of self |
+  | 5 | none | 3.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -270,11 +270,11 @@ Fires multiple energy missiles in succession, dealing Wood DMG to enemies. On th
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21% of current ATK of self |
-  | 2 | none | 25.2% of current ATK of self |
-  | 3 | none | 31.5% of current ATK of self |
-  | 4 | none | 37.8% of current ATK of self |
-  | 5 | none | 42% of current ATK of self |
+  | 1 | none | 21% of current ATK[0] of self |
+  | 2 | none | 25.2% of current ATK[0] of self |
+  | 3 | none | 31.5% of current ATK[0] of self |
+  | 4 | none | 37.8% of current ATK[0] of self |
+  | 5 | none | 42% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -314,18 +314,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Blooming Missile - damage — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -359,14 +359,14 @@ Wood Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -438,7 +438,7 @@ Increases this Kibo's ATK and DEF by 0.6% every 1s, up to 24%. This bonus ends w
 
 > Increases this Kibo's ATK and DEF by 0.6% every 1s, up to 24%. This bonus ends when leaving the field.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Photosynthesis — Increases ATK and DEF by 0.25% per second, up to 100%, removed when leaving the field.*

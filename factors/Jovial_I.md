@@ -16,7 +16,7 @@ When an enemy becomes Broken, increases this Kibo's EX DMG by 50%.
 
 > When an enemy becomes Broken, increases this Kibo's EX DMG by 50%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack - Break Realm I — When the target is in break, transcendence damage increases by 10%*

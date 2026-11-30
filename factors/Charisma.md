@@ -12,7 +12,7 @@ Increases allied Kibo ATK by 9% and DMG Dealt by 12.5%. Does not stack.
 
 > Increases allied Kibo ATK by 9% and DMG Dealt by 12.5%. Does not stack.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team Kibo ATK +1.4%*

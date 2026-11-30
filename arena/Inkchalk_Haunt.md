@@ -16,14 +16,14 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Fireball (Dark) - damage — 20% - Dark - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame bullet (Dark attribute) - damage — 160%-Dark attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -68,7 +68,7 @@ Deals Dark DMG to nearby enemies multiple times and restores HP to allied Kibo.
 
 > Creates a field, dealing Dark DMG equal to 55% of ATK to enemies inside up to 5 times. Also heals allied Kibo 5 times, restoring HP equal to 30% of this Kibo's ATK per 1 heal.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Inkchalk Haunt - healing aura*
@@ -88,7 +88,7 @@ Deals Dark DMG to nearby enemies multiple times and restores HP to allied Kibo.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 55% of current ATK of self |
+  | 1 | none | 55% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -118,7 +118,7 @@ Deals Dark DMG to nearby enemies multiple times and restores HP to allied Kibo.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 34% of current ATK of self |
+  | 1 | none | 34% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -133,7 +133,7 @@ Deals Dark DMG to nearby enemies multiple times and restores HP to allied Kibo.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 28% of current ATK of self |
+  | 1 | none | 28% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -150,7 +150,7 @@ Deals Dark DMG to nearby enemies multiple times and restores HP to allied Kibo.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 30% of current ATK of self |
+  | 1 | none | 30% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -170,7 +170,7 @@ While on-field, grants a shield when an allied Kibo at full HP receives healing.
 
 > While on-field, when an allied Kibo at full HP receives healing, grants a shield equal to 7% of that Kibo's Max HP. The shield lasts 10s. Can trigger up to 1 time every 5s. While off-field, restores 25 own Energy per second.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Big Chalky & Inky - healing plus shield when at full HP*
@@ -248,7 +248,7 @@ While on-field, grants a shield when an allied Kibo at full HP receives healing.
 
   | Lv | duration | shield |
   |---|---|---|
-  | 1 | 10 s | 7% of current Max HP of self |
+  | 1 | 10 s | 7% of current Max HP[0] of self |
 
   <details><summary>raw data</summary>
 

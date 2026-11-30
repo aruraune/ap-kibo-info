@@ -12,7 +12,7 @@ Increases allied Kibo's CRIT Rate by 8% and CRIT DMG by 20%. Does not stack.
 
 > Increases allied Kibo's CRIT Rate by 8% and CRIT DMG by 20%. Does not stack.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team Kibo crit rate +3.6%, crit damage +7.2%, non-stackable*

@@ -16,7 +16,7 @@ When this Kibo uses its Kibo Special Skill, increases its ATK by 10% for 8s.
 
 > When this Kibo uses its Kibo Special Skill, increases its ATK by 10% for 8s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK - Chain Rend I — [Class Output - Factor] When casting a skill, ATK increases by 15% for 8s*

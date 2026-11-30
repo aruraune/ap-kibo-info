@@ -18,7 +18,7 @@ Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% c
 
 - **PER_ATK +11%** (攻击_百分比) — `skillsub_attrup` `1001#1100`
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): After casting a special skill, 3% chance to immediately reset the Kibo skill cooldown*

@@ -10,7 +10,7 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
 
 > After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increases ATK by 20% for 6s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Large-leaf plant — When dealing damage, ignore 50% of the opponent's Wood resistance;*
@@ -50,7 +50,7 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 14% of current Max HP of target |
+  | 1 | none | 14% of current Max HP[0] of target |
 
   <details><summary>raw data</summary>
 

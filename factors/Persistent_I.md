@@ -16,7 +16,7 @@ Increases all allies' Healing Received by 1.6%.
 
 > Increases all allies' Healing Received by 1.6%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **SUFFER_HEALUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): All allies' healing received increased by 1.6% — Purple*
@@ -38,7 +38,7 @@ Increases all allies' Healing Received by 1.6%.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 1.6% of current Max HP of target |
+  | 1 | none | 1.6% of current Max HP[0] of target |
 
   <details><summary>raw data</summary>
 

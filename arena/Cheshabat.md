@@ -16,14 +16,14 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 1 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Fireball (Dark) - damage — 20% - Dark - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -43,14 +43,14 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
 **Cooldown in the Kibo Arena:** 8 s · starts on cooldown for 8 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame bullet (Dark attribute) - damage — 160%-Dark attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 160% of current ATK of self |
+  | 1 | none | 160% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -68,14 +68,14 @@ Releases a sound wave that deals Dark DMG to enemies and increases the Dark DMG 
 
 > Releases a sound wave, dealing up to 428% of ATK as Dark DMG to enemies ahead and increasing the Dark DMG they take by 20% for 16s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1 Surging Sound Wave finisher first hit*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 74% of current ATK of self |
+  | 1 | none | 74% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -105,7 +105,7 @@ Releases a sound wave that deals Dark DMG to enemies and increases the Dark DMG 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 102% of current ATK of self |
+  | 1 | none | 102% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -122,7 +122,7 @@ Releases a sound wave that deals Dark DMG to enemies and increases the Dark DMG 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 63% of current ATK of self |
+  | 1 | none | 63% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -171,7 +171,7 @@ Releases a sound wave that deals Dark DMG to enemies and increases the Dark DMG 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 24.27% of current ATK of self |
+  | 1 | none | 24.27% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -208,7 +208,7 @@ While on-field, increases Energy Recovery Efficiency of allied Dark Kibo. While 
 
 > While on-field, increases Energy Recovery Efficiency of allied Dark Kibo by 20%. While off-field, restores 25 Energy to self every second. At the start of battle, restores an additional 20 Energy to self every second for 10s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Surprise Attack - (Opening) Restores energy per second while in hand — 30 points per second, lasting 10s*

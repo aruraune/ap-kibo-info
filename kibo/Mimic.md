@@ -26,7 +26,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -105,11 +105,11 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 76.2% of current ATK of self |
-  | 2 | none | 91.5% of current ATK of self |
-  | 3 | none | 114.3% of current ATK of self |
-  | 4 | none | 137.2% of current ATK of self |
-  | 5 | none | 152.5% of current ATK of self |
+  | 1 | none | 76.2% of current ATK[0] of self |
+  | 2 | none | 91.5% of current ATK[0] of self |
+  | 3 | none | 114.3% of current ATK[0] of self |
+  | 4 | none | 137.2% of current ATK[0] of self |
+  | 5 | none | 152.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -153,11 +153,11 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 148% of current ATK of self |
-  | 2 | none | 177.6% of current ATK of self |
-  | 3 | none | 222% of current ATK of self |
-  | 4 | none | 266.4% of current ATK of self |
-  | 5 | none | 296% of current ATK of self |
+  | 1 | none | 148% of current ATK[0] of self |
+  | 2 | none | 177.6% of current ATK[0] of self |
+  | 3 | none | 222% of current ATK[0] of self |
+  | 4 | none | 266.4% of current ATK[0] of self |
+  | 5 | none | 296% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -372,11 +372,11 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 10 s | max(-750, -150 − 23.08% of base ATK of source) |
-  | 2 | 10 s | max(-900, -150 − 28.85% of base ATK of source) |
-  | 3 | 10 s | max(-1130, -150 − 37.69% of base ATK of source) |
-  | 4 | 10 s | max(-1350, -150 − 46.15% of base ATK of source) |
-  | 5 | 10 s | max(-1500, -150 − 51.92% of base ATK of source) |
+  | 1 | 10 s | max(-750, -150 − 23.08% of base ATK[4] of source) |
+  | 2 | 10 s | max(-900, -150 − 28.85% of base ATK[4] of source) |
+  | 3 | 10 s | max(-1130, -150 − 37.69% of base ATK[4] of source) |
+  | 4 | 10 s | max(-1350, -150 − 46.15% of base ATK[4] of source) |
+  | 5 | 10 s | max(-1500, -150 − 51.92% of base ATK[4] of source) |
 
   <details><summary>raw data</summary>
 
@@ -464,7 +464,7 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (very weak)*
@@ -523,11 +523,11 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.5% of current ATK of source |
-  | 2 | none | 12.6% of current ATK of source |
-  | 3 | none | 15.7% of current ATK of source |
-  | 4 | none | 18.9% of current ATK of source |
-  | 5 | none | 21% of current ATK of source |
+  | 1 | none | 10.5% of current ATK[0] of source |
+  | 2 | none | 12.6% of current ATK[0] of source |
+  | 3 | none | 15.7% of current ATK[0] of source |
+  | 4 | none | 18.9% of current ATK[0] of source |
+  | 5 | none | 21% of current ATK[0] of source |
 
   <details><summary>raw data</summary>
 
@@ -552,11 +552,11 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 3.5% of current ATK of source |
-  | 2 | none | 4.2% of current ATK of source |
-  | 3 | none | 5.2% of current ATK of source |
-  | 4 | none | 6.3% of current ATK of source |
-  | 5 | none | 7% of current ATK of source |
+  | 1 | none | 3.5% of current ATK[0] of source |
+  | 2 | none | 4.2% of current ATK[0] of source |
+  | 3 | none | 5.2% of current ATK[0] of source |
+  | 4 | none | 6.3% of current ATK[0] of source |
+  | 5 | none | 7% of current ATK[0] of source |
 
   <details><summary>raw data</summary>
 
@@ -581,11 +581,11 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 3.5% of current ATK of self |
-  | 2 | none | 4.2% of current ATK of self |
-  | 3 | none | 5.2% of current ATK of self |
-  | 4 | none | 6.3% of current ATK of self |
-  | 5 | none | 7% of current ATK of self |
+  | 1 | none | 3.5% of current ATK[0] of self |
+  | 2 | none | 4.2% of current ATK[0] of self |
+  | 3 | none | 5.2% of current ATK[0] of self |
+  | 4 | none | 6.3% of current ATK[0] of self |
+  | 5 | none | 7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -650,18 +650,18 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Dark Soul Shadow - Damage — 35% - Dark attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of current ATK of self |
-  | 2 | none | 8.7% of current ATK of self |
-  | 3 | none | 10.9% of current ATK of self |
-  | 4 | none | 13.1% of current ATK of self |
-  | 5 | none | 14.6% of current ATK of self |
+  | 1 | none | 7.3% of current ATK[0] of self |
+  | 2 | none | 8.7% of current ATK[0] of self |
+  | 3 | none | 10.9% of current ATK[0] of self |
+  | 4 | none | 13.1% of current ATK[0] of self |
+  | 5 | none | 14.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -718,18 +718,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Combo Skill Damage*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -821,7 +821,7 @@ Taking damage over time increases this Kibo's ATK by 10% for 15s.
 
 > Taking damage over time increases this Kibo's ATK by 10% for 15s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mysterious Space trigger*

@@ -18,7 +18,7 @@ Increases this Kibo's Fire DMG by 20%.
 
 - **FIRE_SHOOTDMGUP +2000** (火属性伤害增幅) — `skillsub_attrup` `52#2000`
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Flame Offensive III — Fire damage +15%*

@@ -18,7 +18,7 @@ Increases this Kibo's DEF Penetration by 21%.
 
 - **PERPIERCING +2100** (防御百分比穿透) — `skillsub_attrup` `29#2100`
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **PERPIERCING set to** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): DEF Penetration +15%*

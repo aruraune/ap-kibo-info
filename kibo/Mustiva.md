@@ -26,7 +26,7 @@ Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple t
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -50,11 +50,11 @@ Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple t
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 263.6% of current ATK of self |
-  | 2 | none | 316.3% of current ATK of self |
-  | 3 | none | 395.4% of current ATK of self |
-  | 4 | none | 474.4% of current ATK of self |
-  | 5 | none | 527.1% of current ATK of self |
+  | 1 | none | 263.6% of current ATK[0] of self |
+  | 2 | none | 316.3% of current ATK[0] of self |
+  | 3 | none | 395.4% of current ATK[0] of self |
+  | 4 | none | 474.4% of current ATK[0] of self |
+  | 5 | none | 527.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -147,11 +147,11 @@ Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple t
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 175.7% of current ATK of self |
-  | 2 | none | 210.9% of current ATK of self |
-  | 3 | none | 263.6% of current ATK of self |
-  | 4 | none | 316.3% of current ATK of self |
-  | 5 | none | 351.4% of current ATK of self |
+  | 1 | none | 175.7% of current ATK[0] of self |
+  | 2 | none | 210.9% of current ATK[0] of self |
+  | 3 | none | 263.6% of current ATK[0] of self |
+  | 4 | none | 316.3% of current ATK[0] of self |
+  | 5 | none | 351.4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -210,11 +210,11 @@ Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple t
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 234.3% of current ATK of self |
-  | 2 | none | 281.1% of current ATK of self |
-  | 3 | none | 351.4% of current ATK of self |
-  | 4 | none | 421.7% of current ATK of self |
-  | 5 | none | 468.6% of current ATK of self |
+  | 1 | none | 234.3% of current ATK[0] of self |
+  | 2 | none | 281.1% of current ATK[0] of self |
+  | 3 | none | 351.4% of current ATK[0] of self |
+  | 4 | none | 421.7% of current ATK[0] of self |
+  | 5 | none | 468.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -328,7 +328,7 @@ Fires a rapid barrage of small water balls at enemies, followed by a large water
 
 **Cooldown in battle:** 17 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
@@ -352,11 +352,11 @@ Fires a rapid barrage of small water balls at enemies, followed by a large water
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 4.3% of current ATK of self |
-  | 2 | none | 5.1% of current ATK of self |
-  | 3 | none | 6.4% of current ATK of self |
-  | 4 | none | 7.7% of current ATK of self |
-  | 5 | none | 8.5% of current ATK of self |
+  | 1 | none | 4.3% of current ATK[0] of self |
+  | 2 | none | 5.1% of current ATK[0] of self |
+  | 3 | none | 6.4% of current ATK[0] of self |
+  | 4 | none | 7.7% of current ATK[0] of self |
+  | 5 | none | 8.5% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -381,11 +381,11 @@ Fires a rapid barrage of small water balls at enemies, followed by a large water
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of current ATK of self |
-  | 2 | none | 20.4% of current ATK of self |
-  | 3 | none | 25.6% of current ATK of self |
-  | 4 | none | 30.7% of current ATK of self |
-  | 5 | none | 34.1% of current ATK of self |
+  | 1 | none | 17% of current ATK[0] of self |
+  | 2 | none | 20.4% of current ATK[0] of self |
+  | 3 | none | 25.6% of current ATK[0] of self |
+  | 4 | none | 30.7% of current ATK[0] of self |
+  | 5 | none | 34.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -423,7 +423,7 @@ Spawns several bubbles near enemies for a short time. They explode on hit, deali
 
 **Cooldown in battle:** 17 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Physical attack decreased by 2 — Physical attack decreased by [5.0%] for 16s*
@@ -449,11 +449,11 @@ Spawns several bubbles near enemies for a short time. They explode on hit, deali
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 5.9% of current ATK of self |
-  | 2 | none | 7% of current ATK of self |
-  | 3 | none | 8.8% of current ATK of self |
-  | 4 | none | 10.5% of current ATK of self |
-  | 5 | none | 11.7% of current ATK of self |
+  | 1 | none | 5.9% of current ATK[0] of self |
+  | 2 | none | 7% of current ATK[0] of self |
+  | 3 | none | 8.8% of current ATK[0] of self |
+  | 4 | none | 10.5% of current ATK[0] of self |
+  | 5 | none | 11.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -493,18 +493,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet Mustiva combo skill (break) damage — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -553,7 +553,7 @@ Harnesses the flow of water, increasing this Kibo's Movement Speed by 10% and un
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -656,14 +656,14 @@ Water Element Puzzle Skill
 
 **Cooldown in battle:** 4.5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -735,7 +735,7 @@ Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% fo
 
 > Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% for 16s. Max 5 stacks.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): For each Water mark, ATK and break increase by 10%*

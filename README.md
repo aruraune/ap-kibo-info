@@ -2,6 +2,36 @@
 
 - [Traits](traits/README.md) · [Factors](factors/README.md) · [Kibo Arena](arena/README.md)
 
+## How to read the effects
+
+Each skill lists its **effects** as the game's battle config defines them.
+
+- **Effect line**: what it changes. *flat +* adds a fixed amount, *+%* adds a percentage, *set to* forces a
+  value (the developers' own descriptions: 额外值增加 / 百分比提升 / 强制赋值).
+- **re-apply**: what happens when the same effect lands again: *overwrite* (覆盖), *stack* (叠加),
+  *coexist* (共存), *mutually exclusive* (互斥), *block* (阻挡).
+- **duration**: how long it lasts. *none* = the effect type has no duration (e.g. one hit of damage).
+  *-1 (as stored)* = the raw value -1, meaning not confirmed.
+- **amount**: the game's formula with that skill level's numbers filled in.
+- **Stats in formulas** are written *word Stat[n] of unit*, e.g. `base Max HP[4] of source`. The number
+  is the game's own index for which value of the stat the formula reads:
+
+  | index | shown as | value the game reads |
+  |---|---|---|
+  | [0] | current | the unit's current (final) stat |
+  | [1] | external base | the external base value |
+  | [2] | external flat | the external flat bonus |
+  | [3] | external % | the external % bonus |
+  | [4] | base | the base stat |
+  | [5] | in-battle flat change | flat changes applied during battle |
+  | [6] | in-battle % change | % changes applied during battle |
+
+- **self / target / source** are the game's names for the units a formula reads from. For an ally buff
+  cast by a Kibo, *source* is that Kibo (Trango's buff reads its own base Max HP through *source*).
+- **Developer note (machine-translated)**: the developers' internal Chinese note, machine-translated. It
+  can be out of date; the numbers in the tables come from the config, not from the note.
+- **raw data** (collapsed): the original formula, `valueParam` and internal fields, as stored.
+
 ## Kibo
 
 | Kibo | JP | id | element | tier | role | |

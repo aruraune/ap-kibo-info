@@ -10,7 +10,7 @@ Every 20s, removes 1 damage-over-time effect each from this Kibo and partner.
 
 > Every 20s, removes 1 damage-over-time effect each from this Kibo and partner.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fluid creature — Every 20s, remove 1 negative effect from self and partner.*

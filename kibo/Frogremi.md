@@ -26,18 +26,18 @@ Continuously restores HP to all allies and restores Energy to Wind allies. Also 
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive-Recovery — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 0.2% of current Max HP of self |
-  | 2 | none | 0.3% of current Max HP of self |
-  | 3 | none | 0.3% of current Max HP of self |
-  | 4 | none | 0.4% of current Max HP of self |
-  | 5 | none | 0.5% of current Max HP of self |
+  | 1 | none | 0.2% of current Max HP[0] of self |
+  | 2 | none | 0.3% of current Max HP[0] of self |
+  | 3 | none | 0.3% of current Max HP[0] of self |
+  | 4 | none | 0.4% of current Max HP[0] of self |
+  | 5 | none | 0.5% of current Max HP[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -62,11 +62,11 @@ Continuously restores HP to all allies and restores Energy to Wind allies. Also 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 0.5% of current Max HP of self |
-  | 2 | none | 0.6% of current Max HP of self |
-  | 3 | none | 0.7% of current Max HP of self |
-  | 4 | none | 0.9% of current Max HP of self |
-  | 5 | none | 1% of current Max HP of self |
+  | 1 | none | 0.5% of current Max HP[0] of self |
+  | 2 | none | 0.6% of current Max HP[0] of self |
+  | 3 | none | 0.7% of current Max HP[0] of self |
+  | 4 | none | 0.9% of current Max HP[0] of self |
+  | 5 | none | 1% of current Max HP[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -262,18 +262,18 @@ Summons 3 tornadoes that circle around self, dealing Wind DMG to enemies.
 
 **Cooldown in battle:** 17 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wind Tornado - Persistent - Damage — 17%-Wind attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17% of current ATK of self |
-  | 2 | none | 17% of current ATK of self |
-  | 3 | none | 17% of current ATK of self |
-  | 4 | none | 17% of current ATK of self |
-  | 5 | none | 17% of current ATK of self |
+  | 1 | none | 17% of current ATK[0] of self |
+  | 2 | none | 17% of current ATK[0] of self |
+  | 3 | none | 17% of current ATK[0] of self |
+  | 4 | none | 17% of current ATK[0] of self |
+  | 5 | none | 17% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -288,11 +288,11 @@ Summons 3 tornadoes that circle around self, dealing Wind DMG to enemies.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 5.3% of current ATK of self |
-  | 2 | none | 6.4% of current ATK of self |
-  | 3 | none | 8% of current ATK of self |
-  | 4 | none | 9.6% of current ATK of self |
-  | 5 | none | 10.7% of current ATK of self |
+  | 1 | none | 5.3% of current ATK[0] of self |
+  | 2 | none | 6.4% of current ATK[0] of self |
+  | 3 | none | 8% of current ATK[0] of self |
+  | 4 | none | 9.6% of current ATK[0] of self |
+  | 5 | none | 10.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -330,7 +330,7 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -354,11 +354,11 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 10.9% of current ATK of self |
-  | 2 | none | 13.1% of current ATK of self |
-  | 3 | none | 16.4% of current ATK of self |
-  | 4 | none | 19.7% of current ATK of self |
-  | 5 | none | 21.9% of current ATK of self |
+  | 1 | none | 10.9% of current ATK[0] of self |
+  | 2 | none | 13.1% of current ATK[0] of self |
+  | 3 | none | 16.4% of current ATK[0] of self |
+  | 4 | none | 19.7% of current ATK[0] of self |
+  | 5 | none | 21.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -398,7 +398,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Fx** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
@@ -422,11 +422,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -456,7 +456,7 @@ Passive: Enemies in the field do not initiate attacks against you while you are 
 
 > Passive: Enemies in the field do not initiate attacks against you while you are mounted.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Stealth** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mount skill - Not affected by aggro in the field*
@@ -567,7 +567,7 @@ After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (ma
 
 > After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (max 2 stacks, lasts 24s).
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Performer — After using a special skill, all units on the field gain a small attack increase and a small defense decrease for 15s.*

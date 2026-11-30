@@ -10,7 +10,7 @@ When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-e
 
 > When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-elemental DMG equal to 46% of ATK.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Rending Claw — 20% chance on hit to deal additional 10% ATK non-elemental damage*
@@ -32,7 +32,7 @@ When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-e
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 46% of current ATK of self |
+  | 1 | none | 46% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 

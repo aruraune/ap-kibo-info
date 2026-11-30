@@ -16,7 +16,7 @@ At the start of battle, increases all allies' CRIT Rate by 3% for 10s.
 
 > At the start of battle, increases all allies' CRIT Rate by 3% for 10s.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Support - Crit boost I — After battle starts, whole team's Crit +3% for 10s*

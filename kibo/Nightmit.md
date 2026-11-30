@@ -26,7 +26,7 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -67,11 +67,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 62.7% of current ATK of self |
-  | 2 | none | 75.2% of current ATK of self |
-  | 3 | none | 94% of current ATK of self |
-  | 4 | none | 112.8% of current ATK of self |
-  | 5 | none | 125.3% of current ATK of self |
+  | 1 | none | 62.7% of current ATK[0] of self |
+  | 2 | none | 75.2% of current ATK[0] of self |
+  | 3 | none | 94% of current ATK[0] of self |
+  | 4 | none | 112.8% of current ATK[0] of self |
+  | 5 | none | 125.3% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -96,11 +96,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 81.4% of current ATK of self |
-  | 2 | none | 97.7% of current ATK of self |
-  | 3 | none | 122.2% of current ATK of self |
-  | 4 | none | 146.6% of current ATK of self |
-  | 5 | none | 162.9% of current ATK of self |
+  | 1 | none | 81.4% of current ATK[0] of self |
+  | 2 | none | 97.7% of current ATK[0] of self |
+  | 3 | none | 122.2% of current ATK[0] of self |
+  | 4 | none | 146.6% of current ATK[0] of self |
+  | 5 | none | 162.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -142,11 +142,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 162.9% of current ATK of self |
-  | 2 | none | 195.5% of current ATK of self |
-  | 3 | none | 244.3% of current ATK of self |
-  | 4 | none | 293.2% of current ATK of self |
-  | 5 | none | 325.8% of current ATK of self |
+  | 1 | none | 162.9% of current ATK[0] of self |
+  | 2 | none | 195.5% of current ATK[0] of self |
+  | 3 | none | 244.3% of current ATK[0] of self |
+  | 4 | none | 293.2% of current ATK[0] of self |
+  | 5 | none | 325.8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -188,11 +188,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 122.2% of current ATK of self |
-  | 2 | none | 146.6% of current ATK of self |
-  | 3 | none | 183.2% of current ATK of self |
-  | 4 | none | 219.9% of current ATK of self |
-  | 5 | none | 244.3% of current ATK of self |
+  | 1 | none | 122.2% of current ATK[0] of self |
+  | 2 | none | 146.6% of current ATK[0] of self |
+  | 3 | none | 183.2% of current ATK[0] of self |
+  | 4 | none | 219.9% of current ATK[0] of self |
+  | 5 | none | 244.3% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -251,11 +251,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 162.9% of current ATK of self |
-  | 2 | none | 195.5% of current ATK of self |
-  | 3 | none | 244.3% of current ATK of self |
-  | 4 | none | 293.2% of current ATK of self |
-  | 5 | none | 325.8% of current ATK of self |
+  | 1 | none | 162.9% of current ATK[0] of self |
+  | 2 | none | 195.5% of current ATK[0] of self |
+  | 3 | none | 244.3% of current ATK[0] of self |
+  | 4 | none | 293.2% of current ATK[0] of self |
+  | 5 | none | 325.8% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -297,11 +297,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | min(244.3% of current ATK of self, -16% of CURRENT_HEALTH of target + 16% of current Max HP of target) |
-  | 2 | none | min(293.2% of current ATK of self, -20% of CURRENT_HEALTH of target + 20% of current Max HP of target) |
-  | 3 | none | min(366.5% of current ATK of self, -24% of CURRENT_HEALTH of target + 24% of current Max HP of target) |
-  | 4 | none | min(439.8% of current ATK of self, -28% of CURRENT_HEALTH of target + 28% of current Max HP of target) |
-  | 5 | none | min(488.6% of current ATK of self, -32% of CURRENT_HEALTH of target + 32% of current Max HP of target) |
+  | 1 | none | min(244.3% of current ATK[0] of self, -16% of CURRENT_HEALTH of target + 16% of current Max HP[0] of target) |
+  | 2 | none | min(293.2% of current ATK[0] of self, -20% of CURRENT_HEALTH of target + 20% of current Max HP[0] of target) |
+  | 3 | none | min(366.5% of current ATK[0] of self, -24% of CURRENT_HEALTH of target + 24% of current Max HP[0] of target) |
+  | 4 | none | min(439.8% of current ATK[0] of self, -28% of CURRENT_HEALTH of target + 28% of current Max HP[0] of target) |
+  | 5 | none | min(488.6% of current ATK[0] of self, -32% of CURRENT_HEALTH of target + 32% of current Max HP[0] of target) |
 
   <details><summary>raw data</summary>
 
@@ -656,18 +656,18 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Dark Soul Shadow - Damage — 35% - Dark attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 7.3% of current ATK of self |
-  | 2 | none | 8.7% of current ATK of self |
-  | 3 | none | 10.9% of current ATK of self |
-  | 4 | none | 13.1% of current ATK of self |
-  | 5 | none | 14.6% of current ATK of self |
+  | 1 | none | 7.3% of current ATK[0] of self |
+  | 2 | none | 8.7% of current ATK[0] of self |
+  | 3 | none | 10.9% of current ATK[0] of self |
+  | 4 | none | 13.1% of current ATK[0] of self |
+  | 5 | none | 14.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -722,7 +722,7 @@ Fires 1 large shadow ball at enemies, dealing Dark DMG. Then creates a shadow vo
 
 **Cooldown in battle:** 16 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Giant Dark Orb attraction*
@@ -746,11 +746,11 @@ Fires 1 large shadow ball at enemies, dealing Dark DMG. Then creates a shadow vo
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 51.1% of current ATK of self |
-  | 2 | none | 61.4% of current ATK of self |
-  | 3 | none | 76.7% of current ATK of self |
-  | 4 | none | 92% of current ATK of self |
-  | 5 | none | 102.3% of current ATK of self |
+  | 1 | none | 51.1% of current ATK[0] of self |
+  | 2 | none | 61.4% of current ATK[0] of self |
+  | 3 | none | 76.7% of current ATK[0] of self |
+  | 4 | none | 92% of current ATK[0] of self |
+  | 5 | none | 102.3% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -792,11 +792,11 @@ Fires 1 large shadow ball at enemies, dealing Dark DMG. Then creates a shadow vo
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 34.1% of current ATK of self |
-  | 2 | none | 40.9% of current ATK of self |
-  | 3 | none | 51.1% of current ATK of self |
-  | 4 | none | 61.4% of current ATK of self |
-  | 5 | none | 68.2% of current ATK of self |
+  | 1 | none | 34.1% of current ATK[0] of self |
+  | 2 | none | 40.9% of current ATK[0] of self |
+  | 3 | none | 51.1% of current ATK[0] of self |
+  | 4 | none | 61.4% of current ATK[0] of self |
+  | 5 | none | 68.2% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -853,18 +853,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Break Effect*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -938,14 +938,14 @@ Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -993,7 +993,7 @@ Increases this Kibo's DEF Penetration by 12%.
 
 > Increases this Kibo's DEF Penetration by 12%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Blade — Self gains 20% Defense Penetration*

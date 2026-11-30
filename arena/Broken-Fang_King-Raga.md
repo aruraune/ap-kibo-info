@@ -24,18 +24,18 @@ Charges forward, dealing Lightning DMG to enemies in the area.
 
 **Cooldown in the Kibo Arena:** 4.5 s · starts on cooldown for 1.5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Thunder Flash Strike - Damage — 35% - Lightning Attribute - Physical*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 39.3% of current ATK of self |
-  | 2 | none | 47.2% of current ATK of self |
-  | 3 | none | 59% of current ATK of self |
-  | 4 | none | 70.8% of current ATK of self |
-  | 5 | none | 78.7% of current ATK of self |
+  | 1 | none | 39.3% of current ATK[0] of self |
+  | 2 | none | 47.2% of current ATK[0] of self |
+  | 3 | none | 59% of current ATK[0] of self |
+  | 4 | none | 70.8% of current ATK[0] of self |
+  | 5 | none | 78.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -78,18 +78,18 @@ id `507003` · JP 落雷 · element Lightning
 
 **Cooldown in the Kibo Arena:** 12 s · starts on cooldown for 2.5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Falling Thunder - damage — 35% - Lightning Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 43.7% of current ATK of self |
-  | 2 | none | 52.4% of current ATK of self |
-  | 3 | none | 65.6% of current ATK of self |
-  | 4 | none | 78.7% of current ATK of self |
-  | 5 | none | 87.4% of current ATK of self |
+  | 1 | none | 43.7% of current ATK[0] of self |
+  | 2 | none | 52.4% of current ATK[0] of self |
+  | 3 | none | 65.6% of current ATK[0] of self |
+  | 4 | none | 78.7% of current ATK[0] of self |
+  | 5 | none | 87.4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -131,11 +131,11 @@ id `507003` · JP 落雷 · element Lightning
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 43.7% of current ATK of self |
-  | 2 | none | 52.4% of current ATK of self |
-  | 3 | none | 65.6% of current ATK of self |
-  | 4 | none | 78.7% of current ATK of self |
-  | 5 | none | 87.4% of current ATK of self |
+  | 1 | none | 43.7% of current ATK[0] of self |
+  | 2 | none | 52.4% of current ATK[0] of self |
+  | 3 | none | 65.6% of current ATK[0] of self |
+  | 4 | none | 78.7% of current ATK[0] of self |
+  | 5 | none | 87.4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -173,7 +173,7 @@ Keeps charging forward and attacking enemies, dealing Lightning DMG. Also increa
 
 **Cooldown in the Kibo Arena:** 3 s · starts on cooldown for 6 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
@@ -214,11 +214,11 @@ Keeps charging forward and attacking enemies, dealing Lightning DMG. Also increa
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 232% of current ATK of self |
-  | 2 | none | 278.3% of current ATK of self |
-  | 3 | none | 347.9% of current ATK of self |
-  | 4 | none | 417.5% of current ATK of self |
-  | 5 | none | 463.9% of current ATK of self |
+  | 1 | none | 232% of current ATK[0] of self |
+  | 2 | none | 278.3% of current ATK[0] of self |
+  | 3 | none | 347.9% of current ATK[0] of self |
+  | 4 | none | 417.5% of current ATK[0] of self |
+  | 5 | none | 463.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -243,11 +243,11 @@ Keeps charging forward and attacking enemies, dealing Lightning DMG. Also increa
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(1050, 210 + 56% of base MASTERY of source) |
-  | 2 | 16 s | min(1260, 210 + 70% of base MASTERY of source) |
-  | 3 | 16 s | min(1580, 210 + 91.33% of base MASTERY of source) |
-  | 4 | 16 s | min(1890, 210 + 112% of base MASTERY of source) |
-  | 5 | 16 s | min(2100, 210 + 126% of base MASTERY of source) |
+  | 1 | 16 s | min(1050, 210 + 56% of base MASTERY[4] of source) |
+  | 2 | 16 s | min(1260, 210 + 70% of base MASTERY[4] of source) |
+  | 3 | 16 s | min(1580, 210 + 91.33% of base MASTERY[4] of source) |
+  | 4 | 16 s | min(1890, 210 + 112% of base MASTERY[4] of source) |
+  | 5 | 16 s | min(2100, 210 + 126% of base MASTERY[4] of source) |
 
   <details><summary>raw data</summary>
 
@@ -364,7 +364,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 
 > Increases own CRIT Rate by 5%. The first time own HP drops below 50%, gains a shield equal to 10% of Max HP for 10s. Also gains another 5% CRIT Rate and takes 5% less DMG. While off-field, restores 25 own Energy per second.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Ironmane Overlord - Wild Burst - triggers when HP below 50% — Gain a shield, extra crit rate increase, and damage reduction increase*
@@ -388,7 +388,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 
   | Lv | duration | shield |
   |---|---|---|
-  | 1 | 10 s | 10% of current Max HP of self |
+  | 1 | 10 s | 10% of current Max HP[0] of self |
 
   <details><summary>raw data</summary>
 

@@ -26,7 +26,7 @@ Attacks enemies for Fire DMG and increases Fire allies' EX Power.
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
@@ -124,11 +124,11 @@ Attacks enemies for Fire DMG and increases Fire allies' EX Power.
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(7.5, 1.5 + 0.000171 × base Max HP of source)% |
-  | 2 | 16 s | min(9, 1.5 + 0.000214 × base Max HP of source)% |
-  | 3 | 16 s | min(11.3, 1.5 + 0.00028 × base Max HP of source)% |
-  | 4 | 16 s | min(13.5, 1.5 + 0.000343 × base Max HP of source)% |
-  | 5 | 16 s | min(15, 1.5 + 0.000386 × base Max HP of source)% |
+  | 1 | 16 s | min(7.5, 1.5 + 0.000171 × base Max HP[4] of source)% |
+  | 2 | 16 s | min(9, 1.5 + 0.000214 × base Max HP[4] of source)% |
+  | 3 | 16 s | min(11.3, 1.5 + 0.00028 × base Max HP[4] of source)% |
+  | 4 | 16 s | min(13.5, 1.5 + 0.000343 × base Max HP[4] of source)% |
+  | 5 | 16 s | min(15, 1.5 + 0.000386 × base Max HP[4] of source)% |
 
   <details><summary>raw data</summary>
 
@@ -170,11 +170,11 @@ Attacks enemies for Fire DMG and increases Fire allies' EX Power.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 313.2% of current ATK of self |
-  | 2 | none | 375.8% of current ATK of self |
-  | 3 | none | 469.8% of current ATK of self |
-  | 4 | none | 563.7% of current ATK of self |
-  | 5 | none | 626.4% of current ATK of self |
+  | 1 | none | 313.2% of current ATK[0] of self |
+  | 2 | none | 375.8% of current ATK[0] of self |
+  | 3 | none | 469.8% of current ATK[0] of self |
+  | 4 | none | 563.7% of current ATK[0] of self |
+  | 5 | none | 626.4% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -214,18 +214,18 @@ Sweeps flames back and forth across a rectangular area ahead, dealing Fire DMG.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Breath - base damage — 35% - Fire Attribute - Physical*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 1.8% of current ATK of self |
-  | 2 | none | 2.2% of current ATK of self |
-  | 3 | none | 2.7% of current ATK of self |
-  | 4 | none | 3.3% of current ATK of self |
-  | 5 | none | 3.6% of current ATK of self |
+  | 1 | none | 1.8% of current ATK[0] of self |
+  | 2 | none | 2.2% of current ATK[0] of self |
+  | 3 | none | 2.7% of current ATK[0] of self |
+  | 4 | none | 3.3% of current ATK[0] of self |
+  | 5 | none | 3.6% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -267,11 +267,11 @@ Sweeps flames back and forth across a rectangular area ahead, dealing Fire DMG.
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
-  | 2 | none | 35% of current ATK of self |
-  | 3 | none | 35% of current ATK of self |
-  | 4 | none | 35% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
+  | 2 | none | 35% of current ATK[0] of self |
+  | 3 | none | 35% of current ATK[0] of self |
+  | 4 | none | 35% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -299,18 +299,18 @@ Summons falling rocks above the target location, dealing Earth DMG to enemies.
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Falling Rock L1 - Damage — 35% - Earth Attribute - Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 21.9% of current ATK of self |
-  | 2 | none | 26.2% of current ATK of self |
-  | 3 | none | 32.8% of current ATK of self |
-  | 4 | none | 39.3% of current ATK of self |
-  | 5 | none | 43.7% of current ATK of self |
+  | 1 | none | 21.9% of current ATK[0] of self |
+  | 2 | none | 26.2% of current ATK[0] of self |
+  | 3 | none | 32.8% of current ATK[0] of self |
+  | 4 | none | 39.3% of current ATK[0] of self |
+  | 5 | none | 43.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -367,18 +367,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -410,14 +410,14 @@ Fire Puzzle Skill
 
 **Cooldown in battle:** 4 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -471,14 +471,14 @@ Earth Puzzle Skill
 
 **Cooldown in battle:** 2.5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 35% of current ATK of self |
+  | 1 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -526,7 +526,7 @@ Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, 
 
 > Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, lasts 30s).
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charging Crystal — Each time a Kibo skill is used, increase Overlimit Intensity by 2.5%, up to a maximum of 25%.*

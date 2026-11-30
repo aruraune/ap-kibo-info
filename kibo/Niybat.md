@@ -28,7 +28,7 @@ Deals Dark DMG to nearby enemies, restores this Kibo's HP, and inflicts "Lacerat
 
 **Cooldown in battle:** 24 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
@@ -124,11 +124,11 @@ Deals Dark DMG to nearby enemies, restores this Kibo's HP, and inflicts "Lacerat
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 285% of current ATK of self |
-  | 2 | none | 342% of current ATK of self |
-  | 3 | none | 427.6% of current ATK of self |
-  | 4 | none | 513.1% of current ATK of self |
-  | 5 | none | 570.1% of current ATK of self |
+  | 1 | none | 285% of current ATK[0] of self |
+  | 2 | none | 342% of current ATK[0] of self |
+  | 3 | none | 427.6% of current ATK[0] of self |
+  | 4 | none | 513.1% of current ATK[0] of self |
+  | 5 | none | 570.1% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -187,11 +187,11 @@ Deals Dark DMG to nearby enemies, restores this Kibo's HP, and inflicts "Lacerat
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 488.6% of current ATK of self |
-  | 2 | none | 586.4% of current ATK of self |
-  | 3 | none | 733% of current ATK of self |
-  | 4 | none | 879.6% of current ATK of self |
-  | 5 | none | 977.3% of current ATK of self |
+  | 1 | none | 488.6% of current ATK[0] of self |
+  | 2 | none | 586.4% of current ATK[0] of self |
+  | 3 | none | 733% of current ATK[0] of self |
+  | 4 | none | 879.6% of current ATK[0] of self |
+  | 5 | none | 977.3% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -252,11 +252,11 @@ Deals Dark DMG to nearby enemies, restores this Kibo's HP, and inflicts "Lacerat
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | current ATK of self |
-  | 2 | none | current ATK of self |
-  | 3 | none | current ATK of self |
-  | 4 | none | current ATK of self |
-  | 5 | none | current ATK of self |
+  | 1 | none | current ATK[0] of self |
+  | 2 | none | current ATK[0] of self |
+  | 3 | none | current ATK[0] of self |
+  | 4 | none | current ATK[0] of self |
+  | 5 | none | current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -281,11 +281,11 @@ Deals Dark DMG to nearby enemies, restores this Kibo's HP, and inflicts "Lacerat
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 20% of current ATK of self |
-  | 2 | none | 20% of current ATK of self |
-  | 3 | none | 20% of current ATK of self |
-  | 4 | none | 20% of current ATK of self |
-  | 5 | none | 20% of current ATK of self |
+  | 1 | none | 20% of current ATK[0] of self |
+  | 2 | none | 20% of current ATK[0] of self |
+  | 3 | none | 20% of current ATK[0] of self |
+  | 4 | none | 20% of current ATK[0] of self |
+  | 5 | none | 20% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -315,18 +315,18 @@ Summons 1 tornado that moves forward, dealing Wind DMG to enemies.
 
 **Cooldown in battle:** 10 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Great Tornado - Continuous - Damage — 17%-Wind attribute-Magic*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 17.5% of current ATK of self |
-  | 2 | none | 21% of current ATK of self |
-  | 3 | none | 26.2% of current ATK of self |
-  | 4 | none | 31.5% of current ATK of self |
-  | 5 | none | 35% of current ATK of self |
+  | 1 | none | 17.5% of current ATK[0] of self |
+  | 2 | none | 21% of current ATK[0] of self |
+  | 3 | none | 26.2% of current ATK[0] of self |
+  | 4 | none | 31.5% of current ATK[0] of self |
+  | 5 | none | 35% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -364,18 +364,18 @@ Slashes forward, dealing Dark DMG to enemies ahead.
 
 **Cooldown in battle:** 3 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Shadow Slash - Damage — 35% - Dark attribute - Physical*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 39.3% of current ATK of self |
-  | 2 | none | 47.2% of current ATK of self |
-  | 3 | none | 59% of current ATK of self |
-  | 4 | none | 70.8% of current ATK of self |
-  | 5 | none | 78.7% of current ATK of self |
+  | 1 | none | 39.3% of current ATK[0] of self |
+  | 2 | none | 47.2% of current ATK[0] of self |
+  | 3 | none | 59% of current ATK[0] of self |
+  | 4 | none | 70.8% of current ATK[0] of self |
+  | 5 | none | 78.7% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -432,18 +432,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Cooldown in battle:** 5 s
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Niybat Night Bat Combo Attack — 10%*
 
   | Lv | duration | damage |
   |---|---|---|
-  | 1 | none | 251.1% of current ATK of self |
-  | 2 | none | 351.6% of current ATK of self |
-  | 3 | none | 452% of current ATK of self |
-  | 4 | none | 552.5% of current ATK of self |
-  | 5 | none | 652.9% of current ATK of self |
+  | 1 | none | 251.1% of current ATK[0] of self |
+  | 2 | none | 351.6% of current ATK[0] of self |
+  | 3 | none | 452% of current ATK[0] of self |
+  | 4 | none | 552.5% of current ATK[0] of self |
+  | 5 | none | 652.9% of current ATK[0] of self |
 
   <details><summary>raw data</summary>
 
@@ -555,7 +555,7 @@ Grants this Kibo 7% Lifesteal.
 
 > Grants this Kibo 7% Lifesteal.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **LEECH flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Vampiric Fang — Own lifesteal increased by 15%*
@@ -584,7 +584,7 @@ When attacking an enemy affected by "Laceration", increases this Kibo's CRIT DMG
 
 > When attacking an enemy affected by "Laceration", increases this Kibo's CRIT DMG by 22%.
 
-**Effects** (amounts = the game's formula for that level; *current* / *base* = which value of the stat the formula reads; *self* / *target* / *source* are the game's names for the units involved)
+**Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): When attacking a bleeding target, crit damage increases by 22%*
