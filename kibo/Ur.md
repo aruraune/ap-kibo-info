@@ -10,7 +10,6 @@ JP ウル · id `500072` · element Ice · tier 4 · race Unique, Beast · role 
 
 ## How to obtain
 
-- Quest reward: **First Steps in Sprout Valley**
 - Quest reward: **First Steps in Sprout Valley** (a preset individual)
 
 ## Special Skill
