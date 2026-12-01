@@ -25,7 +25,7 @@ Home talents: Farming Pioneer I–III
 
 ## How to obtain
 
-- Quest reward: **quest 100000 (no entry in the quest table)** (a preset individual)
+- Quest reward: an unlisted quest (id 100000; the game data has no name or text for it) (a preset individual)
 
 ## Special Skill
 
