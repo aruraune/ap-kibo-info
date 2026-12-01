@@ -35,9 +35,7 @@ Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition
 
   <img src="../img/spawn/500353_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 6560** — 1 point
-- **map 6568** — 1 point
-- **map 672** — 1 point
+- **unnamed map (scene `forestfield`)** — 3 points
 
 ## Special Skill
 

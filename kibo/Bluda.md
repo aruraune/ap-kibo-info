@@ -37,18 +37,13 @@ Home talents: Watering Pioneer I–III
 
   <img src="../img/spawn/500186_101.jpg" width="480" alt="Fleece City">
 
-- **map 942** — 3 points
+- **unnamed map (scene `neutralfield`)** — 5 points
 - **Rockwall Shield Lv. 4** — 1 point
 - **Rapids Ward Lv. 3** — 1 point
 - **Rapids Ward Lv. 4** — 1 point
 - **Rapids Ward Lv. 5** — 1 point
 - **TBD 2 Lv. 4** — 1 point
-- **map 6303** — 1 point
-- **map 6329** — 1 point
-- **map 6357** — 1 point
-- **map 6362** — 1 point
-- **map 6364** — 1 point
-- **map 6847** — 1 point
+- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 

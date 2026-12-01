@@ -37,8 +37,8 @@ Home talents: Reliable Light Eater I–III, Forging Pioneer I–III
 
   <img src="../img/spawn/500574_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 6355** — 1 point
-- **map 6559** — 1 point
+- **unnamed map (scene `neutralfield`)** — 1 point
+- **unnamed map (scene `forestfield`)** — 1 point
 
 ## Special Skill
 

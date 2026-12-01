@@ -35,13 +35,10 @@ Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition
 
   <img src="../img/spawn/500117_101.jpg" width="480" alt="Fleece City">
 
-- **map 6587** — 2 points
+- **unnamed map (scene `dungeon_fulisi_trial_01`)** — 4 points
+- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 2 points
 - **TBD Lv. 5** — 1 point
-- **map 6570** — 1 point
-- **map 6571** — 1 point
-- **map 6572** — 1 point
-- **map 6573** — 1 point
-- **map 6861** — 1 point
+- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 

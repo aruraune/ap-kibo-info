@@ -32,10 +32,7 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **map 6864** — 2 points
-- **map 6817** — 1 point
-- **map 6868** — 1 point
-- **map 942** — 1 point
+- **unnamed map (scene `dungeon_abbys`)** — 4 points
 
 ## Special Skill
 

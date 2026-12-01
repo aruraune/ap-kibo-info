@@ -36,9 +36,7 @@ Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition
 
   <img src="../img/spawn/500606_101.jpg" width="480" alt="Fleece City">
 
-- **map 6332** — 1 point
-- **map 901** — 1 point
-- **map 933** — 1 point
+- **unnamed map (scene `neutralfield`)** — 1 point
 
 ## Special Skill
 

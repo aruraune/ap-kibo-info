@@ -33,14 +33,12 @@ Home talents: Reliable Light Eater I–III, Forging Pioneer I–III
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
+- **unnamed map (scene `neutralfield`)** — 2 points
 - **Sprout Valley** — 1 point
 
   <img src="../img/spawn/500305_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 6332** — 1 point
-- **map 6360** — 1 point
-- **map 6560** — 1 point
-- **map 942** — 1 point
+- **unnamed map (scene `forestfield`)** — 1 point
 
 ## Special Skill
 

@@ -32,9 +32,8 @@ Home talents: Mining Pioneer I–III, Innate Refiner I–III, Reliable Light Eat
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **map 901** — 3 points
-- **map 933** — 3 points
-- **map 6217** — 2 points
+- **unnamed map (scene `forestfield`)** — 3 points
+- **unnamed map (scene `dungeonminecave_fle_02`)** — 2 points
 - **Sprout Valley** — 1 point
 
   <img src="../img/spawn/500140_100.jpg" width="480" alt="Sprout Valley">
@@ -43,11 +42,7 @@ Home talents: Mining Pioneer I–III, Innate Refiner I–III, Reliable Light Eat
 
   <img src="../img/spawn/500140_101.jpg" width="480" alt="Fleece City">
 
-- **map 6345** — 1 point
-- **map 6566** — 1 point
-- **map 6587** — 1 point
-- **map 673** — 1 point
-- **map 942** — 1 point
+- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 1 point
 
 ## Special Skill
 

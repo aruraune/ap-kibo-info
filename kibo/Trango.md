@@ -32,16 +32,12 @@ Home talents: Farming Pioneer I–III
 
   <img src="../img/spawn/500206_100.jpg" width="480" alt="Sprout Valley">
 
+- **unnamed map (scene `neutralfield`)** — 5 points
 - **Fleece City** — 4 points
 
   <img src="../img/spawn/500206_101.jpg" width="480" alt="Fleece City">
 
-- **map 6241** — 3 points
-- **map 6340** — 1 point
-- **map 6359** — 1 point
-- **map 6364** — 1 point
-- **map 649** — 1 point
-- **map 942** — 1 point
+- **unnamed map (scene `forestfield`)** — 2 points
 
 ## Special Skill
 

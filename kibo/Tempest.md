@@ -31,7 +31,7 @@ Home talents: Wind Element Expert I–III, Elemental Pioneer I–III, Innate Ele
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **map 6565** — 1 point
+- **unnamed map (scene `forestfield`)** — 1 point
 
 ## Special Skill
 

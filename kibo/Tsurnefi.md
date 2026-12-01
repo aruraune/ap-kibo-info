@@ -34,8 +34,6 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **map 901** — 2 points
-- **map 933** — 2 points
 - **Evergreen Ward Lv. 2** — 1 point
 - **Blazing Ward Lv. 1** — 1 point
 - **Blazing Ward Lv. 2** — 1 point

@@ -23,17 +23,6 @@ JP ウィングリフ · id `500056` · element Wind, Light · tier 6 · race Un
 
 Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition I–III
 
-## How to obtain
-
-- Wild: see [Where it spawns](#where-it-spawns)
-
-## Where it spawns
-
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **map 901** — 1 point
-- **map 933** — 1 point
-
 ## Special Skill
 
 ### Gale's Sacred Feather — Special Skill

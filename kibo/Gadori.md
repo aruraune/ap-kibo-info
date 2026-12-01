@@ -38,12 +38,9 @@ Home talents: Logging Pioneer I–III, Logging Intuition I–III, Reliable Light
 
   <img src="../img/spawn/500133_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 942** — 2 points
-- **map 6300** — 1 point
-- **map 6314** — 1 point
-- **map 6326** — 1 point
-- **map 6352** — 1 point
-- **map 6856** — 1 point
+- **unnamed map (scene `neutralfield`)** — 3 points
+- **unnamed map (scene `dungeongeneral_01`)** — 1 point
+- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 

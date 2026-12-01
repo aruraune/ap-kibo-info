@@ -39,24 +39,18 @@ Home talents: Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intui
 
   <img src="../img/spawn/500053_101.jpg" width="480" alt="Fleece City">
 
-- **map 901** — 3 points
-- **map 933** — 3 points
+- **unnamed map (scene `dungeon_abbys`)** — 3 points
+- **unnamed map (scene `dungeoncave_fle_02`)** — 2 points
 - **map 1101** — 1 point
 - **Evergreen Ward Lv. 2** — 1 point
 - **Evergreen Ward Lv. 3** — 1 point
 - **Rockwall Shield Lv. 2** — 1 point
 - **map 610** — 1 point
-- **map 620** — 1 point
+- **unnamed map (scene `gianttreedungeon_01`)** — 1 point
 - **Lampblack Mine: Upper** — 1 point
 - **Tutorial - Lily SR** — 1 point
-- **map 6334** — 1 point
-- **map 6550** — 1 point
-- **map 6557** — 1 point
-- **map 6567** — 1 point
-- **map 6809** — 1 point
-- **map 6826** — 1 point
-- **map 6849** — 1 point
-- **map 942** — 1 point
+- **unnamed map (scene `neutralfield`)** — 1 point
+- **unnamed map (scene `forestfield`)** — 1 point
 
 ## Special Skill
 

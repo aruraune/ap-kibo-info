@@ -37,7 +37,7 @@ Home talents: Ice Element Expert I–III, Innate Element Crafter I–III, Elemen
 
 - **Sprout Valley - Low** — 2 points
 - **Sprout Valley - Medium** — 2 points
-- **map 6562** — 1 point
+- **unnamed map (scene `forestfield`)** — 1 point
 
 ## Special Skill
 

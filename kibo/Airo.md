@@ -38,14 +38,11 @@ Home talents: Logging Pioneer I–III, Logging Intuition I–III, Reliable Light
 
   <img src="../img/spawn/500040_100.jpg" width="480" alt="Sprout Valley">
 
+- **unnamed map (scene `dungeon_abbys`)** — 3 points
 - **Fleece City** — 2 points
 
   <img src="../img/spawn/500040_101.jpg" width="480" alt="Fleece City">
 
-- **map 6805** — 1 point
-- **map 6809** — 1 point
-- **map 6812** — 1 point
-- **map 942** — 1 point
 
 ## Special Skill
 

@@ -33,7 +33,7 @@ Home talents: Reliable Light Eater I–III, Forging Pioneer I–III, Elemental P
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **Tutorial - Lan Xiangzi SR** — 1 point
-- **map 6309** — 1 point
+- **unnamed map (scene `neutralfield`)** — 1 point
 
 ## Special Skill
 

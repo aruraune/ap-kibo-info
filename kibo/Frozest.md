@@ -31,15 +31,9 @@ Home talents: Ice Element Expert I–III, Innate Element Crafter I–III, Elemen
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
+- **unnamed map (scene `dungeon_abbys`)** — 11 points
 - **Sprout Valley - Medium** — 6 points
-- **map 6812** — 2 points
-- **map 6830** — 2 points
-- **map 6841** — 2 points
-- **map 6858** — 2 points
-- **map 6567** — 1 point
-- **map 6809** — 1 point
-- **map 6817** — 1 point
-- **map 6821** — 1 point
+- **unnamed map (scene `forestfield`)** — 1 point
 - **Sprout Valley - Low** — 1 point
 
 ## Special Skill

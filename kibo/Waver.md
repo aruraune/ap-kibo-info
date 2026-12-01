@@ -31,7 +31,7 @@ Home talents: Watering Pioneer I–III
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **map 666** — 1 point
+- **unnamed map (scene `gianttreedungeon_01`)** — 1 point
 
 ## Special Skill
 

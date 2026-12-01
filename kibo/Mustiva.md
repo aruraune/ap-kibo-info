@@ -23,17 +23,6 @@ JP マスティーバ · id `500263` · element Water Attribute · tier 5 · rac
 
 Home talents: Watering Pioneer I–III
 
-## How to obtain
-
-- Wild: see [Where it spawns](#where-it-spawns)
-
-## Where it spawns
-
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **map 901** — 1 point
-- **map 933** — 1 point
-
 ## Special Skill
 
 ### Surging Wave Strike — Special Skill

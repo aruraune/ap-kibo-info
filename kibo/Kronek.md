@@ -23,17 +23,6 @@ JP クローネック · id `500260` · element Wood Attribute · tier 5 · race
 
 Home talents: Farming Pioneer I–III
 
-## How to obtain
-
-- Wild: see [Where it spawns](#where-it-spawns)
-
-## Where it spawns
-
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **map 901** — 1 point
-- **map 933** — 1 point
-
 ## Special Skill
 
 ### Breath of the Deep Green — Special Skill

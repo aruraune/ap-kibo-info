@@ -37,8 +37,6 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
   <img src="../img/spawn/500558_101.jpg" width="480" alt="Fleece City">
 
 - **Tutorial - Lan Xiangzi SR** — 1 point
-- **map 901** — 1 point
-- **map 933** — 1 point
 
 ## Special Skill
 

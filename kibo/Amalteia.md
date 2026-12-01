@@ -31,11 +31,8 @@ Home talents: Farming Pioneer I–III, Watering Pioneer I–III
 
   <img src="../img/spawn/500364_101.jpg" width="480" alt="Fleece City">
 
-- **map 6855** — 1 point
-- **map 6867** — 1 point
-- **map 6902** — 1 point
-- **map 901** — 1 point
-- **map 933** — 1 point
+- **unnamed map (scene `dungeon_abbys`)** — 2 points
+- **unnamed map (scene `dragonborndungeon_01`)** — 1 point
 
 ## Special Skill
 

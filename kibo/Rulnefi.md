@@ -36,13 +36,11 @@ Home talents: Innate Spinner I–III, Spinning Pioneer I–III, Elemental Pionee
 
   <img src="../img/spawn/500166_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 901** — 2 points
-- **map 933** — 2 points
 - **Azure Thunder Boon Lv. 1** — 1 point
 - **Azure Thunder Boon Lv. 2** — 1 point
 - **Skyward Ward Lv. 2** — 1 point
 - **Skyward Ward Lv. 3** — 1 point
-- **map 672** — 1 point
+- **unnamed map (scene `forestfield`)** — 1 point
 
 ## Special Skill
 

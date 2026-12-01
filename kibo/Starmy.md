@@ -31,21 +31,16 @@ Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
+- **unnamed map (scene `dungeon_fulisi_trial_01`)** — 3 points
 - **Fleece City** — 2 points
 
   <img src="../img/spawn/500118_101.jpg" width="480" alt="Fleece City">
 
-- **map 6587** — 2 points
+- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 2 points
+- **unnamed map (scene `dungeon_abbys`)** — 2 points
 - **TBD Lv. 5** — 1 point
 - **Tutorial - Minamoto Chiyo SSR2** — 1 point
 - **map 62006** — 1 point
-- **map 6570** — 1 point
-- **map 6571** — 1 point
-- **map 6573** — 1 point
-- **map 6861** — 1 point
-- **map 6863** — 1 point
-- **map 901** — 1 point
-- **map 933** — 1 point
 
 ## Special Skill
 

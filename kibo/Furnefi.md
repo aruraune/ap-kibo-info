@@ -32,8 +32,6 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **map 901** — 2 points
-- **map 933** — 2 points
 - **Fleece City** — 1 point
 
   <img src="../img/spawn/500125_101.jpg" width="480" alt="Fleece City">

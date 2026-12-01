@@ -34,14 +34,12 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
   <img src="../img/spawn/500058_101.jpg" width="480" alt="Fleece City">
 
-- **map 901** — 2 points
-- **map 933** — 2 points
 - **map 610** — 1 point
 - **map 62004** — 1 point
 - **Tutorial - Abby SSR** — 1 point
 - **Tutorial - Luruka SSR** — 1 point
-- **map 6567** — 1 point
-- **map 661** — 1 point
+- **unnamed map (scene `forestfield`)** — 1 point
+- **unnamed map (scene `dungeonminecave_fle_01`)** — 1 point
 
 ## Special Skill
 

@@ -39,14 +39,15 @@ Home talents: Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intui
 
   <img src="../img/spawn/500052_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 6557** — 5 points
+- **unnamed map (scene `dragonborndungeon_01`)** — 8 points
+- **unnamed map (scene `dungeoncave_fle_02`)** — 7 points
+- **unnamed map (scene `forestfield`)** — 6 points
+- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 6 points
+- **unnamed map (scene `dungeon_abbys`)** — 5 points
 - **map 610** — 4 points
-- **map 6587** — 4 points
-- **map 6217** — 2 points
-- **map 645** — 2 points
-- **map 6550** — 2 points
-- **map 6580** — 2 points
-- **map 676** — 2 points
+- **unnamed map (scene `dungeonminecave_fle_02`)** — 2 points
+- **unnamed map (scene `forestruindungeon_01`)** — 2 points
+- **unnamed map (scene `dungeongeneral_01`)** — 2 points
 - **map 802** — 2 points
 - **map 1101** — 1 point
 - **map 1109** — 1 point
@@ -58,29 +59,9 @@ Home talents: Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intui
 - **Lampblack Mine: Upper** — 1 point
 - **Tutorial - Abby SSR** — 1 point
 - **Tutorial - Luruka SSR** — 1 point
-- **map 630** — 1 point
-- **map 6303** — 1 point
-- **map 631** — 1 point
-- **map 6335** — 1 point
-- **map 6347** — 1 point
-- **map 637** — 1 point
-- **map 6515** — 1 point
-- **map 654** — 1 point
-- **map 656** — 1 point
-- **map 6568** — 1 point
-- **map 660** — 1 point
-- **map 663** — 1 point
-- **map 669** — 1 point
-- **map 673** — 1 point
-- **map 674** — 1 point
-- **map 6805** — 1 point
-- **map 6812** — 1 point
-- **map 6816** — 1 point
-- **map 6826** — 1 point
-- **map 6834** — 1 point
-- **map 6901** — 1 point
-- **map 6905** — 1 point
-- **map 942** — 1 point
+- **unnamed map (scene `neutralfield`)** — 1 point
+- **unnamed map (scene `dungeonforest_letalis_01`)** — 1 point
+- **unnamed map (scene `dungeonforest_fle_01`)** — 1 point
 
 ## Special Skill
 

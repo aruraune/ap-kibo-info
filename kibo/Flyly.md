@@ -37,7 +37,10 @@ Home talents: Watering Pioneer I–III
 
   <img src="../img/spawn/500067_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 6847** — 2 points
+- **unnamed map (scene `neutralfield`)** — 6 points
+- **unnamed map (scene `dungeonforest_fle_01`)** — 6 points
+- **unnamed map (scene `forestfield`)** — 4 points
+- **unnamed map (scene `dungeon_abbys`)** — 2 points
 - **Sprout Valley - Low** — 2 points
 - **Sprout Valley - Medium** — 2 points
 - **Charlulu Village** — 1 point
@@ -49,25 +52,8 @@ Home talents: Watering Pioneer I–III
 - **Rapids Ward Lv. 2** — 1 point
 - **TBD 2 Lv. 2** — 1 point
 - **TBD 2 Lv. 3** — 1 point
-- **map 62139** — 1 point
-- **map 6308** — 1 point
-- **map 6327** — 1 point
-- **map 6329** — 1 point
-- **map 6346** — 1 point
-- **map 6351** — 1 point
-- **map 6352** — 1 point
-- **map 6357** — 1 point
-- **map 6362** — 1 point
-- **map 6373** — 1 point
-- **map 649** — 1 point
-- **map 652** — 1 point
-- **map 6520** — 1 point
-- **map 653** — 1 point
-- **map 6558** — 1 point
-- **map 665** — 1 point
-- **map 668** — 1 point
-- **map 679** — 1 point
-- **map 942** — 1 point
+- **unnamed map (scene `dungeongeneral_01`)** — 1 point
+- **unnamed map (scene `gianttreedungeon_01`)** — 1 point
 
 ## Special Skill
 

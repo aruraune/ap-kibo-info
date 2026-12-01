@@ -35,17 +35,14 @@ Home talents: Elemental Pioneer I–III, Innate Element Crafter I–III, Dark El
 
   <img src="../img/spawn/500095_100.jpg" width="480" alt="Sprout Valley">
 
+- **unnamed map (scene `forestfield`)** — 3 points
 - **Fleece City** — 2 points
 
   <img src="../img/spawn/500095_101.jpg" width="480" alt="Fleece City">
 
+- **unnamed map (scene `neutralfield`)** — 2 points
 - **TBD Lv. 3** — 1 point
-- **map 6300** — 1 point
-- **map 6314** — 1 point
-- **map 6324** — 1 point
-- **map 6343** — 1 point
-- **map 6561** — 1 point
-- **map 662** — 1 point
+- **unnamed map (scene `dungeongeneral_01`)** — 1 point
 
 ## Special Skill
 

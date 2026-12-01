@@ -41,8 +41,6 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 - **Blazing Ward Lv. 5** — 1 point
 - **TBD 1 Lv. 4** — 1 point
 - **TBD 1 Lv. 5** — 1 point
-- **map 901** — 1 point
-- **map 933** — 1 point
 
 ## Special Skill
 

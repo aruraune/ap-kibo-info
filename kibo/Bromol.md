@@ -39,9 +39,7 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
 - **Rockwall Shield Lv. 3** — 1 point
 - **Rockwall Shield Lv. 4** — 1 point
 - **Rockwall Shield Lv. 5** — 1 point
-- **map 6340** — 1 point
-- **map 901** — 1 point
-- **map 933** — 1 point
+- **unnamed map (scene `forestfield`)** — 1 point
 
 ## Special Skill
 

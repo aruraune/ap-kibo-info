@@ -42,44 +42,24 @@ Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition
 
   <img src="../img/spawn/500024_101.jpg" width="480" alt="Fleece City">
 
+- **unnamed map (scene `dungeoncave_fle_02`)** — 10 points
 - **Sprout Valley - Medium** — 8 points
-- **map 6557** — 7 points
 - **Sprout Valley - Low** — 7 points
+- **unnamed map (scene `dragonborndungeon_01`)** — 6 points
 - **map 610** — 5 points
-- **map 6587** — 3 points
-- **map 6550** — 2 points
-- **map 6811** — 2 points
-- **map 918** — 2 points
-- **map 924** — 2 points
-- **map 942** — 2 points
+- **unnamed map (scene `dungeon_abbys`)** — 4 points
+- **unnamed map (scene `forestfield`)** — 3 points
+- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 3 points
+- **unnamed map (scene `dungeon_fulisi_trial_01`)** — 2 points
 - **Xiaoyu Event Quest** — 1 point
 - **Uncharted Woodland** — 1 point
 
   <img src="../img/spawn/500024_102.jpg" width="480" alt="Uncharted Woodland">
 
 - **map 1114** — 1 point
-- **map 6335** — 1 point
-- **map 6347** — 1 point
-- **map 647** — 1 point
-- **map 6515** — 1 point
-- **map 654** — 1 point
-- **map 655** — 1 point
-- **map 6551** — 1 point
-- **map 656** — 1 point
-- **map 6572** — 1 point
-- **map 6573** — 1 point
-- **map 669** — 1 point
-- **map 677** — 1 point
-- **map 6813** — 1 point
-- **map 6817** — 1 point
 - **map 807** — 1 point
-- **map 901** — 1 point
-- **map 902** — 1 point
-- **map 923** — 1 point
-- **map 933** — 1 point
-- **map 935** — 1 point
+- **unnamed map (scene `PrototypeScene/unity_bulu_whitebox/unity_bulu_whitebox/unity_bulu_whitebox.unity`)** — 1 point
 - **Ruby's Tower** — 1 point
-- **map 996** — 1 point
 
 ## Special Skill
 

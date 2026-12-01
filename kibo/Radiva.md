@@ -24,17 +24,6 @@ JP ラディーバ · id `500168` · element Lightning · tier 5 · race Unique,
 
 Home talents: Mining Pioneer I–III, Lightning Element Master I–III, Elemental Pioneer I–III, Innate Element Crafter I–III, Mining Intuition I–III, Reliable Light Eater I–III
 
-## How to obtain
-
-- Wild: see [Where it spawns](#where-it-spawns)
-
-## Where it spawns
-
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **map 901** — 1 point
-- **map 933** — 1 point
-
 ## Special Skill
 
 ### Flash of Thunder — Special Skill

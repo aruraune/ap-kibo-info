@@ -38,18 +38,15 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
   <img src="../img/spawn/500045_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 901** — 2 points
-- **map 933** — 2 points
 - **TBD Lv. 4** — 1 point
 - **Bittercold Wall Lv. 3** — 1 point
 - **Bittercold Wall Lv. 4** — 1 point
 - **TBD 1 Lv. 5** — 1 point
-- **map 6339** — 1 point
-- **map 637** — 1 point
-- **map 639** — 1 point
-- **map 6565** — 1 point
-- **map 6843** — 1 point
-- **map 942** — 1 point
+- **unnamed map (scene `dungeonminecave_fle_01`)** — 1 point
+- **unnamed map (scene `forestruindungeon_01`)** — 1 point
+- **unnamed map (scene `dragonborndungeon_03`)** — 1 point
+- **unnamed map (scene `forestfield`)** — 1 point
+- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 

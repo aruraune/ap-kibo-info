@@ -35,7 +35,6 @@ Home talents: Wind Element Expert I–III, Elemental Pioneer I–III, Innate Ele
 
   <img src="../img/spawn/500127_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 924** — 1 point
 
 ## Special Skill
 

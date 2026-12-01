@@ -23,17 +23,6 @@ JP 夢華の九尾 · id `500611` · element Fire Attribute, Wind · tier 6 · r
 
 Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III
 
-## How to obtain
-
-- Wild: see [Where it spawns](#where-it-spawns)
-
-## Where it spawns
-
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **map 901** — 1 point
-- **map 933** — 1 point
-
 ## Special Skill
 
 ### Crimson Duskfire — Special Skill

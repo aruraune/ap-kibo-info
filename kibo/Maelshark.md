@@ -36,9 +36,7 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
   <img src="../img/spawn/500295_101.jpg" width="480" alt="Fleece City">
 
-- **map 901** — 2 points
-- **map 933** — 2 points
-- **map 6823** — 1 point
+- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 

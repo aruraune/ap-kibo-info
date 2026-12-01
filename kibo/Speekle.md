@@ -39,12 +39,10 @@ Home talents: Farming Pioneer I–III
 
   <img src="../img/spawn/500367_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 901** — 2 points
-- **map 933** — 2 points
 - **TBD Lv. 4** — 1 point
 - **TBD Lv. 5** — 1 point
-- **map 6563** — 1 point
-- **map 6587** — 1 point
+- **unnamed map (scene `forestfield`)** — 1 point
+- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 1 point
 
 ## Special Skill
 

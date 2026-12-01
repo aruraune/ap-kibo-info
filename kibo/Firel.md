@@ -40,9 +40,9 @@ Home talents: Innate Element Crafter I–III, Elemental Pioneer I–III, Fire El
 
   <img src="../img/spawn/500006_101.jpg" width="480" alt="Fleece City">
 
-- **map 6339** — 1 point
-- **map 667** — 1 point
-- **map 6808** — 1 point
+- **unnamed map (scene `dungeonminecave_fle_01`)** — 1 point
+- **unnamed map (scene `gianttreedungeon_01`)** — 1 point
+- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 

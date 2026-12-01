@@ -43,9 +43,9 @@ Home talents: Farming Pioneer I–III
 - **TBD Lv. 5** — 1 point
 - **Tutorial - Minamoto Chiyo SSR2** — 1 point
 - **map 62006** — 1 point
-- **map 6557** — 1 point
-- **map 6559** — 1 point
-- **map 6587** — 1 point
+- **unnamed map (scene `dungeoncave_fle_02`)** — 1 point
+- **unnamed map (scene `forestfield`)** — 1 point
+- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 1 point
 
 ## Special Skill
 

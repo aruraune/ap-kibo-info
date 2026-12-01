@@ -36,9 +36,7 @@ Home talents: Lightning Element Master I–III, Elemental Pioneer I–III, Innat
 
   <img src="../img/spawn/500820_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 901** — 2 points
-- **map 933** — 2 points
-- **map 6340** — 1 point
+- **unnamed map (scene `forestfield`)** — 1 point
 
 ## Special Skill
 

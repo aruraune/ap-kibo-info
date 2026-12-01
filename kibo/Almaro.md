@@ -31,26 +31,17 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
+- **unnamed map (scene `dragonborndungeon_01`)** — 8 points
 - **Sprout Valley** — 7 points
 
   <img src="../img/spawn/500084_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 643** — 2 points
+- **unnamed map (scene `dungeongeneral_01`)** — 3 points
+- **unnamed map (scene `neutralfield`)** — 2 points
 - **map 1109** — 1 point
-- **map 631** — 1 point
-- **map 6335** — 1 point
-- **map 6338** — 1 point
-- **map 6347** — 1 point
-- **map 6358** — 1 point
-- **map 6360** — 1 point
-- **map 645** — 1 point
-- **map 6515** — 1 point
-- **map 654** — 1 point
-- **map 656** — 1 point
-- **map 666** — 1 point
-- **map 669** — 1 point
-- **map 6901** — 1 point
-- **map 6905** — 1 point
+- **unnamed map (scene `dungeonforest_letalis_01`)** — 1 point
+- **unnamed map (scene `forestfield`)** — 1 point
+- **unnamed map (scene `gianttreedungeon_01`)** — 1 point
 - **Sprout Valley - Medium** — 1 point
 
 ## Special Skill

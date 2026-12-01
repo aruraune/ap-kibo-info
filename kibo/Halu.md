@@ -38,7 +38,6 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
   <img src="../img/spawn/500043_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 942** — 1 point
 
 ## Special Skill
 

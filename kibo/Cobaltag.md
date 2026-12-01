@@ -31,6 +31,7 @@ Home talents: Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intui
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
+- **unnamed map (scene `dungeon_abbys`)** — 3 points
 - **Fleece City** — 2 points
 
   <img src="../img/spawn/500715_101.jpg" width="480" alt="Fleece City">
@@ -40,11 +41,6 @@ Home talents: Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intui
 - **map 62010** — 1 point
 - **Tutorial - Symphoria SR** — 1 point
 - **Tutorial - Tushan Xiaoyu SSR** — 1 point
-- **map 6816** — 1 point
-- **map 6820** — 1 point
-- **map 6858** — 1 point
-- **map 901** — 1 point
-- **map 933** — 1 point
 
 ## Special Skill
 

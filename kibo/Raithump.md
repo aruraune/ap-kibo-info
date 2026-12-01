@@ -36,7 +36,7 @@ Home talents: Logging Pioneer I–III, Logging Intuition I–III, Reliable Light
 
   <img src="../img/spawn/500576_101.jpg" width="480" alt="Fleece City">
 
-- **map 6587** — 1 point
+- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 1 point
 
 ## Special Skill
 

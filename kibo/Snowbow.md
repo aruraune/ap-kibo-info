@@ -31,8 +31,7 @@ Home talents: Ice Element Expert I–III, Elemental Pioneer I–III, Innate Elem
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **map 6832** — 2 points
-- **map 942** — 1 point
+- **unnamed map (scene `dungeon_abbys`)** — 2 points
 
 ## Special Skill
 

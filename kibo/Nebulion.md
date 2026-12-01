@@ -30,14 +30,11 @@ Home talents: Mining Pioneer I–III, Elemental Pioneer I–III, Innate Element 
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **map 901** — 2 points
-- **map 933** — 2 points
 - **Sprout Valley** — 1 point
 
   <img src="../img/spawn/500220_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 6342** — 1 point
-- **map 942** — 1 point
+- **unnamed map (scene `forestfield`)** — 1 point
 - **Sprout Valley - Medium** — 1 point
 
 ## Special Skill

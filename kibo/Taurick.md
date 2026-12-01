@@ -23,17 +23,6 @@ JP タウリック · id `500246` · element Fire Attribute · tier 5 · race Un
 
 Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III
 
-## How to obtain
-
-- Wild: see [Where it spawns](#where-it-spawns)
-
-## Where it spawns
-
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **map 901** — 1 point
-- **map 933** — 1 point
-
 ## Special Skill
 
 ### Taurick's Assault — Special Skill

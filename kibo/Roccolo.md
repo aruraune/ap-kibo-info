@@ -39,14 +39,10 @@ Home talents: Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intui
 
   <img src="../img/spawn/500051_101.jpg" width="480" alt="Fleece City">
 
-- **map 6856** — 2 points
+- **unnamed map (scene `dungeon_abbys`)** — 4 points
+- **unnamed map (scene `forestfield`)** — 2 points
 - **map 1101** — 1 point
-- **map 6563** — 1 point
-- **map 6564** — 1 point
-- **map 6587** — 1 point
-- **map 6812** — 1 point
-- **map 6816** — 1 point
-- **map 942** — 1 point
+- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 1 point
 
 ## Special Skill
 

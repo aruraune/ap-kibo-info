@@ -24,17 +24,6 @@ JP 獄鬼面 · id `500321` · element Dark, Fire Attribute · tier 5 · race Fa
 
 Home talents: Reliable Light Eater I–III, Forging Pioneer I–III, Elemental Pioneer I–III, Innate Element Crafter I–III, Dark Element Master I–III, Fire Element Expert I–III
 
-## How to obtain
-
-- Wild: see [Where it spawns](#where-it-spawns)
-
-## Where it spawns
-
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **map 901** — 1 point
-- **map 933** — 1 point
-
 ## Special Skill
 
 ### Hellfire Flash — Special Skill

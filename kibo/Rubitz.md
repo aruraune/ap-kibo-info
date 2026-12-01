@@ -40,10 +40,9 @@ Home talents: Mining Pioneer I–III, Innate Refiner I–III, Reliable Light Eat
 
   <img src="../img/spawn/500138_101.jpg" width="480" alt="Fleece City">
 
-- **map 6574** — 2 points
-- **map 6565** — 1 point
-- **map 6587** — 1 point
-- **map 942** — 1 point
+- **unnamed map (scene `dungeon_fulisi_trial_01`)** — 2 points
+- **unnamed map (scene `forestfield`)** — 1 point
+- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 1 point
 
 ## Special Skill
 

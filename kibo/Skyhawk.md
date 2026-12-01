@@ -35,18 +35,16 @@ Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition
 
   <img src="../img/spawn/500065_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 901** — 3 points
-- **map 933** — 3 points
 - **Skyward Ward Lv. 3** — 1 point
 - **Skyward Ward Lv. 4** — 1 point
 - **Skyward Ward Lv. 5** — 1 point
 - **TBD 1 Lv. 3** — 1 point
 - **TBD 1 Lv. 4** — 1 point
-- **map 630** — 1 point
-- **map 6322** — 1 point
-- **map 6334** — 1 point
-- **map 6562** — 1 point
-- **map 6815** — 1 point
+- **unnamed map (scene `forestruindungeon_01`)** — 1 point
+- **unnamed map (scene `dungeonminecave_fle_01`)** — 1 point
+- **unnamed map (scene `neutralfield`)** — 1 point
+- **unnamed map (scene `forestfield`)** — 1 point
+- **unnamed map (scene `dungeon_abbys`)** — 1 point
 - **map 684** — 1 point
 
 ## Special Skill

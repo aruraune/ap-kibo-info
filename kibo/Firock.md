@@ -32,22 +32,15 @@ Home talents: Innate Element Crafter I–III, Elemental Pioneer I–III, Fire El
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
+- **unnamed map (scene `dungeonminecave_fle_01`)** — 6 points
 - **Sprout Valley** — 5 points
 
   <img src="../img/spawn/500212_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 901** — 2 points
-- **map 933** — 2 points
 - **Blazing Ward Lv. 5** — 1 point
-- **map 6331** — 1 point
-- **map 6337** — 1 point
-- **map 6349** — 1 point
-- **map 646** — 1 point
-- **map 6510** — 1 point
-- **map 6569** — 1 point
-- **map 659** — 1 point
-- **map 670** — 1 point
-- **map 6844** — 1 point
+- **unnamed map (scene `neutralfield`)** — 1 point
+- **unnamed map (scene `forestfield`)** — 1 point
+- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 

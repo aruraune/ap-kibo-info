@@ -37,12 +37,9 @@ Home talents: Reliable Light Eater I–III, Forging Pioneer I–III
 
   <img src="../img/spawn/500306_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 901** — 2 points
-- **map 933** — 2 points
 - **Tutorial - Metsa SSR** — 1 point
 - **Tutorial - Cathbelle SR** — 1 point
-- **map 6302** — 1 point
-- **map 942** — 1 point
+- **unnamed map (scene `dungeonforest_fle_01`)** — 1 point
 
 ## Special Skill
 

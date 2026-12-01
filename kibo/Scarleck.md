@@ -37,8 +37,7 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
   <img src="../img/spawn/500158_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 901** — 2 points
-- **map 933** — 2 points
+- **unnamed map (scene `forestfield`)** — 2 points
 - **Azure Thunder Boon Lv. 1** — 1 point
 - **Azure Thunder Boon Lv. 2** — 1 point
 - **Azure Thunder Boon Lv. 3** — 1 point
@@ -47,14 +46,12 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 - **TBD 1 Lv. 2** — 1 point
 - **TBD 1 Lv. 3** — 1 point
 - **map 610** — 1 point
-- **map 6225** — 1 point
 - **Tutorial - Katalua SR** — 1 point
 - **map 6294** — 1 point
-- **map 6338** — 1 point
-- **map 6344** — 1 point
-- **map 635** — 1 point
-- **map 6836** — 1 point
-- **map 6903** — 1 point
+- **unnamed map (scene `dungeongeneral_01`)** — 1 point
+- **unnamed map (scene `dungeongeneral_02`)** — 1 point
+- **unnamed map (scene `dungeon_abbys`)** — 1 point
+- **unnamed map (scene `dungeonforest_fle_01`)** — 1 point
 - **Sprout Valley - Low** — 1 point
 
 ## Special Skill

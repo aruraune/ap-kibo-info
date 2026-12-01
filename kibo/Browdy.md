@@ -39,8 +39,10 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
 
   <img src="../img/spawn/500208_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 6331** — 2 points
-- **map 6582** — 2 points
+- **unnamed map (scene `dragonborndungeon_01`)** — 6 points
+- **unnamed map (scene `forestfield`)** — 4 points
+- **unnamed map (scene `neutralfield`)** — 3 points
+- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 3 points
 - **Evergreen Ward Lv. 3** — 1 point
 - **Evergreen Ward Lv. 4** — 1 point
 - **Evergreen Ward Lv. 5** — 1 point
@@ -54,20 +56,6 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
 - **Tutorial - Ruby SSR** — 1 point
 - **Tutorial - Anais SR** — 1 point
 - **Tutorial - Starborn SSR** — 1 point
-- **map 6335** — 1 point
-- **map 6343** — 1 point
-- **map 6347** — 1 point
-- **map 6358** — 1 point
-- **map 647** — 1 point
-- **map 6515** — 1 point
-- **map 654** — 1 point
-- **map 656** — 1 point
-- **map 6587** — 1 point
-- **map 660** — 1 point
-- **map 669** — 1 point
-- **map 677** — 1 point
-- **map 901** — 1 point
-- **map 933** — 1 point
 
 ## Special Skill
 

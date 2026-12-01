@@ -35,8 +35,8 @@ Home talents: Ice Element Expert I–III, Innate Element Crafter I–III, Elemen
 
   <img src="../img/spawn/500254_101.jpg" width="480" alt="Fleece City">
 
-- **map 6578** — 1 point
-- **map 6864** — 1 point
+- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 1 point
+- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 

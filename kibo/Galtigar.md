@@ -31,12 +31,11 @@ Home talents: Ice Element Expert I–III, Innate Element Crafter I–III, Elemen
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **map 901** — 3 points
-- **map 933** — 3 points
 - **Fleece City** — 2 points
 
   <img src="../img/spawn/500256_101.jpg" width="480" alt="Fleece City">
 
+- **unnamed map (scene `dungeon_abbys`)** — 2 points
 - **Tutorial - Starborn SR** — 1 point
 - **Tutorial - Terara SR** — 1 point
 - **Tutorial - Han Youyou SR** — 1 point
@@ -44,9 +43,7 @@ Home talents: Ice Element Expert I–III, Innate Element Crafter I–III, Elemen
 - **Tutorial - Ruby SSR** — 1 point
 - **Tutorial - Anais SR** — 1 point
 - **Tutorial - Starborn SSR** — 1 point
-- **map 6587** — 1 point
-- **map 6848** — 1 point
-- **map 6868** — 1 point
+- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 1 point
 
 ## Special Skill
 

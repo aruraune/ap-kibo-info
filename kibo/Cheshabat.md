@@ -36,8 +36,6 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
   <img src="../img/spawn/500181_101.jpg" width="480" alt="Fleece City">
 
-- **map 901** — 3 points
-- **map 933** — 3 points
 - **Sprout Valley** — 2 points
 
   <img src="../img/spawn/500181_100.jpg" width="480" alt="Sprout Valley">
@@ -48,10 +46,9 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 - **TBD Lv. 2** — 1 point
 - **TBD Lv. 3** — 1 point
-- **map 6314** — 1 point
-- **map 6557** — 1 point
-- **map 6902** — 1 point
-- **map 942** — 1 point
+- **unnamed map (scene `dungeongeneral_01`)** — 1 point
+- **unnamed map (scene `dungeoncave_fle_02`)** — 1 point
+- **unnamed map (scene `dragonborndungeon_01`)** — 1 point
 
 ## Special Skill
 

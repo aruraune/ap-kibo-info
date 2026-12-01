@@ -40,15 +40,11 @@ Home talents: Logging Pioneer I–III, Logging Intuition I–III, Reliable Light
 
   <img src="../img/spawn/500082_101.jpg" width="480" alt="Fleece City">
 
+- **unnamed map (scene `neutralfield`)** — 2 points
 - **Fleece Lord's Manor** — 1 point
-- **map 6317** — 1 point
-- **map 6333** — 1 point
-- **map 6372** — 1 point
-- **map 638** — 1 point
-- **map 901** — 1 point
-- **map 933** — 1 point
-- **map 935** — 1 point
-- **map 942** — 1 point
+- **unnamed map (scene `dungeonminecave_fle_01`)** — 1 point
+- **unnamed map (scene `dungeongeneral_02`)** — 1 point
+- **unnamed map (scene `PrototypeScene/unity_bulu_whitebox/unity_bulu_whitebox/unity_bulu_whitebox.unity`)** — 1 point
 
 ## Special Skill
 

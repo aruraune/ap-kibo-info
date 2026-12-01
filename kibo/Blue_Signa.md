@@ -37,8 +37,6 @@ Home talents: Watering Pioneer I–III
 
   <img src="../img/spawn/500187_101.jpg" width="480" alt="Fleece City">
 
-- **map 901** — 3 points
-- **map 933** — 3 points
 - **Rockwall Shield Lv. 4** — 1 point
 - **Rapids Ward Lv. 3** — 1 point
 - **Rapids Ward Lv. 4** — 1 point
@@ -46,8 +44,7 @@ Home talents: Watering Pioneer I–III
 - **TBD 2 Lv. 4** — 1 point
 - **Tutorial - Morwyn SSR** — 1 point
 - **Tutorial - Mitty SR** — 1 point
-- **map 6847** — 1 point
-- **map 942** — 1 point
+- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 

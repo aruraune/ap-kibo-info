@@ -31,8 +31,8 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **map 901** — 3 points
-- **map 933** — 3 points
+- **unnamed map (scene `dungeon_abbys`)** — 8 points
+- **unnamed map (scene `forestfield`)** — 4 points
 - **Rapids Ward Lv. 2** — 1 point
 - **Rapids Ward Lv. 3** — 1 point
 - **Rapids Ward Lv. 4** — 1 point
@@ -40,19 +40,7 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
 - **Bittercold Wall Lv. 3** — 1 point
 - **Bittercold Wall Lv. 4** — 1 point
 - **Bittercold Wall Lv. 5** — 1 point
-- **map 6302** — 1 point
-- **map 6564** — 1 point
-- **map 6568** — 1 point
-- **map 6569** — 1 point
-- **map 662** — 1 point
-- **map 6806** — 1 point
-- **map 6810** — 1 point
-- **map 6813** — 1 point
-- **map 6829** — 1 point
-- **map 6832** — 1 point
-- **map 6838** — 1 point
-- **map 6841** — 1 point
-- **map 6845** — 1 point
+- **unnamed map (scene `dungeonforest_fle_01`)** — 1 point
 
 ## Special Skill
 

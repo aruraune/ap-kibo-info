@@ -40,9 +40,8 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
   <img src="../img/spawn/500092_101.jpg" width="480" alt="Fleece City">
 
 - **map 1500** — 2 points
+- **unnamed map (scene `forestfield`)** — 2 points
 - **Sprout Valley - Low** — 2 points
-- **map 6560** — 1 point
-- **map 6562** — 1 point
 
 ## Special Skill
 

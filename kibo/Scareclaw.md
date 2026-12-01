@@ -38,9 +38,9 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
   <img src="../img/spawn/500469_101.jpg" width="480" alt="Fleece City">
 
 - **Rockwall Shield Lv. 5** — 1 point
-- **map 6557** — 1 point
-- **map 6587** — 1 point
-- **map 6849** — 1 point
+- **unnamed map (scene `dungeoncave_fle_02`)** — 1 point
+- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 1 point
+- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 

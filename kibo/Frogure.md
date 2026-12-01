@@ -39,16 +39,12 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
   <img src="../img/spawn/500369_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 6587** — 3 points
+- **unnamed map (scene `dungeon_fulisi_trial_01`)** — 4 points
+- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 3 points
+- **unnamed map (scene `dungeon_abbys`)** — 2 points
 - **Skyward Ward Lv. 5** — 1 point
-- **map 648** — 1 point
-- **map 6557** — 1 point
-- **map 6570** — 1 point
-- **map 6571** — 1 point
-- **map 6572** — 1 point
-- **map 6573** — 1 point
-- **map 6815** — 1 point
-- **map 6823** — 1 point
+- **unnamed map (scene `dungeonforest_boss`)** — 1 point
+- **unnamed map (scene `dungeoncave_fle_02`)** — 1 point
 
 ## Special Skill
 

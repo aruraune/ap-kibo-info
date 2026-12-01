@@ -39,9 +39,9 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 - **Sprout Valley - Low** — 8 points
 - **Sprout Valley - Medium** — 4 points
-- **map 6857** — 2 points
+- **unnamed map (scene `dungeon_abbys`)** — 2 points
 - **Lampblack Mine: Upper** — 1 point
-- **map 6354** — 1 point
+- **unnamed map (scene `neutralfield`)** — 1 point
 
 ## Special Skill
 

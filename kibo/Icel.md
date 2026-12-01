@@ -37,13 +37,12 @@ Home talents: Ice Element Expert I–III, Innate Element Crafter I–III, Elemen
   <img src="../img/spawn/500115_100.jpg" width="480" alt="Sprout Valley">
 
 - **Sprout Valley - Low** — 3 points
+- **unnamed map (scene `dungeon_abbys`)** — 2 points
 - **Fleece City** — 1 point
 
   <img src="../img/spawn/500115_101.jpg" width="480" alt="Fleece City">
 
-- **map 675** — 1 point
-- **map 6805** — 1 point
-- **map 6809** — 1 point
+- **unnamed map (scene `forestfield`)** — 1 point
 
 ## Special Skill
 

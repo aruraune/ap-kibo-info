@@ -35,17 +35,14 @@ Home talents: Farming Pioneer I–III
 
   <img src="../img/spawn/500599_101.jpg" width="480" alt="Fleece City">
 
+- **unnamed map (scene `dungeon_fulisi_trial_01`)** — 4 points
 - **map 62008** — 1 point
 - **map 62010** — 1 point
 - **Tutorial - Lily SR** — 1 point
 - **Tutorial - Symphoria SR** — 1 point
 - **Tutorial - Tushan Xiaoyu SSR** — 1 point
-- **map 6554** — 1 point
-- **map 6574** — 1 point
-- **map 6575** — 1 point
-- **map 6576** — 1 point
-- **map 6577** — 1 point
-- **map 6587** — 1 point
+- **unnamed map (scene `dungeoncave_fle_02`)** — 1 point
+- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 1 point
 
 ## Special Skill
 
