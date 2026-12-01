@@ -8,6 +8,10 @@ JP 大狼ウル · id `500356` · element Ice · tier 5 · race Unique, Beast ·
 
 [← index](../README.md) · [Kibo Arena version](../arena/Great_Wolf_Ur.md)
 
+## How to obtain
+
+- Quest reward: **The Promised Wishing Star** (a preset individual)
+
 ## Special Skill
 
 ### Ice Pillar Storm — Special Skill

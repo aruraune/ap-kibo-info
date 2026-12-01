@@ -17,6 +17,7 @@ Variant name: Variant Gayak
 
 ## How to obtain
 
+- Quest reward: **First Steps in Sprout Valley** (a preset individual)
 - Wild: see [Where it spawns](#where-it-spawns)
 
 ## Where it spawns
