@@ -10,7 +10,7 @@ JP アザレイ · id `500490` · element Lightning · tier 5 · race Unique, Be
 
 ## How to obtain
 
-- Bond reward from **"Sword Soul Virtuoso" Morwyn Halkon** — Claim at Bond Level 6 (a preset individual)
+- Bond reward from **Morwyn** — Claim at Bond Level 6 (a preset individual)
 
 ## Special Skill
 

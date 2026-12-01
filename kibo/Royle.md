@@ -10,7 +10,7 @@ JP ロイレー · id `500309` · element Light · tier 5 · race Unique, Beast 
 
 ## How to obtain
 
-- Bond reward from **"Twin Feather" Shalle Ensys** — Claim at Bond Level 6 (a preset individual)
+- Bond reward from **Shalle** — Claim at Bond Level 6 (a preset individual)
 
 ## Special Skill
 
