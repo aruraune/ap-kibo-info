@@ -1,6 +1,6 @@
 # Lepidelic
 
-<img src="../img/kibo/500045.png" width="128" alt="Lepidelic">
+<img src="../img/kibo/500045.png" width="256" alt="Lepidelic">
 
 JP ハルシヨン · id `500045` · element Wind, Light · tier 5 · race Fantasy, Spirit · role Attack
 

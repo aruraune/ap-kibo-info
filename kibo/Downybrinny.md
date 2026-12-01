@@ -1,6 +1,6 @@
 # Downybrinny
 
-<img src="../img/kibo/500313.png" width="128" alt="Downybrinny">
+<img src="../img/kibo/500313.png" width="256" alt="Downybrinny">
 
 JP モフリーネ · id `500313` · element Light, Fire Attribute · tier 9 · race Unique, Beast · role Support
 

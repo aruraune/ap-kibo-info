@@ -1,6 +1,6 @@
 # Red Scorpion Raider
 
-<img src="../img/kibo/500489.png" width="128" alt="Red Scorpion Raider">
+<img src="../img/kibo/500489.png" width="256" alt="Red Scorpion Raider">
 
 JP 赤蠍爪の略奪者 · id `500489` · element Non-elemental · tier 0 · race Special Lifeforms · role 
 

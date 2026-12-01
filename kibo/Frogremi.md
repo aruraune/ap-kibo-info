@@ -1,6 +1,6 @@
 # Frogremi
 
-<img src="../img/kibo/500370.png" width="128" alt="Frogremi">
+<img src="../img/kibo/500370.png" width="256" alt="Frogremi">
 
 JP フログレーミ · id `500370` · element Wind, Lightning · tier 4 · race Unique, Molt · role Support
 

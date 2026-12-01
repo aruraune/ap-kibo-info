@@ -1,6 +1,6 @@
 # Chiko
 
-<img src="../img/kibo/500254.png" width="128" alt="Chiko">
+<img src="../img/kibo/500254.png" width="256" alt="Chiko">
 
 JP チーコ · id `500254` · element Ice · tier 5 · race Unique, Beast · role Attack
 

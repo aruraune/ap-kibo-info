@@ -1,6 +1,6 @@
 # Sunya Dragon Soldier
 
-<img src="../img/kibo/500629.png" width="128" alt="Sunya Dragon Soldier">
+<img src="../img/kibo/500629.png" width="256" alt="Sunya Dragon Soldier">
 
 JP スーニヤ竜兵 · id `500629` · element Dark · tier 0 · race Common · role 
 

@@ -1,6 +1,6 @@
 # Starmy
 
-<img src="../img/kibo/500118.png" width="128" alt="Starmy">
+<img src="../img/kibo/500118.png" width="256" alt="Starmy">
 
 JP スターミィ · id `500118` · element Light · tier 4 · race Unique, Beast · role Attack
 

@@ -1,6 +1,6 @@
 # Grainy
 
-<img src="../img/kibo/500419.png" width="128" alt="Grainy">
+<img src="../img/kibo/500419.png" width="256" alt="Grainy">
 
 JP グレイニー · id `500419` · element Wood Attribute, Earth · tier 5 · race Unique, Scale · role Healing
 

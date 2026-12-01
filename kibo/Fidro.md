@@ -1,6 +1,6 @@
 # Fidro
 
-<img src="../img/kibo/500211.png" width="128" alt="Fidro">
+<img src="../img/kibo/500211.png" width="256" alt="Fidro">
 
 JP フィドロ · id `500211` · element Fire Attribute · tier 5 · race Fantasy, Elemental · role Support
 

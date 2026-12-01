@@ -1,6 +1,6 @@
 # Crimzol
 
-<img src="../img/kibo/500140.png" width="128" alt="Crimzol">
+<img src="../img/kibo/500140.png" width="256" alt="Crimzol">
 
 JP クリムゾル · id `500140` · element Fire Attribute, Earth · tier 4 · race Unique, Molt · role Support
 

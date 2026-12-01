@@ -1,6 +1,6 @@
 # Gurumonk
 
-<img src="../img/kibo/500131.png" width="128" alt="Gurumonk">
+<img src="../img/kibo/500131.png" width="256" alt="Gurumonk">
 
 JP グルマンク · id `500131` · element Lightning · tier 4 · race Unique, Beast · role Attack
 

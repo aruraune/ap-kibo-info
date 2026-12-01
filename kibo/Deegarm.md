@@ -1,6 +1,6 @@
 # Deegarm
 
-<img src="../img/kibo/500062.png" width="128" alt="Deegarm">
+<img src="../img/kibo/500062.png" width="256" alt="Deegarm">
 
 JP ディーガルム · id `500062` · element Dark · tier 0 · race Common · role 
 

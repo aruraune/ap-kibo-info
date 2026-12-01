@@ -1,6 +1,6 @@
 # Kaea
 
-<img src="../img/kibo/500752.png" width="128" alt="Kaea">
+<img src="../img/kibo/500752.png" width="256" alt="Kaea">
 
 JP カエア · id `500752` · element Water Attribute · tier 5 · race Unique, Beast · role Support
 

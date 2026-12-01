@@ -1,6 +1,6 @@
 # Maze Keeper
 
-<img src="../img/kibo/500234.png" width="128" alt="Maze Keeper">
+<img src="../img/kibo/500234.png" width="256" alt="Maze Keeper">
 
 JP メイズキーパー · id `500234` · element Non-elemental · tier 0 · race Fantasy, Automaton · role 
 

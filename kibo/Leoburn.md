@@ -1,6 +1,6 @@
 # Leoburn
 
-<img src="../img/kibo/500216.png" width="128" alt="Leoburn">
+<img src="../img/kibo/500216.png" width="256" alt="Leoburn">
 
 JP レオバーンド · id `500216` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
 

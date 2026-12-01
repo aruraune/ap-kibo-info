@@ -1,6 +1,6 @@
 # Niybat
 
-<img src="../img/kibo/500574.png" width="128" alt="Niybat">
+<img src="../img/kibo/500574.png" width="256" alt="Niybat">
 
 JP ニィバット · id `500574` · element Dark, Wind · tier 5 · race Fantasy, Spirit · role Attack
 

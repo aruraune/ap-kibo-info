@@ -1,6 +1,6 @@
 # Nightmit
 
-<img src="../img/kibo/500816.png" width="128" alt="Nightmit">
+<img src="../img/kibo/500816.png" width="256" alt="Nightmit">
 
 JP ニートミット · id `500816` · element Dark, Earth · tier 4 · race Fantasy, Automaton · role Attack
 

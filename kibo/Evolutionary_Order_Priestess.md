@@ -1,6 +1,6 @@
 # Evolutionary Order Priestess
 
-<img src="../img/kibo/500553.png" width="128" alt="Evolutionary Order Priestess">
+<img src="../img/kibo/500553.png" width="256" alt="Evolutionary Order Priestess">
 
 JP 進化教団女祭司 · id `500553` · element Dark · tier 0 · race Special Lifeforms · role 
 

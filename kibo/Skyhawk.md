@@ -1,6 +1,6 @@
 # Skyhawk
 
-<img src="../img/kibo/500065.png" width="128" alt="Skyhawk">
+<img src="../img/kibo/500065.png" width="256" alt="Skyhawk">
 
 JP スカイホーク · id `500065` · element Wind · tier 4 · race Unique, Feather · role Burst
 

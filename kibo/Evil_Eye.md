@@ -1,6 +1,6 @@
 # Evil Eye
 
-<img src="../img/kibo/500552.png" width="128" alt="Evil Eye">
+<img src="../img/kibo/500552.png" width="256" alt="Evil Eye">
 
 JP イビルアイ · id `500552` · element Dark · tier 0 · race Special Lifeforms · role 
 

@@ -1,6 +1,6 @@
 # Schnelf
 
-<img src="../img/kibo/500001.png" width="128" alt="Schnelf">
+<img src="../img/kibo/500001.png" width="256" alt="Schnelf">
 
 JP シュネルフ · id `500001` · element Wind · tier 3 · race Unique, Beast · role Attack
 

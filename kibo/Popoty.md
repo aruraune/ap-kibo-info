@@ -1,6 +1,6 @@
 # Popoty
 
-<img src="../img/kibo/500357.png" width="128" alt="Popoty">
+<img src="../img/kibo/500357.png" width="256" alt="Popoty">
 
 JP ポポティ · id `500357` · element Wind, Wood Attribute · tier 4 · race Fantasy, Spirit · role Healing
 

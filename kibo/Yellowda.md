@@ -1,6 +1,6 @@
 # Yellowda
 
-<img src="../img/kibo/500932.png" width="128" alt="Yellowda">
+<img src="../img/kibo/500932.png" width="256" alt="Yellowda">
 
 JP イエローダ · id `500932` · element Light · tier 5 · race Unique, Feather · role Support
 

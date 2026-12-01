@@ -1,6 +1,6 @@
 # Electrily
 
-<img src="../img/kibo/500069.png" width="128" alt="Electrily">
+<img src="../img/kibo/500069.png" width="256" alt="Electrily">
 
 JP エレキリー · id `500069` · element Lightning, Light · tier 6 · race Unique, Molt · role Attack
 

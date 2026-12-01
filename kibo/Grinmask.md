@@ -1,6 +1,6 @@
 # Grinmask
 
-<img src="../img/kibo/500319.png" width="128" alt="Grinmask">
+<img src="../img/kibo/500319.png" width="256" alt="Grinmask">
 
 JP 笑般若 · id `500319` · element Dark, Fire Attribute · tier 5 · race Fantasy, Spirit · role Attack
 

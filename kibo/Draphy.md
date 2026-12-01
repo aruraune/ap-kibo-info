@@ -1,6 +1,6 @@
 # Draphy
 
-<img src="../img/kibo/500764.png" width="128" alt="Draphy">
+<img src="../img/kibo/500764.png" width="256" alt="Draphy">
 
 JP ドラフィ · id `500764` · element Fire Attribute · tier 6 · race Unique, Scale · role Attack
 

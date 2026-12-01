@@ -1,6 +1,6 @@
 # Titterbat
 
-<img src="../img/kibo/500180.png" width="128" alt="Titterbat">
+<img src="../img/kibo/500180.png" width="256" alt="Titterbat">
 
 JP ニャバット · id `500180` · element Dark · tier 4 · race Fantasy, Spirit · role Support
 

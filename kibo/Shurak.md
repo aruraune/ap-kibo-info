@@ -1,6 +1,6 @@
 # Shurak
 
-<img src="../img/kibo/500353.png" width="128" alt="Shurak">
+<img src="../img/kibo/500353.png" width="256" alt="Shurak">
 
 JP シュラーク · id `500353` · element Wind · tier 4 · race Unique, Feather · role Burst
 

@@ -1,6 +1,6 @@
 # Senzaro
 
-<img src="../img/kibo/500052.png" width="128" alt="Senzaro">
+<img src="../img/kibo/500052.png" width="256" alt="Senzaro">
 
 JP センザロ · id `500052` · element Earth · tier 4 · race Unique, Scale · role Support
 

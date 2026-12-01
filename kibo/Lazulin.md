@@ -1,6 +1,6 @@
 # Lazulin
 
-<img src="../img/kibo/500110.png" width="128" alt="Lazulin">
+<img src="../img/kibo/500110.png" width="256" alt="Lazulin">
 
 JP ラズリン · id `500110` · element Water Attribute, Wood Attribute · tier 6 · race Special Lifeforms · role Burst
 

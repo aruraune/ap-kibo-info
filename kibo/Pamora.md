@@ -1,6 +1,6 @@
 # Pamora
 
-<img src="../img/kibo/500296.png" width="128" alt="Pamora">
+<img src="../img/kibo/500296.png" width="256" alt="Pamora">
 
 JP パモーラ · id `500296` · element Lightning, Wind · tier 4 · race Unique, Feather · role Burst
 

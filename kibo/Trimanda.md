@@ -1,6 +1,6 @@
 # Trimanda
 
-<img src="../img/kibo/500041.png" width="128" alt="Trimanda">
+<img src="../img/kibo/500041.png" width="256" alt="Trimanda">
 
 JP トリマンダ · id `500041` · element Earth · tier 5 · race Unique, Scale · role Attack
 

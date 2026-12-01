@@ -1,6 +1,6 @@
 # Grenard
 
-<img src="../img/kibo/500420.png" width="128" alt="Grenard">
+<img src="../img/kibo/500420.png" width="256" alt="Grenard">
 
 JP グレナード · id `500420` · element Wood Attribute, Earth · tier 5 · race Unique, Scale · role Healing
 

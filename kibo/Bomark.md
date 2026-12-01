@@ -1,6 +1,6 @@
 # Bomark
 
-<img src="../img/kibo/500293.png" width="128" alt="Bomark">
+<img src="../img/kibo/500293.png" width="256" alt="Bomark">
 
 JP ボマーク · id `500293` · element Water Attribute, Fire Attribute · tier 5 · race Unique, Scale · role Attack
 

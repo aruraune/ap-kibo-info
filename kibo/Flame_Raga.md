@@ -1,6 +1,6 @@
 # Flame Raga
 
-<img src="../img/kibo/500814.png" width="128" alt="Flame Raga">
+<img src="../img/kibo/500814.png" width="256" alt="Flame Raga">
 
 JP フレイムラーガ · id `500814` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role Burst
 

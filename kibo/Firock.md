@@ -1,6 +1,6 @@
 # Firock
 
-<img src="../img/kibo/500212.png" width="128" alt="Firock">
+<img src="../img/kibo/500212.png" width="256" alt="Firock">
 
 JP フィーロック · id `500212` · element Fire Attribute · tier 5 · race Fantasy, Elemental · role Support
 

@@ -1,6 +1,6 @@
 # Great Wolf Ur
 
-<img src="../img/kibo/501018.png" width="128" alt="Great Wolf Ur">
+<img src="../img/kibo/501018.png" width="256" alt="Great Wolf Ur">
 
 JP 大狼ウル · id `501018` · element Ice · tier 5 · race Unique, Beast · role Attack
 

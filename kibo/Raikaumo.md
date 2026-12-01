@@ -1,6 +1,6 @@
 # Raikaumo
 
-<img src="../img/kibo/500082.png" width="128" alt="Raikaumo">
+<img src="../img/kibo/500082.png" width="256" alt="Raikaumo">
 
 JP ライカウモ · id `500082` · element Lightning, Earth · tier 5 · race Unique, Beast · role Attack
 

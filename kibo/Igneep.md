@@ -1,6 +1,6 @@
 # Igneep
 
-<img src="../img/kibo/500038.png" width="128" alt="Igneep">
+<img src="../img/kibo/500038.png" width="256" alt="Igneep">
 
 JP イグニープ · id `500038` · element Fire Attribute · tier 4 · race Unique, Beast · role Attack
 

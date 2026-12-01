@@ -1,6 +1,6 @@
 # Draforg
 
-<img src="../img/kibo/500765.png" width="128" alt="Draforg">
+<img src="../img/kibo/500765.png" width="256" alt="Draforg">
 
 JP ドラフォルグ · id `500765` · element Fire Attribute · tier 6 · race Unique, Scale · role Attack
 

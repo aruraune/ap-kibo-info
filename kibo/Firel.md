@@ -1,6 +1,6 @@
 # Firel
 
-<img src="../img/kibo/500006.png" width="128" alt="Firel">
+<img src="../img/kibo/500006.png" width="256" alt="Firel">
 
 JP ファイエル · id `500006` · element Fire Attribute · tier 1 · race Fantasy, Elemental · role Support
 

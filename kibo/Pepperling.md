@@ -1,6 +1,6 @@
 # Pepperling
 
-<img src="../img/kibo/500817.png" width="128" alt="Pepperling">
+<img src="../img/kibo/500817.png" width="256" alt="Pepperling">
 
 JP カラベッコ · id `500817` · element Fire Attribute · tier 3 · race Unique, Feather · role Support
 

@@ -1,6 +1,6 @@
 # Kirami
 
-<img src="../img/kibo/500117.png" width="128" alt="Kirami">
+<img src="../img/kibo/500117.png" width="256" alt="Kirami">
 
 JP キラミィ · id `500117` · element Light · tier 4 · race Unique, Beast · role Attack
 

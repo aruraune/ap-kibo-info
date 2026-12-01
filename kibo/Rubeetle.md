@@ -1,6 +1,6 @@
 # Rubeetle
 
-<img src="../img/kibo/500139.png" width="128" alt="Rubeetle">
+<img src="../img/kibo/500139.png" width="256" alt="Rubeetle">
 
 JP ルビートル · id `500139` · element Fire Attribute, Earth · tier 4 · race Unique, Molt · role Support
 

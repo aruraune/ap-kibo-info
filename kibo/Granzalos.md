@@ -1,6 +1,6 @@
 # Granzalos
 
-<img src="../img/kibo/500053.png" width="128" alt="Granzalos">
+<img src="../img/kibo/500053.png" width="256" alt="Granzalos">
 
 JP グランザロス · id `500053` · element Earth · tier 4 · race Unique, Scale · role Support
 

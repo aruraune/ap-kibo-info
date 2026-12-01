@@ -1,6 +1,6 @@
 # Snowbow
 
-<img src="../img/kibo/500079.png" width="128" alt="Snowbow">
+<img src="../img/kibo/500079.png" width="256" alt="Snowbow">
 
 JP スノボウ · id `500079` · element Ice · tier 6 · race Fantasy, Spirit · role Burst
 

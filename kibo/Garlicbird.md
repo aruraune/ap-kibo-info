@@ -1,6 +1,6 @@
 # Garlicbird
 
-<img src="../img/kibo/500897.png" width="128" alt="Garlicbird">
+<img src="../img/kibo/500897.png" width="256" alt="Garlicbird">
 
 JP 蒜鳥 · id `500897` · element Wood Attribute · tier 3 · race Unique, Feather · role Burst
 

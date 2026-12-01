@@ -1,6 +1,6 @@
 # Frogure
 
-<img src="../img/kibo/500369.png" width="128" alt="Frogure">
+<img src="../img/kibo/500369.png" width="256" alt="Frogure">
 
 JP フログーレ · id `500369` · element Wind, Lightning · tier 4 · race Unique, Molt · role Support
 

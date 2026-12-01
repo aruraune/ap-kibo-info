@@ -1,6 +1,6 @@
 # Nebulion
 
-<img src="../img/kibo/500220.png" width="128" alt="Nebulion">
+<img src="../img/kibo/500220.png" width="256" alt="Nebulion">
 
 JP ネビュリオン · id `500220` · element Dark, Lightning · tier 9 · race Unique, Beast · role Support
 

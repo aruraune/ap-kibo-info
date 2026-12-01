@@ -1,6 +1,6 @@
 # Homiro
 
-<img src="../img/kibo/500606.png" width="128" alt="Homiro">
+<img src="../img/kibo/500606.png" width="256" alt="Homiro">
 
 JP ホーミーロウ · id `500606` · element Wind · tier 4 · race Unique, Feather · role Healing
 

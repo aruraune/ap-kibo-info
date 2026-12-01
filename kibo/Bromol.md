@@ -1,6 +1,6 @@
 # Bromol
 
-<img src="../img/kibo/500137.png" width="128" alt="Bromol">
+<img src="../img/kibo/500137.png" width="256" alt="Bromol">
 
 JP ブローモル · id `500137` · element Earth · tier 4 · race Unique, Beast · role Burst
 

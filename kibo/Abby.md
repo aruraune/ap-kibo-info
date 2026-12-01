@@ -1,6 +1,6 @@
 # Abby
 
-<img src="../img/kibo/500264.png" width="128" alt="Abby">
+<img src="../img/kibo/500264.png" width="256" alt="Abby">
 
 JP アビィ · id `500264` · element Water Attribute, Wood Attribute · tier 0 · race Special Lifeforms · role 
 

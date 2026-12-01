@@ -1,6 +1,6 @@
 # Salamand
 
-<img src="../img/kibo/500058.png" width="128" alt="Salamand">
+<img src="../img/kibo/500058.png" width="256" alt="Salamand">
 
 JP サラマンド · id `500058` · element Fire Attribute · tier 4 · race Unique, Feather · role Attack
 

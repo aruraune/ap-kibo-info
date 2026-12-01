@@ -1,6 +1,6 @@
 # Lazaduna
 
-<img src="../img/kibo/500111.png" width="128" alt="Lazaduna">
+<img src="../img/kibo/500111.png" width="256" alt="Lazaduna">
 
 JP ラザドゥーナ · id `500111` · element Water Attribute, Wood Attribute · tier 6 · race Special Lifeforms · role Burst
 

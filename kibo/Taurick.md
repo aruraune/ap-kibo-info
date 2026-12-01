@@ -1,6 +1,6 @@
 # Taurick
 
-<img src="../img/kibo/500246.png" width="128" alt="Taurick">
+<img src="../img/kibo/500246.png" width="256" alt="Taurick">
 
 JP タウリック · id `500246` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
 

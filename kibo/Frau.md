@@ -1,6 +1,6 @@
 # Frau
 
-<img src="../img/kibo/500247.png" width="128" alt="Frau">
+<img src="../img/kibo/500247.png" width="256" alt="Frau">
 
 JP フラウ · id `500247` · element Lightning · tier 4 · race Unique, Beast · role Attack
 

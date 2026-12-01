@@ -1,6 +1,6 @@
 # Azudran
 
-<img src="../img/kibo/500026.png" width="128" alt="Azudran">
+<img src="../img/kibo/500026.png" width="256" alt="Azudran">
 
 JP アズドラーン · id `500026` · element Water Attribute, Wood Attribute · tier 6 · race Special Lifeforms · role Burst
 

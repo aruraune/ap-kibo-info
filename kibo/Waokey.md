@@ -1,6 +1,6 @@
 # Waokey
 
-<img src="../img/kibo/500130.png" width="128" alt="Waokey">
+<img src="../img/kibo/500130.png" width="256" alt="Waokey">
 
 JP ワオッキー · id `500130` · element Lightning · tier 4 · race Unique, Beast · role Attack
 

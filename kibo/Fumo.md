@@ -1,6 +1,6 @@
 # Fumo
 
-<img src="../img/kibo/500123.png" width="128" alt="Fumo">
+<img src="../img/kibo/500123.png" width="256" alt="Fumo">
 
 JP フーモ · id `500123` · element Wind · tier 2 · race Fantasy, Spirit · role Support
 

@@ -1,6 +1,6 @@
 # Starmy of the Perishing Light
 
-<img src="../img/kibo/500753.png" width="128" alt="Starmy of the Perishing Light">
+<img src="../img/kibo/500753.png" width="256" alt="Starmy of the Perishing Light">
 
 JP 滅びゆく光のスターミィ · id `500753` · element Dark, Fire Attribute · tier 4 · race Unique, Beast · role Support
 

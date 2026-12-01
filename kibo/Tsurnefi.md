@@ -1,6 +1,6 @@
 # Tsurnefi
 
-<img src="../img/kibo/500048.png" width="128" alt="Tsurnefi">
+<img src="../img/kibo/500048.png" width="256" alt="Tsurnefi">
 
 JP ツルネフィ · id `500048` · element Wood Attribute · tier 2 · race Fantasy, Spirit · role Healing
 

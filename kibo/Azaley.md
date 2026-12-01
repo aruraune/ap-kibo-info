@@ -1,6 +1,6 @@
 # Azaley
 
-<img src="../img/kibo/500490.png" width="128" alt="Azaley">
+<img src="../img/kibo/500490.png" width="256" alt="Azaley">
 
 JP アザレイ · id `500490` · element Lightning · tier 5 · race Unique, Beast · role Attack
 

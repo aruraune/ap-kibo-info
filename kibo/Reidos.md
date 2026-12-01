@@ -1,6 +1,6 @@
 # Reidos
 
-<img src="../img/kibo/500751.png" width="128" alt="Reidos">
+<img src="../img/kibo/500751.png" width="256" alt="Reidos">
 
 JP レイドス · id `500751` · element Wood Attribute · tier 4 · race Unique, Beast · role Support
 

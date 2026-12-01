@@ -1,6 +1,6 @@
 # Hawkle
 
-<img src="../img/kibo/500064.png" width="128" alt="Hawkle">
+<img src="../img/kibo/500064.png" width="256" alt="Hawkle">
 
 JP ホークル · id `500064` · element Wind · tier 4 · race Unique, Feather · role Burst
 

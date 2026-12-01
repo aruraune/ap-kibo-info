@@ -1,6 +1,6 @@
 # Dreambloom Nine-Tail
 
-<img src="../img/kibo/500611.png" width="128" alt="Dreambloom Nine-Tail">
+<img src="../img/kibo/500611.png" width="256" alt="Dreambloom Nine-Tail">
 
 JP 夢華の九尾 · id `500611` · element Fire Attribute, Wind · tier 6 · race Unique, Beast · role Support
 

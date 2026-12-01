@@ -1,6 +1,6 @@
 # Evolutionary Order Missionary
 
-<img src="../img/kibo/500555.png" width="128" alt="Evolutionary Order Missionary">
+<img src="../img/kibo/500555.png" width="256" alt="Evolutionary Order Missionary">
 
 JP 進化教団宣教師 · id `500555` · element Dark · tier 0 · race Special Lifeforms · role 
 

@@ -1,6 +1,6 @@
 # Bluebloom Kit
 
-<img src="../img/kibo/500609.png" width="128" alt="Bluebloom Kit">
+<img src="../img/kibo/500609.png" width="256" alt="Bluebloom Kit">
 
 JP 青華の幼狐 · id `500609` · element Fire Attribute, Wind · tier 6 · race Unique, Beast · role Support
 

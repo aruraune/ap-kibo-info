@@ -1,6 +1,6 @@
 # Tempest
 
-<img src="../img/kibo/500128.png" width="128" alt="Tempest">
+<img src="../img/kibo/500128.png" width="256" alt="Tempest">
 
 JP テンペスト · id `500128` · element Wind · tier 1 · race Fantasy, Elemental · role Support
 

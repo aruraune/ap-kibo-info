@@ -1,6 +1,6 @@
 # Rulief
 
-<img src="../img/kibo/500165.png" width="128" alt="Rulief">
+<img src="../img/kibo/500165.png" width="256" alt="Rulief">
 
 JP ルリィフ · id `500165` · element Lightning · tier 2 · race Fantasy, Spirit · role Support
 

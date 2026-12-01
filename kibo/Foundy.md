@@ -1,6 +1,6 @@
 # Foundy
 
-<img src="../img/kibo/500209.png" width="128" alt="Foundy">
+<img src="../img/kibo/500209.png" width="256" alt="Foundy">
 
 JP ファウンディ · id `500209` · element Wood Attribute · tier 4 · race Unique, Beast · role Support
 

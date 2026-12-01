@@ -1,6 +1,6 @@
 # Autamit
 
-<img src="../img/kibo/500470.png" width="128" alt="Autamit">
+<img src="../img/kibo/500470.png" width="256" alt="Autamit">
 
 JP オータミット · id `500470` · element Earth · tier 4 · race Fantasy, Automaton · role Attack
 

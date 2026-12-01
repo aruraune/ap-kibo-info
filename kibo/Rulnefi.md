@@ -1,6 +1,6 @@
 # Rulnefi
 
-<img src="../img/kibo/500166.png" width="128" alt="Rulnefi">
+<img src="../img/kibo/500166.png" width="256" alt="Rulnefi">
 
 JP ルルネフィ · id `500166` · element Lightning · tier 2 · race Fantasy, Spirit · role Support
 

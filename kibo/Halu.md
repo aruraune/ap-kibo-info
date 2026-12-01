@@ -1,6 +1,6 @@
 # Halu
 
-<img src="../img/kibo/500043.png" width="128" alt="Halu">
+<img src="../img/kibo/500043.png" width="256" alt="Halu">
 
 JP ハルウ · id `500043` · element Wind, Light · tier 5 · race Fantasy, Spirit · role Attack
 

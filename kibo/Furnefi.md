@@ -1,6 +1,6 @@
 # Furnefi
 
-<img src="../img/kibo/500125.png" width="128" alt="Furnefi">
+<img src="../img/kibo/500125.png" width="256" alt="Furnefi">
 
 JP フルネフィ · id `500125` · element Wind · tier 2 · race Fantasy, Spirit · role Support
 

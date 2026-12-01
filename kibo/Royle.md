@@ -1,6 +1,6 @@
 # Royle
 
-<img src="../img/kibo/500309.png" width="128" alt="Royle">
+<img src="../img/kibo/500309.png" width="256" alt="Royle">
 
 JP ロイレー · id `500309` · element Light · tier 5 · race Unique, Beast · role Attack
 

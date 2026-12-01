@@ -1,6 +1,6 @@
 # Almaro
 
-<img src="../img/kibo/500084.png" width="128" alt="Almaro">
+<img src="../img/kibo/500084.png" width="256" alt="Almaro">
 
 JP アルマロ · id `500084` · element Fire Attribute, Earth · tier 4 · race Unique, Beast · role Support
 

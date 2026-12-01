@@ -1,6 +1,6 @@
 # Drablaze
 
-<img src="../img/kibo/500766.png" width="128" alt="Drablaze">
+<img src="../img/kibo/500766.png" width="256" alt="Drablaze">
 
 JP ドラグブレイズ · id `500766` · element Fire Attribute · tier 6 · race Unique, Scale · role Attack
 

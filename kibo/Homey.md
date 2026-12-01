@@ -1,6 +1,6 @@
 # Homey
 
-<img src="../img/kibo/500129.png" width="128" alt="Homey">
+<img src="../img/kibo/500129.png" width="256" alt="Homey">
 
 JP ホーミィ · id `500129` · element Lightning · tier 4 · race Unique, Beast · role Attack
 

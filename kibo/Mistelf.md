@@ -1,6 +1,6 @@
 # Mistelf
 
-<img src="../img/kibo/500061.png" width="128" alt="Mistelf">
+<img src="../img/kibo/500061.png" width="256" alt="Mistelf">
 
 JP ミステルフ · id `500061` · element Dark · tier 0 · race Common · role 
 

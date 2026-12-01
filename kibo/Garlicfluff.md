@@ -1,6 +1,6 @@
 # Garlicfluff
 
-<img src="../img/kibo/500896.png" width="128" alt="Garlicfluff">
+<img src="../img/kibo/500896.png" width="256" alt="Garlicfluff">
 
 JP 蒜絨 · id `500896` · element Wood Attribute · tier 3 · race Unique, Feather · role Burst
 

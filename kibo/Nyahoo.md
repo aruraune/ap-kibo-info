@@ -1,6 +1,6 @@
 # Nyahoo
 
-<img src="../img/kibo/500354.png" width="128" alt="Nyahoo">
+<img src="../img/kibo/500354.png" width="256" alt="Nyahoo">
 
 JP ニャアホ · id `500354` · element Dark · tier 4 · race Unique, Feather · role Burst
 

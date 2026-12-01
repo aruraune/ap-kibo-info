@@ -1,6 +1,6 @@
 # Mephi
 
-<img src="../img/kibo/500599.png" width="128" alt="Mephi">
+<img src="../img/kibo/500599.png" width="256" alt="Mephi">
 
 JP メーフィ · id `500599` · element Earth · tier 4 · race Unique, Beast · role Attack
 

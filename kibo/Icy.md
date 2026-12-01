@@ -1,6 +1,6 @@
 # Icy
 
-<img src="../img/kibo/500114.png" width="128" alt="Icy">
+<img src="../img/kibo/500114.png" width="256" alt="Icy">
 
 JP アイシィ · id `500114` · element Ice · tier 1 · race Fantasy, Elemental · role Attack
 

@@ -1,6 +1,6 @@
 # Evolutionary Order Defender
 
-<img src="../img/kibo/500554.png" width="128" alt="Evolutionary Order Defender">
+<img src="../img/kibo/500554.png" width="256" alt="Evolutionary Order Defender">
 
 JP 進化教団護教家 · id `500554` · element Dark · tier 0 · race Special Lifeforms · role 
 

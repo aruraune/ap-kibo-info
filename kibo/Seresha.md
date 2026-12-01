@@ -1,6 +1,6 @@
 # Seresha
 
-<img src="../img/kibo/500537.png" width="128" alt="Seresha">
+<img src="../img/kibo/500537.png" width="256" alt="Seresha">
 
 JP セレーシャ · id `500537` · element Wood Attribute, Light · tier 8 · race Fantasy, Spirit · role Healing
 

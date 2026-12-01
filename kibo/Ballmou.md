@@ -1,6 +1,6 @@
 # Ballmou
 
-<img src="../img/kibo/500248.png" width="128" alt="Ballmou">
+<img src="../img/kibo/500248.png" width="256" alt="Ballmou">
 
 JP ボールモウ · id `500248` · element Lightning · tier 4 · race Unique, Beast · role Attack
 

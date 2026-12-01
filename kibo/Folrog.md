@@ -1,6 +1,6 @@
 # Folrog
 
-<img src="../img/kibo/500096.png" width="128" alt="Folrog">
+<img src="../img/kibo/500096.png" width="256" alt="Folrog">
 
 JP フォローグ · id `500096` · element Dark · tier 3 · race Unique, Molt · role Support
 

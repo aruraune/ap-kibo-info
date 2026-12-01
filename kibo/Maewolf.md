@@ -1,6 +1,6 @@
 # Maewolf
 
-<img src="../img/kibo/500601.png" width="128" alt="Maewolf">
+<img src="../img/kibo/500601.png" width="256" alt="Maewolf">
 
 JP メーウルフ · id `500601` · element Earth · tier 4 · race Unique, Beast · role Attack
 

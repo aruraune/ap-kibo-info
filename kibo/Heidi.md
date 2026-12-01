@@ -1,6 +1,6 @@
 # Heidi
 
-<img src="../img/kibo/500544.png" width="128" alt="Heidi">
+<img src="../img/kibo/500544.png" width="256" alt="Heidi">
 
 JP ハイディ · id `500544` · element Wind, Light · tier 6 · race Unique, Beast · role Support
 

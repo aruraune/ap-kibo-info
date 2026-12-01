@@ -1,6 +1,6 @@
 # Melppo
 
-<img src="../img/kibo/500157.png" width="128" alt="Melppo">
+<img src="../img/kibo/500157.png" width="256" alt="Melppo">
 
 JP メルッポ · id `500157` · element Fire Attribute · tier 3 · race Unique, Feather · role Attack
 

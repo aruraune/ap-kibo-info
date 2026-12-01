@@ -1,6 +1,6 @@
 # Hellmask
 
-<img src="../img/kibo/500321.png" width="128" alt="Hellmask">
+<img src="../img/kibo/500321.png" width="256" alt="Hellmask">
 
 JP 獄鬼面 · id `500321` · element Dark, Fire Attribute · tier 5 · race Fantasy, Spirit · role Burst
 

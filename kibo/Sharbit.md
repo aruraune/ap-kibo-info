@@ -1,6 +1,6 @@
 # Sharbit
 
-<img src="../img/kibo/500081.png" width="128" alt="Sharbit">
+<img src="../img/kibo/500081.png" width="256" alt="Sharbit">
 
 JP シャルビット · id `500081` · element Ice · tier 6 · race Fantasy, Spirit · role Burst
 

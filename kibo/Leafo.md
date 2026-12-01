@@ -1,6 +1,6 @@
 # Leafo
 
-<img src="../img/kibo/500258.png" width="128" alt="Leafo">
+<img src="../img/kibo/500258.png" width="256" alt="Leafo">
 
 JP リーフォ · id `500258` · element Wood Attribute · tier 5 · race Unique, Beast · role Support
 

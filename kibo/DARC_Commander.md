@@ -1,6 +1,6 @@
 # DARC Commander
 
-<img src="../img/kibo/500551.png" width="128" alt="DARC Commander">
+<img src="../img/kibo/500551.png" width="256" alt="DARC Commander">
 
 JP ダルクコマンド · id `500551` · element Dark · tier 0 · race Special Lifeforms · role 
 

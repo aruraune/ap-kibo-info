@@ -1,6 +1,6 @@
 # Fifi
 
-<img src="../img/kibo/500005.png" width="128" alt="Fifi">
+<img src="../img/kibo/500005.png" width="256" alt="Fifi">
 
 JP フィフィ · id `500005` · element Fire Attribute · tier 1 · race Fantasy, Elemental · role Support
 

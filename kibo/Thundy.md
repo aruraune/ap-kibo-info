@@ -1,6 +1,6 @@
 # Thundy
 
-<img src="../img/kibo/500173.png" width="128" alt="Thundy">
+<img src="../img/kibo/500173.png" width="256" alt="Thundy">
 
 JP サンディ · id `500173` · element Lightning · tier 1 · race Fantasy, Elemental · role Attack
 

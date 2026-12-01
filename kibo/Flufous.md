@@ -1,6 +1,6 @@
 # Flufous
 
-<img src="../img/kibo/500249.png" width="128" alt="Flufous">
+<img src="../img/kibo/500249.png" width="256" alt="Flufous">
 
 JP フルーフォウス · id `500249` · element Lightning · tier 4 · race Unique, Beast · role Attack
 

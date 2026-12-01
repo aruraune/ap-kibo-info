@@ -1,6 +1,6 @@
 # Mimic
 
-<img src="../img/kibo/500602.png" width="128" alt="Mimic">
+<img src="../img/kibo/500602.png" width="256" alt="Mimic">
 
 JP ミミック · id `500602` · element Dark · tier 3 · race Fantasy, Elemental · role Support
 

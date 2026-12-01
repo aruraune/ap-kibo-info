@@ -1,6 +1,6 @@
 # Kinoka
 
-<img src="../img/kibo/500207.png" width="128" alt="Kinoka">
+<img src="../img/kibo/500207.png" width="256" alt="Kinoka">
 
 JP キノカ · id `500207` · element Wood Attribute · tier 4 · race Unique, Beast · role Support
 

@@ -1,6 +1,6 @@
 # Monya
 
-<img src="../img/kibo/500214.png" width="128" alt="Monya">
+<img src="../img/kibo/500214.png" width="256" alt="Monya">
 
 JP モーニャ · id `500214` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
 

@@ -1,6 +1,6 @@
 # Tweech
 
-<img src="../img/kibo/500605.png" width="128" alt="Tweech">
+<img src="../img/kibo/500605.png" width="256" alt="Tweech">
 
 JP ツイーチ · id `500605` · element Wind · tier 4 · race Unique, Feather · role Healing
 

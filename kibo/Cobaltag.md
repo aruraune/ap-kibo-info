@@ -1,6 +1,6 @@
 # Cobaltag
 
-<img src="../img/kibo/500715.png" width="128" alt="Cobaltag">
+<img src="../img/kibo/500715.png" width="256" alt="Cobaltag">
 
 JP コボルターグ · id `500715` · element Ice, Earth · tier 4 · race Unique, Beast · role Support
 

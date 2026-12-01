@@ -1,6 +1,6 @@
 # Flattail
 
-<img src="../img/kibo/500259.png" width="128" alt="Flattail">
+<img src="../img/kibo/500259.png" width="256" alt="Flattail">
 
 JP フラテール · id `500259` · element Wood Attribute · tier 5 · race Unique, Beast · role Support
 

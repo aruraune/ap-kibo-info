@@ -1,6 +1,6 @@
 # Red Scorpion Shell Warrior
 
-<img src="../img/kibo/500488.png" width="128" alt="Red Scorpion Shell Warrior">
+<img src="../img/kibo/500488.png" width="256" alt="Red Scorpion Shell Warrior">
 
 JP 赤蠍甲の闘士 · id `500488` · element Non-elemental · tier 0 · race Special Lifeforms · role 
 

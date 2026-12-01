@@ -1,6 +1,6 @@
 # Voltest
 
-<img src="../img/kibo/500175.png" width="128" alt="Voltest">
+<img src="../img/kibo/500175.png" width="256" alt="Voltest">
 
 JP ヴォルテスト · id `500175` · element Lightning · tier 1 · race Fantasy, Elemental · role Attack
 

@@ -1,6 +1,6 @@
 # Griffa
 
-<img src="../img/kibo/500054.png" width="128" alt="Griffa">
+<img src="../img/kibo/500054.png" width="256" alt="Griffa">
 
 JP グリファ · id `500054` · element Wind, Light · tier 6 · race Unique, Beast · role Attack
 

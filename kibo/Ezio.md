@@ -1,6 +1,6 @@
 # Ezio
 
-<img src="../img/kibo/500636.png" width="128" alt="Ezio">
+<img src="../img/kibo/500636.png" width="256" alt="Ezio">
 
 JP エツィオ · id `500636` · element Fire Attribute, Earth · tier 0 · race Special Lifeforms · role 
 

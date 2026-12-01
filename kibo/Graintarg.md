@@ -1,6 +1,6 @@
 # Graintarg
 
-<img src="../img/kibo/500421.png" width="128" alt="Graintarg">
+<img src="../img/kibo/500421.png" width="256" alt="Graintarg">
 
 JP グレイターグ · id `500421` · element Wood Attribute, Earth · tier 5 · race Unique, Scale · role Healing
 

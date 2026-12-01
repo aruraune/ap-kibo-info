@@ -1,6 +1,6 @@
 # Heavylo
 
-<img src="../img/kibo/500468.png" width="128" alt="Heavylo">
+<img src="../img/kibo/500468.png" width="256" alt="Heavylo">
 
 JP ヘヴィーロ · id `500468` · element Earth · tier 4 · race Unique, Beast · role Burst
 

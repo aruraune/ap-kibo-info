@@ -1,6 +1,6 @@
 # Mustiva
 
-<img src="../img/kibo/500263.png" width="128" alt="Mustiva">
+<img src="../img/kibo/500263.png" width="256" alt="Mustiva">
 
 JP マスティーバ · id `500263` · element Water Attribute · tier 5 · race Unique, Beast · role Burst
 

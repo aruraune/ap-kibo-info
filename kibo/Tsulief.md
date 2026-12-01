@@ -1,6 +1,6 @@
 # Tsulief
 
-<img src="../img/kibo/500047.png" width="128" alt="Tsulief">
+<img src="../img/kibo/500047.png" width="256" alt="Tsulief">
 
 JP ツリィフ · id `500047` · element Wood Attribute · tier 2 · race Fantasy, Spirit · role Healing
 

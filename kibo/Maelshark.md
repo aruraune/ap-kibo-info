@@ -1,6 +1,6 @@
 # Maelshark
 
-<img src="../img/kibo/500295.png" width="128" alt="Maelshark">
+<img src="../img/kibo/500295.png" width="256" alt="Maelshark">
 
 JP メイルジャーク · id `500295` · element Water Attribute, Fire Attribute · tier 5 · race Unique, Scale · role Attack
 

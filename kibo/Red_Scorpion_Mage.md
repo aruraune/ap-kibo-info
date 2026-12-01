@@ -1,6 +1,6 @@
 # Red Scorpion Mage
 
-<img src="../img/kibo/500637.png" width="128" alt="Red Scorpion Mage">
+<img src="../img/kibo/500637.png" width="256" alt="Red Scorpion Mage">
 
 JP 赤蠍眼の術士 · id `500637` · element Non-elemental · tier 0 · race Special Lifeforms · role 
 

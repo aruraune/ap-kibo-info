@@ -1,6 +1,6 @@
 # Larappo
 
-<img src="../img/kibo/500820.png" width="128" alt="Larappo">
+<img src="../img/kibo/500820.png" width="256" alt="Larappo">
 
 JP ララッポ · id `500820` · element Lightning · tier 3 · race Fantasy, Spirit · role Support
 

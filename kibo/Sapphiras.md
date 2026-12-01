@@ -1,6 +1,6 @@
 # Sapphiras
 
-<img src="../img/kibo/500714.png" width="128" alt="Sapphiras">
+<img src="../img/kibo/500714.png" width="256" alt="Sapphiras">
 
 JP サピーラス · id `500714` · element Ice, Earth · tier 4 · race Unique, Beast · role Support
 

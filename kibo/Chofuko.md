@@ -1,6 +1,6 @@
 # Chofuko
 
-<img src="../img/kibo/500812.png" width="128" alt="Chofuko">
+<img src="../img/kibo/500812.png" width="256" alt="Chofuko">
 
 JP チョフコ · id `500812` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role Burst
 

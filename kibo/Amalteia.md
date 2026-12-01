@@ -1,6 +1,6 @@
 # Amalteia
 
-<img src="../img/kibo/500364.png" width="128" alt="Amalteia">
+<img src="../img/kibo/500364.png" width="256" alt="Amalteia">
 
 JP アマルテイア · id `500364` · element Water Attribute, Light · tier 8 · race Unique, Beast · role Support
 

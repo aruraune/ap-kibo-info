@@ -1,6 +1,6 @@
 # Billiver
 
-<img src="../img/kibo/500261.png" width="128" alt="Billiver">
+<img src="../img/kibo/500261.png" width="256" alt="Billiver">
 
 JP ビリバー · id `500261` · element Water Attribute · tier 5 · race Unique, Beast · role Burst
 

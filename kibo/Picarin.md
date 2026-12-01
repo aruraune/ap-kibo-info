@@ -1,6 +1,6 @@
 # Picarin
 
-<img src="../img/kibo/500365.png" width="128" alt="Picarin">
+<img src="../img/kibo/500365.png" width="256" alt="Picarin">
 
 JP ピカリン · id `500365` · element Light · tier 3 · race Fantasy, Spirit · role Healing
 

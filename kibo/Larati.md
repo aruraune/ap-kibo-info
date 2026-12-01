@@ -1,6 +1,6 @@
 # Larati
 
-<img src="../img/kibo/500819.png" width="128" alt="Larati">
+<img src="../img/kibo/500819.png" width="256" alt="Larati">
 
 JP ララティ · id `500819` · element Lightning · tier 3 · race Fantasy, Spirit · role Support
 

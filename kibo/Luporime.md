@@ -1,6 +1,6 @@
 # Luporime
 
-<img src="../img/kibo/500022.png" width="128" alt="Luporime">
+<img src="../img/kibo/500022.png" width="256" alt="Luporime">
 
 JP フィンヴォルフ · id `500022` · element Ice · tier 4 · race Unique, Beast · role Attack
 

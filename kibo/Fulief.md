@@ -1,6 +1,6 @@
 # Fulief
 
-<img src="../img/kibo/500124.png" width="128" alt="Fulief">
+<img src="../img/kibo/500124.png" width="256" alt="Fulief">
 
 JP フリィフ · id `500124` · element Wind · tier 2 · race Fantasy, Spirit · role Support
 

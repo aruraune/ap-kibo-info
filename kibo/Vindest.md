@@ -1,6 +1,6 @@
 # Vindest
 
-<img src="../img/kibo/500149.png" width="128" alt="Vindest">
+<img src="../img/kibo/500149.png" width="256" alt="Vindest">
 
 JP バインデスト · id `500149` · element Wood Attribute · tier 1 · race Fantasy, Elemental · role Attack
 

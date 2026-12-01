@@ -1,6 +1,6 @@
 # Grago
 
-<img src="../img/kibo/500083.png" width="128" alt="Grago">
+<img src="../img/kibo/500083.png" width="256" alt="Grago">
 
 JP グラゴ · id `500083` · element Fire Attribute, Earth · tier 4 · race Unique, Beast · role Support
 

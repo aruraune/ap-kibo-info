@@ -1,6 +1,6 @@
 # Bulwark Knight
 
-<img src="../img/kibo/500649.png" width="128" alt="Bulwark Knight">
+<img src="../img/kibo/500649.png" width="256" alt="Bulwark Knight">
 
 JP 審問の堅壁騎士 · id `500649` · element Light · tier 0 · race Special Lifeforms · role 
 

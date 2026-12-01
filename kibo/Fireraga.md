@@ -1,6 +1,6 @@
 # Fireraga
 
-<img src="../img/kibo/500813.png" width="128" alt="Fireraga">
+<img src="../img/kibo/500813.png" width="256" alt="Fireraga">
 
 JP フィアラーガ · id `500813` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role Burst
 

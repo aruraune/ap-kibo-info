@@ -1,6 +1,6 @@
 # Snowmy
 
-<img src="../img/kibo/500080.png" width="128" alt="Snowmy">
+<img src="../img/kibo/500080.png" width="256" alt="Snowmy">
 
 JP スノウミー · id `500080` · element Ice · tier 6 · race Fantasy, Spirit · role Burst
 

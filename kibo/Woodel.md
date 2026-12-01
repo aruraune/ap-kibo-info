@@ -1,6 +1,6 @@
 # Woodel
 
-<img src="../img/kibo/500148.png" width="128" alt="Woodel">
+<img src="../img/kibo/500148.png" width="256" alt="Woodel">
 
 JP ウッデル · id `500148` · element Wood Attribute · tier 1 · race Fantasy, Elemental · role Attack
 

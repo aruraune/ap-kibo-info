@@ -1,6 +1,6 @@
 # Ponylo
 
-<img src="../img/kibo/500467.png" width="128" alt="Ponylo">
+<img src="../img/kibo/500467.png" width="256" alt="Ponylo">
 
 JP ポニーロ · id `500467` · element Earth · tier 4 · race Unique, Beast · role Burst
 

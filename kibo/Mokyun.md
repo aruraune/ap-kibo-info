@@ -1,6 +1,6 @@
 # Mokyun
 
-<img src="../img/kibo/500371.png" width="128" alt="Mokyun">
+<img src="../img/kibo/500371.png" width="256" alt="Mokyun">
 
 JP モーキュン · id `500371` · element Wind · tier 3 · race Unique, Feather · role Support
 

@@ -1,6 +1,6 @@
 # Ignest
 
-<img src="../img/kibo/500007.png" width="128" alt="Ignest">
+<img src="../img/kibo/500007.png" width="256" alt="Ignest">
 
 JP イグネスト · id `500007` · element Fire Attribute · tier 1 · race Fantasy, Elemental · role Support
 

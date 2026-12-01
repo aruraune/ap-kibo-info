@@ -1,6 +1,6 @@
 # Maze Gazer
 
-<img src="../img/kibo/500426.png" width="128" alt="Maze Gazer">
+<img src="../img/kibo/500426.png" width="256" alt="Maze Gazer">
 
 JP メイズゲイザー · id `500426` · element Non-elemental · tier 0 · race Fantasy, Automaton · role 
 

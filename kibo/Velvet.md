@@ -1,6 +1,6 @@
 # Velvet
 
-<img src="../img/kibo/500755.png" width="128" alt="Velvet">
+<img src="../img/kibo/500755.png" width="256" alt="Velvet">
 
 JP ベルベット · id `500755` · element Light, Fire Attribute · tier 9 · race Unique, Beast · role Attack
 

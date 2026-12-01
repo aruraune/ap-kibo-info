@@ -1,6 +1,6 @@
 # Browdy
 
-<img src="../img/kibo/500208.png" width="128" alt="Browdy">
+<img src="../img/kibo/500208.png" width="256" alt="Browdy">
 
 JP ブラウディ · id `500208` · element Wood Attribute · tier 4 · race Unique, Beast · role Support
 

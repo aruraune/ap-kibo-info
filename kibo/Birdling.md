@@ -1,6 +1,6 @@
 # Birdling
 
-<img src="../img/kibo/500023.png" width="128" alt="Birdling">
+<img src="../img/kibo/500023.png" width="256" alt="Birdling">
 
 JP キャベッコ · id `500023` · element Wood Attribute · tier 3 · race Unique, Feather · role Attack
 

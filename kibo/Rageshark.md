@@ -1,6 +1,6 @@
 # Rageshark
 
-<img src="../img/kibo/500294.png" width="128" alt="Rageshark">
+<img src="../img/kibo/500294.png" width="256" alt="Rageshark">
 
 JP レイジャーク · id `500294` · element Water Attribute, Fire Attribute · tier 5 · race Unique, Scale · role Attack
 

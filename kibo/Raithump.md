@@ -1,6 +1,6 @@
 # Raithump
 
-<img src="../img/kibo/500576.png" width="128" alt="Raithump">
+<img src="../img/kibo/500576.png" width="256" alt="Raithump">
 
 JP ライドン · id `500576` · element Lightning, Earth · tier 5 · race Unique, Beast · role Attack
 

@@ -1,6 +1,6 @@
 # Dur
 
-<img src="../img/kibo/500132.png" width="128" alt="Dur">
+<img src="../img/kibo/500132.png" width="256" alt="Dur">
 
 JP ドゥル · id `500132` · element Earth · tier 1 · race Common · role Attack
 

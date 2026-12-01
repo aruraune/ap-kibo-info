@@ -1,6 +1,6 @@
 # Flamme
 
-<img src="../img/kibo/500037.png" width="128" alt="Flamme">
+<img src="../img/kibo/500037.png" width="256" alt="Flamme">
 
 JP フラーメ · id `500037` · element Fire Attribute · tier 4 · race Unique, Beast · role Attack
 

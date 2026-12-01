@@ -1,6 +1,6 @@
 # Cabbird
 
-<img src="../img/kibo/500298.png" width="128" alt="Cabbird">
+<img src="../img/kibo/500298.png" width="256" alt="Cabbird">
 
 JP キャバード · id `500298` · element Wood Attribute · tier 3 · race Unique, Feather · role Attack
 

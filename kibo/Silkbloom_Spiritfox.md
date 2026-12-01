@@ -1,6 +1,6 @@
 # Silkbloom Spiritfox
 
-<img src="../img/kibo/500610.png" width="128" alt="Silkbloom Spiritfox">
+<img src="../img/kibo/500610.png" width="256" alt="Silkbloom Spiritfox">
 
 JP 綺華の霊狐 · id `500610` · element Fire Attribute, Wind · tier 6 · race Unique, Beast · role Support
 

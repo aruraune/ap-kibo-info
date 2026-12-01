@@ -1,6 +1,6 @@
 # Wrathmask
 
-<img src="../img/kibo/500320.png" width="128" alt="Wrathmask">
+<img src="../img/kibo/500320.png" width="256" alt="Wrathmask">
 
 JP 憤怨坊 · id `500320` · element Dark, Fire Attribute · tier 5 · race Fantasy, Spirit · role Attack
 

@@ -1,6 +1,6 @@
 # Radiva
 
-<img src="../img/kibo/500168.png" width="128" alt="Radiva">
+<img src="../img/kibo/500168.png" width="256" alt="Radiva">
 
 JP ラディーバ · id `500168` · element Lightning · tier 5 · race Unique, Beast · role Support
 

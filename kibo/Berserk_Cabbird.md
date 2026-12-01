@@ -1,6 +1,6 @@
 # Berserk Cabbird
 
-<img src="../img/kibo/500538.png" width="128" alt="Berserk Cabbird">
+<img src="../img/kibo/500538.png" width="256" alt="Berserk Cabbird">
 
 JP 狂化キャバード · id `500538` · element Dark · tier 0 · race Unique, Feather · role 
 

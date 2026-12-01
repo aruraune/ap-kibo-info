@@ -1,6 +1,6 @@
 # Owlnighter
 
-<img src="../img/kibo/500355.png" width="128" alt="Owlnighter">
+<img src="../img/kibo/500355.png" width="256" alt="Owlnighter">
 
 JP ニィトール · id `500355` · element Dark · tier 4 · race Unique, Feather · role Burst
 

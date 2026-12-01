@@ -1,6 +1,6 @@
 # Scareclaw
 
-<img src="../img/kibo/500469.png" width="128" alt="Scareclaw">
+<img src="../img/kibo/500469.png" width="256" alt="Scareclaw">
 
 JP スキャーク · id `500469` · element Earth · tier 4 · race Fantasy, Automaton · role Attack
 

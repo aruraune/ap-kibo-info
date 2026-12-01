@@ -1,6 +1,6 @@
 # Waver
 
-<img src="../img/kibo/500262.png" width="128" alt="Waver">
+<img src="../img/kibo/500262.png" width="256" alt="Waver">
 
 JP ウェイバー · id `500262` · element Water Attribute · tier 5 · race Unique, Beast · role Burst
 

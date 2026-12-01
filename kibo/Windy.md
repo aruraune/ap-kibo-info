@@ -1,6 +1,6 @@
 # Windy
 
-<img src="../img/kibo/500126.png" width="128" alt="Windy">
+<img src="../img/kibo/500126.png" width="256" alt="Windy">
 
 JP ウィンディ · id `500126` · element Wind · tier 1 · race Fantasy, Elemental · role Support
 

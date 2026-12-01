@@ -1,6 +1,6 @@
 # Jadeion
 
-<img src="../img/kibo/500871.png" width="128" alt="Jadeion">
+<img src="../img/kibo/500871.png" width="256" alt="Jadeion">
 
 JP ジェイディオン · id `500871` · element Ice · tier 8 · race Unique, Scale · role Support
 

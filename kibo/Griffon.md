@@ -1,6 +1,6 @@
 # Griffon
 
-<img src="../img/kibo/500055.png" width="128" alt="Griffon">
+<img src="../img/kibo/500055.png" width="256" alt="Griffon">
 
 JP グリフォン · id `500055` · element Wind, Light · tier 6 · race Unique, Beast · role Attack
 

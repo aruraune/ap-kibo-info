@@ -1,6 +1,6 @@
 # Electrocutter
 
-<img src="../img/kibo/500070.png" width="128" alt="Electrocutter">
+<img src="../img/kibo/500070.png" width="256" alt="Electrocutter">
 
 JP エレキカッター · id `500070` · element Lightning, Light · tier 6 · race Unique, Molt · role Attack
 

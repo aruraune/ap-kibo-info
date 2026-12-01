@@ -1,6 +1,6 @@
 # Cheshabat
 
-<img src="../img/kibo/500181.png" width="128" alt="Cheshabat">
+<img src="../img/kibo/500181.png" width="256" alt="Cheshabat">
 
 JP チェシャバット · id `500181` · element Dark · tier 4 · race Fantasy, Spirit · role Support
 

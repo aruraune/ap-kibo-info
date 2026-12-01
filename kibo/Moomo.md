@@ -1,6 +1,6 @@
 # Moomo
 
-<img src="../img/kibo/500244.png" width="128" alt="Moomo">
+<img src="../img/kibo/500244.png" width="256" alt="Moomo">
 
 JP モーモ · id `500244` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
 

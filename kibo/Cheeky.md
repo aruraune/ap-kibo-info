@@ -1,6 +1,6 @@
 # Cheeky
 
-<img src="../img/kibo/500179.png" width="128" alt="Cheeky">
+<img src="../img/kibo/500179.png" width="256" alt="Cheeky">
 
 JP チーキィ · id `500179` · element Dark · tier 4 · race Fantasy, Spirit · role Support
 

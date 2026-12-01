@@ -1,6 +1,6 @@
 # Windel
 
-<img src="../img/kibo/500127.png" width="128" alt="Windel">
+<img src="../img/kibo/500127.png" width="256" alt="Windel">
 
 JP ウィンデル · id `500127` · element Wind · tier 1 · race Fantasy, Elemental · role Support
 

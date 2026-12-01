@@ -1,6 +1,6 @@
 # Bunbun
 
-<img src="../img/kibo/500091.png" width="128" alt="Bunbun">
+<img src="../img/kibo/500091.png" width="256" alt="Bunbun">
 
 JP ブルル · id `500091` · element Lightning, Earth · tier 5 · race Unique, Beast · role Support
 

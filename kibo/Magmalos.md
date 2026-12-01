@@ -1,6 +1,6 @@
 # Magmalos
 
-<img src="../img/kibo/500085.png" width="128" alt="Magmalos">
+<img src="../img/kibo/500085.png" width="256" alt="Magmalos">
 
 JP マグマロス · id `500085` · element Fire Attribute, Earth · tier 4 · race Unique, Beast · role Support
 

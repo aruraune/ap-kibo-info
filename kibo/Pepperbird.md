@@ -1,6 +1,6 @@
 # Pepperbird
 
-<img src="../img/kibo/500818.png" width="128" alt="Pepperbird">
+<img src="../img/kibo/500818.png" width="256" alt="Pepperbird">
 
 JP カラバード · id `500818` · element Fire Attribute · tier 3 · race Unique, Feather · role Support
 

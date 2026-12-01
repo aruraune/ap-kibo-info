@@ -1,6 +1,6 @@
 # Roccolo
 
-<img src="../img/kibo/500051.png" width="128" alt="Roccolo">
+<img src="../img/kibo/500051.png" width="256" alt="Roccolo">
 
 JP ロッコロ · id `500051` · element Earth · tier 4 · race Unique, Scale · role Support
 

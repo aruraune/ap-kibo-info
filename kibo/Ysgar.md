@@ -1,6 +1,6 @@
 # Ysgar
 
-<img src="../img/kibo/500021.png" width="128" alt="Ysgar">
+<img src="../img/kibo/500021.png" width="256" alt="Ysgar">
 
 JP イースガル · id `500021` · element Ice · tier 4 · race Unique, Beast · role Attack
 

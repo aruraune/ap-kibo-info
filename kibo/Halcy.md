@@ -1,6 +1,6 @@
 # Halcy
 
-<img src="../img/kibo/500044.png" width="128" alt="Halcy">
+<img src="../img/kibo/500044.png" width="256" alt="Halcy">
 
 JP ハルシィ · id `500044` · element Wind, Light · tier 5 · race Fantasy, Spirit · role Attack
 

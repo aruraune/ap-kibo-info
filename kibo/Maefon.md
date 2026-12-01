@@ -1,6 +1,6 @@
 # Maefon
 
-<img src="../img/kibo/500600.png" width="128" alt="Maefon">
+<img src="../img/kibo/500600.png" width="256" alt="Maefon">
 
 JP メーフォン · id `500600` · element Earth · tier 4 · race Unique, Beast · role Attack
 

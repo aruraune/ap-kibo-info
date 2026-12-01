@@ -1,6 +1,6 @@
 # Blue Signa
 
-<img src="../img/kibo/500187.png" width="128" alt="Blue Signa">
+<img src="../img/kibo/500187.png" width="256" alt="Blue Signa">
 
 JP ブルーシィグナ · id `500187` · element Water Attribute · tier 5 · race Unique, Feather · role Burst
 

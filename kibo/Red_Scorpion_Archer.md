@@ -1,6 +1,6 @@
 # Red Scorpion Archer
 
-<img src="../img/kibo/500486.png" width="128" alt="Red Scorpion Archer">
+<img src="../img/kibo/500486.png" width="256" alt="Red Scorpion Archer">
 
 JP 赤蠍針の射手 · id `500486` · element Non-elemental · tier 0 · race Special Lifeforms · role 
 

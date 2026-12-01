@@ -1,6 +1,6 @@
 # Icel
 
-<img src="../img/kibo/500115.png" width="128" alt="Icel">
+<img src="../img/kibo/500115.png" width="256" alt="Icel">
 
 JP アイシエル · id `500115` · element Ice · tier 1 · race Fantasy, Elemental · role Attack
 

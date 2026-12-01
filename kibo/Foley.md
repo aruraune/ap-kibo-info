@@ -1,6 +1,6 @@
 # Foley
 
-<img src="../img/kibo/500518.png" width="128" alt="Foley">
+<img src="../img/kibo/500518.png" width="256" alt="Foley">
 
 JP フォーリー · id `500518` · element Wood Attribute · tier 5 · race Fantasy, Spirit · role Attack
 

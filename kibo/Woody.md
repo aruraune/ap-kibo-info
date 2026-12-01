@@ -1,6 +1,6 @@
 # Woody
 
-<img src="../img/kibo/500147.png" width="128" alt="Woody">
+<img src="../img/kibo/500147.png" width="256" alt="Woody">
 
 JP ウッディ · id `500147` · element Wood Attribute · tier 1 · race Fantasy, Elemental · role Attack
 

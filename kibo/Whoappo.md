@@ -1,6 +1,6 @@
 # Whoappo
 
-<img src="../img/kibo/500358.png" width="128" alt="Whoappo">
+<img src="../img/kibo/500358.png" width="256" alt="Whoappo">
 
 JP ホワッポ · id `500358` · element Wind, Wood Attribute · tier 4 · race Fantasy, Spirit · role Healing
 

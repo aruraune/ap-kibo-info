@@ -1,6 +1,6 @@
 # Harcha
 
-<img src="../img/kibo/500120.png" width="128" alt="Harcha">
+<img src="../img/kibo/500120.png" width="256" alt="Harcha">
 
 JP ハーチャ · id `500120` · element Wind · tier 2 · race Common · role Attack
 

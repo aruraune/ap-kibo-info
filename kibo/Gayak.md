@@ -1,6 +1,6 @@
 # Gayak
 
-<img src="../img/kibo/500134.png" width="128" alt="Gayak">
+<img src="../img/kibo/500134.png" width="256" alt="Gayak">
 
 JP ガヤック · id `500134` · element Earth · tier 3 · race Unique, Beast · role Support
 

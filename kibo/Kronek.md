@@ -1,6 +1,6 @@
 # Kronek
 
-<img src="../img/kibo/500260.png" width="128" alt="Kronek">
+<img src="../img/kibo/500260.png" width="256" alt="Kronek">
 
 JP クローネック · id `500260` · element Wood Attribute · tier 5 · race Unique, Beast · role Support
 

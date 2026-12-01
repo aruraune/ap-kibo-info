@@ -1,6 +1,6 @@
 # Flyly
 
-<img src="../img/kibo/500067.png" width="128" alt="Flyly">
+<img src="../img/kibo/500067.png" width="256" alt="Flyly">
 
 JP フライリー · id `500067` · element Water Attribute · tier 4 · race Unique, Scale · role Attack
 

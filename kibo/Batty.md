@@ -1,6 +1,6 @@
 # Batty
 
-<img src="../img/kibo/500573.png" width="128" alt="Batty">
+<img src="../img/kibo/500573.png" width="256" alt="Batty">
 
 JP バッティ · id `500573` · element Dark, Wind · tier 5 · race Fantasy, Spirit · role Attack
 

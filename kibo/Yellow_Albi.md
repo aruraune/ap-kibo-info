@@ -1,6 +1,6 @@
 # Yellow Albi
 
-<img src="../img/kibo/500933.png" width="128" alt="Yellow Albi">
+<img src="../img/kibo/500933.png" width="256" alt="Yellow Albi">
 
 JP イエローアルビ · id `500933` · element Light · tier 5 · race Unique, Feather · role Support
 

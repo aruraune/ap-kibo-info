@@ -1,6 +1,6 @@
 # Rubitz
 
-<img src="../img/kibo/500138.png" width="128" alt="Rubitz">
+<img src="../img/kibo/500138.png" width="256" alt="Rubitz">
 
 JP ルビッツ · id `500138` · element Fire Attribute, Earth · tier 4 · race Unique, Molt · role Support
 

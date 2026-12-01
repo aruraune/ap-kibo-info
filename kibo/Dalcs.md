@@ -1,6 +1,6 @@
 # Dalcs
 
-<img src="../img/kibo/500063.png" width="128" alt="Dalcs">
+<img src="../img/kibo/500063.png" width="256" alt="Dalcs">
 
 JP ダルク · id `500063` · element Dark · tier 0 · race Common · role 
 

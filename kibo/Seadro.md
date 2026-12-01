@@ -1,6 +1,6 @@
 # Seadro
 
-<img src="../img/kibo/500097.png" width="128" alt="Seadro">
+<img src="../img/kibo/500097.png" width="256" alt="Seadro">
 
 JP シードロ · id `500097` · element Water Attribute · tier 5 · race Fantasy, Elemental · role Support
 

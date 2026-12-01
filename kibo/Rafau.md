@@ -1,6 +1,6 @@
 # Rafau
 
-<img src="../img/kibo/500167.png" width="128" alt="Rafau">
+<img src="../img/kibo/500167.png" width="256" alt="Rafau">
 
 JP ラファウ · id `500167` · element Lightning · tier 5 · race Unique, Beast · role Support
 

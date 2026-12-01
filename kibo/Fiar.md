@@ -1,6 +1,6 @@
 # Fiar
 
-<img src="../img/kibo/500366.png" width="128" alt="Fiar">
+<img src="../img/kibo/500366.png" width="256" alt="Fiar">
 
 JP フィアール · id `500366` · element Light · tier 3 · race Fantasy, Spirit · role Healing
 

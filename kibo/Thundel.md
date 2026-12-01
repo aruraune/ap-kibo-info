@@ -1,6 +1,6 @@
 # Thundel
 
-<img src="../img/kibo/500174.png" width="128" alt="Thundel">
+<img src="../img/kibo/500174.png" width="256" alt="Thundel">
 
 JP サンデル · id `500174` · element Lightning · tier 1 · race Fantasy, Elemental · role Attack
 

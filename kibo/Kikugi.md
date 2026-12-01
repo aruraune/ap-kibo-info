@@ -1,6 +1,6 @@
 # Kikugi
 
-<img src="../img/kibo/500754.png" width="128" alt="Kikugi">
+<img src="../img/kibo/500754.png" width="256" alt="Kikugi">
 
 JP キクギ · id `500754` · element Earth · tier 3 · race Unique, Beast · role Healing
 

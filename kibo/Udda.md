@@ -1,6 +1,6 @@
 # Udda
 
-<img src="../img/kibo/500516.png" width="128" alt="Udda">
+<img src="../img/kibo/500516.png" width="256" alt="Udda">
 
 JP ウッダ · id `500516` · element Wood Attribute · tier 5 · race Fantasy, Spirit · role Attack
 

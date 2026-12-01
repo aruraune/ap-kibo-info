@@ -1,6 +1,6 @@
 # Bron
 
-<img src="../img/kibo/500135.png" width="128" alt="Bron">
+<img src="../img/kibo/500135.png" width="256" alt="Bron">
 
 JP ブロン · id `500135` · element Earth · tier 4 · race Unique, Beast · role Burst
 

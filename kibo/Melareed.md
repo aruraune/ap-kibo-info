@@ -1,6 +1,6 @@
 # Melareed
 
-<img src="../img/kibo/500215.png" width="128" alt="Melareed">
+<img src="../img/kibo/500215.png" width="256" alt="Melareed">
 
 JP メラリード · id `500215` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
 

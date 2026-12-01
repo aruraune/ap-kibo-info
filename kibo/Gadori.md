@@ -1,6 +1,6 @@
 # Gadori
 
-<img src="../img/kibo/500133.png" width="128" alt="Gadori">
+<img src="../img/kibo/500133.png" width="256" alt="Gadori">
 
 JP ガドリ · id `500133` · element Earth · tier 3 · race Unique, Beast · role Support
 

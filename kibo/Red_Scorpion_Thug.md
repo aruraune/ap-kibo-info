@@ -1,6 +1,6 @@
 # Red Scorpion Thug
 
-<img src="../img/kibo/500487.png" width="128" alt="Red Scorpion Thug">
+<img src="../img/kibo/500487.png" width="256" alt="Red Scorpion Thug">
 
 JP 赤蠍螯の暴徒 · id `500487` · element Non-elemental · tier 0 · race Special Lifeforms · role 
 

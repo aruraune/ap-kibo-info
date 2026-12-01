@@ -1,6 +1,6 @@
 # Sweega
 
-<img src="../img/kibo/500092.png" width="128" alt="Sweega">
+<img src="../img/kibo/500092.png" width="256" alt="Sweega">
 
 JP スウィーガ · id `500092` · element Wind · tier 3 · race Unique, Beast · role Attack
 

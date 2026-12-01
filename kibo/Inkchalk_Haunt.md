@@ -1,6 +1,6 @@
 # Inkchalk Haunt
 
-<img src="../img/kibo/500558.png" width="128" alt="Inkchalk Haunt">
+<img src="../img/kibo/500558.png" width="256" alt="Inkchalk Haunt">
 
 JP 黒白無安 · id `500558` · element Dark · tier 4 · race Fantasy, Spirit · role Support
 

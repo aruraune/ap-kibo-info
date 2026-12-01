@@ -1,6 +1,6 @@
 # Sapitz
 
-<img src="../img/kibo/500713.png" width="128" alt="Sapitz">
+<img src="../img/kibo/500713.png" width="256" alt="Sapitz">
 
 JP サピッツ · id `500713` · element Ice, Earth · tier 4 · race Unique, Beast · role Support
 

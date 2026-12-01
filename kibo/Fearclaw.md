@@ -1,6 +1,6 @@
 # Fearclaw
 
-<img src="../img/kibo/500815.png" width="128" alt="Fearclaw">
+<img src="../img/kibo/500815.png" width="256" alt="Fearclaw">
 
 JP フィアーク · id `500815` · element Dark, Earth · tier 4 · race Fantasy, Automaton · role Attack
 

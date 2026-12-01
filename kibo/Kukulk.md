@@ -1,6 +1,6 @@
 # Kukulk
 
-<img src="../img/kibo/500306.png" width="128" alt="Kukulk">
+<img src="../img/kibo/500306.png" width="256" alt="Kukulk">
 
 JP クックルク · id `500306` · element Wind, Water Attribute · tier 6 · race Unique, Feather · role Attack
 

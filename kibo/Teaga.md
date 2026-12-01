@@ -1,6 +1,6 @@
 # Teaga
 
-<img src="../img/kibo/500255.png" width="128" alt="Teaga">
+<img src="../img/kibo/500255.png" width="256" alt="Teaga">
 
 JP ティーガ · id `500255` · element Ice · tier 5 · race Unique, Beast · role Attack
 

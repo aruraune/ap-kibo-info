@@ -1,6 +1,6 @@
 # Magatsumaru
 
-<img src="../img/kibo/500858.png" width="128" alt="Magatsumaru">
+<img src="../img/kibo/500858.png" width="256" alt="Magatsumaru">
 
 JP 禍津丸 · id `500858` · element Dark, Fire Attribute · tier 0 · race Special Lifeforms · role 
 

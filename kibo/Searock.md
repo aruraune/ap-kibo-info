@@ -1,6 +1,6 @@
 # Searock
 
-<img src="../img/kibo/500098.png" width="128" alt="Searock">
+<img src="../img/kibo/500098.png" width="256" alt="Searock">
 
 JP シーロック · id `500098` · element Water Attribute · tier 5 · race Fantasy, Elemental · role Support
 

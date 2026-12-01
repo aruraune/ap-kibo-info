@@ -1,6 +1,6 @@
 # Clodime
 
-<img src="../img/kibo/500399.png" width="128" alt="Clodime">
+<img src="../img/kibo/500399.png" width="256" alt="Clodime">
 
 JP クロディーメ · id `500399` · element Water Attribute · tier 5 · race Unique, Beast · role Healing
 

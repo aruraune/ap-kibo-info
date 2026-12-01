@@ -1,6 +1,6 @@
 # Drogeco
 
-<img src="../img/kibo/500095.png" width="128" alt="Drogeco">
+<img src="../img/kibo/500095.png" width="256" alt="Drogeco">
 
 JP ドロゲコ · id `500095` · element Dark · tier 3 · race Unique, Molt · role Support
 

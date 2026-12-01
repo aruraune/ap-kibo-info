@@ -1,6 +1,6 @@
 # Mohunga
 
-<img src="../img/kibo/500020.png" width="128" alt="Mohunga">
+<img src="../img/kibo/500020.png" width="256" alt="Mohunga">
 
 JP モフンガ · id `500020` · element Ice · tier 4 · race Unique, Beast · role Attack
 

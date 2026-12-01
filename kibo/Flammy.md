@@ -1,6 +1,6 @@
 # Flammy
 
-<img src="../img/kibo/500747.png" width="128" alt="Flammy">
+<img src="../img/kibo/500747.png" width="256" alt="Flammy">
 
 JP フラミー · id `500747` · element Fire Attribute · tier 3 · race Unique, Feather · role Attack
 

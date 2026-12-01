@@ -1,6 +1,6 @@
 # Inky & Chalky
 
-<img src="../img/kibo/500557.png" width="128" alt="Inky & Chalky">
+<img src="../img/kibo/500557.png" width="256" alt="Inky & Chalky">
 
 JP 小黒小白 · id `500557` · element Dark · tier 4 · race Fantasy, Spirit · role Support
 

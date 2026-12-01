@@ -1,6 +1,6 @@
 # Frozest
 
-<img src="../img/kibo/500116.png" width="128" alt="Frozest">
+<img src="../img/kibo/500116.png" width="256" alt="Frozest">
 
 JP フローゼスト · id `500116` · element Ice · tier 1 · race Fantasy, Elemental · role Attack
 

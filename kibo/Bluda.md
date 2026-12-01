@@ -1,6 +1,6 @@
 # Bluda
 
-<img src="../img/kibo/500186.png" width="128" alt="Bluda">
+<img src="../img/kibo/500186.png" width="256" alt="Bluda">
 
 JP ブルーダ · id `500186` · element Water Attribute · tier 5 · race Unique, Feather · role Burst
 

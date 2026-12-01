@@ -1,6 +1,6 @@
 # Sugarcheep
 
-<img src="../img/kibo/500748.png" width="128" alt="Sugarcheep">
+<img src="../img/kibo/500748.png" width="256" alt="Sugarcheep">
 
 JP 糖啾 · id `500748` · element Fire Attribute · tier 2 · race Unique, Feather · role Attack
 

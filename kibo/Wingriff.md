@@ -1,6 +1,6 @@
 # Wingriff
 
-<img src="../img/kibo/500056.png" width="128" alt="Wingriff">
+<img src="../img/kibo/500056.png" width="256" alt="Wingriff">
 
 JP ウィングリフ · id `500056` · element Wind, Light · tier 6 · race Unique, Beast · role Attack
 

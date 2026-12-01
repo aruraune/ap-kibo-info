@@ -1,6 +1,6 @@
 # Big Chalky & Inky
 
-<img src="../img/kibo/500750.png" width="128" alt="Big Chalky & Inky">
+<img src="../img/kibo/500750.png" width="256" alt="Big Chalky & Inky">
 
 JP 大白大黒 · id `500750` · element Dark · tier 4 · race Fantasy, Spirit · role Support
 

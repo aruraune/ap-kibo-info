@@ -1,6 +1,6 @@
 # Lindy
 
-<img src="../img/kibo/500517.png" width="128" alt="Lindy">
+<img src="../img/kibo/500517.png" width="256" alt="Lindy">
 
 JP リンディ · id `500517` · element Wood Attribute · tier 5 · race Fantasy, Spirit · role Attack
 

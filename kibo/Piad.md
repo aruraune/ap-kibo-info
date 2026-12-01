@@ -1,6 +1,6 @@
 # Piad
 
-<img src="../img/kibo/500368.png" width="128" alt="Piad">
+<img src="../img/kibo/500368.png" width="256" alt="Piad">
 
 JP ピアッド · id `500368` · element Wind, Lightning · tier 4 · race Unique, Molt · role Support
 

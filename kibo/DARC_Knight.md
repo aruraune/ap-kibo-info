@@ -1,6 +1,6 @@
 # DARC Knight
 
-<img src="../img/kibo/500550.png" width="128" alt="DARC Knight">
+<img src="../img/kibo/500550.png" width="256" alt="DARC Knight">
 
 JP ダルクナイト · id `500550` · element Dark · tier 0 · race Special Lifeforms · role 
 
