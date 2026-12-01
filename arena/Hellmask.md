@@ -320,7 +320,7 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] - chance to apply Corrosion on attack — On attack hit, 30% chance to inject Corrosion into the target*
-  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>7000,1,0)`
+  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>7000,1,0)` = **29.99%** chance
   - condition 4 with param 1
   - then applies element `500360317`
 

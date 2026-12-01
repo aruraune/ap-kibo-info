@@ -629,7 +629,7 @@ When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-e
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Rending Claw — 20% chance on hit to deal additional 10% ATK non-elemental damage*
-  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>8000,1,0)`
+  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>8000,1,0)` = **19.99%** chance
   - then applies element `510120402`
 
   duration: 1

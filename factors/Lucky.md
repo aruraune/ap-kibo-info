@@ -18,7 +18,7 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): When casting a skill, 10% chance to increase own Overlimit Intensity and Crit Damage by 10% for 10s*
-  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>9000,1,0)`
+  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>9000,1,0)` = **9.99%** chance
   - then applies element `533824002`
   - then applies element `533824003`
 

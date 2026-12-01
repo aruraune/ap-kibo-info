@@ -633,7 +633,7 @@ Increases this Kibo's DEF by 18%. When taking DMG, has a 10% chance to inflict "
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Burning Shell — Defense increased by 30%, when taking damage, chance to apply Burn to target*
-  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>9000,1,0)`
+  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>9000,1,0)` = **9.99%** chance
   - then applies element `14002`
 
   duration: 1

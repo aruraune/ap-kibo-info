@@ -491,7 +491,7 @@ When dealing Wood DMG, has a 15% chance to inflict "Poison" on enemies (max 9 st
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Plant Toxin — When dealing Wood-attribute damage, 15% chance to apply Poison*
   - condition 8 with param 34
-  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>8500,1,0)`
+  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>8500,1,0)` = **14.99%** chance
   - then applies element `14001`
 
   duration: 1

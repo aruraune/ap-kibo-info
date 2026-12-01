@@ -17,7 +17,7 @@ When this Kibo uses its Kibo Special Skill, has a 100% chance to increase its EX
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): When casting a special skill, 10% chance to increase Tuning Intensity by 10% for 10s*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → always passes (Z = 0)
+  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>0,1,0)` = **99.99%** chance
   - then applies element `533813002`
 
   duration: 1

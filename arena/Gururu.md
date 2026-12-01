@@ -129,7 +129,7 @@ When taking DMG, has a chance to inflict "Corrosion" on nearby enemies. "Corrosi
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] - Gururu - Hit-triggered 1 — When attacked, 30% chance to inject [Corrosion] into the attacker*
-  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>7000,1,0)`
+  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>7000,1,0)` = **29.99%** chance
   - then applies element `500360317`
 
   duration: 1

@@ -18,7 +18,7 @@ When this Kibo deals DMG, has a 5% chance to reduce enemy DEF by 17% for 10s.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Nourish — When dealing damage, 5% chance to apply Defense Down to the target;*
-  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>9500,1,0)`
+  - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>9500,1,0)` = **4.99%** chance
   - then applies element `536003002`
 
   duration: 1
