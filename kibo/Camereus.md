@@ -123,23 +123,6 @@ Taunts nearby enemies. Restores this Kibo's HP each time it takes DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive - Taunt — 10s*
 
@@ -272,6 +255,12 @@ Taunts nearby enemies. Restores this Kibo's HP each time it takes DMG.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600015` Fx
+
+</details>
+
 ## Skills
 
 ### Energy Shot — Skill
@@ -325,22 +314,11 @@ Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ### Seed Burst — Skill
 
@@ -393,22 +371,11 @@ Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -487,9 +454,7 @@ Stomps the ground, dealing {0} of ATK as Wood DMG to nearby enemies. Deals 1200 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -497,25 +462,10 @@ Stomps the ground, dealing {0} of ATK as Wood DMG to nearby enemies. Deals 1200 
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Leafcrown Camel - Mount skill damage to enemies — 70%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 122.2% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -530,9 +480,7 @@ Stomps the ground, dealing {0} of ATK as Wood DMG to nearby enemies. Deals 1200 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Leaf-Crown Camel - Mount Skill: Gathering Damage — 70%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 100 |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -541,6 +489,12 @@ Stomps the ground, dealing {0} of ATK as Wood DMG to nearby enemies. Deals 1200 
   damage: formula 5 `A`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600015` Fx
+
+</details>
 
 ## World / fixed-slot skills
 
@@ -561,9 +515,7 @@ Wood Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -651,9 +603,7 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **FIRE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fire damage taken increased 30% — Fire damage taken increased 30%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -600 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -668,9 +618,7 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **WIND_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased 20% - Wind*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -685,9 +633,7 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Lightning damage taken increased 30%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -600 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -702,9 +648,7 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **EARTH_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased by 20% - Earth*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -717,9 +661,7 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **WOOD_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased by 20% - Wood*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -732,9 +674,7 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **ICE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased by 20% - Ice*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -747,9 +687,7 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased by 20% - Water*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -762,9 +700,7 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **LIGHT_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased by 20% - Light*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -777,9 +713,7 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased by 20% - Dark*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

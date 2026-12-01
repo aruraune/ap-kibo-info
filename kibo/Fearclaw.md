@@ -91,23 +91,6 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Exclusive 1 - Mid Combo - Weak - 2/7 - Base Damage — 10%*
 
@@ -163,23 +146,6 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
   Lv4: valueParam `1#21990\|2#0`
 
   Lv5: valueParam `1#24430\|2#0`
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -330,40 +296,6 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
   Lv4: valueParam `1#2800\|2#32980`
 
   Lv5: valueParam `1#3200\|2#36650`
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (long)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600026` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -665,6 +597,12 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 
   </details>
 
+<details><summary>visual-only effects (4)</summary>
+
+`600014` Fx, `600025` FreezeFrame, `600015` Fx, `600026` FreezeFrame
+
+</details>
+
 ## Skills
 
 ### Shadow Might — Skill
@@ -688,23 +626,6 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 **Cooldown in battle:** 8 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Dark Soul Shadow Burst Formation - Damage — 35% - Dark attribute - Magic*
@@ -734,6 +655,12 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
   Lv5: valueParam `1#10490\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ### Shadow Slash — Skill
 
@@ -786,22 +713,11 @@ Slashes forward, dealing Dark DMG to enemies ahead.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600014` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -921,9 +837,7 @@ Earth Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -980,9 +894,7 @@ Increases this Kibo's DEF Penetration by 12%.
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Blade — Self gains 20% Defense Penetration*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

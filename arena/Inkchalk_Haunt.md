@@ -23,9 +23,7 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Fireball (Dark) - damage — 20% - Dark - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame bullet (Dark attribute) - damage — 160%-Dark attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Deals Dark DMG to nearby enemies multiple times and restores HP to allied Kibo.
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Inkchalk Haunt - healing aura*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1.51 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -92,9 +86,7 @@ Deals Dark DMG to nearby enemies multiple times and restores HP to allied Kibo.
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Inkchalk Haunt damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 55% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -106,25 +98,10 @@ Deals Dark DMG to nearby enemies multiple times and restores HP to allied Kibo.
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Inky & Chalky damage — 34%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 34% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -137,9 +114,7 @@ Deals Dark DMG to nearby enemies multiple times and restores HP to allied Kibo.
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Inkchalk Haunt - Exclusive skill final hit damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 28% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -154,9 +129,7 @@ Deals Dark DMG to nearby enemies multiple times and restores HP to allied Kibo.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Inkchalk Haunt - Default heal - Effect version — 25%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 30% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -167,6 +140,12 @@ Deals Dark DMG to nearby enemies multiple times and restores HP to allied Kibo.
   Lv1: valueParam `1#3000\|2#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600025` FreezeFrame
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -183,9 +162,7 @@ While on-field, grants a shield when an allied Kibo at full HP receives healing.
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Big Chalky & Inky - healing plus shield when at full HP*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -197,9 +174,7 @@ While on-field, grants a shield when an allied Kibo at full HP receives healing.
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -210,9 +185,7 @@ While on-field, grants a shield when an allied Kibo at full HP receives healing.
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -226,9 +199,7 @@ While on-field, grants a shield when an allied Kibo at full HP receives healing.
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -239,9 +210,7 @@ While on-field, grants a shield when an allied Kibo at full HP receives healing.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -254,9 +223,7 @@ While on-field, grants a shield when an allied Kibo at full HP receives healing.
 - **Shield** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Big Chalky & Inky - heal overflow shield — 3% shield*
 
-  | Lv | duration | shield |
-  |---|---|---|
-  | 1 | 10 s | 7% of current Max HP[0] of self |
+  duration: 1 · shield: 10 s
 
   <details><summary>raw data</summary>
 

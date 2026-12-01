@@ -23,9 +23,7 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ice Spike - Damage — 20% - Ice Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Attacks enemies, dealing Ice DMG and inflicting "Freeze". "Freeze": The target c
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Sapitz Charge - Damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 165% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -96,9 +90,7 @@ Attacks enemies, dealing Ice DMG and inflicting "Freeze". "Freeze": The target c
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Sapitz Spin Final Hit Damage — 10%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 222% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -113,9 +105,7 @@ Attacks enemies, dealing Ice DMG and inflicting "Freeze". "Freeze": The target c
 - **Control** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze effect - 3s (has floating text)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 3 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -140,9 +130,7 @@ When taking DMG, deals Ice DMG to nearby enemies and inflicts "Frostbite". "Fros
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Blue Crystal Spike - Ice Crystal Shell - Triggered on hit*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -153,9 +141,7 @@ When taking DMG, deals Ice DMG to nearby enemies and inflicts "Frostbite". "Fros
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Ulr Wolf God Descent - Chill — Reduce healing received by 1%*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -166,9 +152,7 @@ When taking DMG, deals Ice DMG to nearby enemies and inflicts "Frostbite". "Fros
 - **SUFFER_HEALUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Chill - healing received reduced — 1%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 12 s | -160 |
+  duration: 1 · amount: 12 s
 
   <details><summary>raw data</summary>
 
@@ -183,9 +167,7 @@ When taking DMG, deals Ice DMG to nearby enemies and inflicts "Frostbite". "Fros
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Cobaltag - trait Ice Spike explosion damage — 50%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 50% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -200,9 +182,7 @@ When taking DMG, deals Ice DMG to nearby enemies and inflicts "Frostbite". "Fros
 - **Shield** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Cobaltag - Resonance Shield - add shield — Shield equal to 5% Max HP*
 
-  | Lv | duration | shield |
-  |---|---|---|
-  | 1 | 10 s | 6% of current Max HP[0] of target |
+  duration: 1 · shield: 10 s
 
   <details><summary>raw data</summary>
 

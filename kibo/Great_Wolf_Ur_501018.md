@@ -152,57 +152,6 @@ Fires several Ice Pillars at the target enemy, dealing Ice DMG and inflicting "F
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Great Wolf Ur - big bullet freeze frame — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500356004` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Great Wolf Ur - large bullet damage — 35%-ice attribute-physical*
 
@@ -229,23 +178,6 @@ Fires several Ice Pillars at the target enemy, dealing Ice DMG and inflicting "F
   Lv4: valueParam `1#29320\|2#0\|7#10000`
 
   Lv5: valueParam `1#32580\|2#0\|7#10000`
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -297,22 +229,11 @@ Fires several Ice Pillars at the target enemy, dealing Ice DMG and inflicting "F
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+<details><summary>visual-only effects (5)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`500356004` FreezeFrame, `600012` Fx, `600017` Fx, `600014` Fx, `600015` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Skills
 
@@ -525,9 +446,7 @@ Ice Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -560,9 +479,7 @@ id `700106`
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -629,9 +546,7 @@ Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wolf God Descent - main buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -644,9 +559,7 @@ Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases
   - condition 13 with param 350
   - then applies element `510163902`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -657,9 +570,7 @@ Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wolf God Descent - trigger effect - Attack +1%, lasts 40s, stacks up to 6*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 40 s | 1% |
+  duration: 1 · amount: 40 s
 
   <details><summary>raw data</summary>
 
@@ -674,9 +585,7 @@ Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wolf God Descent - normal effect — Defense penetration +30%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

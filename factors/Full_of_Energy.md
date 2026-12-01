@@ -21,9 +21,7 @@ Every 8s, this Kibo and its partner each restore 4% of their own Max HP.
   - then applies element `533803002`
   - then applies element `533803002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -34,9 +32,7 @@ Every 8s, this Kibo and its partner each restore 4% of their own Max HP.
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Restore 1.2% HP for self and character every 8s*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 4% of current Max HP[0] of target |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 

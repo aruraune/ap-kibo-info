@@ -335,9 +335,7 @@ id `51020259` · JP 特性 · internal 萝冠Ⅱ
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unity - Attack buff effect — Attack increased by 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -350,9 +348,7 @@ id `51020259` · JP 特性 · internal 萝冠Ⅱ
 - **MATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unity - Attack buff effect — Attack increased by 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 1.5 s | 10% |
+  duration: 1 · amount: 1.5 s
 
   <details><summary>raw data</summary>
 
@@ -365,9 +361,7 @@ id `51020259` · JP 特性 · internal 萝冠Ⅱ
 - **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unity - Healing received buff effect — Healing received increased by 14%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 0.14 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

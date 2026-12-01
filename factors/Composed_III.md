@@ -23,9 +23,7 @@ Increases this Kibo's Earth DMG by 20%.
 - **EARTH_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Rock Assault III — Earth damage +15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

@@ -19,9 +19,7 @@ While at full HP, reduces this Kibo's CRIT Rate by 1.7%.
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor effect-No damage-Crit rate+X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -170 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

@@ -110,57 +110,6 @@ Continuously pulls in enemies, dealing Wind DMG. On hit, gains "Wind Dance". "Wi
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Kuku Windplay - freeze frame — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500306004` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (long duration)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600016` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
@@ -310,6 +259,12 @@ Continuously pulls in enemies, dealing Wind DMG. On hit, gains "Wind Dance". "Wi
 
   </details>
 
+<details><summary>visual-only effects (3)</summary>
+
+`500306004` FreezeFrame, `600016` Fx, `600015` Fx
+
+</details>
+
 ## Skills
 
 ### Whirlwind Array — Skill
@@ -414,23 +369,6 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Water Bomb L1 - water bomb damage — 35%*
 
@@ -459,6 +397,12 @@ Fires a Water Orb at enemies, dealing Water DMG.
   Lv5: valueParam `1#1460\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -536,9 +480,7 @@ Dismounts on activation. Gathers a whirlwind that pulls in nearby enemies for 2.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -549,9 +491,7 @@ Dismounts on activation. Gathers a whirlwind that pulls in nearby enemies for 2.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Kuku exclusive 1 - Wind Play - burst — 10%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 45% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -561,25 +501,10 @@ Dismounts on activation. Gathers a whirlwind that pulls in nearby enemies for 2.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (long duration)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600016` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] mount skill damage over time — 10%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 88.8% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -594,15 +519,19 @@ Dismounts on activation. Gathers a whirlwind that pulls in nearby enemies for 2.
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Mount skill: continuous attraction*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.2 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
   element `500306012` (ConfigTDisplacementElementParams) · combineType Cover, elementType DisplacementElement
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600016` Fx
+
+</details>
 
 ## World / fixed-slot skills
 
@@ -673,9 +602,7 @@ Water Element Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -734,9 +661,7 @@ Gaining a Mark restores 1 Energy to this Kibo.
   - condition 8 with param 41
   - then applies element `510150202`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -747,9 +672,7 @@ Gaining a Mark restores 1 Energy to this Kibo.
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Restore 5 energy*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 100% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 
@@ -779,9 +702,7 @@ Critical hits inflict "Laceration" on enemies, dealing Non-elemental DMG equal t
   *Developer note (machine-translated): Blade Tail — On crit, apply Bleed to the target, dealing 20% of ATK as non-elemental true damage, lasting 15s, stacking up to 3 times;*
   - then applies element `14003`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -792,9 +713,7 @@ Critical hits inflict "Laceration" on enemies, dealing Non-elemental DMG equal t
 - **Dot Damage** · re-apply: stack (叠加)
   *Developer note (machine-translated): Dot Damage Universal Bleed*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
+  duration: 1 · damage: 30 s
 
   <details><summary>raw data</summary>
 

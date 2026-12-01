@@ -19,9 +19,7 @@ While a weather effect is active, increases this Kibo's ATK by 20%. This bonus e
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Weather Control — While in any weather state, ATK increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | none | 1% |
+  duration: 1 · amount: none
 
   <details><summary>raw data</summary>
 

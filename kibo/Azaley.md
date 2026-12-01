@@ -222,23 +222,6 @@ Attacks enemies for Lightning DMG and grants all allies 1 Lightning Mark.
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (long)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600026` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive - Azaley Thunder multi-hit — 20%*
 
@@ -268,6 +251,12 @@ Attacks enemies for Lightning DMG and grants all allies 1 Lightning Mark.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600026` FreezeFrame
+
+</details>
+
 ## Skills
 
 ### Summon Lightning — Skill
@@ -291,23 +280,6 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
 **Cooldown in battle:** 4 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Falling Thunder - damage — 8%*
@@ -338,6 +310,12 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
+
 ### 3x Lightning Bolt — Skill
 
 <img src="../img/skill/tex_icon_PetSkillPool_507042_7.png" width="48" alt="">
@@ -359,23 +337,6 @@ Calls down 3 lightning bolts in succession ahead, dealing Lightning DMG to enemi
 **Cooldown in battle:** 10 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Rolling Thunder - damage — 15%*
@@ -406,22 +367,11 @@ Calls down 3 lightning bolts in succession ahead, dealing Lightning DMG to enemi
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+<details><summary>visual-only effects (2)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600012` Fx, `600014` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -567,9 +517,7 @@ When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-e
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>8000,1,0)`
   - then applies element `510120402`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -580,9 +528,7 @@ When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-e
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 20% chance to deal additional 10% ATK non-elemental damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 46% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 

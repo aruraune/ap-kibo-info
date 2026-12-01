@@ -23,9 +23,7 @@ Increases this Kibo's Wind DMG by 10%.
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Gale Assault I — Wind attribute damage +5%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

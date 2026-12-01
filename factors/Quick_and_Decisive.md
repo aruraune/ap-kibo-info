@@ -19,9 +19,7 @@ Increases this Kibo's Skill Cooldown Efficiency by 10% and Energy Recovery Effic
 - **SPGETUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Energy recovery increased — Purple*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1100 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -34,9 +32,7 @@ Increases this Kibo's Skill Cooldown Efficiency by 10% and Energy Recovery Effic
 - **CD_SKILL flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Cooldown reduction +2.6% — Purple*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -0.1 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

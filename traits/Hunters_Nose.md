@@ -17,9 +17,7 @@ Deals 14% more DMG to targets taking damage over time.
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Hunter's Scent — When the target has a debuff, damage increased by 15%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

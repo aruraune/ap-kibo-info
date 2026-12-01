@@ -21,9 +21,7 @@ At the start of battle, increases this Kibo's ATK and DEF by 10% each for 15s.
   - then applies element `532058003`
   - then applies element `532058004`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -34,9 +32,7 @@ At the start of battle, increases this Kibo's ATK and DEF by 10% each for 15s.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Within 15s of battle start, ATK increases by 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 10% |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -51,9 +47,7 @@ At the start of battle, increases this Kibo's ATK and DEF by 10% each for 15s.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Within 15s of battle start, DEF increases by 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 10% |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -68,9 +62,7 @@ At the start of battle, increases this Kibo's ATK and DEF by 10% each for 15s.
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Within 15s of battle start, Break Efficiency increases by 20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 6200 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 

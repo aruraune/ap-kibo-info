@@ -49,23 +49,6 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
 
@@ -85,6 +68,12 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
+
 ## Explosive Lightning Shot — Skill
 
 <img src="../img/skill/tex_icon_petskill_507004_7.png" width="48" alt="">
@@ -102,9 +91,7 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -129,9 +116,7 @@ Gains a shield, then cloaks itself in lightning and charges forward, dealing Lig
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Furious Thunder Charge — Exclusive*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 157% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -143,38 +128,10 @@ Gains a shield, then cloaks itself in lightning and charges forward, dealing Lig
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Exclusive 1 - Wild Charge Freeze — Freeze on hit*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500057002` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Boaraga Exclusive-Self Shield — 10% max HP*
 
-  | Lv | duration | shield |
-  |---|---|---|
-  | 1 | 10 s | 5% of current Max HP[0] of self |
+  duration: 1 · shield: 10 s
 
   <details><summary>raw data</summary>
 
@@ -187,6 +144,12 @@ Gains a shield, then cloaks itself in lightning and charges forward, dealing Lig
   Lv1: valueParam `1#500\|2#10000\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (2)</summary>
+
+`500057002` FreezeFrame, `600014` Fx
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -207,9 +170,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
   - then applies element `510202314`
   - then applies element `510202315`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -220,9 +181,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ironmane Overlord-Triggers shield when HP below 50% — 10% shield*
 
-  | Lv | duration | shield |
-  |---|---|---|
-  | 1 | 10 s | 10% of current Max HP[0] of self |
+  duration: 1 · shield: 10 s
 
   <details><summary>raw data</summary>
 
@@ -239,9 +198,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Ironmane Overlord-Extra crit when HP below 50% — 5%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -256,9 +213,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Ironmane Overlord-Extra damage reduction when HP below 50% — 5%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -273,9 +228,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Ironmane Overlord-Wild Burst-Base crit increase — Crit rate increased by 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -291,9 +244,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -304,9 +255,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -320,9 +269,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -333,9 +280,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

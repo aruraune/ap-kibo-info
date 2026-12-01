@@ -21,9 +21,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   - then applies element `520174005`
   - then applies element `520174005`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -34,9 +32,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -47,9 +43,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] Effect - Fire Attribute Damage Increase — 0.3% + (0.18% per 100 own Tuning Strength), up to 3%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | min(300, 30 + 18% of base MASTERY[4] of source) |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -66,9 +60,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   - then applies element `520174009`
   - then applies element `520174006`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -79,9 +71,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] buff display (1-3 stacks)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -96,9 +86,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   - then applies element `520174010`
   - then applies element `520174007`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -109,9 +97,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] buff display (4-6 stacks)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -122,9 +108,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bond - remove buff display (1-3 stacks)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -141,9 +125,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   - then applies element `520174011`
   - then applies element `520174008`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -154,9 +136,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] buff display (7-9 stacks)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -167,9 +147,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bond - remove buff display (4-6 stacks)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -185,9 +163,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[520174004]>8,10000,0)`
   - then applies element `520174012`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -198,9 +174,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond Formed] buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -211,9 +185,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond Formed!] Effect - Fire Attribute Damage Increase — 5%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -228,9 +200,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   - then applies element `520174005`
   - then applies element `520174005`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -244,9 +214,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   - then applies element `520174022`
   - then applies element `520174026`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -257,9 +225,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond Formed] tail visual - Qihua Spirit Fox*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -270,9 +236,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bond - bond-formed switch ultimate sub-skill - Qihua Spirit Fox — Switch to enhanced form*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

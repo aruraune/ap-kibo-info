@@ -21,9 +21,7 @@ After gaining a Mark, increases this Kibo's EX DMG by 31.2% for 15s. Does not st
   - condition 8 with param 41
   - then applies element `532055002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -34,9 +32,7 @@ After gaining a Mark, increases this Kibo's EX DMG by 31.2% for 15s. Does not st
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Overlimit damage bonus increased by 60% for 15s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 31.2% |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 

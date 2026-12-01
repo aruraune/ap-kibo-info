@@ -20,9 +20,7 @@ After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and part
   - then applies element `510132202`
   - then applies element `510132202`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -33,9 +31,7 @@ After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and part
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Self and partner gain minor Wind damage increase for 8s;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | 900 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 

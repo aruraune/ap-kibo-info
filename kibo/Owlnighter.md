@@ -164,40 +164,6 @@ Attacks enemies for Dark DMG and increases their Dark DMG Taken.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (long duration)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600016` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Dark attribute resonance — Self*
 
@@ -291,6 +257,12 @@ Attacks enemies for Dark DMG and increases their Dark DMG Taken.
 
   </details>
 
+<details><summary>visual-only effects (2)</summary>
+
+`600014` Fx, `600016` Fx
+
+</details>
+
 ## Skills
 
 ### Dark Shot — Skill
@@ -314,23 +286,6 @@ Summons an array of dark lasers above the enemy, dealing Dark DMG.
 **Cooldown in battle:** 18 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (extremely strong and extremely long)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600021` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Grand Railgun Explosion Damage — 20% ATK*
@@ -361,22 +316,11 @@ Summons an array of dark lasers above the enemy, dealing Dark DMG.
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill freeze (extremely long)*
+<details><summary>visual-only effects (2)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600021` Fx, `600027` FreezeFrame
 
-  <details><summary>raw data</summary>
-
-  element `600027` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
+</details>
 
 ### Shadow Barrage — Skill
 
@@ -429,22 +373,11 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600014` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -522,9 +455,7 @@ Dismounts on activation. Leaps high and crashes down at the target location, dea
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -535,9 +466,7 @@ Dismounts on activation. Leaps high and crashes down at the target location, dea
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -548,9 +477,7 @@ Dismounts on activation. Leaps high and crashes down at the target location, dea
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Mount] Owlnighter Night Cat Owl Shadow Slam Damage — 10%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 977.3% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -562,38 +489,10 @@ Dismounts on activation. Leaps high and crashes down at the target location, dea
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (long duration)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600016` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -604,9 +503,7 @@ Dismounts on activation. Leaps high and crashes down at the target location, dea
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -619,9 +516,7 @@ Dismounts on activation. Leaps high and crashes down at the target location, dea
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -630,6 +525,12 @@ Dismounts on activation. Leaps high and crashes down at the target location, dea
   duration: formula 5 `A` (ms)
 
   </details>
+
+<details><summary>visual-only effects (2)</summary>
+
+`600014` Fx, `600016` Fx
+
+</details>
 
 ## World / fixed-slot skills
 
@@ -718,9 +619,7 @@ When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-e
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>8000,1,0)`
   - then applies element `510120402`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -731,9 +630,7 @@ When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-e
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 20% chance to deal additional 10% ATK non-elemental damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 46% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 

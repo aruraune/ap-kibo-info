@@ -23,9 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -67,9 +63,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Energy Orb Rework - damage — 12.5% - Wood attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 12.5% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,18 +73,11 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Spore Spread — Arena Special Skill
 
@@ -108,9 +95,7 @@ Grants allied Kibo on the field effects that continuously restore HP and Energy.
   *Developer note (machine-translated): [Arena] Popoty Guard Buff - Heal Trigger*
   - then applies element `500357005`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 12.1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -121,9 +106,7 @@ Grants allied Kibo on the field effects that continuously restore HP and Energy.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Popoty Guard buff - recovery*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 0.2% of current Max HP[0] of target |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -139,9 +122,7 @@ Grants allied Kibo on the field effects that continuously restore HP and Energy.
   *Developer note (machine-translated): [Arena] Popoty Guard Buff - Energy Restore Trigger*
   - then applies element `500357008`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 12.1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -152,9 +133,7 @@ Grants allied Kibo on the field effects that continuously restore HP and Energy.
 - **Sp** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Popoty Guard buff - energy regen*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 400% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 
@@ -169,9 +148,7 @@ Grants allied Kibo on the field effects that continuously restore HP and Energy.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -182,9 +159,7 @@ Grants allied Kibo on the field effects that continuously restore HP and Energy.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -197,9 +172,7 @@ Grants allied Kibo on the field effects that continuously restore HP and Energy.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -224,9 +197,7 @@ Increases the ATK of allied Kibo on the field.
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fluffy Cloud - Passive Attack Buff Aura*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -237,9 +208,7 @@ Increases the ATK of allied Kibo on the field.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fluffcloud - passive attack boost — Attack +20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 12% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

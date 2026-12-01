@@ -23,9 +23,7 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Fireball (Dark) - damage — 20% - Dark - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame bullet (Dark attribute) - damage — 160%-Dark attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Repeatedly pounces on enemies and slams them, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Owlnighter Night Cat Owl Shadow Slam Damage — 257%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 247% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -96,9 +90,7 @@ Repeatedly pounces on enemies and slams them, dealing Dark DMG.
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Owlnighter - Knockback*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.25 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -109,9 +101,7 @@ Repeatedly pounces on enemies and slams them, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Owlnighter Night Cat Owl Shadow Slam Finishing Follow-up — 257%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 18% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -139,9 +129,7 @@ While on-field, increases CRIT Rate of allied Kibo on the field. While off-field
   *Developer note (machine-translated): [Arena] While On Field, Allied Kibo Crit Rate Increased*
   - then applies element `510355002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -152,9 +140,7 @@ While on-field, increases CRIT Rate of allied Kibo on the field. While off-field
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Nightfall — On-field Kibo Crit Increased*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -165,9 +151,7 @@ While on-field, increases CRIT Rate of allied Kibo on the field. While off-field
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Nightfall - All Kibo Crit Rate +20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 1 s | 2000 |
+  duration: 1 · amount: 1 s
 
   <details><summary>raw data</summary>
 
@@ -182,9 +166,7 @@ While on-field, increases CRIT Rate of allied Kibo on the field. While off-field
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

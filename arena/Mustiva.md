@@ -23,9 +23,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Water Attribute) - Damage — 160% - Water Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Deals Water DMG to enemies multiple times.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Master Billiver - Exclusive 2 - Torrent Combo - first two hits — 84%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 88% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -93,64 +87,10 @@ Deals Water DMG to enemies multiple times.
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Master Waver - Exclusive 1 - Torrent Combo - freeze frame — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500263014` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Master Waver - Exclusive 2 screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500263015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Master Waver - Exclusive 1 - Torrent Combo - freeze frame — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500263018` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Master Waver - Exclusive 2 screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500263017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Master Billiver - Exclusive 2 - Torrent Combo - ground slam damage — 70%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 205% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -162,38 +102,10 @@ Deals Water DMG to enemies multiple times.
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Master Waver - Exclusive 1 - Torrent Combo - freeze frame — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500263019` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Master Waver - Exclusive 2 screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500263016` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Master Billiver - Exclusive 2 - Torrent Combo final hit damage — 70%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 239% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -208,15 +120,19 @@ Deals Water DMG to enemies multiple times.
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Beaver Master - Knockback*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.25 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
   element `500263042` (ConfigTDisplacementElementParams) · combineType Cover, elementType DisplacementElement
 
   </details>
+
+<details><summary>visual-only effects (6)</summary>
+
+`500263014` FreezeFrame, `500263015` Fx, `500263018` FreezeFrame, `500263017` Fx, `500263019` FreezeFrame, `500263016` Fx
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -235,9 +151,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
   - condition 7 with param 500004036
   - then applies element `510200984`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -248,9 +162,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Water Rock Guard - consume Wet state*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -263,9 +175,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Wet state*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -276,9 +186,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Master Billiver - Ripple Water Ring - heal — 39% ATK*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 60% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -293,9 +201,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Master Billiver - Ripple Water Ring - damage — 216% damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 120% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -310,9 +216,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Master Waver - Ripple secondary water ring - damage — 10% damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 25% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -325,9 +229,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Master Waver - Ripple secondary water ring - healing — Restore HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 11% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 

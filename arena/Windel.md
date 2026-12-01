@@ -23,9 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Conjures a tornado at the enemy's location, pulling in nearby enemies and dealin
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -92,9 +86,7 @@ Conjures a tornado at the enemy's location, pulling in nearby enemies and dealin
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -107,9 +99,7 @@ Conjures a tornado at the enemy's location, pulling in nearby enemies and dealin
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -122,9 +112,7 @@ Conjures a tornado at the enemy's location, pulling in nearby enemies and dealin
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): pull displacement*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -135,9 +123,7 @@ Conjures a tornado at the enemy's location, pulling in nearby enemies and dealin
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Tempest - exclusive 2 - Gale Spiral — 17%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 79% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -165,9 +151,7 @@ When this Kibo's Special Skill hits an enemy, restores Energy to allied Kibo on 
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -178,9 +162,7 @@ When this Kibo's Special Skill hits an enemy, restores Energy to allied Kibo on 
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -194,9 +176,7 @@ When this Kibo's Special Skill hits an enemy, restores Energy to allied Kibo on 
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -207,9 +187,7 @@ When this Kibo's Special Skill hits an enemy, restores Energy to allied Kibo on 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -224,9 +202,7 @@ When this Kibo's Special Skill hits an enemy, restores Energy to allied Kibo on 
   - condition 8 with param 310
   - then applies element `510201284`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -237,9 +213,7 @@ When this Kibo's Special Skill hits an enemy, restores Energy to allied Kibo on 
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Tempest - energy regen*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 1000% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 
@@ -254,9 +228,7 @@ When this Kibo's Special Skill hits an enemy, restores Energy to allied Kibo on 
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): HP increased by 30%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 30% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -271,9 +243,7 @@ When this Kibo's Special Skill hits an enemy, restores Energy to allied Kibo on 
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `5102103`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 114.514 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -284,9 +254,7 @@ When this Kibo's Special Skill hits an enemy, restores Energy to allied Kibo on 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Self exits field — 200%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 200% of current Max HP[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -301,9 +269,7 @@ When this Kibo's Special Skill hits an enemy, restores Energy to allied Kibo on 
   - condition 6 with param 206
   - then applies element `51020079`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 114.514 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -314,9 +280,7 @@ When this Kibo's Special Skill hits an enemy, restores Energy to allied Kibo on 
 - **SPEED_RATIO flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Twisting Cyclone 3 — Movement speed reduced by 60%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 4 s | -6000 |
+  duration: 1 · amount: 4 s
 
   <details><summary>raw data</summary>
 
@@ -329,9 +293,7 @@ When this Kibo's Special Skill hits an enemy, restores Energy to allied Kibo on 
 - **WIND_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Tempest - Wind Erosion - Wind RES down*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -600 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 

@@ -21,9 +21,7 @@ When this Kibo deals DMG, has a 5% chance to reduce enemy DEF by 17% for 10s.
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>9500,1,0)`
   - then applies element `536003002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -34,9 +32,7 @@ When this Kibo deals DMG, has a 5% chance to reduce enemy DEF by 17% for 10s.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Defense decreases by 10%, lasts 10s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -17% |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 

@@ -19,9 +19,7 @@ After using a Kibo Special Skill, reduces ATK by 1.5% for 8s.
 - **ATK +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - ATK% +X — Light Red*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -1.5% |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 

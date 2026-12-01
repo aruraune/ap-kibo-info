@@ -23,9 +23,7 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Increases this Kibo's CRIT Rate, then slashes ahead repeatedly, dealing Lightnin
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Spinning Slash Damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 135% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -93,38 +87,10 @@ Increases this Kibo's CRIT Rate, then slashes ahead repeatedly, dealing Lightnin
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Spinning Slash Damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 146% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -139,9 +105,7 @@ Increases this Kibo's CRIT Rate, then slashes ahead repeatedly, dealing Lightnin
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Spinning Slash Damage Final Hit — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 166% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -153,38 +117,10 @@ Increases this Kibo's CRIT Rate, then slashes ahead repeatedly, dealing Lightnin
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (long)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600026` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Chainsaw Mantis - Crit Rate Boost During Exclusive — 15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 4 s | 2000 |
+  duration: 1 · amount: 4 s
 
   <details><summary>raw data</summary>
 
@@ -195,6 +131,12 @@ Increases this Kibo's CRIT Rate, then slashes ahead repeatedly, dealing Lightnin
   Lv1: valueParam `1#2000\|2#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (4)</summary>
+
+`600024` FreezeFrame, `600014` Fx, `600026` FreezeFrame, `600015` Fx
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -212,9 +154,7 @@ This Kibo gains a shield when it lands a critical hit.
   *Developer note (machine-translated): [Arena] Chainsaw Mantis - crit trigger — Apply shield to self;*
   - then applies element `510200702`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -225,9 +165,7 @@ This Kibo gains a shield when it lands a critical hit.
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Chainsaw Mantis - Trait Shield — 2% Max HP*
 
-  | Lv | duration | shield |
-  |---|---|---|
-  | 1 | 10 s | 8% of current Max HP[0] of self |
+  duration: 1 · shield: 10 s
 
   <details><summary>raw data</summary>
 

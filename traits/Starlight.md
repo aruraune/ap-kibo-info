@@ -17,9 +17,7 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight (small) - encapsulation — Contains 3 buffs*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -30,9 +28,7 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 1 — Hang bell effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -46,9 +42,7 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
   - then applies element `520180006`
   - then applies element `500117007`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -59,9 +53,7 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 2 — Hang bell effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -72,9 +64,7 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Clear effect — Charge 2 dispels Charge 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -87,9 +77,7 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive skill switches to tier 2 — Permanent*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -103,9 +91,7 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
   - then applies element `520180007`
   - then applies element `500117008`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -116,9 +102,7 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 3 — Hang bell effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -129,9 +113,7 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Clear effect — Charge 3 dispels Charge 2*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -144,9 +126,7 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive skill switches to tier 3 — Permanent*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 

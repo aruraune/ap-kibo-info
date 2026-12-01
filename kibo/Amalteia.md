@@ -408,9 +408,7 @@ Water Element Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -475,9 +473,7 @@ Light Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -534,9 +530,7 @@ All allies become immune to "Laceration" and "Poison".
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ancient Bloodline — All allies immune to bleed and poison effects.*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -569,9 +563,7 @@ Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% fo
   - then applies element `510160703`
   - then applies element `510160703`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -582,9 +574,7 @@ Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% fo
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Water-attribute allies' damage increased — 0.7%, max 7%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 5 s | 70 |
+  duration: 1 · amount: 5 s
 
   <details><summary>raw data</summary>
 
@@ -599,9 +589,7 @@ Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% fo
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Light-attribute allies' damage increased — 0.7%, max 7%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 5 s | 70 |
+  duration: 1 · amount: 5 s
 
   <details><summary>raw data</summary>
 

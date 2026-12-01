@@ -23,9 +23,7 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Fireball (Dark) - damage — 20% - Dark - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame bullet (Dark attribute) - damage — 160%-Dark attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Releases a sound wave that deals Dark DMG to enemies and increases the Dark DMG 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 Surging Sound Wave continuous attack*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 63% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -96,9 +90,7 @@ Releases a sound wave that deals Dark DMG to enemies and increases the Dark DMG 
 - **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Reduce dark attribute defense — Dark attribute defense reduced, lasts 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | -2000 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -125,9 +117,7 @@ While on-field, increases Energy Recovery Efficiency of allied Dark Kibo. While 
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Surprise Attack - (Opening) Restores energy per second while in hand — 30 points per second, lasting 10s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 20 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -141,9 +131,7 @@ While on-field, increases Energy Recovery Efficiency of allied Dark Kibo. While 
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -154,9 +142,7 @@ While on-field, increases Energy Recovery Efficiency of allied Dark Kibo. While 
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -170,9 +156,7 @@ While on-field, increases Energy Recovery Efficiency of allied Dark Kibo. While 
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -183,9 +167,7 @@ While on-field, increases Energy Recovery Efficiency of allied Dark Kibo. While 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -199,9 +181,7 @@ While on-field, increases Energy Recovery Efficiency of allied Dark Kibo. While 
   *Developer note (machine-translated): [Arena] Cheshabat - Energy Fullness - Energy regen trigger — While on field, continuously increases energy regen efficiency for all Dark attribute allied Kibo*
   - then applies element `510181001`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -212,9 +192,7 @@ While on-field, increases Energy Recovery Efficiency of allied Dark Kibo. While 
 - **SPGETUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Smiling Bat - Energy Fullness - energy regen boost effect — Energy regen efficiency increased 43%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 1.5 s | 0.2 |
+  duration: 1 · amount: 1.5 s
 
   <details><summary>raw data</summary>
 

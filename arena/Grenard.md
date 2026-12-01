@@ -20,25 +20,10 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flying Leaf - damage — 20% - Wood attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -47,6 +32,12 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
   damage: formula 101 `(self.ATK[0]*A)/10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ## Stone Throw — Skill
 
@@ -65,9 +56,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -92,9 +81,7 @@ Fires wheat seeds, restoring Energy and HP to nearby allied Kibo. Also grants on
 - **SPR_SEC_BACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Graintarg - Increase Off-field Energy Regen*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -107,9 +94,7 @@ Fires wheat seeds, restoring Energy and HP to nearby allied Kibo. Also grants on
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Grenard - HP recovery — Percentage-based fixed healing*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 2% of current Max HP[0] of target |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -124,9 +109,7 @@ Fires wheat seeds, restoring Energy and HP to nearby allied Kibo. Also grants on
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Grenard - energy gain*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 1800% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 
@@ -141,9 +124,7 @@ Fires wheat seeds, restoring Energy and HP to nearby allied Kibo. Also grants on
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Immunity Buff — Immune to the energy element of its own ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 2.5 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -156,9 +137,7 @@ Fires wheat seeds, restoring Energy and HP to nearby allied Kibo. Also grants on
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Grainy - Increase Energy*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 2000% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 
@@ -171,9 +150,7 @@ Fires wheat seeds, restoring Energy and HP to nearby allied Kibo. Also grants on
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Grainy - Restore HP — Percentage-based fixed healing*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current Max HP[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -199,9 +176,7 @@ While on-field, periodically restores Deployment Cost.
   *Developer note (machine-translated): [Arena] Rookie - while on the field, restore action points every 15s*
   - then applies element `510200245`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -212,9 +187,7 @@ While on-field, periodically restores Deployment Cost.
 - **Change Ki Bo Versus Cost** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Rookie - restore action points — Immediately gain 1 COST*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -225,9 +198,7 @@ While on-field, periodically restores Deployment Cost.
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Graintarg - Max HP increased by 15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

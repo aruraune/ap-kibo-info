@@ -23,9 +23,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Water Attribute) - Damage — 160% - Water Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Attacks repeatedly while moving forward, dealing Water DMG to enemies in its pat
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 2 Bluda Charge — 20%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 130% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -93,25 +87,10 @@ Attacks repeatedly while moving forward, dealing Water DMG to enemies in its pat
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 2 Blue Feather Charge finisher — 20%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 165% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -123,25 +102,10 @@ Attacks repeatedly while moving forward, dealing Water DMG to enemies in its pat
 
   </details>
 
-- **Freeze Frame** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Freeze frame*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500187004` (ConfigTFreezeFrameElementParams) · combineType Cover, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 2 Blue Feather Charge finisher 2 — 20%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 180% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -153,27 +117,12 @@ Attacks repeatedly while moving forward, dealing Water DMG to enemies in its pat
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (long duration)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600016` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Blue Signa - add attack boost to Water characters*
   - condition 10 with param 64
   - then applies element `500187010`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.5 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -184,9 +133,7 @@ Attacks repeatedly while moving forward, dealing Water DMG to enemies in its pat
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack buff 2 — Attack increased by [3.20%] for 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 3.2% |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -195,6 +142,12 @@ Attacks repeatedly while moving forward, dealing Water DMG to enemies in its pat
   amount: formula 3 `A/10000`
 
   </details>
+
+<details><summary>visual-only effects (3)</summary>
+
+`600014` Fx, `500187004` FreezeFrame, `600016` Fx
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -211,9 +164,7 @@ Increases this Kibo's Water DMG and reduces Fire DMG taken.
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Blue Signa - add water damage — Water attribute damage increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -228,9 +179,7 @@ Increases this Kibo's Water DMG and reduces Fire DMG taken.
 - **FIRE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Blue Signa - add fire resistance — Fire attribute resistance increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

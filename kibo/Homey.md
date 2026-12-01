@@ -90,40 +90,6 @@ Deals Lightning DMG to enemies and grants all allies 1 Lightning Mark.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Chiko freeze frame (short) — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500129006` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
@@ -282,6 +248,12 @@ Deals Lightning DMG to enemies and grants all allies 1 Lightning Mark.
 
   </details>
 
+<details><summary>visual-only effects (2)</summary>
+
+`600015` Fx, `500129006` FreezeFrame
+
+</details>
+
 ## Skills
 
 ### Summon Lightning — Skill
@@ -305,23 +277,6 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
 **Cooldown in battle:** 4 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Falling Thunder - damage — 8%*
@@ -351,6 +306,12 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
   Lv5: valueParam `1#2190\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ### Electric Shock — Skill
 
@@ -563,9 +524,7 @@ Critical hits inflict "Laceration" on enemies, dealing Non-elemental DMG equal t
   *Developer note (machine-translated): Blade Tail — On crit, apply Bleed to the target, dealing 20% of ATK as non-elemental true damage, lasting 15s, stacking up to 3 times;*
   - then applies element `14003`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -576,9 +535,7 @@ Critical hits inflict "Laceration" on enemies, dealing Non-elemental DMG equal t
 - **Dot Damage** · re-apply: stack (叠加)
   *Developer note (machine-translated): Dot Damage Universal Bleed*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
+  duration: 1 · damage: 30 s
 
   <details><summary>raw data</summary>
 

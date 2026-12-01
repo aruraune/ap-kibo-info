@@ -20,9 +20,7 @@ After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (ma
   - then applies element `510131302`
   - then applies element `510131302`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -33,9 +31,7 @@ After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (ma
 - **ATK +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Allied units gain ATK increased by 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 2% |
+  duration: 1 · amount: 24 s
 
   <details><summary>raw data</summary>
 

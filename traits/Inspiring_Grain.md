@@ -22,9 +22,7 @@ When using a Kibo Special Skill, heals this Kibo and partner for 15% of their Ma
   - then applies element `510140503`
   - then applies element `510140502`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -35,9 +33,7 @@ When using a Kibo Special Skill, heals this Kibo and partner for 15% of their Ma
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Partner and self restore 25% Max HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 15% of current Max HP[0] of target |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +48,7 @@ When using a Kibo Special Skill, heals this Kibo and partner for 15% of their Ma
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): and gain +10% Crit Rate for 5s;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 5 s | 400 |
+  duration: 1 · amount: 5 s
 
   <details><summary>raw data</summary>
 

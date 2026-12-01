@@ -101,40 +101,6 @@ Charges forward continuously, dealing Lightning DMG to enemies and increasing al
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Exclusive 1 - Wild Charge Freeze — Freeze on hit*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500057002` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Exclusive 1-Lightning damage increased (Overlimit)*
 
@@ -236,6 +202,12 @@ Charges forward continuously, dealing Lightning DMG to enemies and increasing al
 
   </details>
 
+<details><summary>visual-only effects (2)</summary>
+
+`500057002` FreezeFrame, `600014` Fx
+
+</details>
+
 ## Skills
 
 ### Lightning Beam — Skill
@@ -289,22 +261,11 @@ Fires 1 thin lightning beam, dealing Lightning DMG to enemies hit.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ### Summon Lightning — Skill
 
@@ -327,23 +288,6 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
 **Cooldown in battle:** 4 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Falling Thunder - damage — 8%*
@@ -373,6 +317,12 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
   Lv5: valueParam `1#2190\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -496,9 +446,7 @@ Earth Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -555,9 +503,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -572,9 +518,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -589,9 +533,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **EARTH_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -606,9 +548,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **WOOD_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -623,9 +563,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **ICE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -640,9 +578,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -657,9 +593,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -674,9 +608,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -691,9 +623,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -708,9 +638,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **NORMAL_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

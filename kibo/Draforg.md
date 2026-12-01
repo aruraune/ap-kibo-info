@@ -149,23 +149,6 @@ Repeatedly attacks enemies, dealing Fire DMG.
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Flamethrower freeze frames — 2 frames*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500765058` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Flamethrower damage — 5% Attack*
 
@@ -192,23 +175,6 @@ Repeatedly attacks enemies, dealing Fire DMG.
   Lv4: valueParam `1#61080\|2#0`
 
   Lv5: valueParam `1#67870\|2#0`
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Flamethrower freeze frames — 2 frames*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500765067` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -299,56 +265,11 @@ Repeatedly attacks enemies, dealing Fire DMG.
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Freeze Frame - 8/4 — 8-frame freeze/4 follow-up frames*
+<details><summary>visual-only effects (5)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`500765058` FreezeFrame, `500765067` FreezeFrame, `500765061` FreezeFrame, `500765062` Fx, `500765071` Fx
 
-  <details><summary>raw data</summary>
-
-  element `500765061` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500765062` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500765071` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Skills
 
@@ -373,23 +294,6 @@ Launches a small homing Fireball that deals Fire DMG.
 **Cooldown in battle:** 4 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Small Fireball Triple - damage — 35% - fire attribute - magic*
@@ -503,6 +407,12 @@ Launches a small homing Fireball that deals Fire DMG.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
+
 ### Meteorfall — Skill
 
 <img src="../img/skill/tex_icon_petskill_501015_1.png" width="48" alt="">
@@ -524,40 +434,6 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 **Cooldown in battle:** 10 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `308111015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Meteor - Explosion Damage — 35%*
@@ -617,6 +493,12 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
   </details>
 
+<details><summary>visual-only effects (2)</summary>
+
+`600015` Fx, `308111015` Fx
+
+</details>
+
 ## Co-op Attack
 
 ### Draforg's Sturdy Wings — Co-op Attack
@@ -640,40 +522,6 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 **Cooldown in battle:** 5 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Pet] Ultimate frame freeze — 4-frame freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500765054` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Pet] Ultimate screen shake — Ultimate screen shake X 14 ~0.8*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500765055` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Pet] Combined Attack Skill (Break) Damage — 10%*
@@ -704,22 +552,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Exclusive 1 - Spirit Dragon Swirling Water - Big screen shake*
+<details><summary>visual-only effects (3)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`500765054` FreezeFrame, `500765055` Fx, `500765031` Fx
 
-  <details><summary>raw data</summary>
-
-  element `500765031` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## World / fixed-slot skills
 
@@ -738,9 +575,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -827,9 +662,7 @@ At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus d
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `520169004`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -840,9 +673,7 @@ At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus d
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): -18 Damage Bonus*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -1800 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -857,9 +688,7 @@ At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus d
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive skill damage increased by 60%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 5400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -888,9 +717,7 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dragon Bloodline — Attack and HP increased by 20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 4.7% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -905,9 +732,7 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 - **MAXHP +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dragon Bloodline — Attack and HP increased by 20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 4.7% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -922,9 +747,7 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dragon Bloodline — Defense increased by 20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 4.7% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

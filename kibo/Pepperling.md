@@ -165,23 +165,6 @@ Deals Fire DMG to enemies and increases their Fire DMG Taken.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
@@ -237,6 +220,12 @@ Deals Fire DMG to enemies and increases their Fire DMG Taken.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
+
 ## Skills
 
 ### Floating Fireball — Skill
@@ -260,23 +249,6 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
 **Cooldown in battle:** 1 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon Small Fireball - Damage — 35% - fire attribute - magic*
@@ -307,6 +279,12 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
+
 ### Meteor Smash — Skill
 
 <img src="../img/skill/tex_icon_petskill_501015_1.png" width="48" alt="">
@@ -328,40 +306,6 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 **Cooldown in battle:** 6 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `308111015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon Meteor - Explosion Damage — 35%*
@@ -391,6 +335,12 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
   Lv5: valueParam `1#10490\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (2)</summary>
+
+`600015` Fx, `308111015` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -462,9 +412,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -557,9 +505,7 @@ Gaining a Mark restores 1 Energy to this Kibo.
   - condition 8 with param 41
   - then applies element `510150202`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -570,9 +516,7 @@ Gaining a Mark restores 1 Energy to this Kibo.
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Restore 5 energy*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 100% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 

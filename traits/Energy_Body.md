@@ -17,9 +17,7 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
 - **SPGETUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -36,9 +34,7 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
   - then applies element `510130201`
   - then applies element `510130201`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 

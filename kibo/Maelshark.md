@@ -116,23 +116,6 @@ Attacks enemies, dealing Water DMG and granting all allies 1 Water Mark. While "
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1 - Stealth Burst - Slash — 70%*
 
@@ -159,23 +142,6 @@ Attacks enemies, dealing Water DMG and granting all allies 1 Water Mark. While "
   Lv4: valueParam `1#48860\|2#0\|7#10000`
 
   Lv5: valueParam `1#54290\|2#0\|7#10000`
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500295106` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -317,6 +283,12 @@ Attacks enemies, dealing Water DMG and granting all allies 1 Water Mark. While "
   duration: formula 5 `A` (ms)
 
   </details>
+
+<details><summary>visual-only effects (2)</summary>
+
+`600014` Fx, `500295106` FreezeFrame
+
+</details>
 
 ## Skills
 
@@ -546,9 +518,7 @@ Glows red-hot, dealing {0} of ATK as Fire DMG to enemies hit. Increases this Kib
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mount - Encapsulation*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 20 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -559,9 +529,7 @@ Glows red-hot, dealing {0} of ATK as Fire DMG to enemies hit. Increases this Kib
 - **PER_SPEED_SWIM flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mount - Speed-up*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -574,9 +542,7 @@ Glows red-hot, dealing {0} of ATK as Fire DMG to enemies hit. Increases this Kib
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mount - Collision*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 999.999 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -587,9 +553,7 @@ Glows red-hot, dealing {0} of ATK as Fire DMG to enemies hit. Increases this Kib
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -597,25 +561,10 @@ Glows red-hot, dealing {0} of ATK as Fire DMG to enemies hit. Increases this Kib
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mount - Damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 1221.6% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -626,6 +575,12 @@ Glows red-hot, dealing {0} of ATK as Fire DMG to enemies hit. Increases this Kib
   Lv1: valueParam `1#122160\|2#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ## World / fixed-slot skills
 
@@ -646,9 +601,7 @@ Water Element Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -711,9 +664,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -772,9 +723,7 @@ id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
   - then applies element `520168002`
   - then applies element `520168004`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -786,9 +735,7 @@ id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
   *Developer note (machine-translated): Slow Burn - trigger 1 — Triggers at 20s*
   - then applies element `520168003`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -799,9 +746,7 @@ id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Slow Burn-Effect 1 — Crit rate increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -818,9 +763,7 @@ id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
   - then applies element `520168005`
   - then applies element `520168006`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -831,9 +774,7 @@ id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Slow Burn - Effect 2 — Crit rate increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -848,9 +789,7 @@ id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Slow Burn - clear effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

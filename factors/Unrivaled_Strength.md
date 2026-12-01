@@ -20,9 +20,7 @@ Each time this Kibo deals DMG, increases its Break Efficiency by an additional 3
   *Developer note (machine-translated): Ice Shatter — Each time damage is dealt, stack 10% break; stacks up to 5 times;*
   - then applies element `536027002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -33,9 +31,7 @@ Each time this Kibo deals DMG, increases its Break Efficiency by an additional 3
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Each time damage is dealt, stack 3% break; max 5 stacks;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 300 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 

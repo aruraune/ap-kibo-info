@@ -26,9 +26,7 @@ Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% c
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → always passes (Z = 0)
   - then applies element `533810002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -39,9 +37,7 @@ Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% c
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor effect - character ultimate - remaining cooldown % - X — Flash*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | -100% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 

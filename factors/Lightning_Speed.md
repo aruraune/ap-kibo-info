@@ -21,9 +21,7 @@ Increases this Kibo's ATK by 9% and Skill Cooldown Efficiency by 10%.
 - **CD_SKILL +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack +5%, Cooldown Reduction +5%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

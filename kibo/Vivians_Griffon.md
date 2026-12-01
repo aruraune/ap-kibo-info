@@ -75,9 +75,7 @@ Light Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -123,9 +121,7 @@ id `10900260` · JP パッシブスキル - エネルギー回復 · internal �
   *Developer note (machine-translated): Passive energy recovery 1 — Triggers every 0.1s, +0.055 points, full recovery in 181s*
   - then applies element `1300`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -136,9 +132,7 @@ id `10900260` · JP パッシブスキル - エネルギー回復 · internal �
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge per second, 0.55 sp — Triggers every 0.1s, +0.055 energy, full recovery in 181s*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 1.39% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 

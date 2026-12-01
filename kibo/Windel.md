@@ -77,23 +77,6 @@ Conjures a whirlwind that pulls in nearby enemies and deals Wind DMG. Also grant
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Self*
 
@@ -233,6 +216,12 @@ Conjures a whirlwind that pulls in nearby enemies and deals Wind DMG. Also grant
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
+
 ## Skills
 
 ### Breeze Shot — Skill
@@ -286,22 +275,11 @@ Fires a wind shot at the target, dealing Wind DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ### Wind Scattershot — Skill
 
@@ -407,22 +385,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Pet Blazing Flame Doll co-op skill (break) screen shake — Screen shake*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`500127010` Fx
 
-  <details><summary>raw data</summary>
-
-  element `500127010` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## World / fixed-slot skills
 
@@ -513,9 +480,7 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
 - **SPGETUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -532,9 +497,7 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
   - then applies element `510130201`
   - then applies element `510130201`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 

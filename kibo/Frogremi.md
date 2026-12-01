@@ -152,23 +152,6 @@ Continuously restores HP to all allies and restores Energy to Wind allies. Also 
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Self*
 
@@ -279,6 +262,12 @@ Continuously restores HP to all allies and restores Energy to Wind allies. Also 
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
+
 ## Skills
 
 ### Whirlwind Barrage — Skill
@@ -373,23 +362,6 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Falling Thunder - damage — 8%*
 
@@ -419,6 +391,12 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
+
 ## Co-op Attack
 
 ### Frogremi's Leap — Co-op Attack
@@ -442,23 +420,6 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 **Cooldown in battle:** 5 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Joint attack damage — Slash*
@@ -489,6 +450,12 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
+
 ## Mounted Skill
 
 ### Peaceful Companion — Mounted Skill
@@ -506,9 +473,7 @@ Passive: Enemies in the field do not initiate attacks against you while you are 
 - **Stealth** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mount skill - Not affected by aggro in the field*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -630,9 +595,7 @@ After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (ma
   - then applies element `510131302`
   - then applies element `510131302`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -643,9 +606,7 @@ After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (ma
 - **ATK +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Allied units gain ATK increased by 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 2% |
+  duration: 1 · amount: 24 s
 
   <details><summary>raw data</summary>
 

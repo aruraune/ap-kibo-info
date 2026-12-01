@@ -19,9 +19,7 @@ Reduces this Kibo's CRIT Rate and EX CRIT Rate by 2% and increases all allies' B
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit rate -5%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -34,9 +32,7 @@ Reduces this Kibo's CRIT Rate and EX CRIT Rate by 2% and increases all allies' B
 - **MASTERY_INC flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Overlimit crit -5%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -49,9 +45,7 @@ Reduces this Kibo's CRIT Rate and EX CRIT Rate by 2% and increases all allies' B
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): All team break efficiency +10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 600 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

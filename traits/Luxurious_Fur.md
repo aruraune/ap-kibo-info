@@ -22,9 +22,7 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
   - then applies element `510111102`
   - then applies element `510111103`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -35,9 +33,7 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit Damage increased by 15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 650 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -52,9 +48,7 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
 - **MASTERY_INC flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 🇰Overlimit crit increased by 15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 650 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -69,9 +63,7 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unaffected by abnormal status — Control immunity*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

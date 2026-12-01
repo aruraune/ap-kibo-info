@@ -116,23 +116,6 @@ Attacks enemies for Earth DMG and increases all allies' DEF.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Drill Mountain Lizard - Exclusive 2 - Earthquake Wave Small Screen Shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500052001` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Displacement - Push Away*
 
@@ -234,6 +217,12 @@ Attacks enemies for Earth DMG and increases all allies' DEF.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`500052001` Fx
+
+</details>
+
 ## Skills
 
 ### Multiple Ground Shakes — Skill
@@ -257,23 +246,6 @@ Generates waves to build up power, then releases a series of shockwaves that hit
 **Cooldown in battle:** 10 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Earthquake L2 - Slam Damage — 35% - Earth Attribute - Magic*
@@ -333,6 +305,12 @@ Generates waves to build up power, then releases a series of shockwaves that hit
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600012` Fx
+
+</details>
+
 ### Multi Rock Pillar — Skill
 
 <img src="../img/skill/tex_icon_petskill_506012_3.png" width="48" alt="">
@@ -354,23 +332,6 @@ Uses Rock Pillar Thrust 3 times in succession, dealing Earth DMG to enemies in r
 **Cooldown in battle:** 10 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ground Spike L2 - Damage — 35% - Earth Attribute - Magic*
@@ -400,6 +361,12 @@ Uses Rock Pillar Thrust 3 times in succession, dealing Earth DMG to enemies in r
   Lv5: valueParam `1#3500\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -473,9 +440,7 @@ Earth Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -561,9 +526,7 @@ While above 80% HP, reduces DMG Taken by 60%.
   *Developer note (machine-translated): Layered Keratin — When HP is above 80%, Damage Reduction increased by 200%.*
   - chance roll: formula 222 `IF(self.CURRENT_HEALTH/self.MAXHP[0]>Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]>8000/10000,1,0)`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -574,9 +537,7 @@ While above 80% HP, reduces DMG Taken by 60%.
 - **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Layered Keratin — When HP is above 80%, Damage Reduction increased by 200%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 6000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -593,9 +554,7 @@ While above 80% HP, reduces DMG Taken by 60%.
   - chance roll: formula 222 `IF(self.CURRENT_HEALTH/self.MAXHP[0]>Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]>8000/10000,1,0)`
   - then applies element `510110901`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -608,9 +567,7 @@ While above 80% HP, reduces DMG Taken by 60%.
   - chance roll: formula 211 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<8000/10000,1,0)`
   - then applies element `510110904`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -621,9 +578,7 @@ While above 80% HP, reduces DMG Taken by 60%.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): When HP is above 80%, damage reduction increased by 200%.*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

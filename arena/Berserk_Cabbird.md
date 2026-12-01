@@ -57,22 +57,11 @@ Fires a Spiritwood Shot at the target, dealing Wood DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Dancing Leaves — Skill
 
@@ -163,22 +152,11 @@ Continuously fires leaves into a rectangular area ahead, dealing Wood DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Leafwing Flurry — Arena Special Skill
 
@@ -228,23 +206,6 @@ Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
   Lv4: valueParam `1#21880\|2#0\|7#10000`
 
   Lv5: valueParam `1#24310\|2#0\|7#10000`
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Exclusive 1 - Chick Flies, Leaves Leap screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500024113` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -357,3 +318,9 @@ Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
   amount: formula 5 `A`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`500024113` Fx
+
+</details>

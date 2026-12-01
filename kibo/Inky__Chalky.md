@@ -301,22 +301,11 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600014` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ### Ghostfire Orb — Skill
 
@@ -339,23 +328,6 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
 **Cooldown in battle:** 3 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (very weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600051` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Will-o'-Wisp - damage — 35% - Dark attribute - Magic*
@@ -478,6 +450,12 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
   Lv5: valueParam `1#440\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600051` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -617,9 +595,7 @@ Increases all allies' CRIT Rate by 9.5%.
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ghostfire — Whole team crit rate +10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 950 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

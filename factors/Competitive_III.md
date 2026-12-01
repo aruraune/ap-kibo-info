@@ -23,9 +23,7 @@ Increases this Kibo's ATK by 300.
 - **ATK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fighter III — Attack +300*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 300 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

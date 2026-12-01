@@ -378,23 +378,6 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Universal Combo screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600011` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
@@ -424,6 +407,12 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600011` Fx
+
+</details>
+
 ## Mounted Skill
 
 ### Blessing of Tidal Rain — Mounted Skill
@@ -447,9 +436,7 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Incre
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -460,9 +447,7 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Incre
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -473,9 +458,7 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Incre
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -488,9 +471,7 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Incre
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -503,9 +484,7 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Incre
 - **Buff** · re-apply: block (阻挡)
   *Developer note (machine-translated): Mount Kaea - Healing received bonus, defense bonus*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -516,9 +495,7 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Incre
 - **SUFFER_HEALUP flat +** · re-apply: block (阻挡)
   *Developer note (machine-translated): Kaea - healing received buff 1 — Healing received increased [10%], lasting 4s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 4 s | min(2700, 360 + 6.69% of base Max HP[4] of source) |
+  duration: 1 · amount: 4 s
 
   <details><summary>raw data</summary>
 
@@ -533,9 +510,7 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Incre
 - **DEF +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): Mount Kaea - physical defense buff 1 — Physical defense increased by [20%] of the caster, lasting 4s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 4 s | min(27, 3.6 + 0.000669 × base Max HP[4] of source)% |
+  duration: 1 · amount: 4 s
 
   <details><summary>raw data</summary>
 
@@ -550,9 +525,7 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Incre
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Kaea - Healing received bonus, defense bonus shield visual (no effect)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 3 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -579,9 +552,7 @@ Water Element Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -669,9 +640,7 @@ After using a Kibo Special Skill, increases Water DMG dealt by all allies by 2.9
   - then applies element `510130802`
   - then applies element `510130802`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -682,9 +651,7 @@ After using a Kibo Special Skill, increases Water DMG dealt by all allies by 2.9
 - **WATER_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): All-team water attribute damage increased by 2%, up to a maximum of 20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 290 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

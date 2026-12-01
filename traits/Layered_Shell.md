@@ -18,9 +18,7 @@ While above 80% HP, reduces DMG Taken by 60%.
   *Developer note (machine-translated): Layered Keratin — When HP is above 80%, Damage Reduction increased by 200%.*
   - chance roll: formula 222 `IF(self.CURRENT_HEALTH/self.MAXHP[0]>Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]>8000/10000,1,0)`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -31,9 +29,7 @@ While above 80% HP, reduces DMG Taken by 60%.
 - **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Layered Keratin — When HP is above 80%, Damage Reduction increased by 200%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 6000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -50,9 +46,7 @@ While above 80% HP, reduces DMG Taken by 60%.
   - chance roll: formula 222 `IF(self.CURRENT_HEALTH/self.MAXHP[0]>Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]>8000/10000,1,0)`
   - then applies element `510110901`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -65,9 +59,7 @@ While above 80% HP, reduces DMG Taken by 60%.
   - chance roll: formula 211 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<8000/10000,1,0)`
   - then applies element `510110904`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -78,9 +70,7 @@ While above 80% HP, reduces DMG Taken by 60%.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): When HP is above 80%, damage reduction increased by 200%.*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

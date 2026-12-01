@@ -23,9 +23,7 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Fireball (Dark) - damage — 20% - Dark - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -76,25 +72,10 @@ Hits enemies repeatedly for Dark DMG. The final hit deals additional DMG based o
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Combo - 1/4 - Base Damage — 10%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 55% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -106,25 +87,10 @@ Hits enemies repeatedly for Dark DMG. The final hit deals additional DMG based o
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Slam Damage — 25%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 87% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -136,25 +102,10 @@ Hits enemies repeatedly for Dark DMG. The final hit deals additional DMG based o
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Execute Damage — MIN(300%, 30% * Enemy Lost HP)*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | min(0, -33% of CURRENT_HEALTH of target + 33% of current Max HP[0] of target) |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -166,31 +117,11 @@ Hits enemies repeatedly for Dark DMG. The final hit deals additional DMG based o
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
+<details><summary>visual-only effects (5)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`600014` Fx, `600024` FreezeFrame, `600015` Fx, `600025` FreezeFrame, `600012` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Trait — Arena Trait
 
@@ -207,9 +138,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Night Watcher - Crit Rate Increase — 20%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -224,9 +153,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **ATK +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Night Watcher - Attack Increase — 20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -241,9 +168,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Night Watcher - HP Decrease 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -259,9 +184,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -272,9 +195,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -288,9 +209,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -301,9 +220,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

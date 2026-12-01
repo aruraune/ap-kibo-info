@@ -249,23 +249,6 @@ Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Water Bomb L2 - Water Bomb Damage — 35%*
 
@@ -294,6 +277,12 @@ Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
   Lv5: valueParam `1#1750\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
 
 ### Bubble — Skill
 
@@ -437,9 +426,7 @@ Water Element Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -527,9 +514,7 @@ Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% fo
   - then applies element `510151202`
   - then applies element `510151203`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -540,9 +525,7 @@ Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% fo
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): ATK up 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 1% |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -555,9 +538,7 @@ Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% fo
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Break efficiency up 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 300 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 

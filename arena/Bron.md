@@ -49,23 +49,6 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
 
@@ -85,6 +68,12 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
+
 ## Stone Throw — Skill
 
 <img src="../img/skill/tex_icon_petskill_506005_3.png" width="48" alt="">
@@ -102,9 +91,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -129,9 +116,7 @@ Lets out a short roar to Taunt nearby enemies, then charges the target. Stops on
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] 1-hit collision damage — Damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 86% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -146,9 +131,7 @@ Lets out a short roar to Taunt nearby enemies, then charges the target. Stops on
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] 1-hit ram damage — Damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 129% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -163,9 +146,7 @@ Lets out a short roar to Taunt nearby enemies, then charges the target. Stops on
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -176,9 +157,7 @@ Lets out a short roar to Taunt nearby enemies, then charges the target. Stops on
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -191,9 +170,7 @@ Lets out a short roar to Taunt nearby enemies, then charges the target. Stops on
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -206,9 +183,7 @@ Lets out a short roar to Taunt nearby enemies, then charges the target. Stops on
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Armored Charge - taunt — 6s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -223,9 +198,7 @@ Lets out a short roar to Taunt nearby enemies, then charges the target. Stops on
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] 1-hit ram damage — Damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 75% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -240,9 +213,7 @@ Lets out a short roar to Taunt nearby enemies, then charges the target. Stops on
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] 1-hit ram damage - multi-hit hit1 — Damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 75% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -271,9 +242,7 @@ After using a Kibo Special Skill, reduces this Kibo's DMG Taken.
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `510201374`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 999.999 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -284,9 +253,7 @@ After using a Kibo Special Skill, reduces this Kibo's DMG Taken.
 - **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Boulderbeast - Intimidate - damage reduction*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 5 s | 4000 |
+  duration: 1 · amount: 5 s
 
   <details><summary>raw data</summary>
 
@@ -301,9 +268,7 @@ After using a Kibo Special Skill, reduces this Kibo's DMG Taken.
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Boulderbeast - Rage Buildup - energy on hit taken*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 1000% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 

@@ -23,9 +23,7 @@ Increases this Kibo's Lightning DMG by 10%.
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Lightning Offensive I — Lightning DMG +5%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

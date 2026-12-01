@@ -23,9 +23,7 @@ Increases this Kibo's Dark DMG by 20%.
 - **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dark Offensive III — Dark DMG +15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

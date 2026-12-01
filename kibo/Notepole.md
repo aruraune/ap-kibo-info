@@ -122,23 +122,6 @@ Restores HP to all allies and Energy to Wind allies. Also grants all allies 1 Wi
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Self*
 
@@ -248,6 +231,12 @@ Restores HP to all allies and Energy to Wind allies. Also grants all allies 1 Wi
   element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
 
 ## Skills
 
@@ -428,23 +417,6 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Whirlwind Bullet - Explosion Damage — 17%-Wind attribute-Magic*
 
@@ -474,22 +446,11 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
+<details><summary>visual-only effects (2)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600012` Fx, `600025` FreezeFrame
 
-  <details><summary>raw data</summary>
-
-  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -544,22 +505,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet Combined Attack Skill (Break) Screen Shake — Screen shake*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`500368005` Fx
 
-  <details><summary>raw data</summary>
-
-  element `500368005` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## World / fixed-slot skills
 
@@ -675,9 +625,7 @@ After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (ma
   - then applies element `510131302`
   - then applies element `510131302`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -688,9 +636,7 @@ After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (ma
 - **ATK +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Allied units gain ATK increased by 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 2% |
+  duration: 1 · amount: 24 s
 
   <details><summary>raw data</summary>
 

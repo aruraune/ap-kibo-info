@@ -69,23 +69,6 @@ Creates a field of Wood energy that continuously restores HP to allies in range.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): 500046014*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500046014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
@@ -186,6 +169,12 @@ Creates a field of Wood energy that continuously restores HP to allies in range.
   Lv5: valueParam `1#140\|2#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`500046014` Fx
+
+</details>
 
 ## Skills
 
@@ -291,22 +280,11 @@ Fires 3 energy missiles, dealing Wood DMG to enemies.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -380,9 +358,7 @@ Wood Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -470,9 +446,7 @@ Increases this Kibo's ATK and DEF by 0.6% every 1s, up to 24%. This bonus ends w
   - then applies element `510140101`
   - then applies element `510140103`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -483,9 +457,7 @@ Increases this Kibo's ATK and DEF by 0.6% every 1s, up to 24%. This bonus ends w
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Photosynthesis — Increase ATK by 0.25% per second, up to 100%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 0.6% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -500,9 +472,7 @@ Increases this Kibo's ATK and DEF by 0.6% every 1s, up to 24%. This bonus ends w
 - **DEF +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Photosynthesis — Increase DEF by 0.25% per second, up to 100%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 0.6% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

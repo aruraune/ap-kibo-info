@@ -17,9 +17,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -34,9 +32,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -51,9 +47,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **EARTH_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -68,9 +62,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **WOOD_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -85,9 +77,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **ICE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -102,9 +92,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -119,9 +107,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -136,9 +122,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -153,9 +137,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -170,9 +152,7 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **NORMAL_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

@@ -57,22 +57,11 @@ Charges forward, dealing Lightning DMG to enemies in the area.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600014` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Lightning Strike — Skill
 
@@ -113,23 +102,6 @@ id `507003` · JP 落雷 · element Lightning
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Falling Thunder - damage — 35% - Lightning Attribute - Magic*
 
@@ -158,6 +130,12 @@ id `507003` · JP 落雷 · element Lightning
   Lv5: valueParam `1#8740\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ## Boar King's Rush — Arena Special Skill
 
@@ -273,40 +251,6 @@ Keeps charging forward and attacking enemies, dealing Lightning DMG. Also increa
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (very strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600019` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
@@ -362,6 +306,12 @@ Keeps charging forward and attacking enemies, dealing Lightning DMG. Also increa
 
   </details>
 
+<details><summary>visual-only effects (2)</summary>
+
+`600019` Fx, `600014` Fx
+
+</details>
+
 ## Trait — Arena Trait
 
 <img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
@@ -381,9 +331,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
   - then applies element `510202314`
   - then applies element `510202315`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -394,9 +342,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ironmane Overlord-Triggers shield when HP below 50% — 10% shield*
 
-  | Lv | duration | shield |
-  |---|---|---|
-  | 1 | 10 s | 10% of current Max HP[0] of self |
+  duration: 1 · shield: 10 s
 
   <details><summary>raw data</summary>
 
@@ -413,9 +359,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Ironmane Overlord-Extra crit when HP below 50% — 5%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -430,9 +374,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Ironmane Overlord-Extra damage reduction when HP below 50% — 5%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -447,9 +389,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Ironmane Overlord-Wild Burst-Base crit increase — Crit rate increased by 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -465,9 +405,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -478,9 +416,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -494,9 +430,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -507,9 +441,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

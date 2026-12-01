@@ -17,9 +17,7 @@ Deals 14% more DMG to Dark enemies.
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Radiant Eye — Damage to dark-attribute enemies increased by 20%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

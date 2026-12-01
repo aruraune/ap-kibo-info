@@ -49,23 +49,6 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
 
@@ -85,6 +68,12 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
+
 ## Stone Throw — Skill
 
 <img src="../img/skill/tex_icon_petskill_506005_3.png" width="48" alt="">
@@ -102,9 +91,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -129,9 +116,7 @@ Fires a shockwave at enemies, repeatedly dealing Earth DMG and increasing this K
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth Attribute Resonance - Main Body*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -144,9 +129,7 @@ Fires a shockwave at enemies, repeatedly dealing Earth DMG and increasing this K
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth break efficiency increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 595 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -156,25 +139,10 @@ Fires a shockwave at enemies, repeatedly dealing Earth DMG and increasing this K
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Heavylo Stomp - Damage — 189% - Earth - Physical*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 168% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -189,9 +157,7 @@ Fires a shockwave at enemies, repeatedly dealing Earth DMG and increasing this K
 - **DEF +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Heavylo Hoof - Defense increased by 6%, stackable up to 5 times — 6% increase, 5 stacks, 20s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 20 s | 6% |
+  duration: 1 · amount: 20 s
 
   <details><summary>raw data</summary>
 
@@ -203,31 +169,11 @@ Fires a shockwave at enemies, repeatedly dealing Earth DMG and increasing this K
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+<details><summary>visual-only effects (3)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`600014` Fx, `600012` Fx, `600015` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Trait — Arena Trait
 
@@ -245,9 +191,7 @@ When taking DMG, restores Energy to allied Kibo on the field.
   *Developer note (machine-translated): [Arena] Heavy Rock Hoof - triggered on taking damage — All allied Kibo restore 50 energy*
   - then applies element `510468023`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -258,9 +202,7 @@ When taking DMG, restores Energy to allied Kibo on the field.
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Heavylo Hoof - Energy restored when taking damage — Immediately gain 50 energy*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 6500% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 

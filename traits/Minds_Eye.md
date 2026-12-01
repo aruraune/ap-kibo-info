@@ -17,9 +17,7 @@ Increases this Kibo's CRIT DMG by 22%.
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mind's Eye — Critical damage increased by 20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

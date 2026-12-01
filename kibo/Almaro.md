@@ -215,40 +215,6 @@ Raises 1 Flame Pillar at the target location, then spreads a few Flame Pillars a
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Spreading Fire Pillar (Small) Fire Pillar Center Burst - Damage — 35% - Fire Attribute*
 
@@ -307,23 +273,6 @@ Raises 1 Flame Pillar at the target location, then spreads a few Flame Pillars a
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Spreading Fire Pillar (Small) Small Fire Pillar Center Burst - Damage — 35% - Fire Attribute*
 
@@ -352,6 +301,12 @@ Raises 1 Flame Pillar at the target location, then spreads a few Flame Pillars a
   Lv5: valueParam `1#4200\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (3)</summary>
+
+`600015` Fx, `600012` Fx, `600014` Fx
+
+</details>
 
 ### Rock Pillar — Skill
 
@@ -404,22 +359,11 @@ Uses Rock Pillar Thrust, dealing Earth DMG to enemies in range.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600014` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -491,9 +435,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -558,9 +500,7 @@ Earth Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -619,9 +559,7 @@ Increases this Kibo's DEF by 18%. When taking DMG, has a 10% chance to inflict "
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>9000,1,0)`
   - then applies element `14002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -632,9 +570,7 @@ Increases this Kibo's DEF by 18%. When taking DMG, has a 10% chance to inflict "
 - **Dot Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dot damage generic burn*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | 16 s | 4% of current ATK[0] of self |
+  duration: 1 · damage: 16 s
 
   <details><summary>raw data</summary>
 
@@ -647,9 +583,7 @@ Increases this Kibo's DEF by 18%. When taking DMG, has a 10% chance to inflict "
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Defense +30%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 18% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

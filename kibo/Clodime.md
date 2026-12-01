@@ -404,9 +404,7 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Every
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -417,9 +415,7 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Every
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -430,9 +426,7 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Every
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -445,9 +439,7 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Every
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -460,9 +452,7 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Every
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Mount] Floating Cloud-Periodic Heal + VFX*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 1.1% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -493,9 +483,7 @@ Water Element Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -580,9 +568,7 @@ Increases all allies' Healing Received by 14%.
 - **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fluff Fluff Fluff — All team healing received increased by 14%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

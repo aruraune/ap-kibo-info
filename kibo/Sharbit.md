@@ -48,23 +48,6 @@ Increases Ice allies' Break Efficiency, then repeatedly deals Ice DMG to enemies
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Sharbit - Exclusive 1 - Lament of Winter screen shake 1 — Y-8 frames*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500081041` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
 
@@ -223,23 +206,6 @@ Increases Ice allies' Break Efficiency, then repeatedly deals Ice DMG to enemies
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Sharbit - Exclusive 1 - Lament of Winter screen shake 2 - damage screen shake — Y-8 frames*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500081037` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Sharbit - Exclusive 1 - Lament of Winter - Damage — Damage base*
 
@@ -298,6 +264,12 @@ Increases Ice allies' Break Efficiency, then repeatedly deals Ice DMG to enemies
 
   </details>
 
+<details><summary>visual-only effects (2)</summary>
+
+`500081041` Fx, `500081037` Fx
+
+</details>
+
 ## Skills
 
 ### Giant Snowball — Skill
@@ -351,23 +323,6 @@ Launches 1 Giant Snowball at the enemy. It rolls straight along the ground and g
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Big Snowball Weak Detonation Damage — 15%*
 
@@ -396,6 +351,12 @@ Launches 1 Giant Snowball at the enemy. It rolls straight along the ground and g
   Lv5: valueParam `1#2100\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ### Bursting Ice Spear — Skill
 
@@ -445,23 +406,6 @@ Conjures a shower of ice spears above the target location. They explode on landi
   Lv4: valueParam `1#2300\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#2560\|2#0\|3#0\|7#10000`
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -615,22 +559,11 @@ Conjures a shower of ice spears above the target location. They explode on landi
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+<details><summary>visual-only effects (2)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600014` Fx, `600015` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -704,22 +637,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Sharbit - Exclusive 1 - Lament of Winter screen shake 2 - damage screen shake — Y-8 frames*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`500081037` Fx
 
-  <details><summary>raw data</summary>
-
-  element `500081037` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## World / fixed-slot skills
 
@@ -740,9 +662,7 @@ Ice Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -775,9 +695,7 @@ id `700106`
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -846,9 +764,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
   - then applies element `510151401`
   - then applies element `510151402`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -859,9 +775,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 14% |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -876,9 +790,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, toughness break increased by 30% for 5s.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 1400 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -907,9 +819,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **NORMAL_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - none*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -924,9 +834,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - fire*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -941,9 +849,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - wind*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -958,9 +864,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **EARTH_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - earth*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -975,9 +879,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **WOOD_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - wood*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -992,9 +894,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **ICE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - ice*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1009,9 +909,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - water*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1026,9 +924,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - lightning*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1043,9 +939,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - light*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1060,9 +954,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - dark*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1077,9 +969,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **NORMAL_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - none*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1094,9 +984,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **FIRE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - fire*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1111,9 +999,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **WIND_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - wind*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1128,9 +1014,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **EARTH_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - earth*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1145,9 +1029,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **WOOD_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - wood*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1162,9 +1044,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **ICE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - ice*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1179,9 +1059,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - water*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1196,9 +1074,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - lightning*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1213,9 +1089,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **LIGHT_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - light*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1230,9 +1104,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - dark*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

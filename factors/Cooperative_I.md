@@ -24,9 +24,7 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX DMG by 2% 
   - then applies element `532074002`
   - then applies element `532074002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -37,9 +35,7 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX DMG by 2% 
 - **MASTERY +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): After using a skill, the whole team's Overlimit Damage increases by 1%, up to a maximum of 3%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 30 s | 2% |
+  duration: 1 · amount: 30 s
 
   <details><summary>raw data</summary>
 

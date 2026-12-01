@@ -17,9 +17,7 @@ Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Eagle Eye — Own crit rate increased by 25%, toughness break efficiency increased by 25%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 550 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -34,9 +32,7 @@ Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Eagle Eye — Own crit rate increased by 25%, toughness break efficiency increased by 25%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1300 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

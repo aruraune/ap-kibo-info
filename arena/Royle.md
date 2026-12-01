@@ -23,9 +23,7 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 - **LIGHT_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Royle Exclusive 1 - Light Feather Fall light pillar light resistance reduction — Reduce light resistance*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | -2000 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -93,25 +87,10 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Royle exclusive light pillar freeze (short)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500309006` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1 - integrated beam damage — 10%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 82% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -126,9 +105,7 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1 - 3-hit smash damage — 30%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 70% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -140,38 +117,10 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Exclusive 1 - 3 smash screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500309059` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Royle light pillar screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500309005` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Royle Exclusive 1 - Light Feather Fall light pillar damage — 10%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 36% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -186,9 +135,7 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Royle Exclusive 1 - Light Feather Fall light pillar damage — 10%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -201,9 +148,7 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 - **LIGHT_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Royle Exclusive 1 - Light Feather Fall light pillar light resistance reduction — Reduce light resistance*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 7 s | -300 |
+  duration: 1 · amount: 7 s
 
   <details><summary>raw data</summary>
 
@@ -216,9 +161,7 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Royle Exclusive 1 - Falling Light Feathers light pillar Light attribute damage bonus — Increase Light attribute damage bonus*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 7 s | 500 |
+  duration: 1 · amount: 7 s
 
   <details><summary>raw data</summary>
 
@@ -231,9 +174,7 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Royle Exclusive 1 - Light Feather Fall large light pillar damage — 30%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -243,31 +184,11 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+<details><summary>visual-only effects (5)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`500309006` FreezeFrame, `500309059` Fx, `500309005` Fx, `600015` Fx, `600024` FreezeFrame
 
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
+</details>
 
 ## Trait — Arena Trait
 
@@ -284,9 +205,7 @@ Deals more DMG to enemies under crowd control. Reduces this Kibo's Max HP and in
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Royle - suppression — Damage dealt to enemies in a controlled state increases by 38%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 3000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -301,9 +220,7 @@ Deals more DMG to enemies under crowd control. Reduces this Kibo's Max HP and in
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Royle - HP decreased by 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -318,9 +235,7 @@ Deals more DMG to enemies under crowd control. Reduces this Kibo's Max HP and in
 - **SHOOT_DMGUP flat +** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Royle - skill damage increased by 46%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

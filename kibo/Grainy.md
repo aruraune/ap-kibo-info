@@ -243,22 +243,11 @@ Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ### Rockfall — Skill
 
@@ -311,22 +300,11 @@ Summons falling rocks above the target location, dealing Earth DMG to enemies.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`308111020` Fx
 
-  <details><summary>raw data</summary>
-
-  element `308111020` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -400,9 +378,7 @@ Wood Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -467,9 +443,7 @@ Earth Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -531,9 +505,7 @@ When using a Kibo Special Skill, heals this Kibo and partner for 15% of their Ma
   - then applies element `510140503`
   - then applies element `510140502`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -544,9 +516,7 @@ When using a Kibo Special Skill, heals this Kibo and partner for 15% of their Ma
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Partner and self restore 25% Max HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 15% of current Max HP[0] of target |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -561,9 +531,7 @@ When using a Kibo Special Skill, heals this Kibo and partner for 15% of their Ma
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): and gain +10% Crit Rate for 5s;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 5 s | 400 |
+  duration: 1 · amount: 5 s
 
   <details><summary>raw data</summary>
 

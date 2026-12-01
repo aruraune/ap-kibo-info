@@ -236,23 +236,6 @@ Attacks enemies repeatedly, dealing Dark DMG. Also increases Dark allies' ATK an
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Nebulion Black Hole Small Screen Shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500220007` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **DARK_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Dark Resistance Reduction*
 
@@ -301,22 +284,11 @@ Attacks enemies repeatedly, dealing Dark DMG. Also increases Dark allies' ATK an
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Nebulion Black Hole Screen Shake*
+<details><summary>visual-only effects (2)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`500220007` Fx, `500220005` Fx
 
-  <details><summary>raw data</summary>
-
-  element `500220005` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Skills
 
@@ -341,23 +313,6 @@ Fires a Dark Laser ahead, dealing continuous Dark DMG.
 **Cooldown in battle:** 30 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon - dark-attribute floating cannon laser bullet - damage — 2130% - dark attribute - magic*
@@ -387,6 +342,12 @@ Fires a Dark Laser ahead, dealing continuous Dark DMG.
   Lv5: valueParam `1#4260\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
 
 ### Dark Star Collapse — Skill
 
@@ -482,23 +443,6 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
   <details><summary>raw data</summary>
 
   element `509002301` (ConfigTSwitchSkillIndexElementParams) · combineType Block, combineNumber 1, elementType SwitchSkillIndexElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -681,23 +625,6 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Stars Converge - Summon Barrage Bullet 1 - Flight - Damage*
 
@@ -842,6 +769,12 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
   Lv5: valueParam `1#2560\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (2)</summary>
+
+`600017` Fx, `600014` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -1005,9 +938,7 @@ After using a Kibo Special Skill, has a 20% chance to inflict a random effect fr
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>8000,1,0)`
   - then applies element `510160402`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1020,9 +951,7 @@ After using a Kibo Special Skill, has a 20% chance to inflict a random effect fr
 - **Conditional Selection** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Select Element*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1.0 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1050,9 +979,7 @@ After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dea
   - then applies element `510131202`
   - then applies element `510131202`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1063,9 +990,7 @@ After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dea
 - **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Self and partner gain 10% Dark damage boost for 15s.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 1400 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 

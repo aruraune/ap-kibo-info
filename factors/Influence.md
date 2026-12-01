@@ -17,9 +17,7 @@ Increases allied Kibo Skill Cooldown Efficiency by 10% and Kibo Special Skill DM
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Whole team Kibo skill damage +3.0%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 300 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -34,9 +32,7 @@ Increases allied Kibo Skill Cooldown Efficiency by 10% and Kibo Special Skill DM
 - **CD_SKILL +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Whole team Kibo cooldown reduction +4.0%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -4% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

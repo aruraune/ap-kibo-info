@@ -19,9 +19,7 @@ Increases all allies' CRIT DMG by 30%. Does not stack.
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Units on field: CRIT DMG increased by 30%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 3000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

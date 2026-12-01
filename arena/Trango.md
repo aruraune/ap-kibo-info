@@ -23,9 +23,7 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Deals Light DMG to nearby enemies and shields allied Kibo on the field. Allied K
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Taurick Echo buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -92,9 +86,7 @@ Deals Light DMG to nearby enemies and shields allied Kibo on the field. Allied K
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Echoing Trample - shield effect*
 
-  | Lv | duration | shield |
-  |---|---|---|
-  | 1 | 10 s | 8% of current Max HP[0] of self |
+  duration: 1 · shield: 10 s
 
   <details><summary>raw data</summary>
 
@@ -111,9 +103,7 @@ Deals Light DMG to nearby enemies and shields allied Kibo on the field. Allied K
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Echoing Trample - damage boost effect*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 2000 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -128,9 +118,7 @@ Deals Light DMG to nearby enemies and shields allied Kibo on the field. Allied K
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Echoing Trample damage — Single trigger, deals [type] damage to the target*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 172% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -142,18 +130,11 @@ Deals Light DMG to nearby enemies and shields allied Kibo on the field. Allied K
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Taurick Echo - screen shake — Ultimate screen shake X 14 ~0.8*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`500206010` Fx
 
-  <details><summary>raw data</summary>
-
-  element `500206010` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Trait — Arena Trait
 
@@ -170,9 +151,7 @@ Reduces own ATK and increases allied Kibo's DEF and Light DMG.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trango - ATK reduction*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -187,9 +166,7 @@ Reduces own ATK and increases allied Kibo's DEF and Light DMG.
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trango - Light element damage increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -204,9 +181,7 @@ Reduces own ATK and increases allied Kibo's DEF and Light DMG.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trango - DEF increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

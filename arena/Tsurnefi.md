@@ -20,25 +20,10 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flying Leaf - damage — 20% - Wood attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -47,6 +32,12 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
   damage: formula 101 `(self.ATK[0]*A)/10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ## Energy Shot — Skill
 
@@ -65,9 +56,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -80,9 +69,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Energy Orb Rework - damage — 12.5% - Wood attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 12.5% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -92,18 +79,11 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## The Reverberation of Tsurnefi — Arena Special Skill
 
@@ -120,9 +100,7 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
 - **Weather Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Weather Control - Wood attribute*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 30 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -133,9 +111,7 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -146,9 +122,7 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -161,9 +135,7 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -176,9 +148,7 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
 - **SPR_SEC_BACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Vine Melody Flower-Increase Backline Energy Regen*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 10 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -193,9 +163,7 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Forest Breath Weather - Area Detection - Healing — Continuous healing to all allies*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 30 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -206,9 +174,7 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Forest Breath Weather - Area Detection - buff — Wood-attribute Kibo gains a Wood-attribute damage boost buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 30 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -219,9 +185,7 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Forest Breath Weather-Recovery — 0.5%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 0.2% of current Max HP[0] of target |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -236,9 +200,7 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Default Heal — 234%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 39% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -266,9 +228,7 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -279,9 +239,7 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -295,9 +253,7 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -308,9 +264,7 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -323,9 +277,7 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Vinemelody Flower - Unity Aura*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -336,9 +288,7 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unity - Attack buff effect — ATK increased by 16%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -353,9 +303,7 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
 - **MATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unity - Attack buff effect — ATK increased by 16%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 1.5 s | 16% |
+  duration: 1 · amount: 1.5 s
 
   <details><summary>raw data</summary>
 
@@ -368,9 +316,7 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
 - **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unity - Healing received buff effect — Healing received increased by 22%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

@@ -24,9 +24,7 @@ Increases this Kibo's ATK by 3.6% and DEF by 2.5%.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-Round Offense and Defense I — Attack +0.5%, Defense +0.5%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | none | 0.5% |
+  duration: 1 · amount: none
 
   <details><summary>raw data</summary>
 

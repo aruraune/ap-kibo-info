@@ -17,9 +17,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **NORMAL_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - none*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -34,9 +32,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - fire*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -51,9 +47,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - wind*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -68,9 +62,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **EARTH_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - earth*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -85,9 +77,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **WOOD_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - wood*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -102,9 +92,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **ICE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - ice*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -119,9 +107,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - water*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -136,9 +122,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - lightning*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -153,9 +137,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - light*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -170,9 +152,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - dark*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -187,9 +167,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **NORMAL_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - none*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -204,9 +182,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **FIRE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - fire*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -221,9 +197,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **WIND_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - wind*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -238,9 +212,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **EARTH_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - earth*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -255,9 +227,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **WOOD_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - wood*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -272,9 +242,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **ICE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - ice*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -289,9 +257,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - water*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -306,9 +272,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - lightning*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -323,9 +287,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **LIGHT_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - light*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -340,9 +302,7 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - dark*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

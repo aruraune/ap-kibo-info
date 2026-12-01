@@ -23,9 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Increases this Kibo's CRIT Rate and rushes forward, dealing Lightning DMG to ene
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Electric-attribute generic - electrified state*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -94,9 +88,7 @@ Increases this Kibo's CRIT Rate and rushes forward, dealing Lightning DMG to ene
   - condition 8 with param 37
   - then applies element `500175026`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -107,9 +99,7 @@ Increases this Kibo's CRIT Rate and rushes forward, dealing Lightning DMG to ene
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Electric-attribute generic - electrified triggers lightning damage — 3% max HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 3% of current Max HP[0] of target |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -122,9 +112,7 @@ Increases this Kibo's CRIT Rate and rushes forward, dealing Lightning DMG to ene
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Charge damage — 160%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 567% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -139,9 +127,7 @@ Increases this Kibo's CRIT Rate and rushes forward, dealing Lightning DMG to ene
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Pamora - Exclusive - Crit Rate Up — Crit rate increased by 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -169,9 +155,7 @@ Dealing DMG to an enemy increases the Lightning DMG that enemy takes. Continuous
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -182,9 +166,7 @@ Dealing DMG to an enemy increases the Lightning DMG that enemy takes. Continuous
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -198,9 +180,7 @@ Dealing DMG to an enemy increases the Lightning DMG that enemy takes. Continuous
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -211,9 +191,7 @@ Dealing DMG to an enemy increases the Lightning DMG that enemy takes. Continuous
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -227,9 +205,7 @@ Dealing DMG to an enemy increases the Lightning DMG that enemy takes. Continuous
   *Developer note (machine-translated): [Arena] Pamora - Attack Target Trigger — Apply Lightning Resistance Down to target*
   - then applies element `510202962`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -240,9 +216,7 @@ Dealing DMG to an enemy increases the Lightning DMG that enemy takes. Continuous
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Pamora - Lightning Element Resistance Down — 15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 12 s | -1500 |
+  duration: 1 · amount: 12 s
 
   <details><summary>raw data</summary>
 

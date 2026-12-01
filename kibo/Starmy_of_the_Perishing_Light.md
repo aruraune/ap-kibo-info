@@ -581,23 +581,6 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (very weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600051` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: block (阻挡)
   *Developer note (machine-translated): Curse - (Pet) Multi Ghostfire - apply buff — For 6s, deal damage every second, then deal high damage at the end*
 
@@ -747,6 +730,12 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600051` Fx
+
+</details>
+
 ### Shadow Barrage — Skill
 
 <img src="../img/skill/tex_icon_PetSkillPool_509001_9.png" width="48" alt="">
@@ -798,22 +787,11 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600014` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -1276,9 +1254,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -1335,9 +1311,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Encapsulation — Contains 5 buffs*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1353,9 +1327,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
   - then applies element `520181009`
   - then applies element `500753055`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1366,9 +1338,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 2 — Attach trail effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1379,9 +1349,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Clear effect — Charge 2 dispels Charge 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1394,9 +1362,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 1 — Attach trail effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1407,9 +1373,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 1 — Hang bell effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1420,9 +1384,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 1 — Attach tail effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1433,9 +1395,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 2 — Hang bell effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1446,9 +1406,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 2 — Attach tail effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1459,9 +1417,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive skill switches to tier 2 — Permanent*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1477,9 +1433,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
   - then applies element `520181014`
   - then applies element `500753056`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1490,9 +1444,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 3 — Attach trail effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1503,9 +1455,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Clear effect — Charge 3 dispels Charge 2*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1518,9 +1468,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 3 — Hang bell effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1531,9 +1479,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 3 — Attach tail effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1544,9 +1490,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive skill switches to tier 3 — Permanent*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 

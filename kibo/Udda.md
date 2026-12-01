@@ -169,23 +169,6 @@ Consumes 1 Wood Mark to gain "CRIT DMG Up (S)", increasing CRIT DMG. Also releas
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Scattering Thorns - Bullet Damage — 35% - Wood attribute - Magic*
 
@@ -244,6 +227,12 @@ Consumes 1 Wood Mark to gain "CRIT DMG Up (S)", increasing CRIT DMG. Also releas
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
+
 ## Skills
 
 ### 3x Leaf Blade — Skill
@@ -267,40 +256,6 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 **Cooldown in battle:** 4 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flying Leaf Shuttle - Damage — - Wood attribute - Magic*
@@ -331,6 +286,12 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
   </details>
 
+<details><summary>visual-only effects (2)</summary>
+
+`600014` Fx, `600017` Fx
+
+</details>
+
 ### Seed Blast — Skill
 
 <img src="../img/skill/tex_icon_petskill_505010_4.png" width="48" alt="">
@@ -352,40 +313,6 @@ Fires 1 seed that splits and explodes on hitting an enemy, dealing Wood DMG.
 **Cooldown in battle:** 10 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Seed Scatter Bomb 1 - Damage — 20% - Wood attribute - Magic*
@@ -444,6 +371,12 @@ Fires 1 seed that splits and explodes on hitting an enemy, dealing Wood DMG.
   Lv5: valueParam `1#1220\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (2)</summary>
+
+`600017` Fx, `600014` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -517,9 +450,7 @@ Wood Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -606,9 +537,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
   - then applies element `510151401`
   - then applies element `510151402`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -619,9 +548,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 14% |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -636,9 +563,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, toughness break increased by 30% for 5s.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 1400 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 

@@ -17,9 +17,7 @@ Increases allied Kibo ATK by 9% and DMG Dealt by 12.5%. Does not stack.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team Kibo ATK +1.4%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1.4% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -34,9 +32,7 @@ Increases allied Kibo ATK by 9% and DMG Dealt by 12.5%. Does not stack.
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team Kibo damage amplification +2.0%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

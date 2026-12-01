@@ -23,9 +23,7 @@ Increases this Kibo's Water DMG by 15%.
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Flowing Offensive II — Water attribute damage +10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

@@ -24,9 +24,7 @@ Increases this Kibo's EX CRIT Rate by 2.5% and ATK by 3.6%.
 - **MASTERY_INC set to** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning ATK Boost I — Tuning Sync +10%, ATK +3%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | none | 0.15 |
+  duration: 1 · amount: none
 
   <details><summary>raw data</summary>
 

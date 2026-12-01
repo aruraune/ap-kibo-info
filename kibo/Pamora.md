@@ -92,40 +92,6 @@ Increases this Kibo's Break Efficiency and charges forward, dealing Lightning DM
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Wind-Cutting Eagle Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500296001` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Break efficiency up 1 — Break efficiency up by [25.0%] for 16s*
 
@@ -221,6 +187,12 @@ Increases this Kibo's Break Efficiency and charges forward, dealing Lightning DM
 
   </details>
 
+<details><summary>visual-only effects (2)</summary>
+
+`500296001` FreezeFrame, `600015` Fx
+
+</details>
+
 ## Skills
 
 ### Raging Thunder Strike — Skill
@@ -274,22 +246,11 @@ Charges forward, dealing Lightning DMG to enemies in the area.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600014` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ### Thunderstorm — Skill
 
@@ -312,23 +273,6 @@ Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enem
 **Cooldown in battle:** 17 s · starts on cooldown for 8 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Thunderstorm - damage — 15%*
@@ -358,6 +302,12 @@ Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enem
   Lv5: valueParam `1#8520\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600012` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -435,9 +385,7 @@ Fires a Lightning Orb toward the target, dealing up to {0} of ATK as Lightning D
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -445,38 +393,10 @@ Fires a Lightning Orb toward the target, dealing up to {0} of ATK as Lightning D
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Lightning Damage 15% — 15%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 32.6% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -488,18 +408,11 @@ Fires a Lightning Orb toward the target, dealing up to {0} of ATK as Lightning D
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Generic Freeze\|2F — 2-frame Freeze*
+<details><summary>visual-only effects (3)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`600015` Fx, `600014` Fx, `101005009` FreezeFrame
 
-  <details><summary>raw data</summary>
-
-  element `101005009` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
+</details>
 
 ### Air Combat - Normal Attack — slot 752
 
@@ -516,9 +429,7 @@ Normal Attack
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Pamora Aerial Combat - Exclusive Damage - Normal Shot — 70%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 100 |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -543,9 +454,7 @@ Charged Shot
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Pamora Aerial Combat - Exclusive Damage — 70%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 1000 |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -580,9 +489,7 @@ Accelerate
 - **SPEED_RATIO flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Aerial Combat - Speed Up*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 5000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -743,9 +650,7 @@ Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Eagle Eye — Own crit rate increased by 25%, toughness break efficiency increased by 25%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 550 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -760,9 +665,7 @@ Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Eagle Eye — Own crit rate increased by 25%, toughness break efficiency increased by 25%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1300 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

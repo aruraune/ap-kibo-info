@@ -91,40 +91,6 @@ Hits enemies repeatedly for Light DMG and launches them into the air. Then drops
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Yellow Albi Freeze Frame (Strong) — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500933003` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Yellow Albi Ram — 20%*
 
@@ -154,23 +120,6 @@ Hits enemies repeatedly for Light DMG and launches them into the air. Then drops
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Yellow Albi Freeze Frame (Weak) — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500933004` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
@@ -185,40 +134,6 @@ Hits enemies repeatedly for Light DMG and launches them into the air. Then drops
   <details><summary>raw data</summary>
 
   element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Ring Shadow Monkey freeze frame (strong) — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500130005` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
 
   </details>
 
@@ -248,23 +163,6 @@ Hits enemies repeatedly for Light DMG and launches them into the air. Then drops
   Lv4: valueParam `1#32980\|2#0`
 
   Lv5: valueParam `1#36650\|2#0`
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -351,6 +249,12 @@ Hits enemies repeatedly for Light DMG and launches them into the air. Then drops
   duration: formula 5 `A` (ms)
 
   </details>
+
+<details><summary>visual-only effects (6)</summary>
+
+`600014` Fx, `500933003` FreezeFrame, `500933004` FreezeFrame, `600015` Fx, `500130005` FreezeFrame, `600012` Fx
+
+</details>
 
 ## Skills
 
@@ -456,22 +360,11 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Light energy orb - \|freeze frame\| 2f — Freeze frame*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`308011002` FreezeFrame
 
-  <details><summary>raw data</summary>
-
-  element `308011002` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -545,9 +438,7 @@ Light Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -635,9 +526,7 @@ When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect"
   - then applies element `510164207`
   - then applies element `510164205`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -648,9 +537,7 @@ When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect"
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Super Luck adds triggers to self and partner — Add integration buff at start*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -661,9 +548,7 @@ When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect"
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Super Luck integration buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -674,9 +559,7 @@ When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect"
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Super Luck - Light Attribute Damage Boost — Light Attribute Damage Amplification increased by 15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 1500 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -691,9 +574,7 @@ When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect"
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Super Luck - Crit Damage Boost — Crit Damage increased by 15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 1500 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -708,9 +589,7 @@ When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect"
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Super Luck - Super Wisdom — Super Wisdom tells me to use Super Power*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 20% |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 

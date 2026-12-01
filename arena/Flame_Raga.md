@@ -23,9 +23,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Final] Fireball-Damage — 20% - Fire attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -35,25 +33,10 @@ Launches a small homing Fireball that deals Fire DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Scatter - damage — 17%-Fire attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 17% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -66,9 +49,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -80,9 +61,7 @@ Launches a small homing Fireball that deals Fire DMG.
   *Developer note (machine-translated): [Final] Flame Scatter - Burn - Damage Trigger — Triggers every 0.5s*
   - then applies element `51000108`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -93,9 +72,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -104,6 +81,12 @@ Launches a small homing Fireball that deals Fire DMG.
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
 
 ## Stone Throw — Skill
 
@@ -122,9 +105,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -151,9 +132,7 @@ Rolls into enemies, dealing Fire DMG and inflicting "Burn". "Burn": Deals Fire D
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Freeze effect — 1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -166,9 +145,7 @@ Rolls into enemies, dealing Fire DMG and inflicting "Burn". "Burn": Deals Fire D
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Freeze immunity effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -181,9 +158,7 @@ Rolls into enemies, dealing Fire DMG and inflicting "Burn". "Burn": Deals Fire D
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Charge damage — 15%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 360% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -195,25 +170,10 @@ Rolls into enemies, dealing Fire DMG and inflicting "Burn". "Burn": Deals Fire D
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Dot Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dot damage generic burn*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | 16 s | 4% of current ATK[0] of self |
+  duration: 1 · damage: 16 s
 
   <details><summary>raw data</summary>
 
@@ -223,25 +183,10 @@ Rolls into enemies, dealing Fire DMG and inflicting "Burn". "Burn": Deals Fire D
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (long)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500814007` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Jump smash damage — 20%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 336% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -256,9 +201,7 @@ Rolls into enemies, dealing Fire DMG and inflicting "Burn". "Burn": Deals Fire D
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Flame Raga - Knockback*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.25 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -266,31 +209,11 @@ Rolls into enemies, dealing Fire DMG and inflicting "Burn". "Burn": Deals Fire D
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (4)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`600014` Fx, `500814007` FreezeFrame, `600017` Fx, `600019` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (very strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600019` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Trait — Arena Trait
 
@@ -307,9 +230,7 @@ Deals more DMG to enemies afflicted with "Burn". "Burn": Deals Fire DMG every 1s
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage dealt to enemies in Burning state increased by 50%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 5000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

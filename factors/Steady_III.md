@@ -21,9 +21,7 @@ Every 10s, increases this Kibo's ATK and DEF by 10% each for 5s.
   - then applies element `532064002`
   - then applies element `532064003`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -34,9 +32,7 @@ Every 10s, increases this Kibo's ATK and DEF by 10% each for 5s.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack increases by 10%, lasts 5s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 5 s | 10% |
+  duration: 1 · amount: 5 s
 
   <details><summary>raw data</summary>
 
@@ -51,9 +47,7 @@ Every 10s, increases this Kibo's ATK and DEF by 10% each for 5s.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Increase Defense by 10%, lasts 5s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 5 s | 10% |
+  duration: 1 · amount: 5 s
 
   <details><summary>raw data</summary>
 

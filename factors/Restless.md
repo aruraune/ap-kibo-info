@@ -19,9 +19,7 @@ Increases Skill Cooldown Efficiency by 21%.
 - **CD_SKILL flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor Effect-Cooldown Reduction — Flash*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -0.21 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

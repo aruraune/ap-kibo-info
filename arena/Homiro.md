@@ -23,9 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Continuously restores HP to nearby allied Kibo.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Healing — target 8%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 3.8% of current Max HP[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -109,9 +103,7 @@ When using a Kibo Special Skill, increases this Kibo's Healing Bonus. Can stack.
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -122,9 +114,7 @@ When using a Kibo Special Skill, increases this Kibo's Healing Bonus. Can stack.
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -138,9 +128,7 @@ When using a Kibo Special Skill, increases this Kibo's Healing Bonus. Can stack.
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -151,9 +139,7 @@ When using a Kibo Special Skill, increases this Kibo's Healing Bonus. Can stack.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -168,9 +154,7 @@ When using a Kibo Special Skill, increases this Kibo's Healing Bonus. Can stack.
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `510206064`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -181,9 +165,7 @@ When using a Kibo Special Skill, increases this Kibo's Healing Bonus. Can stack.
 - **SHOOT_HEALUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Homiro - passive healing effect increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 600 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -198,9 +180,7 @@ When using a Kibo Special Skill, increases this Kibo's Healing Bonus. Can stack.
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): Homiro - passive — HP Reduced by 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -215,9 +195,7 @@ When using a Kibo Special Skill, increases this Kibo's Healing Bonus. Can stack.
 - **SHOOT_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Homiro - passive — Healing effect increased by 42%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 3000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

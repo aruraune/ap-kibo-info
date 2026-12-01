@@ -60,23 +60,6 @@ Continuously heals nearby allies and increases their Movement Speed.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
@@ -214,6 +197,12 @@ Continuously heals nearby allies and increases their Movement Speed.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
+
 ## Skills
 
 ### Wind Pillar Barrage — Skill
@@ -267,39 +256,11 @@ Conjures successive cyclones, then summons 1 Wind Pillar to deal Wind DMG to ene
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+<details><summary>visual-only effects (2)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600014` Fx, `600012` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ### 3x Leaf Blade — Skill
 
@@ -322,40 +283,6 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 **Cooldown in battle:** 4 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flying Leaf Shuttle - Damage — - Wood attribute - Magic*
@@ -385,6 +312,12 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
   Lv5: valueParam `1#1460\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (2)</summary>
+
+`600014` Fx, `600017` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -458,9 +391,7 @@ Rides the wind, increasing this Kibo's Movement Speed by 15% and reducing Fullne
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Mount skill speed boost integrated*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 15 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -471,9 +402,7 @@ Rides the wind, increasing this Kibo's Movement Speed by 15% and reducing Fullne
 - **SPEED_RATIO flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Mount skill speed boost*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -486,9 +415,7 @@ Rides the wind, increasing this Kibo's Movement Speed by 15% and reducing Fullne
 - **MOUNT_MOVECOST_RUN +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Mount skill reduce satiety consumption*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -50% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -501,9 +428,7 @@ Rides the wind, increasing this Kibo's Movement Speed by 15% and reducing Fullne
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -580,9 +505,7 @@ Wood Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -639,9 +562,7 @@ Increases all allies' Healing Received by 14%.
 - **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fluff Fluff Fluff — All team healing received increased by 14%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

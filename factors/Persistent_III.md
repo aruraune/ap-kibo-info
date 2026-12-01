@@ -19,9 +19,7 @@ Increases all allies' Healing Received by 3.2%.
 - **SUFFER_HEALUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): All allies' healing received increased by 3.2% — Purple*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 320 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -37,9 +35,7 @@ Increases all allies' Healing Received by 3.2%.
   - then applies element `532094002`
   - then applies element `532094004`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 

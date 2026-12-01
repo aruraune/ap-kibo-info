@@ -92,40 +92,6 @@ Rams enemies ahead, dealing Water DMG and inflicting Taunt. Also increases Water
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Searock freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500098006` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Searock taunt — 10s*
 
@@ -142,23 +108,6 @@ Rams enemies ahead, dealing Water DMG and inflicting Taunt. Also increases Water
   element `500098007` (ConfigTControlElementParams) · combineType Cover, elementType ControlElement
 
   duration: formula 5 `A` (ms)
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -330,6 +279,12 @@ Rams enemies ahead, dealing Water DMG and inflicting Taunt. Also increases Water
 
   </details>
 
+<details><summary>visual-only effects (3)</summary>
+
+`500098006` FreezeFrame, `600014` Fx, `600015` Fx
+
+</details>
+
 ## Skills
 
 ### Baptism of the Deep — Skill
@@ -477,23 +432,6 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Exclusive 1 - Rock Flow Whirlwind - skill screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500098004` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet Searock Combined Strike Skill (break) Damage — 10%*
 
@@ -523,6 +461,12 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`500098004` Fx
+
+</details>
+
 ## Mounted Skill
 
 ### Tidal Wave Charge — Mounted Skill
@@ -546,9 +490,7 @@ Dismounts when used. Charges forward and rams enemies for up to {0} of ATK as Wa
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -556,25 +498,10 @@ Dismounts when used. Charges forward and rams enemies for up to {0} of ATK as Wa
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Mount Skill Damage — 70%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 309.3% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -585,6 +512,12 @@ Dismounts when used. Charges forward and rams enemies for up to {0} of ATK as Wa
   Lv1: valueParam `1#30930\|2#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ## World / fixed-slot skills
 
@@ -605,9 +538,7 @@ Water Element Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -692,9 +623,7 @@ Increases own DEF by 28%.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Rock Armor — Own Defense increases by 50%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 28% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

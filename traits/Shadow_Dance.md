@@ -17,9 +17,7 @@ When attacking an enemy affected by "Laceration", increases this Kibo's CRIT DMG
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): When attacking a bleeding target, crit damage increases by 22%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

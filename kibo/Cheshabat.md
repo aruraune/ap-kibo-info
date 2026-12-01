@@ -117,23 +117,6 @@ Releases a sound wave that deals Dark DMG to enemies and increases Dark allies' 
 
   </details>
 
-- **Freeze Frame** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Freeze frame*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500181003` (ConfigTFreezeFrameElementParams) · combineType Cover, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1 Surging Sound Wave finisher*
 
@@ -160,40 +143,6 @@ Releases a sound wave that deals Dark DMG to enemies and increases Dark allies' 
   Lv4: valueParam `1#4640\|2#0\|7#10000`
 
   Lv5: valueParam `1#5160\|2#0\|7#10000`
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (long duration)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600016` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500181004` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -396,6 +345,12 @@ Releases a sound wave that deals Dark DMG to enemies and increases Dark allies' 
 
   </details>
 
+<details><summary>visual-only effects (3)</summary>
+
+`500181003` FreezeFrame, `600016` Fx, `500181004` Fx
+
+</details>
+
 ## Skills
 
 ### Ghostfire Orb — Skill
@@ -419,23 +374,6 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
 **Cooldown in battle:** 3 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (very weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600051` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Will-o'-Wisp - damage — 35% - Dark attribute - Magic*
@@ -559,6 +497,12 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600051` Fx
+
+</details>
+
 ### Shadow Blast — Skill
 
 <img src="../img/skill/tex_icon_PetSkillPool_509005_9.png" width="48" alt="">
@@ -627,23 +571,6 @@ Fires 1 large shadow ball at enemies, dealing Dark DMG. Then creates a shadow vo
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (extremely strong and extremely long)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600021` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Giant Dark Orb explosion - knockback — 35% - Dark attribute - Magic*
 
@@ -673,22 +600,11 @@ Fires 1 large shadow ball at enemies, dealing Dark DMG. Then creates a shadow vo
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (long)*
+<details><summary>visual-only effects (2)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600021` Fx, `600026` FreezeFrame
 
-  <details><summary>raw data</summary>
-
-  element `600026` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -713,40 +629,6 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 **Cooldown in battle:** 5 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet combo attack freeze frame*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600010` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Universal Combo screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600011` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet Smiling Bat combo skill (break) damage — 10%*
@@ -777,6 +659,12 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
+<details><summary>visual-only effects (2)</summary>
+
+`600010` FreezeFrame, `600011` Fx
+
+</details>
+
 ## Mounted Skill
 
 ### Eerie Sound Wave — Mounted Skill
@@ -800,9 +688,7 @@ Sweeps the area ahead with sound waves, dealing up to {0} of ATK as Dark DMG to 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -813,9 +699,7 @@ Sweeps the area ahead with sound waves, dealing up to {0} of ATK as Dark DMG to 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -823,25 +707,10 @@ Sweeps the area ahead with sound waves, dealing up to {0} of ATK as Dark DMG to 
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Normal attack\|freeze frame\|2f — Freeze frame*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `101003054` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Mount mining skill*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 305.4% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -853,31 +722,11 @@ Sweeps the area ahead with sound waves, dealing up to {0} of ATK as Dark DMG to 
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Ultimate\|hit1 screen shake\|Z-axis — Screen shake*
+<details><summary>visual-only effects (3)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`101003054` FreezeFrame, `107003069` Fx, `101004015` FreezeFrame
 
-  <details><summary>raw data</summary>
-
-  element `107003069` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Normal attack 4 freeze frame — 5 frames*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `101004015` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
+</details>
 
 ## World / fixed-slot skills
 
@@ -966,9 +815,7 @@ Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>7000,1,0)`
   - then applies element `14004`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -979,9 +826,7 @@ Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental
 - **Dot Damage** · re-apply: block (阻挡)
   *Developer note (machine-translated): Dot damage generic curse*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | 10 s | 4% of current ATK[0] of self |
+  duration: 1 · damage: 10 s
 
   <details><summary>raw data</summary>
 
@@ -994,9 +839,7 @@ Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental
 - **BREAK_VALUE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Reduce target's toughness by 100% of own toughness-break value per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -10000 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 

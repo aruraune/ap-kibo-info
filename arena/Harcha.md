@@ -23,9 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Charges forward and rams enemies, dealing Wind DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wild Harcha-Exclusive 2-Harcha Great Charge — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 174% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -93,38 +87,10 @@ Charges forward and rams enemies, dealing Wind DMG on hit.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -135,9 +101,7 @@ Charges forward and rams enemies, dealing Wind DMG on hit.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -150,9 +114,7 @@ Charges forward and rams enemies, dealing Wind DMG on hit.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -161,6 +123,12 @@ Charges forward and rams enemies, dealing Wind DMG on hit.
   duration: formula 5 `A` (ms)
 
   </details>
+
+<details><summary>visual-only effects (2)</summary>
+
+`600014` Fx, `600017` Fx
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -177,9 +145,7 @@ Reduces this Kibo's Max HP and increases its ATK. Restores its HP when it deals 
 - **LEECH flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Absorb — After dealing damage, restore HP equal to 20% of that damage.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 300 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -194,9 +160,7 @@ Reduces this Kibo's Max HP and increases its ATK. Restores its HP when it deals 
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): HP decreased by 15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -211,9 +175,7 @@ Reduces this Kibo's Max HP and increases its ATK. Restores its HP when it deals 
 - **ATK +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): Attack increased by 20%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

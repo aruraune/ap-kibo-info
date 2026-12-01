@@ -23,9 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Charges forward quickly, dealing Wind DMG to enemies hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Charge damage — 70%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 543% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -93,25 +87,10 @@ Charges forward quickly, dealing Wind DMG to enemies hit.
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Hawkle Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500064011` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -122,9 +101,7 @@ Charges forward quickly, dealing Wind DMG to enemies hit.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -137,9 +114,7 @@ Charges forward quickly, dealing Wind DMG to enemies hit.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -148,6 +123,12 @@ Charges forward quickly, dealing Wind DMG to enemies hit.
   duration: formula 5 `A` (ms)
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`500064011` FreezeFrame
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -166,9 +147,7 @@ After an allied Kibo uses a Special Skill, increases this Kibo's next Special Sk
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `510200657`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -179,9 +158,7 @@ After an allied Kibo uses a Special Skill, increases this Kibo's next Special Sk
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Hawkle - Immune to skill DMG increase*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -194,9 +171,7 @@ After an allied Kibo uses a Special Skill, increases this Kibo's next Special Sk
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Windcutter Hawk - Skill damage increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -211,9 +186,7 @@ After an allied Kibo uses a Special Skill, increases this Kibo's next Special Sk
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -228,9 +201,7 @@ After an allied Kibo uses a Special Skill, increases this Kibo's next Special Sk
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `510200656`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -241,9 +212,7 @@ After an allied Kibo uses a Special Skill, increases this Kibo's next Special Sk
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): HP decreased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -8% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -258,9 +227,7 @@ After an allied Kibo uses a Special Skill, increases this Kibo's next Special Sk
 - **ATK +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): Attack increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 30% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

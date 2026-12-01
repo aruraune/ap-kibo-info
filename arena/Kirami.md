@@ -23,9 +23,7 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -81,9 +77,7 @@ Fires a barrage of starlight shots, dealing Light DMG to enemies. Deals addition
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Kirami exclusive skill damage (small) — 10%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 25% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -98,9 +92,7 @@ Fires a barrage of starlight shots, dealing Light DMG to enemies. Deals addition
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Kirami exclusive - additional damage based on the number of [Corrosion] stacks on the enemy (small) — For each Corrosion stack, additionally add damage equal to 5% of own physical attack*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*2000/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -115,9 +107,7 @@ Fires a barrage of starlight shots, dealing Light DMG to enemies. Deals addition
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Kirami exclusive skill damage (large) — 60%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 62% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -132,9 +122,7 @@ Fires a barrage of starlight shots, dealing Light DMG to enemies. Deals addition
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Kirami exclusive - additional damage based on the number of [Corrosion] stacks on the enemy (large) — For each Corrosion stack, additionally add damage equal to 10% of own physical attack*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*2000/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -164,9 +152,7 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
   - condition 4 with param 1
   - then applies element `500360317`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -177,9 +163,7 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Corrosion — Within 10s, deals 0.4% max HP damage per second, 20% of which is true damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -192,9 +176,7 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
   - then applies element `500360321`
   - then applies element `500360322`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 114.514 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -205,9 +187,7 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - non-true damage — Damage of 0.32% max HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*32/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -220,9 +200,7 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - true damage — True damage of 0.08% max HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*8/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -236,9 +214,7 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -249,9 +225,7 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -265,9 +239,7 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -278,9 +250,7 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

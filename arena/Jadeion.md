@@ -23,9 +23,7 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ice Spike - Damage — 20% - Ice Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires an Ice Spear at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Ice Attribute) - Damage — 160% - Ice Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Fires multiple clusters of ice, dealing Ice DMG to enemies, increasing their Ice
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ice Rhombus Matrix - high damage — X% - Ice attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 122% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -99,9 +93,7 @@ Fires multiple clusters of ice, dealing Ice DMG to enemies, increasing their Ice
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[50300001]>9,10000,0)`
   - then applies element `50300003`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -112,9 +104,7 @@ Fires multiple clusters of ice, dealing Ice DMG to enemies, increasing their Ice
 - **Buff** · re-apply: mutually exclusive (互斥)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze buff - 3s - has floating text — Encapsulate buff icon, Freeze ailment cleanse, Freeze control effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 3 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -125,9 +115,7 @@ Fires multiple clusters of ice, dealing Ice DMG to enemies, increasing their Ice
 - **Control** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze effect - 3s (has floating text)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 3 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -140,9 +128,7 @@ Fires multiple clusters of ice, dealing Ice DMG to enemies, increasing their Ice
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Cleanse all + immunity to Freeze ailment accumulation*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -155,9 +141,7 @@ Fires multiple clusters of ice, dealing Ice DMG to enemies, increasing their Ice
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze ailment accumulation*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -168,9 +152,7 @@ Fires multiple clusters of ice, dealing Ice DMG to enemies, increasing their Ice
 - **ICE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Ice Rhombus Matrix - ice resistance decreased — Ice resistance decreased [5% + Overlimit Intensity/100*2%], lasting 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | -0.2 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -185,9 +167,7 @@ Fires multiple clusters of ice, dealing Ice DMG to enemies, increasing their Ice
 - **Layer Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Generic Ice attribute - Inject 5 stacks of Freeze ailment accumulation*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -195,25 +175,10 @@ Fires multiple clusters of ice, dealing Ice DMG to enemies, increasing their Ice
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ice Rhombus Matrix - low damage — 15% - Ice attribute*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 30% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -228,9 +193,7 @@ Fires multiple clusters of ice, dealing Ice DMG to enemies, increasing their Ice
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Super Ice Laser - drone laser damage — 15% - Ice attribute*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 15% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -243,9 +206,7 @@ Fires multiple clusters of ice, dealing Ice DMG to enemies, increasing their Ice
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ice Rhombus Matrix - Ice laser damage — X% - Ice attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 5.3% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -258,9 +219,7 @@ Fires multiple clusters of ice, dealing Ice DMG to enemies, increasing their Ice
 - **ICE_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Deprecated] Ice Rhombus Matrix - Ice resistance down — Ice resistance decreased [5% + Overlimit Intensity/100*2%], lasting 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | max(-1500, -500 − 2% of base MASTERY[4] of source) |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -273,9 +232,7 @@ Fires multiple clusters of ice, dealing Ice DMG to enemies, increasing their Ice
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Deprecated] Ice Rhombus Matrix - Freeze for 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 2 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -284,6 +241,12 @@ Fires multiple clusters of ice, dealing Ice DMG to enemies, increasing their Ice
   duration: formula 5 `A` (ms)
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -300,9 +263,7 @@ On entering the field, changes the weather to "Frost and Snow". "Frost and Snow"
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Triggers weather when Jadeion enters the field*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -313,9 +274,7 @@ On entering the field, changes the weather to "Frost and Snow". "Frost and Snow"
 - **Weather Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Weather control - Ice attribute*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 30 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

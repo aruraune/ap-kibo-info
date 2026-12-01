@@ -95,23 +95,6 @@ Repeatedly attacks enemies ahead, dealing Dark DMG and increasing the Dark DMG t
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Mist Ball Frog-Dark element resistance reduction 2 — Dark element resistance reduced by [1.82%] for 16s*
 
@@ -213,6 +196,12 @@ Repeatedly attacks enemies ahead, dealing Dark DMG and increasing the Dark DMG t
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
+
 ## Skills
 
 ### Ghostfire Barrage — Skill
@@ -236,23 +225,6 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 **Cooldown in battle:** 5 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (very weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600051` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Buff** · re-apply: block (阻挡)
   *Developer note (machine-translated): Curse - (Pet) Multi Ghostfire - apply buff — For 6s, deal damage every second, then deal high damage at the end*
@@ -403,6 +375,12 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600051` Fx
+
+</details>
+
 ### Dark Bouncer — Skill
 
 <img src="../img/skill/tex_icon_PetSkillPool_509096_9.png" width="48" alt="">
@@ -424,23 +402,6 @@ Charges briefly and fires 1 Dark Bouncer forward, dealing Dark DMG to enemies hi
 **Cooldown in battle:** 8 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon-Dark attribute bouncing bullet-Damage — 17%-Dark element-Magic*
@@ -470,6 +431,12 @@ Charges briefly and fires 1 Dark Bouncer forward, dealing Dark DMG to enemies hi
   Lv5: valueParam `1#10490\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -543,9 +510,7 @@ Charges up, then leaps high.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -640,9 +605,7 @@ Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>7000,1,0)`
   - then applies element `14004`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -653,9 +616,7 @@ Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental
 - **Dot Damage** · re-apply: block (阻挡)
   *Developer note (machine-translated): Dot damage generic curse*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | 10 s | 4% of current ATK[0] of self |
+  duration: 1 · damage: 10 s
 
   <details><summary>raw data</summary>
 
@@ -668,9 +629,7 @@ Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental
 - **BREAK_VALUE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Reduce target's toughness by 100% of own toughness-break value per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -10000 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 

@@ -65,23 +65,6 @@ Increases Ice allies' Break Efficiency, then repeatedly deals Ice DMG to enemies
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Exclusive 2 - Cast screen shake — Y-8 frames*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500080003` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
@@ -223,23 +206,6 @@ Increases Ice allies' Break Efficiency, then repeatedly deals Ice DMG to enemies
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **ICE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive 2 - ice resistance down — 20*
 
@@ -268,6 +234,12 @@ Increases Ice allies' Break Efficiency, then repeatedly deals Ice DMG to enemies
   Lv5: valueParam `1#7000\|2#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (2)</summary>
+
+`500080003` Fx, `600014` Fx
+
+</details>
 
 ## Skills
 
@@ -373,23 +345,6 @@ Launches 1 Giant Snowball at the enemy. It rolls straight along the ground and g
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Big Snowball Weak Detonation Damage — 15%*
 
@@ -418,6 +373,12 @@ Launches 1 Giant Snowball at the enemy. It rolls straight along the ground and g
   Lv5: valueParam `1#2100\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -491,9 +452,7 @@ Ice Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -526,9 +485,7 @@ id `700106`
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -597,9 +554,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
   - then applies element `510151401`
   - then applies element `510151402`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -610,9 +565,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 14% |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -627,9 +580,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, toughness break increased by 30% for 5s.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 1400 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 

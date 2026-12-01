@@ -195,23 +195,6 @@ Rams enemies and creates an electric field, dealing Lightning DMG. Consumes 1 Li
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Consume Pack** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive 1 - Discharge - mark consumption*
 
@@ -301,23 +284,6 @@ Rams enemies and creates an electric field, dealing Lightning DMG. Consumes 1 Li
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive 1 - Discharge - Lightning vulnerability debuff*
 
@@ -373,23 +339,6 @@ Rams enemies and creates an electric field, dealing Lightning DMG. Consumes 1 Li
   Lv4: valueParam `1#29320\|2#0\|7#10000`
 
   Lv5: valueParam `1#32580\|2#0\|7#10000`
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (long)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600026` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -479,6 +428,12 @@ Rams enemies and creates an electric field, dealing Lightning DMG. Consumes 1 Li
   Lv5: valueParam `1#6110\|2#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (3)</summary>
+
+`600024` FreezeFrame, `600015` Fx, `600026` FreezeFrame
+
+</details>
 
 ## Skills
 
@@ -611,23 +566,6 @@ Launches small Thunder Balls in quick succession over 2 volleys, dealing Lightni
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Drone - Electric Rapid Fire - Small Bullet Damage — 7%*
 
@@ -675,6 +613,12 @@ Launches small Thunder Balls in quick succession over 2 volleys, dealing Lightni
   duration: formula 5 `A` (ms)
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -818,9 +762,7 @@ Increases DMG dealt by its Kibo Skills by 80%.
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Condensed Light Fluff Feather — Kibo skill (non-special skill) damage increased by 50%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 8000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

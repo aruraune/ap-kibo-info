@@ -20,9 +20,7 @@ Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% fo
   - then applies element `510151202`
   - then applies element `510151203`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -33,9 +31,7 @@ Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% fo
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): ATK up 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 1% |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -48,9 +44,7 @@ Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% fo
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Break efficiency up 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 300 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 

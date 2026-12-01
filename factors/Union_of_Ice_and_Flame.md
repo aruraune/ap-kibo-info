@@ -19,9 +19,7 @@ While holding a Fire Mark, increases this Kibo's CRIT Rate by 7%. While holding 
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Twin Blaze and Frost — When possessing Fire Tuning, crit increases by 5%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -36,9 +34,7 @@ While holding a Fire Mark, increases this Kibo's CRIT Rate by 7%. While holding 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Twin Blaze and Frost — When possessing Ice Tuning, ATK increases by 5%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 5% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

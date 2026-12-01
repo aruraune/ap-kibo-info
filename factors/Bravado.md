@@ -19,9 +19,7 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 - **FIRE_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Unconditional - Fire Element Damage Boost - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -250 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -36,9 +34,7 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 - **WATER_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Unconditional - Water Element Damage Boost - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -250 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -53,9 +49,7 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 - **ICE_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Unconditional - Ice Element Damage Boost - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -250 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -70,9 +64,7 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 - **WIND_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor effect - unconditional - Wind attribute damage bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -250 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -87,9 +79,7 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 - **WOOD_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor effect - unconditional - Wood attribute damage bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -250 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -104,9 +94,7 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 - **EARTH_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor effect - unconditional - Earth attribute damage bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -250 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -121,9 +109,7 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 - **ELEC_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor effect - unconditional - Thunder attribute damage bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -250 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -138,9 +124,7 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor effect - unconditional - Light attribute damage bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -250 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -155,9 +139,7 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 - **DARK_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor effect - unconditional - Dark attribute damage bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -250 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -172,9 +154,7 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 - **NORMAL_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor effect - unconditional - Non-attribute damage bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -250 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

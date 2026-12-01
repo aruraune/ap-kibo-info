@@ -21,9 +21,7 @@ When this Kibo uses its Kibo Special Skill, increases its CRIT Rate by 3.8% for 
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `536005002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -34,9 +32,7 @@ When this Kibo uses its Kibo Special Skill, increases its CRIT Rate by 3.8% for 
 - **CRI flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): When casting a Kibo skill, Crit increases by 1%, stacking up to 15 times;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 30 s | 380 |
+  duration: 1 · amount: 30 s
 
   <details><summary>raw data</summary>
 

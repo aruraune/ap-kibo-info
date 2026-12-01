@@ -17,9 +17,7 @@ Increases this Kibo's Water DMG by 14%.
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Water Storage Throat — Every 20s, self gains large Water attribute damage increase, lasting 5s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

@@ -20,9 +20,7 @@ When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect"
   - then applies element `510164207`
   - then applies element `510164205`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -33,9 +31,7 @@ When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect"
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Super Luck adds triggers to self and partner — Add integration buff at start*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -46,9 +42,7 @@ When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect"
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Super Luck integration buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -59,9 +53,7 @@ When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect"
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Super Luck - Light Attribute Damage Boost — Light Attribute Damage Amplification increased by 15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 1500 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -76,9 +68,7 @@ When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect"
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Super Luck - Crit Damage Boost — Crit Damage increased by 15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 1500 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -93,9 +83,7 @@ When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect"
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Super Luck - Super Wisdom — Super Wisdom tells me to use Super Power*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 20% |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 

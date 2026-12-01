@@ -19,9 +19,7 @@ Increases Break Efficiency against bosses by 52%.
   - condition 2 with param 2
   - then applies element `533804002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -32,9 +30,7 @@ Increases Break Efficiency against bosses by 52%.
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Toughness break efficiency against bosses +5%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

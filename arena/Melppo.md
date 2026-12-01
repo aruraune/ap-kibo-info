@@ -23,9 +23,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Final] Fireball-Damage — 20% - Fire attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -35,25 +33,10 @@ Launches a small homing Fireball that deals Fire DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Scatter - damage — 17%-Fire attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 17% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -66,9 +49,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -80,9 +61,7 @@ Launches a small homing Fireball that deals Fire DMG.
   *Developer note (machine-translated): [Final] Flame Scatter - Burn - Damage Trigger — Triggers every 0.5s*
   - then applies element `51000108`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -93,9 +72,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -104,6 +81,12 @@ Launches a small homing Fireball that deals Fire DMG.
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
 
 ## Explosive Fireball — Skill
 
@@ -122,9 +105,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -137,9 +118,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Barrage - Damage — 35% - fire attribute - magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -149,18 +128,11 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Blazing Whirlwind — Arena Special Skill
 
@@ -174,25 +146,10 @@ Attacks enemies for Fire DMG.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Generic freeze\|4F — 4-frame freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `101005014` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Melppo - Exclusive 2 - Firework Whirlwind Charge Damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 245% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -204,25 +161,10 @@ Attacks enemies for Fire DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (long duration)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600016` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack buff 1 — Attack +[2.50%] for 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 2.5% |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -235,9 +177,7 @@ Attacks enemies for Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Melppo - Fire Tornado Wind Damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 310% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -248,6 +188,12 @@ Attacks enemies for Fire DMG.
   Lv1: valueParam `1#31000\|2#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (2)</summary>
+
+`101005014` FreezeFrame, `600016` Fx
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -265,9 +211,7 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -278,9 +222,7 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -294,9 +236,7 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -307,9 +247,7 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -322,9 +260,7 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Surprise Attack - (Opening) Restores energy per second while in hand — 30 points per second, lasting 10s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 20 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -338,9 +274,7 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
   *Developer note (machine-translated): [Arena] Blaze Hawk - On-field ATK boost trigger*
   - then applies element `510201581`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -351,9 +285,7 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Fire Hawk - Attack up — Within 10s of entering the field, attack increased by 27%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

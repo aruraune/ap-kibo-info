@@ -22,9 +22,7 @@ This Kibo gains 4 Energy every 20s.
   *Developer note (machine-translated): Support - Energy Focus I — Every 20s, gain 5 energy*
   - then applies element `532077002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -35,9 +33,7 @@ This Kibo gains 4 Energy every 20s.
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Gain 5 Energy*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 400% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 

@@ -23,9 +23,7 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ice Spike - Damage — 20% - Ice Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires an Ice Spear at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Ice Attribute) - Damage — 160% - Ice Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Roars and charges forward, dealing Ice DMG to enemies and inflicting "Freeze". "
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ur Charge-Roar Damage — 34.28%-Ice Attribute-Physical*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 190% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -93,25 +87,10 @@ Roars and charges forward, dealing Ice DMG to enemies and inflicting "Freeze". "
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ur Charge-Damage — 34.28%-Ice Attribute-Physical*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 324% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -123,25 +102,10 @@ Roars and charges forward, dealing Ice DMG to enemies and inflicting "Freeze". "
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Ur charge freeze frame — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500072010` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
-
-  </details>
-
 - **Control** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze effect - 3s (has floating text)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 3 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -154,9 +118,7 @@ Roars and charges forward, dealing Ice DMG to enemies and inflicting "Freeze". "
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Ur-Freeze Effect — 3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 3 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -167,6 +129,12 @@ Roars and charges forward, dealing Ice DMG to enemies and inflicting "Freeze". "
   Lv1: valueParam `1#3000\|2#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (2)</summary>
+
+`600014` Fx, `500072010` FreezeFrame
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -184,9 +152,7 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -197,9 +163,7 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -213,9 +177,7 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -226,9 +188,7 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -241,9 +201,7 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Ur-Attack Increase — 22%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -258,9 +216,7 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
 - **ATK +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): Vigor Entry IV — Attack increased by 60%, movement speed increased by 30%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 60% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

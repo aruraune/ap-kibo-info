@@ -19,9 +19,7 @@ Reduces this Kibo's ATK by 1.5%.
 - **ATK +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor effect - Unconditional - ATK% - X — Light Red*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -1.5% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

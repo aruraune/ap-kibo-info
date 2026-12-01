@@ -19,9 +19,7 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 - **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Factor effect - hit - fire attribute damage bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -50 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 
@@ -36,9 +34,7 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 - **WATER_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Factor effect - hit - water attribute damage bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -50 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 
@@ -53,9 +49,7 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 - **ICE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Factor effect - hit - ice attribute damage bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -50 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 
@@ -70,9 +64,7 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 - **WIND_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Factor effect - hit - wind attribute damage bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -50 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 
@@ -87,9 +79,7 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 - **WOOD_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Factor effect - hit - wood attribute damage bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -50 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 
@@ -104,9 +94,7 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 - **EARTH_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Factor effect - hit - earth attribute damage bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -50 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 
@@ -121,9 +109,7 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 - **ELEC_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Factor effect-Hit-Lightning damage bonus-X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -50 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 
@@ -138,9 +124,7 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Factor effect-Hit-Light damage bonus-X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -50 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 
@@ -155,9 +139,7 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 - **DARK_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Factor effect-Hit-Dark damage bonus-X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -50 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 
@@ -172,9 +154,7 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 - **NORMAL_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Factor effect-Hit-Non-elemental damage bonus-X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -50 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 

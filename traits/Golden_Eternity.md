@@ -18,9 +18,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
   *Developer note (machine-translated): Exclusive trait - Golden Abundant Grain - main buff*
   - then applies element `520184002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -31,9 +29,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive trait - Golden Abundant Grain - main control character BUFF*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -48,9 +44,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
   - then applies element `520184005`
   - then applies element `520184011`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -61,9 +55,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive trait - Golden Abundant Grain - recovery BUFF*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -75,9 +67,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
   *Developer note (machine-translated): Passive - Golden Abundant Grain - continuous heal trigger*
   - then applies element `520184008`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -88,9 +78,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive - Golden Abundant Grain - Healing effect*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 30% of current Max HP[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -105,9 +93,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Lock Hp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive - Golden Abundant Grain - HP lock effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -119,9 +105,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
   *Developer note (machine-translated): Passive - Golden Abundant Grain - add again after main control character cooldown ends*
   - chance roll: formula 209 `IF(target.CURRENT_HEALTH/target.MAXHP[0]<Z/10000,1,0)` → `IF(target.CURRENT_HEALTH/target.MAXHP[0]<0/10000,1,0)`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 600 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -132,9 +116,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive - Golden Abundant Grain - remove main control character total BUFF*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 60 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -147,9 +129,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive trait - Golden Abundant Grain - main control character BUFF*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -164,9 +144,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
   - then applies element `510162504`
   - then applies element `510162507`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -177,9 +155,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive trait - Golden Abundant Grain - recovery BUFF*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 5 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -191,9 +167,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
   *Developer note (machine-translated): Passive - Golden Abundant Grain - add again after main control character cooldown ends*
   - chance roll: formula 209 `IF(target.CURRENT_HEALTH/target.MAXHP[0]<Z/10000,1,0)` → `IF(target.CURRENT_HEALTH/target.MAXHP[0]<0/10000,1,0)`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 600 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -204,9 +178,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive - Golden Abundant Grain - remove main control character total BUFF*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 550 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -219,9 +191,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Lock Hp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive - Golden Abundant Grain - early HP lock effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -232,9 +202,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Lock Hp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive - Golden Abundant Grain - early HP lock effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 

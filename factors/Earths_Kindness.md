@@ -19,9 +19,7 @@ Increases all allies' Healing Received by 20%. Does not stack.
 - **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Divine Blessing of Abundance — Whole team's healing received increases by 10%;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

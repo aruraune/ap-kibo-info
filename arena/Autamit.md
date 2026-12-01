@@ -49,23 +49,6 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
 
@@ -85,6 +68,12 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
+
 ## Stone Throw — Skill
 
 <img src="../img/skill/tex_icon_petskill_506005_3.png" width="48" alt="">
@@ -102,9 +91,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -129,9 +116,7 @@ Spins and slashes, dealing Earth DMG to nearby enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Slash damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 77% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -143,25 +128,10 @@ Spins and slashes, dealing Earth DMG to nearby enemies.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Slash damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 90% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -173,25 +143,10 @@ Spins and slashes, dealing Earth DMG to nearby enemies.
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Slash damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 173% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -203,38 +158,10 @@ Spins and slashes, dealing Earth DMG to nearby enemies.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Slash damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 140% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -249,15 +176,19 @@ Spins and slashes, dealing Earth DMG to nearby enemies.
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Autumn Watcher - knockback*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.25 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
   element `500470042` (ConfigTDisplacementElementParams) · combineType Cover, elementType DisplacementElement
 
   </details>
+
+<details><summary>visual-only effects (4)</summary>
+
+`600014` Fx, `600024` FreezeFrame, `600015` Fx, `600025` FreezeFrame
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -274,9 +205,7 @@ Reduces this Kibo's Max HP and increases this Kibo's ATK and CRIT Rate.
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): Autumn Watcher - HP reduction %*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -291,9 +220,7 @@ Reduces this Kibo's Max HP and increases this Kibo's ATK and CRIT Rate.
 - **ATK +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): Autumn Watcher - Attack increase %*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -308,9 +235,7 @@ Reduces this Kibo's Max HP and increases this Kibo's ATK and CRIT Rate.
 - **CRI flat +** · re-apply: block (阻挡)
   *Developer note (machine-translated): Autumn Watcher - Crit rate increase %*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

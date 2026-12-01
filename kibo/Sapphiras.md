@@ -91,23 +91,6 @@ Attacks enemies for Ice DMG and inflicts "Blue Crystal". "Blue Crystal": Reduces
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Sapphiras Charge - Explosion Damage*
 
@@ -134,23 +117,6 @@ Attacks enemies for Ice DMG and inflicts "Blue Crystal". "Blue Crystal": Reduces
   Lv4: valueParam `1#26210\|2#0`
 
   Lv5: valueParam `1#29120\|2#0`
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -284,6 +250,12 @@ Attacks enemies for Ice DMG and inflicts "Blue Crystal". "Blue Crystal": Reduces
 
   </details>
 
+<details><summary>visual-only effects (2)</summary>
+
+`600014` Fx, `600024` FreezeFrame
+
+</details>
+
 ## Skills
 
 ### Ice Pillar Trap — Skill
@@ -388,23 +360,6 @@ Launches 1 Giant Snowball at the enemy. It rolls straight along the ground and g
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Big Snowball Weak Detonation Damage — 15%*
 
@@ -433,6 +388,12 @@ Launches 1 Giant Snowball at the enemy. It rolls straight along the ground and g
   Lv5: valueParam `1#2100\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -506,9 +467,7 @@ Ice Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -541,9 +500,7 @@ id `700106`
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -590,9 +547,7 @@ Earth Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -653,9 +608,7 @@ Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, 
   - then applies element `510130402`
   - then applies element `510130402`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -666,9 +619,7 @@ Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, 
 - **MASTERY +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Increases ultra-limit crit strength by 2.5%, up to a maximum of 25%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 30 s | 1.3% |
+  duration: 1 · amount: 30 s
 
   <details><summary>raw data</summary>
 

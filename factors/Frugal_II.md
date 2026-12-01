@@ -23,9 +23,7 @@ After using a Kibo Skill, restores 0.9% of this Kibo's Max Energy.
   - condition 11 with param 13
   - then applies element `532069002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -36,9 +34,7 @@ After using a Kibo Skill, restores 0.9% of this Kibo's Max Energy.
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Restore 1.5% of max energy*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 0.9 × current MAXSP[0] of self% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 

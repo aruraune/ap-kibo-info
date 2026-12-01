@@ -17,9 +17,7 @@ Increases this Kibo's DEF Penetration by 12%.
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Blade — Self gains 20% Defense Penetration*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

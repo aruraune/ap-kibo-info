@@ -23,9 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame bullet (Dark attribute) - damage — 160%-Dark attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -81,9 +77,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Bat - Rapid Triple Claw - Claw Strike 1 (pet) — 30% ATK, knockback 2*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 63% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -95,25 +89,10 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Timid Shadow Wings (pet) freeze (short)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500360101` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Timid Shadow Wings - Heal based on enemy's [Corrosion] stacks — Heal for [enemy Corrosion stacks] * 30% ATK HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*300/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -126,9 +105,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Timid Shadow Wings - Heal based on own [Corrosion] stacks — Heal for [own Corrosion stacks] * 30% ATK HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.ELEMENT_LAYERS[500360317]*source.ATK[0]*300/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -141,9 +118,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Dreadwing Shadow Wing - Charge — 70%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 146% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -155,38 +130,10 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Timid Shadow Wings (pet) freeze (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500360203` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rapid Triple Claw - Ground Slam — 34% ATK, launch 3*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 78% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -198,64 +145,10 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Bat Girl ground slam freeze frames 1*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500360209` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Bat Girl exclusive skill screen shake (extremely strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500360325` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill freeze (extremely long)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500360210` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Bat Girl exclusive skill screen shake (extremely strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500360326` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Timid Shadow Wings - Knockback*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.25 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -266,9 +159,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Rapid triple claw - claw strike 1 — 15, knockback 2*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 15% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -278,25 +169,10 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Rapid triple claw - claw strike 2 — 15, knockback 2*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 15% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -309,9 +185,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Rapid triple claw - claw strike 3 — 15, knockback 3*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 15% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -321,25 +195,10 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Rapid triple claw - ground stab — 15, launch 3*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 70% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -349,18 +208,11 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill freeze (extremely long)*
+<details><summary>visual-only effects (10)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`500360101` FreezeFrame, `500360203` FreezeFrame, `600014` Fx, `500360209` FreezeFrame, `500360325` Fx, `500360210` FreezeFrame, `500360326` Fx, `600024` FreezeFrame, `600025` FreezeFrame, `600027` FreezeFrame
 
-  <details><summary>raw data</summary>
-
-  element `600027` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
+</details>
 
 ## Trait — Arena Trait
 
@@ -378,9 +230,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
   *Developer note (machine-translated): Wing of the Timid Shadow - gains attack each second based on HP*
   - then applies element `510468013`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -391,9 +241,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Timid Shadow Wings - ATK increases based on lost HP — For every 3% HP lost, ATK +1.5%, up to +150% ATK*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 1 s | `F_MIN(3000/10000,(self.MAXHP[0]-self.CURRENT_HEALTH)/self.MAXHP[0]*3000/10000)` |
+  duration: 1 · amount: 1 s
 
   <details><summary>raw data</summary>
 
@@ -414,9 +262,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
   - then applies element `500360317`
   - then applies element `500360317`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -427,9 +273,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Corrosion — Within 10s, deals 0.4% max HP damage per second, 20% of which is true damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -442,9 +286,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
   - then applies element `500360321`
   - then applies element `500360322`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 114.514 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -455,9 +297,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - non-true damage — Damage of 0.32% max HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*32/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -470,9 +310,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - true damage — True damage of 0.08% max HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*8/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -486,9 +324,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -499,9 +335,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -515,9 +349,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -528,9 +360,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -543,9 +373,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Timid Shadow Wings - Heal based on enemy's [Corrosion] stacks — Heal for [enemy Corrosion stacks] * 30% ATK HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*300/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -560,9 +388,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Timid Shadow Wings - Heal based on own [Corrosion] stacks — Heal for [own Corrosion stacks] * 30% ATK HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.ELEMENT_LAYERS[500360317]*source.ATK[0]*300/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 

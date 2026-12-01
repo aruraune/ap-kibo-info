@@ -23,9 +23,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Water Attribute) - Damage — 160% - Water Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Attacks enemies for Water DMG and inflicts Taunt.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Rockflow Cyclone - Damage — 103.33%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 267% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -96,9 +90,7 @@ Attacks enemies for Water DMG and inflicts Taunt.
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Searock Taunt — 6s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -128,9 +120,7 @@ When dealing DMG while "Soaked", consumes "Soaked" to shield allied Kibo on the 
   - then applies element `510200985`
   - then applies element `510200984`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -141,9 +131,7 @@ When dealing DMG while "Soaked", consumes "Soaked" to shield allied Kibo on the 
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Shield — 5% shield*
 
-  | Lv | duration | shield |
-  |---|---|---|
-  | 1 | 10 s | 10% of current Max HP[0] of self |
+  duration: 1 · shield: 10 s
 
   <details><summary>raw data</summary>
 
@@ -160,9 +148,7 @@ When dealing DMG while "Soaked", consumes "Soaked" to shield allied Kibo on the 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Water Rock Guard - consume Wet state*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -175,9 +161,7 @@ When dealing DMG while "Soaked", consumes "Soaked" to shield allied Kibo on the 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Wet state*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -188,9 +172,7 @@ When dealing DMG while "Soaked", consumes "Soaked" to shield allied Kibo on the 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Searock - hit trigger — Apply Wet to nearby enemies*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 

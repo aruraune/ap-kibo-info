@@ -21,9 +21,7 @@ After using a Kibo Special Skill, increases this Kibo's Energy recovery rate by 
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `536001002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -34,9 +32,7 @@ After using a Kibo Special Skill, increases this Kibo's Energy recovery rate by 
 - **SPGETUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mana regen efficiency +19%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 1900 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 

@@ -23,9 +23,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -67,9 +63,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Barrage - Damage — 35% - fire attribute - magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,18 +73,11 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Maelshark's infiltration — Arena Special Skill
 
@@ -110,9 +97,7 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
   - then applies element `500295412`
   - then applies element `500295413`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 15 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -123,9 +108,7 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Maelshark - Removes [Wet] from target*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -138,9 +121,7 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Wet state*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -151,9 +132,7 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Maelshark - Extra damage to [Wet] — 70%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 70% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -168,9 +147,7 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Stealth Burst - Impact - Water — 70%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 524% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -182,25 +159,10 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500295106` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Stealth invincibility*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -213,9 +175,7 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Clear invincibility*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -228,9 +188,7 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Stealth Burst - Slash damage — 70%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 204% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -241,6 +199,12 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
   Lv1: valueParam `1#20400\|2#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`500295106` FreezeFrame
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -258,9 +222,7 @@ Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -271,9 +233,7 @@ Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -287,9 +247,7 @@ Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -300,9 +258,7 @@ Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -317,9 +273,7 @@ Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `510200297`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -330,9 +284,7 @@ Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Huntburn Shark Attack Boost*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 5% |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -347,9 +299,7 @@ Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Huntburn Shark Detonation Damage — 160%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 

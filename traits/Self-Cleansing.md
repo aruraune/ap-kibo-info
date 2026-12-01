@@ -19,9 +19,7 @@ Every 20s, removes 1 damage-over-time effect each from this Kibo and partner.
   - then applies element `510140402`
   - then applies element `510140402`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -34,9 +32,7 @@ Every 20s, removes 1 damage-over-time effect each from this Kibo and partner.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dispel — Dispel all current Debuffs on self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

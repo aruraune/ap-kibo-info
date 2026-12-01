@@ -20,9 +20,7 @@ When this Kibo uses a Skill, increases its partner's CRIT DMG by 10% for 10s. Ma
   - condition 11 with param 13
   - then applies element `533820002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -33,9 +31,7 @@ When this Kibo uses a Skill, increases its partner's CRIT DMG by 10% for 10s. Ma
 - **CRI_DMG flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Character crit damage +1.2%, lasts 10s, stacks up to 5 times — Flash*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 120 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 

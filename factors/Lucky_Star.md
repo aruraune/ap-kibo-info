@@ -20,9 +20,7 @@ When this Kibo uses its Kibo Special Skill, has a 100% chance to increase its EX
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → always passes (Z = 0)
   - then applies element `533813002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -33,9 +31,7 @@ When this Kibo uses its Kibo Special Skill, has a 100% chance to increase its EX
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Increase tuning intensity by 10% for 10s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 10% |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 

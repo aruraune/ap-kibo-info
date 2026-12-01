@@ -22,9 +22,7 @@ Every 10 times this Kibo deals DMG, increases its ATK by 8.7% for 8s. Does not s
   *Developer note (machine-translated): After triggering Break, ATK increases by 20%, lasts until the end of battle, does not stack*
   - then applies element `532059002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -35,9 +33,7 @@ Every 10 times this Kibo deals DMG, increases its ATK by 8.7% for 8s. Does not s
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack +20%, lasts until the end of battle*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | 8.7% |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 

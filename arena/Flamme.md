@@ -23,9 +23,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Final] Fireball-Damage — 20% - Fire attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -35,25 +33,10 @@ Launches a small homing Fireball that deals Fire DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Scatter - damage — 17%-Fire attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 17% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -66,9 +49,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -80,9 +61,7 @@ Launches a small homing Fireball that deals Fire DMG.
   *Developer note (machine-translated): [Final] Flame Scatter - Burn - Damage Trigger — Triggers every 0.5s*
   - then applies element `51000108`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -93,9 +72,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -104,6 +81,12 @@ Launches a small homing Fireball that deals Fire DMG.
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
 
 ## Explosive Fireball — Skill
 
@@ -122,9 +105,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -137,9 +118,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Barrage - Damage — 35% - fire attribute - magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -149,18 +128,11 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Flame Stomp — Arena Special Skill
 
@@ -177,9 +149,7 @@ Attacks enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flamme - Exclusive 1 - Immature Stomp first hit — 70%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 280% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -194,9 +164,7 @@ Attacks enemies, dealing Fire DMG.
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Consume 1 stack of Fire Tuning — 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -207,9 +175,7 @@ Attacks enemies, dealing Fire DMG.
 - **Buff** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute overdrive*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -220,9 +186,7 @@ Attacks enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire resonance overlimit damage — Fire resonance overlimit damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*4000/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -236,9 +200,7 @@ Attacks enemies, dealing Fire DMG.
   *Developer note (machine-translated): Fire attribute resonance DoT damage lasts 6s — Triggers once every 1s*
   - then applies element `197`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6.1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -249,9 +211,7 @@ Attacks enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute echo — 100 stacks DoT damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*1000/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -261,18 +221,11 @@ Attacks enemies, dealing Fire DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Flamme - Exclusive 1 - Tender Stomp screen shake*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`500037011` Fx
 
-  <details><summary>raw data</summary>
-
-  element `500037011` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Trait — Arena Trait
 
@@ -289,9 +242,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **ATK +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Blazehorn Sheep - Attack Increased by 30%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -306,9 +257,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Blazehorn Sheep - HP Reduced by 20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -324,9 +273,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -337,9 +284,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -353,9 +298,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -366,9 +309,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -381,9 +322,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Blazehorn Sheep - Crit Rate Up — 13%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -398,9 +337,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Surprise Attack - (Opening) Restores energy per second while in hand — 30 points per second, lasting 10s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 20 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -413,9 +350,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Warm-Up III — Within 16s of entering the field, crit rate increases by 100%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 10000 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -428,9 +363,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **ATK +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): Attack increases by 100%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 100% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -443,9 +376,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): HP decreases by 30%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -30% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

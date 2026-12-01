@@ -21,9 +21,7 @@ When an enemy becomes Broken, increases this Kibo's EX DMG by 50%.
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack - Break Realm I — When the target is in break, transcendence damage increases by 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 50% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

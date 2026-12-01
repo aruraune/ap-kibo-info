@@ -314,23 +314,6 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon Small Fireball - Damage — 35% - fire attribute - magic*
 
@@ -669,6 +652,12 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
+
 ## Co-op Attack
 
 ### Honey Power — Co-op Attack
@@ -739,9 +728,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -814,9 +801,7 @@ id `50074803`
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 clear all buffs*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.5 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -829,9 +814,7 @@ id `50074803`
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 four sugar bird buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -842,9 +825,7 @@ id `50074803`
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 bullet launch 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -855,9 +836,7 @@ id `50074803`
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Sugar bird minion 1 display buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -868,9 +847,7 @@ id `50074803`
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Sugar bird minion 2 display buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -881,9 +858,7 @@ id `50074803`
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Sugar bird minion 3 display buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -894,9 +869,7 @@ id `50074803`
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 three sugar bird buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -907,9 +880,7 @@ id `50074803`
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 bullet launch 2*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -920,9 +891,7 @@ id `50074803`
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 two sugar bird buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -933,9 +902,7 @@ id `50074803`
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 bullet launch 3*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -946,9 +913,7 @@ id `50074803`
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 three birds to two birds*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -961,9 +926,7 @@ id `50074803`
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 one sugar bird buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -974,9 +937,7 @@ id `50074803`
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 bullet launch 4*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -987,9 +948,7 @@ id `50074803`
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 two birds to one bird*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1002,9 +961,7 @@ id `50074803`
 - **Stealth** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 sugar bird main body hidden element*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1031,9 +988,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
   - then applies element `510151401`
   - then applies element `510151402`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1044,9 +999,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 14% |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -1061,9 +1014,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, toughness break increased by 30% for 5s.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 1400 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 

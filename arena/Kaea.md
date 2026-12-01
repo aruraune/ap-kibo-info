@@ -23,9 +23,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Water Attribute) - Damage — 160% - Water Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -81,9 +77,7 @@ Summons a field that increases DEF and Healing Received for allied Kibo inside. 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Deals damage to enemies within the field*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 38% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -98,9 +92,7 @@ Summons a field that increases DEF and Healing Received for allied Kibo inside. 
 - **Buff** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Kaea - Healing received bonus, defense bonus*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -111,9 +103,7 @@ Summons a field that increases DEF and Healing Received for allied Kibo inside. 
 - **SUFFER_HEALUP flat +** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Kaea - healing received buff 1 — Healing received increased [10%], lasting 4s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 1500 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -128,9 +118,7 @@ Summons a field that increases DEF and Healing Received for allied Kibo inside. 
 - **DEF +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Kaea - physical defense buff 1 — Physical defense increased [2.40%], lasting 4s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 20% |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -145,9 +133,7 @@ Summons a field that increases DEF and Healing Received for allied Kibo inside. 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Kaea - Healing received bonus, defense bonus shield visual (no effect)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -170,9 +156,7 @@ When dealing DMG, has a chance to restore HP to allied Kibo on the field. While 
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Surprise Attack - (Opening) Restores energy per second while in hand — 30 points per second, lasting 10s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 20 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -186,9 +170,7 @@ When dealing DMG, has a chance to restore HP to allied Kibo on the field. While 
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -199,9 +181,7 @@ When dealing DMG, has a chance to restore HP to allied Kibo on the field. While 
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -215,9 +195,7 @@ When dealing DMG, has a chance to restore HP to allied Kibo on the field. While 
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -228,9 +206,7 @@ When dealing DMG, has a chance to restore HP to allied Kibo on the field. While 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -245,9 +221,7 @@ When dealing DMG, has a chance to restore HP to allied Kibo on the field. While 
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>7000,1,0)`
   - then applies element `510752002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -258,9 +232,7 @@ When dealing DMG, has a chance to restore HP to allied Kibo on the field. While 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Floating Cloud healing — target 8%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 1% of current Max HP[0] of target |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 

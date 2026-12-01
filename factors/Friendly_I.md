@@ -23,9 +23,7 @@ Increases this Kibo's Healing Bonus by 10%.
 - **SHOOT_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Healing Bonus I — Healing Bonus +5%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

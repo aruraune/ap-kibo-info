@@ -107,40 +107,6 @@ Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rat
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Spinning Slash Damage — 35%*
 
@@ -167,23 +133,6 @@ Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rat
   Lv4: valueParam `1#98840\|2#0\|7#10000`
 
   Lv5: valueParam `1#109820\|2#0\|7#10000`
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (long)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600026` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -319,6 +268,12 @@ Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rat
 
   </details>
 
+<details><summary>visual-only effects (3)</summary>
+
+`600024` FreezeFrame, `600014` Fx, `600026` FreezeFrame
+
+</details>
+
 ## Skills
 
 ### Lightning Spear — Skill
@@ -372,23 +327,6 @@ Throws 1 lightning spear at the enemy, dealing Lightning DMG on hit and sticking
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Lightning Spear - Explosion Damage — 6%*
 
@@ -415,23 +353,6 @@ Throws 1 lightning spear at the enemy, dealing Lightning DMG on hit and sticking
   Lv4: valueParam `1#520\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#580\|2#0\|3#0\|7#10000`
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -545,6 +466,12 @@ Throws 1 lightning spear at the enemy, dealing Lightning DMG on hit and sticking
 
   </details>
 
+<details><summary>visual-only effects (2)</summary>
+
+`600014` Fx, `600012` Fx
+
+</details>
+
 ### Explosive Lightning Shot — Skill
 
 <img src="../img/skill/tex_icon_petskill_507004_7.png" width="48" alt="">
@@ -596,22 +523,11 @@ Fires 1 Thunder Ball. It explodes on hitting an enemy, dealing Lightning DMG to 
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600012` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -735,9 +651,7 @@ Light Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -794,9 +708,7 @@ Increases Lightning DMG dealt by Lightning allies by 14%.
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Conductor — All Lightning-attribute characters and Kibo in the team gain 13% increased Lightning damage.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

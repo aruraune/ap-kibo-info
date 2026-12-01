@@ -23,9 +23,7 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Expands a ring of lightning, dealing Lightning DMG to nearby enemies. Then chang
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Thundy - Exclusive 2 - damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 159% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -96,9 +90,7 @@ Expands a ring of lightning, dealing Lightning DMG to nearby enemies. Then chang
 - **Weather Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Weather Control - Thunder Sky*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 30 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -122,9 +114,7 @@ While on-field, increases Energy Recovery Efficiency of allied Lightning Kibo on
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -135,9 +125,7 @@ While on-field, increases Energy Recovery Efficiency of allied Lightning Kibo on
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -151,9 +139,7 @@ While on-field, increases Energy Recovery Efficiency of allied Lightning Kibo on
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -164,9 +150,7 @@ While on-field, increases Energy Recovery Efficiency of allied Lightning Kibo on
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -179,9 +163,7 @@ While on-field, increases Energy Recovery Efficiency of allied Lightning Kibo on
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Electric Spirit Idol - Energy Overflow - death trigger — All allied Thunder Kibo recover 300 energy*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -192,9 +174,7 @@ While on-field, increases Energy Recovery Efficiency of allied Lightning Kibo on
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Electric Spirit Idol - increased Thunder attribute energy refund*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -205,9 +185,7 @@ While on-field, increases Energy Recovery Efficiency of allied Lightning Kibo on
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Electric Spirit Idol - Energy Overflow - death energy refund — Instantly gain 300 energy*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 30000% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 

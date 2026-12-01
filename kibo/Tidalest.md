@@ -214,23 +214,6 @@ Restores HP to all allies. Water allies gain increased Healing Received. Grants 
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500004031` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
@@ -316,6 +299,12 @@ Restores HP to all allies. Water allies gain increased Healing Received. Grants 
   Lv5: valueParam `1#380\|2#10000\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`500004031` Fx
+
+</details>
 
 ## Skills
 
@@ -411,23 +400,6 @@ Rapidly fires Water Orbs at enemies, dealing Water DMG.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Water Bomb Drone L2 - water bomb damage — 35%*
 
@@ -456,6 +428,12 @@ Rapidly fires Water Orbs at enemies, dealing Water DMG.
   Lv5: valueParam `1#1750\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -529,9 +507,7 @@ Water Element Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -618,9 +594,7 @@ Every 20s, removes 1 damage-over-time effect each from this Kibo and partner.
   - then applies element `510140402`
   - then applies element `510140402`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -633,9 +607,7 @@ Every 20s, removes 1 damage-over-time effect each from this Kibo and partner.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dispel — Dispel all current Debuffs on self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

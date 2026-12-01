@@ -17,9 +17,7 @@ Increases this Kibo's ATK by 10% when dealing DMG to a boss.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Against boss enemies, ATK increased by 10% when dealing damage*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

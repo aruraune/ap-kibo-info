@@ -23,9 +23,7 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Slams the ground, dealing Lightning DMG to enemies and granting this Kibo a shie
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Raithump - Exclusive 1 - Power of Thunderfall stomp damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 218% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -93,25 +87,10 @@ Slams the ground, dealing Lightning DMG to enemies and granting this Kibo a shie
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Raithump Exclusive - self shield — 10% max HP*
 
-  | Lv | duration | shield |
-  |---|---|---|
-  | 1 | 10 s | 10% of current Max HP[0] of self |
+  duration: 1 · shield: 10 s
 
   <details><summary>raw data</summary>
 
@@ -125,25 +104,10 @@ Slams the ground, dealing Lightning DMG to enemies and granting this Kibo a shie
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (very strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600019` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Raithump - Exclusive 1 - Thunderboom surrounding bullet damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 60% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -154,6 +118,12 @@ Slams the ground, dealing Lightning DMG to enemies and granting this Kibo a shie
   Lv1: valueParam `1#6000\|2#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (2)</summary>
+
+`600025` FreezeFrame, `600019` Fx
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -170,9 +140,7 @@ Increases this Kibo's Max HP. Increases this Kibo's CRIT Rate each time it takes
 - **MAXHP +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Raikaumo - HP increased — 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -188,9 +156,7 @@ Increases this Kibo's Max HP. Increases this Kibo's CRIT Rate each time it takes
   *Developer note (machine-translated): [Arena] Raikaumo - on hit trigger — Each stack adds 2% crit*
   - then applies element `510200823`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -201,9 +167,7 @@ Increases this Kibo's Max HP. Increases this Kibo's CRIT Rate each time it takes
 - **CRI flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Thunder Crown - Crit rate increased 2%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 200 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -218,9 +182,7 @@ Increases this Kibo's Max HP. Increases this Kibo's CRIT Rate each time it takes
 - **CRI_DMG flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Thunder Crown - Crit damage increased 1%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

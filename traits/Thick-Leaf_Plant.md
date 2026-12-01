@@ -20,9 +20,7 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
   - then applies element `510121902`
   - then applies element `510121903`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -33,9 +31,7 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK increased 20% for 6s;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 6 s | 20% |
+  duration: 1 · amount: 6 s
 
   <details><summary>raw data</summary>
 
@@ -50,9 +46,7 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Restore 20% max HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 14% of current Max HP[0] of target |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 

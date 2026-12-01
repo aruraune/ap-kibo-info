@@ -23,9 +23,7 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -67,9 +63,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Barrage - Damage — 35% - fire attribute - magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,18 +73,11 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Fluff Beam — Arena Special Skill
 
@@ -104,25 +91,10 @@ Spins and fires pillars of energy, dealing Light DMG to enemies.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Exclusive 3 - Laser skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500755013` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 3-Laser Damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 221% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -137,9 +109,7 @@ Spins and fires pillars of energy, dealing Light DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 3-Laser Damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -152,9 +122,7 @@ Spins and fires pillars of energy, dealing Light DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Exclusive 3 - ground collision damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 70% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -164,25 +132,10 @@ Spins and fires pillars of energy, dealing Light DMG to enemies.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (long duration)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500469047` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 3 - Laser Damage (extra damage from consuming Tuning)*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 1% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -193,6 +146,12 @@ Spins and fires pillars of energy, dealing Light DMG to enemies.
   Lv1: valueParam `1#100\|2#0`
 
   </details>
+
+<details><summary>visual-only effects (2)</summary>
+
+`500755013` Fx, `500469047` Fx
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -209,9 +168,7 @@ While off-field, continuously restores this Kibo's Energy. At the start of comba
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Surprise Attack - (Opening) Restores energy per second while in hand — 30 points per second, lasting 10s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 20 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -225,9 +182,7 @@ While off-field, continuously restores this Kibo's Energy. At the start of comba
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -238,9 +193,7 @@ While off-field, continuously restores this Kibo's Energy. At the start of comba
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -254,9 +207,7 @@ While off-field, continuously restores this Kibo's Energy. At the start of comba
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -267,9 +218,7 @@ While off-field, continuously restores this Kibo's Energy. At the start of comba
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -283,9 +232,7 @@ While off-field, continuously restores this Kibo's Energy. At the start of comba
   *Developer note (machine-translated): [Arena] Downybrinny - Attack boost on entry*
   - then applies element `510755001`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -296,9 +243,7 @@ While off-field, continuously restores this Kibo's Energy. At the start of comba
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Fluffheart Brinny - Attack Up — Attack increased by 27%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 20% |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 

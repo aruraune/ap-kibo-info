@@ -109,23 +109,6 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Reduce Lightning Resistance*
 
@@ -227,6 +210,12 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
+
 ## Skills
 
 ### 3x Lightning Bolt — Skill
@@ -250,23 +239,6 @@ Calls down 3 lightning bolts in succession ahead, dealing Lightning DMG to enemi
 **Cooldown in battle:** 10 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Rolling Thunder - damage — 15%*
@@ -297,22 +269,11 @@ Calls down 3 lightning bolts in succession ahead, dealing Lightning DMG to enemi
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+<details><summary>visual-only effects (2)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600012` Fx, `600014` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ### Electric Lightning Spear — Skill
 
@@ -335,23 +296,6 @@ Throws 1 lightning spear at enemies. It deals Lightning DMG on hit and sticks in
 **Cooldown in battle:** 14 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Binding Beacon - Downward Thrust damage — 5%*
@@ -427,6 +371,12 @@ Throws 1 lightning spear at enemies. It deals Lightning DMG on hit and sticks in
   Lv5: valueParam `1#470\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -504,9 +454,7 @@ Calls down lightning, dealing {0} of ATK as Lightning DMG to enemies.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -517,9 +465,7 @@ Calls down lightning, dealing {0} of ATK as Lightning DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Thunder Slash - damage — 35% - Lightning Attribute - Physical*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 203.6% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -531,31 +477,11 @@ Calls down lightning, dealing {0} of ATK as Lightning DMG to enemies.
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Generic freeze\|4F — 4-frame freeze*
+<details><summary>visual-only effects (2)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`500820006` FreezeFrame, `500820007` Fx
 
-  <details><summary>raw data</summary>
-
-  element `500820006` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500820007` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## World / fixed-slot skills
 
@@ -649,9 +575,7 @@ After using a Kibo Special Skill, increases Lightning allies' CRIT DMG by 22% fo
   - then applies element `510151602`
   - then applies element `510151602`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -662,9 +586,7 @@ After using a Kibo Special Skill, increases Lightning allies' CRIT DMG by 22% fo
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All Electric-attribute allies' Crit DMG increased by 15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 2200 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 

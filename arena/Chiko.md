@@ -23,9 +23,7 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ice Spike - Damage — 20% - Ice Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires an Ice Spear at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Ice Attribute) - Damage — 160% - Ice Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Increases this Kibo's CRIT DMG and repeatedly attacks enemies, dealing Ice DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive - Glutinous-Toothed Tiger bite — 20%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 150% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -93,38 +87,10 @@ Increases this Kibo's CRIT DMG and repeatedly attacks enemies, dealing Ice DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Chiko freeze frame (short) — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500254001` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
-
-  </details>
-
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Crit damage boost 1 — Crit damage increased [4.59%], lasts 16 seconds*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 4000 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -139,9 +105,7 @@ Increases this Kibo's CRIT DMG and repeatedly attacks enemies, dealing Ice DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive—Glutooth Tiger Bite (Weak) — 20%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 120% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -152,6 +116,12 @@ Increases this Kibo's CRIT DMG and repeatedly attacks enemies, dealing Ice DMG.
   Lv1: valueParam `1#12000\|2#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (2)</summary>
+
+`600015` Fx, `500254001` FreezeFrame
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -170,9 +140,7 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
   - then applies element `50300007`
   - then applies element `50300002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -183,9 +151,7 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
 - **Layer Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Inject 3 stacks of Freeze ailment accumulation*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -196,9 +162,7 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze ailment accumulation*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -212,9 +176,7 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[50300001]>9,10000,0)`
   - then applies element `50300003`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -225,9 +187,7 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
 - **Buff** · re-apply: mutually exclusive (互斥)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze buff - 3s - has floating text — Encapsulate buff icon, Freeze ailment cleanse, Freeze control effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 3 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -238,9 +198,7 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
 - **Control** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze effect - 3s (has floating text)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 3 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -253,9 +211,7 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Cleanse all + immunity to Freeze ailment accumulation*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

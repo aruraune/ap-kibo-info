@@ -23,9 +23,7 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ice Spike - Damage — 20% - Ice Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires an Ice Spear at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Ice Attribute) - Damage — 160% - Ice Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -76,38 +72,10 @@ Attacks with ice pillars multiple times, dealing Ice DMG and inflicting "Freeze"
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Great Wolf Ur - big bullet freeze frame — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500356004` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Great Wolf Ur - small bullet damage — 35%-ice attribute-physical*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 24% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -119,38 +87,10 @@ Attacks with ice pillars multiple times, dealing Ice DMG and inflicting "Freeze"
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Great Wolf Ur - large bullet damage — 35%-ice attribute-physical*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 137% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -165,9 +105,7 @@ Attacks with ice pillars multiple times, dealing Ice DMG and inflicting "Freeze"
 - **Control** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze effect - 3s (has floating text)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 3 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -177,25 +115,10 @@ Attacks with ice pillars multiple times, dealing Ice DMG and inflicting "Freeze"
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Great Wolf Ur - large bullet ground break damage — 35%-ice attribute-physical*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 152% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -206,6 +129,12 @@ Attacks with ice pillars multiple times, dealing Ice DMG and inflicting "Freeze"
   Lv1: valueParam `1#15200\|2#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (5)</summary>
+
+`500356004` FreezeFrame, `600012` Fx, `600017` Fx, `600014` Fx, `600015` Fx
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -223,9 +152,7 @@ Continuously restores this Kibo's Energy while off-field. Dealing DMG to enemies
   *Developer note (machine-translated): [Arena] Ur - Wolf God Descent - attack trigger — Apply 1 stack of Chill to the target*
   - then applies element `510203562`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -236,9 +163,7 @@ Continuously restores this Kibo's Energy while off-field. Dealing DMG to enemies
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Ulr Wolf God Descent - Chill — Reduce healing received by 1%*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -249,9 +174,7 @@ Continuously restores this Kibo's Energy while off-field. Dealing DMG to enemies
 - **SUFFER_HEALUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Chill - healing received reduced — 1%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 12 s | -160 |
+  duration: 1 · amount: 12 s
 
   <details><summary>raw data</summary>
 
@@ -265,9 +188,7 @@ Continuously restores this Kibo's Energy while off-field. Dealing DMG to enemies
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -278,9 +199,7 @@ Continuously restores this Kibo's Energy while off-field. Dealing DMG to enemies
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -294,9 +213,7 @@ Continuously restores this Kibo's Energy while off-field. Dealing DMG to enemies
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -307,9 +224,7 @@ Continuously restores this Kibo's Energy while off-field. Dealing DMG to enemies
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

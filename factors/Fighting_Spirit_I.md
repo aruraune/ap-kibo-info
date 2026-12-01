@@ -22,9 +22,7 @@ After this Kibo deals DMG, increases its ATK by 0.4% for 16s, up to 8%.
   *Developer note (machine-translated): ATK - Break Toughness I — After dealing damage, ATK increases by 1% for 16s, up to a maximum of 20%*
   - then applies element `532041002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -35,9 +33,7 @@ After this Kibo deals DMG, increases its ATK by 0.4% for 16s, up to 8%.
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): ATK increased by 1% for 16s, up to a maximum of 20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 0.4% |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 

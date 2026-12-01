@@ -21,9 +21,7 @@ When gaining a Lightning Mark, increases this Kibo's ATK by 13.5% for 16s.
   - condition 13 with param 250
   - then applies element `536016001`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -34,9 +32,7 @@ When gaining a Lightning Mark, increases this Kibo's ATK by 13.5% for 16s.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Electromagnetic Storm — Overlimit CRIT of Lightning elemental damage +20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 13.5% |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 

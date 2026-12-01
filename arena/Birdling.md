@@ -20,25 +20,10 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flying Leaf - damage — 20% - Wood attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -47,6 +32,12 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
   damage: formula 101 `(self.ATK[0]*A)/10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ## Energy Shot — Skill
 
@@ -65,9 +56,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -80,9 +69,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Energy Orb Rework - damage — 12.5% - Wood attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 12.5% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -92,18 +79,11 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Seed Bomb — Arena Special Skill
 
@@ -120,9 +100,7 @@ Fires seeds, dealing Wood DMG to enemies.
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Damage element — Single trigger, deal [type] damage 128 to the target*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 445% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -134,25 +112,10 @@ Fires seeds, dealing Wood DMG to enemies.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Drifting Leaf Scatter - Damage — - Wood attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -162,25 +125,10 @@ Fires seeds, dealing Wood DMG to enemies.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Scatter Bomb collision damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 0 |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -189,6 +137,12 @@ Fires seeds, dealing Wood DMG to enemies.
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   </details>
+
+<details><summary>visual-only effects (2)</summary>
+
+`600017` Fx, `600014` Fx
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -206,9 +160,7 @@ While on-field, periodically restores Deployment Cost.
   *Developer note (machine-translated): [Arena] Rookie - while on the field, restore action points every 15s*
   - then applies element `510200245`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -219,9 +171,7 @@ While on-field, periodically restores Deployment Cost.
 - **Change Ki Bo Versus Cost** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Rookie - restore action points — Immediately gain 1 COST*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -234,9 +184,7 @@ While on-field, periodically restores Deployment Cost.
 - **Trigger** · re-apply: mutually exclusive (互斥)
   *Developer note (machine-translated): Deploy Support II - passive trigger — Triggers once every 8s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 114.514 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -247,9 +195,7 @@ While on-field, periodically restores Deployment Cost.
 - **ATK +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): Attack decreased by 60%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -60% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -262,9 +208,7 @@ While on-field, periodically restores Deployment Cost.
 - **Change Ki Bo Versus Cost** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Rookie - when an allied Kibo on the field dies, restore COST — Immediately gain 1 COST*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -277,9 +221,7 @@ While on-field, periodically restores Deployment Cost.
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Rookie - HP increased by 15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

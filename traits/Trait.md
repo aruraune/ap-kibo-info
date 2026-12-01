@@ -18,9 +18,7 @@ Increases this Kibo's ATK each time it deals DMG to an enemy. Can stack.
   *Developer note (machine-translated): Star Ray passive - apply trigger to self*
   - then applies element `510200681`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -31,9 +29,7 @@ Increases this Kibo's ATK each time it deals DMG to an enemy. Can stack.
 - **ATK +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Hitting an enemy increases attack — Attack increased by 3%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 3 s | 5% |
+  duration: 1 · amount: 3 s
 
   <details><summary>raw data</summary>
 

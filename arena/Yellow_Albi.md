@@ -23,9 +23,7 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Hits enemies repeatedly for Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Yellow Albi Strike — 20%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 180% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -93,51 +87,10 @@ Hits enemies repeatedly for Light DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Yellow Albi Freeze Frame (Strong) — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500933003` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Yellow Albi Strike Ground — 20%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 297% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -149,25 +102,10 @@ Hits enemies repeatedly for Light DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Yellow Albi - Light Array Damage — 30%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 396% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -178,6 +116,12 @@ Hits enemies repeatedly for Light DMG.
   Lv1: valueParam `1#39600\|2#0`
 
   </details>
+
+<details><summary>visual-only effects (4)</summary>
+
+`600014` Fx, `500933003` FreezeFrame, `600015` Fx, `600012` Fx
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -194,9 +138,7 @@ Increases this Kibo's Light DMG. Takes more Dark DMG and less DMG from other ele
 - **FIRE_DEFENSE flat +** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Yellow Albi - Damage taken from non-dark attributes reduced, dark attribute damage increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -209,9 +151,7 @@ Increases this Kibo's Light DMG. Takes more Dark DMG and less DMG from other ele
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Yellow Albi - Light attribute damage increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

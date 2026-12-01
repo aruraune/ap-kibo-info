@@ -25,9 +25,7 @@ id `50026401` · element Water Attribute
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - sports meet - large AOE (radius 6-15m) — L3 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 3 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -38,9 +36,7 @@ id `50026401` · element Water Attribute
 - **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Water element resistance down 2 — Water element resistance down [9.00%], lasts 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | -900 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -50,38 +46,10 @@ id `50026401` · element Water Attribute
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Jade Feather Spirit Dragon - Exclusive 1 - Water Dragon Torrent - freeze frame large — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500264002` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Blazing Flame Force - Exclusive 1 - burst screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500264003` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water Dragon Torrent - Damage - Ranged Knockback*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 200% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -93,25 +61,10 @@ id `50026401` · element Water Attribute
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Jade Feather Spirit Dragon - Exclusive 1 - Water Dragon Torrent - freeze frame small — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500264005` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water Dragon Torrent - Damage - Knockback*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 200% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -123,67 +76,13 @@ id `50026401` · element Water Attribute
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Jade Feather Spirit Dragon - Exclusive 1 - Water Dragon Torrent - freeze frame small — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500264007` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Jade Feather Spirit Dragon - Exclusive 1 - Water Dragon Torrent - freeze frame small — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500264008` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Jade Feather Spirit Dragon - Exclusive 1 - Water Dragon Torrent - freeze frame small — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500264009` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Water Dragon Torrent screen shake — Ultimate screen shake X 14 ~0.8*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500264017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Triggers when HP is above 80% — Attack up 50%*
   - chance roll: formula 208 `IF(target.CURRENT_HEALTH/target.MAXHP[0]>Z/10000,1,0)` → `IF(target.CURRENT_HEALTH/target.MAXHP[0]>8000/10000,1,0)`
   - condition 13 with param 500026037
   - then applies element `500264011`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 2 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -194,9 +93,7 @@ id `50026401` · element Water Attribute
 - **ATK +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Attack up 50%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 2 s | 50% |
+  duration: 1 · amount: 2 s
 
   <details><summary>raw data</summary>
 
@@ -209,9 +106,7 @@ id `50026401` · element Water Attribute
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mark element — No effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 2 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -222,9 +117,7 @@ id `50026401` · element Water Attribute
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit rate up 3 — Crit rate up [5%], lasts 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 500 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -237,9 +130,7 @@ id `50026401` · element Water Attribute
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Water element damage bonus up 2 — Water element damage up [9.0%], lasts 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 900 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -252,9 +143,7 @@ id `50026401` · element Water Attribute
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -265,9 +154,7 @@ id `50026401` · element Water Attribute
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -280,9 +167,7 @@ id `50026401` · element Water Attribute
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -295,9 +180,7 @@ id `50026401` · element Water Attribute
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water Dragon Torrent - damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 4.12% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -307,25 +190,10 @@ id `50026401` · element Water Attribute
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Water Dragon Torrent screen shake — Ultimate screen shake X 14 ~0.8*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500264001` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water Dragon Torrent - Damage - Ranged Knockback*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 200% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -340,9 +208,7 @@ id `50026401` · element Water Attribute
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water Dragon Torrent - Damage - Knockback*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 200% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -357,9 +223,7 @@ id `50026401` · element Water Attribute
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Novice guide removed*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.2 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -372,15 +236,19 @@ id `50026401` · element Water Attribute
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Novice guide ultimate sub-skill switch — Switch sub-skill*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
   element `500264020` (ConfigTSwitchSkillIndexElementParams) · combineType Cover, exitBattleClear True, elementType SwitchSkillIndexElement
 
   </details>
+
+<details><summary>visual-only effects (8)</summary>
+
+`500264002` FreezeFrame, `500264003` Fx, `500264005` FreezeFrame, `500264007` FreezeFrame, `500264008` FreezeFrame, `500264009` FreezeFrame, `500264017` Fx, `500264001` Fx
+
+</details>
 
 ## Skills
 
@@ -409,9 +277,7 @@ Fires a bubble at the target, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Deprecated] Bubble Attack - Damage — 17%-Water attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 17% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -421,18 +287,11 @@ Fires a bubble at the target, dealing Water DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ### Water Shot Blast — Skill
 
@@ -455,23 +314,6 @@ Fires a homing water orb at the target. It explodes on hit, dealing Water DMG to
 **Cooldown in battle:** 5 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Deprecated] Burst Water Ball - Damage — 35%-Water attribute-Magic*
@@ -521,6 +363,12 @@ Fires a homing water orb at the target. It explodes on hit, dealing Water DMG to
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
+
 ## Co-op Attack
 
 ### 阿比-合击技能 — Co-op Attack
@@ -535,51 +383,10 @@ id `50026403` · element Water Attribute
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Hit flash white — Character universal Lv1*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `1000` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Pet] Spirit Dragon ultimate frame freeze — 4-frame freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500264013` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Pet] Spirit Dragon - ultimate screen shake — Ultimate screen shake X 14 ~0.8*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500264014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Pet] Spirit Dragon - Combo Skill (Break) Damage — 10%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 200% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -594,9 +401,7 @@ id `50026403` · element Water Attribute
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Remove block character switch — Remove block character switch*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -609,9 +414,7 @@ id `50026403` · element Water Attribute
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Prologue Chimera generic block character switch — 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 800 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -620,6 +423,12 @@ id `50026403` · element Water Attribute
   duration: formula 5 `A` (ms)
 
   </details>
+
+<details><summary>visual-only effects (3)</summary>
+
+`1000` Fx, `500264013` FreezeFrame, `500264014` Fx
+
+</details>
 
 ## World / fixed-slot skills
 
@@ -638,9 +447,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -705,9 +512,7 @@ Earth Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 

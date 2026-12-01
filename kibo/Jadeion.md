@@ -165,23 +165,6 @@ Rains ice pillars ahead, dealing Ice DMG to enemies in range and deploying an ar
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ice Rhombus Matrix - Ice laser damage — X% - Ice attribute - Magic*
 
@@ -297,6 +280,12 @@ Rains ice pillars ahead, dealing Ice DMG to enemies in range and deploying an ar
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
+
 ## Skills
 
 ### 3x Ice Pillar — Skill
@@ -401,22 +390,11 @@ Fires a continuous, long beam at enemies, dealing Ice DMG on hit.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Ice laser screen shake, weak long*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`30307302` Fx
 
-  <details><summary>raw data</summary>
-
-  element `30307302` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -496,9 +474,7 @@ Ice Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -531,9 +507,7 @@ id `700106`
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -605,9 +579,7 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
   - then applies element `520201028`
   - then applies element `520201031`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -618,9 +590,7 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
 - **ICE_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Glacier Curse - Ice element resistance down — Ice resistance decreased [5% + Overlimit Intensity/100*2%], lasting 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | min(-270, -50 − 14.67% of base MASTERY[4] of source) |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -635,9 +605,7 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Glacier Curse - Freeze for 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 2 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -664,9 +632,7 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dragon Bloodline — Attack and HP increased by 20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 4.7% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -681,9 +647,7 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 - **MAXHP +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dragon Bloodline — Attack and HP increased by 20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 4.7% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -698,9 +662,7 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dragon Bloodline — Defense increased by 20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 4.7% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

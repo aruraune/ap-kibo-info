@@ -112,57 +112,6 @@ Attacks enemies for Fire DMG.
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Blaze Leopard - Exclusive 1 - Blast Claw - small freeze frames — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500216001` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Leoburn - Exclusive 1 - Burst small screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500216008` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): A5 Freeze — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500216007` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Leoburn - Exclusive 1 - Blast Claw small damage - loud SFX — 70%*
 
@@ -189,23 +138,6 @@ Attacks enemies for Fire DMG.
   Lv4: valueParam `1#58640\|2#0\|7#10000`
 
   Lv5: valueParam `1#65150\|2#0\|7#10000`
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Leoburn - Exclusive 1 - Burst large screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500216003` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -264,6 +196,12 @@ Attacks enemies for Fire DMG.
 
   </details>
 
+<details><summary>visual-only effects (4)</summary>
+
+`500216001` FreezeFrame, `500216008` Fx, `500216007` FreezeFrame, `500216003` Fx
+
+</details>
+
 ## Skills
 
 ### Explosive Fireball — Skill
@@ -317,40 +255,6 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Split Mine - Explosion damage — 35%*
 
@@ -380,23 +284,6 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `308111010` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Split Mine - Small Fireball Collision damage — 35%*
 
@@ -423,23 +310,6 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
   Lv4: valueParam `1#3830\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#4260\|2#0\|3#0\|7#10000`
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `310467004` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -501,22 +371,11 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+<details><summary>visual-only effects (5)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600012` Fx, `600025` FreezeFrame, `308111010` Fx, `310467004` Fx, `600015` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ### Blazing Explosion — Skill
 
@@ -569,40 +428,6 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): A5\|freeze frame\|*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500007068` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `308111020` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ring Flame Burst Impact - large ring damage — 10%*
 
@@ -651,23 +476,6 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Explosive Strike - Additional Explosion — 35% - Fire Attribute - Physical*
 
@@ -686,6 +494,12 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
   damage: formula 101 `(self.ATK[0]*A)/10000`
 
   </details>
+
+<details><summary>visual-only effects (3)</summary>
+
+`500007068` FreezeFrame, `308111020` Fx, `600017` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -740,22 +554,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Leoburn combo skill (break) screen shake — Screen shake*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`500216010` Fx
 
-  <details><summary>raw data</summary>
-
-  element `500216010` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Mounted Skill
 
@@ -776,9 +579,7 @@ Rushes forward, increasing this Kibo's Movement Speed by 15% for 5s.
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Mount] Speed-up buff effect — Effect playback only, no logic*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 5 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -790,9 +591,7 @@ Rushes forward, increasing this Kibo's Movement Speed by 15% for 5s.
   *Developer note (machine-translated): [Mount] Effect playback trigger*
   - then applies element `500216018`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 5 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -803,9 +602,7 @@ Rushes forward, increasing this Kibo's Movement Speed by 15% for 5s.
 - **SPEED_RATIO flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Mount] - Leoburn - Effect playback*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 0.81 s | 0 |
+  duration: 1 · amount: 0.81 s
 
   <details><summary>raw data</summary>
 
@@ -818,9 +615,7 @@ Rushes forward, increasing this Kibo's Movement Speed by 15% for 5s.
 - **SPEED_RATIO flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Mount]-attribute change-movement speed*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 5 s | 1500 |
+  duration: 1 · amount: 5 s
 
   <details><summary>raw data</summary>
 
@@ -835,9 +630,7 @@ Rushes forward, increasing this Kibo's Movement Speed by 15% for 5s.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -862,9 +655,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -951,9 +742,7 @@ Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG e
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>9000,1,0)`
   - then applies element `14002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -966,9 +755,7 @@ Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG e
 - **Dot Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dot damage generic burn*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | 16 s | 4% of current ATK[0] of self |
+  duration: 1 · damage: 16 s
 
   <details><summary>raw data</summary>
 

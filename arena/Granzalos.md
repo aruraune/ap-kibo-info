@@ -49,23 +49,6 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
 
@@ -85,6 +68,12 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
+
 ## Stone Throw — Skill
 
 <img src="../img/skill/tex_icon_petskill_506005_3.png" width="48" alt="">
@@ -102,9 +91,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -129,9 +116,7 @@ Rams forward, dealing Earth DMG to enemies and shielding allied Kibo on the fiel
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive - Head Armor Bombardment Damage — 53%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 419% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -146,9 +131,7 @@ Rams forward, dealing Earth DMG to enemies and shielding allied Kibo on the fiel
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Displacement - Push Away*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -159,9 +142,7 @@ Rams forward, dealing Earth DMG to enemies and shielding allied Kibo on the fiel
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): Shield — 13% max HP*
 
-  | Lv | duration | shield |
-  |---|---|---|
-  | 1 | 10 s | 8% of current Max HP[0] of self |
+  duration: 1 · shield: 10 s
 
   <details><summary>raw data</summary>
 
@@ -178,9 +159,7 @@ Rams forward, dealing Earth DMG to enemies and shielding allied Kibo on the fiel
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 2 - Boiling Blood Hammer Damage — 70%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 70% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -205,9 +184,7 @@ Increases this Kibo's DEF and shield effectiveness.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Drill Lizard - Passive — Defense +26%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 15% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -222,9 +199,7 @@ Increases this Kibo's DEF and shield effectiveness.
 - **SHOOT_SHIELDUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Drill Lizard - Passive — Apply shield amplification 60%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

@@ -23,9 +23,7 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -76,25 +72,10 @@ Rams enemies and releases a field of lightning, dealing Lightning DMG.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive 1 - Discharge - pull*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.2 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -105,9 +86,7 @@ Rams enemies and releases a field of lightning, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Discharge - Impact*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 122% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -119,25 +98,10 @@ Rams enemies and releases a field of lightning, dealing Lightning DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena]-Discharge-Final Impact*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 198% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -152,9 +116,7 @@ Rams enemies and releases a field of lightning, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena]-Discharge-Ball Lightning*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 112% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -165,6 +127,12 @@ Rams enemies and releases a field of lightning, dealing Lightning DMG.
   Lv1: valueParam `1#11200\|2#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (2)</summary>
+
+`600024` FreezeFrame, `600015` Fx
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -182,9 +150,7 @@ Dealing DMG to enemies increases the Lightning DMG they take.
   *Developer note (machine-translated): Lightning resistance reduction — On hitting an enemy, reduces the enemy's Lightning elemental resistance for 10s;*
   - then applies element `510224902`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -195,9 +161,7 @@ Dealing DMG to enemies increases the Lightning DMG they take.
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Lightning resistance reduced by 30%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -2000 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 

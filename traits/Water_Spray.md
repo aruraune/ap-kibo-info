@@ -20,9 +20,7 @@ After using a Kibo Special Skill, increases Water DMG dealt by all allies by 2.9
   - then applies element `510130802`
   - then applies element `510130802`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -33,9 +31,7 @@ After using a Kibo Special Skill, increases Water DMG dealt by all allies by 2.9
 - **WATER_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): All-team water attribute damage increased by 2%, up to a maximum of 20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 290 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

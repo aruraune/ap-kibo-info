@@ -20,9 +20,7 @@ After using a Kibo Special Skill, increases Lightning allies' CRIT DMG by 22% fo
   - then applies element `510151602`
   - then applies element `510151602`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -33,9 +31,7 @@ After using a Kibo Special Skill, increases Lightning allies' CRIT DMG by 22% fo
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All Electric-attribute allies' Crit DMG increased by 15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 2200 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 

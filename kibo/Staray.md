@@ -97,23 +97,6 @@ Attacks in a cone, dealing Water DMG to enemies. Consumes 1 Water Mark to deal E
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flyly Water Surge Finishing Explosion*
 
@@ -140,23 +123,6 @@ Attacks in a cone, dealing Water DMG to enemies. Consumes 1 Water Mark to deal E
   Lv4: valueParam `1#58640\|2#0\|7#10000`
 
   Lv5: valueParam `1#65150\|2#0\|7#10000`
-
-  </details>
-
-- **Freeze Frame** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Freeze frame*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500068004` (ConfigTFreezeFrameElementParams) · combineType Cover, elementType FreezeFrameElement
 
   </details>
 
@@ -261,23 +227,6 @@ Attacks in a cone, dealing Water DMG to enemies. Consumes 1 Water Mark to deal E
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (long duration)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600016` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
@@ -349,6 +298,12 @@ Attacks in a cone, dealing Water DMG to enemies. Consumes 1 Water Mark to deal E
   duration: formula 5 `A` (ms)
 
   </details>
+
+<details><summary>visual-only effects (3)</summary>
+
+`600015` Fx, `500068004` FreezeFrame, `600016` Fx
+
+</details>
 
 ## Skills
 
@@ -516,40 +471,6 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet combo attack freeze frame*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600010` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Universal Combo screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600011` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet Staray combo skill (break) damage — 10%*
 
@@ -579,6 +500,12 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
+<details><summary>visual-only effects (2)</summary>
+
+`600010` FreezeFrame, `600011` Fx
+
+</details>
+
 ## Mounted Skill
 
 ### Tidal Torrent — Mounted Skill
@@ -602,9 +529,7 @@ Fires Water Pillars ahead in succession, dealing {0} of ATK as Water DMG per 1 p
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -615,9 +540,7 @@ Fires Water Pillars ahead in succession, dealing {0} of ATK as Water DMG per 1 p
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Staray mount skill Water Surge*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 122.2% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -629,18 +552,11 @@ Fires Water Pillars ahead in succession, dealing {0} of ATK as Water DMG per 1 p
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## World / fixed-slot skills
 
@@ -661,9 +577,7 @@ Water Element Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -748,9 +662,7 @@ Increases this Kibo's Water DMG by 14%.
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Water Storage Throat — Every 20s, self gains large Water attribute damage increase, lasting 5s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

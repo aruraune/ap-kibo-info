@@ -19,9 +19,7 @@ Increases all allies' ATK by 2%, CRIT Rate by 2%, and CRIT DMG by 3%.
 - **ATK +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Support - Pursuit Break II — All-team ATK +2%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -36,9 +34,7 @@ Increases all allies' ATK by 2%, CRIT Rate by 2%, and CRIT DMG by 3%.
 - **CRI flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Support - Pursuit Break II — All-team ATK crit +2%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -53,9 +49,7 @@ Increases all allies' ATK by 2%, CRIT Rate by 2%, and CRIT DMG by 3%.
 - **CRI_DMG flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Support - Pursuit Break II — All-team crit DMG +3%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 300 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

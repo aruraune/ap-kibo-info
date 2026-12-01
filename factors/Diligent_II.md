@@ -23,9 +23,7 @@ Increases this Kibo's DEF by 7.5%.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Stalwart II — DEF +10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

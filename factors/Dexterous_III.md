@@ -19,9 +19,7 @@ Increases this Kibo's Kibo Skill Cooldown Efficiency by 16.8%.
 - **CD_SKILL +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Cooldown Reduction III — Kibo skill cooldown reduction +16.8%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -16.8% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

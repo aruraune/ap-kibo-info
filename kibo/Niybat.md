@@ -134,23 +134,6 @@ Deals Dark DMG to nearby enemies, restores this Kibo's HP, and inflicts "Lacerat
 
   </details>
 
-- **Freeze Frame** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Small Freeze Frame*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500574002` (ConfigTFreezeFrameElementParams) · combineType Cover, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Continuous Damage*
 
@@ -177,40 +160,6 @@ Deals Dark DMG to nearby enemies, restores this Kibo's HP, and inflicts "Lacerat
   Lv4: valueParam `1#51310\|2#0\|7#10000`
 
   Lv5: valueParam `1#57010\|2#0\|7#10000`
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Niybat Skill Screen Shake (Small)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500574005` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Large Freeze Frame*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500574000` (ConfigTFreezeFrameElementParams) · combineType Cover, elementType FreezeFrameElement
 
   </details>
 
@@ -262,23 +211,6 @@ Deals Dark DMG to nearby enemies, restores this Kibo's HP, and inflicts "Lacerat
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Niybat - Skill Screen Shake (Large)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500574004` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Niybat Self Recovery*
 
@@ -326,6 +258,12 @@ Deals Dark DMG to nearby enemies, restores this Kibo's HP, and inflicts "Lacerat
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   </details>
+
+<details><summary>visual-only effects (4)</summary>
+
+`500574002` FreezeFrame, `500574005` Fx, `500574000` FreezeFrame, `500574004` Fx
+
+</details>
 
 ## Skills
 
@@ -431,22 +369,11 @@ Slashes forward, dealing Dark DMG to enemies ahead.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600014` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -608,9 +535,7 @@ Grants this Kibo 7% Lifesteal.
 - **LEECH flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Vampiric Fang — Own lifesteal increased by 15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -639,9 +564,7 @@ When attacking an enemy affected by "Laceration", increases this Kibo's CRIT DMG
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): When attacking a bleeding target, crit damage increases by 22%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

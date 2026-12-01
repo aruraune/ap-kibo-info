@@ -24,9 +24,7 @@ Increases this Kibo's ATK by 4% and HP by 1%.
 - **WDM_TAG_HEAVYATTACK set to** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Break I — Toughness Break +5%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | none | 500 |
+  duration: 1 · amount: none
 
   <details><summary>raw data</summary>
 

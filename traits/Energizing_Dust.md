@@ -20,9 +20,7 @@ After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7
   - then applies element `510160102`
   - then applies element `510160102`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -33,9 +31,7 @@ After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Kibo and partner character attack increased by 2%, stacks up to 6 times, lasts 30s.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 30 s | 1.7% |
+  duration: 1 · amount: 30 s
 
   <details><summary>raw data</summary>
 

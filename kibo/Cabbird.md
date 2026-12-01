@@ -104,23 +104,6 @@ Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Exclusive 1 - Chick Flies, Leaves Leap screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500024113` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
@@ -231,6 +214,12 @@ Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`500024113` Fx
+
+</details>
+
 ## Skills
 
 ### Seed Burst — Skill
@@ -284,22 +273,11 @@ Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ### Energy Shot — Skill
 
@@ -352,22 +330,11 @@ Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -441,9 +408,7 @@ Beats its wings hard to rise straight up.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -466,9 +431,7 @@ id `50002410`
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wood Attribute Puzzle - Damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 0 |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -570,9 +533,7 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
   - then applies element `510121902`
   - then applies element `510121903`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -583,9 +544,7 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK increased 20% for 6s;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 6 s | 20% |
+  duration: 1 · amount: 6 s
 
   <details><summary>raw data</summary>
 
@@ -600,9 +559,7 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Restore 20% max HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 14% of current Max HP[0] of target |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 

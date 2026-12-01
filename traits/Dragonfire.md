@@ -19,9 +19,7 @@ At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus d
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `520169004`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -32,9 +30,7 @@ At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus d
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): -18 Damage Bonus*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -1800 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -49,9 +45,7 @@ At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus d
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive skill damage increased by 60%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 5400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

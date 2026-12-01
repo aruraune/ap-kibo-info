@@ -23,9 +23,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -67,9 +63,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Energy Orb Rework - damage — 12.5% - Wood attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 12.5% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,18 +73,11 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Torrent of the Azure Spirit — Arena Special Skill
 
@@ -104,25 +91,10 @@ Attacks enemies for Water DMG and increases their Water DMG Taken. This Kibo Spe
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Jade Feather Spirit Dragon - Exclusive 1 - Water Dragon Torrent - freeze frame large — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500026038` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Dragon Torrent - Damage - Ranged Knockback — 27.41*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 294% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -134,25 +106,10 @@ Attacks enemies for Water DMG and increases their Water DMG Taken. This Kibo Spe
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Water Dragon Torrent screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500026056` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Water Dragon Torrent - Water resistance reduction 2 — 39%, lasts 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 6 s | -1000 |
+  duration: 1 · amount: 6 s
 
   <details><summary>raw data</summary>
 
@@ -164,41 +121,13 @@ Attacks enemies for Water DMG and increases their Water DMG Taken. This Kibo Spe
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Water Dragon Torrent screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500026057` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Triggers when HP is above 75% — DMG increase*
   - chance roll: formula 208 `IF(target.CURRENT_HEALTH/target.MAXHP[0]>Z/10000,1,0)` → `IF(target.CURRENT_HEALTH/target.MAXHP[0]>7500/10000,1,0)`
   - condition 13 with param 500026037
   - then applies element `500026064`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 2 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -209,9 +138,7 @@ Attacks enemies for Water DMG and increases their Water DMG Taken. This Kibo Spe
 - **SHOOT_DMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] When HP is above 75%, damage is increased by 57%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 3 s | 2000 |
+  duration: 1 · amount: 3 s
 
   <details><summary>raw data</summary>
 
@@ -226,9 +153,7 @@ Attacks enemies for Water DMG and increases their Water DMG Taken. This Kibo Spe
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mark element — No effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 2 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -239,9 +164,7 @@ Attacks enemies for Water DMG and increases their Water DMG Taken. This Kibo Spe
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water Dragon Torrent - damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 4.12% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -251,25 +174,10 @@ Attacks enemies for Water DMG and increases their Water DMG Taken. This Kibo Spe
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Water Dragon Torrent screen shake — Ultimate screen shake X 14 ~0.8*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500026034` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Dragon Torrent - damage - knockup — 27.41*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 339.5% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -280,6 +188,12 @@ Attacks enemies for Water DMG and increases their Water DMG Taken. This Kibo Spe
   Lv1: valueParam `1#33950\|2#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (5)</summary>
+
+`500026038` FreezeFrame, `500026056` Fx, `600012` Fx, `500026057` Fx, `500026034` Fx
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -298,9 +212,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" to create 1 water t
   - condition 7 with param 500004036
   - then applies element `510200984`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -311,9 +223,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" to create 1 water t
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Water Rock Guard - consume Wet state*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -326,9 +236,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" to create 1 water t
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Wet state*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -336,25 +244,10 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" to create 1 water t
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Jade Feather Spirit Dragon - Exclusive 1 - Water Dragon Tide Surge - small freeze frame — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500026059` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Bihui Spirit Dragon - Trait - Water Tornado Damage — 5.3*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -365,3 +258,9 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" to create 1 water t
   Lv1: valueParam `1#1000\|2#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`500026059` FreezeFrame
+
+</details>

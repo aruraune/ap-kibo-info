@@ -22,9 +22,7 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
   - then applies element `520201028`
   - then applies element `520201031`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -35,9 +33,7 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
 - **ICE_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Glacier Curse - Ice element resistance down — Ice resistance decreased [5% + Overlimit Intensity/100*2%], lasting 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | min(-270, -50 − 14.67% of base MASTERY[4] of source) |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -52,9 +48,7 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Glacier Curse - Freeze for 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 2 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

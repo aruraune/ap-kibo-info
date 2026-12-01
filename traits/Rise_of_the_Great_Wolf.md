@@ -17,9 +17,7 @@ Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wolf God Descent - main buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -32,9 +30,7 @@ Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases
   - condition 13 with param 350
   - then applies element `510163902`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -45,9 +41,7 @@ Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wolf God Descent - trigger effect - Attack +1%, lasts 40s, stacks up to 6*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 40 s | 1% |
+  duration: 1 · amount: 40 s
 
   <details><summary>raw data</summary>
 
@@ -62,9 +56,7 @@ Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wolf God Descent - normal effect — Defense penetration +30%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

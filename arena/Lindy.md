@@ -20,25 +20,10 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flying Leaf - damage — 20% - Wood attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -47,6 +32,12 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
   damage: formula 101 `(self.ATK[0]*A)/10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ## Energy Shot — Skill
 
@@ -65,9 +56,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -80,9 +69,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Energy Orb Rework - damage — 12.5% - Wood attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 12.5% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -92,18 +79,11 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Thorn Scattershot — slot 3
 
@@ -121,25 +101,10 @@ For a short time, attacks continuously fire seeds at enemies, dealing Wood DMG o
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Scattering Thorns - Bullet Damage — 77%-Wood element-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 41% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -154,9 +119,7 @@ For a short time, attacks continuously fire seeds at enemies, dealing Wood DMG o
 - **SUFFER_DMGDOWN flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): General-stackable vulnerability*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | -10000% of ELEMENT_LAYERS[500518022] of target |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -165,6 +128,12 @@ For a short time, attacks continuously fire seeds at enemies, dealing Wood DMG o
   amount: formula 115 `target.ELEMENT_LAYERS[H]*I`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
 
 ## Thorn Scattershot — Arena Special Skill
 
@@ -181,9 +150,7 @@ For a short time, attacks continuously fire seeds at enemies. On hit, deals Wood
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mark element — No effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -191,25 +158,10 @@ For a short time, attacks continuously fire seeds at enemies. On hit, deals Wood
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Scattering Thorns - Bullet Damage — 77%-Wood element-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 41% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -224,9 +176,7 @@ For a short time, attacks continuously fire seeds at enemies. On hit, deals Wood
 - **SUFFER_DMGDOWN flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): General-stackable vulnerability*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | -10000% of ELEMENT_LAYERS[500518022] of target |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -235,6 +185,12 @@ For a short time, attacks continuously fire seeds at enemies. On hit, deals Wood
   amount: formula 115 `target.ELEMENT_LAYERS[H]*I`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -251,9 +207,7 @@ Increases this Kibo's ATK based on its distance to the nearest enemy.
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Forest Float - Check nearby hostile targets - 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -264,9 +218,7 @@ Increases this Kibo's ATK based on its distance to the nearest enemy.
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Forest Float - Check nearby hostile targets - 2*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -277,9 +229,7 @@ Increases this Kibo's ATK based on its distance to the nearest enemy.
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Forest Float - Check nearby hostile targets - 3*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -293,9 +243,7 @@ Increases this Kibo's ATK based on its distance to the nearest enemy.
   - then applies element `510205182`
   - then applies element `510205183`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -306,9 +254,7 @@ Increases this Kibo's ATK based on its distance to the nearest enemy.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK increase when far from enemies-1 — ATK increased by 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -323,9 +269,7 @@ Increases this Kibo's ATK based on its distance to the nearest enemy.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK increase when far from enemies-2 — ATK increased by 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -340,9 +284,7 @@ Increases this Kibo's ATK based on its distance to the nearest enemy.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK increase when far from enemies-3 — ATK increased by 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

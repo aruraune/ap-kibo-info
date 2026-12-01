@@ -482,23 +482,6 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (very weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600051` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: block (阻挡)
   *Developer note (machine-translated): Curse - (Pet) Multi Ghostfire - apply buff — For 6s, deal damage every second, then deal high damage at the end*
 
@@ -648,6 +631,12 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600051` Fx
+
+</details>
+
 ### Shadow Barrage — Skill
 
 <img src="../img/skill/tex_icon_PetSkillPool_509001_9.png" width="48" alt="">
@@ -699,22 +688,11 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600014` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -856,9 +834,7 @@ Taking damage over time increases this Kibo's ATK by 10% for 15s.
   - condition 8 with param 312
   - then applies element `510131401`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -869,9 +845,7 @@ Taking damage over time increases this Kibo's ATK by 10% for 15s.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mystic Space — When gaining a Debuff, Attack increases by 20% for 15s.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 10% |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 

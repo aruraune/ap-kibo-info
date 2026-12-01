@@ -23,9 +23,7 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ice Spike - Damage — 20% - Ice Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires an Ice Spear at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Ice Attribute) - Damage — 160% - Ice Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -76,25 +72,10 @@ Rains 4 ice spears on the target in succession, dealing Ice DMG.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Exclusive 2 - Cast screen shake — Y-8 frames*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500080003` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 2 - damage — High knock-up*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 78% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -106,18 +87,11 @@ Rains 4 ice spears on the target in succession, dealing Ice DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+<details><summary>visual-only effects (2)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`500080003` Fx, `600014` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Trait — Arena Trait
 
@@ -138,9 +112,7 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
   - then applies element `510200816`
   - then applies element `510200815`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -151,9 +123,7 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Sharbit - trait - Ice Shatter Buff — Each stack increases ice element damage by 2% + DEF penetration by 2%*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -164,9 +134,7 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
 - **ICE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Own Ice element DMG increased by 2%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -181,9 +149,7 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
 - **PERPIERCING flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Physical DMG penetration increased by 1%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -198,9 +164,7 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Sharbit - Trait - Extra damage on hitting frozen enemies — 2% Max HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 2% of current Max HP[0] of target |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -219,9 +183,7 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
   - then applies element `510200816`
   - then applies element `510200815`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -235,9 +197,7 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[510200816]>49,10000,0)`
   - then applies element `510200810`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -248,9 +208,7 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Sharbit - passive full 50 stacks visual*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 

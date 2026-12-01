@@ -19,9 +19,7 @@ Increases this Kibo's Kibo Special Skill CRIT Rate by 20%.
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack - Edge III — [Class Factor] Crit rate of skill damage increased by 8%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

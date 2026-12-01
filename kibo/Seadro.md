@@ -90,23 +90,6 @@ Attacks enemies, dealing Water DMG and Taunting them. Also grants all allies 1 W
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Seadro freeze frame — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500097002` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
-
-  </details>
-
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Searock taunt — 10s*
 
@@ -265,6 +248,12 @@ Attacks enemies, dealing Water DMG and Taunting them. Also grants all allies 1 W
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`500097002` FreezeFrame
+
+</details>
+
 ## Skills
 
 ### Water Jet Blast — Skill
@@ -393,23 +382,6 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Exclusive 1 - Rock Flow Whirlwind - skill screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500097003` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet Seadro Combined Strike Skill (break) Damage — 10%*
 
@@ -439,6 +411,12 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`500097003` Fx
+
+</details>
+
 ## World / fixed-slot skills
 
 ### Water - Puzzle Skill — world skill: Attack
@@ -458,9 +436,7 @@ Water Element Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -545,9 +521,7 @@ Increases own DEF by 28%.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Rock Armor — Own Defense increases by 50%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 28% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

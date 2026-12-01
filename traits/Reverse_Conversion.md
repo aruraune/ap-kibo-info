@@ -19,9 +19,7 @@ Taking damage over time increases this Kibo's ATK by 10% for 15s.
   - condition 8 with param 312
   - then applies element `510131401`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -32,9 +30,7 @@ Taking damage over time increases this Kibo's ATK by 10% for 15s.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mystic Space — When gaining a Debuff, Attack increases by 20% for 15s.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 10% |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 

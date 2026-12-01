@@ -20,9 +20,7 @@ When dealing Wood DMG, has a 15% chance to inflict "Poison" on enemies (max 9 st
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>8500,1,0)`
   - then applies element `14001`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -33,9 +31,7 @@ When dealing Wood DMG, has a 15% chance to inflict "Poison" on enemies (max 9 st
 - **Dot Damage** · re-apply: stack (叠加)
   *Developer note (machine-translated): DoT Damage Generic Poison*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | 30 s | `target.ELEMENT_LAYERS[14001]*source.ATK[0]*40/10000` |
+  duration: 1 · damage: 30 s
 
   <details><summary>raw data</summary>
 

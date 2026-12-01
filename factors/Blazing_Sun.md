@@ -19,9 +19,7 @@ Increases all allies' Fire DMG by 5%, and increases their CRIT Rate and ATK by 5
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Disenchant — Team Fire Element Damage increased by 6*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -36,9 +34,7 @@ Increases all allies' Fire DMG by 5%, and increases their CRIT Rate and ATK by 5
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Disenchant — Team Crit increased by 6%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -51,9 +47,7 @@ Increases all allies' Fire DMG by 5%, and increases their CRIT Rate and ATK by 5
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Disenchant — Team ATK increased by 6%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 5% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

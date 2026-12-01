@@ -23,9 +23,7 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Fireball (Dark) - damage — 20% - Dark - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -67,9 +63,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Barrage - Damage — 35% - fire attribute - magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,18 +73,11 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Hellfire Burst — Arena Special Skill
 
@@ -107,9 +94,7 @@ Releases a burst of power that deals Dark DMG to nearby enemies and increases th
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wrathmask Fire Ring First Burst - Damage — 10%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 121% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -121,25 +106,10 @@ Releases a burst of power that deals Dark DMG to nearby enemies and increases th
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Wrathmask reduces Dark Attribute Resistance by 10% debuff*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | -0.2 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -154,9 +124,7 @@ Releases a burst of power that deals Dark DMG to nearby enemies and increases th
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wrathmask Fire Ring - Damage Over Time — 10%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 78% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -171,9 +139,7 @@ Releases a burst of power that deals Dark DMG to nearby enemies and increases th
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wrathmask Fire - Damage — 10%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 80% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -185,44 +151,11 @@ Releases a burst of power that deals Dark DMG to nearby enemies and increases th
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
+<details><summary>visual-only effects (4)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`600025` FreezeFrame, `600024` FreezeFrame, `600013` FreezeFrame, `600015` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600013` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Trait — Arena Trait
 
@@ -242,9 +175,7 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
   - condition 4 with param 1
   - then applies element `500360317`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -255,9 +186,7 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Corrosion — Within 10s, deals 0.4% max HP damage per second, 20% of which is true damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -270,9 +199,7 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
   - then applies element `500360321`
   - then applies element `500360322`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 114.514 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -283,9 +210,7 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - non-true damage — Damage of 0.32% max HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*32/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -298,9 +223,7 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - true damage — True damage of 0.08% max HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*8/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -314,9 +237,7 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -327,9 +248,7 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -343,9 +262,7 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -356,9 +273,7 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

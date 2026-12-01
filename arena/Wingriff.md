@@ -23,9 +23,7 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Fires a barrage of feathers ahead and detonates them, dealing Wind DMG repeatedl
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Wingriff - ultimate energy recovery*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 10000% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 
@@ -93,25 +87,10 @@ Fires a barrage of feathers ahead and detonates them, dealing Wind DMG repeatedl
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wing Attack - bullet damage — Wind attribute damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 78% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -126,9 +105,7 @@ Fires a barrage of feathers ahead and detonates them, dealing Wind DMG repeatedl
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wing Attack - Storm Damage — Wind attribute damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 62.4% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -143,9 +120,7 @@ Fires a barrage of feathers ahead and detonates them, dealing Wind DMG repeatedl
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wing Attack - bullet damage — Wind attribute damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -158,9 +133,7 @@ Fires a barrage of feathers ahead and detonates them, dealing Wind DMG repeatedl
 - **WIND_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wind element resistance decreased 2 — Wind resistance decreased by [9.0%], lasting 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | -900 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -173,9 +146,7 @@ Fires a barrage of feathers ahead and detonates them, dealing Wind DMG repeatedl
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wing Attack - Storm damage — Wind attribute damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -184,6 +155,12 @@ Fires a barrage of feathers ahead and detonates them, dealing Wind DMG repeatedl
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -204,9 +181,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
   - then applies element `510200570`
   - then applies element `510200562`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -217,9 +192,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Wingriff - Relentless Gale - skill damage increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 150 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -234,9 +207,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Windwing Griffon - Ceaseless Gale - Skill energy regen (actual increase)*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 1000 × ELEMENT_LAYERS[510200562] of target% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 
@@ -251,9 +222,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Wingriff - Relentless Gale - skill energy recovery increase (stacks only)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -269,9 +238,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
   - chance roll: formula 1008 `IF(self.ELEMENT_LAYERS[L]<M,G,0)` → `IF(self.ELEMENT_LAYERS[510200562]<10,10000,0)`
   - condition 13 with param 500056012
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -285,9 +252,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
   - condition 13 with param 510200562
   - then applies element `510200560`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -298,9 +263,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Windwing Griffin - Relentless Gale - buff max-stack effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -313,9 +276,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[510200562]>9,10000,0)`
   - condition 13 with param 500056012
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -328,9 +289,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[510200562]>14,10000,0)`
   - then applies element `510200567`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -341,9 +300,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Wingriff - Relentless Gale - defense penetration*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -358,9 +315,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Wingriff - Relentless Gale - damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 40% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 

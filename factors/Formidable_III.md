@@ -23,9 +23,7 @@ Increases this Kibo's ATK by 14.3%.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Frenzy III — ATK +15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 15% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

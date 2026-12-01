@@ -22,9 +22,7 @@ When this Kibo's HP drops below 50%, restores 4.9% of each ally's Max HP to that
   *Developer note (machine-translated): Heal - Shared Healing II - Enter Battle Trigger — When own HP is below 50%, all allies recover 20% max HP; (once per battle)*
   - then applies element `532090001`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -39,9 +37,7 @@ When this Kibo's HP drops below 50%, restores 4.9% of each ally's Max HP to that
   - then applies element `532090002`
   - then applies element `532090002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -52,9 +48,7 @@ When this Kibo's HP drops below 50%, restores 4.9% of each ally's Max HP to that
 - **Damage**
   *Developer note (machine-translated): All team restores 4.9% max HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 4.9% of current Max HP[0] of target |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -70,9 +64,7 @@ When this Kibo's HP drops below 50%, restores 4.9% of each ally's Max HP to that
   *Developer note (machine-translated): Heal - Shared Healing II - [Arena Exclusive] Enter Battle Trigger — When own HP is below 50%, all allies recover 20% max HP; (once per battle)*
   - then applies element `532090001`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 

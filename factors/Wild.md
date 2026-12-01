@@ -19,9 +19,7 @@ Increases this Kibo's Kibo Special Skill DMG by 37.5%. Using a Kibo Special Skil
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `533812002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -32,9 +30,7 @@ Increases this Kibo's Kibo Special Skill DMG by 37.5%. Using a Kibo Special Skil
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Consume 4% current HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | -4% of current Max HP[0] of target |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -49,9 +45,7 @@ Increases this Kibo's Kibo Special Skill DMG by 37.5%. Using a Kibo Special Skil
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Special skill damage increased by 15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

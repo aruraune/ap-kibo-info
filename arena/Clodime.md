@@ -23,9 +23,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Water Attribute) - Damage — 160% - Water Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -81,9 +77,7 @@ Continuously heals allied Kibo in the area and increases their Healing Received.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -94,9 +88,7 @@ Continuously heals allied Kibo in the area and increases their Healing Received.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -109,9 +101,7 @@ Continuously heals allied Kibo in the area and increases their Healing Received.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -124,9 +114,7 @@ Continuously heals allied Kibo in the area and increases their Healing Received.
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Floating Cloud-Periodic Heal + VFX*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 40% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -141,9 +129,7 @@ Continuously heals allied Kibo in the area and increases their Healing Received.
 - **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Healing received increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 1500 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -170,9 +156,7 @@ Continuously restores HP to allied Kibo on the field.
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Floating Cloud - Slow Healing Aura*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -183,9 +167,7 @@ Continuously restores HP to allied Kibo on the field.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Floating Cloud-Recovery — Restore HP equal to 10% of ATK*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 

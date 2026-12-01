@@ -23,9 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Phantom Butterfly-Healing based on ally [Corrosion] stacks*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*1000/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -96,9 +90,7 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Halcy - Clear Corrosion*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -111,9 +103,7 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Corrosion — Within 10s, deals 0.4% max HP damage per second, 20% of which is true damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -126,9 +116,7 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
   - then applies element `500360321`
   - then applies element `500360322`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 114.514 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -139,9 +127,7 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - non-true damage — Damage of 0.32% max HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*32/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -154,9 +140,7 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - true damage — True damage of 0.08% max HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*8/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -169,9 +153,7 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Phantom Butterfly Base Damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 162% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -186,9 +168,7 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Phantom Butterfly-Damage based on enemy [Corrosion] stacks*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*2200/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -203,9 +183,7 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive 1-Gleaming Phosphor Powder: adds crit — 15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 2400 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -235,9 +213,7 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
   - condition 12 with param 500360317
   - then applies element `510201854`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -248,9 +224,7 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Forest Spirit Butterfly-Attack Stacking*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -266,9 +240,7 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -279,9 +251,7 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -295,9 +265,7 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -308,9 +276,7 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -326,9 +292,7 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
   - condition 12 with param 500360317
   - then applies element `510201854`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -339,9 +303,7 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): Forest Spirit Butterfly-HP Reduction*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -15% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -356,9 +318,7 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
 - **ATK +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): Forest Spirit Butterfly-Attack Increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 30% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

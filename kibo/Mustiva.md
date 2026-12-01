@@ -93,74 +93,6 @@ Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple t
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Master Waver - Exclusive 1 - Torrent Combo - freeze frame — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500263014` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Master Waver - Exclusive 2 screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500263015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Master Waver - Exclusive 1 - Torrent Combo - freeze frame — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500263018` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Master Waver - Exclusive 2 screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500263017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Master Billiver - Exclusive 2 - Torrent Combo - ground slam damage*
 
@@ -187,40 +119,6 @@ Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple t
   Lv4: valueParam `1#31630\|2#0\|7#10000`
 
   Lv5: valueParam `1#35140\|2#0\|7#10000`
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Master Waver - Exclusive 1 - Torrent Combo - freeze frame — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500263019` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Master Waver - Exclusive 2 screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500263016` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -327,6 +225,12 @@ Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple t
 
   </details>
 
+<details><summary>visual-only effects (6)</summary>
+
+`500263014` FreezeFrame, `500263015` Fx, `500263018` FreezeFrame, `500263017` Fx, `500263019` FreezeFrame, `500263016` Fx
+
+</details>
+
 ## Skills
 
 ### Torrent of Water Shots — Skill
@@ -350,23 +254,6 @@ Fires a rapid barrage of small water balls at enemies, followed by a large water
 **Cooldown in battle:** 17 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Water Bomb L3 - small water bomb damage — 35%*
@@ -425,6 +312,12 @@ Fires a rapid barrage of small water balls at enemies, followed by a large water
   Lv5: valueParam `1#3410\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
 
 ### Thunder Bubble Array — Skill
 
@@ -549,22 +442,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Master Bever - Exclusive 2 - Torrent Combo Screen Shake — Ultimate screen shake X 14 ~0.8*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`500263005` Fx
 
-  <details><summary>raw data</summary>
-
-  element `500263005` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Mounted Skill
 
@@ -585,9 +467,7 @@ Harnesses the flow of water, increasing this Kibo's Movement Speed by 10% and un
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -598,9 +478,7 @@ Harnesses the flow of water, increasing this Kibo's Movement Speed by 10% and un
 - **SPEED_RATIO flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Mount] - Mustiva - movement speed additionally increased — Movement speed increased by 20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 1000 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -615,9 +493,7 @@ Harnesses the flow of water, increasing this Kibo's Movement Speed by 10% and un
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Mount] Beaver Master - Speed Buff VFX — Effect playback only, no logic*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -629,9 +505,7 @@ Harnesses the flow of water, increasing this Kibo's Movement Speed by 10% and un
   *Developer note (machine-translated): [Mount] Beaver Master - VFX Playback Trigger*
   - then applies element `500263037`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -642,9 +516,7 @@ Harnesses the flow of water, increasing this Kibo's Movement Speed by 10% and un
 - **SPEED_RATIO flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Mount] Beaver Master - VFX Playback*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 0.81 s | 0 |
+  duration: 1 · amount: 0.81 s
 
   <details><summary>raw data</summary>
 
@@ -657,9 +529,7 @@ Harnesses the flow of water, increasing this Kibo's Movement Speed by 10% and un
 - **PER_SPEED_SWIM flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Mount] - Mustiva - swim speed additionally increased — Swim speed additionally increased by 20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 1000 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -690,9 +560,7 @@ Water Element Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -780,9 +648,7 @@ Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% fo
   - then applies element `510151202`
   - then applies element `510151203`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -793,9 +659,7 @@ Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% fo
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): ATK up 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 1% |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -808,9 +672,7 @@ Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% fo
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Break efficiency up 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 300 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 

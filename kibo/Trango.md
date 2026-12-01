@@ -136,23 +136,6 @@ Deals Light DMG to nearby enemies and increases all allies' ATK. Also grants all
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Taurick Echo - screen shake — Ultimate screen shake X 14 ~0.8*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500206005` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Light Attribute Resonance — Self*
 
@@ -304,6 +287,12 @@ Deals Light DMG to nearby enemies and increases all allies' ATK. Also grants all
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`500206005` Fx
+
+</details>
+
 ## Skills
 
 ### Light Orb Barrage — Skill
@@ -379,23 +368,6 @@ Fires a Piercing Laser at enemies, dealing Light DMG.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Light attribute] - freeze frame - 2f — [Final]*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `308051002` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] - pet damage - laser*
 
@@ -443,6 +415,12 @@ Fires a Piercing Laser at enemies, dealing Light DMG.
   damage: formula 101 `(self.ATK[0]*A)/10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`308051002` FreezeFrame
+
+</details>
 
 ## Co-op Attack
 
@@ -497,22 +475,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Hit flash white — Character universal Lv1*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`1000` Fx
 
-  <details><summary>raw data</summary>
-
-  element `1000` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Mounted Skill
 
@@ -545,9 +512,7 @@ Light Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -632,9 +597,7 @@ Increases all allies' Light EX DMG by 22%.
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Refractive Fur — All-team Light transcend damage increased by 20%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 22% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

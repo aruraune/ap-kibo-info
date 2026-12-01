@@ -21,9 +21,7 @@ Each time this Kibo uses a Skill, increases its Healing Bonus by 5.3% for 10s. M
   - condition 11 with param 13
   - then applies element `532100002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -34,9 +32,7 @@ Each time this Kibo uses a Skill, increases its Healing Bonus by 5.3% for 10s. M
 - **SHOOT_HEALUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Each time a skill is used, healing effect +10%, stacks 5 times, lasts 10s;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 530 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 

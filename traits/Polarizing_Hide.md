@@ -17,9 +17,7 @@ Increases all allies' Light EX DMG by 22%.
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Refractive Fur — All-team Light transcend damage increased by 20%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 22% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

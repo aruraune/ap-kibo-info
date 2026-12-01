@@ -93,40 +93,6 @@ Repeatedly attacks enemies, dealing Lightning DMG and increasing this Kibo's CRI
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Gurumonk freeze frame (short) — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500131007` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
@@ -259,23 +225,6 @@ Repeatedly attacks enemies, dealing Lightning DMG and increasing this Kibo's CRI
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive - Gurumonk claw strike (strong) — 20%*
 
@@ -302,23 +251,6 @@ Repeatedly attacks enemies, dealing Lightning DMG and increasing this Kibo's CRI
   Lv4: valueParam `1#26650\|2#0\|7#10000`
 
   Lv5: valueParam `1#29610\|2#0\|7#10000`
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Gurumonk freeze frame — Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500131003` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber 1, elementType FreezeFrameElement
 
   </details>
 
@@ -396,6 +328,12 @@ Repeatedly attacks enemies, dealing Lightning DMG and increasing this Kibo's CRI
 
   </details>
 
+<details><summary>visual-only effects (4)</summary>
+
+`600014` Fx, `500131007` FreezeFrame, `600015` Fx, `500131003` FreezeFrame
+
+</details>
+
 ## Skills
 
 ### Thunderstorm — Skill
@@ -419,23 +357,6 @@ Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enem
 **Cooldown in battle:** 17 s · starts on cooldown for 8 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Thunderstorm - damage — 15%*
@@ -465,6 +386,12 @@ Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enem
   Lv5: valueParam `1#8520\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600012` Fx
+
+</details>
 
 ### Electric Shock — Skill
 
@@ -610,9 +537,7 @@ Pounces forward and claws enemies, dealing up to {0} of ATK as Lightning DMG. De
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -623,9 +548,7 @@ Pounces forward and claws enemies, dealing up to {0} of ATK as Lightning DMG. De
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Mount] Mount skill damage — 10%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 244.3% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -640,9 +563,7 @@ Pounces forward and claws enemies, dealing up to {0} of ATK as Lightning DMG. De
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Mount] Mount gather-item damage — 10%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -652,18 +573,11 @@ Pounces forward and claws enemies, dealing up to {0} of ATK as Lightning DMG. De
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Mount Temporary] Gurumonk - Exclusive 1 - screen shake*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`500131017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `500131017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## World / fixed-slot skills
 
@@ -755,9 +669,7 @@ Critical hits inflict "Laceration" on enemies, dealing Non-elemental DMG equal t
   *Developer note (machine-translated): Blade Tail — On crit, apply Bleed to the target, dealing 20% of ATK as non-elemental true damage, lasting 15s, stacking up to 3 times;*
   - then applies element `14003`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -768,9 +680,7 @@ Critical hits inflict "Laceration" on enemies, dealing Non-elemental DMG equal t
 - **Dot Damage** · re-apply: stack (叠加)
   *Developer note (machine-translated): Dot Damage Universal Bleed*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
+  duration: 1 · damage: 30 s
 
   <details><summary>raw data</summary>
 

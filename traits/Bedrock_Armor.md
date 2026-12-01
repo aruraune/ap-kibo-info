@@ -17,9 +17,7 @@ Increases Earth allies' ATK by 30% of this Kibo's base DEF.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trigger*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -30,9 +28,7 @@ Increases Earth allies' ATK by 30% of this Kibo's base DEF.
 - **ATK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 5101309*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 30% of base DEF[4] of self |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

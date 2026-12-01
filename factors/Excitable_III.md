@@ -23,9 +23,7 @@ Increases this Kibo's Energy recovery rate by 16.8%. This Factor has no effect i
 - **SPGETUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Energy Regen III — Energy recovery +20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

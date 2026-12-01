@@ -401,23 +401,6 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Crimson Spirit Flame - bullet damage — 35% - fire attribute - magic*
 
@@ -495,6 +478,12 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
+
 ## Skills
 
 ### Homing Fireball — Skill
@@ -518,23 +507,6 @@ Launches a small homing Fireball that deals Fire DMG.
 **Cooldown in battle:** 4 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Small Fireball Triple - damage — 35% - fire attribute - magic*
@@ -648,6 +620,12 @@ Launches a small homing Fireball that deals Fire DMG.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
+
 ### Spiral Wind Cannon — Skill
 
 <img src="../img/skill/tex_icon_petskill_504008_2.png" width="48" alt="">
@@ -669,23 +647,6 @@ Fires 1 shot from a Spiral Wind Cannon, dealing Wind DMG to each enemy in its pa
 **Cooldown in battle:** 10 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Spiral Wind Cannon - damage — 17%-Wind attribute-Magic*
@@ -716,22 +677,11 @@ Fires 1 shot from a Spiral Wind Cannon, dealing Wind DMG to each enemy in its pa
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
+<details><summary>visual-only effects (2)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600014` Fx, `600025` FreezeFrame
 
-  <details><summary>raw data</summary>
-
-  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -786,22 +736,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600015` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## World / fixed-slot skills
 
@@ -820,9 +759,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -933,9 +870,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   - then applies element `520174005`
   - then applies element `520174005`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -946,9 +881,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -959,9 +892,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] Effect - Fire Attribute Damage Increase — 0.3% + (0.18% per 100 own Tuning Strength), up to 3%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | min(300, 30 + 18% of base MASTERY[4] of source) |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -978,9 +909,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   - then applies element `520174009`
   - then applies element `520174006`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -991,9 +920,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] buff display (1-3 stacks)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1008,9 +935,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   - then applies element `520174010`
   - then applies element `520174007`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1021,9 +946,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] buff display (4-6 stacks)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1034,9 +957,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bond - remove buff display (1-3 stacks)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1053,9 +974,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   - then applies element `520174011`
   - then applies element `520174008`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1066,9 +985,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] buff display (7-9 stacks)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1079,9 +996,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bond - remove buff display (4-6 stacks)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1097,9 +1012,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[520174004]>8,10000,0)`
   - then applies element `520174012`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1110,9 +1023,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond Formed] buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1123,9 +1034,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond Formed!] Effect - Fire Attribute Damage Increase — 5%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1140,9 +1049,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   - then applies element `520174005`
   - then applies element `520174005`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1156,9 +1063,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   - then applies element `520174022`
   - then applies element `520174026`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1169,9 +1074,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond Formed] tail visual - Qihua Spirit Fox*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -1182,9 +1085,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bond - bond-formed switch ultimate sub-skill - Qihua Spirit Fox — Switch to enhanced form*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

@@ -303,22 +303,11 @@ Sends 1 spiral of wind ahead, dealing Wind DMG to each enemy in its path.
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Wind Drill freeze frame (medium)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`50408102` FreezeFrame
 
-  <details><summary>raw data</summary>
-
-  element `50408102` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -398,9 +387,7 @@ Passive: While mounted, heals the active character for {0} of their Max HP every
   - chance roll: formula 211 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<10000/10000,1,0)`
   - then applies element `500606015`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -411,9 +398,7 @@ Passive: While mounted, heals the active character for {0} of their Max HP every
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Mount Skill] - Healing — target 8%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 2.9% of current Max HP[0] of target |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -514,9 +499,7 @@ Increases all allies' Healing Received by 14%.
 - **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fluff Fluff Fluff — All team healing received increased by 14%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1400 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

@@ -321,40 +321,6 @@ Rains down a dense barrage of beams, dealing Light DMG.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Light attribute] - freeze frame - 2f — [Final]*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `308051002` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Light Attribute] - Screen shake - Medium*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `30806302` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final Version] - Piercing Laser - laser hit*
 
@@ -383,6 +349,12 @@ Rains down a dense barrage of beams, dealing Light DMG.
   Lv5: valueParam `1#950\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (2)</summary>
+
+`308051002` FreezeFrame, `30806302` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -437,22 +409,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Hit flash white — Character universal Lv1*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`1000` Fx
 
-  <details><summary>raw data</summary>
-
-  element `1000` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## World / fixed-slot skills
 
@@ -473,9 +434,7 @@ Light Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -563,9 +522,7 @@ After using a Kibo Special Skill, restores HP equal to 27% of this Kibo's ATK to
   - then applies element `510140302`
   - then applies element `510140302`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -576,9 +533,7 @@ After using a Kibo Special Skill, restores HP equal to 27% of this Kibo's ATK to
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Restore HP to all allies equal to 20% of own Attack*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 27% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 

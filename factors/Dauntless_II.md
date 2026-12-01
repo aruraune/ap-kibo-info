@@ -21,9 +21,7 @@ Increases this Kibo's Kibo Special Skill CRIT Rate by 8% and CRIT DMG by 17%.
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK - Break Edge II — [Class Factor] Skill Damage's Crit DMG increases by 40%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -38,9 +36,7 @@ Increases this Kibo's Kibo Special Skill CRIT Rate by 8% and CRIT DMG by 17%.
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK - Break Edge II — [Class Factor] Skill Damage's Crit increases by 6%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 800 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

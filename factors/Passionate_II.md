@@ -23,9 +23,7 @@ Increases this Kibo's Fire DMG by 15%.
 - **FIRE_SHOOTDMGUP +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Flame Offensive II — Fire Damage +10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 100000% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

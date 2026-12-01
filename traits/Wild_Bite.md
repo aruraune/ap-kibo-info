@@ -17,9 +17,7 @@ Grants this Kibo 7% Lifesteal.
 - **LEECH flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Vampiric Fang — Own lifesteal increased by 15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 700 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

@@ -19,9 +19,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
   - then applies element `510151401`
   - then applies element `510151402`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -32,9 +30,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 14% |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 
@@ -49,9 +45,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, toughness break increased by 30% for 5s.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 1400 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 

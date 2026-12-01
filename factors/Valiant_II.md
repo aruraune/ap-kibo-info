@@ -25,9 +25,7 @@ Increases this Kibo's ATK and CRIT Rate by 1.8% each, and CRIT DMG by 1.8%.
 - **BREAK_VALUE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Break II — Break +20*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

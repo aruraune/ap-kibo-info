@@ -19,9 +19,7 @@ id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
   - then applies element `520168002`
   - then applies element `520168004`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -33,9 +31,7 @@ id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
   *Developer note (machine-translated): Slow Burn - trigger 1 — Triggers at 20s*
   - then applies element `520168003`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -46,9 +42,7 @@ id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Slow Burn-Effect 1 — Crit rate increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -65,9 +59,7 @@ id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
   - then applies element `520168005`
   - then applies element `520168006`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -78,9 +70,7 @@ id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Slow Burn - Effect 2 — Crit rate increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -95,9 +85,7 @@ id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Slow Burn - clear effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

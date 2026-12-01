@@ -23,9 +23,7 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Charges in the air, then dashes forward, dealing Light DMG to enemies along the 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Yellowda - Exclusive - Light Bullet Barrage - First Hit Damage — Damage base*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 635% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -93,31 +87,11 @@ Charges in the air, then dashes forward, dealing Light DMG to enemies along the 
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
+<details><summary>visual-only effects (2)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`600014` Fx, `600002` FreezeFrame
 
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Freeze frame*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600002` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
+</details>
 
 ## Trait — Arena Trait
 
@@ -134,9 +108,7 @@ Increases this Kibo's Light DMG. Takes more Dark DMG and less DMG from other ele
 - **FIRE_DEFENSE flat +** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Yellow Albi - Damage taken from non-dark attributes reduced, dark attribute damage increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -149,9 +121,7 @@ Increases this Kibo's Light DMG. Takes more Dark DMG and less DMG from other ele
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Yellow Albi - Light attribute damage increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

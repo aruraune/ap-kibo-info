@@ -24,9 +24,7 @@ Increases this Kibo's ATK by 6% and CRIT DMG by 17.5%.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack & Crit Boost III — Crit DMG +15%, ATK +1.5%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1.5% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

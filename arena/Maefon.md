@@ -49,23 +49,6 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
 
@@ -85,6 +68,12 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
+
 ## Stone Throw — Skill
 
 <img src="../img/skill/tex_icon_petskill_506005_3.png" width="48" alt="">
@@ -102,9 +91,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -129,9 +116,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - First-hit damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 112% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -143,39 +128,11 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Maefon adds a trigger to the enemy for healing*
   - then applies element `500600024`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -186,9 +143,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Heal on death*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 25% of current Max HP[0] of target |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -203,9 +158,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Second-hit damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 136% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -220,9 +173,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Roar damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 182% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -237,9 +188,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Rock Tenacity Slash - Damage — 35% - Earth Attribute - Physical*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -249,25 +198,10 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Rock Spike - Damage — 35% - Earth Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -280,9 +214,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1-first-hit damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -295,9 +227,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1-roar damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -310,9 +240,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1-second-hit damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -325,9 +253,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1-second-hit damage_multi-hit — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -340,9 +266,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1-first-hit damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -355,9 +279,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1-second-hit damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -370,9 +292,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1-second-hit damage_multi-hit — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -385,9 +305,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1-roar damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -400,9 +318,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Second-hit damage_Multi-hit — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 144% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -417,9 +333,7 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
 - **None +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Maewolf - Hit enemies' defense reduced, lasts 10s — 20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -20% |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -430,6 +344,12 @@ Whips up dust and ambushes enemies for Earth DMG, inflicting "Feast" for 10s. "F
   Lv1: valueParam `1#-2000\|2#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (3)</summary>
+
+`600015` Fx, `600025` FreezeFrame, `600014` Fx
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -447,9 +367,7 @@ Reduces this Kibo's DEF and increases this Kibo's ATK. Continuously restores thi
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -460,9 +378,7 @@ Reduces this Kibo's DEF and increases this Kibo's ATK. Continuously restores thi
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -476,9 +392,7 @@ Reduces this Kibo's DEF and increases this Kibo's ATK. Continuously restores thi
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -489,9 +403,7 @@ Reduces this Kibo's DEF and increases this Kibo's ATK. Continuously restores thi
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -504,9 +416,7 @@ Reduces this Kibo's DEF and increases this Kibo's ATK. Continuously restores thi
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Maewolf - Attack increased — Attack increased by 30%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -521,9 +431,7 @@ Reduces this Kibo's DEF and increases this Kibo's ATK. Continuously restores thi
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Maewolf - Defense decreased — Defense decreased by 10%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

@@ -20,9 +20,7 @@ After using a Kibo Special Skill, restores HP equal to 27% of this Kibo's ATK to
   - then applies element `510140302`
   - then applies element `510140302`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -33,9 +31,7 @@ After using a Kibo Special Skill, restores HP equal to 27% of this Kibo's ATK to
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Restore HP to all allies equal to 20% of own Attack*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 27% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 

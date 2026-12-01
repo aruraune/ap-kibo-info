@@ -17,9 +17,7 @@ Increases allied Kibo's CRIT Rate by 8% and CRIT DMG by 20%. Does not stack.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team Kibo crit rate +3.6%, crit damage +7.2%, non-stackable*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -32,9 +30,7 @@ Increases allied Kibo's CRIT Rate by 8% and CRIT DMG by 20%. Does not stack.
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit rate +3.6% — Flash*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 720 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -49,9 +45,7 @@ Increases allied Kibo's CRIT Rate by 8% and CRIT DMG by 20%. Does not stack.
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit DMG +7.2% — Flash*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 720 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

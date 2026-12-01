@@ -28,9 +28,7 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
   - then applies element `533817010`
   - then applies element `533817011`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -41,9 +39,7 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - **NORMAL_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -1500 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -58,9 +54,7 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - **WIND_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -1500 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -75,9 +69,7 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - **EARTH_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -1500 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -92,9 +84,7 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - **WOOD_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -1500 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -109,9 +99,7 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - **ICE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -1500 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -126,9 +114,7 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -1500 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -143,9 +129,7 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -1500 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -160,9 +144,7 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - **LIGHT_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -1500 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -177,9 +159,7 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -1500 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 

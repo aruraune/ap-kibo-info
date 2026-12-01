@@ -173,23 +173,6 @@ Increases this Kibo's ATK and that of its Earth partner, then slams the target a
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
@@ -245,6 +228,12 @@ Increases this Kibo's ATK and that of its Earth partner, then slams the target a
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600015` Fx
+
+</details>
+
 ## Skills
 
 ### Stone Spike Volley — Skill
@@ -268,23 +257,6 @@ Fires several rock spikes in a cone ahead, dealing Earth DMG.
 **Cooldown in battle:** 8 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Rock Spike Scatter - Damage — 35% - Earth Attribute - Magic*
@@ -315,6 +287,12 @@ Fires several rock spikes in a cone ahead, dealing Earth DMG.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
+
 ### Rock Pillar Array — Skill
 
 <img src="../img/skill/tex_icon_petskill_506010_3.png" width="48" alt="">
@@ -336,23 +314,6 @@ Spreads successive Rock Pillar Thrusts in a cone ahead, dealing Earth DMG to ene
 **Cooldown in battle:** 17 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Earth Spike L3 - Damage (Pet) — 35% - Earth Attribute - Magic*
@@ -382,6 +343,12 @@ Spreads successive Rock Pillar Thrusts in a cone ahead, dealing Earth DMG to ene
   Lv5: valueParam `1#1550\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -459,9 +426,7 @@ Releases a shockwave ahead, dealing up to {0} of ATK as Earth DMG to enemies. De
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -472,9 +437,7 @@ Releases a shockwave ahead, dealing up to {0} of ATK as Earth DMG to enemies. De
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Mount] Horned Lizard - Response Skill — 70%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 509% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -486,18 +449,11 @@ Releases a shockwave ahead, dealing up to {0} of ATK as Earth DMG to enemies. De
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Mount Temporary] Tri-horn Lizard - Exclusive 1 - Bloodburn Hammer Screen Shake*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`500042213` Fx
 
-  <details><summary>raw data</summary>
-
-  element `500042213` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## World / fixed-slot skills
 
@@ -518,9 +474,7 @@ Earth Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -605,9 +559,7 @@ Increases this Kibo's ATK by 15% when attacking a Broken enemy.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bad Temper — When attacking a Break enemy, attack increases by 30%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 15% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -636,9 +588,7 @@ Increases this Kibo's ATK by 10% when dealing DMG to a boss.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Against boss enemies, ATK increased by 10% when dealing damage*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

@@ -23,9 +23,7 @@ Reduces this Kibo's DMG Taken by 4.2%.
 - **SUFFER_DMGDOWN set to** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Reduction I — Damage Reduction +10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

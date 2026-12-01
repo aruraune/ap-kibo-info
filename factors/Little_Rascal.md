@@ -18,9 +18,7 @@ Every 10s, randomly applies a debuff to enemies for 16s: DEF -480, ATK -260, or 
   *Developer note (machine-translated): Mischief — Every 10s, randomly apply one debuff to the target: Defense -70; Attack -200; All-Type Damage Reduction -1.0%*
   - then applies element `533802005`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -31,9 +29,7 @@ Every 10s, randomly applies a debuff to enemies for 16s: DEF -480, ATK -260, or 
 - **Conditional Selection** · re-apply: coexist (共存)
   *Developer note (machine-translated): Random trigger*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -46,9 +42,7 @@ Every 10s, randomly applies a debuff to enemies for 16s: DEF -480, ATK -260, or 
 - **DEF flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Physical defense - 70*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -70 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -63,9 +57,7 @@ Every 10s, randomly applies a debuff to enemies for 16s: DEF -480, ATK -260, or 
 - **DEF flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Attack - 200*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -200 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 

@@ -65,23 +65,6 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Grinmask Buff*
 
@@ -157,23 +140,6 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Grinmask Fire Ring - first explosion — 10%*
 
@@ -200,23 +166,6 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
   Lv4: valueParam `1#31320\|2#0`
 
   Lv5: valueParam `1#34800\|2#0`
-
-  </details>
-
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
 
   </details>
 
@@ -275,6 +224,12 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 
   </details>
 
+<details><summary>visual-only effects (3)</summary>
+
+`600024` FreezeFrame, `600014` Fx, `600025` FreezeFrame
+
+</details>
+
 ## Skills
 
 ### Dark Star — Skill
@@ -298,23 +253,6 @@ Fires 2 dark stars at the enemy, dealing Dark DMG.
 **Cooldown in battle:** 1 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon - dark floating cannon star bullet - damage — 17%-Dark element-Magic*
@@ -344,6 +282,12 @@ Fires 2 dark stars at the enemy, dealing Dark DMG.
   Lv5: valueParam `1#2190\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -461,9 +405,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -523,9 +465,7 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
   - then applies element `510160903`
   - then applies element `510160904`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -536,9 +476,7 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Attack increased by 1%, stacks 10 times*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 0.5% |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -553,9 +491,7 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
 - **DARK_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Dark resistance reduced by 1%, stacks 10 times*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -40 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -570,9 +506,7 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
 - **FIRE_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire resistance reduced by 1%, stacks 10 times*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -40 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 

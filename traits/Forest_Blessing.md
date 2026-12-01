@@ -20,9 +20,7 @@ Gaining Wood Mark increases Wood allies' EX CRIT Rate by 7% for 20s.
   - then applies element `510130702`
   - then applies element `510130702`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -33,9 +31,7 @@ Gaining Wood Mark increases Wood allies' EX CRIT Rate by 7% for 20s.
 - **MASTERY_INC flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All Wood-attribute units in the team gain 7% overlimit crit for 20s.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 20 s | 700 |
+  duration: 1 · amount: 20 s
 
   <details><summary>raw data</summary>
 

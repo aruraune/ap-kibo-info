@@ -23,9 +23,7 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -81,9 +77,7 @@ Continuously restores HP to allied Kibo in the area. When the effect ends, resto
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Recovery — 20%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 26% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -98,9 +92,7 @@ Continuously restores HP to allied Kibo in the area. When the effect ends, resto
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Final Recovery — 20%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 145% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -128,9 +120,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -141,9 +131,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -157,9 +145,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -170,9 +156,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -186,9 +170,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
   *Developer note (machine-translated): [Arena] Jingjingying - Add trigger on entry*
   - then applies element `510203676`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -201,9 +183,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `510203675`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -214,9 +194,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Sparklefly - Passive HP Regen*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 15% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -231,9 +209,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Jingjingying - Remove trigger on exit*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -244,9 +220,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
 - **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Sparklefly - Healing - The lower the HP, the higher the healing received*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 0.001 s | `F_MIN(5000,(target.MAXHP[0]-target.CURRENT_HEALTH)/target.MAXHP[0]*6667)` |
+  duration: 1 · amount: 0.001 s
 
   <details><summary>raw data</summary>
 

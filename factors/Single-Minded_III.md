@@ -23,9 +23,7 @@ Increases this Kibo's EX Power by 300.
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning Intensity III — Tuning Intensity +3%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 3% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

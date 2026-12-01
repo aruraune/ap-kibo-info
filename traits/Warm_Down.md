@@ -17,9 +17,7 @@ Increases DMG dealt by its Kibo Skills by 80%.
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Condensed Light Fluff Feather — Kibo skill (non-special skill) damage increased by 50%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 8000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

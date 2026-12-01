@@ -106,40 +106,6 @@ Sweeps the area ahead, dealing Ice DMG to enemies.
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): A5\|freeze frame\|*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500020009` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Xiaoxuelang - Exclusive 1 - Snow Wolf Sweep screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500020008` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
@@ -194,6 +160,12 @@ Sweeps the area ahead, dealing Ice DMG to enemies.
   duration: formula 5 `A` (ms)
 
   </details>
+
+<details><summary>visual-only effects (2)</summary>
+
+`500020009` FreezeFrame, `500020008` Fx
+
+</details>
 
 ## Skills
 
@@ -371,9 +343,7 @@ Ice Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -406,9 +376,7 @@ id `700106`
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -476,9 +444,7 @@ After entering combat, increases DEF Penetration by 40% for 16s.
   *Developer note (machine-translated): Add trigger to monster*
   - then applies element `510130601`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -489,9 +455,7 @@ After entering combat, increases DEF Penetration by 40% for 16s.
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Priority Fang — Against targets with HP above 70%, defense penetration increased by 30%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 4000 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 

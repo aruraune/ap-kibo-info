@@ -17,9 +17,7 @@ Reduces DEF by 45.
 - **MDEF flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor effect - unconditional - magic defense - X — Light Red*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -45 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

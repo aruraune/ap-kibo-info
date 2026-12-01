@@ -23,9 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Continuously restores Energy to allied Kibo in range. Allies below 50% Energy re
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Immunity Buff — Immune to the energy element of its own ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -94,9 +88,7 @@ Continuously restores Energy to allied Kibo in range. Allies below 50% Energy re
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Energy recovery*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 3600% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 
@@ -111,9 +103,7 @@ Continuously restores Energy to allied Kibo in range. Allies below 50% Energy re
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Low-energy extra energy recovery*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 1000% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 
@@ -128,9 +118,7 @@ Continuously restores Energy to allied Kibo in range. Allies below 50% Energy re
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -141,9 +129,7 @@ Continuously restores Energy to allied Kibo in range. Allies below 50% Energy re
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -156,9 +142,7 @@ Continuously restores Energy to allied Kibo in range. Allies below 50% Energy re
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -171,9 +155,7 @@ Continuously restores Energy to allied Kibo in range. Allies below 50% Energy re
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fulief wind damage bonus stacking display buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -186,9 +168,7 @@ Continuously restores Energy to allied Kibo in range. Allies below 50% Energy re
   - chance roll: formula 264 `IF(self.CURRENT_ENERGY<self.MAXSP[0]*Z/10000,1,0)` → `IF(self.CURRENT_ENERGY<self.MAXSP[0]*5000/10000,1,0)`
   - then applies element `500124011`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -212,9 +192,7 @@ While on-field, continuously restores Energy to the nearest allied Kibo. While o
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -225,9 +203,7 @@ While on-field, continuously restores Energy to the nearest allied Kibo. While o
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -241,9 +217,7 @@ While on-field, continuously restores Energy to the nearest allied Kibo. While o
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -254,9 +228,7 @@ While on-field, continuously restores Energy to the nearest allied Kibo. While o
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -270,9 +242,7 @@ While on-field, continuously restores Energy to the nearest allied Kibo. While o
   *Developer note (machine-translated): [Arena] Lanyin Flower - Weak Recharge - Trigger*
   - then applies element `510201252`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -283,9 +253,7 @@ While on-field, continuously restores Energy to the nearest allied Kibo. While o
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Lanhua - weak compensation - energy recovery*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 10000% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 
@@ -300,9 +268,7 @@ While on-field, continuously restores Energy to the nearest allied Kibo. While o
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Lanyin Flower - Weak Recharge - Exclude Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10000 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

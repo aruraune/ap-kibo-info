@@ -23,9 +23,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Water Attribute) - Damage — 160% - Water Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -83,9 +79,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flyly Water Surge Continuous Attack*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 30% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -100,9 +94,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **SUFFER_DMGDOWN flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): General-stackable vulnerability*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | -10000% of ELEMENT_LAYERS[500518022] of target |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -112,25 +104,10 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flyly Water Surge Finishing Explosion*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 62% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -142,38 +119,10 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 
   </details>
 
-- **Freeze Frame** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Freeze frame*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500067007` (ConfigTFreezeFrameElementParams) · combineType Cover, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (long duration)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600016` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -184,9 +133,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -199,9 +146,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -210,6 +155,12 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
   duration: formula 5 `A` (ms)
 
   </details>
+
+<details><summary>visual-only effects (3)</summary>
+
+`600015` Fx, `500067007` FreezeFrame, `600016` Fx
+
+</details>
 
 ## Break Flow — Arena Special Skill
 
@@ -226,9 +177,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flyly Water Surge Continuous Attack*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 30% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -243,9 +192,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **SUFFER_DMGDOWN flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): General-stackable vulnerability*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | -10000% of ELEMENT_LAYERS[500518022] of target |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -255,25 +202,10 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flyly Water Surge Finishing Explosion*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 62% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -285,38 +217,10 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 
   </details>
 
-- **Freeze Frame** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Freeze frame*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500067007` (ConfigTFreezeFrameElementParams) · combineType Cover, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (long duration)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600016` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -327,9 +231,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -342,9 +244,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -357,15 +257,19 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mark element — No effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
   element `500067009` (ConfigTTriggerElementParams) · combineType Coexist, combineNumber -1, elementType TriggerElement
 
   </details>
+
+<details><summary>visual-only effects (3)</summary>
+
+`600015` Fx, `500067007` FreezeFrame, `600016` Fx
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -383,9 +287,7 @@ Increases this Kibo's ATK each time it deals DMG to an enemy. Can stack.
   *Developer note (machine-translated): Star Ray passive - apply trigger to self*
   - then applies element `510200681`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -396,9 +298,7 @@ Increases this Kibo's ATK each time it deals DMG to an enemy. Can stack.
 - **ATK +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Hitting an enemy increases attack — Attack increased by 3%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 3 s | 5% |
+  duration: 1 · amount: 3 s
 
   <details><summary>raw data</summary>
 

@@ -94,23 +94,6 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (short)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600024` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Grinmask Buff*
 
@@ -273,40 +256,6 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
@@ -361,6 +310,12 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
   duration: formula 5 `A` (ms)
 
   </details>
+
+<details><summary>visual-only effects (3)</summary>
+
+`600024` FreezeFrame, `600014` Fx, `600015` Fx
+
+</details>
 
 ## Skills
 
@@ -441,23 +396,6 @@ Detonates dark ghostfire around itself, dealing Dark DMG to enemies. Then fires 
   Lv4: valueParam `1#640\|2#0\|3#0\|7#10000`
 
   Lv5: valueParam `1#710\|2#0\|3#0\|7#10000`
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (very weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600051` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -554,6 +492,12 @@ Detonates dark ghostfire around itself, dealing Dark DMG to enemies. Then fires 
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`600051` Fx
+
+</details>
+
 ### Dark Bouncer — Skill
 
 <img src="../img/skill/tex_icon_PetSkillPool_509096_9.png" width="48" alt="">
@@ -575,23 +519,6 @@ Charges briefly and fires 1 Dark Bouncer forward, dealing Dark DMG to enemies hi
 **Cooldown in battle:** 8 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon-Dark attribute bouncing bullet-Damage — 17%-Dark element-Magic*
@@ -621,6 +548,12 @@ Charges briefly and fires 1 Dark Bouncer forward, dealing Dark DMG to enemies hi
   Lv5: valueParam `1#10490\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -738,9 +671,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -800,9 +731,7 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
   - then applies element `510160903`
   - then applies element `510160904`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -813,9 +742,7 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Attack increased by 1%, stacks 10 times*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 0.5% |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -830,9 +757,7 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
 - **DARK_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Dark resistance reduced by 1%, stacks 10 times*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -40 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -847,9 +772,7 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
 - **FIRE_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire resistance reduced by 1%, stacks 10 times*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -40 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -880,9 +803,7 @@ Per 1 Mark, increases this Kibo's CRIT DMG by 2.2% (max 10 stacks).
   - condition 8 with param 2
   - then applies element `510161602`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -893,9 +814,7 @@ Per 1 Mark, increases this Kibo's CRIT DMG by 2.2% (max 10 stacks).
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Spectral Sword — For each mark, own crit damage increases by 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | min(2200, 22000% of ELEMENT_LAYERS[150] of sourceplayer + 22000% of ELEMENT_LAYERS[250] of sourceplayer + 22000% of ELEMENT_LAYERS[350] of sourceplayer + 22000% of ELEMENT_LAYERS[450] of sourceplayer + 22000% of ELEMENT_LAYERS[550] of sourceplayer + 22000% of ELEMENT_LAYERS[650] of sourceplayer + 22000% of ELEMENT_LAYERS[750] of sourceplayer + 22000% of ELEMENT_LAYERS[850] of sourceplayer + 22000% of ELEMENT_LAYERS[950] of sourceplayer) |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

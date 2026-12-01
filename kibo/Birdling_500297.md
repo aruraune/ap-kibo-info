@@ -80,23 +80,6 @@ Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Exclusive Skill 1: Plop into a Veggie - screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500023008` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
@@ -207,6 +190,12 @@ Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 
   </details>
 
+<details><summary>visual-only effects (1)</summary>
+
+`500023008` Fx
+
+</details>
+
 ## Skills
 
 ### Floating Missile Barrage — Skill
@@ -260,23 +249,6 @@ Fires multiple energy missiles in succession, dealing Wood DMG to enemies. On th
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon Large - tracking - damage*
 
@@ -305,6 +277,12 @@ Fires multiple energy missiles in succession, dealing Wood DMG to enemies. On th
   Lv5: valueParam `1#4200\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -378,9 +356,7 @@ Flaps hard to rise a short distance straight up.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -407,9 +383,7 @@ Wood Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -503,9 +477,7 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
   - then applies element `510121902`
   - then applies element `510121903`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -516,9 +488,7 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK increased 20% for 6s;*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 6 s | 20% |
+  duration: 1 · amount: 6 s
 
   <details><summary>raw data</summary>
 
@@ -533,9 +503,7 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Restore 20% max HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 14% of current Max HP[0] of target |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 

@@ -22,9 +22,7 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
   - then applies element `533824002`
   - then applies element `533824003`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -35,9 +33,7 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Transcendence intensity increases by 10% for 10s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 30% |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -52,9 +48,7 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit damage increases by 10% for 10s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 3000 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 

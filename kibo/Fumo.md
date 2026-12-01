@@ -408,9 +408,7 @@ Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and par
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Flower Spirit — Crit technique decreased by 20%; own and partner's tuning intensity increased by 30%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -1000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -425,9 +423,7 @@ Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and par
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Flower Spirit — Own and partner's tuning intensity increased by 30%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 13% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

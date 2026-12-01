@@ -19,9 +19,7 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor Effect - Kill - Fire Attribute DMG Bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | -250 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -36,9 +34,7 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor Effect - Kill - Water Attribute DMG Bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | -250 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -53,9 +49,7 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 - **ICE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor Effect - Kill - Ice Attribute DMG Bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | -250 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -70,9 +64,7 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor Effect - Kill - Wind Attribute DMG Bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | -250 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -87,9 +79,7 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 - **WOOD_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor Effect - Kill - Wood Attribute DMG Bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | -250 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -104,9 +94,7 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 - **EARTH_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor effect - On kill - Earth damage bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | -250 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -121,9 +109,7 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor effect - On kill - Lightning damage bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | -250 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -138,9 +124,7 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor effect - On kill - Light damage bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | -250 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -155,9 +139,7 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 - **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor effect - On kill - Dark damage bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | -250 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -172,9 +154,7 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 - **NORMAL_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor effect - On kill - Non-elemental damage bonus - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | -250 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 

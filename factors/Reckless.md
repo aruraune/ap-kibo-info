@@ -19,9 +19,7 @@ At the start of battle, reduces DEF by 45 for 15s.
 - **DEF flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor effect-Battle start-Physical DEF-X — Light Red*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | -45 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 

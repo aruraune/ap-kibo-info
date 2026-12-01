@@ -23,9 +23,7 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Fires feathers ahead, dealing Wind DMG and restoring this Kibo's Energy.
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Wingriff - ultimate energy recovery*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 10000% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 
@@ -93,25 +87,10 @@ Fires feathers ahead, dealing Wind DMG and restoring this Kibo's Energy.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Storm Wings - bullet damage — Wind attribute damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 60% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -126,9 +105,7 @@ Fires feathers ahead, dealing Wind DMG and restoring this Kibo's Energy.
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Little Griffon - ultimate energy regen*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 10000% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 
@@ -139,6 +116,12 @@ Fires feathers ahead, dealing Wind DMG and restoring this Kibo's Energy.
   Lv1: valueParam `1#100\|2#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -159,9 +142,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
   - then applies element `510200570`
   - then applies element `510200562`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -172,9 +153,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Wingriff - Relentless Gale - skill damage increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 150 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -189,9 +168,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Windwing Griffon - Ceaseless Gale - Skill energy regen (actual increase)*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 1000 × ELEMENT_LAYERS[510200562] of target% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 
@@ -206,9 +183,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Wingriff - Relentless Gale - skill energy recovery increase (stacks only)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -224,9 +199,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
   - chance roll: formula 1008 `IF(self.ELEMENT_LAYERS[L]<M,G,0)` → `IF(self.ELEMENT_LAYERS[510200562]<10,10000,0)`
   - condition 13 with param 500056012
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -240,9 +213,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
   - condition 13 with param 510200562
   - then applies element `510200560`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -253,9 +224,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Windwing Griffin - Relentless Gale - buff max-stack effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -268,9 +237,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[510200562]>9,10000,0)`
   - condition 13 with param 500056012
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -283,9 +250,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[510200562]>14,10000,0)`
   - then applies element `510200567`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -296,9 +261,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Wingriff - Relentless Gale - defense penetration*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -313,9 +276,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Wingriff - Relentless Gale - damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 40% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 

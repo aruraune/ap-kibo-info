@@ -90,40 +90,6 @@ Attacks enemies and sets the area ablaze, dealing Fire DMG. Also increases all a
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Magmalos Freeze*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500085042` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
@@ -237,6 +203,12 @@ Attacks enemies and sets the area ablaze, dealing Fire DMG. Also increases all a
 
   </details>
 
+<details><summary>visual-only effects (2)</summary>
+
+`500085042` FreezeFrame, `600015` Fx
+
+</details>
+
 ## Skills
 
 ### Flame Pillar Collapse — Skill
@@ -260,40 +232,6 @@ Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars ou
 **Cooldown in battle:** 17 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (strong)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600015` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Spreading Fire Pillar - pillar center burst - damage — 35% - Fire Attribute*
@@ -353,23 +291,6 @@ Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars ou
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Spreading Fire Pillar - landing splash damage — 70% - Fire attribute - Magic*
 
@@ -399,6 +320,12 @@ Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars ou
 
   </details>
 
+<details><summary>visual-only effects (3)</summary>
+
+`600015` Fx, `600012` Fx, `600014` Fx
+
+</details>
+
 ### Multi Rock Pillar — Skill
 
 <img src="../img/skill/tex_icon_petskill_506012_3.png" width="48" alt="">
@@ -420,23 +347,6 @@ Uses Rock Pillar Thrust 3 times in succession, dealing Earth DMG to enemies in r
 **Cooldown in battle:** 10 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ground Spike L2 - Damage — 35% - Earth Attribute - Magic*
@@ -466,6 +376,12 @@ Uses Rock Pillar Thrust 3 times in succession, dealing Earth DMG to enemies in r
   Lv5: valueParam `1#3500\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ## Co-op Attack
 
@@ -543,9 +459,7 @@ Dismounts when used. Charges up and rolls forward, dealing up to {0} of ATK as F
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -556,9 +470,7 @@ Dismounts when used. Charges up and rolls forward, dealing up to {0} of ATK as F
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Magmalos Mount Skill — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 325.8% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -587,9 +499,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -654,9 +564,7 @@ Earth Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -715,9 +623,7 @@ Increases this Kibo's DEF by 18%. When taking DMG, has a 10% chance to inflict "
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>9000,1,0)`
   - then applies element `14002`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -728,9 +634,7 @@ Increases this Kibo's DEF by 18%. When taking DMG, has a 10% chance to inflict "
 - **Dot Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dot damage generic burn*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | 16 s | 4% of current ATK[0] of self |
+  duration: 1 · damage: 16 s
 
   <details><summary>raw data</summary>
 
@@ -743,9 +647,7 @@ Increases this Kibo's DEF by 18%. When taking DMG, has a 10% chance to inflict "
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Defense +30%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 18% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

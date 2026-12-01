@@ -17,9 +17,7 @@ Increases own DEF by 28%.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Rock Armor — Own Defense increases by 50%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 28% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

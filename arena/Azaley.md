@@ -23,9 +23,7 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Calls down lightning on the target, dealing Lightning DMG.
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -94,9 +88,7 @@ Calls down lightning on the target, dealing Lightning DMG.
 - **CRI_DMG flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance Crit DMG increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -109,9 +101,7 @@ Calls down lightning on the target, dealing Lightning DMG.
 - **CRI flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance Crit Rate increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -124,9 +114,7 @@ Calls down lightning on the target, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive - Azaley Thunder First Strike — 20%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 537% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -138,25 +126,10 @@ Calls down lightning on the target, dealing Lightning DMG.
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (long)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600026` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive - Azaley Thunder multi-hit — 20%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 193% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -167,6 +140,12 @@ Calls down lightning on the target, dealing Lightning DMG.
   Lv1: valueParam `1#19300\|2#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600026` FreezeFrame
+
+</details>
 
 ## Trait — Arena Trait
 
@@ -185,9 +164,7 @@ On first deployment, increases own CRIT Rate and CRIT DMG.
   - then applies element `510216802`
   - then applies element `510216803`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -198,9 +175,7 @@ On first deployment, increases own CRIT Rate and CRIT DMG.
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Crit increase 15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 1000 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -215,9 +190,7 @@ On first deployment, increases own CRIT Rate and CRIT DMG.
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Crit damage increase 50%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 2000 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 

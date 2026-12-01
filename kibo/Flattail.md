@@ -275,23 +275,6 @@ Fires a beam forward, dealing Wood DMG to enemies.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Charged beam - Damage — 35%*
 
@@ -320,6 +303,12 @@ Fires a beam forward, dealing Wood DMG to enemies.
   Lv5: valueParam `1#10490\|2#0\|3#0\|7#10000`
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600017` Fx
+
+</details>
 
 ### Seed Burst — Skill
 
@@ -372,22 +361,11 @@ Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -461,9 +439,7 @@ Wood Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -553,9 +529,7 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
   - then applies element `510111102`
   - then applies element `510111103`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -566,9 +540,7 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit Damage increased by 15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 650 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -583,9 +555,7 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
 - **MASTERY_INC flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 🇰Overlimit crit increased by 15%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 650 |
+  duration: 1 · amount: 15 s
 
   <details><summary>raw data</summary>
 
@@ -600,9 +570,7 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unaffected by abnormal status — Control immunity*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

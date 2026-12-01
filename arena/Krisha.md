@@ -23,9 +23,7 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -67,9 +63,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Energy Orb Rework - damage — 12.5% - Wood attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 12.5% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,18 +73,11 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Bountiful Field — Arena Special Skill
 
@@ -109,9 +96,7 @@ Creates a field of abundance, continuously restoring HP to allied Kibo inside an
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] [Goddess of Harvest] - Golden Domain*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 8 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -122,9 +107,7 @@ Creates a field of abundance, continuously restoring HP to allied Kibo inside an
 - **Buff** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Goddess of Harvest - Domain BUFF - Kibo effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -135,9 +118,7 @@ Creates a field of abundance, continuously restoring HP to allied Kibo inside an
 - **Damage** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Harvest Goddess - Domain healing*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 2% of current Max HP[0] of target |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -152,9 +133,7 @@ Creates a field of abundance, continuously restoring HP to allied Kibo inside an
 - **WOOD_SHOOTDMGUP flat +** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Harvest Goddess - Domain - Wood DMG increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -169,9 +148,7 @@ Creates a field of abundance, continuously restoring HP to allied Kibo inside an
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Harvest Goddess - Domain - Light DMG increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -199,9 +176,7 @@ Increases this Kibo's Healing Bonus and reduces this Kibo's Max HP. Continuously
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -212,9 +187,7 @@ Increases this Kibo's Healing Bonus and reduces this Kibo's Max HP. Continuously
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -228,9 +201,7 @@ Increases this Kibo's Healing Bonus and reduces this Kibo's Max HP. Continuously
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -241,9 +212,7 @@ Increases this Kibo's Healing Bonus and reduces this Kibo's Max HP. Continuously
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -256,9 +225,7 @@ Increases this Kibo's Healing Bonus and reduces this Kibo's Max HP. Continuously
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Koresha - Passive - HP decrease — 10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -10% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -273,9 +240,7 @@ Increases this Kibo's Healing Bonus and reduces this Kibo's Max HP. Continuously
 - **SHOOT_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Koresha - Passive - Healing effect increase — 42%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 3000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

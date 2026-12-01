@@ -81,23 +81,6 @@ Increases Wind DMG dealt by allies in the area. Stacks.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
@@ -198,6 +181,12 @@ Increases Wind DMG dealt by allies in the area. Stacks.
   element `500125004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
 
   </details>
+
+<details><summary>visual-only effects (1)</summary>
+
+`600014` Fx
+
+</details>
 
 ## Skills
 
@@ -378,23 +367,6 @@ Fires 3 Spiral Wind Shots, dealing Wind DMG to enemies. After every 4 uses of th
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600012` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Spiral Orb - explosion damage — 17%-Wind attribute-Magic*
 
@@ -424,22 +396,11 @@ Fires 3 Spiral Wind Shots, dealing Wind DMG to enemies. After every 4 uses of th
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill Freeze (medium)*
+<details><summary>visual-only effects (2)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600012` Fx, `600025` FreezeFrame
 
-  <details><summary>raw data</summary>
-
-  element `600025` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -583,9 +544,7 @@ Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and par
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Flower Spirit — Crit technique decreased by 20%; own and partner's tuning intensity increased by 30%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -1000 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -600,9 +559,7 @@ Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and par
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Flower Spirit — Own and partner's tuning intensity increased by 30%.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 13% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

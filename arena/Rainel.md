@@ -23,9 +23,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Water Attribute) - Damage — 160% - Water Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -80,9 +76,7 @@ Restores HP to allied Kibo on the field, then changes the weather to "Rain". "Ra
   *Developer note (machine-translated): [Arena] triggers once every 2s — Restore HP*
   - then applies element `500003012`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -93,9 +87,7 @@ Restores HP to allied Kibo on the field, then changes the weather to "Rain". "Ra
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rising Spring Surge - Regen — 2% Max HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 1% of current Max HP[0] of target |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -110,9 +102,7 @@ Restores HP to allied Kibo on the field, then changes the weather to "Rain". "Ra
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rising Spring Surge - Recovery — 52%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 43% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -127,9 +117,7 @@ Restores HP to allied Kibo on the field, then changes the weather to "Rain". "Ra
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive - recovery — 10%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current Max HP[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -142,9 +130,7 @@ Restores HP to allied Kibo on the field, then changes the weather to "Rain". "Ra
 - **Weather Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Weather Control - Rainy*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 30 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -167,9 +153,7 @@ While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Tidalest - Energy Full - on death trigger — All allied Water Kibo restore 300 energy*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -181,9 +165,7 @@ While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -194,9 +176,7 @@ While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -210,9 +190,7 @@ While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -223,9 +201,7 @@ While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -238,9 +214,7 @@ While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Surprise Attack - (Opening) Restores energy per second while in hand — 30 points per second, lasting 10s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 20 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -253,9 +227,7 @@ While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Tidalest - increase Water attribute energy regen*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -266,9 +238,7 @@ While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Xilingou - Energy Fullness - death energy regen — Instantly gain 300 energy*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 30000% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 
@@ -283,9 +253,7 @@ While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the
 - **SPGETUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Xilingou - Energy Fullness - increased energy regen effect — Water-type Kibo energy regen efficiency increased by 20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 2 s | 2000 |
+  duration: 1 · amount: 2 s
 
   <details><summary>raw data</summary>
 

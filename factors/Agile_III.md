@@ -23,9 +23,7 @@ Increases this Kibo's CRIT Rate by 13.4%.
 - **CRI +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit III — Crit +3%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 30000% |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

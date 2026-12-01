@@ -24,9 +24,7 @@ Increases this Kibo's CRIT Rate by 4.5% and CRIT DMG by 12.5%.
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit Enhancement II — Crit +2%, Crit DMG +7%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | none | 200 |
+  duration: 1 · amount: none
 
   <details><summary>raw data</summary>
 

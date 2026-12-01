@@ -21,9 +21,7 @@ Increases all allies' Healing Received by 2.5%.
 - **SUFFER_HEALUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): All allies' healing received increased by 2.5% — Purple*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 250 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -36,9 +34,7 @@ Increases all allies' Healing Received by 2.5%.
 - **Damage**
   *Developer note (machine-translated): Restore 2% max HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 2.5% of current Max HP[0] of target |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 

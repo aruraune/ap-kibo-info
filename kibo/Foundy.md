@@ -277,23 +277,6 @@ Fires 3 homing thorns that explode on hit and raise spikes from the ground, deal
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600014` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Multi-root Pierce-Damage — 35% - Wood attribute - Magic*
 
@@ -342,22 +325,11 @@ Fires 3 homing thorns that explode on hit and raise spikes from the ground, deal
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet generic skill screen shake (medium)*
+<details><summary>visual-only effects (2)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600014` Fx, `500764021` Fx
 
-  <details><summary>raw data</summary>
-
-  element `500764021` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ### Energy Shot — Skill
 
@@ -410,22 +382,11 @@ Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
 
   </details>
 
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
+<details><summary>visual-only effects (1)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+`600017` Fx
 
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Co-op Attack
 
@@ -503,9 +464,7 @@ Stomps the ground, dealing up to {0} of ATK as Wood DMG to nearby enemies and 12
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -516,9 +475,7 @@ Stomps the ground, dealing up to {0} of ATK as Wood DMG to nearby enemies and 12
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Forest Deer mount skill damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 183.2% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -549,9 +506,7 @@ Wood Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -639,9 +594,7 @@ Gaining Wood Mark increases Wood allies' EX CRIT Rate by 7% for 20s.
   - then applies element `510130702`
   - then applies element `510130702`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -652,9 +605,7 @@ Gaining Wood Mark increases Wood allies' EX CRIT Rate by 7% for 20s.
 - **MASTERY_INC flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All Wood-attribute units in the team gain 7% overlimit crit for 20s.*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 20 s | 700 |
+  duration: 1 · amount: 20 s
 
   <details><summary>raw data</summary>
 

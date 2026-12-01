@@ -20,9 +20,7 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
   - then applies element `510160903`
   - then applies element `510160904`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -33,9 +31,7 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Attack increased by 1%, stacks 10 times*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 0.5% |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -50,9 +46,7 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
 - **DARK_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Dark resistance reduced by 1%, stacks 10 times*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -40 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -67,9 +61,7 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
 - **FIRE_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire resistance reduced by 1%, stacks 10 times*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -40 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 

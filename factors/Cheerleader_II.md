@@ -24,9 +24,7 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 4
   - then applies element `532084002`
   - then applies element `532084003`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -37,9 +35,7 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 4
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team overlimit intensity increased by 4%, lasting 10s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 4% |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -54,9 +50,7 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 4
 - **MASTERY_INC flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team overlimit crit increased by 4%, lasting 10s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 400 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 

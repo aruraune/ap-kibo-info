@@ -24,9 +24,7 @@ Increases this Kibo's ATK by 150 and DEF by 40.
 - **BREAK_VALUE set to** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Toughness Defense Boost III — Break +50, Defense +150*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | none | 50 |
+  duration: 1 · amount: none
 
   <details><summary>raw data</summary>
 

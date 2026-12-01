@@ -23,9 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -79,9 +75,7 @@ Increases Energy Recovery Efficiency and Kibo Special Skill DMG for allied Kibo 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mokyun - luggage display element (no effect)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -92,9 +86,7 @@ Increases Energy Recovery Efficiency and Kibo Special Skill DMG for allied Kibo 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mokyun - buff allied character*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -105,9 +97,7 @@ Increases Energy Recovery Efficiency and Kibo Special Skill DMG for allied Kibo 
 - **SPGETUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mokyun Ball - ally energy recovery speed increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 2000 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -122,9 +112,7 @@ Increases Energy Recovery Efficiency and Kibo Special Skill DMG for allied Kibo 
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mokyun Ball - skill damage increased -*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 2000 |
+  duration: 1 · amount: 10 s
 
   <details><summary>raw data</summary>
 
@@ -152,9 +140,7 @@ While on-field, periodically restores Energy to the nearest allied Kibo. Continu
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -165,9 +151,7 @@ While on-field, periodically restores Energy to the nearest allied Kibo. Continu
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -181,9 +165,7 @@ While on-field, periodically restores Energy to the nearest allied Kibo. Continu
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -194,9 +176,7 @@ While on-field, periodically restores Energy to the nearest allied Kibo. Continu
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -210,9 +190,7 @@ While on-field, periodically restores Energy to the nearest allied Kibo. Continu
   *Developer note (machine-translated): [Arena] Mokyun - aid supply - trigger*
   - then applies element `510203711`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -223,9 +201,7 @@ While on-field, periodically restores Energy to the nearest allied Kibo. Continu
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mokyun Ball - Support Supply - energy recovery*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 3000% |
+  duration: 1 · cooldown change (SetCoolDown): none
 
   <details><summary>raw data</summary>
 
@@ -240,9 +216,7 @@ While on-field, periodically restores Energy to the nearest allied Kibo. Continu
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mokyun - aid supply - excludes self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10000 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 

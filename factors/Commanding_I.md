@@ -23,9 +23,7 @@ Increases this Kibo's DEF by 50.
 - **DEF flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Guardian I — Defense +100*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 100 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

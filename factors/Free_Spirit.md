@@ -21,9 +21,7 @@ Increases the Wind DMG of this Kibo and its partner by 20%.
   - then applies element `536017001`
   - then applies element `536017001`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -34,9 +32,7 @@ Increases the Wind DMG of this Kibo and its partner by 20%.
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wind Spirit Haste — Wind damage of self and partner +10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 3.2 s | 2000 |
+  duration: 1 · amount: 3.2 s
 
   <details><summary>raw data</summary>
 
@@ -51,9 +47,7 @@ Increases the Wind DMG of this Kibo and its partner by 20%.
 - **SPEED_RATIO flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wind Spirit Haste — Movement speed of self and partner +10%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 3.2 s | 0 |
+  duration: 1 · amount: 3.2 s
 
   <details><summary>raw data</summary>
 

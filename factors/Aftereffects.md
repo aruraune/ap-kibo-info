@@ -19,9 +19,7 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 - **FIRE_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Fire Element Damage Boost - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -250 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 
@@ -36,9 +34,7 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 - **WATER_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Water Element Damage Boost - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -250 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 
@@ -53,9 +49,7 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 - **ICE_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Ice Element Damage Boost - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -250 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 
@@ -70,9 +64,7 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 - **WIND_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Wind Element Damage Boost - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -250 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 
@@ -87,9 +79,7 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 - **WOOD_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Wood Element Damage Boost - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -250 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 
@@ -104,9 +94,7 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 - **EARTH_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Earth Element Damage Boost - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -250 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 
@@ -121,9 +109,7 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 - **ELEC_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Lightning Element Damage Boost - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -250 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 
@@ -138,9 +124,7 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Light Element Damage Boost - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -250 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 
@@ -155,9 +139,7 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 - **DARK_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Dark Element Damage Boost - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -250 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 
@@ -172,9 +154,7 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 - **NORMAL_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Non-Element Damage Boost - X — Crimson*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | -250 |
+  duration: 1 · amount: 8 s
 
   <details><summary>raw data</summary>
 

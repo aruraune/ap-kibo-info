@@ -17,9 +17,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Amplification +20% - Non-Elemental*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -34,9 +32,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Amplification +20% - Non-Elemental - Wind Element*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -51,9 +47,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **EARTH_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Amplification +20% - Non-Elemental - Earth Element*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -68,9 +62,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **WOOD_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Amplification +20% - Non-Elemental - Wood Element*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -85,9 +77,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **ICE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Amplification +20% - Non-Elemental - Ice Element*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -102,9 +92,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Amplification +20% - Non-Elemental - Water Element*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -119,9 +107,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Amplification +20% - Non-Elemental - Lightning Element*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -136,9 +122,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Amplification +20% - Non-Elemental - Light Element*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1200 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -153,9 +137,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Amplification +20% - Non-Elemental - Dark Element*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 550 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -170,9 +152,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **NORMAL_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Resistance +20% - Non-Elemental*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 550 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -187,9 +167,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **FIRE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Resistance +20% - Fire Element*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 550 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -204,9 +182,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Resistance +20% - Wind Element*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 550 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -221,9 +197,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **EARTH_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Resistance +20% - Earth Element*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 550 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -238,9 +212,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **WOOD_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team Kibo all-element damage reduction +2.6% - Wood Element*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 550 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -255,9 +227,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Resistance +20% - Ice Element*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 550 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -272,9 +242,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Resistance +20% - Water Element*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 550 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -289,9 +257,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Resistance +20% - Lightning Element*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 550 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -306,9 +272,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **LIGHT_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team Kibo all-element damage reduction +2.6% - Light Element*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 550 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -323,9 +287,7 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team Kibo all-element damage reduction +2.6% - Dark Element*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 550 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 

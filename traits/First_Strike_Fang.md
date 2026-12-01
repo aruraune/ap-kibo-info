@@ -18,9 +18,7 @@ After entering combat, increases DEF Penetration by 40% for 16s.
   *Developer note (machine-translated): Add trigger to monster*
   - then applies element `510130601`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -31,9 +29,7 @@ After entering combat, increases DEF Penetration by 40% for 16s.
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Priority Fang — Against targets with HP above 70%, defense penetration increased by 30%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 4000 |
+  duration: 1 · amount: 16 s
 
   <details><summary>raw data</summary>
 

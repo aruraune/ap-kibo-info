@@ -23,9 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -52,9 +50,7 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame bullet (Dark attribute) - damage — 160%-Dark attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -81,9 +77,7 @@ Deals Dark DMG to nearby enemies. Restores this Kibo's HP based on the "Corrosio
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Dash Damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 63% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -98,9 +92,7 @@ Deals Dark DMG to nearby enemies. Restores this Kibo's HP based on the "Corrosio
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Timid Shadow Wings - Heal based on enemy's [Corrosion] stacks — Heal for [enemy Corrosion stacks] * 30% ATK HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*300/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -113,9 +105,7 @@ Deals Dark DMG to nearby enemies. Restores this Kibo's HP based on the "Corrosio
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Timid Shadow Wings - Heal based on own [Corrosion] stacks — Heal for [own Corrosion stacks] * 30% ATK HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.ELEMENT_LAYERS[500360317]*source.ATK[0]*300/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -128,9 +118,7 @@ Deals Dark DMG to nearby enemies. Restores this Kibo's HP based on the "Corrosio
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Burst Major Damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 126% of current ATK[0] of self |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -142,31 +130,11 @@ Deals Dark DMG to nearby enemies. Restores this Kibo's HP based on the "Corrosio
 
   </details>
 
-- **Freeze Frame** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Generic freeze\|4F — 4-frame freeze*
+<details><summary>visual-only effects (2)</summary>
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
+`101005014` FreezeFrame, `500573005` Fx
 
-  <details><summary>raw data</summary>
-
-  element `101005014` (ConfigTFreezeFrameElementParams) · combineType Coexist, combineNumber -1, elementType FreezeFrameElement
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500573005` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
+</details>
 
 ## Trait — Arena Trait
 
@@ -184,9 +152,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
   *Developer note (machine-translated): Wing of the Timid Shadow - gains attack each second based on HP*
   - then applies element `510468013`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -197,9 +163,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Timid Shadow Wings - ATK increases based on lost HP — For every 3% HP lost, ATK +1.5%, up to +150% ATK*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 1 s | `F_MIN(3000/10000,(self.MAXHP[0]-self.CURRENT_HEALTH)/self.MAXHP[0]*3000/10000)` |
+  duration: 1 · amount: 1 s
 
   <details><summary>raw data</summary>
 
@@ -220,9 +184,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
   - then applies element `500360317`
   - then applies element `500360317`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -233,9 +195,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Corrosion — Within 10s, deals 0.4% max HP damage per second, 20% of which is true damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -248,9 +208,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
   - then applies element `500360321`
   - then applies element `500360322`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 114.514 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -261,9 +219,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - non-true damage — Damage of 0.32% max HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*32/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -276,9 +232,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - true damage — True damage of 0.08% max HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*8/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -292,9 +246,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -305,9 +257,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  duration: 1 · amount: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -321,9 +271,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -334,9 +282,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
+  duration: 1
 
   <details><summary>raw data</summary>
 
@@ -349,9 +295,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Timid Shadow Wings - Heal based on enemy's [Corrosion] stacks — Heal for [enemy Corrosion stacks] * 30% ATK HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*300/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
@@ -366,9 +310,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Timid Shadow Wings - Heal based on own [Corrosion] stacks — Heal for [own Corrosion stacks] * 30% ATK HP*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.ELEMENT_LAYERS[500360317]*source.ATK[0]*300/10000` |
+  duration: 1 · damage: none
 
   <details><summary>raw data</summary>
 
