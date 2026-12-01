@@ -32,12 +32,8 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
 
   <img src="../img/spawn/500035_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 610** — 4 points
 - **Sprout Valley - Medium** — 4 points
 - **Sprout Valley - Low** — 2 points
-- **unnamed map (scene `gianttreedungeon_01`)** — 1 point
-- **unnamed map (scene `dungeongeneral_01`)** — 1 point
-- **unnamed map (scene `dragonborndungeon_01`)** — 1 point
 
 ## Special Skill
 

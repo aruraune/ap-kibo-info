@@ -39,29 +39,12 @@ Home talents: Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intui
 
   <img src="../img/spawn/500052_100.jpg" width="480" alt="Sprout Valley">
 
-- **unnamed map (scene `dragonborndungeon_01`)** — 8 points
-- **unnamed map (scene `dungeoncave_fle_02`)** — 7 points
-- **unnamed map (scene `forestfield`)** — 6 points
-- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 6 points
-- **unnamed map (scene `dungeon_abbys`)** — 5 points
-- **map 610** — 4 points
-- **unnamed map (scene `dungeonminecave_fle_02`)** — 2 points
-- **unnamed map (scene `forestruindungeon_01`)** — 2 points
-- **unnamed map (scene `dungeongeneral_01`)** — 2 points
-- **map 802** — 2 points
-- **map 1101** — 1 point
-- **map 1109** — 1 point
 - **Evergreen Ward Lv. 2** — 1 point
 - **Evergreen Ward Lv. 3** — 1 point
 - **Rockwall Shield Lv. 2** — 1 point
-- **map 62003** — 1 point
-- **map 62004** — 1 point
 - **Lampblack Mine: Upper** — 1 point
 - **Tutorial - Abby SSR** — 1 point
 - **Tutorial - Luruka SSR** — 1 point
-- **unnamed map (scene `neutralfield`)** — 1 point
-- **unnamed map (scene `dungeonforest_letalis_01`)** — 1 point
-- **unnamed map (scene `dungeonforest_fle_01`)** — 1 point
 
 ## Special Skill
 

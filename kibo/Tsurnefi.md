@@ -40,7 +40,6 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 - **Blazing Ward Lv. 3** — 1 point
 - **TBD 2 Lv. 2** — 1 point
 - **TBD 2 Lv. 3** — 1 point
-- **map 6288** — 1 point
 - **Sprout Valley - Low** — 1 point
 
 ## Special Skill

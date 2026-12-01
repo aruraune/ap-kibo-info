@@ -44,7 +44,6 @@ Home talents: Watering Pioneer I–III
 - **TBD 2 Lv. 4** — 1 point
 - **Tutorial - Morwyn SSR** — 1 point
 - **Tutorial - Mitty SR** — 1 point
-- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 

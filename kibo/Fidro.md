@@ -37,7 +37,6 @@ Home talents: Innate Element Crafter I–III, Elemental Pioneer I–III, Fire El
   <img src="../img/spawn/500211_100.jpg" width="480" alt="Sprout Valley">
 
 - **Blazing Ward Lv. 5** — 1 point
-- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 

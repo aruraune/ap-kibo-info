@@ -31,14 +31,11 @@ Home talents: Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intui
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **unnamed map (scene `dungeon_abbys`)** — 3 points
 - **Fleece City** — 2 points
 
   <img src="../img/spawn/500715_101.jpg" width="480" alt="Fleece City">
 
 - **Bittercold Wall Lv. 5** — 1 point
-- **map 62008** — 1 point
-- **map 62010** — 1 point
 - **Tutorial - Symphoria SR** — 1 point
 - **Tutorial - Tushan Xiaoyu SSR** — 1 point
 

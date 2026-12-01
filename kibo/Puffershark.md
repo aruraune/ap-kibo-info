@@ -36,7 +36,6 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
   <img src="../img/spawn/500293_101.jpg" width="480" alt="Fleece City">
 
-- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 2 points
 
 ## Special Skill
 

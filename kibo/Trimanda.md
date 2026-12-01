@@ -34,18 +34,10 @@ Home talents: Logging Pioneer I–III, Logging Intuition I–III, Reliable Light
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **unnamed map (scene `dungeon_abbys`)** — 7 points
-- **unnamed map (scene `neutralfield`)** — 5 points
-- **unnamed map (scene `forestfield`)** — 5 points
-- **map 610** — 4 points
 - **Sprout Valley** — 3 points
 
   <img src="../img/spawn/500041_100.jpg" width="480" alt="Sprout Valley">
 
-- **unnamed map (scene `dungeonminecave_fle_02`)** — 2 points
-- **unnamed map (scene `forestruindungeon_01`)** — 2 points
-- **unnamed map (scene `dungeonforest_fle_01`)** — 2 points
-- **unnamed map (scene `dungeongeneral_01`)** — 2 points
 - **Fleece City** — 1 point
 
   <img src="../img/spawn/500041_101.jpg" width="480" alt="Fleece City">

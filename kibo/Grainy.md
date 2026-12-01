@@ -35,7 +35,6 @@ Home talents: Farming Pioneer I–III
 
   <img src="../img/spawn/500419_101.jpg" width="480" alt="Fleece City">
 
-- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 1 point
 
 ## Special Skill
 

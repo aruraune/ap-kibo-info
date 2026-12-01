@@ -36,7 +36,6 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
   <img src="../img/spawn/500517_101.jpg" width="480" alt="Fleece City">
 
-- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 3 points
 - **Evergreen Ward Lv. 5** — 1 point
 - **Rapids Ward Lv. 5** — 1 point
 - **TBD 2 Lv. 5** — 1 point

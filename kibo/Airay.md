@@ -39,8 +39,6 @@ Home talents: Watering Pioneer I–III
 
 - **Sprout Valley - Low** — 2 points
 - **Tutorial - Metsa SSR** — 1 point
-- **unnamed map (scene `neutralfield`)** — 1 point
-- **unnamed map (scene `forestfield`)** — 1 point
 - **Sprout Valley - Medium** — 1 point
 
 ## Special Skill

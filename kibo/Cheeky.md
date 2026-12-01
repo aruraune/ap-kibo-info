@@ -32,15 +32,11 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **unnamed map (scene `neutralfield`)** — 4 points
-- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 2 points
 - **Fleece City** — 1 point
 
   <img src="../img/spawn/500179_101.jpg" width="480" alt="Fleece City">
 
 - **Lampblack Mine: Upper** — 1 point
-- **unnamed map (scene `dungeonminecave_fle_01`)** — 1 point
-- **unnamed map (scene `dungeoncave_fle_02`)** — 1 point
 
 ## Special Skill
 

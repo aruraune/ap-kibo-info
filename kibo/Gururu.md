@@ -29,110 +29,15 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **unnamed map (scene `neutralfield`)** — 119 points
-- **unnamed map (scene `dungeon_abbys`)** — 31 points
 - **Sprout Valley** — 9 points
 
   <img src="../img/spawn/500213_100.jpg" width="480" alt="Sprout Valley">
 
-- **unnamed map (scene `forestfield`)** — 4 points
 - **Fleece City** — 2 points
 
   <img src="../img/spawn/500213_101.jpg" width="480" alt="Fleece City">
 
 - **Sprout Valley - Low** — 2 points
-- **map 61010** — 1 point
-- **map 61011** — 1 point
-- **map 61012** — 1 point
-- **map 61013** — 1 point
-- **map 61014** — 1 point
-- **map 61015** — 1 point
-- **map 61016** — 1 point
-- **map 61017** — 1 point
-- **map 61018** — 1 point
-- **map 61019** — 1 point
-- **map 61020** — 1 point
-- **map 61021** — 1 point
-- **map 61022** — 1 point
-- **map 61023** — 1 point
-- **map 61024** — 1 point
-- **map 61025** — 1 point
-- **map 61026** — 1 point
-- **map 61027** — 1 point
-- **map 61028** — 1 point
-- **map 61029** — 1 point
-- **map 61030** — 1 point
-- **map 61031** — 1 point
-- **map 61032** — 1 point
-- **map 61033** — 1 point
-- **map 61034** — 1 point
-- **map 61035** — 1 point
-- **map 61036** — 1 point
-- **map 61037** — 1 point
-- **map 61038** — 1 point
-- **map 61039** — 1 point
-- **map 61040** — 1 point
-- **map 61041** — 1 point
-- **map 61042** — 1 point
-- **map 61043** — 1 point
-- **map 61044** — 1 point
-- **map 61045** — 1 point
-- **map 61046** — 1 point
-- **map 61047** — 1 point
-- **map 61048** — 1 point
-- **map 61049** — 1 point
-- **map 61050** — 1 point
-- **map 61051** — 1 point
-- **map 61052** — 1 point
-- **map 61053** — 1 point
-- **map 61054** — 1 point
-- **map 61055** — 1 point
-- **map 61056** — 1 point
-- **map 61057** — 1 point
-- **map 61058** — 1 point
-- **map 61059** — 1 point
-- **map 61060** — 1 point
-- **map 61061** — 1 point
-- **map 61062** — 1 point
-- **map 61063** — 1 point
-- **map 61064** — 1 point
-- **map 61065** — 1 point
-- **map 61066** — 1 point
-- **map 61067** — 1 point
-- **map 61068** — 1 point
-- **map 61069** — 1 point
-- **map 61070** — 1 point
-- **map 61071** — 1 point
-- **map 61072** — 1 point
-- **map 61073** — 1 point
-- **map 61074** — 1 point
-- **map 61075** — 1 point
-- **map 61076** — 1 point
-- **map 61077** — 1 point
-- **map 61078** — 1 point
-- **map 61079** — 1 point
-- **map 61080** — 1 point
-- **map 61081** — 1 point
-- **map 61082** — 1 point
-- **map 61083** — 1 point
-- **map 61084** — 1 point
-- **map 61085** — 1 point
-- **map 61086** — 1 point
-- **map 61087** — 1 point
-- **map 61088** — 1 point
-- **map 61089** — 1 point
-- **map 61090** — 1 point
-- **map 61091** — 1 point
-- **map 61092** — 1 point
-- **map 61093** — 1 point
-- **map 61094** — 1 point
-- **map 61095** — 1 point
-- **map 61096** — 1 point
-- **map 61097** — 1 point
-- **map 61098** — 1 point
-- **unnamed map (scene `dungeonminecave_fle_01`)** — 1 point
-- **unnamed map (scene `dungeonforest_fle_01`)** — 1 point
-- **unnamed map (scene `dungeongeneral_01`)** — 1 point
 
 ## Special Skill
 

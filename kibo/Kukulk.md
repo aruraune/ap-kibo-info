@@ -39,7 +39,6 @@ Home talents: Reliable Light Eater I–III, Forging Pioneer I–III
 
 - **Tutorial - Metsa SSR** — 1 point
 - **Tutorial - Cathbelle SR** — 1 point
-- **unnamed map (scene `dungeonforest_fle_01`)** — 1 point
 
 ## Special Skill
 

@@ -48,7 +48,6 @@ Home talents: Water Element Expert I–III, Elemental Pioneer I–III, Innate El
 
   <img src="../img/spawn/500003_102.jpg" width="480" alt="Uncharted Woodland">
 
-- **unnamed map (scene `forestfield`)** — 2 points
 
 ## Special Skill
 

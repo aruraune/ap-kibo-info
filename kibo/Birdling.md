@@ -40,9 +40,6 @@ Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition
 
 - **Sprout Valley - Medium** — 6 points
 - **Sprout Valley - Low** — 4 points
-- **unnamed map (scene `dungeoncave_fle_02`)** — 3 points
-- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 3 points
-- **unnamed map (scene `dungeon_fulisi_trial_01`)** — 2 points
 - **Fleece City** — 1 point
 
   <img src="../img/spawn/500023_101.jpg" width="480" alt="Fleece City">
@@ -51,8 +48,6 @@ Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition
 
   <img src="../img/spawn/500023_102.jpg" width="480" alt="Uncharted Woodland">
 
-- **unnamed map (scene `neutralfield`)** — 1 point
-- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 

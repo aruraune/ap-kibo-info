@@ -40,8 +40,6 @@ Home talents: Innate Spinner I–III, Spinning Pioneer I–III, Elemental Pionee
 - **Azure Thunder Boon Lv. 2** — 1 point
 - **Skyward Ward Lv. 2** — 1 point
 - **Skyward Ward Lv. 3** — 1 point
-- **unnamed map (scene `dungeonminecave_fle_01`)** — 1 point
-- **unnamed map (scene `gianttreedungeon_01`)** — 1 point
 
 ## Special Skill
 

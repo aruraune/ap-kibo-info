@@ -34,15 +34,10 @@ Home talents: Innate Spinner I–III, Innate Tanner I–III, Spinning Pioneer I�
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **unnamed map (scene `forestfield`)** — 5 points
 - **Sprout Valley** — 3 points
 
   <img src="../img/spawn/500360_100.jpg" width="480" alt="Sprout Valley">
 
-- **unnamed map (scene `forestruindungeon_01`)** — 2 points
-- **unnamed map (scene `dungeon_abbys`)** — 2 points
-- **unnamed map (scene `neutralfield`)** — 1 point
-- **unnamed map (scene `dungeongeneral_01`)** — 1 point
 
 ## Special Skill
 

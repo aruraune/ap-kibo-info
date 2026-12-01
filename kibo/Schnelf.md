@@ -39,15 +39,8 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
 
   <img src="../img/spawn/500001_101.jpg" width="480" alt="Fleece City">
 
-- **unnamed map (scene `dungeonminecave_fle_01`)** — 6 points
-- **unnamed map (scene `dungeoncave_fle_02`)** — 5 points
 - **Sprout Valley - Medium** — 5 points
-- **map 610** — 4 points
-- **unnamed map (scene `forestfield`)** — 3 points
-- **map 1500** — 2 points
-- **unnamed map (scene `dungeon_abbys`)** — 2 points
 - **Sprout Valley - Low** — 2 points
-- **unnamed map (scene `gianttreedungeon_01`)** — 1 point
 
 ## Special Skill
 

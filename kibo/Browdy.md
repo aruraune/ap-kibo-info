@@ -39,10 +39,6 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
 
   <img src="../img/spawn/500208_100.jpg" width="480" alt="Sprout Valley">
 
-- **unnamed map (scene `dragonborndungeon_01`)** — 6 points
-- **unnamed map (scene `forestfield`)** — 4 points
-- **unnamed map (scene `neutralfield`)** — 3 points
-- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 3 points
 - **Evergreen Ward Lv. 3** — 1 point
 - **Evergreen Ward Lv. 4** — 1 point
 - **Evergreen Ward Lv. 5** — 1 point

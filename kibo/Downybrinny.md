@@ -33,7 +33,6 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
   <img src="../img/spawn/500313_101.jpg" width="480" alt="Fleece City">
 
-- **unnamed map (scene `neutralfield`)** — 1 point
 
 ## Special Skill
 

@@ -35,17 +35,12 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
 
   <img src="../img/spawn/500209_101.jpg" width="480" alt="Fleece City">
 
-- **unnamed map (scene `dragonborndungeon_01`)** — 2 points
 - **Evergreen Ward Lv. 3** — 1 point
 - **Evergreen Ward Lv. 4** — 1 point
 - **Evergreen Ward Lv. 5** — 1 point
 - **Blazing Ward Lv. 4** — 1 point
 - **TBD 2 Lv. 4** — 1 point
 - **TBD 2 Lv. 5** — 1 point
-- **unnamed map (scene `dungeonforest_letalis_01`)** — 1 point
-- **unnamed map (scene `dungeonminecave_fle_01`)** — 1 point
-- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 1 point
-- **unnamed map (scene `forestfield`)** — 1 point
 
 ## Special Skill
 

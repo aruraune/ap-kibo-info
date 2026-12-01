@@ -24,16 +24,6 @@ JP シャルビット · id `500081` · element Ice · tier 6 · race Fantasy, S
 
 Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Elemental Pioneer I–III, Innate Element Crafter I–III, Ice Element Expert I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Milling Pioneer I–III
 
-## How to obtain
-
-- Wild: see [Where it spawns](#where-it-spawns)
-
-## Where it spawns
-
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **unnamed map (scene `dungeon_abbys`)** — 4 points
-
 ## Special Skill
 
 ### Rhythm of Snow — Special Skill

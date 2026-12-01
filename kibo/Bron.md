@@ -39,7 +39,6 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
 - **Rockwall Shield Lv. 3** — 1 point
 - **Rockwall Shield Lv. 4** — 1 point
 - **Rockwall Shield Lv. 5** — 1 point
-- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 

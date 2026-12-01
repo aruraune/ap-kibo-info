@@ -36,12 +36,6 @@ Home talents: Water Element Expert I–III, Elemental Pioneer I–III, Innate El
 
   <img src="../img/spawn/500097_101.jpg" width="480" alt="Fleece City">
 
-- **unnamed map (scene `neutralfield`)** — 5 points
-- **unnamed map (scene `forestfield`)** — 2 points
-- **unnamed map (scene `dungeonminecave_fle_01`)** — 2 points
-- **unnamed map (scene `dungeongeneral_01`)** — 2 points
-- **unnamed map (scene `gianttreedungeon_01`)** — 1 point
-- **unnamed map (scene `dungeonforest_fle_01`)** — 1 point
 
 ## Special Skill
 

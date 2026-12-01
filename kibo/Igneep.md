@@ -37,22 +37,14 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
   <img src="../img/spawn/500038_100.jpg" width="480" alt="Sprout Valley">
 
-- **unnamed map (scene `dungeonminecave_fle_01`)** — 6 points
 - **Fleece City** — 4 points
 
   <img src="../img/spawn/500038_101.jpg" width="480" alt="Fleece City">
 
-- **unnamed map (scene `forestfield`)** — 3 points
-- **map 610** — 2 points
-- **unnamed map (scene `neutralfield`)** — 2 points
-- **unnamed map (scene `dungeongeneral_01`)** — 2 points
 - **Tutorial - Peipei SSR2** — 1 point
 - **Tutorial - Pengpeng SR** — 1 point
 - **Tutorial - Katalua SR** — 1 point
 - **Tutorial - Nono SR** — 1 point
-- **unnamed map (scene `dungeonforest_boss`)** — 1 point
-- **unnamed map (scene `gianttreedungeon_01`)** — 1 point
-- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 

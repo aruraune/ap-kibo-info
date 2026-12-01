@@ -34,7 +34,6 @@ Home talents: Mining Pioneer I–III, Elemental Pioneer I–III, Innate Element 
 
   <img src="../img/spawn/500220_100.jpg" width="480" alt="Sprout Valley">
 
-- **unnamed map (scene `forestfield`)** — 1 point
 - **Sprout Valley - Medium** — 1 point
 
 ## Special Skill

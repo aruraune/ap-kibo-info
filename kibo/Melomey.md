@@ -40,8 +40,6 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
   <img src="../img/spawn/500093_101.jpg" width="480" alt="Fleece City">
 
-- **unnamed map (scene `forestfield`)** — 2 points
-- **unnamed map (scene `dungeon_abbys`)** — 2 points
 - **TBD Lv. 4** — 1 point
 
 ## Special Skill

@@ -37,7 +37,6 @@ Home talents: Innate Element Crafter I–III, Elemental Pioneer I–III, Innate 
 
   <img src="../img/spawn/500933_100.jpg" width="480" alt="Sprout Valley">
 
-- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 

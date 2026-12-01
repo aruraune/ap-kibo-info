@@ -38,11 +38,8 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
   <img src="../img/spawn/500157_100.jpg" width="480" alt="Sprout Valley">
 
 - **Sprout Valley - Low** — 7 points
-- **map 610** — 5 points
-- **unnamed map (scene `dungeongeneral_01`)** — 4 points
 - **Sprout Valley - Medium** — 4 points
 - **Lampblack Mine: Upper** — 2 points
-- **unnamed map (scene `dungeonminecave_fle_02`)** — 2 points
 - **Fleece City** — 1 point
 
   <img src="../img/spawn/500157_101.jpg" width="480" alt="Fleece City">
@@ -54,7 +51,6 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 - **Blazing Ward Lv. 2** — 1 point
 - **TBD 1 Lv. 2** — 1 point
 - **TBD 1 Lv. 3** — 1 point
-- **unnamed map (scene `dungeongeneral_02`)** — 1 point
 
 ## Special Skill
 

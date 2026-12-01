@@ -23,16 +23,6 @@ JP ウェイバー · id `500262` · element Water Attribute · tier 5 · race U
 
 Home talents: Watering Pioneer I–III
 
-## How to obtain
-
-- Wild: see [Where it spawns](#where-it-spawns)
-
-## Where it spawns
-
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **unnamed map (scene `gianttreedungeon_01`)** — 1 point
-
 ## Special Skill
 
 ### Wave Strike — Special Skill

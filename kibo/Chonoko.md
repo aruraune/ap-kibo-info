@@ -33,15 +33,11 @@ Home talents: Farming Pioneer I–III
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **unnamed map (scene `dungeonforest_fle_01`)** — 12 points
 - **Sprout Valley** — 9 points
 
   <img src="../img/spawn/500057_100.jpg" width="480" alt="Sprout Valley">
 
-- **unnamed map (scene `neutralfield`)** — 4 points
-- **unnamed map (scene `dungeon_abbys`)** — 3 points
 - **Sprout Valley - Medium** — 3 points
-- **unnamed map (scene `forestfield`)** — 2 points
 - **Sprout Valley - Low** — 2 points
 - **Charlulu Village** — 1 point
 
@@ -51,9 +47,6 @@ Home talents: Farming Pioneer I–III
 - **Azure Thunder Boon Lv. 4** — 1 point
 - **Azure Thunder Boon Lv. 5** — 1 point
 - **Skyward Ward Lv. 4** — 1 point
-- **unnamed map (scene `dungeonminecave_fle_01`)** — 1 point
-- **unnamed map (scene `dungeongeneral_01`)** — 1 point
-- **unnamed map (scene `dungeonforest_boss`)** — 1 point
 
 ## Special Skill
 

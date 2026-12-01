@@ -35,11 +35,8 @@ Home talents: Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intui
 
   <img src="../img/spawn/500714_101.jpg" width="480" alt="Fleece City">
 
-- **unnamed map (scene `dungeon_abbys`)** — 3 points
 - **Lampblack Mine: Upper** — 2 points
-- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 2 points
 - **Bittercold Wall Lv. 5** — 1 point
-- **unnamed map (scene `dungeoncave_fle_02`)** — 1 point
 
 ## Special Skill
 

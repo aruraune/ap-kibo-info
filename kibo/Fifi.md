@@ -36,7 +36,6 @@ Home talents: Innate Element Crafter I–III, Elemental Pioneer I–III, Fire El
 
   <img src="../img/spawn/500005_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 1105** — 1 point
 
 ## Special Skill
 

@@ -35,18 +35,12 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
   <img src="../img/spawn/500216_101.jpg" width="480" alt="Fleece City">
 
-- **unnamed map (scene `dungeon_abbys`)** — 3 points
 - **Azure Thunder Boon Lv. 4** — 1 point
 - **Blazing Ward Lv. 3** — 1 point
 - **Blazing Ward Lv. 4** — 1 point
 - **Blazing Ward Lv. 5** — 1 point
 - **TBD 1 Lv. 4** — 1 point
 - **TBD 1 Lv. 5** — 1 point
-- **unnamed map (scene `dungeonforest_fle_01`)** — 1 point
-- **unnamed map (scene `dungeongeneral_01`)** — 1 point
-- **unnamed map (scene `dungeonminecave_fle_01`)** — 1 point
-- **unnamed map (scene `dungeoncave_fle_02`)** — 1 point
-- **unnamed map (scene `dragonborndungeon_01`)** — 1 point
 
 ## Special Skill
 

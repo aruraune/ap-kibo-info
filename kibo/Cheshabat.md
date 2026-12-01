@@ -46,9 +46,6 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 - **TBD Lv. 2** — 1 point
 - **TBD Lv. 3** — 1 point
-- **unnamed map (scene `dungeongeneral_01`)** — 1 point
-- **unnamed map (scene `dungeoncave_fle_02`)** — 1 point
-- **unnamed map (scene `dragonborndungeon_01`)** — 1 point
 
 ## Special Skill
 

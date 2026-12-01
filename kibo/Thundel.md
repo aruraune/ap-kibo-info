@@ -35,8 +35,6 @@ Home talents: Elemental Pioneer I–III, Innate Element Crafter I–III, Lightni
 
   <img src="../img/spawn/500174_100.jpg" width="480" alt="Sprout Valley">
 
-- **unnamed map (scene `forestfield`)** — 1 point
-- **map 685** — 1 point
 
 ## Special Skill
 

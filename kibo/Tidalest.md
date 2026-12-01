@@ -38,7 +38,6 @@ Home talents: Water Element Expert I–III, Elemental Pioneer I–III, Innate El
 
   <img src="../img/spawn/500004_100.jpg" width="480" alt="Sprout Valley">
 
-- **unnamed map (scene `forestfield`)** — 2 points
 - **Sprout Valley - Low** — 1 point
 
 ## Special Skill

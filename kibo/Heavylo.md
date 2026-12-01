@@ -35,7 +35,6 @@ Home talents: Farming Pioneer I–III
 
   <img src="../img/spawn/500468_101.jpg" width="480" alt="Fleece City">
 
-- **unnamed map (scene `neutralfield`)** — 1 point
 
 ## Special Skill
 

@@ -36,11 +36,8 @@ Home talents: Water Element Expert I–III, Elemental Pioneer I–III, Innate El
 
   <img src="../img/spawn/500098_101.jpg" width="480" alt="Fleece City">
 
-- **unnamed map (scene `dungeonminecave_fle_02`)** — 2 points
 - **Rapids Ward Lv. 5** — 1 point
 - **TBD 2 Lv. 5** — 1 point
-- **unnamed map (scene `forestfield`)** — 1 point
-- **unnamed map (scene `dungeoncave_fle_02`)** — 1 point
 
 ## Special Skill
 

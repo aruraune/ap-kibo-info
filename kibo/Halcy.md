@@ -38,8 +38,6 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
   <img src="../img/spawn/500044_100.jpg" width="480" alt="Sprout Valley">
 
-- **unnamed map (scene `forestfield`)** — 3 points
-- **unnamed map (scene `dungeongeneral_01`)** — 2 points
 - **Fleece City** — 1 point
 
   <img src="../img/spawn/500044_101.jpg" width="480" alt="Fleece City">
@@ -47,11 +45,6 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 - **Bittercold Wall Lv. 3** — 1 point
 - **Bittercold Wall Lv. 4** — 1 point
 - **TBD 1 Lv. 5** — 1 point
-- **unnamed map (scene `forestruindungeon_01`)** — 1 point
-- **unnamed map (scene `dragonborndungeon_03`)** — 1 point
-- **unnamed map (scene `dungeonminecave_fle_01`)** — 1 point
-- **unnamed map (scene `dungeon_abbys`)** — 1 point
-- **unnamed map (scene `dungeonforest_fle_01`)** — 1 point
 
 ## Special Skill
 

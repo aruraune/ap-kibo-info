@@ -36,12 +36,9 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
   <img src="../img/spawn/500124_100.jpg" width="480" alt="Sprout Valley">
 
-- **unnamed map (scene `forestfield`)** — 4 points
 - **Skyward Ward Lv. 2** — 1 point
 - **Bittercold Wall Lv. 2** — 1 point
 - **TBD 1 Lv. 2** — 1 point
-- **unnamed map (scene `neutralfield`)** — 1 point
-- **unnamed map (scene `gianttreedungeon_01`)** — 1 point
 
 ## Special Skill
 

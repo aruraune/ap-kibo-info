@@ -39,8 +39,6 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 - **Tutorial - Peipei SSR2** — 1 point
 - **Tutorial - Pengpeng SR** — 1 point
 - **Tutorial - Nono SR** — 1 point
-- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 1 point
-- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 

@@ -23,16 +23,6 @@ JP スノボウ · id `500079` · element Ice · tier 6 · race Fantasy, Spirit 
 
 Home talents: Ice Element Expert I–III, Elemental Pioneer I–III, Innate Element Crafter I–III
 
-## How to obtain
-
-- Wild: see [Where it spawns](#where-it-spawns)
-
-## Where it spawns
-
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **unnamed map (scene `dungeon_abbys`)** — 2 points
-
 ## Special Skill
 
 ### Words of Snow — Special Skill

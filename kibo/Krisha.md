@@ -27,13 +27,10 @@ Home talents: Innate Spinner I–III, Innate Tanner I–III, Spinning Pioneer I�
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **unnamed map (scene `neutralfield`)** — 2 points
 - **Fleece City** — 1 point
 
   <img src="../img/spawn/500537_101.jpg" width="480" alt="Fleece City">
 
-- **unnamed map (scene `dungeon_abbys`)** — 1 point
-- **unnamed map (scene `dungeonforest_fle_01`)** — 1 point
 
 ## Special Skill
 

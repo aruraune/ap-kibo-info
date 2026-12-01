@@ -37,13 +37,6 @@ Home talents: Reliable Light Eater I–III, Forging Pioneer I–III
 
   <img src="../img/spawn/500185_100.jpg" width="480" alt="Sprout Valley">
 
-- **unnamed map (scene `forestfield`)** — 5 points
-- **unnamed map (scene `dragonborndungeon_03`)** — 2 points
-- **unnamed map (scene `dungeon_abbys`)** — 2 points
-- **map 610** — 1 point
-- **unnamed map (scene `forestruindungeon_01`)** — 1 point
-- **unnamed map (scene `neutralfield`)** — 1 point
-- **unnamed map (scene `dungeongeneral_01`)** — 1 point
 
 ## Special Skill
 

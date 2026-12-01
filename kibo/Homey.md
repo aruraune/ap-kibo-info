@@ -35,11 +35,7 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
   <img src="../img/spawn/500129_101.jpg" width="480" alt="Fleece City">
 
-- **unnamed map (scene `neutralfield`)** — 6 points
-- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 3 points
 - **Sprout Valley - Medium** — 2 points
-- **unnamed map (scene `dungeonforest_fle_01`)** — 1 point
-- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 

@@ -23,16 +23,6 @@ JP テンペスト · id `500128` · element Wind · tier 1 · race Fantasy, Ele
 
 Home talents: Wind Element Expert I–III, Elemental Pioneer I–III, Innate Element Crafter I–III
 
-## How to obtain
-
-- Wild: see [Where it spawns](#where-it-spawns)
-
-## Where it spawns
-
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **unnamed map (scene `forestfield`)** — 1 point
-
 ## Special Skill
 
 ### Tempest Gale — Special Skill

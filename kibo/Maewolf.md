@@ -31,14 +31,10 @@ Home talents: Farming Pioneer I–III
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **unnamed map (scene `dungeon_abbys`)** — 3 points
 - **Fleece City** — 2 points
 
   <img src="../img/spawn/500601_101.jpg" width="480" alt="Fleece City">
 
-- **unnamed map (scene `neutralfield`)** — 1 point
-- **unnamed map (scene `dungeoncave_fle_02`)** — 1 point
-- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 1 point
 
 ## Special Skill
 

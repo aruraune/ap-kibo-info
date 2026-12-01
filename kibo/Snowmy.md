@@ -24,16 +24,6 @@ JP スノウミー · id `500080` · element Ice · tier 6 · race Fantasy, Spir
 
 Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Elemental Pioneer I–III, Innate Element Crafter I–III, Ice Element Expert I–III, Spinning Pioneer I–III, Milling Pioneer I–III, Tanning Pioneer I–III
 
-## How to obtain
-
-- Wild: see [Where it spawns](#where-it-spawns)
-
-## Where it spawns
-
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **unnamed map (scene `dungeon_abbys`)** — 4 points
-
 ## Special Skill
 
 ### Curse of Snow — Special Skill

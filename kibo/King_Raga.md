@@ -33,18 +33,10 @@ Home talents: Farming Pioneer I–III
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **unnamed map (scene `dungeongeneral_01`)** — 2 points
-- **unnamed map (scene `neutralfield`)** — 2 points
 - **Sprout Valley** — 1 point
 
   <img src="../img/spawn/500231_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 610** — 1 point
-- **unnamed map (scene `dungeonminecave_fle_01`)** — 1 point
-- **unnamed map (scene `dragonborndungeon_03`)** — 1 point
-- **unnamed map (scene `dragonbornrelic_01`)** — 1 point
-- **unnamed map (scene `forestfield`)** — 1 point
-- **map 900** — 1 point
 - **Sprout Valley - Low** — 1 point
 - **Sprout Valley - Medium** — 1 point
 

@@ -31,13 +31,10 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **unnamed map (scene `dungeon_fulisi_trial_01`)** — 5 points
 - **Fleece City** — 4 points
 
   <img src="../img/spawn/500812_101.jpg" width="480" alt="Fleece City">
 
-- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 2 points
-- **unnamed map (scene `dungeoncave_fle_02`)** — 1 point
 
 ## Special Skill
 

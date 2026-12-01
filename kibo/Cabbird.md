@@ -42,23 +42,13 @@ Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition
 
   <img src="../img/spawn/500024_101.jpg" width="480" alt="Fleece City">
 
-- **unnamed map (scene `dungeoncave_fle_02`)** — 10 points
 - **Sprout Valley - Medium** — 8 points
 - **Sprout Valley - Low** — 7 points
-- **unnamed map (scene `dragonborndungeon_01`)** — 6 points
-- **map 610** — 5 points
-- **unnamed map (scene `dungeon_abbys`)** — 4 points
-- **unnamed map (scene `forestfield`)** — 3 points
-- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 3 points
-- **unnamed map (scene `dungeon_fulisi_trial_01`)** — 2 points
 - **Xiaoyu Event Quest** — 1 point
 - **Uncharted Woodland** — 1 point
 
   <img src="../img/spawn/500024_102.jpg" width="480" alt="Uncharted Woodland">
 
-- **map 1114** — 1 point
-- **map 807** — 1 point
-- **unnamed map (scene `PrototypeScene/unity_bulu_whitebox/unity_bulu_whitebox/unity_bulu_whitebox.unity`)** — 1 point
 - **Ruby's Tower** — 1 point
 
 ## Special Skill

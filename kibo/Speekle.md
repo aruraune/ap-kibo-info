@@ -41,8 +41,6 @@ Home talents: Farming Pioneer I–III
 
 - **TBD Lv. 4** — 1 point
 - **TBD Lv. 5** — 1 point
-- **unnamed map (scene `forestfield`)** — 1 point
-- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 1 point
 
 ## Special Skill
 

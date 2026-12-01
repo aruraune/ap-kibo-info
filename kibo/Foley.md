@@ -37,7 +37,6 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
   <img src="../img/spawn/500518_101.jpg" width="480" alt="Fleece City">
 
 - **Evergreen Ward Lv. 5** — 1 point
-- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 

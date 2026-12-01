@@ -35,11 +35,7 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
   <img src="../img/spawn/500130_101.jpg" width="480" alt="Fleece City">
 
-- **unnamed map (scene `dungeon_fulisi_trial_02`)** — 8 points
-- **unnamed map (scene `dungeon_abbys`)** — 3 points
 - **Azure Thunder Boon Lv. 5** — 1 point
-- **unnamed map (scene `forestfield`)** — 1 point
-- **unnamed map (scene `dungeoncave_fle_02`)** — 1 point
 - **Sprout Valley - Medium** — 1 point
 
 ## Special Skill

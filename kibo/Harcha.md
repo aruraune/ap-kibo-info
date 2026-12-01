@@ -33,20 +33,11 @@ Home talents: Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intui
 
   <img src="../img/spawn/500120_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 610** — 6 points
-- **unnamed map (scene `dungeonminecave_fle_01`)** — 6 points
 - **Sprout Valley - Medium** — 4 points
 - **Fleece City** — 3 points
 
   <img src="../img/spawn/500120_101.jpg" width="480" alt="Fleece City">
 
-- **unnamed map (scene `forestfield`)** — 3 points
-- **unnamed map (scene `dungeongeneral_01`)** — 3 points
-- **map 1500** — 2 points
-- **unnamed map (scene `gianttreedungeon_01`)** — 1 point
-- **unnamed map (scene `forestruindungeon_01`)** — 1 point
-- **unnamed map (scene `neutralfield`)** — 1 point
-- **unnamed map (scene `dragonborndungeon_01`)** — 1 point
 
 ## Special Skill
 

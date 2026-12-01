@@ -36,9 +36,6 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
   <img src="../img/spawn/500083_100.jpg" width="480" alt="Sprout Valley">
 
 - **Lampblack Mine: Upper** — 2 points
-- **unnamed map (scene `dungeonforest_boss`)** — 1 point
-- **unnamed map (scene `gianttreedungeon_01`)** — 1 point
-- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 

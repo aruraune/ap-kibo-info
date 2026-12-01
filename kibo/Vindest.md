@@ -36,7 +36,6 @@ Home talents: Wood Element Master I–III, Innate Element Crafter I–III, Eleme
 
   <img src="../img/spawn/500149_100.jpg" width="480" alt="Sprout Valley">
 
-- **unnamed map (scene `dungeon_abbys`)** — 1 point
 
 ## Special Skill
 
