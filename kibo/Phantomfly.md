@@ -4,7 +4,7 @@
 
 JP モルフォーレ · id `500185` · element Wind, Light · tier 6 · race Fantasy, Spirit · role Attack
 
-Variant name: 2148278216960000|2148278216960001|2148278216960002
+Variant name: Variant Phantomfly
 
 > A hazy legend that lurks in the depths of the Mist-Veiled Forest. Drawn out by powerful obsessions, it offers little in return but capricious tricks. Truth or illusion? Dream or reality? This is the fairy butterfly that no one can touch.
 

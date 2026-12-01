@@ -4,7 +4,7 @@
 
 JP ハルシヨン · id `500045` · element Wind, Light · tier 5 · race Fantasy, Spirit · role Attack
 
-Variant name: 2147676921538560|2147676921538561|2147676921538562
+Variant name: Variant Lepidelic
 
 > Lepidelic are thought to be fairies that live in harmony with the forest. They communicate by twirling in dance, giving rise to strange tales of a "fairy ball." The misunderstanding stems from how wary they are of outsiders and how fiercely they defend their territory. Stray into a nest and a Lepidelic may strike back with magic unique to its kind.
 

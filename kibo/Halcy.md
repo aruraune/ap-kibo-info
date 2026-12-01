@@ -4,7 +4,7 @@
 
 JP ハルシィ · id `500044` · element Wind, Light · tier 5 · race Fantasy, Spirit · role Attack
 
-Variant name: 2147672626571264|2147672626571265|2147672626571266
+Variant name: Variant Halcy
 
 > Halcy, as Halu has grown, has richer wisdom and understanding of those around her than when she was Halu. She has developed a territorial awareness necessary for survival and even makes minor attacks. There's no significant danger, but she tries to prank anyone who enters her territory by playing pranks.
 

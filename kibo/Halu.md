@@ -4,7 +4,7 @@
 
 JP ハルウ · id `500043` · element Wind, Light · tier 5 · race Fantasy, Spirit · role Attack
 
-Variant name: 2147668331603968|2147668331603969|2147668331603970
+Variant name: Variant Halu
 
 > Halu loves to sleep and spends most of her day sleeping. She has a pure curiosity about everything in the forest and is usually very quiet and quiet. However, when her sleeping position is disturbed, she becomes very upset and reveals her aggression.
 
