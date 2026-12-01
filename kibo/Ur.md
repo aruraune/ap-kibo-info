@@ -10,7 +10,7 @@ JP ウル · id `500072` · element Ice · tier 4 · race Unique, Beast · role 
 
 ## Farm jobs
 
-[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md) · [ranch materials](../materials/README.md)
 
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
@@ -19,6 +19,17 @@ JP ウル · id `500072` · element Ice · tier 4 · race Unique, Beast · role 
 | [Logging](../farm/README.md#logging) | 30–30 |
 
 Home talents: [Logging Pioneer](../home-talents/Logging_Pioneer.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater.md) I–III, [Logging Intuition](../home-talents/Logging_Intuition.md) I–III
+
+### Ranch materials
+
+[all ranch materials](../materials/README.md)
+
+*From `pet_home_talent.farmProducts` → `home_drop`; `dropTime` is the game's raw value.*
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | material | per drop | dropTime |
+|---|---|---|---|
+| <img src="../img/material/302019.png" width="48" alt=""> | [Beast Spirit Horn](../materials/Beast_Spirit_Horn.md) | 1 | 720 |
+| <img src="../img/material/302012.png" width="48" alt=""> | [Soft Down](../materials/Soft_Down.md) | 1 | 720 |
 
 ## How to obtain
 

@@ -12,7 +12,7 @@ Variant name: Variant Harcha
 
 ## Farm jobs
 
-[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md) · [ranch materials](../materials/README.md)
 
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
@@ -21,6 +21,17 @@ Variant name: Variant Harcha
 | [Mining](../farm/README.md#mining) | 20–35 |
 
 Home talents: [Mining Pioneer](../home-talents/Mining_Pioneer.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater_200304.md) I–III, [Mining Intuition](../home-talents/Mining_Intuition.md) I–III
+
+### Ranch materials
+
+[all ranch materials](../materials/README.md)
+
+*From `pet_home_talent.farmProducts` → `home_drop`; `dropTime` is the game's raw value.*
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | material | per drop | dropTime |
+|---|---|---|---|
+| <img src="../img/material/302018.png" width="48" alt=""> | [Smooth Tallow](../materials/Smooth_Tallow.md) | 1 | 720 |
+| <img src="../img/material/302011.png" width="48" alt=""> | [Star Essence](../materials/Star_Essence.md) | 1 | 720 |
 
 ## How to obtain
 

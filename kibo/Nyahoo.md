@@ -15,7 +15,7 @@ JP ニャアホ · id `500354` · element Dark · tier 4 · race Unique, Feather
 
 ## Farm jobs
 
-[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md) · [ranch materials](../materials/README.md)
 
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
@@ -24,6 +24,17 @@ JP ニャアホ · id `500354` · element Dark · tier 4 · race Unique, Feather
 | [Farming](../farm/README.md#farming) | 25–40 |
 
 Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
+
+### Ranch materials
+
+[all ranch materials](../materials/README.md)
+
+*From `pet_home_talent.farmProducts` → `home_drop`; `dropTime` is the game's raw value.*
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | material | per drop | dropTime |
+|---|---|---|---|
+| <img src="../img/material/302020.png" width="48" alt=""> | [Sharp Beak](../materials/Sharp_Beak.md) | 1 | 1080 |
+| <img src="../img/material/302013.png" width="48" alt=""> | [Speckled Flight Feather](../materials/Speckled_Flight_Feather.md) | 1 | 1080 |
 
 ## How to obtain
 

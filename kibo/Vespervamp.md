@@ -17,7 +17,7 @@ Variant name: Variant Vespervamp
 
 ## Farm jobs
 
-[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md) · [ranch materials](../materials/README.md)
 
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
@@ -27,6 +27,17 @@ Variant name: Variant Vespervamp
 | [Smithing](../farm/README.md#smithing) | 30–45 |
 
 Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Innate Tanner](../home-talents/Innate_Tanner.md) I–III, [Spinning Pioneer](../home-talents/Spinning_Pioneer.md) I–III, [Tanning Pioneer](../home-talents/Tanning_Pioneer.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater_800803.md) I–III, [Forging Pioneer](../home-talents/Forging_Pioneer.md) I–III
+
+### Ranch materials
+
+[all ranch materials](../materials/README.md)
+
+*From `pet_home_talent.farmProducts` → `home_drop`; `dropTime` is the game's raw value.*
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | material | per drop | dropTime |
+|---|---|---|---|
+| <img src="../img/material/302024.png" width="48" alt=""> | [Condensed Crystal Core](../materials/Condensed_Crystal_Core.md) | 1 | 720 |
+| <img src="../img/material/302025.png" width="48" alt=""> | [Runic Disc](../materials/Runic_Disc.md) | 1 | 720 |
 
 ## How to obtain
 

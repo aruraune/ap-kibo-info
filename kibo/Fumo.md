@@ -15,7 +15,7 @@ JP フーモ · id `500123` · element Wind · tier 2 · race Fantasy, Spirit ·
 
 ## Farm jobs
 
-[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md) · [ranch materials](../materials/README.md)
 
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
@@ -25,6 +25,18 @@ JP フーモ · id `500123` · element Wind · tier 2 · race Fantasy, Spirit ·
 | [Tending](../farm/README.md#tending) | 35–55 |
 
 Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Innate Miller](../home-talents/Innate_Miller.md) I–III, [Innate Tanner](../home-talents/Innate_Tanner.md) I–III, [Hunting Pioneer](../home-talents/Hunting_Pioneer.md) I–III, [Hatching Boost](../home-talents/Hatching_Boost.md) I–III, [Spinning Pioneer](../home-talents/Spinning_Pioneer.md) I–III, [Tanning Pioneer](../home-talents/Tanning_Pioneer.md) I–III, [Milling Pioneer](../home-talents/Milling_Pioneer.md) I–III, [Hunting Intuition](../home-talents/Hunting_Intuition.md) I–III
+
+### Ranch materials
+
+[all ranch materials](../materials/README.md)
+
+*From `pet_home_talent.farmProducts` → `home_drop`; `dropTime` is the game's raw value.*
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | material | per drop | dropTime |
+|---|---|---|---|
+| <img src="../img/material/302024.png" width="48" alt=""> | [Condensed Crystal Core](../materials/Condensed_Crystal_Core.md) | 1 | 1080 |
+| <img src="../img/material/302025.png" width="48" alt=""> | [Runic Disc](../materials/Runic_Disc.md) | 1 | 1080 |
+| <img src="../img/material/360005.png" width="48" alt=""> | [Honey](../materials/Honey.md) | 3 | 1800 |
 
 ## How to obtain
 

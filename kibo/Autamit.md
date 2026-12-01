@@ -15,7 +15,7 @@ JP オータミット · id `500470` · element Earth · tier 4 · race Fantasy,
 
 ## Farm jobs
 
-[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md) · [ranch materials](../materials/README.md)
 
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
@@ -26,6 +26,17 @@ JP オータミット · id `500470` · element Earth · tier 4 · race Fantasy,
 | [Farming](../farm/README.md#farming) | 25–45 |
 
 Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Innate Miller](../home-talents/Innate_Miller.md) I–III, [Innate Tanner](../home-talents/Innate_Tanner.md) I–III, [Spinning Pioneer](../home-talents/Spinning_Pioneer.md) I–III, [Tanning Pioneer](../home-talents/Tanning_Pioneer.md) I–III, [Milling Pioneer](../home-talents/Milling_Pioneer.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater_800803.md) I–III, [Forging Pioneer](../home-talents/Forging_Pioneer.md) I–III, [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
+
+### Ranch materials
+
+[all ranch materials](../materials/README.md)
+
+*From `pet_home_talent.farmProducts` → `home_drop`; `dropTime` is the game's raw value.*
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | material | per drop | dropTime |
+|---|---|---|---|
+| <img src="../img/material/302028.png" width="48" alt=""> | [Steadfast Core](../materials/Steadfast_Core.md) | 1 | 720 |
+| <img src="../img/material/302017.png" width="48" alt=""> | [Worn Part](../materials/Worn_Part.md) | 1 | 720 |
 
 ## How to obtain
 

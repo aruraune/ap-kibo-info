@@ -1,0 +1,23 @@
+# Star Essence
+
+<img src="../img/material/302011.png" width="128" alt="Star Essence">
+
+JP 星の霊液 · item `302011`
+
+> A raw essence dropped by Common Class Kibo. Used to enhance gear, make crafts, and more.
+
+[← ranch materials](README.md) · [farm jobs](../farm/README.md)
+
+## Kibo that produce it
+
+*From `pet_home_talent.farmProducts` → `home_drop`; `dropTime` is the game's raw value.*
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | per drop | dropTime |
+|---|---|---|---|
+| <img src="../img/kibo/500026.png" width="64" alt=""> | [Azudran](../kibo/Azudran.md#ranch-materials) | 1 | 720 |
+| <img src="../img/kibo/500035.png" width="64" alt=""> | [Camereus](../kibo/Camereus.md#ranch-materials) | 1 | 720 |
+| <img src="../img/kibo/500132.png" width="64" alt=""> | [Dur](../kibo/Dur.md#ranch-materials) | 1 | 720 |
+| <img src="../img/kibo/500120.png" width="64" alt=""> | [Harcha](../kibo/Harcha.md#ranch-materials) | 1 | 720 |
+| <img src="../img/kibo/500111.png" width="64" alt=""> | [Lazaduna](../kibo/Lazaduna.md#ranch-materials) | 1 | 720 |
+| <img src="../img/kibo/500093.png" width="64" alt=""> | [Melomey](../kibo/Melomey.md#ranch-materials) | 1 | 720 |
+| <img src="../img/kibo/500110.png" width="64" alt=""> | [Lazulin](../kibo/Lazulin.md#ranch-materials) | 1 | 1080 |
