@@ -10,8 +10,8 @@ JP 空脈の葉 · item `302027` · rarity 2
 
 ## Kibo that produce it
 
-*From `pet_home_talent.farmProducts` → `home_drop`; `dropTime` is the game's raw value.*
+*From `pet_home_talent.farmProducts` → `home_drop` (`dropTime` in seconds; per hour = amount × 3600 / dropTime, as the game computes it).*
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | per drop | dropTime |
-|---|---|---|---|
-| <img src="../img/kibo/500213.png" width="64" alt=""> | [Gururu](../kibo/Gururu.md#ranch-materials) | 1 | 720 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | per drop | every | per hour |
+|---|---|---|---|---|
+| <img src="../img/kibo/500213.png" width="64" alt=""> | [Gururu](../kibo/Gururu.md#ranch-materials) | 1 | 12 min | 5 |

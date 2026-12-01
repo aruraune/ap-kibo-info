@@ -30,13 +30,13 @@ Home talents: [Mining Pioneer](../home-talents/Mining_Pioneer.md) I–III, [Inna
 
 [all ranch materials](../materials/README.md)
 
-*From `pet_home_talent.farmProducts` → `home_drop`; `dropTime` is the game's raw value.*
+*From `pet_home_talent.farmProducts` → `home_drop` (`dropTime` in seconds; per hour = amount × 3600 / dropTime, as the game computes it).*
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | material | per drop | dropTime |
-|---|---|---|---|
-| <img src="../img/material/302022.png" width="48" alt=""> | [Castoff Shell of Yore](../materials/Castoff_Shell_of_Yore.md) | 1 | 1080 |
-| <img src="../img/material/302015.png" width="48" alt=""> | [Shifting Soft Shell](../materials/Shifting_Soft_Shell.md) | 1 | 1080 |
-| <img src="../img/material/303014.png" width="48" alt=""> | [Rough Flameglow Stone](../materials/Rough_Flameglow_Stone.md) | 1 | 7200 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | material | per drop | every | per hour |
+|---|---|---|---|---|
+| <img src="../img/material/302022.png" width="48" alt=""> | [Castoff Shell of Yore](../materials/Castoff_Shell_of_Yore.md) | 1 | 18 min | 3.33 |
+| <img src="../img/material/302015.png" width="48" alt=""> | [Shifting Soft Shell](../materials/Shifting_Soft_Shell.md) | 1 | 18 min | 3.33 |
+| <img src="../img/material/303014.png" width="48" alt=""> | [Rough Flameglow Stone](../materials/Rough_Flameglow_Stone.md) | 1 | 2 h | 0.50 |
 
 ## How to obtain
 

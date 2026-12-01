@@ -26,12 +26,12 @@ Home talents: [Hunting Pioneer](../home-talents/Hunting_Pioneer.md) I–III, [Ha
 
 [all ranch materials](../materials/README.md)
 
-*From `pet_home_talent.farmProducts` → `home_drop`; `dropTime` is the game's raw value.*
+*From `pet_home_talent.farmProducts` → `home_drop` (`dropTime` in seconds; per hour = amount × 3600 / dropTime, as the game computes it).*
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | material | per drop | dropTime |
-|---|---|---|---|
-| <img src="../img/material/302018.png" width="48" alt=""> | [Smooth Tallow](../materials/Smooth_Tallow.md) | 1 | 720 |
-| <img src="../img/material/302011.png" width="48" alt=""> | [Star Essence](../materials/Star_Essence.md) | 1 | 720 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | material | per drop | every | per hour |
+|---|---|---|---|---|
+| <img src="../img/material/302018.png" width="48" alt=""> | [Smooth Tallow](../materials/Smooth_Tallow.md) | 1 | 12 min | 5 |
+| <img src="../img/material/302011.png" width="48" alt=""> | [Star Essence](../materials/Star_Essence.md) | 1 | 12 min | 5 |
 
 ## How to obtain
 
