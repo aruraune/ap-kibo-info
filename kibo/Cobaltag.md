@@ -79,17 +79,11 @@ Attacks enemies for Ice DMG and inflicts "Blue Crystal". "Blue Crystal": Reduces
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -154,30 +148,18 @@ Attacks enemies for Ice DMG and inflicts "Blue Crystal". "Blue Crystal": Reduces
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -190,13 +172,7 @@ Attacks enemies for Ice DMG and inflicts "Blue Crystal". "Blue Crystal": Reduces
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -248,7 +224,7 @@ Attacks enemies for Ice DMG and inflicts "Blue Crystal". "Blue Crystal": Reduces
 
   <details><summary>raw data</summary>
 
-  element `500715021` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `500715021` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 2091 `F_MAX(B,(source.ATK[4]*A)/10000+H)/10000`
 
@@ -406,13 +382,7 @@ Throws 1 Giant Snowball at the enemy. It bounces on the ground up to 3 times bef
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Winter's Spear Ice Lance hit explosion damage — 70% - Ice element - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 70% of current ATK[0] of self |
-  | 2 | none | 70% of current ATK[0] of self |
-  | 3 | none | 70% of current ATK[0] of self |
-  | 4 | none | 70% of current ATK[0] of self |
-  | 5 | none | 70% of current ATK[0] of self |
+  duration: none · damage: 70% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -428,13 +398,7 @@ Throws 1 Giant Snowball at the enemy. It bounces on the ground up to 3 times bef
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[50300001]>9,10000,0)`
   - then applies element `50300003`: **Buff** · re-apply: mutually exclusive (互斥) — *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze buff - 3s - has floating text — Encapsulate buff icon, Freeze ailment cleanse, Freeze control effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -445,30 +409,18 @@ Throws 1 Giant Snowball at the enemy. It bounces on the ground up to 3 times bef
 - **Buff** · re-apply: mutually exclusive (互斥)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze buff - 3s - has floating text — Encapsulate buff icon, Freeze ailment cleanse, Freeze control effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 3 s |
-  | 2 | 3 s |
-  | 3 | 3 s |
-  | 4 | 3 s |
-  | 5 | 3 s |
+  duration: 3 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `50300003` (ConfigTBuffElementParams) · maxCount -1, combineType MutuallyExclusive, combineNumber 1, elementType BuffElement
+  element `50300003` (ConfigTBuffElementParams) · maxCount -1, time 3000, combineType MutuallyExclusive, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **Control** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze effect - 3s (has floating text)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 3 s |
-  | 2 | 3 s |
-  | 3 | 3 s |
-  | 4 | 3 s |
-  | 5 | 3 s |
+  duration: 3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -481,13 +433,7 @@ Throws 1 Giant Snowball at the enemy. It bounces on the ground up to 3 times bef
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Cleanse all + immunity to Freeze ailment accumulation*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
-  | 2 | 4 s |
-  | 3 | 4 s |
-  | 4 | 4 s |
-  | 5 | 4 s |
+  duration: 4 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -500,30 +446,18 @@ Throws 1 Giant Snowball at the enemy. It bounces on the ground up to 3 times bef
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze ailment accumulation*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
-  | 2 | 10 s |
-  | 3 | 10 s |
-  | 4 | 10 s |
-  | 5 | 10 s |
+  duration: 10 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `50300001` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 10, elementType BuffElement
+  element `50300001` (ConfigTBuffElementParams) · maxCount -1, time 10000, combineType Overlying, combineNumber 10, elementType BuffElement
 
   </details>
 
 - **Layer Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Inject 4 stacks of Freeze ailment accumulation*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -609,7 +543,7 @@ Ice Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -642,7 +576,7 @@ id `700106`
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -689,7 +623,7 @@ Earth Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -750,7 +684,7 @@ Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, 
   - then applies element `510130402`: **MASTERY +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Increases ultra-limit crit strength by 2.5%, up to a maximum of 25%*
   - then applies element `510130402`: **MASTERY +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Increases ultra-limit crit strength by 2.5%, up to a maximum of 25%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -761,11 +695,11 @@ Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, 
 - **MASTERY +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Increases ultra-limit crit strength by 2.5%, up to a maximum of 25%*
 
-  duration: 1 · amount: 30 s
+  duration: 30 s · amount: 1.3%
 
   <details><summary>raw data</summary>
 
-  element `510130402` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID MASTERY, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `510130402` (ConfigTChangePropertyElementParams) · maxCount -1, time 30000, combineType Overlying, combineNumber 10, attributeID MASTERY, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

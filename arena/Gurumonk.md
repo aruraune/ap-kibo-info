@@ -23,7 +23,7 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Attacks enemies repeatedly, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive—Ring-tailed Monkey Claw Strike (Weak) (Left) — 20%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 127% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,7 +90,7 @@ Attacks enemies repeatedly, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive—Ring-tailed Monkey Claw Strike (Weak) (Right) — 20%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 129% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -105,7 +105,7 @@ Attacks enemies repeatedly, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive—Ring-tailed Monkey Claw Strike (Strong) — 20%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 140% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -120,7 +120,7 @@ Attacks enemies repeatedly, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive—Ring-tailed Monkey Claw Strike (Strong) — 20%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 147% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -135,11 +135,11 @@ Attacks enemies repeatedly, dealing Lightning DMG.
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit DMG increased by 1 — Crit damage increased [4.59%], lasts 16 seconds*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 459
 
   <details><summary>raw data</summary>
 
-  element `500131015` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `500131015` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 11 `A`
 
@@ -148,18 +148,18 @@ Attacks enemies repeatedly, dealing Lightning DMG.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -172,7 +172,7 @@ Attacks enemies repeatedly, dealing Lightning DMG.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -204,7 +204,7 @@ Each time it deals DMG to an enemy, increases the Lightning DMG that enemy takes
   *Developer note (machine-translated): Lightning resistance reduction — When dealing damage, reduce the target's {}% Electro RES, stackable up to 10 times, lasting 10s;*
   - then applies element `510213102`: **ELEC_DEFENSE flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Lightning resistance decreased by 1%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -215,11 +215,11 @@ Each time it deals DMG to an enemy, increases the Lightning DMG that enemy takes
 - **ELEC_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning resistance decreased by 1%*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -200
 
   <details><summary>raw data</summary>
 
-  element `510213102` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510213102` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Overlying, combineNumber 10, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

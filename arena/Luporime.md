@@ -23,7 +23,7 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ice Spike - Damage — 20% - Ice Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires an Ice Spear at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Ice Attribute) - Damage — 160% - Ice Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Sweeps the area ahead, dealing Ice DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Luporime-exclusive 1-Frost Blade Sweep damage — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 657% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -110,7 +110,7 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
   - then applies element `50300007`: **Layer Control** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Final] Ice Attribute Generic - Inject 3 stacks of Freeze ailment accumulation*
   - then applies element `50300002`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Final] Ice Attribute Generic - Trigger on detecting Freeze ailment accumulation stacks*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -121,7 +121,7 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
 - **Layer Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Inject 3 stacks of Freeze ailment accumulation*
 
-  duration: 1
+  duration: none
 
   <details><summary>raw data</summary>
 
@@ -132,11 +132,11 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze ailment accumulation*
 
-  duration: 1
+  duration: 10 s
 
   <details><summary>raw data</summary>
 
-  element `50300001` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 10, elementType BuffElement
+  element `50300001` (ConfigTBuffElementParams) · maxCount -1, time 10000, combineType Overlying, combineNumber 10, elementType BuffElement
 
   </details>
 
@@ -146,7 +146,7 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[50300001]>9,10000,0)`
   - then applies element `50300003`: **Buff** · re-apply: mutually exclusive (互斥) — *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze buff - 3s - has floating text — Encapsulate buff icon, Freeze ailment cleanse, Freeze control effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -157,18 +157,18 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
 - **Buff** · re-apply: mutually exclusive (互斥)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze buff - 3s - has floating text — Encapsulate buff icon, Freeze ailment cleanse, Freeze control effect*
 
-  duration: 1
+  duration: 3 s
 
   <details><summary>raw data</summary>
 
-  element `50300003` (ConfigTBuffElementParams) · maxCount -1, combineType MutuallyExclusive, combineNumber 1, elementType BuffElement
+  element `50300003` (ConfigTBuffElementParams) · maxCount -1, time 3000, combineType MutuallyExclusive, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **Control** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze effect - 3s (has floating text)*
 
-  duration: 1
+  duration: 3 s
 
   <details><summary>raw data</summary>
 
@@ -181,7 +181,7 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Cleanse all + immunity to Freeze ailment accumulation*
 
-  duration: 1
+  duration: 4 s
 
   <details><summary>raw data</summary>
 

@@ -77,24 +77,11 @@ id `10101001` · JP 春呼ぶ宝扇 · internal 涂山小玉_普通攻击
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -201,20 +188,7 @@ id `10101001` · JP 春呼ぶ宝扇 · internal 涂山小玉_普通攻击
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): A8 pull-in — Implements push, pull, and area push/pull centered on a target*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
-  | 6 | 0.3 s |
-  | 7 | 0.3 s |
-  | 8 | 0.3 s |
-  | 9 | 0.3 s |
-  | 10 | 0.3 s |
-  | 11 | 0.3 s |
-  | 12 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -225,44 +199,18 @@ id `10101001` · JP 春呼ぶ宝扇 · internal 涂山小玉_普通攻击
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - medium hit — L3, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510009` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510009` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): A6 hit1 — Left hit*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
-  | 2 | none | 10% of current ATK[0] of self |
-  | 3 | none | 10% of current ATK[0] of self |
-  | 4 | none | 10% of current ATK[0] of self |
-  | 5 | none | 10% of current ATK[0] of self |
-  | 6 | none | 10% of current ATK[0] of self |
-  | 7 | none | 10% of current ATK[0] of self |
-  | 8 | none | 10% of current ATK[0] of self |
-  | 9 | none | 10% of current ATK[0] of self |
-  | 10 | none | 10% of current ATK[0] of self |
-  | 11 | none | 10% of current ATK[0] of self |
-  | 12 | none | 10% of current ATK[0] of self |
+  duration: none · damage: 10% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -445,24 +393,11 @@ id `10101012` · JP 千重の花影 · internal 涂山小玉_Skill3技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - medium hit — L3, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510009` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510009` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -519,20 +454,7 @@ id `10101012` · JP 千重の花影 · internal 涂山小玉_Skill3技能
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Consume 1 stack of Light Tuning — 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -543,44 +465,18 @@ id `10101012` · JP 千重の花影 · internal 涂山小玉_Skill3技能
 - **Buff** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light attribute overdrive*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `999` (ConfigTBuffElementParams) · combineType Coexist, elementType BuffElement
+  element `999` (ConfigTBuffElementParams) · time 100, combineType Coexist, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light resonance overdrive trigger damage — 1hit*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 6 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 7 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 8 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 9 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 10 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 11 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 12 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
+  duration: none · damage: `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` (all levels)
 
   <details><summary>raw data</summary>
 
@@ -593,20 +489,7 @@ id `10101012` · JP 千重の花影 · internal 涂山小玉_Skill3技能
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light resonance overdrive trigger damage — True damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 6 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 7 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 8 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 9 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 10 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 11 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 12 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
+  duration: none · damage: `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` (all levels)
 
   <details><summary>raw data</summary>
 
@@ -619,20 +502,7 @@ id `10101012` · JP 千重の花影 · internal 涂山小玉_Skill3技能
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Skill pull-in — Implements push, pull, and area push/pull centered on a target*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
-  | 6 | 0.3 s |
-  | 7 | 0.3 s |
-  | 8 | 0.3 s |
-  | 9 | 0.3 s |
-  | 10 | 0.3 s |
-  | 11 | 0.3 s |
-  | 12 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -643,24 +513,11 @@ id `10101012` · JP 千重の花影 · internal 涂山小玉_Skill3技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -785,20 +642,7 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Consume 1 stack of wind Tuning — 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -809,44 +653,18 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **Buff** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anemo overdrive — 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `799` (ConfigTBuffElementParams) · combineType Coexist, elementType BuffElement
+  element `799` (ConfigTBuffElementParams) · time 100, combineType Coexist, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anemo overdrive damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 6 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 7 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 8 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 9 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 10 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 11 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 12 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
+  duration: none · damage: `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` (all levels)
 
   <details><summary>raw data</summary>
 
@@ -859,20 +677,7 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anemo overdrive energy recovery trigger*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -883,20 +688,7 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **Sp** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anemo overdrive energy recovery*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 6 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 7 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 8 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 9 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 10 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 11 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 12 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
+  duration: none · cooldown change (SetCoolDown): `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` (all levels)
 
   <details><summary>raw data</summary>
 
@@ -959,20 +751,7 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Consume 1 stack of Light Tuning — 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -983,44 +762,18 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **Buff** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light attribute overdrive*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `999` (ConfigTBuffElementParams) · combineType Coexist, elementType BuffElement
+  element `999` (ConfigTBuffElementParams) · time 100, combineType Coexist, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light resonance overdrive trigger damage — 1hit*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 6 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 7 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 8 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 9 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 10 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 11 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
-  | 12 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` |
+  duration: none · damage: `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*4000/10000` (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1033,20 +786,7 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light resonance overdrive trigger damage — True damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 6 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 7 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 8 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 9 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 10 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 11 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
-  | 12 | none | `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` |
+  duration: none · damage: `source.CONSUME_PACK_ELEMENT_COUNT [950]*source.ATK[0]*3000/10000` (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1059,20 +799,7 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ultimate pulls enemies — Implements push, pull, and area push/pull centered on a target*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.5 s |
-  | 2 | 0.5 s |
-  | 3 | 0.5 s |
-  | 4 | 0.5 s |
-  | 5 | 0.5 s |
-  | 6 | 0.5 s |
-  | 7 | 0.5 s |
-  | 8 | 0.5 s |
-  | 9 | 0.5 s |
-  | 10 | 0.5 s |
-  | 11 | 0.5 s |
-  | 12 | 0.5 s |
+  duration: 0.5 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1083,20 +810,7 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ultimate removes heavy attack burst*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1109,44 +823,18 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Burst state stacking — Enters burst state after max stacks*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101010115` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 100, elementType BuffElement
+  element `101010115` (ConfigTBuffElementParams) · time -1, combineType Overlying, combineNumber 100, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Heavy attack overridden to right swipe — Switch sub-skill*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1157,44 +845,18 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **Buff** · re-apply: block (阻挡)
   *Developer note (machine-translated): Burst state buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
-  | 2 | 10 s |
-  | 3 | 10 s |
-  | 4 | 10 s |
-  | 5 | 10 s |
-  | 6 | 10 s |
-  | 7 | 10 s |
-  | 8 | 10 s |
-  | 9 | 10 s |
-  | 10 | 10 s |
-  | 11 | 10 s |
-  | 12 | 10 s |
+  duration: 10 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101010129` (ConfigTBuffElementParams) · combineType Block, elementType BuffElement
+  element `101010129` (ConfigTBuffElementParams) · time 10000, combineType Block, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Burst heavy attack — Switch sub-skill*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1205,20 +867,7 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Burst state switches to normal attack — Switch sub-skill*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1229,20 +878,7 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Burst state immune to stacking — 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1255,20 +891,7 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Burst state switches to derived heavy attack — Switch sub-skill*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1279,24 +902,11 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Burst state overlimit intensity — new*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 25% |
-  | 2 | -1 (as stored) | 25% |
-  | 3 | -1 (as stored) | 25% |
-  | 4 | -1 (as stored) | 25% |
-  | 5 | -1 (as stored) | 25% |
-  | 6 | -1 (as stored) | 25% |
-  | 7 | -1 (as stored) | 25% |
-  | 8 | -1 (as stored) | 25% |
-  | 9 | -1 (as stored) | 25% |
-  | 10 | -1 (as stored) | 25% |
-  | 11 | -1 (as stored) | 25% |
-  | 12 | -1 (as stored) | 25% |
+  duration: -1 (as stored) · amount: 25% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101010225` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+  element `101010225` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -1305,24 +915,11 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 1st string: burst state damage increased — new*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 2000 |
-  | 2 | -1 (as stored) | 2000 |
-  | 3 | -1 (as stored) | 2000 |
-  | 4 | -1 (as stored) | 2000 |
-  | 5 | -1 (as stored) | 2000 |
-  | 6 | -1 (as stored) | 2000 |
-  | 7 | -1 (as stored) | 2000 |
-  | 8 | -1 (as stored) | 2000 |
-  | 9 | -1 (as stored) | 2000 |
-  | 10 | -1 (as stored) | 2000 |
-  | 11 | -1 (as stored) | 2000 |
-  | 12 | -1 (as stored) | 2000 |
+  duration: -1 (as stored) · amount: 2000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101010213` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `101010213` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1332,20 +929,7 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
   *Developer note (machine-translated): 4th string: per-second trigger — new*
   - then applies element `101010217`: **Sp** · re-apply: coexist (共存) — *Developer note (machine-translated): 4th string: trigger restores energy — new*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1356,20 +940,7 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **Sp** · re-apply: coexist (共存)
   *Developer note (machine-translated): 4th string: trigger restores energy — new*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 300% |
-  | 2 | none | 300% |
-  | 3 | none | 300% |
-  | 4 | none | 300% |
-  | 5 | none | 300% |
-  | 6 | none | 300% |
-  | 7 | none | 300% |
-  | 8 | none | 300% |
-  | 9 | none | 300% |
-  | 10 | none | 300% |
-  | 11 | none | 300% |
-  | 12 | none | 300% |
+  duration: none · cooldown change (SetCoolDown): 300% (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1382,24 +953,11 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 6th string: burst state overlimit damage increased — new*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 3000 |
-  | 2 | -1 (as stored) | 3000 |
-  | 3 | -1 (as stored) | 3000 |
-  | 4 | -1 (as stored) | 3000 |
-  | 5 | -1 (as stored) | 3000 |
-  | 6 | -1 (as stored) | 3000 |
-  | 7 | -1 (as stored) | 3000 |
-  | 8 | -1 (as stored) | 3000 |
-  | 9 | -1 (as stored) | 3000 |
-  | 10 | -1 (as stored) | 3000 |
-  | 11 | -1 (as stored) | 3000 |
-  | 12 | -1 (as stored) | 3000 |
+  duration: -1 (as stored) · amount: 3000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101010224` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `101010224` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1408,20 +966,7 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1434,24 +979,11 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **SPGETUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Energy recovery amplification*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
-  | 6 | -1 (as stored) | 40 |
-  | 7 | -1 (as stored) | 40 |
-  | 8 | -1 (as stored) | 40 |
-  | 9 | -1 (as stored) | 40 |
-  | 10 | -1 (as stored) | 40 |
-  | 11 | -1 (as stored) | 40 |
-  | 12 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `751` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `751` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1460,24 +992,11 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Passive 1 — Attribute change base*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 2 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 3 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 4 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 5 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 6 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 7 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 8 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 9 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 10 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 11 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 12 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
+  duration: 8 s · amount: 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101010207` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 4, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `101010207` (ConfigTChangePropertyElementParams) · time 8000, combineType Overlying, combineNumber 4, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 120005 `(IF(self.HERO_GRADE>L,T,F))/10000`
 
@@ -1486,44 +1005,18 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 4th string: casting ultimate returns light mark*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.05 s |
-  | 2 | 0.05 s |
-  | 3 | 0.05 s |
-  | 4 | 0.05 s |
-  | 5 | 0.05 s |
-  | 6 | 0.05 s |
-  | 7 | 0.05 s |
-  | 8 | 0.05 s |
-  | 9 | 0.05 s |
-  | 10 | 0.05 s |
-  | 11 | 0.05 s |
-  | 12 | 0.05 s |
+  duration: 0.05 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101010221` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `101010221` (ConfigTBuffElementParams) · time 50, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Light Attribute Resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1536,72 +1029,33 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - impact short — L2, about 1.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 3 s |
-  | 2 | 3 s |
-  | 3 | 3 s |
-  | 4 | 3 s |
-  | 5 | 3 s |
-  | 6 | 3 s |
-  | 7 | 3 s |
-  | 8 | 3 s |
-  | 9 | 3 s |
-  | 10 | 3 s |
-  | 11 | 3 s |
-  | 12 | 3 s |
+  duration: 3 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510005` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510005` (ConfigTBuffElementParams) · time 3000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -1778,24 +1232,11 @@ id `10101021` · JP 仙風御さん · internal 入场
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Passive 1 — Attribute change base*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 2 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 3 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 4 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 5 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 6 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 7 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 8 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 9 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 10 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 11 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
-  | 12 | 8 s | 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% |
+  duration: 8 s · amount: 100 × 0.12 if self__HERO_GRADE__x > 1 / 0.04 if True% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101010207` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 4, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `101010207` (ConfigTChangePropertyElementParams) · time 8000, combineType Overlying, combineNumber 4, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 120005 `(IF(self.HERO_GRADE>L,T,F))/10000`
 
@@ -1804,44 +1245,18 @@ id `10101021` · JP 仙風御さん · internal 入场
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 2nd string: entry skill buff package — new*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101010215` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `101010215` (ConfigTBuffElementParams) · time 100, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Layer Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 2nd string: entry skill adds 4 stacks — Original 206*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1852,20 +1267,7 @@ id `10101021` · JP 仙風御さん · internal 入场
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1878,24 +1280,11 @@ id `10101021` · JP 仙風御さん · internal 入场
 - **SPGETUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Energy recovery amplification*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
-  | 6 | -1 (as stored) | 40 |
-  | 7 | -1 (as stored) | 40 |
-  | 8 | -1 (as stored) | 40 |
-  | 9 | -1 (as stored) | 40 |
-  | 10 | -1 (as stored) | 40 |
-  | 11 | -1 (as stored) | 40 |
-  | 12 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `751` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `751` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1904,24 +1293,11 @@ id `10101021` · JP 仙風御さん · internal 入场
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -1978,20 +1354,7 @@ id `10101021` · JP 仙風御さん · internal 入场
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Heavy attack derived weak: pull enemies — Displacement element*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.15 s |
-  | 2 | 0.15 s |
-  | 3 | 0.15 s |
-  | 4 | 0.15 s |
-  | 5 | 0.15 s |
-  | 6 | 0.15 s |
-  | 7 | 0.15 s |
-  | 8 | 0.15 s |
-  | 9 | 0.15 s |
-  | 10 | 0.15 s |
-  | 11 | 0.15 s |
-  | 12 | 0.15 s |
+  duration: 0.15 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2052,20 +1415,7 @@ id `10101021` · JP 仙風御さん · internal 入场
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Consume 1 stack of wind Tuning — 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2076,44 +1426,18 @@ id `10101021` · JP 仙風御さん · internal 入场
 - **Buff** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anemo overdrive — 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `799` (ConfigTBuffElementParams) · combineType Coexist, elementType BuffElement
+  element `799` (ConfigTBuffElementParams) · time 100, combineType Coexist, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anemo overdrive damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 6 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 7 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 8 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 9 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 10 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 11 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 12 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
+  duration: none · damage: `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2126,20 +1450,7 @@ id `10101021` · JP 仙風御さん · internal 入场
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anemo overdrive energy recovery trigger*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2150,20 +1461,7 @@ id `10101021` · JP 仙風御さん · internal 入场
 - **Sp** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anemo overdrive energy recovery*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 6 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 7 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 8 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 9 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 10 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 11 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 12 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
+  duration: none · cooldown change (SetCoolDown): `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2188,11 +1486,11 @@ Using a Charged Attack, enhanced Charged Attack, Special Charged Attack, enhance
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive 1 mark*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `101010205` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `101010205` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 

@@ -23,7 +23,7 @@ At the start of battle, increases this Kibo's ATK and DEF by 7.5% each for 15s.
   - then applies element `532057003`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Within 15s of battle start, ATK increases by 7.5%*
   - then applies element `532057004`: **DEF +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Within 15s of battle start, DEF increases by 7.5%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -34,11 +34,11 @@ At the start of battle, increases this Kibo's ATK and DEF by 7.5% each for 15s.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Within 15s of battle start, ATK increases by 7.5%*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: 7.5%
 
   <details><summary>raw data</summary>
 
-  element `532057003` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 5, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `532057003` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Cover, combineNumber 5, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -49,11 +49,11 @@ At the start of battle, increases this Kibo's ATK and DEF by 7.5% each for 15s.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Within 15s of battle start, DEF increases by 7.5%*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: 7.5%
 
   <details><summary>raw data</summary>
 
-  element `532057004` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 5, attributeID DEF, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `532057004` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Cover, combineNumber 5, attributeID DEF, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -64,11 +64,11 @@ At the start of battle, increases this Kibo's ATK and DEF by 7.5% each for 15s.
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Within 15s of battle start, Break Efficiency increases by 15%*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: 4600
 
   <details><summary>raw data</summary>
 
-  element `532057002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `532057002` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Cover, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

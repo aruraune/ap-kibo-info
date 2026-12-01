@@ -77,47 +77,29 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -130,13 +112,7 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -151,13 +127,7 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
   - then applies element `600017`: **Fx** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
   - then applies element `500819001`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Final] Exclusive - Intermittent Lightning Strike damage — 15%*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 15.5 s |
-  | 2 | 15.5 s |
-  | 3 | 15.5 s |
-  | 4 | 15.5 s |
-  | 5 | 15.5 s |
+  duration: 15.5 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -207,7 +177,7 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
 
   <details><summary>raw data</summary>
 
-  element `500819003` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `500819003` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2085 `F_MAX(B,(source.ATK[4]*A)/10000+H)`
 
@@ -259,13 +229,7 @@ Launches small Thunder Balls in quick succession over 2 volleys, dealing Lightni
   - then applies element `50708202`: **Switch Skill Index** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Switch Sub-skill*
   - then applies element `50708203`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Clear Trigger*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1000 s |
-  | 2 | 1000 s |
-  | 3 | 1000 s |
-  | 4 | 1000 s |
-  | 5 | 1000 s |
+  duration: 1000 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -276,13 +240,7 @@ Launches small Thunder Balls in quick succession over 2 volleys, dealing Lightni
 - **Switch Skill Index** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Switch Sub-skill*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -293,13 +251,7 @@ Launches small Thunder Balls in quick succession over 2 volleys, dealing Lightni
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Clear Trigger*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -341,13 +293,7 @@ Launches small Thunder Balls in quick succession over 2 volleys, dealing Lightni
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Clear Skill Switch*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -508,7 +454,7 @@ After using a Kibo Special Skill, increases Lightning allies' CRIT DMG by 22% fo
   - then applies element `510151602`: **CRI_DMG flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All Electric-attribute allies' Crit DMG increased by 15%*
   - then applies element `510151602`: **CRI_DMG flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All Electric-attribute allies' Crit DMG increased by 15%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -519,11 +465,11 @@ After using a Kibo Special Skill, increases Lightning allies' CRIT DMG by 22% fo
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All Electric-attribute allies' Crit DMG increased by 15%*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 2200
 
   <details><summary>raw data</summary>
 
-  element `510151602` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `510151602` (ConfigTChangePropertyElementParams) · maxCount -1, time 16000, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

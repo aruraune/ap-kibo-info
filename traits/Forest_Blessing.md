@@ -20,7 +20,7 @@ Gaining Wood Mark increases Wood allies' EX CRIT Rate by 7% for 20s.
   - then applies element `510130702`: **MASTERY_INC flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All Wood-attribute units in the team gain 7% overlimit crit for 20s.*
   - then applies element `510130702`: **MASTERY_INC flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All Wood-attribute units in the team gain 7% overlimit crit for 20s.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -31,11 +31,11 @@ Gaining Wood Mark increases Wood allies' EX CRIT Rate by 7% for 20s.
 - **MASTERY_INC flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All Wood-attribute units in the team gain 7% overlimit crit for 20s.*
 
-  duration: 1 · amount: 20 s
+  duration: 20 s · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510130702` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
+  element `510130702` (ConfigTChangePropertyElementParams) · maxCount -1, time 20000, combineType Cover, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

@@ -197,20 +197,7 @@ id `10700312` · JP アビィダッシュ · internal 阿比_疾风术
 - **Sp** · re-apply: coexist (共存)
   *Developer note (machine-translated): Per hit \| Sp + 0.7 — Charge SP + 0.7*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 50% |
-  | 2 | none | 50% |
-  | 3 | none | 50% |
-  | 4 | none | 50% |
-  | 5 | none | 50% |
-  | 6 | none | 50% |
-  | 7 | none | 50% |
-  | 8 | none | 50% |
-  | 9 | none | 50% |
-  | 10 | none | 50% |
-  | 11 | none | 50% |
-  | 12 | none | 50% |
+  duration: none · cooldown change (SetCoolDown): 50% (all levels)
 
   <details><summary>raw data</summary>
 
@@ -223,20 +210,7 @@ id `10700312` · JP アビィダッシュ · internal 阿比_疾风术
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Water attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -249,24 +223,11 @@ id `10700312` · JP アビィダッシュ · internal 阿比_疾风术
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Water Ball damage amplification increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
-  | 6 | -1 (as stored) | 40 |
-  | 7 | -1 (as stored) | 40 |
-  | 8 | -1 (as stored) | 40 |
-  | 9 | -1 (as stored) | 40 |
-  | 10 | -1 (as stored) | 40 |
-  | 11 | -1 (as stored) | 40 |
-  | 12 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `854` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `854` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -275,24 +236,11 @@ id `10700312` · JP アビィダッシュ · internal 阿比_疾风术
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -349,20 +297,7 @@ id `10700312` · JP アビィダッシュ · internal 阿比_疾风术
 - **Sp** · re-apply: coexist (共存)
   *Developer note (machine-translated): Per hit \| Sp + 0.7 — Charge SP + 0.7*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 100% |
-  | 2 | none | 100% |
-  | 3 | none | 100% |
-  | 4 | none | 100% |
-  | 5 | none | 100% |
-  | 6 | none | 100% |
-  | 7 | none | 100% |
-  | 8 | none | 100% |
-  | 9 | none | 100% |
-  | 10 | none | 100% |
-  | 11 | none | 100% |
-  | 12 | none | 100% |
+  duration: none · cooldown change (SetCoolDown): 100% (all levels)
 
   <details><summary>raw data</summary>
 
@@ -375,24 +310,11 @@ id `10700312` · JP アビィダッシュ · internal 阿比_疾风术
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - medium hit — L3, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510009` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510009` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -517,20 +439,7 @@ id `10700313` · JP 餓竜のブレス · internal 阿比_庇护箭矢
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ultimate Resonance Echo consumption — Resonance Echo group consumption*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -591,24 +500,11 @@ id `10700313` · JP 餓竜のブレス · internal 阿比_庇护箭矢
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ultimate Debuff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 20 s |
-  | 2 | 20 s |
-  | 3 | 20 s |
-  | 4 | 20 s |
-  | 5 | 20 s |
-  | 6 | 20 s |
-  | 7 | 20 s |
-  | 8 | 20 s |
-  | 9 | 20 s |
-  | 10 | 20 s |
-  | 11 | 20 s |
-  | 12 | 20 s |
+  duration: 20 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `107003262` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `107003262` (ConfigTBuffElementParams) · time 20000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -632,7 +528,7 @@ id `10700313` · JP 餓竜のブレス · internal 阿比_庇护箭矢
 
   <details><summary>raw data</summary>
 
-  element `107003263` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+  element `107003263` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -715,96 +611,44 @@ id `10700313` · JP 餓竜のブレス · internal 阿比_庇护箭矢
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 6 - attribute change - whole team heavy attack damage increased, lasts 24s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 1800 |
-  | 2 | 24 s | 1800 |
-  | 3 | 24 s | 1800 |
-  | 4 | 24 s | 1800 |
-  | 5 | 24 s | 1800 |
-  | 6 | 24 s | 1800 |
-  | 7 | 24 s | 1800 |
-  | 8 | 24 s | 1800 |
-  | 9 | 24 s | 1800 |
-  | 10 | 24 s | 1800 |
-  | 11 | 24 s | 1800 |
-  | 12 | 24 s | 1800 |
+  duration: 24 s · amount: 1800 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `107003412` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `107003412` (ConfigTChangePropertyElementParams) · time 24000, combineType Cover, combineNumber 1, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -933,44 +777,18 @@ id `10700321` · JP アビィの咆哮 · internal 阿比_快速射击
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Displacement element — Implements push, pull, and area push/pull centered on a target*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.2 s |
-  | 2 | 0.2 s |
-  | 3 | 0.2 s |
-  | 4 | 0.2 s |
-  | 5 | 0.2 s |
-  | 6 | 0.2 s |
-  | 7 | 0.2 s |
-  | 8 | 0.2 s |
-  | 9 | 0.2 s |
-  | 10 | 0.2 s |
-  | 11 | 0.2 s |
-  | 12 | 0.2 s |
+  duration: 0.2 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -981,24 +799,11 @@ id `10700321` · JP アビィの咆哮 · internal 阿比_快速射击
 - **InterruptionLevel flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 1 - attribute change - stagger resistance increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | 10 |
-  | 2 | 8 s | 10 |
-  | 3 | 8 s | 10 |
-  | 4 | 8 s | 10 |
-  | 5 | 8 s | 10 |
-  | 6 | 8 s | 10 |
-  | 7 | 8 s | 10 |
-  | 8 | 8 s | 10 |
-  | 9 | 8 s | 10 |
-  | 10 | 8 s | 10 |
-  | 11 | 8 s | 10 |
-  | 12 | 8 s | 10 |
+  duration: 8 s · amount: 10 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `107003401` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID InterruptionLevel, calculateType Extra, elementType ChangePropertyElement
+  element `107003401` (ConfigTChangePropertyElementParams) · time 8000, combineType Cover, attributeID InterruptionLevel, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1007,24 +812,11 @@ id `10700321` · JP アビィの咆哮 · internal 阿比_快速射击
 - **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 1 - attribute change - damage reduction*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | 8000 |
-  | 2 | 8 s | 8000 |
-  | 3 | 8 s | 8000 |
-  | 4 | 8 s | 8000 |
-  | 5 | 8 s | 8000 |
-  | 6 | 8 s | 8000 |
-  | 7 | 8 s | 8000 |
-  | 8 | 8 s | 8000 |
-  | 9 | 8 s | 8000 |
-  | 10 | 8 s | 8000 |
-  | 11 | 8 s | 8000 |
-  | 12 | 8 s | 8000 |
+  duration: 8 s · amount: 8000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `107003402` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+  element `107003402` (ConfigTChangePropertyElementParams) · time 8000, combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1033,20 +825,7 @@ id `10700321` · JP アビィの咆哮 · internal 阿比_快速射击
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): A4 \| hit 3 \| Right — Right hit*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
-  | 2 | none | 10% of current ATK[0] of self |
-  | 3 | none | 10% of current ATK[0] of self |
-  | 4 | none | 10% of current ATK[0] of self |
-  | 5 | none | 10% of current ATK[0] of self |
-  | 6 | none | 10% of current ATK[0] of self |
-  | 7 | none | 10% of current ATK[0] of self |
-  | 8 | none | 10% of current ATK[0] of self |
-  | 9 | none | 10% of current ATK[0] of self |
-  | 10 | none | 10% of current ATK[0] of self |
-  | 11 | none | 10% of current ATK[0] of self |
-  | 12 | none | 10% of current ATK[0] of self |
+  duration: none · damage: 10% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1059,48 +838,22 @@ id `10700321` · JP アビィの咆哮 · internal 阿比_快速射击
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Abby defense down — Abby defense down*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 5 s |
-  | 2 | 5 s |
-  | 3 | 5 s |
-  | 4 | 5 s |
-  | 5 | 5 s |
-  | 6 | 5 s |
-  | 7 | 5 s |
-  | 8 | 5 s |
-  | 9 | 5 s |
-  | 10 | 5 s |
-  | 11 | 5 s |
-  | 12 | 5 s |
+  duration: 5 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `107003185` (ConfigTBuffElementParams) · combineType Cover, combineNumber 1, elementType BuffElement
+  element `107003185` (ConfigTBuffElementParams) · time 5000, combineType Cover, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Base stat change — Attribute change base*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -5% |
-  | 2 | -1 (as stored) | -5% |
-  | 3 | -1 (as stored) | -5% |
-  | 4 | -1 (as stored) | -5% |
-  | 5 | -1 (as stored) | -5% |
-  | 6 | -1 (as stored) | -5% |
-  | 7 | -1 (as stored) | -5% |
-  | 8 | -1 (as stored) | -5% |
-  | 9 | -1 (as stored) | -5% |
-  | 10 | -1 (as stored) | -5% |
-  | 11 | -1 (as stored) | -5% |
-  | 12 | -1 (as stored) | -5% |
+  duration: -1 (as stored) · amount: -5% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `107003186` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `107003186` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -1109,24 +862,11 @@ id `10700321` · JP アビィの咆哮 · internal 阿比_快速射击
 - **MDEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Base stat change — Attribute change base*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | -5% |
-  | 2 | -1 (as stored) | -5% |
-  | 3 | -1 (as stored) | -5% |
-  | 4 | -1 (as stored) | -5% |
-  | 5 | -1 (as stored) | -5% |
-  | 6 | -1 (as stored) | -5% |
-  | 7 | -1 (as stored) | -5% |
-  | 8 | -1 (as stored) | -5% |
-  | 9 | -1 (as stored) | -5% |
-  | 10 | -1 (as stored) | -5% |
-  | 11 | -1 (as stored) | -5% |
-  | 12 | -1 (as stored) | -5% |
+  duration: -1 (as stored) · amount: -5% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `107003187` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID MDEF, calculateType Percentage, elementType ChangePropertyElement
+  element `107003187` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID MDEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -1153,11 +893,11 @@ When a Charged Attack hits, increases enemy Break Efficiency Taken by 30% for 24
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive mark 1 — Passive mark 1*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `107003193` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `107003193` (ConfigTBuffElementParams) · time -1, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 

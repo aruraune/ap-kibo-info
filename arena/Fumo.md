@@ -23,7 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,18 +75,18 @@ Continuously restores Energy to allied Kibo in range. Allies below 50% Energy re
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -99,7 +99,7 @@ Continuously restores Energy to allied Kibo in range. Allies below 50% Energy re
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -112,7 +112,7 @@ Continuously restores Energy to allied Kibo in range. Allies below 50% Energy re
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Immunity Buff — Immune to the energy element of its own ultimate*
 
-  duration: 1
+  duration: 10 s
 
   <details><summary>raw data</summary>
 
@@ -125,7 +125,7 @@ Continuously restores Energy to allied Kibo in range. Allies below 50% Energy re
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Energy recovery*
 
-  duration: 1 · cooldown change (SetCoolDown): none
+  duration: none · cooldown change (SetCoolDown): 3400%
 
   <details><summary>raw data</summary>
 
@@ -140,7 +140,7 @@ Continuously restores Energy to allied Kibo in range. Allies below 50% Energy re
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Low-energy extra energy recovery*
 
-  duration: 1 · cooldown change (SetCoolDown): none
+  duration: none · cooldown change (SetCoolDown): 800%
 
   <details><summary>raw data</summary>
 
@@ -155,11 +155,11 @@ Continuously restores Energy to allied Kibo in range. Allies below 50% Energy re
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fulief wind damage bonus stacking display buff*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
-  element `500123007` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500123007` (ConfigTBuffElementParams) · time 100, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -168,7 +168,7 @@ Continuously restores Energy to allied Kibo in range. Allies below 50% Energy re
   - chance roll: formula 264 `IF(self.CURRENT_ENERGY<self.MAXSP[0]*Z/10000,1,0)` → `IF(self.CURRENT_ENERGY<self.MAXSP[0]*5000/10000,1,0)`
   - then applies element `500123006`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Low-energy extra energy recovery*
 
-  duration: 1
+  duration: 0.001 s
 
   <details><summary>raw data</summary>
 
@@ -192,7 +192,7 @@ While on-field, continuously restores Energy to the nearest allied Kibo. While o
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -203,11 +203,11 @@ While on-field, continuously restores Energy to the nearest allied Kibo. While o
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -217,7 +217,7 @@ While on-field, continuously restores Energy to the nearest allied Kibo. While o
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -228,7 +228,7 @@ While on-field, continuously restores Energy to the nearest allied Kibo. While o
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -242,7 +242,7 @@ While on-field, continuously restores Energy to the nearest allied Kibo. While o
   *Developer note (machine-translated): [Arena] Lanyin Flower - Weak Recharge - Trigger*
   - then applies element `510201252`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Lanhua - weak compensation - energy recovery*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -253,7 +253,7 @@ While on-field, continuously restores Energy to the nearest allied Kibo. While o
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Lanhua - weak compensation - energy recovery*
 
-  duration: 1 · cooldown change (SetCoolDown): none
+  duration: none · cooldown change (SetCoolDown): 10000%
 
   <details><summary>raw data</summary>
 
@@ -268,7 +268,7 @@ While on-field, continuously restores Energy to the nearest allied Kibo. While o
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Lanyin Flower - Weak Recharge - Exclude Self*
 
-  duration: 1
+  duration: 10000 s
 
   <details><summary>raw data</summary>
 

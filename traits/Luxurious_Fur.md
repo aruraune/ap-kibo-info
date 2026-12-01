@@ -22,7 +22,7 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
   - then applies element `510111102`: **CRI_DMG flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Crit Damage increased by 15%*
   - then applies element `510111103`: **MASTERY_INC flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): 🇰Overlimit crit increased by 15%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -33,11 +33,11 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit Damage increased by 15%*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: 650
 
   <details><summary>raw data</summary>
 
-  element `510111102` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `510111102` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -48,11 +48,11 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
 - **MASTERY_INC flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 🇰Overlimit crit increased by 15%*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: 650
 
   <details><summary>raw data</summary>
 
-  element `510111103` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
+  element `510111103` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Cover, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -63,7 +63,7 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unaffected by abnormal status — Control immunity*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 

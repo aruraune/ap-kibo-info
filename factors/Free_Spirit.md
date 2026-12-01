@@ -21,7 +21,7 @@ Increases the Wind DMG of this Kibo and its partner by 20%.
   - then applies element `536017001`: **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Wind Spirit Haste — Wind damage of self and partner +10%*
   - then applies element `536017001`: **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Wind Spirit Haste — Wind damage of self and partner +10%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -32,11 +32,11 @@ Increases the Wind DMG of this Kibo and its partner by 20%.
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wind Spirit Haste — Wind damage of self and partner +10%*
 
-  duration: 1 · amount: 3.2 s
+  duration: 3.2 s · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `536017001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `536017001` (ConfigTChangePropertyElementParams) · maxCount -1, time 3200, combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -47,11 +47,11 @@ Increases the Wind DMG of this Kibo and its partner by 20%.
 - **SPEED_RATIO flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wind Spirit Haste — Movement speed of self and partner +10%*
 
-  duration: 1 · amount: 3.2 s
+  duration: 3.2 s · amount: 0
 
   <details><summary>raw data</summary>
 
-  element `536017002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
+  element `536017002` (ConfigTChangePropertyElementParams) · maxCount -1, time 3200, combineType Cover, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

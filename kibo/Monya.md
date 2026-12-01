@@ -82,17 +82,11 @@ Attacks enemies for Fire DMG.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -128,30 +122,18 @@ Attacks enemies for Fire DMG.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -164,13 +146,7 @@ Attacks enemies for Fire DMG.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -271,17 +247,11 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
-  | 2 | 6 s |
-  | 3 | 6 s |
-  | 4 | 6 s |
-  | 5 | 6 s |
+  duration: 6 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `51000117` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 3, elementType BuffElement
+  element `51000117` (ConfigTBuffElementParams) · time 6000, combineType Overlying, combineNumber 3, elementType BuffElement
 
   </details>
 
@@ -289,13 +259,7 @@ Launches a small homing Fireball that deals Fire DMG.
   *Developer note (machine-translated): [Final] Flame Scatter - Burn - Damage Trigger — Triggers every 0.5s*
   - then applies element `51000108`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
-  | 2 | 6 s |
-  | 3 | 6 s |
-  | 4 | 6 s |
-  | 5 | 6 s |
+  duration: 6 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -306,13 +270,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
-  | 2 | none | 10% of current ATK[0] of self |
-  | 3 | none | 10% of current ATK[0] of self |
-  | 4 | none | 10% of current ATK[0] of self |
-  | 5 | none | 10% of current ATK[0] of self |
+  duration: none · damage: 10% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -461,7 +419,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -548,7 +506,7 @@ Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG e
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>9000,1,0)` = **9.99%** chance
   - then applies element `14002`: **Dot Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Dot damage generic burn*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -561,13 +519,14 @@ Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG e
 - **Dot Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dot damage generic burn*
 
-  duration: 1 · damage: 16 s
+  duration: 16 s · damage per tick: 4% of current ATK[0] of self
+  ticks every 1 s
 
   <details><summary>raw data</summary>
 
-  element `14002` (ConfigTDotDamageElementParams) · maxCount -1, combineType Cover, combineNumber 1, snapshot True, exitBattleClear True, elementType DotDamageElement
+  element `14002` (ConfigTDotDamageElementParams) · maxCount -1, dotTimeType LoopTimeEvent, timeInterval 1000, time 16000, combineType Cover, combineNumber 1, snapshot True, exitBattleClear True, elementType DotDamageElement
 
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  damage per tick: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   </details>
 

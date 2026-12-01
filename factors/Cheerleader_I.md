@@ -24,7 +24,7 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 3
   - then applies element `532083002`: **MASTERY +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All-team overlimit intensity increased by 3%, lasting 10s*
   - then applies element `532083003`: **MASTERY_INC flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All-team overlimit crit increased by 2%, lasting 10s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -35,11 +35,11 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 3
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team overlimit intensity increased by 3%, lasting 10s*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 3%
 
   <details><summary>raw data</summary>
 
-  element `532083002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID MASTERY, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `532083002` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Cover, attributeID MASTERY, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -50,11 +50,11 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 3
 - **MASTERY_INC flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team overlimit crit increased by 2%, lasting 10s*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 200
 
   <details><summary>raw data</summary>
 
-  element `532083003` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID MASTERY_INC, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `532083003` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Cover, attributeID MASTERY_INC, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

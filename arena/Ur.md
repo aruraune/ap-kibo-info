@@ -23,7 +23,7 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ice Spike - Damage — 20% - Ice Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires an Ice Spear at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Ice Attribute) - Damage — 160% - Ice Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Roars and charges forward, dealing Ice DMG to enemies and inflicting "Freeze". "
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ur Charge-Roar Damage — 34.28%-Ice Attribute-Physical*
 
-  duration: 1 · damage: none
+  duration: none · damage: 190% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,7 +90,7 @@ Roars and charges forward, dealing Ice DMG to enemies and inflicting "Freeze". "
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ur Charge-Damage — 34.28%-Ice Attribute-Physical*
 
-  duration: 1 · damage: none
+  duration: none · damage: 324% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -105,7 +105,7 @@ Roars and charges forward, dealing Ice DMG to enemies and inflicting "Freeze". "
 - **Control** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze effect - 3s (has floating text)*
 
-  duration: 1
+  duration: 3 s
 
   <details><summary>raw data</summary>
 
@@ -118,7 +118,7 @@ Roars and charges forward, dealing Ice DMG to enemies and inflicting "Freeze". "
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Ur-Freeze Effect — 3s*
 
-  duration: 1
+  duration: 3 s
 
   <details><summary>raw data</summary>
 
@@ -152,7 +152,7 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -163,11 +163,11 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -177,7 +177,7 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -188,7 +188,7 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -201,11 +201,11 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Ur-Attack Increase — 22%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 10%
 
   <details><summary>raw data</summary>
 
-  element `510200721` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510200721` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -216,11 +216,11 @@ Increases this Kibo's ATK. Continuously restores this Kibo's Energy while off-fi
 - **ATK +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): Vigor Entry IV — Attack increased by 60%, movement speed increased by 30%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 60%
 
   <details><summary>raw data</summary>
 
-  element `51020192` (ConfigTChangePropertyElementParams) · combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `51020192` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

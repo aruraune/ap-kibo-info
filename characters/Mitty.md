@@ -143,24 +143,11 @@ id `10800312` · JP 迅風の矢 · internal 滑翔
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - knockdown — L2, about 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510006` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510006` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -267,96 +254,44 @@ id `10800312` · JP 迅風の矢 · internal 滑翔
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): buff marker\|Heavy attack 3 lightning orb - Tuning 0 — buff marker\|Heavy attack 3 lightning orb*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108003118` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `108003118` (ConfigTBuffElementParams) · time 24000, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **Track Group Select** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Orbit group selection - Tuning 0 full charge split bullet*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108003168` (ConfigTTrackGroupSelectElementParams) · combineType Cover, combineNumber 1, elementType TrackGroupSelectElement
+  element `108003168` (ConfigTTrackGroupSelectElementParams) · time -1, combineType Cover, combineNumber 1, elementType TrackGroupSelectElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): buff marker\|Heavy attack 3 lightning orb - Tuning 1 — buff marker\|Heavy attack 3 lightning orb*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108003170` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `108003170` (ConfigTBuffElementParams) · time 24000, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **Track Group Select** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Orbit group selection - Tuning 1 full charge split bullet*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108003169` (ConfigTTrackGroupSelectElementParams) · combineType Cover, elementType TrackGroupSelectElement
+  element `108003169` (ConfigTTrackGroupSelectElementParams) · time -1, combineType Cover, elementType TrackGroupSelectElement
 
   </details>
 
@@ -364,20 +299,7 @@ id `10800312` · JP 迅風の矢 · internal 滑翔
   *Developer note (machine-translated): Passive: automatically recovers energy every second*
   - then applies element `108003164`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Energy*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
-  | 2 | 10 s |
-  | 3 | 10 s |
-  | 4 | 10 s |
-  | 5 | 10 s |
-  | 6 | 10 s |
-  | 7 | 10 s |
-  | 8 | 10 s |
-  | 9 | 10 s |
-  | 10 | 10 s |
-  | 11 | 10 s |
-  | 12 | 10 s |
+  duration: 10 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -388,20 +310,7 @@ id `10800312` · JP 迅風の矢 · internal 滑翔
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Energy*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 100% |
-  | 2 | none | 100% |
-  | 3 | none | 100% |
-  | 4 | none | 100% |
-  | 5 | none | 100% |
-  | 6 | none | 100% |
-  | 7 | none | 100% |
-  | 8 | none | 100% |
-  | 9 | none | 100% |
-  | 10 | none | 100% |
-  | 11 | none | 100% |
-  | 12 | none | 100% |
+  duration: none · cooldown change (SetCoolDown): 100% (all levels)
 
   <details><summary>raw data</summary>
 
@@ -414,48 +323,22 @@ id `10800312` · JP 迅風の矢 · internal 滑翔
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive 1: main control +10% ATK*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108003143` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, exitBattleClear True, elementType BuffElement
+  element `108003143` (ConfigTBuffElementParams) · time 24000, combineType Cover, combineNumber -1, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **ATK +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Passive 1: main control gains ATK — Attribute change base*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 10% |
-  | 2 | -1 (as stored) | 10% |
-  | 3 | -1 (as stored) | 10% |
-  | 4 | -1 (as stored) | 10% |
-  | 5 | -1 (as stored) | 10% |
-  | 6 | -1 (as stored) | 10% |
-  | 7 | -1 (as stored) | 10% |
-  | 8 | -1 (as stored) | 10% |
-  | 9 | -1 (as stored) | 10% |
-  | 10 | -1 (as stored) | 10% |
-  | 11 | -1 (as stored) | 10% |
-  | 12 | -1 (as stored) | 10% |
+  duration: -1 (as stored) · amount: 10% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108003144` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, frequency -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `108003144` (ConfigTChangePropertyElementParams) · time -1, combineType Coexist, combineNumber -1, frequency -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -464,20 +347,7 @@ id `10800312` · JP 迅風の矢 · internal 滑翔
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -490,24 +360,11 @@ id `10800312` · JP 迅風の矢 · internal 滑翔
 - **CRI_DMG flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance Crit DMG increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
-  | 6 | -1 (as stored) | 40 |
-  | 7 | -1 (as stored) | 40 |
-  | 8 | -1 (as stored) | 40 |
-  | 9 | -1 (as stored) | 40 |
-  | 10 | -1 (as stored) | 40 |
-  | 11 | -1 (as stored) | 40 |
-  | 12 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `253` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `253` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -516,24 +373,11 @@ id `10800312` · JP 迅風の矢 · internal 滑翔
 - **CRI flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance Crit Rate increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20 |
-  | 2 | -1 (as stored) | 20 |
-  | 3 | -1 (as stored) | 20 |
-  | 4 | -1 (as stored) | 20 |
-  | 5 | -1 (as stored) | 20 |
-  | 6 | -1 (as stored) | 20 |
-  | 7 | -1 (as stored) | 20 |
-  | 8 | -1 (as stored) | 20 |
-  | 9 | -1 (as stored) | 20 |
-  | 10 | -1 (as stored) | 20 |
-  | 11 | -1 (as stored) | 20 |
-  | 12 | -1 (as stored) | 20 |
+  duration: -1 (as stored) · amount: 20 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `252` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `252` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -560,48 +404,22 @@ id `10800313` · JP 雷電の強撃 · internal 闪电链
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ultimate lightning damage bonus — Takes effect on main control*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108003200` (ConfigTBuffElementParams) · maxCount -1, combineType Cover, combineNumber 1, frequency -1, elementType BuffElement
+  element `108003200` (ConfigTBuffElementParams) · maxCount -1, time 24000, combineType Cover, combineNumber 1, frequency -1, elementType BuffElement
 
   </details>
 
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ultimate - attribute change - lightning damage increase — 20%, 24s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 2000 |
-  | 2 | 24 s | 2000 |
-  | 3 | 24 s | 2000 |
-  | 4 | 24 s | 2000 |
-  | 5 | 24 s | 2000 |
-  | 6 | 24 s | 2000 |
-  | 7 | 24 s | 2000 |
-  | 8 | 24 s | 2000 |
-  | 9 | 24 s | 2000 |
-  | 10 | 24 s | 2000 |
-  | 11 | 24 s | 2000 |
-  | 12 | 24 s | 2000 |
+  duration: 24 s · amount: 2000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108003199` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `108003199` (ConfigTChangePropertyElementParams) · time 24000, combineType Cover, combineNumber 1, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -610,168 +428,77 @@ id `10800313` · JP 雷電の強撃 · internal 闪电链
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): buff marker\|Heavy attack 3 lightning orb - Tuning 0 — buff marker\|Heavy attack 3 lightning orb*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108003118` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `108003118` (ConfigTBuffElementParams) · time 24000, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **Track Group Select** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Orbit group selection - Tuning 0 full charge split bullet*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108003168` (ConfigTTrackGroupSelectElementParams) · combineType Cover, combineNumber 1, elementType TrackGroupSelectElement
+  element `108003168` (ConfigTTrackGroupSelectElementParams) · time -1, combineType Cover, combineNumber 1, elementType TrackGroupSelectElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): buff marker\|Heavy attack 3 lightning orb - Tuning 1 — buff marker\|Heavy attack 3 lightning orb*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108003170` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `108003170` (ConfigTBuffElementParams) · time 24000, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **Track Group Select** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Orbit group selection - Tuning 1 full charge split bullet*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108003169` (ConfigTTrackGroupSelectElementParams) · combineType Cover, elementType TrackGroupSelectElement
+  element `108003169` (ConfigTTrackGroupSelectElementParams) · time -1, combineType Cover, elementType TrackGroupSelectElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 4 - charge speed boost after ultimate - check — Grants charge speed boost when the Tuning 4 mark is present after casting the ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108003189` (ConfigTBuffElementParams) · maxCount -1, combineType Cover, combineNumber 1, frequency 1, elementType BuffElement
+  element `108003189` (ConfigTBuffElementParams) · maxCount -1, time -1, combineType Cover, combineNumber 1, frequency 1, elementType BuffElement
 
   </details>
 
 - **Track Group Select** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Track group selection - Tuning 4 - charge speed boost after ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108003188` (ConfigTTrackGroupSelectElementParams) · combineType Cover, combineNumber 1, elementType TrackGroupSelectElement
+  element `108003188` (ConfigTTrackGroupSelectElementParams) · time -1, combineType Cover, combineNumber 1, elementType TrackGroupSelectElement
 
   </details>
 
@@ -828,44 +555,18 @@ id `10800313` · JP 雷電の強撃 · internal 闪电链
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - impact short — L2, about 1.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 3 s |
-  | 2 | 3 s |
-  | 3 | 3 s |
-  | 4 | 3 s |
-  | 5 | 3 s |
-  | 6 | 3 s |
-  | 7 | 3 s |
-  | 8 | 3 s |
-  | 9 | 3 s |
-  | 10 | 3 s |
-  | 11 | 3 s |
-  | 12 | 3 s |
+  duration: 3 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510005` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510005` (ConfigTBuffElementParams) · time 3000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -878,24 +579,11 @@ id `10800313` · JP 雷電の強撃 · internal 闪电链
 - **CRI_DMG flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance Crit DMG increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
-  | 6 | -1 (as stored) | 40 |
-  | 7 | -1 (as stored) | 40 |
-  | 8 | -1 (as stored) | 40 |
-  | 9 | -1 (as stored) | 40 |
-  | 10 | -1 (as stored) | 40 |
-  | 11 | -1 (as stored) | 40 |
-  | 12 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `253` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `253` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -904,24 +592,11 @@ id `10800313` · JP 雷電の強撃 · internal 闪电链
 - **CRI flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance Crit Rate increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20 |
-  | 2 | -1 (as stored) | 20 |
-  | 3 | -1 (as stored) | 20 |
-  | 4 | -1 (as stored) | 20 |
-  | 5 | -1 (as stored) | 20 |
-  | 6 | -1 (as stored) | 20 |
-  | 7 | -1 (as stored) | 20 |
-  | 8 | -1 (as stored) | 20 |
-  | 9 | -1 (as stored) | 20 |
-  | 10 | -1 (as stored) | 20 |
-  | 11 | -1 (as stored) | 20 |
-  | 12 | -1 (as stored) | 20 |
+  duration: -1 (as stored) · amount: 20 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `252` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `252` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1000,20 +675,7 @@ id `10800322` · JP 招雷の矢 · internal 留场技
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1026,24 +688,11 @@ id `10800322` · JP 招雷の矢 · internal 留场技
 - **CRI_DMG flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance Crit DMG increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
-  | 6 | -1 (as stored) | 40 |
-  | 7 | -1 (as stored) | 40 |
-  | 8 | -1 (as stored) | 40 |
-  | 9 | -1 (as stored) | 40 |
-  | 10 | -1 (as stored) | 40 |
-  | 11 | -1 (as stored) | 40 |
-  | 12 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `253` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `253` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1052,24 +701,11 @@ id `10800322` · JP 招雷の矢 · internal 留场技
 - **CRI flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance Crit Rate increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20 |
-  | 2 | -1 (as stored) | 20 |
-  | 3 | -1 (as stored) | 20 |
-  | 4 | -1 (as stored) | 20 |
-  | 5 | -1 (as stored) | 20 |
-  | 6 | -1 (as stored) | 20 |
-  | 7 | -1 (as stored) | 20 |
-  | 8 | -1 (as stored) | 20 |
-  | 9 | -1 (as stored) | 20 |
-  | 10 | -1 (as stored) | 20 |
-  | 11 | -1 (as stored) | 20 |
-  | 12 | -1 (as stored) | 20 |
+  duration: -1 (as stored) · amount: 20 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `252` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `252` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1128,24 +764,11 @@ id `10800322` · JP 招雷の矢 · internal 留场技
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 2 - field skill vulnerability — Enemies take 8% increased lightning damage within 24s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | -1500 |
-  | 2 | 24 s | -1500 |
-  | 3 | 24 s | -1500 |
-  | 4 | 24 s | -1500 |
-  | 5 | 24 s | -1500 |
-  | 6 | 24 s | -1500 |
-  | 7 | 24 s | -1500 |
-  | 8 | 24 s | -1500 |
-  | 9 | 24 s | -1500 |
-  | 10 | 24 s | -1500 |
-  | 11 | 24 s | -1500 |
-  | 12 | 24 s | -1500 |
+  duration: 24 s · amount: -1500 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108003171` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `108003171` (ConfigTChangePropertyElementParams) · time 24000, combineType Cover, combineNumber 1, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1154,24 +777,11 @@ id `10800322` · JP 招雷の矢 · internal 留场技
 - **Stealth** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Story battle NPC generic invisibility*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 5 s |
-  | 2 | 5 s |
-  | 3 | 5 s |
-  | 4 | 5 s |
-  | 5 | 5 s |
-  | 6 | 5 s |
-  | 7 | 5 s |
-  | 8 | 5 s |
-  | 9 | 5 s |
-  | 10 | 5 s |
-  | 11 | 5 s |
-  | 12 | 5 s |
+  duration: 5 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `400075110` (ConfigStealthElementParamas) · combineType Cover, combineNumber 1, elementType Stealth
+  element `400075110` (ConfigStealthElementParamas) · time 5000, combineType Cover, combineNumber 1, elementType Stealth
 
   </details>
 
@@ -1190,22 +800,22 @@ After using a Star Echo Skill, restores 1 Star Apex Charge to the party every 1s
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive skill 1 mark buff — Passive skill 1 mark buff*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `108003141` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `108003141` (ConfigTBuffElementParams) · time -1, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **Track Group Select** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Track group selection - Tuning 0 mark — Activate Tuning 0 full charge buff*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `108003166` (ConfigTTrackGroupSelectElementParams) · combineType Cover, combineNumber 1, elementType TrackGroupSelectElement
+  element `108003166` (ConfigTTrackGroupSelectElementParams) · time -1, combineType Cover, combineNumber 1, elementType TrackGroupSelectElement
 
   </details>
 

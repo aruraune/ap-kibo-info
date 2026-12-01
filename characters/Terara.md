@@ -149,20 +149,7 @@ id `10800112` · JP 奔る槍閃 · internal 忒拉拉_炎舞
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire Attribute Resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -175,24 +162,11 @@ id `10800112` · JP 奔る槍閃 · internal 忒拉拉_炎舞
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire Resonance ATK boost ATK boost — ATK boost*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 0.5% |
-  | 2 | -1 (as stored) | 0.5% |
-  | 3 | -1 (as stored) | 0.5% |
-  | 4 | -1 (as stored) | 0.5% |
-  | 5 | -1 (as stored) | 0.5% |
-  | 6 | -1 (as stored) | 0.5% |
-  | 7 | -1 (as stored) | 0.5% |
-  | 8 | -1 (as stored) | 0.5% |
-  | 9 | -1 (as stored) | 0.5% |
-  | 10 | -1 (as stored) | 0.5% |
-  | 11 | -1 (as stored) | 0.5% |
-  | 12 | -1 (as stored) | 0.5% |
+  duration: -1 (as stored) · amount: 0.5% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `151` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `151` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -201,20 +175,7 @@ id `10800112` · JP 奔る槍閃 · internal 忒拉拉_炎舞
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -227,24 +188,11 @@ id `10800112` · JP 奔る槍閃 · internal 忒拉拉_炎舞
 - **SPGETUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Energy recovery amplification*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
-  | 6 | -1 (as stored) | 40 |
-  | 7 | -1 (as stored) | 40 |
-  | 8 | -1 (as stored) | 40 |
-  | 9 | -1 (as stored) | 40 |
-  | 10 | -1 (as stored) | 40 |
-  | 11 | -1 (as stored) | 40 |
-  | 12 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `751` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `751` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -303,24 +251,11 @@ id `10800112` · JP 奔る槍閃 · internal 忒拉拉_炎舞
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -377,48 +312,22 @@ id `10800112` · JP 奔る槍閃 · internal 忒拉拉_炎舞
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): buff marker \| derived heavy attack jumps to sub-skill — For jumping to sub-skill*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 15 s |
-  | 2 | 15 s |
-  | 3 | 15 s |
-  | 4 | 15 s |
-  | 5 | 15 s |
-  | 6 | 15 s |
-  | 7 | 15 s |
-  | 8 | 15 s |
-  | 9 | 15 s |
-  | 10 | 15 s |
-  | 11 | 15 s |
-  | 12 | 15 s |
+  duration: 15 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108001191` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `108001191` (ConfigTBuffElementParams) · time 15000, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attribute change - Tuning 2 attack increase — 8%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 8% |
-  | 2 | 15 s | 8% |
-  | 3 | 15 s | 8% |
-  | 4 | 15 s | 8% |
-  | 5 | 15 s | 8% |
-  | 6 | 15 s | 8% |
-  | 7 | 15 s | 8% |
-  | 8 | 15 s | 8% |
-  | 9 | 15 s | 8% |
-  | 10 | 15 s | 8% |
-  | 11 | 15 s | 8% |
-  | 12 | 15 s | 8% |
+  duration: 15 s · amount: 8% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108001280` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 1, frequency -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `108001280` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Cover, combineNumber 1, frequency -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -545,72 +454,33 @@ id `10800113` · JP 灼熱の炎舞 · internal 忒拉拉_天登
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): buff marker \| derived heavy attack jumps to sub-skill — For jumping to sub-skill*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 15 s |
-  | 2 | 15 s |
-  | 3 | 15 s |
-  | 4 | 15 s |
-  | 5 | 15 s |
-  | 6 | 15 s |
-  | 7 | 15 s |
-  | 8 | 15 s |
-  | 9 | 15 s |
-  | 10 | 15 s |
-  | 11 | 15 s |
-  | 12 | 15 s |
+  duration: 15 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108001191` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `108001191` (ConfigTBuffElementParams) · time 15000, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attribute change - Tuning 2 attack increase — 8%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 8% |
-  | 2 | 15 s | 8% |
-  | 3 | 15 s | 8% |
-  | 4 | 15 s | 8% |
-  | 5 | 15 s | 8% |
-  | 6 | 15 s | 8% |
-  | 7 | 15 s | 8% |
-  | 8 | 15 s | 8% |
-  | 9 | 15 s | 8% |
-  | 10 | 15 s | 8% |
-  | 11 | 15 s | 8% |
-  | 12 | 15 s | 8% |
+  duration: 15 s · amount: 8% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108001280` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 1, frequency -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `108001280` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Cover, combineNumber 1, frequency -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -619,48 +489,22 @@ id `10800113` · JP 灼熱の炎舞 · internal 忒拉拉_天登
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ultimate Tuning Intensity increase — 15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 15 s |
-  | 2 | 15 s |
-  | 3 | 15 s |
-  | 4 | 15 s |
-  | 5 | 15 s |
-  | 6 | 15 s |
-  | 7 | 15 s |
-  | 8 | 15 s |
-  | 9 | 15 s |
-  | 10 | 15 s |
-  | 11 | 15 s |
-  | 12 | 15 s |
+  duration: 15 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108001269` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `108001269` (ConfigTBuffElementParams) · time 15000, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ultimate attribute Tuning Intensity increase — 20% for 15s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 20% |
-  | 2 | 15 s | 20% |
-  | 3 | 15 s | 20% |
-  | 4 | 15 s | 20% |
-  | 5 | 15 s | 20% |
-  | 6 | 15 s | 20% |
-  | 7 | 15 s | 20% |
-  | 8 | 15 s | 20% |
-  | 9 | 15 s | 20% |
-  | 10 | 15 s | 20% |
-  | 11 | 15 s | 20% |
-  | 12 | 15 s | 20% |
+  duration: 15 s · amount: 20% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108001270` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+  element `108001270` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, combineNumber -1, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -669,20 +513,7 @@ id `10800113` · JP 灼熱の炎舞 · internal 忒拉拉_天登
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ultimate Resonance consumption — Resonance Echo group consumption*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -743,20 +574,7 @@ id `10800113` · JP 灼熱の炎舞 · internal 忒拉拉_天登
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ultimate Resonance consumption — Resonance Echo group consumption*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1037,24 +855,11 @@ id `10800121` · JP 荒野の狼 · internal 入场技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -1111,20 +916,7 @@ id `10800121` · JP 荒野の狼 · internal 入场技能
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire Attribute Resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1137,24 +929,11 @@ id `10800121` · JP 荒野の狼 · internal 入场技能
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire Resonance ATK boost ATK boost — ATK boost*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 0.5% |
-  | 2 | -1 (as stored) | 0.5% |
-  | 3 | -1 (as stored) | 0.5% |
-  | 4 | -1 (as stored) | 0.5% |
-  | 5 | -1 (as stored) | 0.5% |
-  | 6 | -1 (as stored) | 0.5% |
-  | 7 | -1 (as stored) | 0.5% |
-  | 8 | -1 (as stored) | 0.5% |
-  | 9 | -1 (as stored) | 0.5% |
-  | 10 | -1 (as stored) | 0.5% |
-  | 11 | -1 (as stored) | 0.5% |
-  | 12 | -1 (as stored) | 0.5% |
+  duration: -1 (as stored) · amount: 0.5% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `151` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `151` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -1163,48 +942,22 @@ id `10800121` · JP 荒野の狼 · internal 入场技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): buff marker \| derived heavy attack jumps to sub-skill — For jumping to sub-skill*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 15 s |
-  | 2 | 15 s |
-  | 3 | 15 s |
-  | 4 | 15 s |
-  | 5 | 15 s |
-  | 6 | 15 s |
-  | 7 | 15 s |
-  | 8 | 15 s |
-  | 9 | 15 s |
-  | 10 | 15 s |
-  | 11 | 15 s |
-  | 12 | 15 s |
+  duration: 15 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108001191` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `108001191` (ConfigTBuffElementParams) · time 15000, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attribute change - Tuning 2 attack increase — 8%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 8% |
-  | 2 | 15 s | 8% |
-  | 3 | 15 s | 8% |
-  | 4 | 15 s | 8% |
-  | 5 | 15 s | 8% |
-  | 6 | 15 s | 8% |
-  | 7 | 15 s | 8% |
-  | 8 | 15 s | 8% |
-  | 9 | 15 s | 8% |
-  | 10 | 15 s | 8% |
-  | 11 | 15 s | 8% |
-  | 12 | 15 s | 8% |
+  duration: 15 s · amount: 8% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108001280` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 1, frequency -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `108001280` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Cover, combineNumber 1, frequency -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -1284,7 +1037,7 @@ When gaining "Burn", restores 3 own Star Apex Charge and gains "The Strongest Hu
   - then applies element `108001216`: **Sp** · re-apply: coexist (共存) — *Developer note (machine-translated): Passive 1 SP recovery — On gaining heavy attack derivative buff*
   - then applies element `108001212`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Passive 1 DEF increase — Passive skill 1*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1295,7 +1048,7 @@ When gaining "Burn", restores 3 own Star Apex Charge and gains "The Strongest Hu
 - **Sp** · re-apply: coexist (共存)
   *Developer note (machine-translated): Passive 1 SP recovery — On gaining heavy attack derivative buff*
 
-  duration: 1 · cooldown change (SetCoolDown): none
+  duration: none · cooldown change (SetCoolDown): 300%
 
   <details><summary>raw data</summary>
 
@@ -1308,22 +1061,22 @@ When gaining "Burn", restores 3 own Star Apex Charge and gains "The Strongest Hu
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive 1 DEF increase — Passive skill 1*
 
-  duration: 1
+  duration: 15 s
 
   <details><summary>raw data</summary>
 
-  element `108001212` (ConfigTBuffElementParams) · combineType Cover, combineNumber 1, elementType BuffElement
+  element `108001212` (ConfigTBuffElementParams) · time 15000, combineType Cover, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive 1 physical DEF increase — Attribute change base*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 30%
 
   <details><summary>raw data</summary>
 
-  element `108001213` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `108001213` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -1335,7 +1088,7 @@ When gaining "Burn", restores 3 own Star Apex Charge and gains "The Strongest Hu
   - condition 5 with param 10800105
   - then applies element `108001191`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): buff marker \| derived heavy attack jumps to sub-skill — For jumping to sub-skill*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1346,22 +1099,22 @@ When gaining "Burn", restores 3 own Star Apex Charge and gains "The Strongest Hu
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): buff marker \| derived heavy attack jumps to sub-skill — For jumping to sub-skill*
 
-  duration: 1
+  duration: 15 s
 
   <details><summary>raw data</summary>
 
-  element `108001191` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `108001191` (ConfigTBuffElementParams) · time 15000, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attribute change - Tuning 2 attack increase — 8%*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: 8%
 
   <details><summary>raw data</summary>
 
-  element `108001280` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 1, frequency -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `108001280` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Cover, combineNumber 1, frequency -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -1370,11 +1123,11 @@ When gaining "Burn", restores 3 own Star Apex Charge and gains "The Strongest Hu
 - **Track Group Select** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Track group selection - Tuning 0 mark*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `108001278` (ConfigTTrackGroupSelectElementParams) · combineType Cover, combineNumber 1, elementType TrackGroupSelectElement
+  element `108001278` (ConfigTTrackGroupSelectElementParams) · time -1, combineType Cover, combineNumber 1, elementType TrackGroupSelectElement
 
   </details>
 

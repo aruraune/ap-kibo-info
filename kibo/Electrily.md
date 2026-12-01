@@ -77,17 +77,11 @@ Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rat
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -152,30 +146,18 @@ Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rat
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -188,13 +170,7 @@ Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rat
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -209,13 +185,7 @@ Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rat
   - condition 10 with param 128
   - then applies element `500069012`: **MASTERY_INC flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Final] Increase Lightning-attribute characters' Overlimit Crit Rate - Attribute Change*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -236,7 +206,7 @@ Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rat
 
   <details><summary>raw data</summary>
 
-  element `500069012` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
+  element `500069012` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2061 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)`
 
@@ -255,17 +225,11 @@ Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rat
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Attack Boost*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 6% |
-  | 2 | 16 s | 6% |
-  | 3 | 16 s | 6% |
-  | 4 | 16 s | 6% |
-  | 5 | 16 s | 6% |
+  duration: 16 s · amount: 6% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500069006` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `500069006` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -375,13 +339,7 @@ Throws 1 lightning spear at the enemy, dealing Lightning DMG on hit and sticking
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[600073]>9,10000,0)`
   - then applies element `600075`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Final] Lightning element - universal paralysis buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -392,17 +350,11 @@ Throws 1 lightning spear at the enemy, dealing Lightning DMG on hit and sticking
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Lightning element - universal paralysis buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 9.5 s |
-  | 2 | 9.5 s |
-  | 3 | 9.5 s |
-  | 4 | 9.5 s |
-  | 5 | 9.5 s |
+  duration: 9.5 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600075` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 10, exitBattleClear True, elementType BuffElement
+  element `600075` (ConfigTBuffElementParams) · maxCount -1, time 9500, combineType Overlying, combineNumber 10, exitBattleClear True, elementType BuffElement
 
   </details>
 
@@ -410,13 +362,7 @@ Throws 1 lightning spear at the enemy, dealing Lightning DMG on hit and sticking
   *Developer note (machine-translated): [Final] Lightning element - universal paralysis buff - trigger*
   - then applies element `600071`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Final] Lightning element - universal paralysis buff - interrupt effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 9.5 s |
-  | 2 | 9.5 s |
-  | 3 | 9.5 s |
-  | 4 | 9.5 s |
-  | 5 | 9.5 s |
+  duration: 9.5 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -427,13 +373,7 @@ Throws 1 lightning spear at the enemy, dealing Lightning DMG on hit and sticking
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Lightning element - universal paralysis - clear stacked layers after trigger*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 11 s |
-  | 2 | 11 s |
-  | 3 | 11 s |
-  | 4 | 11 s |
-  | 5 | 11 s |
+  duration: 11 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -446,30 +386,18 @@ Throws 1 lightning spear at the enemy, dealing Lightning DMG on hit and sticking
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Lightning element - universal paralysis - for stacking*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 30 s |
-  | 2 | 30 s |
-  | 3 | 30 s |
-  | 4 | 30 s |
-  | 5 | 30 s |
+  duration: 30 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600073` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 10, exitBattleClear True, elementType BuffElement
+  element `600073` (ConfigTBuffElementParams) · maxCount -1, time 30000, combineType Overlying, combineNumber 10, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Lightning element - universal paralysis buff - interrupt effect*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 8% of current ATK[0] of self |
-  | 2 | none | 8% of current ATK[0] of self |
-  | 3 | none | 8% of current ATK[0] of self |
-  | 4 | none | 8% of current ATK[0] of self |
-  | 5 | none | 8% of current ATK[0] of self |
+  duration: none · damage: 8% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -664,7 +592,7 @@ Light Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -721,11 +649,11 @@ Increases Lightning DMG dealt by Lightning allies by 14%.
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Conductor — All Lightning-attribute characters and Kibo in the team gain 13% increased Lightning damage.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510130301` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510130301` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

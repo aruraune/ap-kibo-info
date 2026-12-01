@@ -23,7 +23,7 @@ Increases this Kibo's CRIT DMG by 30%.
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit DMG III — Crit DMG +30%*
 
-  duration: 1 · amount: none
+  duration: none · amount: 0.3
 
   <details><summary>raw data</summary>
 

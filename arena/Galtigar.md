@@ -23,7 +23,7 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ice Spike - Damage — 20% - Ice Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires an Ice Spear at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Ice Attribute) - Damage — 160% - Ice Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,11 +75,11 @@ Increases this Kibo's CRIT DMG and repeatedly attacks enemies, dealing Ice DMG.
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Crit DMG increased by 2 — Crit DMG increased by [9.18%] for 16s*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 4000
 
   <details><summary>raw data</summary>
 
-  element `500256013` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `500256013` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 11 `A`
 
@@ -90,7 +90,7 @@ Increases this Kibo's CRIT DMG and repeatedly attacks enemies, dealing Ice DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive - Galtigar Slash (Right 1) — 20%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 120% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -105,7 +105,7 @@ Increases this Kibo's CRIT DMG and repeatedly attacks enemies, dealing Ice DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive - Galtigar Slash (Left 2) — 20%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 150% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -120,7 +120,7 @@ Increases this Kibo's CRIT DMG and repeatedly attacks enemies, dealing Ice DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive - Galtigar Ice Fang — 20%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 185% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -135,7 +135,7 @@ Increases this Kibo's CRIT DMG and repeatedly attacks enemies, dealing Ice DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive - Galtigar Ice Surface Shatter — 20%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 205% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -170,7 +170,7 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
   - then applies element `50300007`: **Layer Control** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Final] Ice Attribute Generic - Inject 3 stacks of Freeze ailment accumulation*
   - then applies element `50300002`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Final] Ice Attribute Generic - Trigger on detecting Freeze ailment accumulation stacks*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -181,7 +181,7 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
 - **Layer Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Inject 3 stacks of Freeze ailment accumulation*
 
-  duration: 1
+  duration: none
 
   <details><summary>raw data</summary>
 
@@ -192,11 +192,11 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze ailment accumulation*
 
-  duration: 1
+  duration: 10 s
 
   <details><summary>raw data</summary>
 
-  element `50300001` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 10, elementType BuffElement
+  element `50300001` (ConfigTBuffElementParams) · maxCount -1, time 10000, combineType Overlying, combineNumber 10, elementType BuffElement
 
   </details>
 
@@ -206,7 +206,7 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[50300001]>9,10000,0)`
   - then applies element `50300003`: **Buff** · re-apply: mutually exclusive (互斥) — *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze buff - 3s - has floating text — Encapsulate buff icon, Freeze ailment cleanse, Freeze control effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -217,18 +217,18 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
 - **Buff** · re-apply: mutually exclusive (互斥)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze buff - 3s - has floating text — Encapsulate buff icon, Freeze ailment cleanse, Freeze control effect*
 
-  duration: 1
+  duration: 3 s
 
   <details><summary>raw data</summary>
 
-  element `50300003` (ConfigTBuffElementParams) · maxCount -1, combineType MutuallyExclusive, combineNumber 1, elementType BuffElement
+  element `50300003` (ConfigTBuffElementParams) · maxCount -1, time 3000, combineType MutuallyExclusive, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **Control** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze effect - 3s (has floating text)*
 
-  duration: 1
+  duration: 3 s
 
   <details><summary>raw data</summary>
 
@@ -241,7 +241,7 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Cleanse all + immunity to Freeze ailment accumulation*
 
-  duration: 1
+  duration: 4 s
 
   <details><summary>raw data</summary>
 

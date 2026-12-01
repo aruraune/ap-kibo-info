@@ -19,7 +19,7 @@ Increases Break Efficiency against bosses by 52%.
   - condition 2 with param 2
   - then applies element `533804002`: **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Toughness break efficiency against bosses +5%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -30,11 +30,11 @@ Increases Break Efficiency against bosses by 52%.
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Toughness break efficiency against bosses +5%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 500
 
   <details><summary>raw data</summary>
 
-  element `533804002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `533804002` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

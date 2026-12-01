@@ -108,13 +108,7 @@ Rams enemies ahead, dealing Water DMG and inflicting Taunt. Also increases Water
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Searock taunt — 10s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
-  | 2 | 10 s |
-  | 3 | 10 s |
-  | 4 | 10 s |
-  | 5 | 10 s |
+  duration: 10 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -127,30 +121,18 @@ Rams enemies ahead, dealing Water DMG and inflicting Taunt. Also increases Water
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512002` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512002` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Water attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -163,17 +145,11 @@ Rams enemies ahead, dealing Water DMG and inflicting Taunt. Also increases Water
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Water Ball damage amplification increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `854` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `854` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -182,30 +158,18 @@ Rams enemies ahead, dealing Water DMG and inflicting Taunt. Also increases Water
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -218,13 +182,7 @@ Rams enemies ahead, dealing Water DMG and inflicting Taunt. Also increases Water
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -247,7 +205,7 @@ Rams enemies ahead, dealing Water DMG and inflicting Taunt. Also increases Water
 
   <details><summary>raw data</summary>
 
-  element `500098015` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `500098015` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 2072 `F_MIN(B,(source.DEF[4]*A)/10000+H)/10000`
 
@@ -266,17 +224,11 @@ Rams enemies ahead, dealing Water DMG and inflicting Taunt. Also increases Water
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Searock - Water-attribute allies' DEF increased — Lasts 8s, increases 10%+5% of Searock's DEF*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 114.514 s | 500 + 114.4 × base DEF[4] of source% |
-  | 2 | 114.514 s | 500 + 114.4 × base DEF[4] of source% |
-  | 3 | 114.514 s | 500 + 114.4 × base DEF[4] of source% |
-  | 4 | 114.514 s | 500 + 114.4 × base DEF[4] of source% |
-  | 5 | 114.514 s | 500 + 114.4 × base DEF[4] of source% |
+  duration: 114.514 s · amount: 500 + 114.4 × base DEF[4] of source% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500098013` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `500098013` (ConfigTChangePropertyElementParams) · time 114514, combineType Cover, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 2052 `(source.DEF[4]*A)/10000+H`
 
@@ -354,17 +306,11 @@ Continuously fires a powerful jet of water forward, dealing Water DMG and increa
 - **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Water element resistance down 2 — Water element resistance down [9.00%], lasts 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | -900 |
-  | 2 | 16 s | -900 |
-  | 3 | 16 s | -900 |
-  | 4 | 16 s | -900 |
-  | 5 | 16 s | -900 |
+  duration: 16 s · amount: -900 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `540053` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `540053` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -503,18 +449,18 @@ Dismounts when used. Charges forward and rams enemies for up to {0} of ATK as Wa
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
-  element `512002` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512002` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Mount Skill Damage — 70%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 309.3% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -551,7 +497,7 @@ Water Element Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -636,11 +582,11 @@ Increases own DEF by 28%.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Rock Armor — Own Defense increases by 50%.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 28%
 
   <details><summary>raw data</summary>
 
-  element `510110701` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `510110701` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

@@ -97,24 +97,11 @@ id `10100312` · JP 花照る夜 · internal 寒悠悠_Skill3 技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Heavy attack two-fire mark*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101003238` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `101003238` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -171,48 +158,22 @@ id `10100312` · JP 花照る夜 · internal 寒悠悠_Skill3 技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Firework debuff (mark) — Lasts 8s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
-  | 2 | 10 s |
-  | 3 | 10 s |
-  | 4 | 10 s |
-  | 5 | 10 s |
-  | 6 | 10 s |
-  | 7 | 10 s |
-  | 8 | 10 s |
-  | 9 | 10 s |
-  | 10 | 10 s |
-  | 11 | 10 s |
-  | 12 | 10 s |
+  duration: 10 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101003079` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, frequency 1, exitBattleClear True, elementType BuffElement
+  element `101003079` (ConfigTBuffElementParams) · time 10000, combineType Cover, combineNumber -1, frequency 1, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 1 resistance-reduction mark — When the Tuning 1 mark is present, apply this mark to the enemy; duration follows the firework mark*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
-  | 2 | 10 s |
-  | 3 | 10 s |
-  | 4 | 10 s |
-  | 5 | 10 s |
-  | 6 | 10 s |
-  | 7 | 10 s |
-  | 8 | 10 s |
-  | 9 | 10 s |
-  | 10 | 10 s |
-  | 11 | 10 s |
-  | 12 | 10 s |
+  duration: 10 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101003213` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, frequency 1, exitBattleClear True, elementType BuffElement
+  element `101003213` (ConfigTBuffElementParams) · time 10000, combineType Cover, combineNumber -1, frequency 1, exitBattleClear True, elementType BuffElement
 
   </details>
 
@@ -269,20 +230,7 @@ id `10100312` · JP 花照る夜 · internal 寒悠悠_Skill3 技能
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire Attribute Resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -295,24 +243,11 @@ id `10100312` · JP 花照る夜 · internal 寒悠悠_Skill3 技能
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire Resonance ATK boost ATK boost — ATK boost*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 0.5% |
-  | 2 | -1 (as stored) | 0.5% |
-  | 3 | -1 (as stored) | 0.5% |
-  | 4 | -1 (as stored) | 0.5% |
-  | 5 | -1 (as stored) | 0.5% |
-  | 6 | -1 (as stored) | 0.5% |
-  | 7 | -1 (as stored) | 0.5% |
-  | 8 | -1 (as stored) | 0.5% |
-  | 9 | -1 (as stored) | 0.5% |
-  | 10 | -1 (as stored) | 0.5% |
-  | 11 | -1 (as stored) | 0.5% |
-  | 12 | -1 (as stored) | 0.5% |
+  duration: -1 (as stored) · amount: 0.5% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `151` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `151` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -321,24 +256,11 @@ id `10100312` · JP 花照る夜 · internal 寒悠悠_Skill3 技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -363,24 +285,11 @@ id `10100313` · JP 沐星雨 · internal 寒悠悠_Skill1 必杀技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -437,20 +346,7 @@ id `10100313` · JP 沐星雨 · internal 寒悠悠_Skill1 必杀技
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire Attribute Resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -463,24 +359,11 @@ id `10100313` · JP 沐星雨 · internal 寒悠悠_Skill1 必杀技
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire Resonance ATK boost ATK boost — ATK boost*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 0.5% |
-  | 2 | -1 (as stored) | 0.5% |
-  | 3 | -1 (as stored) | 0.5% |
-  | 4 | -1 (as stored) | 0.5% |
-  | 5 | -1 (as stored) | 0.5% |
-  | 6 | -1 (as stored) | 0.5% |
-  | 7 | -1 (as stored) | 0.5% |
-  | 8 | -1 (as stored) | 0.5% |
-  | 9 | -1 (as stored) | 0.5% |
-  | 10 | -1 (as stored) | 0.5% |
-  | 11 | -1 (as stored) | 0.5% |
-  | 12 | -1 (as stored) | 0.5% |
+  duration: -1 (as stored) · amount: 0.5% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `151` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `151` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -539,20 +422,7 @@ id `10100313` · JP 沐星雨 · internal 寒悠悠_Skill1 必杀技
 - **Layer Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mastery bonus injection inject 2 stacks — Inject 2 stacks*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -563,24 +433,11 @@ id `10100313` · JP 沐星雨 · internal 寒悠悠_Skill1 必杀技
 - **MASTERY +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Blazing] 8% tuning intensity — Max 2 stacks*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 8% |
-  | 2 | 24 s | 8% |
-  | 3 | 24 s | 8% |
-  | 4 | 24 s | 8% |
-  | 5 | 24 s | 8% |
-  | 6 | 24 s | 8% |
-  | 7 | 24 s | 8% |
-  | 8 | 24 s | 8% |
-  | 9 | 24 s | 8% |
-  | 10 | 24 s | 8% |
-  | 11 | 24 s | 8% |
-  | 12 | 24 s | 8% |
+  duration: 24 s · amount: 8% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101003205` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 2, frequency -1, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+  element `101003205` (ConfigTChangePropertyElementParams) · time 24000, combineType Overlying, combineNumber 2, frequency -1, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -589,48 +446,22 @@ id `10100313` · JP 沐星雨 · internal 寒悠悠_Skill1 必杀技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Buff: whole team tuning intensity +24% — Lasts 15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 15 s |
-  | 2 | 15 s |
-  | 3 | 15 s |
-  | 4 | 15 s |
-  | 5 | 15 s |
-  | 6 | 15 s |
-  | 7 | 15 s |
-  | 8 | 15 s |
-  | 9 | 15 s |
-  | 10 | 15 s |
-  | 11 | 15 s |
-  | 12 | 15 s |
+  duration: 15 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101003206` (ConfigTBuffElementParams) · combineType Cover, combineNumber 1, frequency 1, elementType BuffElement
+  element `101003206` (ConfigTBuffElementParams) · time 15000, combineType Cover, combineNumber 1, frequency 1, elementType BuffElement
 
   </details>
 
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attribute change: main controlled character tuning intensity +24% — 15s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 24% |
-  | 2 | 15 s | 24% |
-  | 3 | 15 s | 24% |
-  | 4 | 15 s | 24% |
-  | 5 | 15 s | 24% |
-  | 6 | 15 s | 24% |
-  | 7 | 15 s | 24% |
-  | 8 | 15 s | 24% |
-  | 9 | 15 s | 24% |
-  | 10 | 15 s | 24% |
-  | 11 | 15 s | 24% |
-  | 12 | 15 s | 24% |
+  duration: 15 s · amount: 24% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101003207` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, frequency -1, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+  element `101003207` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, combineNumber -1, frequency -1, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -639,24 +470,11 @@ id `10100313` · JP 沐星雨 · internal 寒悠悠_Skill1 必杀技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -783,20 +601,7 @@ id `10100322` · JP 風縛の煙 · internal 留场技
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Rope enemy grouping — On-field skill enemy grouping*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.2 s |
-  | 2 | 0.2 s |
-  | 3 | 0.2 s |
-  | 4 | 0.2 s |
-  | 5 | 0.2 s |
-  | 6 | 0.2 s |
-  | 7 | 0.2 s |
-  | 8 | 0.2 s |
-  | 9 | 0.2 s |
-  | 10 | 0.2 s |
-  | 11 | 0.2 s |
-  | 12 | 0.2 s |
+  duration: 0.2 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -807,20 +612,7 @@ id `10100322` · JP 風縛の煙 · internal 留场技
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire Attribute Resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -833,24 +625,11 @@ id `10100322` · JP 風縛の煙 · internal 留场技
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire Resonance ATK boost ATK boost — ATK boost*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 0.5% |
-  | 2 | -1 (as stored) | 0.5% |
-  | 3 | -1 (as stored) | 0.5% |
-  | 4 | -1 (as stored) | 0.5% |
-  | 5 | -1 (as stored) | 0.5% |
-  | 6 | -1 (as stored) | 0.5% |
-  | 7 | -1 (as stored) | 0.5% |
-  | 8 | -1 (as stored) | 0.5% |
-  | 9 | -1 (as stored) | 0.5% |
-  | 10 | -1 (as stored) | 0.5% |
-  | 11 | -1 (as stored) | 0.5% |
-  | 12 | -1 (as stored) | 0.5% |
+  duration: -1 (as stored) · amount: 0.5% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `151` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `151` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -871,11 +650,11 @@ After detonating "Blaze", deals 10% more Fire DMG for 24s. The effect carries ov
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Sustained Block] hit-targeting Buff marker*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
-  element `65` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `65` (ConfigTBuffElementParams) · time 100, combineType Cover, elementType BuffElement
 
   </details>
 

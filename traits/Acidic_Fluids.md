@@ -19,7 +19,7 @@ Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>7000,1,0)` = **29.99%** chance
   - then applies element `14004`: **Dot Damage** · re-apply: block (阻挡) — *Developer note (machine-translated): Dot damage generic curse*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -30,24 +30,25 @@ Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental
 - **Dot Damage** · re-apply: block (阻挡)
   *Developer note (machine-translated): Dot damage generic curse*
 
-  duration: 1 · damage: 10 s
+  duration: 10 s · damage per tick: 4% of current ATK[0] of self
+  ticks every 2 s
 
   <details><summary>raw data</summary>
 
-  element `14004` (ConfigTDotDamageElementParams) · combineType Block, combineNumber 1, snapshot True, exitBattleClear True, elementType DotDamageElement
+  element `14004` (ConfigTDotDamageElementParams) · dotTimeType LoopTimeEvent, timeInterval 2000, time 10000, combineType Block, combineNumber 1, snapshot True, exitBattleClear True, elementType DotDamageElement
 
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  damage per tick: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   </details>
 
 - **BREAK_VALUE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Reduce target's toughness by 100% of own toughness-break value per second*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -10000
 
   <details><summary>raw data</summary>
 
-  element `510131902` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, frequency 1, attributeID BREAK_VALUE, calculateType Extra, elementType ChangePropertyElement
+  element `510131902` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Cover, frequency 1, attributeID BREAK_VALUE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

@@ -23,11 +23,11 @@ Increases this Kibo's Energy recovery rate by 12.6%. This Factor has no effect i
 - **SPGETUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Energy Regen II — Energy Regen +15%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1500
 
   <details><summary>raw data</summary>
 
-  element `533029001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `533029001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

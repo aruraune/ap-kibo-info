@@ -63,30 +63,18 @@ Attacks enemies for Lightning DMG and grants all allies 1 Lightning Mark.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -99,13 +87,7 @@ Attacks enemies for Lightning DMG and grants all allies 1 Lightning Mark.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -118,30 +100,18 @@ Attacks enemies for Lightning DMG and grants all allies 1 Lightning Mark.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -154,17 +124,11 @@ Attacks enemies for Lightning DMG and grants all allies 1 Lightning Mark.
 - **CRI_DMG flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance Crit DMG increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `253` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `253` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -173,17 +137,11 @@ Attacks enemies for Lightning DMG and grants all allies 1 Lightning Mark.
 - **CRI flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance Crit Rate increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20 |
-  | 2 | -1 (as stored) | 20 |
-  | 3 | -1 (as stored) | 20 |
-  | 4 | -1 (as stored) | 20 |
-  | 5 | -1 (as stored) | 20 |
+  duration: -1 (as stored) · amount: 20 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `252` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `252` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -192,17 +150,11 @@ Attacks enemies for Lightning DMG and grants all allies 1 Lightning Mark.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -530,7 +482,7 @@ When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-e
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>8000,1,0)` = **19.99%** chance
   - then applies element `510120402`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): 20% chance to deal additional 10% ATK non-elemental damage*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -541,7 +493,7 @@ When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-e
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 20% chance to deal additional 10% ATK non-elemental damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 46% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 

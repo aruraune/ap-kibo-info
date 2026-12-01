@@ -77,30 +77,18 @@ Consumes 1 Wood Mark to gain "CRIT DMG Up (S)", increasing CRIT DMG. Also releas
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Consume 1 stack of Wood Tuning — 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -111,17 +99,11 @@ Consumes 1 Wood Mark to gain "CRIT DMG Up (S)", increasing CRIT DMG. Also releas
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [General] - Crit damage increased (small) — Kibo \| Crit damage increased by [4.5%], lasting 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 450 |
-  | 2 | 16 s | 450 |
-  | 3 | 16 s | 450 |
-  | 4 | 16 s | 450 |
-  | 5 | 16 s | 450 |
+  duration: 16 s · amount: 450 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `540014` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `540014` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 11 `A`
 
@@ -130,30 +112,18 @@ Consumes 1 Wood Mark to gain "CRIT DMG Up (S)", increasing CRIT DMG. Also releas
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -166,13 +136,7 @@ Consumes 1 Wood Mark to gain "CRIT DMG Up (S)", increasing CRIT DMG. Also releas
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -224,7 +188,7 @@ Consumes 1 Wood Mark to gain "CRIT DMG Up (S)", increasing CRIT DMG. Also releas
 
   <details><summary>raw data</summary>
 
-  element `500516004` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `500516004` (ConfigTChangePropertyElementParams) · time 3000, combineType Coexist, combineNumber -1, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -463,7 +427,7 @@ Wood Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -550,7 +514,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
   - then applies element `510151401`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*
   - then applies element `510151402`: **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Phantom — On entry, toughness break increased by 30% for 5s.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -561,11 +525,11 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 14%
 
   <details><summary>raw data</summary>
 
-  element `510151401` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `510151401` (ConfigTChangePropertyElementParams) · maxCount -1, time 16000, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -576,11 +540,11 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, toughness break increased by 30% for 5s.*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510151402` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `510151402` (ConfigTChangePropertyElementParams) · maxCount -1, time 16000, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

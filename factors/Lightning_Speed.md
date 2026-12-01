@@ -21,11 +21,11 @@ Increases this Kibo's ATK by 9% and Skill Cooldown Efficiency by 10%.
 - **CD_SKILL +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack +5%, Cooldown Reduction +5%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -10%
 
   <details><summary>raw data</summary>
 
-  element `533816001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CD_SKILL, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `533816001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID CD_SKILL, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

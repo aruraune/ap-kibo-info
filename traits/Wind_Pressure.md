@@ -20,7 +20,7 @@ After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and part
   - then applies element `510132202`: **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Self and partner gain minor Wind damage increase for 8s;*
   - then applies element `510132202`: **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Self and partner gain minor Wind damage increase for 8s;*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -31,11 +31,11 @@ After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and part
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Self and partner gain minor Wind damage increase for 8s;*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: 900
 
   <details><summary>raw data</summary>
 
-  element `510132202` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510132202` (ConfigTChangePropertyElementParams) · maxCount -1, time 8000, combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

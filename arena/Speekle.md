@@ -23,7 +23,7 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -77,7 +77,7 @@ Continuously restores HP to allied Kibo in the area. When the effect ends, resto
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Recovery — 10%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 28% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -93,7 +93,7 @@ Continuously restores HP to allied Kibo in the area. When the effect ends, resto
   *Developer note (machine-translated): [Arena] Exclusive 1 - Lowest HP ally recovery trigger*
   - then applies element `500367004`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Exclusive 1 - Final Recovery — 20%*
 
-  duration: 1
+  duration: none
 
   <details><summary>raw data</summary>
 
@@ -104,7 +104,7 @@ Continuously restores HP to allied Kibo in the area. When the effect ends, resto
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Final Recovery — 20%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 166% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -132,7 +132,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -143,11 +143,11 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -157,7 +157,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -168,7 +168,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -182,7 +182,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
   *Developer note (machine-translated): [Arena] Jingjingying - Add trigger on entry*
   - then applies element `510203676`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Jingjingying - HP recovery trigger*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -195,7 +195,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `510203675`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Sparklefly - Passive HP Regen*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -206,7 +206,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Sparklefly - Passive HP Regen*
 
-  duration: 1 · damage: none
+  duration: none · damage: 15% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -221,7 +221,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Jingjingying - Remove trigger on exit*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -232,11 +232,11 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
 - **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Sparklefly - Healing - The lower the HP, the higher the healing received*
 
-  duration: 1 · amount: 0.001 s
+  duration: 0.001 s · amount: `F_MIN(5000,(target.MAXHP[0]-target.CURRENT_HEALTH)/target.MAXHP[0]*6667)`
 
   <details><summary>raw data</summary>
 
-  element `510203672` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID SUFFER_HEALUP, calculateType Extra, checkType Away, elementType ChangePropertyElement
+  element `510203672` (ConfigTChangePropertyElementParams) · time 1, combineType Cover, combineNumber 1, frequency 1, attributeID SUFFER_HEALUP, calculateType Extra, checkType Away, elementType ChangePropertyElement
 
   amount: formula 241 `F_MIN(B,(target.MAXHP[0]-target.CURRENT_HEALTH)/target.MAXHP[0]*A)`
 

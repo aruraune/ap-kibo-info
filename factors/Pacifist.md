@@ -19,11 +19,11 @@ While at full HP, reduces this Kibo's CRIT Rate by 1.7%.
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor effect-No damage-Crit rate+X — Crimson*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -170
 
   <details><summary>raw data</summary>
 
-  element `53103502` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `53103502` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

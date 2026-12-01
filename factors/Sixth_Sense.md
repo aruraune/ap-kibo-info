@@ -17,11 +17,11 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Amplification +20% - Non-Elemental*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1200
 
   <details><summary>raw data</summary>
 
-  element `533807002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `533807002` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -32,11 +32,11 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Amplification +20% - Non-Elemental - Wind Element*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1200
 
   <details><summary>raw data</summary>
 
-  element `533807003` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `533807003` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -47,11 +47,11 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **EARTH_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Amplification +20% - Non-Elemental - Earth Element*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1200
 
   <details><summary>raw data</summary>
 
-  element `533807004` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `533807004` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -62,11 +62,11 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **WOOD_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Amplification +20% - Non-Elemental - Wood Element*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1200
 
   <details><summary>raw data</summary>
 
-  element `533807005` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `533807005` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -77,11 +77,11 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **ICE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Amplification +20% - Non-Elemental - Ice Element*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1200
 
   <details><summary>raw data</summary>
 
-  element `533807006` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `533807006` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -92,11 +92,11 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Amplification +20% - Non-Elemental - Water Element*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1200
 
   <details><summary>raw data</summary>
 
-  element `533807007` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `533807007` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -107,11 +107,11 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Amplification +20% - Non-Elemental - Lightning Element*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1200
 
   <details><summary>raw data</summary>
 
-  element `533807008` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `533807008` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -122,11 +122,11 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Amplification +20% - Non-Elemental - Light Element*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1200
 
   <details><summary>raw data</summary>
 
-  element `533807009` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `533807009` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -137,11 +137,11 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Amplification +20% - Non-Elemental - Dark Element*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 550
 
   <details><summary>raw data</summary>
 
-  element `533807010` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID DARK_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `533807010` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID DARK_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -152,11 +152,11 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **NORMAL_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Resistance +20% - Non-Elemental*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 550
 
   <details><summary>raw data</summary>
 
-  element `533807011` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID NORMAL_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `533807011` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID NORMAL_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -167,11 +167,11 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **FIRE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Resistance +20% - Fire Element*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 550
 
   <details><summary>raw data</summary>
 
-  element `533807012` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `533807012` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -182,11 +182,11 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Resistance +20% - Wind Element*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 550
 
   <details><summary>raw data</summary>
 
-  element `533807013` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `533807013` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -197,11 +197,11 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **EARTH_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Resistance +20% - Earth Element*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 550
 
   <details><summary>raw data</summary>
 
-  element `533807014` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID EARTH_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `533807014` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID EARTH_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -212,11 +212,11 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **WOOD_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team Kibo all-element damage reduction +2.6% - Wood Element*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 550
 
   <details><summary>raw data</summary>
 
-  element `533807015` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID WOOD_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `533807015` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID WOOD_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -227,11 +227,11 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Resistance +20% - Ice Element*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 550
 
   <details><summary>raw data</summary>
 
-  element `533807016` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID WATER_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `533807016` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID WATER_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -242,11 +242,11 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Resistance +20% - Water Element*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 550
 
   <details><summary>raw data</summary>
 
-  element `533807017` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID WATER_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `533807017` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID WATER_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -257,11 +257,11 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Resistance +20% - Lightning Element*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 550
 
   <details><summary>raw data</summary>
 
-  element `533807018` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `533807018` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -272,11 +272,11 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **LIGHT_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team Kibo all-element damage reduction +2.6% - Light Element*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 550
 
   <details><summary>raw data</summary>
 
-  element `533807019` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `533807019` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -287,11 +287,11 @@ Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG
 - **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team Kibo all-element damage reduction +2.6% - Dark Element*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 550
 
   <details><summary>raw data</summary>
 
-  element `533807020` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `533807020` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

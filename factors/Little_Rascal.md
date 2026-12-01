@@ -18,7 +18,7 @@ Every 10s, randomly applies a debuff to enemies for 16s: DEF -480, ATK -260, or 
   *Developer note (machine-translated): Mischief — Every 10s, randomly apply one debuff to the target: Defense -70; Attack -200; All-Type Damage Reduction -1.0%*
   - then applies element `533802005`: **Conditional Selection** · re-apply: coexist (共存) — *Developer note (machine-translated): Random trigger*
 
-  duration: 1
+  duration: none
 
   <details><summary>raw data</summary>
 
@@ -29,7 +29,7 @@ Every 10s, randomly applies a debuff to enemies for 16s: DEF -480, ATK -260, or 
 - **Conditional Selection** · re-apply: coexist (共存)
   *Developer note (machine-translated): Random trigger*
 
-  duration: 1
+  duration: 10 s
 
   <details><summary>raw data</summary>
 
@@ -42,11 +42,11 @@ Every 10s, randomly applies a debuff to enemies for 16s: DEF -480, ATK -260, or 
 - **DEF flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Physical defense - 70*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -70
 
   <details><summary>raw data</summary>
 
-  element `533802003` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID DEF, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `533802003` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, attributeID DEF, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -57,11 +57,11 @@ Every 10s, randomly applies a debuff to enemies for 16s: DEF -480, ATK -260, or 
 - **DEF flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Attack - 200*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -200
 
   <details><summary>raw data</summary>
 
-  element `533802004` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID DEF, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `533802004` (ConfigTChangePropertyElementParams) · time 10000, combineType Coexist, combineNumber -1, attributeID DEF, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

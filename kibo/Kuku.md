@@ -78,17 +78,11 @@ Continuously draws enemies in and deals Wind DMG.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -124,30 +118,18 @@ Continuously draws enemies in and deals Wind DMG.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -160,13 +142,7 @@ Continuously draws enemies in and deals Wind DMG.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -208,13 +184,7 @@ Continuously draws enemies in and deals Wind DMG.
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Kuku exclusive 1 - Windplay continuous pull*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.2 s |
-  | 2 | 0.2 s |
-  | 3 | 0.2 s |
-  | 4 | 0.2 s |
-  | 5 | 0.2 s |
+  duration: 0.2 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -454,7 +424,7 @@ Water Element Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -513,7 +483,7 @@ Gaining a Mark restores 1 Energy to this Kibo.
   - condition 8 with param 41
   - then applies element `510150202`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Restore 5 energy*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -524,7 +494,7 @@ Gaining a Mark restores 1 Energy to this Kibo.
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Restore 5 energy*
 
-  duration: 1 · cooldown change (SetCoolDown): none
+  duration: none · cooldown change (SetCoolDown): 100%
 
   <details><summary>raw data</summary>
 

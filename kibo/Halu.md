@@ -80,30 +80,18 @@ Attacks enemies for Wind DMG.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -116,13 +104,7 @@ Attacks enemies for Wind DMG.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -135,17 +117,11 @@ Attacks enemies for Wind DMG.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -181,13 +157,7 @@ Attacks enemies for Wind DMG.
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Phantomfly - deals Overlimit damage if Wind Tuning is present — 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -198,30 +168,18 @@ Attacks enemies for Wind DMG.
 - **Buff** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anemo overdrive — 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `799` (ConfigTBuffElementParams) · combineType Coexist, elementType BuffElement
+  element `799` (ConfigTBuffElementParams) · time 100, combineType Coexist, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anemo overdrive damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
+  duration: none · damage: `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` (all levels)
 
   <details><summary>raw data</summary>
 
@@ -234,13 +192,7 @@ Attacks enemies for Wind DMG.
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anemo overdrive energy recovery trigger*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -251,13 +203,7 @@ Attacks enemies for Wind DMG.
 - **Sp** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anemo overdrive energy recovery*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
+  duration: none · cooldown change (SetCoolDown): `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` (all levels)
 
   <details><summary>raw data</summary>
 
@@ -270,17 +216,11 @@ Attacks enemies for Wind DMG.
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive 1-Butterfly Phosphor Powder: adds crit — 8%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 8 |
-  | 2 | 15 s | 8 |
-  | 3 | 15 s | 8 |
-  | 4 | 15 s | 8 |
-  | 5 | 15 s | 8 |
+  duration: 15 s · amount: 8 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500043001` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `500043001` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, combineNumber 1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 230 `(self.CRI[0]*B)/10000+H`
 
@@ -542,7 +482,7 @@ Light Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -602,7 +542,7 @@ After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7
   - then applies element `510160102`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Kibo and partner character attack increased by 2%, stacks up to 6 times, lasts 30s.*
   - then applies element `510160102`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Kibo and partner character attack increased by 2%, stacks up to 6 times, lasts 30s.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -613,11 +553,11 @@ After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Kibo and partner character attack increased by 2%, stacks up to 6 times, lasts 30s.*
 
-  duration: 1 · amount: 30 s
+  duration: 30 s · amount: 1.7%
 
   <details><summary>raw data</summary>
 
-  element `510160102` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 6, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510160102` (ConfigTChangePropertyElementParams) · maxCount -1, time 30000, combineType Overlying, combineNumber 6, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

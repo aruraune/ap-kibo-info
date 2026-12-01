@@ -21,7 +21,7 @@ When a Kibo Special Skill hits an enemy, increases that enemy's Ice DMG Taken by
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `536014002`: **ICE_DEFENSE flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Skill damage applies Ice Element Resistance -50% to target*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -32,11 +32,11 @@ When a Kibo Special Skill hits an enemy, increases that enemy's Ice DMG Taken by
 - **ICE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Skill damage applies Ice Element Resistance -50% to target*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: -5000
 
   <details><summary>raw data</summary>
 
-  element `536014002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `536014002` (ConfigTChangePropertyElementParams) · maxCount -1, time 16000, combineType Cover, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

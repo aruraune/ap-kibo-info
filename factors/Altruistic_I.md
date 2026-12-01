@@ -24,7 +24,7 @@ When this Kibo uses its Kibo Special Skill, restores 1% of each ally's Max HP to
   - then applies element `532101002`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Restore 1% Max HP to all allies*
   - then applies element `532101002`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Restore 1% Max HP to all allies*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -35,7 +35,7 @@ When this Kibo uses its Kibo Special Skill, restores 1% of each ally's Max HP to
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Restore 1% Max HP to all allies*
 
-  duration: 1 · damage: none
+  duration: none · damage: 1% of current Max HP[0] of target
 
   <details><summary>raw data</summary>
 

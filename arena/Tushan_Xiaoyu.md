@@ -33,13 +33,7 @@ Fires a series of wind blades at the target, dealing Wind DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
-  | 2 | none | 20% of current ATK[0] of self |
-  | 3 | none | 20% of current ATK[0] of self |
-  | 4 | none | 20% of current ATK[0] of self |
-  | 5 | none | 20% of current ATK[0] of self |
+  duration: none · damage: 20% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -52,13 +46,7 @@ Fires a series of wind blades at the target, dealing Wind DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Final] Fireball-Damage — 20% - Fire attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
-  | 2 | none | 20% of current ATK[0] of self |
-  | 3 | none | 20% of current ATK[0] of self |
-  | 4 | none | 20% of current ATK[0] of self |
-  | 5 | none | 20% of current ATK[0] of self |
+  duration: none · damage: 20% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -91,13 +79,7 @@ id `5080051` · element Light
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
-  | 2 | none | 160% of current ATK[0] of self |
-  | 3 | none | 160% of current ATK[0] of self |
-  | 4 | none | 160% of current ATK[0] of self |
-  | 5 | none | 160% of current ATK[0] of self |
+  duration: none · damage: 160% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -142,30 +124,18 @@ Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wood-attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -178,17 +148,11 @@ Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants
 - **MASTERY_INC flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wood ball sustained overlimit crit increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20 |
-  | 2 | -1 (as stored) | 20 |
-  | 3 | -1 (as stored) | 20 |
-  | 4 | -1 (as stored) | 20 |
-  | 5 | -1 (as stored) | 20 |
+  duration: -1 (as stored) · amount: 20 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `554` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
+  element `554` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -197,17 +161,11 @@ Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Flattail - Crit rate boost Buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
-  | 2 | 16 s |
-  | 3 | 16 s |
-  | 4 | 16 s |
-  | 5 | 16 s |
+  duration: 16 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500259020` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500259020` (ConfigTBuffElementParams) · time 16000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -224,7 +182,7 @@ Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants
 
   <details><summary>raw data</summary>
 
-  element `500259021` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `500259021` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, combineNumber 1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2064 `F_MIN(B,(source.CRI[4]*A)/10000+H)`
 
@@ -243,30 +201,18 @@ Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -279,13 +225,7 @@ Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -335,11 +275,11 @@ id `51020259` · JP 特性 · internal 萝冠Ⅱ
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unity - Attack buff effect — Attack increased by 10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 10%
 
   <details><summary>raw data</summary>
 
-  element `510202603` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510202603` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -348,11 +288,11 @@ id `51020259` · JP 特性 · internal 萝冠Ⅱ
 - **MATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unity - Attack buff effect — Attack increased by 10%*
 
-  duration: 1 · amount: 1.5 s
+  duration: 1.5 s · amount: 10%
 
   <details><summary>raw data</summary>
 
-  element `510202604` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID MATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510202604` (ConfigTChangePropertyElementParams) · time 1500, combineType Cover, combineNumber 1, attributeID MATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -361,11 +301,11 @@ id `51020259` · JP 特性 · internal 萝冠Ⅱ
 - **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unity - Healing received buff effect — Healing received increased by 14%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 0.14
 
   <details><summary>raw data</summary>
 
-  element `510202605` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  element `510202605` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

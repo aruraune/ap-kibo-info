@@ -23,7 +23,7 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Fireball (Dark) - damage — 20% - Dark - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame bullet (Dark attribute) - damage — 160%-Dark attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,11 +75,11 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
 - **SPEED_RATIO flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mist - slow*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -2000
 
   <details><summary>raw data</summary>
 
-  element `500602020` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 1, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
+  element `500602020` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Cover, combineNumber 1, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -88,7 +88,7 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mist - Damage — 45.4%, five times total, 227 total*
 
-  duration: 1 · damage: none
+  duration: none · damage: 82% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -103,11 +103,11 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
 - **DARK_DEFENSE +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mimic Mist - Dark Resist Down*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -20%
 
   <details><summary>raw data</summary>
 
-  element `500602034` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID DARK_DEFENSE, calculateType Percentage, elementType ChangePropertyElement
+  element `500602034` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, combineNumber 1, attributeID DARK_DEFENSE, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -118,7 +118,7 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Mist - Burst Damage — 143%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 357% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -133,7 +133,7 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Rainel combo skill*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -149,7 +149,7 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
   - then applies element `500602023`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Mist - Burst Damage — 143%*
   - then applies element `500213016`: **Control** · re-apply: coexist (共存) — *Developer note (machine-translated): Gururu - stun - 5s*
 
-  duration: 1
+  duration: 0.3 s
 
   <details><summary>raw data</summary>
 
@@ -160,7 +160,7 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
 - **Control** · re-apply: coexist (共存)
   *Developer note (machine-translated): Gururu - stun - 5s*
 
-  duration: 1
+  duration: 5 s
 
   <details><summary>raw data</summary>
 
@@ -175,7 +175,7 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
   - condition 2 with param 500602026
   - then applies element `500602025`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - 5-stack mark*
 
-  duration: 1
+  duration: 0.3 s
 
   <details><summary>raw data</summary>
 
@@ -186,7 +186,7 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mist - 5-stack mark*
 
-  duration: 1
+  duration: 0.6 s
 
   <details><summary>raw data</summary>
 
@@ -199,7 +199,7 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mist - 4-stack mark*
 
-  duration: 1
+  duration: 0.6 s
 
   <details><summary>raw data</summary>
 
@@ -212,7 +212,7 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mist - 3-stack mark*
 
-  duration: 1
+  duration: 0.6 s
 
   <details><summary>raw data</summary>
 
@@ -225,7 +225,7 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mist - 2-stack mark*
 
-  duration: 1
+  duration: 0.6 s
 
   <details><summary>raw data</summary>
 
@@ -238,7 +238,7 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mist - 1-stack mark*
 
-  duration: 1
+  duration: 0.6 s
 
   <details><summary>raw data</summary>
 
@@ -253,7 +253,7 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
   - condition 2 with param 500602027
   - then applies element `500602026`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - 4-stack mark*
 
-  duration: 1
+  duration: 0.3 s
 
   <details><summary>raw data</summary>
 
@@ -266,7 +266,7 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
   - condition 2 with param 500602028
   - then applies element `500602027`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - 3-stack mark*
 
-  duration: 1
+  duration: 0.3 s
 
   <details><summary>raw data</summary>
 
@@ -279,7 +279,7 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
   - condition 2 with param 500602029
   - then applies element `500602028`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - 2-stack mark*
 
-  duration: 1
+  duration: 0.3 s
 
   <details><summary>raw data</summary>
 
@@ -292,7 +292,7 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
   - condition 2 with param 500602020
   - then applies element `500602029`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - 1-stack mark*
 
-  duration: 1
+  duration: 0.3 s
 
   <details><summary>raw data</summary>
 
@@ -317,7 +317,7 @@ While on-field, increases the DEF of allied Kibo on the field. When near death, 
   - then applies element `510602014`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Mimic - Energy on Death — Immediately gain 200 energy*
   - then applies element `510602014`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Mimic - Energy on Death — Immediately gain 200 energy*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -328,7 +328,7 @@ While on-field, increases the DEF of allied Kibo on the field. When near death, 
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mimic - Energy on Death — Immediately gain 200 energy*
 
-  duration: 1 · cooldown change (SetCoolDown): none
+  duration: none · cooldown change (SetCoolDown): 10000%
 
   <details><summary>raw data</summary>
 
@@ -343,7 +343,7 @@ While on-field, increases the DEF of allied Kibo on the field. When near death, 
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mimic - defense boost to allies in range — 10% defense*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -354,11 +354,11 @@ While on-field, increases the DEF of allied Kibo on the field. When near death, 
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mimic - Defense increase for allies within range — 10%*
 
-  duration: 1 · amount: 1 s
+  duration: 1 s · amount: 15%
 
   <details><summary>raw data</summary>
 
-  element `510468029` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `510468029` (ConfigTChangePropertyElementParams) · time 1000, combineType Cover, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

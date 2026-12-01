@@ -23,7 +23,7 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Increases this Kibo's CRIT Rate, then slashes ahead repeatedly, dealing Lightnin
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Spinning Slash Damage — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 135% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,7 +90,7 @@ Increases this Kibo's CRIT Rate, then slashes ahead repeatedly, dealing Lightnin
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Spinning Slash Damage — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 146% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -105,7 +105,7 @@ Increases this Kibo's CRIT Rate, then slashes ahead repeatedly, dealing Lightnin
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Spinning Slash Damage Final Hit — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 166% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -120,11 +120,11 @@ Increases this Kibo's CRIT Rate, then slashes ahead repeatedly, dealing Lightnin
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Chainsaw Mantis - Crit Rate Boost During Exclusive — 15%*
 
-  duration: 1 · amount: 4 s
+  duration: 4 s · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `500070011` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `500070011` (ConfigTChangePropertyElementParams) · time 4000, combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -154,7 +154,7 @@ This Kibo gains a shield when it lands a critical hit.
   *Developer note (machine-translated): [Arena] Chainsaw Mantis - crit trigger — Apply shield to self;*
   - then applies element `510200702`: **Shield** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Chainsaw Mantis - Trait Shield — 2% Max HP*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -165,7 +165,7 @@ This Kibo gains a shield when it lands a critical hit.
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Chainsaw Mantis - Trait Shield — 2% Max HP*
 
-  duration: 1 · shield: 10 s
+  duration: 10 s · shield: 8% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 

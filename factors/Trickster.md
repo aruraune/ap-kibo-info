@@ -21,7 +21,7 @@ When this Kibo deals DMG, has a 5% chance to reduce enemy DEF by 17% for 10s.
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>9500,1,0)` = **4.99%** chance
   - then applies element `536003002`: **DEF +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Defense decreases by 10%, lasts 10s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -32,11 +32,11 @@ When this Kibo deals DMG, has a 5% chance to reduce enemy DEF by 17% for 10s.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Defense decreases by 10%, lasts 10s*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -17%
 
   <details><summary>raw data</summary>
 
-  element `536003002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DEF, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `536003002` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Cover, attributeID DEF, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

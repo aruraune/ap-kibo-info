@@ -86,17 +86,11 @@ Attacks enemies for Earth DMG and increases all allies' DEF.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -132,13 +126,7 @@ Attacks enemies for Earth DMG and increases all allies' DEF.
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Displacement - Push Away*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -159,7 +147,7 @@ Attacks enemies for Earth DMG and increases all allies' DEF.
 
   <details><summary>raw data</summary>
 
-  element `500052010` (ConfigTChangePropertyElementParams) · combineType Cover, frequency 1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `500052010` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, frequency 1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 2073 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)/10000`
 
@@ -178,30 +166,18 @@ Attacks enemies for Earth DMG and increases all allies' DEF.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -214,13 +190,7 @@ Attacks enemies for Earth DMG and increases all allies' DEF.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -453,7 +423,7 @@ Earth Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -539,7 +509,7 @@ While above 80% HP, reduces DMG Taken by 60%.
   *Developer note (machine-translated): Layered Keratin — When HP is above 80%, Damage Reduction increased by 200%.*
   - chance roll: formula 222 `IF(self.CURRENT_HEALTH/self.MAXHP[0]>Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]>8000/10000,1,0)`
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -550,11 +520,11 @@ While above 80% HP, reduces DMG Taken by 60%.
 - **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Layered Keratin — When HP is above 80%, Damage Reduction increased by 200%.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 6000
 
   <details><summary>raw data</summary>
 
-  element `510110901` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, checkType Away, elementType ChangePropertyElement
+  element `510110901` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, checkType Away, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -567,7 +537,7 @@ While above 80% HP, reduces DMG Taken by 60%.
   - chance roll: formula 222 `IF(self.CURRENT_HEALTH/self.MAXHP[0]>Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]>8000/10000,1,0)`
   - then applies element `510110901`: **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Layered Keratin — When HP is above 80%, Damage Reduction increased by 200%.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -580,7 +550,7 @@ While above 80% HP, reduces DMG Taken by 60%.
   - chance roll: formula 211 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<8000/10000,1,0)`
   - then applies element `510110904`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): When HP is above 80%, damage reduction increased by 200%.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -591,7 +561,7 @@ While above 80% HP, reduces DMG Taken by 60%.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): When HP is above 80%, damage reduction increased by 200%.*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 

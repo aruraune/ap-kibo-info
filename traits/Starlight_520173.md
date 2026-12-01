@@ -17,11 +17,11 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Encapsulation — Contains 5 buffs*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520173006` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `520173006` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -32,7 +32,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
   - then applies element `520173031`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 2 — Attach tail effect*
   - then applies element `500118007`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive skill switches to tier 2 — Permanent*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -43,7 +43,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Clear effect — Charge 2 dispels Charge 1*
 
-  duration: 1
+  duration: 0.3 s
 
   <details><summary>raw data</summary>
 
@@ -56,62 +56,62 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 1 — Attach trail effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520173026` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520173026` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 1 — Hang bell effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520173028` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `520173028` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 1 — Attach tail effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520173029` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `520173029` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 2 — Hang bell effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520173030` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `520173030` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 2 — Attach tail effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520173031` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `520173031` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive skill switches to tier 2 — Permanent*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -126,7 +126,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
   - then applies element `520173033`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 3 — Attach tail effect*
   - then applies element `500118008`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive skill switches to tier 3 — Permanent*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -137,18 +137,18 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 3 — Hang bell effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520173032` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `520173032` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Clear effect — Charge 3 dispels Charge 2*
 
-  duration: 1
+  duration: 0.3 s
 
   <details><summary>raw data</summary>
 
@@ -161,18 +161,18 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 3 — Attach tail effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520173033` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `520173033` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive skill switches to tier 3 — Permanent*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 

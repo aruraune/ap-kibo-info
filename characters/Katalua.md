@@ -79,24 +79,11 @@ id `10800501` · JP 堅盾乱打 · internal 卡塔露_普通攻击
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -173,120 +160,55 @@ id `10800512` · JP 隠れ身の猛攻 · internal 卡塔露_炎舞
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - impact short — L2, about 1.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 3 s |
-  | 2 | 3 s |
-  | 3 | 3 s |
-  | 4 | 3 s |
-  | 5 | 3 s |
-  | 6 | 3 s |
-  | 7 | 3 s |
-  | 8 | 3 s |
-  | 9 | 3 s |
-  | 10 | 3 s |
-  | 11 | 3 s |
-  | 12 | 3 s |
+  duration: 3 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510005` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510005` (ConfigTBuffElementParams) · time 3000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - knockdown — L2, about 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510006` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510006` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -343,20 +265,7 @@ id `10800512` · JP 隠れ身の猛攻 · internal 卡塔露_炎舞
 - **Consume Pack** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trigger 1 time Earth or Fire overdrive — Can only trigger with a shield*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -367,20 +276,7 @@ id `10800512` · JP 隠れ身の猛攻 · internal 卡塔露_炎舞
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth Attribute Resonance - Main Body*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -393,24 +289,11 @@ id `10800512` · JP 隠れ身の猛攻 · internal 卡塔露_炎舞
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth break efficiency increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 60 |
-  | 2 | -1 (as stored) | 60 |
-  | 3 | -1 (as stored) | 60 |
-  | 4 | -1 (as stored) | 60 |
-  | 5 | -1 (as stored) | 60 |
-  | 6 | -1 (as stored) | 60 |
-  | 7 | -1 (as stored) | 60 |
-  | 8 | -1 (as stored) | 60 |
-  | 9 | -1 (as stored) | 60 |
-  | 10 | -1 (as stored) | 60 |
-  | 11 | -1 (as stored) | 60 |
-  | 12 | -1 (as stored) | 60 |
+  duration: -1 (as stored) · amount: 60 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `654` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+  element `654` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -587,24 +470,11 @@ id `10800513` · JP 角曲がりの意志 · internal 卡塔露_天登
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -661,20 +531,7 @@ id `10800513` · JP 角曲がりの意志 · internal 卡塔露_天登
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth Attribute Resonance - Main Body*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -687,24 +544,11 @@ id `10800513` · JP 角曲がりの意志 · internal 卡塔露_天登
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth break efficiency increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 60 |
-  | 2 | -1 (as stored) | 60 |
-  | 3 | -1 (as stored) | 60 |
-  | 4 | -1 (as stored) | 60 |
-  | 5 | -1 (as stored) | 60 |
-  | 6 | -1 (as stored) | 60 |
-  | 7 | -1 (as stored) | 60 |
-  | 8 | -1 (as stored) | 60 |
-  | 9 | -1 (as stored) | 60 |
-  | 10 | -1 (as stored) | 60 |
-  | 11 | -1 (as stored) | 60 |
-  | 12 | -1 (as stored) | 60 |
+  duration: -1 (as stored) · amount: 60 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `654` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+  element `654` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -713,120 +557,55 @@ id `10800513` · JP 角曲がりの意志 · internal 卡塔露_天登
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Shield added by Ultimate (different shields based on tuning level)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.05 s |
-  | 2 | 0.05 s |
-  | 3 | 0.05 s |
-  | 4 | 0.05 s |
-  | 5 | 0.05 s |
-  | 6 | 0.05 s |
-  | 7 | 0.05 s |
-  | 8 | 0.05 s |
-  | 9 | 0.05 s |
-  | 10 | 0.05 s |
-  | 11 | 0.05 s |
-  | 12 | 0.05 s |
+  duration: 0.05 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108005425` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `108005425` (ConfigTBuffElementParams) · time 50, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Empty buff indicating shield gained*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.05 s |
-  | 2 | 0.05 s |
-  | 3 | 0.05 s |
-  | 4 | 0.05 s |
-  | 5 | 0.05 s |
-  | 6 | 0.05 s |
-  | 7 | 0.05 s |
-  | 8 | 0.05 s |
-  | 9 | 0.05 s |
-  | 10 | 0.05 s |
-  | 11 | 0.05 s |
-  | 12 | 0.05 s |
+  duration: 0.05 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108005428` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `108005428` (ConfigTBuffElementParams) · time 50, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - medium hit — L3, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510009` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510009` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -903,48 +682,22 @@ id `10800522` · JP 不屈の信念 · internal 卡塔露_猛攻
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): (Tuning 0-5 active) Add ATK based on DEF stat, inherited by main control*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108005438` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `108005438` (ConfigTBuffElementParams) · time 24000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **ATK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): (Tuning 0-5 active) Add ATK based on DEF stat*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20% of base DEF[4] of source |
-  | 2 | -1 (as stored) | 20% of base DEF[4] of source |
-  | 3 | -1 (as stored) | 20% of base DEF[4] of source |
-  | 4 | -1 (as stored) | 20% of base DEF[4] of source |
-  | 5 | -1 (as stored) | 20% of base DEF[4] of source |
-  | 6 | -1 (as stored) | 20% of base DEF[4] of source |
-  | 7 | -1 (as stored) | 20% of base DEF[4] of source |
-  | 8 | -1 (as stored) | 20% of base DEF[4] of source |
-  | 9 | -1 (as stored) | 20% of base DEF[4] of source |
-  | 10 | -1 (as stored) | 20% of base DEF[4] of source |
-  | 11 | -1 (as stored) | 20% of base DEF[4] of source |
-  | 12 | -1 (as stored) | 20% of base DEF[4] of source |
+  duration: -1 (as stored) · amount: 20% of base DEF[4] of source (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108005150` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID ATK, calculateType Extra, elementType ChangePropertyElement
+  element `108005150` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID ATK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2052 `(source.DEF[4]*A)/10000+H`
 
@@ -953,48 +706,22 @@ id `10800522` · JP 不屈の信念 · internal 卡塔露_猛攻
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 6- Add ATK based on DEF stat (inherited by main control)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108005439` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `108005439` (ConfigTBuffElementParams) · time 24000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **ATK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 6- Add ATK based on DEF stat*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40% of base DEF[4] of source |
-  | 2 | -1 (as stored) | 40% of base DEF[4] of source |
-  | 3 | -1 (as stored) | 40% of base DEF[4] of source |
-  | 4 | -1 (as stored) | 40% of base DEF[4] of source |
-  | 5 | -1 (as stored) | 40% of base DEF[4] of source |
-  | 6 | -1 (as stored) | 40% of base DEF[4] of source |
-  | 7 | -1 (as stored) | 40% of base DEF[4] of source |
-  | 8 | -1 (as stored) | 40% of base DEF[4] of source |
-  | 9 | -1 (as stored) | 40% of base DEF[4] of source |
-  | 10 | -1 (as stored) | 40% of base DEF[4] of source |
-  | 11 | -1 (as stored) | 40% of base DEF[4] of source |
-  | 12 | -1 (as stored) | 40% of base DEF[4] of source |
+  duration: -1 (as stored) · amount: 40% of base DEF[4] of source (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108005422` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID ATK, calculateType Extra, elementType ChangePropertyElement
+  element `108005422` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, attributeID ATK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2052 `(source.DEF[4]*A)/10000+H`
 
@@ -1023,7 +750,7 @@ When gaining a shield from own Charged Attack, Perfect Guard, or Star Apex Ultim
   - condition 7 with param 108005428
   - then applies element `108005180`: **Sp** · re-apply: coexist (共存) — *Developer note (machine-translated): Reduce skill CD by 1s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1034,7 +761,7 @@ When gaining a shield from own Charged Attack, Perfect Guard, or Star Apex Ultim
 - **Sp** · re-apply: coexist (共存)
   *Developer note (machine-translated): Reduce skill CD by 1s*
 
-  duration: 1 · cooldown change (SetCoolDown): none
+  duration: none · cooldown change (SetCoolDown): -100%
 
   <details><summary>raw data</summary>
 
@@ -1051,7 +778,7 @@ When gaining a shield from own Charged Attack, Perfect Guard, or Star Apex Ultim
   - chance roll: formula 107216 `IF(sourceplayer.ELEMENT_LAYERS[M]+sourceplayer.ELEMENT_LAYERS[N]+sourceplayer.ELEMENT_LAYERS[O]+sourceplayer.ELEMENT_LAYERS[P]>=1,1,0)` → `IF(sourceplayer.ELEMENT_LAYERS[108005151]+sourceplayer.ELEMENT_LAYERS[108005401]+sourceplayer.ELEMENT_LAYERS[108005160]+sourceplayer.ELEMENT_LAYERS[108005402]>=1,1,0)`
   - then applies element `108005440`: **Track Group Select** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Track group selection*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1062,11 +789,11 @@ When gaining a shield from own Charged Attack, Perfect Guard, or Star Apex Ultim
 - **Track Group Select** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Track group selection*
 
-  duration: 1
+  duration: 0.05 s
 
   <details><summary>raw data</summary>
 
-  element `108005440` (ConfigTTrackGroupSelectElementParams) · combineType Cover, elementType TrackGroupSelectElement
+  element `108005440` (ConfigTTrackGroupSelectElementParams) · time 50, combineType Cover, elementType TrackGroupSelectElement
 
   </details>
 
@@ -1077,7 +804,7 @@ When gaining a shield from own Charged Attack, Perfect Guard, or Star Apex Ultim
   - chance roll: formula 107216 `IF(sourceplayer.ELEMENT_LAYERS[M]+sourceplayer.ELEMENT_LAYERS[N]+sourceplayer.ELEMENT_LAYERS[O]+sourceplayer.ELEMENT_LAYERS[P]>=1,1,0)` → `IF(sourceplayer.ELEMENT_LAYERS[108005151]+sourceplayer.ELEMENT_LAYERS[108005401]+sourceplayer.ELEMENT_LAYERS[108005160]+sourceplayer.ELEMENT_LAYERS[108005402]>=1,1,0)`
   - then applies element `108005442`: **Track Group Select** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Track group selection*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1088,33 +815,33 @@ When gaining a shield from own Charged Attack, Perfect Guard, or Star Apex Ultim
 - **Track Group Select** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Track group selection*
 
-  duration: 1
+  duration: 0.05 s
 
   <details><summary>raw data</summary>
 
-  element `108005442` (ConfigTTrackGroupSelectElementParams) · combineType Cover, elementType TrackGroupSelectElement
+  element `108005442` (ConfigTTrackGroupSelectElementParams) · time 50, combineType Cover, elementType TrackGroupSelectElement
 
   </details>
 
 - **Track Group Select** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Track group selection (passive permanent)*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `108005444` (ConfigTTrackGroupSelectElementParams) · combineType Cover, elementType TrackGroupSelectElement
+  element `108005444` (ConfigTTrackGroupSelectElementParams) · time -1, combineType Cover, elementType TrackGroupSelectElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Sustained Block] hit-targeting Buff marker*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
-  element `65` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `65` (ConfigTBuffElementParams) · time 100, combineType Cover, elementType BuffElement
 
   </details>
 

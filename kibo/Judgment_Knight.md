@@ -25,22 +25,22 @@ id `50026401` · element Water Attribute
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - sports meet - large AOE (radius 6-15m) — L3 0.5s*
 
-  duration: 1
+  duration: 3 s
 
   <details><summary>raw data</summary>
 
-  element `511005` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `511005` (ConfigTBuffElementParams) · time 3000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Water element resistance down 2 — Water element resistance down [9.00%], lasts 16s*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: -900
 
   <details><summary>raw data</summary>
 
-  element `540053` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `540053` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -49,7 +49,7 @@ id `50026401` · element Water Attribute
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water Dragon Torrent - Damage - Ranged Knockback*
 
-  duration: 1 · damage: none
+  duration: none · damage: 200% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -64,7 +64,7 @@ id `50026401` · element Water Attribute
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water Dragon Torrent - Damage - Knockback*
 
-  duration: 1 · damage: none
+  duration: none · damage: 200% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -82,7 +82,7 @@ id `50026401` · element Water Attribute
   - condition 13 with param 500026037
   - then applies element `500264011`: **ATK +%** · re-apply: coexist (共存) — *Developer note (machine-translated): Attack up 50%*
 
-  duration: 1
+  duration: 2 s
 
   <details><summary>raw data</summary>
 
@@ -93,11 +93,11 @@ id `50026401` · element Water Attribute
 - **ATK +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Attack up 50%*
 
-  duration: 1 · amount: 2 s
+  duration: 2 s · amount: 50%
 
   <details><summary>raw data</summary>
 
-  element `500264011` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `500264011` (ConfigTChangePropertyElementParams) · time 2000, combineType Coexist, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -106,7 +106,7 @@ id `50026401` · element Water Attribute
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mark element — No effect*
 
-  duration: 1
+  duration: 2 s
 
   <details><summary>raw data</summary>
 
@@ -117,11 +117,11 @@ id `50026401` · element Water Attribute
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit rate up 3 — Crit rate up [5%], lasts 16s*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 500
 
   <details><summary>raw data</summary>
 
-  element `540013` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `540013` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 11 `A`
 
@@ -130,11 +130,11 @@ id `50026401` · element Water Attribute
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Water element damage bonus up 2 — Water element damage up [9.0%], lasts 16s*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 900
 
   <details><summary>raw data</summary>
 
-  element `540019` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `540019` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -143,18 +143,18 @@ id `50026401` · element Water Attribute
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -167,7 +167,7 @@ id `50026401` · element Water Attribute
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -180,7 +180,7 @@ id `50026401` · element Water Attribute
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water Dragon Torrent - damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 4.12% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -193,7 +193,7 @@ id `50026401` · element Water Attribute
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water Dragon Torrent - Damage - Ranged Knockback*
 
-  duration: 1 · damage: none
+  duration: none · damage: 200% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -208,7 +208,7 @@ id `50026401` · element Water Attribute
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water Dragon Torrent - Damage - Knockback*
 
-  duration: 1 · damage: none
+  duration: none · damage: 200% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -223,7 +223,7 @@ id `50026401` · element Water Attribute
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Novice guide removed*
 
-  duration: 1
+  duration: 0.2 s
 
   <details><summary>raw data</summary>
 
@@ -236,7 +236,7 @@ id `50026401` · element Water Attribute
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Novice guide ultimate sub-skill switch — Switch sub-skill*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -277,7 +277,7 @@ Fires a bubble at the target, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Deprecated] Bubble Attack - Damage — 17%-Water attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 17% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -318,13 +318,7 @@ Fires a homing water orb at the target. It explodes on hit, dealing Water DMG to
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Deprecated] Burst Water Ball - Damage — 35%-Water attribute-Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
-  | 2 | none | 35% of current ATK[0] of self |
-  | 3 | none | 35% of current ATK[0] of self |
-  | 4 | none | 35% of current ATK[0] of self |
-  | 5 | none | 35% of current ATK[0] of self |
+  duration: none · damage: 35% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -337,13 +331,7 @@ Fires a homing water orb at the target. It explodes on hit, dealing Water DMG to
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Water Attribute) - Damage — 160% - Water Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 160% of current ATK[0] of self |
-  | 2 | none | 160% of current ATK[0] of self |
-  | 3 | none | 160% of current ATK[0] of self |
-  | 4 | none | 160% of current ATK[0] of self |
-  | 5 | none | 160% of current ATK[0] of self |
+  duration: none · damage: 160% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -386,7 +374,7 @@ id `50026403` · element Water Attribute
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Pet] Spirit Dragon - Combo Skill (Break) Damage — 10%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 200% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -401,7 +389,7 @@ id `50026403` · element Water Attribute
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Remove block character switch — Remove block character switch*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
@@ -414,7 +402,7 @@ id `50026403` · element Water Attribute
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Prologue Chimera generic block character switch — 1*
 
-  duration: 1
+  duration: 800 s
 
   <details><summary>raw data</summary>
 
@@ -449,7 +437,7 @@ Light Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 

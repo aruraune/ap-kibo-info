@@ -23,7 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,18 +75,18 @@ Fires 3 Spiral Wind Blades that repeatedly attack the same enemy, dealing Wind D
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -99,7 +99,7 @@ Fires 3 Spiral Wind Blades that repeatedly attack the same enemy, dealing Wind D
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -112,7 +112,7 @@ Fires 3 Spiral Wind Blades that repeatedly attack the same enemy, dealing Wind D
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Schnelf - Exclusive 2 - Wolf Wind Blade — Damage base*
 
-  duration: 1 · damage: none
+  duration: none · damage: 53% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -145,7 +145,7 @@ After an allied Kibo uses a Kibo Special Skill, this Kibo's next Kibo Special Sk
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Swift Wolf - Wolf Pack - immune to own ultimate triggering wind blades*
 
-  duration: 1
+  duration: 5 s
 
   <details><summary>raw data</summary>
 
@@ -160,7 +160,7 @@ After an allied Kibo uses a Kibo Special Skill, this Kibo's next Kibo Special Sk
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `510200012`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Swift Wolf - Wolf Pack - next ultimate fires extra wind blades*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -171,11 +171,11 @@ After an allied Kibo uses a Kibo Special Skill, this Kibo's next Kibo Special Sk
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Swift Wolf - Wolf Pack - next ultimate fires extra wind blades*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `510200012` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 3, elementType BuffElement
+  element `510200012` (ConfigTBuffElementParams) · time -1, combineType Overlying, combineNumber 3, elementType BuffElement
 
   </details>
 
@@ -184,7 +184,7 @@ After an allied Kibo uses a Kibo Special Skill, this Kibo's next Kibo Special Sk
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `510200019`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Swift Wolf - Wolf Pack - clear Wolf Pack buff*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -195,7 +195,7 @@ After an allied Kibo uses a Kibo Special Skill, this Kibo's next Kibo Special Sk
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Swift Wolf - Wolf Pack - clear Wolf Pack buff*
 
-  duration: 1
+  duration: 0.01 s
 
   <details><summary>raw data</summary>
 
@@ -212,7 +212,7 @@ After an allied Kibo uses a Kibo Special Skill, this Kibo's next Kibo Special Sk
   - chance roll: formula 101000 `IF(target.ELEMENT_LAYERS[M]=I,T,F)` → `IF(target.ELEMENT_LAYERS[510200012]=1,1,0)`
   - then applies element `510200012`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Swift Wolf - Wolf Pack - next ultimate fires extra wind blades*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -227,7 +227,7 @@ After an allied Kibo uses a Kibo Special Skill, this Kibo's next Kibo Special Sk
   - chance roll: formula 101000 `IF(target.ELEMENT_LAYERS[M]=I,T,F)` → `IF(target.ELEMENT_LAYERS[510200012]=2,1,0)`
   - then applies element `510200012`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Swift Wolf - Wolf Pack - next ultimate fires extra wind blades*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -242,7 +242,7 @@ After an allied Kibo uses a Kibo Special Skill, this Kibo's next Kibo Special Sk
   - chance roll: formula 101000 `IF(target.ELEMENT_LAYERS[M]=I,T,F)` → `IF(target.ELEMENT_LAYERS[510200012]=3,1,0)`
   - then applies element `510200012`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Swift Wolf - Wolf Pack - next ultimate fires extra wind blades*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -253,7 +253,7 @@ After an allied Kibo uses a Kibo Special Skill, this Kibo's next Kibo Special Sk
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Schnelf - Wolf Pack - Wind Blade Damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 30% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -268,7 +268,7 @@ After an allied Kibo uses a Kibo Special Skill, this Kibo's next Kibo Special Sk
 - **Change Lock Target** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bully the Weak — Change targeting - lowest HP*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -281,11 +281,11 @@ After an allied Kibo uses a Kibo Special Skill, this Kibo's next Kibo Special Sk
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): HP decreases by 30%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -30%
 
   <details><summary>raw data</summary>
 
-  element `5102101` (ConfigTChangePropertyElementParams) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  element `5102101` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -294,11 +294,11 @@ After an allied Kibo uses a Kibo Special Skill, this Kibo's next Kibo Special Sk
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bully the Weak - damage increase — 80%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 8000
 
   <details><summary>raw data</summary>
 
-  element `51020000` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID SHOOT_DMGUP, calculateType Extra, checkType Away, elementType ChangePropertyElement
+  element `51020000` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID SHOOT_DMGUP, calculateType Extra, checkType Away, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

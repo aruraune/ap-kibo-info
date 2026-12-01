@@ -21,11 +21,11 @@ Increases the CRIT Rate of this Kibo's Kibo Special Skill by 15%.
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack - Edge II — [Class Factor] Crit rate of skill damage increased by 6%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1500
 
   <details><summary>raw data</summary>
 
-  element `532039001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, checkType Away, elementType ChangePropertyElement
+  element `532039001` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID CRI, calculateType Extra, checkType Away, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

@@ -21,7 +21,7 @@ When gaining a Lightning Mark, increases this Kibo's ATK by 13.5% for 16s.
   - condition 13 with param 250
   - then applies element `536016001`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Electromagnetic Storm — Overlimit CRIT of Lightning elemental damage +20%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -32,11 +32,11 @@ When gaining a Lightning Mark, increases this Kibo's ATK by 13.5% for 16s.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Electromagnetic Storm — Overlimit CRIT of Lightning elemental damage +20%*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 13.5%
 
   <details><summary>raw data</summary>
 
-  element `536016001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `536016001` (ConfigTChangePropertyElementParams) · maxCount -1, time 16000, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

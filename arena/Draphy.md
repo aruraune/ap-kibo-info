@@ -23,7 +23,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Final] Fireball-Damage — 20% - Fire attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -36,7 +36,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Scatter - damage — 17%-Fire attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 17% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -49,11 +49,11 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn buff*
 
-  duration: 1
+  duration: 6 s
 
   <details><summary>raw data</summary>
 
-  element `51000117` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 3, elementType BuffElement
+  element `51000117` (ConfigTBuffElementParams) · time 6000, combineType Overlying, combineNumber 3, elementType BuffElement
 
   </details>
 
@@ -61,7 +61,7 @@ Launches a small homing Fireball that deals Fire DMG.
   *Developer note (machine-translated): [Final] Flame Scatter - Burn - Damage Trigger — Triggers every 0.5s*
   - then applies element `51000108`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
-  duration: 1
+  duration: 6 s
 
   <details><summary>raw data</summary>
 
@@ -72,7 +72,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
-  duration: 1 · damage: none
+  duration: none · damage: 10% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -105,7 +105,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -118,7 +118,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Barrage - Damage — 35% - fire attribute - magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -151,7 +151,7 @@ Hits enemies repeatedly, dealing Fire DMG. Enhances this skill once "Ragefire" r
 - **Layer Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Max HP buff based on Dragon Rage stacks*
 
-  duration: 1
+  duration: none
 
   <details><summary>raw data</summary>
 
@@ -162,22 +162,22 @@ Hits enemies repeatedly, dealing Fire DMG. Enhances this skill once "Ragefire" r
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Drablaze - Dragon Rage to HP conversion boost*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `510207669` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 200, elementType BuffElement
+  element `510207669` (ConfigTBuffElementParams) · time -1, combineType Overlying, combineNumber 200, elementType BuffElement
 
   </details>
 
 - **MAXHP +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Drablaze - Dragon Rage - HP boost — Per stack*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1.5%
 
   <details><summary>raw data</summary>
 
-  element `510207668` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 200, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  element `510207668` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 200, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -186,7 +186,7 @@ Hits enemies repeatedly, dealing Fire DMG. Enhances this skill once "Ragefire" r
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Drablaze - Remove Dragon Rage*
 
-  duration: 1
+  duration: 3 s
 
   <details><summary>raw data</summary>
 
@@ -199,18 +199,18 @@ Hits enemies repeatedly, dealing Fire DMG. Enhances this skill once "Ragefire" r
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Drablaze - Dragon Rage*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `510207662` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 999, elementType BuffElement
+  element `510207662` (ConfigTBuffElementParams) · time -1, combineType Overlying, combineNumber 999, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flamethrower Damage — 20% Max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: 7.2% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 
@@ -225,7 +225,7 @@ Hits enemies repeatedly, dealing Fire DMG. Enhances this skill once "Ragefire" r
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Explosion - Damage — 11% Max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: 14% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 
@@ -240,7 +240,7 @@ Hits enemies repeatedly, dealing Fire DMG. Enhances this skill once "Ragefire" r
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Explosion - Damage (Enhanced True Damage) — Due to functional limitations, True Damage cannot receive some damage bonuses; for now, implement True Damage via 100% Defense Penetration*
 
-  duration: 1 · damage: none
+  duration: none · damage: 14% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 
@@ -255,7 +255,7 @@ Hits enemies repeatedly, dealing Fire DMG. Enhances this skill once "Ragefire" r
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flamethrower Damage (Enhanced True Damage) — Due to functional limitations, True Damage cannot receive some damage bonuses; for now, implement True Damage via 100% Defense Penetration*
 
-  duration: 1 · damage: none
+  duration: none · damage: 7.2% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 
@@ -289,7 +289,7 @@ Accumulates "Smoldering Ragefire" whenever it takes DMG. Using a Kibo Special Sk
   *Developer note (machine-translated): [Arena] Drablaze - Trigger on hit — Add Dragon Rage status*
   - then applies element `510207662`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Drablaze - Dragon Rage*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -300,11 +300,11 @@ Accumulates "Smoldering Ragefire" whenever it takes DMG. Using a Kibo Special Sk
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Drablaze - Dragon Rage*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `510207662` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 999, elementType BuffElement
+  element `510207662` (ConfigTBuffElementParams) · time -1, combineType Overlying, combineNumber 999, elementType BuffElement
 
   </details>
 
@@ -315,7 +315,7 @@ Accumulates "Smoldering Ragefire" whenever it takes DMG. Using a Kibo Special Sk
   - then applies element `510207645`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Blaze Dragonling - Switch Ultimate 2 — Switch to Enhancement Level 2 form*
   - then applies element `510207623`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Blazing Radiance Dragon - Fully stacked 120 passive display*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -326,7 +326,7 @@ Accumulates "Smoldering Ragefire" whenever it takes DMG. Using a Kibo Special Sk
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Blaze Dragonling - Switch Ultimate 2 — Switch to Enhancement Level 2 form*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -337,11 +337,11 @@ Accumulates "Smoldering Ragefire" whenever it takes DMG. Using a Kibo Special Sk
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Blazing Radiance Dragon - Fully stacked 120 passive display*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `510207623` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510207623` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -352,7 +352,7 @@ Accumulates "Smoldering Ragefire" whenever it takes DMG. Using a Kibo Special Sk
   - then applies element `510207646`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Blaze Dragonling - Switch Ultimate 3 — Switch to Enhancement Level 3 form*
   - then applies element `510207624`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Blazing Radiance Dragon - Passive fully stacked 180 display*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -363,7 +363,7 @@ Accumulates "Smoldering Ragefire" whenever it takes DMG. Using a Kibo Special Sk
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Blaze Dragonling - Switch Ultimate 3 — Switch to Enhancement Level 3 form*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -374,11 +374,11 @@ Accumulates "Smoldering Ragefire" whenever it takes DMG. Using a Kibo Special Sk
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Blazing Radiance Dragon - Passive fully stacked 180 display*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `510207624` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510207624` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -389,7 +389,7 @@ Accumulates "Smoldering Ragefire" whenever it takes DMG. Using a Kibo Special Sk
   - then applies element `510207644`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Blaze Hatchling - switch ultimate to enhanced level 1 form — Switch to Enhancement Level 1 form*
   - then applies element `510207622`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Blazing Radiance Dragon - Fully stacked 60 passive display*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -400,7 +400,7 @@ Accumulates "Smoldering Ragefire" whenever it takes DMG. Using a Kibo Special Sk
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Blaze Hatchling - switch ultimate to enhanced level 1 form — Switch to Enhancement Level 1 form*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -411,18 +411,18 @@ Accumulates "Smoldering Ragefire" whenever it takes DMG. Using a Kibo Special Sk
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Blazing Radiance Dragon - Fully stacked 60 passive display*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `510207622` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510207622` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Blaze Inferno Dragon - Passive activation trigger*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
@@ -433,11 +433,11 @@ Accumulates "Smoldering Ragefire" whenever it takes DMG. Using a Kibo Special Sk
 - **MAXHP +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Drablaze - Dragon Rage - HP boost — Per stack*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1%
 
   <details><summary>raw data</summary>
 
-  element `510207665` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 999, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  element `510207665` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 999, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -446,7 +446,7 @@ Accumulates "Smoldering Ragefire" whenever it takes DMG. Using a Kibo Special Sk
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Drablaze - Remove Dragon Rage*
 
-  duration: 1
+  duration: 3 s
 
   <details><summary>raw data</summary>
 

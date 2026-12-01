@@ -23,7 +23,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flying Leaf - damage — 20% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -56,7 +56,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -69,7 +69,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Energy Orb Rework - damage — 12.5% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 12.5% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -100,7 +100,7 @@ Leaps and slams the ground 3 times in succession. Each hit deals Wood DMG and le
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Garlicbird - Ultimate - Stage 1 & 2 — 17%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 137% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -115,7 +115,7 @@ Leaps and slams the ground 3 times in succession. Each hit deals Wood DMG and le
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Garlicbird - Ultimate - Stage 3 — 17%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 182% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -130,11 +130,11 @@ Leaps and slams the ground 3 times in succession. Each hit deals Wood DMG and le
 - **WOOD_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Garlicbird - Pungent Gas - Wood Vulnerability*
 
-  duration: 1 · amount: 1 s
+  duration: 1 s · amount: -2000
 
   <details><summary>raw data</summary>
 
-  element `500897009` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID WOOD_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `500897009` (ConfigTChangePropertyElementParams) · time 1000, combineType Cover, combineNumber 1, attributeID WOOD_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -145,11 +145,11 @@ Leaps and slams the ground 3 times in succession. Each hit deals Wood DMG and le
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Garlicbird - Pungent Gas - Enhanced Break*
 
-  duration: 1 · amount: 1 s
+  duration: 1 s · amount: min(5000, -2000 + 20% of base BREAK_VALUE[4] of source)
 
   <details><summary>raw data</summary>
 
-  element `500897006` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 1, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+  element `500897006` (ConfigTChangePropertyElementParams) · time 1000, combineType Overlying, combineNumber 1, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2060 `F_MIN(B,(source.BREAK_VALUE[4]*A)/10000+H)`
 
@@ -171,7 +171,7 @@ While on-field, periodically restores Deployment Cost.
   *Developer note (machine-translated): [Arena] Garlic Ball - While on field, recover Action Points every 12s*
   - then applies element `510208973`: **Change Ki Bo Versus Cost** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Garlic Ball - Recover Action Points — Immediately gain 1 COST*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -182,7 +182,7 @@ While on-field, periodically restores Deployment Cost.
 - **Change Ki Bo Versus Cost** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Garlic Ball - Recover Action Points — Immediately gain 1 COST*
 
-  duration: 1
+  duration: none
 
   <details><summary>raw data</summary>
 
@@ -193,11 +193,11 @@ While on-field, periodically restores Deployment Cost.
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Garlic Bulb - HP increased by 20%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 20%
 
   <details><summary>raw data</summary>
 
-  element `510208972` (ConfigTChangePropertyElementParams) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  element `510208972` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

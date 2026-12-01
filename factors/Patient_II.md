@@ -23,7 +23,7 @@ Each time this Kibo uses a Skill, increases its Healing Bonus by 4% for 10s. Max
   - condition 11 with param 13
   - then applies element `532099002`: **SHOOT_HEALUP flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Each time a skill is used, healing effect +7%, stacks 5 times, lasts 10s;*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -34,11 +34,11 @@ Each time this Kibo uses a Skill, increases its Healing Bonus by 4% for 10s. Max
 - **SHOOT_HEALUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Each time a skill is used, healing effect +7%, stacks 5 times, lasts 10s;*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 400
 
   <details><summary>raw data</summary>
 
-  element `532099002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 5, attributeID SHOOT_HEALUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `532099002` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Overlying, combineNumber 5, attributeID SHOOT_HEALUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

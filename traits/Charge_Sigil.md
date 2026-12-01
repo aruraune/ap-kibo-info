@@ -19,7 +19,7 @@ Gaining a Mark restores 1 Energy to this Kibo.
   - condition 8 with param 41
   - then applies element `510150202`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Restore 5 energy*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -30,7 +30,7 @@ Gaining a Mark restores 1 Energy to this Kibo.
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Restore 5 energy*
 
-  duration: 1 · cooldown change (SetCoolDown): none
+  duration: none · cooldown change (SetCoolDown): 100%
 
   <details><summary>raw data</summary>
 

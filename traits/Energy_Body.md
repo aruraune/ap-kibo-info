@@ -17,11 +17,11 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
 - **SPGETUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1200
 
   <details><summary>raw data</summary>
 
-  element `510130201` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `510130201` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -34,7 +34,7 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
   - then applies element `510130201`: **SPGETUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*
   - then applies element `510130201`: **SPGETUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 

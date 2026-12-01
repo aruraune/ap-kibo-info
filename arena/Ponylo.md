@@ -23,13 +23,7 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Spike - Damage — 20% - Earth Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
-  | 2 | none | 20% of current ATK[0] of self |
-  | 3 | none | 20% of current ATK[0] of self |
-  | 4 | none | 20% of current ATK[0] of self |
-  | 5 | none | 20% of current ATK[0] of self |
+  duration: none · damage: 20% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -52,13 +46,7 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
-  | 2 | none | 35% of current ATK[0] of self |
-  | 3 | none | 35% of current ATK[0] of self |
-  | 4 | none | 35% of current ATK[0] of self |
-  | 5 | none | 35% of current ATK[0] of self |
+  duration: none · damage: 35% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -91,7 +79,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -116,7 +104,7 @@ Sends a shockwave at enemies, dealing Earth DMG repeatedly.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Heavylo Stomp - Damage — 35% - Earth Attribute - Physical*
 
-  duration: 1 · damage: none
+  duration: none · damage: 168% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -150,7 +138,7 @@ When taking DMG, restores Energy to allied Kibo on the field.
   *Developer note (machine-translated): [Arena] Heavy Rock Hoof - triggered on taking damage — All allied Kibo restore 50 energy*
   - then applies element `510468023`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Heavylo Hoof - Energy restored when taking damage — Immediately gain 50 energy*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -161,7 +149,7 @@ When taking DMG, restores Energy to allied Kibo on the field.
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Heavylo Hoof - Energy restored when taking damage — Immediately gain 50 energy*
 
-  duration: 1 · cooldown change (SetCoolDown): none
+  duration: none · cooldown change (SetCoolDown): 6500%
 
   <details><summary>raw data</summary>
 

@@ -23,11 +23,11 @@ Increases this Kibo's Light DMG by 15%.
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Radiant Offensive II — Light DMG +10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1000
 
   <details><summary>raw data</summary>
 
-  element `533020001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `533020001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

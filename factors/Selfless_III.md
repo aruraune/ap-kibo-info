@@ -19,11 +19,11 @@ Reduces this Kibo's CRIT Rate and EX CRIT Rate by 2% and increases all allies' B
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit rate -5%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -200
 
   <details><summary>raw data</summary>
 
-  element `532065001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `532065001` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -32,11 +32,11 @@ Reduces this Kibo's CRIT Rate and EX CRIT Rate by 2% and increases all allies' B
 - **MASTERY_INC flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Overlimit crit -5%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -200
 
   <details><summary>raw data</summary>
 
-  element `532065002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 5, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
+  element `532065002` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber 5, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -45,11 +45,11 @@ Reduces this Kibo's CRIT Rate and EX CRIT Rate by 2% and increases all allies' B
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): All team break efficiency +10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 600
 
   <details><summary>raw data</summary>
 
-  element `532067001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Coexist, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+  element `532067001` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Coexist, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

@@ -99,48 +99,22 @@ id `11200212` · JP 邪魔しちゃメッ！ · internal 艾妮丝_Skill3 技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): (Tuning 0) Whole team gains 12% ATK*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `112002419` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `112002419` (ConfigTBuffElementParams) · time 24000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Minor skill: ATK increase — 24s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 8% |
-  | 2 | 24 s | 8% |
-  | 3 | 24 s | 8% |
-  | 4 | 24 s | 8% |
-  | 5 | 24 s | 8% |
-  | 6 | 24 s | 8% |
-  | 7 | 24 s | 8% |
-  | 8 | 24 s | 8% |
-  | 9 | 24 s | 8% |
-  | 10 | 24 s | 8% |
-  | 11 | 24 s | 8% |
-  | 12 | 24 s | 8% |
+  duration: 24 s · amount: 8% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `112002123` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `112002123` (ConfigTChangePropertyElementParams) · time 24000, combineType Cover, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -149,48 +123,22 @@ id `11200212` · JP 邪魔しちゃメッ！ · internal 艾妮丝_Skill3 技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): (Tuning 1-6) Whole team gains 30% ATK*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `112002420` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `112002420` (ConfigTBuffElementParams) · time 24000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 1 minor skill: ATK increase — Final*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 16% |
-  | 2 | 24 s | 16% |
-  | 3 | 24 s | 16% |
-  | 4 | 24 s | 16% |
-  | 5 | 24 s | 16% |
-  | 6 | 24 s | 16% |
-  | 7 | 24 s | 16% |
-  | 8 | 24 s | 16% |
-  | 9 | 24 s | 16% |
-  | 10 | 24 s | 16% |
-  | 11 | 24 s | 16% |
-  | 12 | 24 s | 16% |
+  duration: 24 s · amount: 16% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `112002405` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `112002405` (ConfigTChangePropertyElementParams) · time 24000, combineType Cover, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -199,20 +147,7 @@ id `11200212` · JP 邪魔しちゃメッ！ · internal 艾妮丝_Skill3 技能
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Light Attribute Resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -225,20 +160,7 @@ id `11200212` · JP 邪魔しちゃメッ！ · internal 艾妮丝_Skill3 技能
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Minor skill: whole team heal — Whole team recovery*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 6% of current Max HP[0] of self |
-  | 2 | none | 6% of current Max HP[0] of self |
-  | 3 | none | 6% of current Max HP[0] of self |
-  | 4 | none | 6% of current Max HP[0] of self |
-  | 5 | none | 6% of current Max HP[0] of self |
-  | 6 | none | 6% of current Max HP[0] of self |
-  | 7 | none | 6% of current Max HP[0] of self |
-  | 8 | none | 6% of current Max HP[0] of self |
-  | 9 | none | 6% of current Max HP[0] of self |
-  | 10 | none | 6% of current Max HP[0] of self |
-  | 11 | none | 6% of current Max HP[0] of self |
-  | 12 | none | 6% of current Max HP[0] of self |
+  duration: none · damage: 6% of current Max HP[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -251,24 +173,11 @@ id `11200212` · JP 邪魔しちゃメッ！ · internal 艾妮丝_Skill3 技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -375,24 +284,11 @@ id `11200212` · JP 邪魔しちゃメッ！ · internal 艾妮丝_Skill3 技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -468,20 +364,7 @@ id `11200213` · JP 治療の時間 · internal 艾妮丝_Skill1 必杀技
   *Developer note (machine-translated): Trigger - energy recovery trigger — Triggers once every 2s*
   - then applies element `112002001`: **Sp** · re-apply: coexist (共存) — *Developer note (machine-translated): Anise ultimate energy recovery — sp+3*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 18.1 s |
-  | 2 | 18.1 s |
-  | 3 | 18.1 s |
-  | 4 | 18.1 s |
-  | 5 | 18.1 s |
-  | 6 | 18.1 s |
-  | 7 | 18.1 s |
-  | 8 | 18.1 s |
-  | 9 | 18.1 s |
-  | 10 | 18.1 s |
-  | 11 | 18.1 s |
-  | 12 | 18.1 s |
+  duration: 18.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -492,20 +375,7 @@ id `11200213` · JP 治療の時間 · internal 艾妮丝_Skill1 必杀技
 - **Sp** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anise ultimate energy recovery — sp+3*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 100% |
-  | 2 | none | 100% |
-  | 3 | none | 100% |
-  | 4 | none | 100% |
-  | 5 | none | 100% |
-  | 6 | none | 100% |
-  | 7 | none | 100% |
-  | 8 | none | 100% |
-  | 9 | none | 100% |
-  | 10 | none | 100% |
-  | 11 | none | 100% |
-  | 12 | none | 100% |
+  duration: none · cooldown change (SetCoolDown): 100% (all levels)
 
   <details><summary>raw data</summary>
 
@@ -519,20 +389,7 @@ id `11200213` · JP 治療の時間 · internal 艾妮丝_Skill1 必杀技
   *Developer note (machine-translated): Trigger - heal trigger — Triggers once every 2s*
   - then applies element `112002126`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Anise minor skill heal — Heal*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 18.1 s |
-  | 2 | 18.1 s |
-  | 3 | 18.1 s |
-  | 4 | 18.1 s |
-  | 5 | 18.1 s |
-  | 6 | 18.1 s |
-  | 7 | 18.1 s |
-  | 8 | 18.1 s |
-  | 9 | 18.1 s |
-  | 10 | 18.1 s |
-  | 11 | 18.1 s |
-  | 12 | 18.1 s |
+  duration: 18.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -543,44 +400,18 @@ id `11200213` · JP 治療の時間 · internal 艾妮丝_Skill1 必杀技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Anise minor skill heal — Heal*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `112002126` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `112002126` (ConfigTBuffElementParams) · time 100, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ultimate: whole team heal — Whole team recovery*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 2% of current Max HP[0] of self |
-  | 2 | none | 2% of current Max HP[0] of self |
-  | 3 | none | 2% of current Max HP[0] of self |
-  | 4 | none | 2% of current Max HP[0] of self |
-  | 5 | none | 2% of current Max HP[0] of self |
-  | 6 | none | 2% of current Max HP[0] of self |
-  | 7 | none | 2% of current Max HP[0] of self |
-  | 8 | none | 2% of current Max HP[0] of self |
-  | 9 | none | 2% of current Max HP[0] of self |
-  | 10 | none | 2% of current Max HP[0] of self |
-  | 11 | none | 2% of current Max HP[0] of self |
-  | 12 | none | 2% of current Max HP[0] of self |
+  duration: none · damage: 2% of current Max HP[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -643,20 +474,7 @@ id `11200213` · JP 治療の時間 · internal 艾妮丝_Skill1 必杀技
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Tuning 0-5: judgment tuning adds buff — Light element damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -667,48 +485,22 @@ id `11200213` · JP 治療の時間 · internal 艾妮丝_Skill1 必杀技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Buff ultimate: heavy strike damage amplification 15% — 24s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `112002134` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `112002134` (ConfigTBuffElementParams) · time 24000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ultimate: heavy strike damage amplification 15% — Final*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1500 |
-  | 2 | -1 (as stored) | 1500 |
-  | 3 | -1 (as stored) | 1500 |
-  | 4 | -1 (as stored) | 1500 |
-  | 5 | -1 (as stored) | 1500 |
-  | 6 | -1 (as stored) | 1500 |
-  | 7 | -1 (as stored) | 1500 |
-  | 8 | -1 (as stored) | 1500 |
-  | 9 | -1 (as stored) | 1500 |
-  | 10 | -1 (as stored) | 1500 |
-  | 11 | -1 (as stored) | 1500 |
-  | 12 | -1 (as stored) | 1500 |
+  duration: -1 (as stored) · amount: 1500 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `112002418` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `112002418` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -717,20 +509,7 @@ id `11200213` · JP 治療の時間 · internal 艾妮丝_Skill1 必杀技
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Tuning 6 - judgment tuning adds buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -741,48 +520,22 @@ id `11200213` · JP 治療の時間 · internal 艾妮丝_Skill1 必杀技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 6 - Buff ultimate: adds heavy strike damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `112002408` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `112002408` (ConfigTBuffElementParams) · time 24000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Anise Tuning 6 - ultimate: adds heavy strike damage — Final*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 3000 |
-  | 2 | -1 (as stored) | 3000 |
-  | 3 | -1 (as stored) | 3000 |
-  | 4 | -1 (as stored) | 3000 |
-  | 5 | -1 (as stored) | 3000 |
-  | 6 | -1 (as stored) | 3000 |
-  | 7 | -1 (as stored) | 3000 |
-  | 8 | -1 (as stored) | 3000 |
-  | 9 | -1 (as stored) | 3000 |
-  | 10 | -1 (as stored) | 3000 |
-  | 11 | -1 (as stored) | 3000 |
-  | 12 | -1 (as stored) | 3000 |
+  duration: -1 (as stored) · amount: 3000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `112002409` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `112002409` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -791,20 +544,7 @@ id `11200213` · JP 治療の時間 · internal 艾妮丝_Skill1 必杀技
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 6 - Buff ultimate: adds 8 energy*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 800% |
-  | 2 | none | 800% |
-  | 3 | none | 800% |
-  | 4 | none | 800% |
-  | 5 | none | 800% |
-  | 6 | none | 800% |
-  | 7 | none | 800% |
-  | 8 | none | 800% |
-  | 9 | none | 800% |
-  | 10 | none | 800% |
-  | 11 | none | 800% |
-  | 12 | none | 800% |
+  duration: none · cooldown change (SetCoolDown): 800% (all levels)
 
   <details><summary>raw data</summary>
 
@@ -817,20 +557,7 @@ id `11200213` · JP 治療の時間 · internal 艾妮丝_Skill1 必杀技
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Judgment tuning triggers overdrive — Final*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -841,48 +568,22 @@ id `11200213` · JP 治療の時間 · internal 艾妮丝_Skill1 必杀技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - stop vibration*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510013` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510013` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -909,7 +610,7 @@ id `11200222` · JP 後方支援 · internal 留场技
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Field skill prevents self from gaining — Clear Buff*
 
-  duration: 1
+  duration: 0.5 s
 
   <details><summary>raw data</summary>
 
@@ -922,22 +623,22 @@ id `11200222` · JP 後方支援 · internal 留场技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Buff - on-field skill ATK +8%, 24s*
 
-  duration: 1
+  duration: 24 s
 
   <details><summary>raw data</summary>
 
-  element `112002091` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `112002091` (ConfigTBuffElementParams) · time 24000, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK +8%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 8%
 
   <details><summary>raw data</summary>
 
-  element `112002093` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `112002093` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -958,11 +659,11 @@ Can receive healing when the party's HP is below 50%, with a 30% increase to Hea
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Anise passive mark — When an ally who received healing has HP below 30%, healing effect +100%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `112002110` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, exitBattleClear True, elementType BuffElement
+  element `112002110` (ConfigTBuffElementParams) · time -1, combineType Cover, combineNumber -1, exitBattleClear True, elementType BuffElement
 
   </details>
 
@@ -971,7 +672,7 @@ Can receive healing when the party's HP is below 50%, with a 30% increase to Hea
   - chance roll: formula 211 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<5000/10000,1,0)`
   - then applies element `112002128`: **SUFFER_HEALUP set to** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): When all characters' HP is below 50%, healing effect +30%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -982,11 +683,11 @@ Can receive healing when the party's HP is below 50%, with a 30% increase to Hea
 - **SUFFER_HEALUP set to** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): When all characters' HP is below 50%, healing effect +30%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 3000
 
   <details><summary>raw data</summary>
 
-  element `112002128` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SUFFER_HEALUP, elementType ChangePropertyElement
+  element `112002128` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SUFFER_HEALUP, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -997,7 +698,7 @@ Can receive healing when the party's HP is below 50%, with a 30% increase to Hea
   - chance roll: formula 222 `IF(self.CURRENT_HEALTH/self.MAXHP[0]>Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]>5000/10000,1,0)`
   - then applies element `112002131`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Remove healing bonus*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1008,7 +709,7 @@ Can receive healing when the party's HP is below 50%, with a 30% increase to Hea
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Remove healing bonus*
 
-  duration: 1
+  duration: 0.03 s
 
   <details><summary>raw data</summary>
 
@@ -1023,7 +724,7 @@ Can receive healing when the party's HP is below 50%, with a 30% increase to Hea
   - condition 11 with param 3
   - then applies element `112002415`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Before Anise casts a skill or ultimate, select a different track group based on Tuning level (effect)*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1034,11 +735,11 @@ Can receive healing when the party's HP is below 50%, with a 30% increase to Hea
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Before Anise casts a skill or ultimate, select a different track group based on Tuning level (effect)*
 
-  duration: 1
+  duration: 5 s
 
   <details><summary>raw data</summary>
 
-  element `112002415` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `112002415` (ConfigTBuffElementParams) · time 5000, combineType Cover, elementType BuffElement
 
   </details>
 

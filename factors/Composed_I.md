@@ -23,11 +23,11 @@ Increases this Kibo's Earth DMG by 10%.
 - **EARTH_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Rock Assault I — Earth damage +5%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 500
 
   <details><summary>raw data</summary>
 
-  element `533049001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `533049001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

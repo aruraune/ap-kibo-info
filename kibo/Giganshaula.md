@@ -79,17 +79,11 @@ Increases this Kibo's ATK and that of its Earth partner, then slams the target a
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -97,13 +91,7 @@ Increases this Kibo's ATK and that of its Earth partner, then slams the target a
   *Developer note (machine-translated): [buff effect] Detect character attributes*
   - condition 9 with param 33
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -114,17 +102,11 @@ Increases this Kibo's ATK and that of its Earth partner, then slams the target a
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [buff effect] Blood-Cost Heavy Hammer Attack Enhancement*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
-  | 2 | 16 s |
-  | 3 | 16 s |
-  | 4 | 16 s |
-  | 5 | 16 s |
+  duration: 16 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500042223` (ConfigTBuffElementParams) · maxCount 9999, combineType Cover, combineNumber 1, frequency 1, elementType BuffElement
+  element `500042223` (ConfigTBuffElementParams) · maxCount 9999, time 16000, combineType Cover, combineNumber 1, frequency 1, elementType BuffElement
 
   </details>
 
@@ -141,7 +123,7 @@ Increases this Kibo's ATK and that of its Earth partner, then slams the target a
 
   <details><summary>raw data</summary>
 
-  element `500042224` (ConfigTChangePropertyElementParams) · maxCount 99999, combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `500042224` (ConfigTChangePropertyElementParams) · maxCount 99999, time -1, combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 2075 `F_MIN(B,(source.ATK[4]*A)/10000+H)/10000`
 
@@ -189,30 +171,18 @@ Increases this Kibo's ATK and that of its Earth partner, then slams the target a
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -225,13 +195,7 @@ Increases this Kibo's ATK and that of its Earth partner, then slams the target a
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -439,18 +403,18 @@ Releases a shockwave ahead, dealing up to {0} of ATK as Earth DMG to enemies. De
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
-  element `512002` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512002` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Mount] Horned Lizard - Response Skill — 70%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 509% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -487,7 +451,7 @@ Earth Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -572,11 +536,11 @@ Increases this Kibo's ATK by 15% when attacking a Broken enemy.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bad Temper — When attacking a Break enemy, attack increases by 30%.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 15%
 
   <details><summary>raw data</summary>
 
-  element `510130501` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, checkType OnCalculateDamage, elementType ChangePropertyElement
+  element `510130501` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ATK, calculateType Percentage, checkType OnCalculateDamage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -601,11 +565,11 @@ Increases this Kibo's ATK by 10% when dealing DMG to a boss.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Against boss enemies, ATK increased by 10% when dealing damage*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 10%
 
   <details><summary>raw data</summary>
 
-  element `510161401` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, checkType OnCalculateDamage, elementType ChangePropertyElement
+  element `510161401` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ATK, calculateType Percentage, checkType OnCalculateDamage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

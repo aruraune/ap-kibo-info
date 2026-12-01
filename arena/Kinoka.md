@@ -23,7 +23,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flying Leaf - damage — 20% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -56,7 +56,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -69,7 +69,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Energy Orb Rework - damage — 12.5% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 12.5% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -100,7 +100,7 @@ Attacks enemies, dealing Wood DMG and inflicting "Bind". "Bind": The target cann
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Pet Brownwood Deer Forest Binding damage — 10%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 331% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -115,7 +115,7 @@ Attacks enemies, dealing Wood DMG and inflicting "Bind". "Bind": The target cann
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Pet Forest Deer Forest Bind control effect — 5s*
 
-  duration: 1
+  duration: 5 s
 
   <details><summary>raw data</summary>
 
@@ -143,7 +143,7 @@ Using a Special Skill shields and heals allied Kibo on the field and grants them
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -154,11 +154,11 @@ Using a Special Skill shields and heals allied Kibo on the field and grants them
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -168,7 +168,7 @@ Using a Special Skill shields and heals allied Kibo on the field and grants them
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -179,7 +179,7 @@ Using a Special Skill shields and heals allied Kibo on the field and grants them
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -196,7 +196,7 @@ Using a Special Skill shields and heals allied Kibo on the field and grants them
   - then applies element `510202093`: **Shield** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Forest Deer - Trait - Ultimate triggers shield — 5% max HP*
   - then applies element `510202094`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Forest Deer - Continuous Healing Trigger — 1% max HP per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -207,11 +207,11 @@ Using a Special Skill shields and heals allied Kibo on the field and grants them
 - **SPR_SEC_BACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Forest Deer - Increase backline energy regen*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 10
 
   <details><summary>raw data</summary>
 
-  element `510202095` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202095` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 3, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -222,7 +222,7 @@ Using a Special Skill shields and heals allied Kibo on the field and grants them
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Forest Deer - Trait - Ultimate triggers shield — 5% max HP*
 
-  duration: 1 · shield: 10 s
+  duration: 10 s · shield: 5% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 
@@ -240,7 +240,7 @@ Using a Special Skill shields and heals allied Kibo on the field and grants them
   *Developer note (machine-translated): [Arena] Forest Deer - Continuous Healing Trigger — 1% max HP per second*
   - then applies element `510202092`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Forest Deer - Recovery — Restore 1% max HP*
 
-  duration: 1
+  duration: 5 s
 
   <details><summary>raw data</summary>
 
@@ -251,7 +251,7 @@ Using a Special Skill shields and heals allied Kibo on the field and grants them
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Forest Deer - Recovery — Restore 1% max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: 0.5% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 

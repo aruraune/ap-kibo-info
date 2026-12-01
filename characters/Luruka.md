@@ -99,48 +99,22 @@ id `10800212` · JP 秘流の源 · internal 【技能】猫头鹰
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All team crit rate 10%, 15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108002157` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, frequency 1, elementType BuffElement
+  element `108002157` (ConfigTBuffElementParams) · time 24000, combineType Cover, combineNumber -1, frequency 1, elementType BuffElement
 
   </details>
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit rate increased by 10% — Lasts 15s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | min(2000, 1000 + 6.25% of base Max HP[4] of source) |
-  | 2 | -1 (as stored) | min(2000, 1000 + 6.25% of base Max HP[4] of source) |
-  | 3 | -1 (as stored) | min(2000, 1000 + 6.25% of base Max HP[4] of source) |
-  | 4 | -1 (as stored) | min(2000, 1000 + 6.25% of base Max HP[4] of source) |
-  | 5 | -1 (as stored) | min(2000, 1000 + 6.25% of base Max HP[4] of source) |
-  | 6 | -1 (as stored) | min(2000, 1000 + 6.25% of base Max HP[4] of source) |
-  | 7 | -1 (as stored) | min(2000, 1000 + 6.25% of base Max HP[4] of source) |
-  | 8 | -1 (as stored) | min(2000, 1000 + 6.25% of base Max HP[4] of source) |
-  | 9 | -1 (as stored) | min(2000, 1000 + 6.25% of base Max HP[4] of source) |
-  | 10 | -1 (as stored) | min(2000, 1000 + 6.25% of base Max HP[4] of source) |
-  | 11 | -1 (as stored) | min(2000, 1000 + 6.25% of base Max HP[4] of source) |
-  | 12 | -1 (as stored) | min(2000, 1000 + 6.25% of base Max HP[4] of source) |
+  duration: -1 (as stored) · amount: min(2000, 1000 + 6.25% of base Max HP[4] of source) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108002158` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `108002158` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2063 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)`
 
@@ -173,48 +147,22 @@ id `10800212` · JP 秘流の源 · internal 【技能】猫头鹰
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All team crit rate 10%, 15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108002304` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, frequency 1, elementType BuffElement
+  element `108002304` (ConfigTBuffElementParams) · time 24000, combineType Cover, combineNumber -1, frequency 1, elementType BuffElement
 
   </details>
 
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All team crit damage increased 20% — Lasts 8s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 2000 |
-  | 2 | 24 s | 2000 |
-  | 3 | 24 s | 2000 |
-  | 4 | 24 s | 2000 |
-  | 5 | 24 s | 2000 |
-  | 6 | 24 s | 2000 |
-  | 7 | 24 s | 2000 |
-  | 8 | 24 s | 2000 |
-  | 9 | 24 s | 2000 |
-  | 10 | 24 s | 2000 |
-  | 11 | 24 s | 2000 |
-  | 12 | 24 s | 2000 |
+  duration: 24 s · amount: 2000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108002273` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `108002273` (ConfigTChangePropertyElementParams) · time 24000, combineType Cover, combineNumber -1, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -223,44 +171,18 @@ id `10800212` · JP 秘流の源 · internal 【技能】猫头鹰
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -273,20 +195,7 @@ id `10800212` · JP 秘流の源 · internal 【技能】猫头鹰
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -299,20 +208,7 @@ id `10800212` · JP 秘流の源 · internal 【技能】猫头鹰
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune 108002292 element*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 5 s |
-  | 2 | 5 s |
-  | 3 | 5 s |
-  | 4 | 5 s |
-  | 5 | 5 s |
-  | 6 | 5 s |
-  | 7 | 5 s |
-  | 8 | 5 s |
-  | 9 | 5 s |
-  | 10 | 5 s |
-  | 11 | 5 s |
-  | 12 | 5 s |
+  duration: 5 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -325,20 +221,7 @@ id `10800212` · JP 秘流の源 · internal 【技能】猫头鹰
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch custom battle skill*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -411,20 +294,7 @@ id `10800213` · JP 万霊の誓約 · internal 【必杀】巨狼之护
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Check tuning to add buff — Hydro damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -435,24 +305,11 @@ id `10800213` · JP 万霊の誓約 · internal 【必杀】巨狼之护
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Luluca, ultimate all-team crit rate 10%*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `108002270` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `108002270` (ConfigTBuffElementParams) · time 24000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -476,7 +333,7 @@ id `10800213` · JP 万霊の誓約 · internal 【必杀】巨狼之护
 
   <details><summary>raw data</summary>
 
-  element `108002012` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `108002012` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -509,20 +366,7 @@ id `10800213` · JP 万霊の誓約 · internal 【必杀】巨狼之护
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Consume tuning — Hydro damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -535,20 +379,7 @@ id `10800213` · JP 万霊の誓約 · internal 【必杀】巨狼之护
   - condition 5 with param 10800242
   - then applies element `108002286`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Remove Tuning 4 heavy attack water pillar replacement*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -559,20 +390,7 @@ id `10800213` · JP 万霊の誓約 · internal 【必杀】巨狼之护
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Remove Tuning 4 heavy attack water pillar replacement*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.2 s |
-  | 2 | 0.2 s |
-  | 3 | 0.2 s |
-  | 4 | 0.2 s |
-  | 5 | 0.2 s |
-  | 6 | 0.2 s |
-  | 7 | 0.2 s |
-  | 8 | 0.2 s |
-  | 9 | 0.2 s |
-  | 10 | 0.2 s |
-  | 11 | 0.2 s |
-  | 12 | 0.2 s |
+  duration: 0.2 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -585,20 +403,7 @@ id `10800213` · JP 万霊の誓約 · internal 【必杀】巨狼之护
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Luluca Tuning 4: after casting ultimate, enter heavy attack for a period — 6s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
-  | 2 | 4 s |
-  | 3 | 4 s |
-  | 4 | 4 s |
-  | 5 | 4 s |
-  | 6 | 4 s |
-  | 7 | 4 s |
-  | 8 | 4 s |
-  | 9 | 4 s |
-  | 10 | 4 s |
-  | 11 | 4 s |
-  | 12 | 4 s |
+  duration: 4 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -609,20 +414,7 @@ id `10800213` · JP 万霊の誓約 · internal 【必杀】巨狼之护
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Ice attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -635,24 +427,11 @@ id `10800213` · JP 万霊の誓約 · internal 【必杀】巨狼之护
 - **PERPIERCING flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Ice attribute resonance physical defense percentage penetration*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 30 |
-  | 2 | -1 (as stored) | 30 |
-  | 3 | -1 (as stored) | 30 |
-  | 4 | -1 (as stored) | 30 |
-  | 5 | -1 (as stored) | 30 |
-  | 6 | -1 (as stored) | 30 |
-  | 7 | -1 (as stored) | 30 |
-  | 8 | -1 (as stored) | 30 |
-  | 9 | -1 (as stored) | 30 |
-  | 10 | -1 (as stored) | 30 |
-  | 11 | -1 (as stored) | 30 |
-  | 12 | -1 (as stored) | 30 |
+  duration: -1 (as stored) · amount: 30 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `352` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+  element `352` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -699,22 +478,22 @@ Each time the party is healed by Luruka's Starflash Switch, increases CRIT DMG b
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Luluca passive buff — buff*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `108002108` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, frequency 1, elementType BuffElement
+  element `108002108` (ConfigTBuffElementParams) · time -1, combineType Cover, combineNumber -1, frequency 1, elementType BuffElement
 
   </details>
 
 - **Track Group Select** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Track group select Tuning 0 — Ultimate summons wolf*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `108002287` (ConfigTTrackGroupSelectElementParams) · maxCount 1, combineType Cover, combineNumber 1, elementType TrackGroupSelectElement
+  element `108002287` (ConfigTTrackGroupSelectElementParams) · maxCount 1, time -1, combineType Cover, combineNumber 1, elementType TrackGroupSelectElement
 
   </details>
 

@@ -23,7 +23,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Water Attribute) - Damage — 160% - Water Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Restores Energy to allied Kibo and increases the Water and Light DMG of allied K
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Immunity Buff*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -88,7 +88,7 @@ Restores Energy to allied Kibo and increases the Water and Light DMG of allied K
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Amalteia - Energy recovery — Instantly gain 300 energy*
 
-  duration: 1 · cooldown change (SetCoolDown): none
+  duration: none · cooldown change (SetCoolDown): 10000%
 
   <details><summary>raw data</summary>
 
@@ -103,11 +103,11 @@ Restores Energy to allied Kibo and increases the Water and Light DMG of allied K
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Water damage bonus increase*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `500364043` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `500364043` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -118,11 +118,11 @@ Restores Energy to allied Kibo and increases the Water and Light DMG of allied K
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Light DMG Bonus Increase*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `500364046` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `500364046` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, combineNumber -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -143,11 +143,11 @@ Using a Kibo Special Skill increases the ATK of allied Kibo on the field. Contin
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Surprise Attack - (Opening) Restores energy per second while in hand — 30 points per second, lasting 10s*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 20
 
   <details><summary>raw data</summary>
 
-  element `510202464` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202464` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -157,7 +157,7 @@ Using a Kibo Special Skill increases the ATK of allied Kibo on the field. Contin
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -168,11 +168,11 @@ Using a Kibo Special Skill increases the ATK of allied Kibo on the field. Contin
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -182,7 +182,7 @@ Using a Kibo Special Skill increases the ATK of allied Kibo on the field. Contin
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -193,7 +193,7 @@ Using a Kibo Special Skill increases the ATK of allied Kibo on the field. Contin
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -208,7 +208,7 @@ Using a Kibo Special Skill increases the ATK of allied Kibo on the field. Contin
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `510203642`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Amalteia - Attack increase — 22%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -219,11 +219,11 @@ Using a Kibo Special Skill increases the ATK of allied Kibo on the field. Contin
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Amalteia - Attack increase — 22%*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 10%
 
   <details><summary>raw data</summary>
 
-  element `510203642` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510203642` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

@@ -23,11 +23,11 @@ Increases this Kibo's CRIT Rate by 13.4%.
 - **CRI +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit III — Crit +3%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 30000%
 
   <details><summary>raw data</summary>
 
-  element `533003001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI, calculateType Percentage, elementType ChangePropertyElement
+  element `533003001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID CRI, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

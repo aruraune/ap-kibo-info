@@ -23,11 +23,11 @@ Increases this Kibo's Wood DMG by 20%.
 - **WOOD_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Forest Offensive III — Wood attribute damage +15%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1500
 
   <details><summary>raw data</summary>
 
-  element `533060001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `533060001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

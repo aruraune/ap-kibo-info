@@ -72,30 +72,18 @@ Creates a Bountiful Field that continuously heals all allies and increases their
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -108,13 +96,7 @@ Creates a Bountiful Field that continuously heals all allies and increases their
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -127,13 +109,7 @@ Creates a Bountiful Field that continuously heals all allies and increases their
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Goddess of Harvest] - Golden Domain*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 7.6 s |
-  | 2 | 7.6 s |
-  | 3 | 7.6 s |
-  | 4 | 7.6 s |
-  | 5 | 7.6 s |
+  duration: 7.6 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -144,51 +120,33 @@ Creates a Bountiful Field that continuously heals all allies and increases their
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: block (阻挡)
   *Developer note (machine-translated): Goddess of Harvest - Domain BUFF - Kibo effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500537007` (ConfigTBuffElementParams) · combineType Block, combineNumber -1, elementType BuffElement
+  element `500537007` (ConfigTBuffElementParams) · time -1, combineType Block, combineNumber -1, elementType BuffElement
 
   </details>
 
@@ -234,7 +192,7 @@ Creates a Bountiful Field that continuously heals all allies and increases their
 
   <details><summary>raw data</summary>
 
-  element `500537004` (ConfigTChangePropertyElementParams) · maxCount 999999, combineType Block, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `500537004` (ConfigTChangePropertyElementParams) · maxCount 999999, time -1, combineType Block, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 2073 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)/10000`
 
@@ -263,7 +221,7 @@ Creates a Bountiful Field that continuously heals all allies and increases their
 
   <details><summary>raw data</summary>
 
-  element `500537009` (ConfigTChangePropertyElementParams) · maxCount 999999, combineType Block, combineNumber 1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `500537009` (ConfigTChangePropertyElementParams) · maxCount 999999, time -1, combineType Block, combineNumber 1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 2073 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)/10000`
 
@@ -386,17 +344,11 @@ Fires multiple blades to either side. They fly toward enemies, dealing Wood DMG 
 - **WOOD_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wood element resistance decreased by 1 — Wood element resistance decreased by [4.5%], lasting 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | -450 |
-  | 2 | 16 s | -450 |
-  | 3 | 16 s | -450 |
-  | 4 | 16 s | -450 |
-  | 5 | 16 s | -450 |
+  duration: 16 s · amount: -450 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `540058` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WOOD_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `540058` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID WOOD_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -474,7 +426,7 @@ Wood Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -539,7 +491,7 @@ Light Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -599,7 +551,7 @@ Increases this Kibo's ATK and DEF by 0.6% every 1s, up to 24%. This bonus ends w
   - then applies element `510140101`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Photosynthesis — Increase ATK by 0.25% per second, up to 100%*
   - then applies element `510140103`: **DEF +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Photosynthesis — Increase DEF by 0.25% per second, up to 100%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -610,11 +562,11 @@ Increases this Kibo's ATK and DEF by 0.6% every 1s, up to 24%. This bonus ends w
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Photosynthesis — Increase ATK by 0.25% per second, up to 100%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 0.6%
 
   <details><summary>raw data</summary>
 
-  element `510140101` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 40, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `510140101` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Overlying, combineNumber 40, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -625,11 +577,11 @@ Increases this Kibo's ATK and DEF by 0.6% every 1s, up to 24%. This bonus ends w
 - **DEF +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Photosynthesis — Increase DEF by 0.25% per second, up to 100%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 0.6%
 
   <details><summary>raw data</summary>
 
-  element `510140103` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 40, attributeID DEF, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `510140103` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Overlying, combineNumber 40, attributeID DEF, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -655,7 +607,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
   *Developer note (machine-translated): Exclusive trait - Golden Abundant Grain - main buff*
   - then applies element `520184002`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive trait - Golden Abundant Grain - main control character BUFF*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -666,11 +618,11 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive trait - Golden Abundant Grain - main control character BUFF*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520184002` (ConfigTBuffElementParams) · combineType Cover, combineNumber 1, elementType BuffElement
+  element `520184002` (ConfigTBuffElementParams) · time -1, combineType Cover, combineNumber 1, elementType BuffElement
 
   </details>
 
@@ -681,7 +633,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
   - then applies element `520184005`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive trait - Golden Abundant Grain - recovery BUFF*
   - then applies element `520184011`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Passive - Golden Abundant Grain - remove main control character total BUFF*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -692,11 +644,11 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive trait - Golden Abundant Grain - recovery BUFF*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
-  element `520184005` (ConfigTBuffElementParams) · combineType Cover, frequency -1, elementType BuffElement
+  element `520184005` (ConfigTBuffElementParams) · time 1000, combineType Cover, frequency -1, elementType BuffElement
 
   </details>
 
@@ -704,7 +656,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
   *Developer note (machine-translated): Passive - Golden Abundant Grain - continuous heal trigger*
   - then applies element `520184008`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Passive - Golden Abundant Grain - Healing effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -715,7 +667,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive - Golden Abundant Grain - Healing effect*
 
-  duration: 1 · damage: none
+  duration: none · damage: 30% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 
@@ -730,7 +682,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Lock Hp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive - Golden Abundant Grain - HP lock effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -742,7 +694,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
   *Developer note (machine-translated): Passive - Golden Abundant Grain - add again after main control character cooldown ends*
   - chance roll: formula 209 `IF(target.CURRENT_HEALTH/target.MAXHP[0]<Z/10000,1,0)` → `IF(target.CURRENT_HEALTH/target.MAXHP[0]<0/10000,1,0)`
 
-  duration: 1
+  duration: 600 s
 
   <details><summary>raw data</summary>
 
@@ -753,7 +705,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive - Golden Abundant Grain - remove main control character total BUFF*
 
-  duration: 1
+  duration: 60 s
 
   <details><summary>raw data</summary>
 
@@ -766,11 +718,11 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive trait - Golden Abundant Grain - main control character BUFF*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `510162502` (ConfigTBuffElementParams) · combineType Cover, combineNumber 1, elementType BuffElement
+  element `510162502` (ConfigTBuffElementParams) · time -1, combineType Cover, combineNumber 1, elementType BuffElement
 
   </details>
 
@@ -781,7 +733,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
   - then applies element `510162504`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Passive - Golden Abundant Grain - add again after main control character cooldown ends*
   - then applies element `510162507`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Passive - Golden Abundant Grain - remove main control character total BUFF*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -792,11 +744,11 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive trait - Golden Abundant Grain - recovery BUFF*
 
-  duration: 1
+  duration: 5 s
 
   <details><summary>raw data</summary>
 
-  element `510162505` (ConfigTBuffElementParams) · combineType Cover, frequency -1, elementType BuffElement
+  element `510162505` (ConfigTBuffElementParams) · time 5000, combineType Cover, frequency -1, elementType BuffElement
 
   </details>
 
@@ -804,7 +756,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
   *Developer note (machine-translated): Passive - Golden Abundant Grain - add again after main control character cooldown ends*
   - chance roll: formula 209 `IF(target.CURRENT_HEALTH/target.MAXHP[0]<Z/10000,1,0)` → `IF(target.CURRENT_HEALTH/target.MAXHP[0]<0/10000,1,0)`
 
-  duration: 1
+  duration: 600 s
 
   <details><summary>raw data</summary>
 
@@ -815,7 +767,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive - Golden Abundant Grain - remove main control character total BUFF*
 
-  duration: 1
+  duration: 550 s
 
   <details><summary>raw data</summary>
 
@@ -828,7 +780,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Lock Hp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive - Golden Abundant Grain - early HP lock effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -839,7 +791,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Lock Hp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive - Golden Abundant Grain - early HP lock effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 

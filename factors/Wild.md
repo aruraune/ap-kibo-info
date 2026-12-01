@@ -19,7 +19,7 @@ Increases this Kibo's Kibo Special Skill DMG by 37.5%. Using a Kibo Special Skil
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `533812002`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Consume 4% current HP*
 
-  duration: 1
+  duration: none
 
   <details><summary>raw data</summary>
 
@@ -30,7 +30,7 @@ Increases this Kibo's Kibo Special Skill DMG by 37.5%. Using a Kibo Special Skil
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Consume 4% current HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: -4% of current Max HP[0] of target
 
   <details><summary>raw data</summary>
 
@@ -45,11 +45,11 @@ Increases this Kibo's Kibo Special Skill DMG by 37.5%. Using a Kibo Special Skil
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Special skill damage increased by 15%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1500
 
   <details><summary>raw data</summary>
 
-  element `533812003` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, frequency -1, frequencyType CauseDmgCount, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
+  element `533812003` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, frequency -1, frequencyType CauseDmgCount, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

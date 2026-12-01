@@ -17,11 +17,11 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dragon Bloodline — Attack and HP increased by 20%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 4.7%
 
   <details><summary>raw data</summary>
 
-  element `510120101` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510120101` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -32,11 +32,11 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 - **MAXHP +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dragon Bloodline — Attack and HP increased by 20%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 4.7%
 
   <details><summary>raw data</summary>
 
-  element `510120102` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  element `510120102` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -47,11 +47,11 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dragon Bloodline — Defense increased by 20%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 4.7%
 
   <details><summary>raw data</summary>
 
-  element `510120103` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `510120103` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

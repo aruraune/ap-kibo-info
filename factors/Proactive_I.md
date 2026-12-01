@@ -22,7 +22,7 @@ Every 10 times this Kibo deals DMG, increases its ATK by 8.7% for 8s. Does not s
   *Developer note (machine-translated): After triggering Break, ATK increases by 20%, lasts until the end of battle, does not stack*
   - then applies element `532059002`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Attack +20%, lasts until the end of battle*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -33,11 +33,11 @@ Every 10 times this Kibo deals DMG, increases its ATK by 8.7% for 8s. Does not s
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack +20%, lasts until the end of battle*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: 8.7%
 
   <details><summary>raw data</summary>
 
-  element `532059002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `532059002` (ConfigTChangePropertyElementParams) · maxCount -1, time 8000, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

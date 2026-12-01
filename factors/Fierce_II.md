@@ -23,7 +23,7 @@ When this Kibo uses its Kibo Special Skill, increases its ATK by 15% for 8s.
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `532051002`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): ATK increased by 20% for 8s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -34,11 +34,11 @@ When this Kibo uses its Kibo Special Skill, increases its ATK by 15% for 8s.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK increased by 20% for 8s*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: 15%
 
   <details><summary>raw data</summary>
 
-  element `532051002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `532051002` (ConfigTChangePropertyElementParams) · maxCount -1, time 8000, combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

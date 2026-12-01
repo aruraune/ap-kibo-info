@@ -21,7 +21,7 @@ Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% fo
   - then applies element `510160703`: **SHOOT_DMGUP flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Light-attribute allies' damage increased — 0.7%, max 7%*
   - then applies element `510160703`: **SHOOT_DMGUP flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Light-attribute allies' damage increased — 0.7%, max 7%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -32,11 +32,11 @@ Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% fo
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Water-attribute allies' damage increased — 0.7%, max 7%*
 
-  duration: 1 · amount: 5 s
+  duration: 5 s · amount: 70
 
   <details><summary>raw data</summary>
 
-  element `510160702` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID SHOOT_DMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `510160702` (ConfigTChangePropertyElementParams) · maxCount -1, time 5000, combineType Overlying, combineNumber 10, attributeID SHOOT_DMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -47,11 +47,11 @@ Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% fo
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Light-attribute allies' damage increased — 0.7%, max 7%*
 
-  duration: 1 · amount: 5 s
+  duration: 5 s · amount: 70
 
   <details><summary>raw data</summary>
 
-  element `510160703` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID SHOOT_DMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `510160703` (ConfigTChangePropertyElementParams) · maxCount -1, time 5000, combineType Overlying, combineNumber 10, attributeID SHOOT_DMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

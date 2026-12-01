@@ -23,7 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame bullet (Dark attribute) - damage — 160%-Dark attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -77,7 +77,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Bat - Rapid Triple Claw - Claw Strike 1 (pet) — 30% ATK, knockback 2*
 
-  duration: 1 · damage: none
+  duration: none · damage: 63% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -92,7 +92,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Timid Shadow Wings - Heal based on enemy's [Corrosion] stacks — Heal for [enemy Corrosion stacks] * 30% ATK HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*300/10000`
 
   <details><summary>raw data</summary>
 
@@ -105,7 +105,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Timid Shadow Wings - Heal based on own [Corrosion] stacks — Heal for [own Corrosion stacks] * 30% ATK HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: `source.ELEMENT_LAYERS[500360317]*source.ATK[0]*300/10000`
 
   <details><summary>raw data</summary>
 
@@ -118,7 +118,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Dreadwing Shadow Wing - Charge — 70%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 146% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -133,7 +133,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rapid Triple Claw - Ground Slam — 34% ATK, launch 3*
 
-  duration: 1 · damage: none
+  duration: none · damage: 78% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -148,7 +148,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Timid Shadow Wings - Knockback*
 
-  duration: 1
+  duration: 0.25 s
 
   <details><summary>raw data</summary>
 
@@ -159,7 +159,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Rapid triple claw - claw strike 1 — 15, knockback 2*
 
-  duration: 1 · damage: none
+  duration: none · damage: 15% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -172,7 +172,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Rapid triple claw - claw strike 2 — 15, knockback 2*
 
-  duration: 1 · damage: none
+  duration: none · damage: 15% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -185,7 +185,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Rapid triple claw - claw strike 3 — 15, knockback 3*
 
-  duration: 1 · damage: none
+  duration: none · damage: 15% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -198,7 +198,7 @@ Charges at enemies and claws them repeatedly, dealing Dark DMG. Restores own HP 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Rapid triple claw - ground stab — 15, launch 3*
 
-  duration: 1 · damage: none
+  duration: none · damage: 70% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -230,7 +230,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
   *Developer note (machine-translated): Wing of the Timid Shadow - gains attack each second based on HP*
   - then applies element `510468013`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Timid Shadow Wings - ATK increases based on lost HP — For every 3% HP lost, ATK +1.5%, up to +150% ATK*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -241,11 +241,11 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Timid Shadow Wings - ATK increases based on lost HP — For every 3% HP lost, ATK +1.5%, up to +150% ATK*
 
-  duration: 1 · amount: 1 s
+  duration: 1 s · amount: `F_MIN(3000/10000,(self.MAXHP[0]-self.CURRENT_HEALTH)/self.MAXHP[0]*3000/10000)`
 
   <details><summary>raw data</summary>
 
-  element `510468013` (ConfigTChangePropertyElementParams) · maxCount 9999, combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510468013` (ConfigTChangePropertyElementParams) · maxCount 9999, time 1000, combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 240 `F_MIN(B/10000,(self.MAXHP[0]-self.CURRENT_HEALTH)/self.MAXHP[0]*A/10000)`
 
@@ -262,7 +262,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
   - then applies element `500360317`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Corrosion — Within 10s, deals 0.4% max HP damage per second, 20% of which is true damage*
   - then applies element `500360317`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Corrosion — Within 10s, deals 0.4% max HP damage per second, 20% of which is true damage*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -273,11 +273,11 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Corrosion — Within 10s, deals 0.4% max HP damage per second, 20% of which is true damage*
 
-  duration: 1
+  duration: 10 s
 
   <details><summary>raw data</summary>
 
-  element `500360317` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 20, elementType BuffElement
+  element `500360317` (ConfigTBuffElementParams) · time 10000, combineType Overlying, combineNumber 20, elementType BuffElement
 
   </details>
 
@@ -286,7 +286,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
   - then applies element `500360321`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Corrosion damage - non-true damage — Damage of 0.32% max HP*
   - then applies element `500360322`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Corrosion damage - true damage — True damage of 0.08% max HP*
 
-  duration: 1
+  duration: 114.514 s
 
   <details><summary>raw data</summary>
 
@@ -297,7 +297,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - non-true damage — Damage of 0.32% max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*32/10000`
 
   <details><summary>raw data</summary>
 
@@ -310,7 +310,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - true damage — True damage of 0.08% max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*8/10000`
 
   <details><summary>raw data</summary>
 
@@ -324,7 +324,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -335,11 +335,11 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -349,7 +349,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -360,7 +360,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -373,7 +373,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Timid Shadow Wings - Heal based on enemy's [Corrosion] stacks — Heal for [enemy Corrosion stacks] * 30% ATK HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*300/10000`
 
   <details><summary>raw data</summary>
 
@@ -388,7 +388,7 @@ The lower its HP, the more its ATK increases. While off-field, continuously rest
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Timid Shadow Wings - Heal based on own [Corrosion] stacks — Heal for [own Corrosion stacks] * 30% ATK HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: `source.ELEMENT_LAYERS[500360317]*source.ATK[0]*300/10000`
 
   <details><summary>raw data</summary>
 

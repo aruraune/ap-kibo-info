@@ -23,7 +23,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Water Attribute) - Damage — 160% - Water Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Attacks repeatedly while moving forward, dealing Water DMG to enemies in its pat
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 2 Bluda Charge — 20%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 130% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,7 +90,7 @@ Attacks repeatedly while moving forward, dealing Water DMG to enemies in its pat
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 2 Blue Feather Charge finisher — 20%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 165% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -105,7 +105,7 @@ Attacks repeatedly while moving forward, dealing Water DMG to enemies in its pat
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 2 Blue Feather Charge finisher 2 — 20%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 180% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -122,7 +122,7 @@ Attacks repeatedly while moving forward, dealing Water DMG to enemies in its pat
   - condition 10 with param 64
   - then applies element `500187010`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Attack buff 2 — Attack increased by [3.20%] for 16s*
 
-  duration: 1
+  duration: 0.5 s
 
   <details><summary>raw data</summary>
 
@@ -133,11 +133,11 @@ Attacks repeatedly while moving forward, dealing Water DMG to enemies in its pat
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack buff 2 — Attack increased by [3.20%] for 16s*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 3.2%
 
   <details><summary>raw data</summary>
 
-  element `500187010` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `500187010` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -164,11 +164,11 @@ Increases this Kibo's Water DMG and reduces Fire DMG taken.
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Blue Signa - add water damage — Water attribute damage increased*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510201871` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510201871` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -179,11 +179,11 @@ Increases this Kibo's Water DMG and reduces Fire DMG taken.
 - **FIRE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Blue Signa - add fire resistance — Fire attribute resistance increased*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1000
 
   <details><summary>raw data</summary>
 
-  element `510201872` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510201872` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

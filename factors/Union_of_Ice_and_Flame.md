@@ -19,11 +19,11 @@ While holding a Fire Mark, increases this Kibo's CRIT Rate by 7%. While holding 
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Twin Blaze and Frost — When possessing Fire Tuning, crit increases by 5%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 500
 
   <details><summary>raw data</summary>
 
-  element `536021001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `536021001` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -34,11 +34,11 @@ While holding a Fire Mark, increases this Kibo's CRIT Rate by 7%. While holding 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Twin Blaze and Frost — When possessing Ice Tuning, ATK increases by 5%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 5%
 
   <details><summary>raw data</summary>
 
-  element `536021002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `536021002` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

@@ -23,11 +23,11 @@ Increases this Kibo's EX CRIT Rate by 5%.
 - **MASTERY_INC flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning Sync I — Tuning Sync +5%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 500
 
   <details><summary>raw data</summary>
 
-  element `533070001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
+  element `533070001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

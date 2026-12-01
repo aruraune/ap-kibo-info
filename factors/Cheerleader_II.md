@@ -24,7 +24,7 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 4
   - then applies element `532084002`: **MASTERY +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All-team overlimit intensity increased by 4%, lasting 10s*
   - then applies element `532084003`: **MASTERY_INC flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All-team overlimit crit increased by 4%, lasting 10s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -35,11 +35,11 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 4
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team overlimit intensity increased by 4%, lasting 10s*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 4%
 
   <details><summary>raw data</summary>
 
-  element `532084002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 3, attributeID MASTERY, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `532084002` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Cover, combineNumber 3, attributeID MASTERY, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -50,11 +50,11 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 4
 - **MASTERY_INC flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team overlimit crit increased by 4%, lasting 10s*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 400
 
   <details><summary>raw data</summary>
 
-  element `532084003` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 3, attributeID MASTERY_INC, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `532084003` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Cover, combineNumber 3, attributeID MASTERY_INC, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

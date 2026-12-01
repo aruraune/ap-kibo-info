@@ -97,7 +97,7 @@ Increases its Wind partner's EX Power and deals Wind DMG to enemies.
 
   <details><summary>raw data</summary>
 
-  element `500044001` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+  element `500044001` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, combineNumber 1, frequency 1, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 2071 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)/10000`
 
@@ -116,30 +116,18 @@ Increases its Wind partner's EX Power and deals Wind DMG to enemies.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -152,13 +140,7 @@ Increases its Wind partner's EX Power and deals Wind DMG to enemies.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -171,17 +153,11 @@ Increases its Wind partner's EX Power and deals Wind DMG to enemies.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -330,13 +306,7 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
   - then applies element `50406201`: **Switch Skill Index** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Whirlwind Bullet - switch sub-skill*
   - then applies element `50406206`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Clear trigger*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1000 s |
-  | 2 | 1000 s |
-  | 3 | 1000 s |
-  | 4 | 1000 s |
-  | 5 | 1000 s |
+  duration: 1000 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -347,13 +317,7 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 - **Switch Skill Index** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Whirlwind Bullet - switch sub-skill*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -364,13 +328,7 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Clear trigger*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -412,13 +370,7 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Clear skill switch*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -591,7 +543,7 @@ Light Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -651,7 +603,7 @@ After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7
   - then applies element `510160102`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Kibo and partner character attack increased by 2%, stacks up to 6 times, lasts 30s.*
   - then applies element `510160102`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Kibo and partner character attack increased by 2%, stacks up to 6 times, lasts 30s.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -662,11 +614,11 @@ After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Kibo and partner character attack increased by 2%, stacks up to 6 times, lasts 30s.*
 
-  duration: 1 · amount: 30 s
+  duration: 30 s · amount: 1.7%
 
   <details><summary>raw data</summary>
 
-  element `510160102` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 6, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510160102` (ConfigTChangePropertyElementParams) · maxCount -1, time 30000, combineType Overlying, combineNumber 6, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

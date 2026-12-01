@@ -17,11 +17,11 @@ Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and par
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Flower Spirit — Crit technique decreased by 20%; own and partner's tuning intensity increased by 30%.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -1000
 
   <details><summary>raw data</summary>
 
-  element `510131801` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `510131801` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -32,11 +32,11 @@ Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and par
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Flower Spirit — Own and partner's tuning intensity increased by 30%.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 13%
 
   <details><summary>raw data</summary>
 
-  element `510131802` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+  element `510131802` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

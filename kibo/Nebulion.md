@@ -76,64 +76,40 @@ Attacks enemies repeatedly, dealing Dark DMG. Also increases Dark allies' ATK an
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle Gamepad Vibration - Pet - break Startup — L3, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -146,13 +122,7 @@ Attacks enemies repeatedly, dealing Dark DMG. Also increases Dark allies' ATK an
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -175,7 +145,7 @@ Attacks enemies repeatedly, dealing Dark DMG. Also increases Dark allies' ATK an
 
   <details><summary>raw data</summary>
 
-  element `500220029` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `500220029` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 2075 `F_MIN(B,(source.ATK[4]*A)/10000+H)/10000`
 
@@ -252,17 +222,11 @@ Attacks enemies repeatedly, dealing Dark DMG. Also increases Dark allies' ATK an
 - **DARK_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Dark Resistance Reduction*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 12 s | -80 |
-  | 2 | 12 s | -80 |
-  | 3 | 12 s | -80 |
-  | 4 | 12 s | -80 |
-  | 5 | 12 s | -80 |
+  duration: 12 s · amount: -80 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500220026` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 10, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `500220026` (ConfigTChangePropertyElementParams) · time 12000, combineType Overlying, combineNumber 10, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -389,13 +353,7 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
   - condition 2 with param 509002304
   - then applies element `509002303`: **Trigger** · re-apply: block (阻挡) — *Developer note (machine-translated): [Final] Gathering Stars - Trigger - Shadow Gate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.5 s |
-  | 2 | 0.5 s |
-  | 3 | 0.5 s |
-  | 4 | 0.5 s |
-  | 5 | 0.5 s |
+  duration: 0.5 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -409,13 +367,7 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
   - then applies element `509002302`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Gathering Stars - Clear Trigger - Shadow Gate*
   - then applies element `509002301`: **Switch Skill Index** · re-apply: block (阻挡) — *Developer note (machine-translated): [Final] Gathering Stars - Switch Sub-skill - Shadow Gate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1000 s |
-  | 2 | 1000 s |
-  | 3 | 1000 s |
-  | 4 | 1000 s |
-  | 5 | 1000 s |
+  duration: 1000 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -426,13 +378,7 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Gathering Stars - Clear Trigger - Shadow Gate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -445,13 +391,7 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 - **Switch Skill Index** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Gathering Stars - Switch Sub-skill - Shadow Gate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -491,13 +431,7 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 - **Switch Skill Index** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Gathering Stars - Switch Sub-skill - Basic*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -511,13 +445,7 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
   - then applies element `509002305`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Gathering Stars - Clear Trigger - Charging Dark Star*
   - then applies element `509002306`: **Switch Skill Index** · re-apply: block (阻挡) — *Developer note (machine-translated): [Final] Gathering Stars - Switch Sub-skill - Charging Dark Star*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1000 s |
-  | 2 | 1000 s |
-  | 3 | 1000 s |
-  | 4 | 1000 s |
-  | 5 | 1000 s |
+  duration: 1000 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -528,13 +456,7 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Gathering Stars - Clear Trigger - Charging Dark Star*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -547,13 +469,7 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 - **Switch Skill Index** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Gathering Stars - Switch Sub-skill - Charging Dark Star*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -564,13 +480,7 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Gathering Stars - Clear Switch Sub-skill*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -951,7 +861,7 @@ After using a Kibo Special Skill, has a 20% chance to inflict a random effect fr
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>8000,1,0)` = **19.99%** chance
   - then applies element `510160402`: **Conditional Selection** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Select Element*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -964,7 +874,7 @@ After using a Kibo Special Skill, has a 20% chance to inflict a random effect fr
 - **Conditional Selection** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Select Element*
 
-  duration: 1
+  duration: -1.0 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -992,7 +902,7 @@ After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dea
   - then applies element `510131202`: **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Self and partner gain 10% Dark damage boost for 15s.*
   - then applies element `510131202`: **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Self and partner gain 10% Dark damage boost for 15s.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1003,11 +913,11 @@ After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dea
 - **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Self and partner gain 10% Dark damage boost for 15s.*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510131202` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DARK_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `510131202` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Cover, attributeID DARK_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

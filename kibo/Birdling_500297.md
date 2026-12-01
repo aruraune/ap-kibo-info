@@ -97,47 +97,29 @@ Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -150,13 +132,7 @@ Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -169,13 +145,7 @@ Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wood-attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -188,17 +158,11 @@ Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 - **MASTERY_INC flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wood ball sustained overlimit crit increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20 |
-  | 2 | -1 (as stored) | 20 |
-  | 3 | -1 (as stored) | 20 |
-  | 4 | -1 (as stored) | 20 |
-  | 5 | -1 (as stored) | 20 |
+  duration: -1 (as stored) · amount: 20 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `554` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
+  element `554` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -370,11 +334,11 @@ Flaps hard to rise a short distance straight up.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -397,7 +361,7 @@ Wood Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -491,7 +455,7 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
   - then applies element `510121902`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): ATK increased 20% for 6s;*
   - then applies element `510121903`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Restore 20% max HP*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -502,11 +466,11 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK increased 20% for 6s;*
 
-  duration: 1 · amount: 6 s
+  duration: 6 s · amount: 20%
 
   <details><summary>raw data</summary>
 
-  element `510121902` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, frequency 999999, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `510121902` (ConfigTChangePropertyElementParams) · maxCount -1, time 6000, combineType Cover, frequency 999999, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -517,7 +481,7 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Restore 20% max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: 14% of current Max HP[0] of target
 
   <details><summary>raw data</summary>
 

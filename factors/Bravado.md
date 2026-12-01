@@ -19,11 +19,11 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 - **FIRE_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Unconditional - Fire Element Damage Boost - X — Crimson*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53112402` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `53112402` (ConfigTChangePropertyElementParams) · time -1, combineType Coexist, combineNumber -1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -34,11 +34,11 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 - **WATER_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Unconditional - Water Element Damage Boost - X — Crimson*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53112403` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `53112403` (ConfigTChangePropertyElementParams) · time -1, combineType Coexist, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -49,11 +49,11 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 - **ICE_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Unconditional - Ice Element Damage Boost - X — Crimson*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53112404` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `53112404` (ConfigTChangePropertyElementParams) · time -1, combineType Coexist, combineNumber -1, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -64,11 +64,11 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 - **WIND_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor effect - unconditional - Wind attribute damage bonus - X — Crimson*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53112405` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `53112405` (ConfigTChangePropertyElementParams) · time -1, combineType Coexist, combineNumber -1, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -79,11 +79,11 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 - **WOOD_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor effect - unconditional - Wood attribute damage bonus - X — Crimson*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53112406` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `53112406` (ConfigTChangePropertyElementParams) · time -1, combineType Coexist, combineNumber -1, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -94,11 +94,11 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 - **EARTH_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor effect - unconditional - Earth attribute damage bonus - X — Crimson*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53112407` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `53112407` (ConfigTChangePropertyElementParams) · time -1, combineType Coexist, combineNumber -1, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -109,11 +109,11 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 - **ELEC_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor effect - unconditional - Thunder attribute damage bonus - X — Crimson*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53112408` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `53112408` (ConfigTChangePropertyElementParams) · time -1, combineType Coexist, combineNumber -1, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -124,11 +124,11 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor effect - unconditional - Light attribute damage bonus - X — Crimson*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53112409` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `53112409` (ConfigTChangePropertyElementParams) · time -1, combineType Coexist, combineNumber -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -139,11 +139,11 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 - **DARK_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor effect - unconditional - Dark attribute damage bonus - X — Crimson*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53112410` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID DARK_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `53112410` (ConfigTChangePropertyElementParams) · time -1, combineType Coexist, combineNumber -1, attributeID DARK_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -154,11 +154,11 @@ Reduces this Kibo's All Elemental DMG by 2.5%.
 - **NORMAL_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor effect - unconditional - Non-attribute damage bonus - X — Crimson*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53112411` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `53112411` (ConfigTChangePropertyElementParams) · time -1, combineType Coexist, combineNumber -1, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

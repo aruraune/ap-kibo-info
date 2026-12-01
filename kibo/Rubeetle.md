@@ -82,47 +82,29 @@ Attacks enemies, dealing Fire DMG and increasing Fire allies' EX Power. Also gra
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -135,13 +117,7 @@ Attacks enemies, dealing Fire DMG and increasing Fire allies' EX Power. Also gra
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -156,13 +132,7 @@ Attacks enemies, dealing Fire DMG and increasing Fire allies' EX Power. Also gra
   - condition 10 with param 2
   - then applies element `500139014`: **MASTERY +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Final] Increases ultra-limit strength (percentage of HP)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
-  | 2 | 16 s |
-  | 3 | 16 s |
-  | 4 | 16 s |
-  | 5 | 16 s |
+  duration: 16 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -183,7 +153,7 @@ Attacks enemies, dealing Fire DMG and increasing Fire allies' EX Power. Also gra
 
   <details><summary>raw data</summary>
 
-  element `500139014` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+  element `500139014` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 2073 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)/10000`
 
@@ -202,13 +172,7 @@ Attacks enemies, dealing Fire DMG and increasing Fire allies' EX Power. Also gra
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire Attribute Resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -221,17 +185,11 @@ Attacks enemies, dealing Fire DMG and increasing Fire allies' EX Power. Also gra
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire Resonance ATK boost ATK boost — ATK boost*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 0.5% |
-  | 2 | -1 (as stored) | 0.5% |
-  | 3 | -1 (as stored) | 0.5% |
-  | 4 | -1 (as stored) | 0.5% |
-  | 5 | -1 (as stored) | 0.5% |
+  duration: -1 (as stored) · amount: 0.5% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `151` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `151` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -329,13 +287,7 @@ Sweeps flames back and forth across a rectangular area ahead, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Breath - base damage — 35% - Fire Attribute - Physical*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
-  | 2 | none | 35% of current ATK[0] of self |
-  | 3 | none | 35% of current ATK[0] of self |
-  | 4 | none | 35% of current ATK[0] of self |
-  | 5 | none | 35% of current ATK[0] of self |
+  duration: none · damage: 35% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -478,7 +430,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -543,7 +495,7 @@ Earth Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -604,7 +556,7 @@ Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, 
   - then applies element `510130402`: **MASTERY +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Increases ultra-limit crit strength by 2.5%, up to a maximum of 25%*
   - then applies element `510130402`: **MASTERY +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Increases ultra-limit crit strength by 2.5%, up to a maximum of 25%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -615,11 +567,11 @@ Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, 
 - **MASTERY +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Increases ultra-limit crit strength by 2.5%, up to a maximum of 25%*
 
-  duration: 1 · amount: 30 s
+  duration: 30 s · amount: 1.3%
 
   <details><summary>raw data</summary>
 
-  element `510130402` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID MASTERY, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `510130402` (ConfigTChangePropertyElementParams) · maxCount -1, time 30000, combineType Overlying, combineNumber 10, attributeID MASTERY, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

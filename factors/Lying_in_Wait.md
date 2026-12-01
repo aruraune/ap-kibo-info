@@ -19,11 +19,11 @@ This Kibo deals 20% more DMG to enemies taking damage over time.
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Negative reap — Against units with negative effects, damage increases by 20%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `536019001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, frequency 9999999, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
+  element `536019001` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, frequency 9999999, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

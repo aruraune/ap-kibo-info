@@ -20,7 +20,7 @@ When this Kibo uses a Skill, increases its partner's CRIT DMG by 10% for 10s. Ma
   - condition 11 with param 13
   - then applies element `533820002`: **CRI_DMG flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Character crit damage +1.2%, lasts 10s, stacks up to 5 times — Flash*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -31,11 +31,11 @@ When this Kibo uses a Skill, increases its partner's CRIT DMG by 10% for 10s. Ma
 - **CRI_DMG flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Character crit damage +1.2%, lasts 10s, stacks up to 5 times — Flash*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 120
 
   <details><summary>raw data</summary>
 
-  element `533820002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `533820002` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

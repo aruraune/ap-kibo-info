@@ -23,11 +23,11 @@ Increases this Kibo's EX Power by 100.
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning Intensity I — Tuning Intensity +1%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1%
 
   <details><summary>raw data</summary>
 
-  element `533067001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+  element `533067001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

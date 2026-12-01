@@ -23,7 +23,7 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Fireball (Dark) - damage — 20% - Dark - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -63,7 +63,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Barrage - Damage — 35% - fire attribute - magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -94,7 +94,7 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Dash Damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 84% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -109,11 +109,11 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 - **DARK_DEFENSE set to** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Hellmask lowers target's dark resistance*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: -0.2
 
   <details><summary>raw data</summary>
 
-  element `500321016` (ConfigTChangePropertyElementParams) · maxCount 9999, combineType Cover, combineNumber 1, attributeID DARK_DEFENSE, elementType ChangePropertyElement
+  element `500321016` (ConfigTChangePropertyElementParams) · maxCount 9999, time 16000, combineType Cover, combineNumber 1, attributeID DARK_DEFENSE, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -124,7 +124,7 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Hellmask fire ring damage — 10%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 121% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -139,7 +139,7 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Hellmask slash damage — 70%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 68% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -154,7 +154,7 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Hellmask final finishing slash additional multi-hit launch — 70%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 121% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -169,7 +169,7 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Hellmask - knockback*
 
-  duration: 1
+  duration: 0.25 s
 
   <details><summary>raw data</summary>
 
@@ -184,7 +184,7 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
   - then applies element `500321018`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Hellmask - consume [Corrosion]*
   - then applies element `500321019`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Hellmask detonation damage — 200% of target's max HP*
 
-  duration: 1
+  duration: 2 s
 
   <details><summary>raw data</summary>
 
@@ -195,7 +195,7 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Hellmask - consume [Corrosion]*
 
-  duration: 1
+  duration: 0.001 s
 
   <details><summary>raw data</summary>
 
@@ -208,11 +208,11 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Corrosion — Within 10s, deals 0.4% max HP damage per second, 20% of which is true damage*
 
-  duration: 1
+  duration: 10 s
 
   <details><summary>raw data</summary>
 
-  element `500360317` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 20, elementType BuffElement
+  element `500360317` (ConfigTBuffElementParams) · time 10000, combineType Overlying, combineNumber 20, elementType BuffElement
 
   </details>
 
@@ -221,7 +221,7 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
   - then applies element `500360321`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Corrosion damage - non-true damage — Damage of 0.32% max HP*
   - then applies element `500360322`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Corrosion damage - true damage — True damage of 0.08% max HP*
 
-  duration: 1
+  duration: 114.514 s
 
   <details><summary>raw data</summary>
 
@@ -232,7 +232,7 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - non-true damage — Damage of 0.32% max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*32/10000`
 
   <details><summary>raw data</summary>
 
@@ -245,7 +245,7 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - true damage — True damage of 0.08% max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*8/10000`
 
   <details><summary>raw data</summary>
 
@@ -258,7 +258,7 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Hellmask detonation damage — 200% of target's max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: 25% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 
@@ -273,7 +273,7 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Hellmask final finishing slash damage — 70%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 62% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -288,7 +288,7 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Hellmask final finishing slash additional multi-hit — 70%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -324,7 +324,7 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
   - condition 4 with param 1
   - then applies element `500360317`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Corrosion — Within 10s, deals 0.4% max HP damage per second, 20% of which is true damage*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -335,11 +335,11 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Corrosion — Within 10s, deals 0.4% max HP damage per second, 20% of which is true damage*
 
-  duration: 1
+  duration: 10 s
 
   <details><summary>raw data</summary>
 
-  element `500360317` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 20, elementType BuffElement
+  element `500360317` (ConfigTBuffElementParams) · time 10000, combineType Overlying, combineNumber 20, elementType BuffElement
 
   </details>
 
@@ -348,7 +348,7 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
   - then applies element `500360321`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Corrosion damage - non-true damage — Damage of 0.32% max HP*
   - then applies element `500360322`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Corrosion damage - true damage — True damage of 0.08% max HP*
 
-  duration: 1
+  duration: 114.514 s
 
   <details><summary>raw data</summary>
 
@@ -359,7 +359,7 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - non-true damage — Damage of 0.32% max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*32/10000`
 
   <details><summary>raw data</summary>
 
@@ -372,7 +372,7 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - true damage — True damage of 0.08% max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*8/10000`
 
   <details><summary>raw data</summary>
 
@@ -386,7 +386,7 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -397,11 +397,11 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -411,7 +411,7 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -422,7 +422,7 @@ When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 

@@ -23,7 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,33 +75,33 @@ Increases Energy Recovery Efficiency and Kibo Special Skill DMG for allied Kibo 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mokyun - luggage display element (no effect)*
 
-  duration: 1
+  duration: 10 s
 
   <details><summary>raw data</summary>
 
-  element `500371007` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500371007` (ConfigTBuffElementParams) · time 10000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mokyun - buff allied character*
 
-  duration: 1
+  duration: 10 s
 
   <details><summary>raw data</summary>
 
-  element `500371012` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500371012` (ConfigTBuffElementParams) · time 10000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **SPGETUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mokyun Ball - ally energy recovery speed increased*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `500371013` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `500371013` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, combineNumber 1, frequency 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 11 `A`
 
@@ -112,11 +112,11 @@ Increases Energy Recovery Efficiency and Kibo Special Skill DMG for allied Kibo 
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mokyun Ball - skill damage increased -*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `500371016` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `500371016` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -140,7 +140,7 @@ While on-field, periodically restores Energy to the nearest allied Kibo. Continu
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -151,11 +151,11 @@ While on-field, periodically restores Energy to the nearest allied Kibo. Continu
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -165,7 +165,7 @@ While on-field, periodically restores Energy to the nearest allied Kibo. Continu
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -176,7 +176,7 @@ While on-field, periodically restores Energy to the nearest allied Kibo. Continu
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -190,7 +190,7 @@ While on-field, periodically restores Energy to the nearest allied Kibo. Continu
   *Developer note (machine-translated): [Arena] Mokyun - aid supply - trigger*
   - then applies element `510203711`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Mokyun Ball - Support Supply - energy recovery*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -201,7 +201,7 @@ While on-field, periodically restores Energy to the nearest allied Kibo. Continu
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mokyun Ball - Support Supply - energy recovery*
 
-  duration: 1 · cooldown change (SetCoolDown): none
+  duration: none · cooldown change (SetCoolDown): 3000%
 
   <details><summary>raw data</summary>
 
@@ -216,7 +216,7 @@ While on-field, periodically restores Energy to the nearest allied Kibo. Continu
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mokyun - aid supply - excludes self*
 
-  duration: 1
+  duration: 10000 s
 
   <details><summary>raw data</summary>
 

@@ -27,24 +27,11 @@ id `10700101` · JP 疾風の矢 · internal 西芙莉雅_普通攻击
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -101,68 +88,29 @@ id `10700101` · JP 疾風の矢 · internal 西芙莉雅_普通攻击
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind Whisper stacking*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `107001006` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 10, elementType BuffElement
+  element `107001006` (ConfigTBuffElementParams) · time -1, combineType Overlying, combineNumber 10, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wind Breath - full Wind Whisper buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 15 s |
-  | 2 | 15 s |
-  | 3 | 15 s |
-  | 4 | 15 s |
-  | 5 | 15 s |
-  | 6 | 15 s |
-  | 7 | 15 s |
-  | 8 | 15 s |
-  | 9 | 15 s |
-  | 10 | 15 s |
-  | 11 | 15 s |
-  | 12 | 15 s |
+  duration: 15 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `107001133` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `107001133` (ConfigTBuffElementParams) · time 15000, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Clear and immune to stacking buff — Check if stacks are full - clear and immune for the same duration as the little sprite*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -175,24 +123,11 @@ id `10700101` · JP 疾風の矢 · internal 西芙莉雅_普通攻击
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wind Breath increases overlimit damage — 1*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1800 |
-  | 2 | -1 (as stored) | 1800 |
-  | 3 | -1 (as stored) | 1800 |
-  | 4 | -1 (as stored) | 1800 |
-  | 5 | -1 (as stored) | 1800 |
-  | 6 | -1 (as stored) | 1800 |
-  | 7 | -1 (as stored) | 1800 |
-  | 8 | -1 (as stored) | 1800 |
-  | 9 | -1 (as stored) | 1800 |
-  | 10 | -1 (as stored) | 1800 |
-  | 11 | -1 (as stored) | 1800 |
-  | 12 | -1 (as stored) | 1800 |
+  duration: -1 (as stored) · amount: 1800 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `107001262` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `107001262` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -201,20 +136,7 @@ id `10700101` · JP 疾風の矢 · internal 西芙莉雅_普通攻击
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -227,24 +149,11 @@ id `10700101` · JP 疾風の矢 · internal 西芙莉雅_普通攻击
 - **SPGETUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Energy recovery amplification*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
-  | 6 | -1 (as stored) | 40 |
-  | 7 | -1 (as stored) | 40 |
-  | 8 | -1 (as stored) | 40 |
-  | 9 | -1 (as stored) | 40 |
-  | 10 | -1 (as stored) | 40 |
-  | 11 | -1 (as stored) | 40 |
-  | 12 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `751` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `751` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -273,20 +182,7 @@ id `10700112` · JP 穿流の舞 · internal 西芙莉雅_疾风术
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): E slide tackle hitting an enemy triggers the skill*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -297,20 +193,7 @@ id `10700112` · JP 穿流の舞 · internal 西芙莉雅_疾风术
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): E skill hit1 — Segment 1 hit*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
-  | 2 | none | 10% of current ATK[0] of self |
-  | 3 | none | 10% of current ATK[0] of self |
-  | 4 | none | 10% of current ATK[0] of self |
-  | 5 | none | 10% of current ATK[0] of self |
-  | 6 | none | 10% of current ATK[0] of self |
-  | 7 | none | 10% of current ATK[0] of self |
-  | 8 | none | 10% of current ATK[0] of self |
-  | 9 | none | 10% of current ATK[0] of self |
-  | 10 | none | 10% of current ATK[0] of self |
-  | 11 | none | 10% of current ATK[0] of self |
-  | 12 | none | 10% of current ATK[0] of self |
+  duration: none · damage: 10% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -323,20 +206,7 @@ id `10700112` · JP 穿流の舞 · internal 西芙莉雅_疾风术
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -349,24 +219,11 @@ id `10700112` · JP 穿流の舞 · internal 西芙莉雅_疾风术
 - **SPGETUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Energy recovery amplification*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
-  | 6 | -1 (as stored) | 40 |
-  | 7 | -1 (as stored) | 40 |
-  | 8 | -1 (as stored) | 40 |
-  | 9 | -1 (as stored) | 40 |
-  | 10 | -1 (as stored) | 40 |
-  | 11 | -1 (as stored) | 40 |
-  | 12 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `751` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `751` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -375,20 +232,7 @@ id `10700112` · JP 穿流の舞 · internal 西芙莉雅_疾风术
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): E skill hit2 — Segment 2 hit*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
-  | 2 | none | 10% of current ATK[0] of self |
-  | 3 | none | 10% of current ATK[0] of self |
-  | 4 | none | 10% of current ATK[0] of self |
-  | 5 | none | 10% of current ATK[0] of self |
-  | 6 | none | 10% of current ATK[0] of self |
-  | 7 | none | 10% of current ATK[0] of self |
-  | 8 | none | 10% of current ATK[0] of self |
-  | 9 | none | 10% of current ATK[0] of self |
-  | 10 | none | 10% of current ATK[0] of self |
-  | 11 | none | 10% of current ATK[0] of self |
-  | 12 | none | 10% of current ATK[0] of self |
+  duration: none · damage: 10% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -401,20 +245,7 @@ id `10700112` · JP 穿流の舞 · internal 西芙莉雅_疾风术
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): E skill hit3 — Segment 2 hit*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
-  | 2 | none | 10% of current ATK[0] of self |
-  | 3 | none | 10% of current ATK[0] of self |
-  | 4 | none | 10% of current ATK[0] of self |
-  | 5 | none | 10% of current ATK[0] of self |
-  | 6 | none | 10% of current ATK[0] of self |
-  | 7 | none | 10% of current ATK[0] of self |
-  | 8 | none | 10% of current ATK[0] of self |
-  | 9 | none | 10% of current ATK[0] of self |
-  | 10 | none | 10% of current ATK[0] of self |
-  | 11 | none | 10% of current ATK[0] of self |
-  | 12 | none | 10% of current ATK[0] of self |
+  duration: none · damage: 10% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -427,20 +258,7 @@ id `10700112` · JP 穿流の舞 · internal 西芙莉雅_疾风术
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): E skill hit4 — Segment 2 hit*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
-  | 2 | none | 10% of current ATK[0] of self |
-  | 3 | none | 10% of current ATK[0] of self |
-  | 4 | none | 10% of current ATK[0] of self |
-  | 5 | none | 10% of current ATK[0] of self |
-  | 6 | none | 10% of current ATK[0] of self |
-  | 7 | none | 10% of current ATK[0] of self |
-  | 8 | none | 10% of current ATK[0] of self |
-  | 9 | none | 10% of current ATK[0] of self |
-  | 10 | none | 10% of current ATK[0] of self |
-  | 11 | none | 10% of current ATK[0] of self |
-  | 12 | none | 10% of current ATK[0] of self |
+  duration: none · damage: 10% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -453,20 +271,7 @@ id `10700112` · JP 穿流の舞 · internal 西芙莉雅_疾风术
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): E skill bullet hit — Bullet*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
-  | 2 | none | 10% of current ATK[0] of self |
-  | 3 | none | 10% of current ATK[0] of self |
-  | 4 | none | 10% of current ATK[0] of self |
-  | 5 | none | 10% of current ATK[0] of self |
-  | 6 | none | 10% of current ATK[0] of self |
-  | 7 | none | 10% of current ATK[0] of self |
-  | 8 | none | 10% of current ATK[0] of self |
-  | 9 | none | 10% of current ATK[0] of self |
-  | 10 | none | 10% of current ATK[0] of self |
-  | 11 | none | 10% of current ATK[0] of self |
-  | 12 | none | 10% of current ATK[0] of self |
+  duration: none · damage: 10% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -479,20 +284,7 @@ id `10700112` · JP 穿流の舞 · internal 西芙莉雅_疾风术
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): E skill hit1 based on Echo stacks*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -553,20 +345,7 @@ id `10700112` · JP 穿流の舞 · internal 西芙莉雅_疾风术
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): E skill hit2 based on Echo stacks*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -627,20 +406,7 @@ id `10700112` · JP 穿流の舞 · internal 西芙莉雅_疾风术
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): E skill hit3 based on Echo stacks*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -701,20 +467,7 @@ id `10700112` · JP 穿流の舞 · internal 西芙莉雅_疾风术
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): E skill hit4 based on Echo stacks*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -775,20 +528,7 @@ id `10700112` · JP 穿流の舞 · internal 西芙莉雅_疾风术
 - **Sp** · re-apply: coexist (共存)
   *Developer note (machine-translated): Increase E skill CD — Increase E skill CD*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 1500% |
-  | 2 | none | 1500% |
-  | 3 | none | 1500% |
-  | 4 | none | 1500% |
-  | 5 | none | 1500% |
-  | 6 | none | 1500% |
-  | 7 | none | 1500% |
-  | 8 | none | 1500% |
-  | 9 | none | 1500% |
-  | 10 | none | 1500% |
-  | 11 | none | 1500% |
-  | 12 | none | 1500% |
+  duration: none · cooldown change (SetCoolDown): 1500% (all levels)
 
   <details><summary>raw data</summary>
 
@@ -919,20 +659,7 @@ id `10700113` · JP 烈風のロンド · internal 西芙莉雅_庇护箭矢
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Consume 1~2 stacks of Wind*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -943,20 +670,7 @@ id `10700113` · JP 烈風のロンド · internal 西芙莉雅_庇护箭矢
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): 4th string - consume 1~2 stacks of Wind, restore 1 Wood mark*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -967,20 +681,7 @@ id `10700113` · JP 烈風のロンド · internal 西芙莉雅_庇护箭矢
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wood-attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -993,24 +694,11 @@ id `10700113` · JP 烈風のロンド · internal 西芙莉雅_庇护箭矢
 - **MASTERY_INC flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wood ball sustained overlimit crit increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20 |
-  | 2 | -1 (as stored) | 20 |
-  | 3 | -1 (as stored) | 20 |
-  | 4 | -1 (as stored) | 20 |
-  | 5 | -1 (as stored) | 20 |
-  | 6 | -1 (as stored) | 20 |
-  | 7 | -1 (as stored) | 20 |
-  | 8 | -1 (as stored) | 20 |
-  | 9 | -1 (as stored) | 20 |
-  | 10 | -1 (as stored) | 20 |
-  | 11 | -1 (as stored) | 20 |
-  | 12 | -1 (as stored) | 20 |
+  duration: -1 (as stored) · amount: 20 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `554` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
+  element `554` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1019,20 +707,7 @@ id `10700113` · JP 烈風のロンド · internal 西芙莉雅_庇护箭矢
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): 4th string - consume 1~2 stacks of Wind to bloom*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1143,20 +818,7 @@ id `10700113` · JP 烈風のロンド · internal 西芙莉雅_庇护箭矢
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Consume 1~2 stacks of Wood*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1167,68 +829,29 @@ id `10700113` · JP 烈風のロンド · internal 西芙莉雅_庇护箭矢
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - impact short — L2, about 1.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 3 s |
-  | 2 | 3 s |
-  | 3 | 3 s |
-  | 4 | 3 s |
-  | 5 | 3 s |
-  | 6 | 3 s |
-  | 7 | 3 s |
-  | 8 | 3 s |
-  | 9 | 3 s |
-  | 10 | 3 s |
-  | 11 | 3 s |
-  | 12 | 3 s |
+  duration: 3 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510005` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510005` (ConfigTBuffElementParams) · time 3000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Novice guide removed*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.2 s |
-  | 2 | 0.2 s |
-  | 3 | 0.2 s |
-  | 4 | 0.2 s |
-  | 5 | 0.2 s |
-  | 6 | 0.2 s |
-  | 7 | 0.2 s |
-  | 8 | 0.2 s |
-  | 9 | 0.2 s |
-  | 10 | 0.2 s |
-  | 11 | 0.2 s |
-  | 12 | 0.2 s |
+  duration: 0.2 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1241,20 +864,7 @@ id `10700113` · JP 烈風のロンド · internal 西芙莉雅_庇护箭矢
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Novice guide ultimate sub-skill switch — Switch sub-skill*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1585,20 +1195,7 @@ id `10700121` · JP 消えない余韻 · internal 西芙莉雅_快速射击
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wood-attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1611,24 +1208,11 @@ id `10700121` · JP 消えない余韻 · internal 西芙莉雅_快速射击
 - **MASTERY_INC flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wood ball sustained overlimit crit increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20 |
-  | 2 | -1 (as stored) | 20 |
-  | 3 | -1 (as stored) | 20 |
-  | 4 | -1 (as stored) | 20 |
-  | 5 | -1 (as stored) | 20 |
-  | 6 | -1 (as stored) | 20 |
-  | 7 | -1 (as stored) | 20 |
-  | 8 | -1 (as stored) | 20 |
-  | 9 | -1 (as stored) | 20 |
-  | 10 | -1 (as stored) | 20 |
-  | 11 | -1 (as stored) | 20 |
-  | 12 | -1 (as stored) | 20 |
+  duration: -1 (as stored) · amount: 20 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `554` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
+  element `554` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1637,24 +1221,11 @@ id `10700121` · JP 消えない余韻 · internal 西芙莉雅_快速射击
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -1761,24 +1332,11 @@ id `10700121` · JP 消えない余韻 · internal 西芙莉雅_快速射击
 - **Stealth** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Story battle NPC generic invisibility*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 5 s |
-  | 2 | 5 s |
-  | 3 | 5 s |
-  | 4 | 5 s |
-  | 5 | 5 s |
-  | 6 | 5 s |
-  | 7 | 5 s |
-  | 8 | 5 s |
-  | 9 | 5 s |
-  | 10 | 5 s |
-  | 11 | 5 s |
-  | 12 | 5 s |
+  duration: 5 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `400075110` (ConfigStealthElementParamas) · combineType Cover, combineNumber 1, elementType Stealth
+  element `400075110` (ConfigStealthElementParamas) · time 5000, combineType Cover, combineNumber 1, elementType Stealth
 
   </details>
 
@@ -1803,7 +1361,7 @@ id `10700161` · JP ルミィにお任せ · internal 星赐
 - **Summon** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Summon sprite*
 
-  duration: 1
+  duration: none
 
   <details><summary>raw data</summary>
 
@@ -1814,29 +1372,29 @@ id `10700161` · JP ルミィにお任せ · internal 星赐
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive skill 1 buff marker — Passive skill 1 buff marker*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `107001142` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `107001142` (ConfigTBuffElementParams) · time -1, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Load immunity sprite stacking buff*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `107001248` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `107001248` (ConfigTBuffElementParams) · time -1, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Clear and immune to stacking buff — Check if stacks are full - clear and immune for the same duration as the little sprite*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -1849,33 +1407,33 @@ id `10700161` · JP ルミィにお任せ · internal 星赐
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind Whisper stacking*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `107001006` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 10, elementType BuffElement
+  element `107001006` (ConfigTBuffElementParams) · time -1, combineType Overlying, combineNumber 10, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive 1 attack buff package while sprite exists — All elements under a buff element are removed when the buff element is removed.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `107001163` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `107001163` (ConfigTBuffElementParams) · time -1, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive 1 attack increase while sprite exists Physical — Physical*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 20%
 
   <details><summary>raw data</summary>
 
-  element `107001161` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `107001161` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -1892,7 +1450,7 @@ id `10700162` · JP パッシブスキル2 · internal 被动技能2
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): 4th string Bloom consumes 1 stack of Wood*
 
-  duration: 1
+  duration: none
 
   <details><summary>raw data</summary>
 

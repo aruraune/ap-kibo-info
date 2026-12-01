@@ -17,11 +17,11 @@ Increases CRIT DMG by 32% when dealing DMG to Broken enemies.
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): When attacking a Break enemy, crit damage increased 20%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 3200
 
   <details><summary>raw data</summary>
 
-  element `510121101` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, frequency -1, frequencyType CauseDmgCount, attributeID CRI_DMG, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
+  element `510121101` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, frequency -1, frequencyType CauseDmgCount, attributeID CRI_DMG, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

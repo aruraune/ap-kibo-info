@@ -18,7 +18,7 @@ Scoring a critical hit increases Break Efficiency by 30% for 5s.
   *Developer note (machine-translated): Iron Hoof — On crit, own toughness-break efficiency increases by 30%, lasting 5s;*
   - then applies element `510121802`: **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Own toughness-break efficiency increased by 30% for 5s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -29,11 +29,11 @@ Scoring a critical hit increases Break Efficiency by 30% for 5s.
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Own toughness-break efficiency increased by 30% for 5s*
 
-  duration: 1 · amount: 5 s
+  duration: 5 s · amount: 3000
 
   <details><summary>raw data</summary>
 
-  element `510121802` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+  element `510121802` (ConfigTChangePropertyElementParams) · maxCount -1, time 5000, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

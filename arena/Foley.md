@@ -23,7 +23,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flying Leaf - damage — 20% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -56,7 +56,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -69,7 +69,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Energy Orb Rework - damage — 12.5% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 12.5% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -104,7 +104,7 @@ For a short time, attacks continuously fire seeds at enemies, dealing Wood DMG o
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Spirit Wood Bullet - Damage — 35% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -117,7 +117,7 @@ For a short time, attacks continuously fire seeds at enemies, dealing Wood DMG o
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Scattering Thorns - Bullet Damage — 77%-Wood element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 43% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -132,11 +132,11 @@ For a short time, attacks continuously fire seeds at enemies, dealing Wood DMG o
 - **SUFFER_DMGDOWN flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): General-stackable vulnerability*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: -10000% of ELEMENT_LAYERS[500518022] of target
 
   <details><summary>raw data</summary>
 
-  element `500518022` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 150, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+  element `500518022` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Overlying, combineNumber 150, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 115 `target.ELEMENT_LAYERS[H]*I`
 
@@ -163,7 +163,7 @@ For a short time, attacks continuously fire seeds at enemies. On hit, deals Wood
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mark element — No effect*
 
-  duration: 1
+  duration: 12 s
 
   <details><summary>raw data</summary>
 
@@ -174,7 +174,7 @@ For a short time, attacks continuously fire seeds at enemies. On hit, deals Wood
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Spirit Wood Bullet - Damage — 35% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -187,7 +187,7 @@ For a short time, attacks continuously fire seeds at enemies. On hit, deals Wood
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Scattering Thorns - Bullet Damage — 77%-Wood element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 43% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -202,11 +202,11 @@ For a short time, attacks continuously fire seeds at enemies. On hit, deals Wood
 - **SUFFER_DMGDOWN flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): General-stackable vulnerability*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: -10000% of ELEMENT_LAYERS[500518022] of target
 
   <details><summary>raw data</summary>
 
-  element `500518022` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 150, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+  element `500518022` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Overlying, combineNumber 150, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 115 `target.ELEMENT_LAYERS[H]*I`
 
@@ -235,7 +235,7 @@ Increases this Kibo's ATK based on its distance to the nearest enemy.
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Forest Float - Check nearby hostile targets - 1*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -246,7 +246,7 @@ Increases this Kibo's ATK based on its distance to the nearest enemy.
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Forest Float - Check nearby hostile targets - 2*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -257,7 +257,7 @@ Increases this Kibo's ATK based on its distance to the nearest enemy.
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Forest Float - Check nearby hostile targets - 3*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -271,7 +271,7 @@ Increases this Kibo's ATK based on its distance to the nearest enemy.
   - then applies element `510205182`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): ATK increase when far from enemies-2 — ATK increased by 10%*
   - then applies element `510205183`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): ATK increase when far from enemies-3 — ATK increased by 10%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -282,11 +282,11 @@ Increases this Kibo's ATK based on its distance to the nearest enemy.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK increase when far from enemies-1 — ATK increased by 10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 10%
 
   <details><summary>raw data</summary>
 
-  element `510205181` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510205181` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -297,11 +297,11 @@ Increases this Kibo's ATK based on its distance to the nearest enemy.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK increase when far from enemies-2 — ATK increased by 10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 10%
 
   <details><summary>raw data</summary>
 
-  element `510205182` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510205182` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -312,11 +312,11 @@ Increases this Kibo's ATK based on its distance to the nearest enemy.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK increase when far from enemies-3 — ATK increased by 10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 10%
 
   <details><summary>raw data</summary>
 
-  element `510205183` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510205183` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

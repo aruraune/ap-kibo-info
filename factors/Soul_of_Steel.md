@@ -21,7 +21,7 @@ While this Kibo is below 50% HP, increases its ATK by 28.5%.
   - chance roll: formula 226 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Y/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<5000/10000,1,0)`
   - then applies element `536028002`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): When HP is below 50%, Attack increases by 28.5%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -32,11 +32,11 @@ While this Kibo is below 50% HP, increases its ATK by 28.5%.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): When HP is below 50%, Attack increases by 28.5%*
 
-  duration: 1 · amount: 1.2 s
+  duration: 1.2 s · amount: 28.5%
 
   <details><summary>raw data</summary>
 
-  element `536028002` (ConfigTChangePropertyElementParams) · maxCount 1, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `536028002` (ConfigTChangePropertyElementParams) · maxCount 1, time 1200, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

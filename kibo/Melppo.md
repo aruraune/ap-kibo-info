@@ -92,17 +92,11 @@ Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -138,13 +132,7 @@ Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire Attribute Resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -157,17 +145,11 @@ Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire Resonance ATK boost ATK boost — ATK boost*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 0.5% |
-  | 2 | -1 (as stored) | 0.5% |
-  | 3 | -1 (as stored) | 0.5% |
-  | 4 | -1 (as stored) | 0.5% |
-  | 5 | -1 (as stored) | 0.5% |
+  duration: -1 (as stored) · amount: 0.5% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `151` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `151` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -176,17 +158,11 @@ Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack buff 1 — Attack +[2.50%] for 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 2.5% |
-  | 2 | 16 s | 2.5% |
-  | 3 | 16 s | 2.5% |
-  | 4 | 16 s | 2.5% |
-  | 5 | 16 s | 2.5% |
+  duration: 16 s · amount: 2.5% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `540004` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `540004` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -195,30 +171,18 @@ Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -231,13 +195,7 @@ Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -533,7 +491,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -618,11 +576,11 @@ Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Eagle Eye — Own crit rate increased by 25%, toughness break efficiency increased by 25%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 550
 
   <details><summary>raw data</summary>
 
-  element `510122001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `510122001` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -633,11 +591,11 @@ Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Eagle Eye — Own crit rate increased by 25%, toughness break efficiency increased by 25%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1300
 
   <details><summary>raw data</summary>
 
-  element `510122002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+  element `510122002` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

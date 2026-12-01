@@ -19,7 +19,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
   - then applies element `510151401`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*
   - then applies element `510151402`: **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Phantom — On entry, toughness break increased by 30% for 5s.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -30,11 +30,11 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 14%
 
   <details><summary>raw data</summary>
 
-  element `510151401` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `510151401` (ConfigTChangePropertyElementParams) · maxCount -1, time 16000, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -45,11 +45,11 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, toughness break increased by 30% for 5s.*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510151402` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `510151402` (ConfigTChangePropertyElementParams) · maxCount -1, time 16000, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

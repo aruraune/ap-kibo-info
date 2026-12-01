@@ -63,30 +63,18 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -99,13 +87,7 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -118,51 +100,33 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
-  | 2 | 16 s |
-  | 3 | 16 s |
-  | 4 | 16 s |
-  | 5 | 16 s |
+  duration: 16 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520174004` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 9, elementType BuffElement
+  element `520174004` (ConfigTBuffElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 9, elementType BuffElement
 
   </details>
 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] Effect - Fire Attribute Damage Increase — 0.3% + (0.18% per 100 own Tuning Strength), up to 3%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | min(300, 30 + 18% of base MASTERY[4] of source) |
-  | 2 | -1 (as stored) | min(300, 30 + 18% of base MASTERY[4] of source) |
-  | 3 | -1 (as stored) | min(300, 30 + 18% of base MASTERY[4] of source) |
-  | 4 | -1 (as stored) | min(300, 30 + 18% of base MASTERY[4] of source) |
-  | 5 | -1 (as stored) | min(300, 30 + 18% of base MASTERY[4] of source) |
+  duration: -1 (as stored) · amount: min(300, 30 + 18% of base MASTERY[4] of source) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520174002` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 9, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `520174002` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 9, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2061 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)`
 
@@ -175,13 +139,7 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
   - then applies element `520174009`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond] buff display (1-3 stacks)*
   - then applies element `520174006`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - detect stack count trigger - greater than 3 stacks*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -192,17 +150,11 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] buff display (1-3 stacks)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
-  | 2 | 16 s |
-  | 3 | 16 s |
-  | 4 | 16 s |
-  | 5 | 16 s |
+  duration: 16 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520174009` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+  element `520174009` (ConfigTBuffElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 1, elementType BuffElement
 
   </details>
 
@@ -213,13 +165,7 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
   - then applies element `520174010`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond] buff display (4-6 stacks)*
   - then applies element `520174007`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - detect stack count trigger - greater than 6 stacks*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
-  | 2 | 16 s |
-  | 3 | 16 s |
-  | 4 | 16 s |
-  | 5 | 16 s |
+  duration: 16 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -230,30 +176,18 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] buff display (4-6 stacks)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
-  | 2 | 16 s |
-  | 3 | 16 s |
-  | 4 | 16 s |
-  | 5 | 16 s |
+  duration: 16 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520174010` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+  element `520174010` (ConfigTBuffElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bond - remove buff display (1-3 stacks)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -270,13 +204,7 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
   - then applies element `520174011`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond] buff display (7-9 stacks)*
   - then applies element `520174008`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - detect stack count trigger - 9 stacks*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
-  | 2 | 16 s |
-  | 3 | 16 s |
-  | 4 | 16 s |
-  | 5 | 16 s |
+  duration: 16 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -287,30 +215,18 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] buff display (7-9 stacks)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
-  | 2 | 16 s |
-  | 3 | 16 s |
-  | 4 | 16 s |
-  | 5 | 16 s |
+  duration: 16 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520174011` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+  element `520174011` (ConfigTBuffElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bond - remove buff display (4-6 stacks)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -326,13 +242,7 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[520174004]>8,10000,0)`
   - then applies element `520174012`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond Formed] buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
-  | 2 | 16 s |
-  | 3 | 16 s |
-  | 4 | 16 s |
-  | 5 | 16 s |
+  duration: 16 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -343,34 +253,22 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond Formed] buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
-  | 2 | 16 s |
-  | 3 | 16 s |
-  | 4 | 16 s |
-  | 5 | 16 s |
+  duration: 16 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520174012` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+  element `520174012` (ConfigTBuffElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond Formed!] Effect - Fire Attribute Damage Increase — 5%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 500 |
-  | 2 | -1 (as stored) | 500 |
-  | 3 | -1 (as stored) | 500 |
-  | 4 | -1 (as stored) | 500 |
-  | 5 | -1 (as stored) | 500 |
+  duration: -1 (as stored) · amount: 500 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520174003` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `520174003` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Overlying, combineNumber 1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -379,13 +277,7 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire Attribute Resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -398,17 +290,11 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire Resonance ATK boost ATK boost — ATK boost*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 0.5% |
-  | 2 | -1 (as stored) | 0.5% |
-  | 3 | -1 (as stored) | 0.5% |
-  | 4 | -1 (as stored) | 0.5% |
-  | 5 | -1 (as stored) | 0.5% |
+  duration: -1 (as stored) · amount: 0.5% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `151` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `151` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -563,17 +449,11 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
-  | 2 | 6 s |
-  | 3 | 6 s |
-  | 4 | 6 s |
-  | 5 | 6 s |
+  duration: 6 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `51000117` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 3, elementType BuffElement
+  element `51000117` (ConfigTBuffElementParams) · time 6000, combineType Overlying, combineNumber 3, elementType BuffElement
 
   </details>
 
@@ -581,13 +461,7 @@ Launches a small homing Fireball that deals Fire DMG.
   *Developer note (machine-translated): [Final] Flame Scatter - Burn - Damage Trigger — Triggers every 0.5s*
   - then applies element `51000108`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
-  | 2 | 6 s |
-  | 3 | 6 s |
-  | 4 | 6 s |
-  | 5 | 6 s |
+  duration: 6 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -598,13 +472,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
-  | 2 | none | 10% of current ATK[0] of self |
-  | 3 | none | 10% of current ATK[0] of self |
-  | 4 | none | 10% of current ATK[0] of self |
-  | 5 | none | 10% of current ATK[0] of self |
+  duration: none · damage: 10% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -747,7 +615,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -860,7 +728,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   - then applies element `520174005`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - detect stack count trigger - greater than 0 stacks*
   - then applies element `520174005`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - detect stack count trigger - greater than 0 stacks*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -871,22 +739,22 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] buff*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
-  element `520174004` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 9, elementType BuffElement
+  element `520174004` (ConfigTBuffElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 9, elementType BuffElement
 
   </details>
 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] Effect - Fire Attribute Damage Increase — 0.3% + (0.18% per 100 own Tuning Strength), up to 3%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: min(300, 30 + 18% of base MASTERY[4] of source)
 
   <details><summary>raw data</summary>
 
-  element `520174002` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 9, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `520174002` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 9, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2061 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)`
 
@@ -901,7 +769,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   - then applies element `520174009`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond] buff display (1-3 stacks)*
   - then applies element `520174006`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - detect stack count trigger - greater than 3 stacks*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -912,11 +780,11 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] buff display (1-3 stacks)*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
-  element `520174009` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+  element `520174009` (ConfigTBuffElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 1, elementType BuffElement
 
   </details>
 
@@ -927,7 +795,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   - then applies element `520174010`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond] buff display (4-6 stacks)*
   - then applies element `520174007`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - detect stack count trigger - greater than 6 stacks*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
@@ -938,18 +806,18 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] buff display (4-6 stacks)*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
-  element `520174010` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+  element `520174010` (ConfigTBuffElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bond - remove buff display (1-3 stacks)*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -966,7 +834,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   - then applies element `520174011`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond] buff display (7-9 stacks)*
   - then applies element `520174008`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - detect stack count trigger - 9 stacks*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
@@ -977,18 +845,18 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] buff display (7-9 stacks)*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
-  element `520174011` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+  element `520174011` (ConfigTBuffElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bond - remove buff display (4-6 stacks)*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -1004,7 +872,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[520174004]>8,10000,0)`
   - then applies element `520174012`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond Formed] buff*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
@@ -1015,22 +883,22 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond Formed] buff*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
-  element `520174012` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+  element `520174012` (ConfigTBuffElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond Formed!] Effect - Fire Attribute Damage Increase — 5%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 500
 
   <details><summary>raw data</summary>
 
-  element `520174003` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `520174003` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Overlying, combineNumber 1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1044,7 +912,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   - then applies element `520174021`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond Formed] Tail Visual - Menghua Nine-Tailed Fox*
   - then applies element `520174025`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - Bond Formed Switch Ultimate Sub-skill - Menghua Nine-Tailed Fox — Switch to enhanced form*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1055,18 +923,18 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond Formed] Tail Visual - Menghua Nine-Tailed Fox*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
-  element `520174021` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+  element `520174021` (ConfigTBuffElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bond - Bond Formed Switch Ultimate Sub-skill - Menghua Nine-Tailed Fox — Switch to enhanced form*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
@@ -1093,7 +961,7 @@ Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG e
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>9000,1,0)` = **9.99%** chance
   - then applies element `14002`: **Dot Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Dot damage generic burn*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1106,13 +974,14 @@ Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG e
 - **Dot Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dot damage generic burn*
 
-  duration: 1 · damage: 16 s
+  duration: 16 s · damage per tick: 4% of current ATK[0] of self
+  ticks every 1 s
 
   <details><summary>raw data</summary>
 
-  element `14002` (ConfigTDotDamageElementParams) · maxCount -1, combineType Cover, combineNumber 1, snapshot True, exitBattleClear True, elementType DotDamageElement
+  element `14002` (ConfigTDotDamageElementParams) · maxCount -1, dotTimeType LoopTimeEvent, timeInterval 1000, time 16000, combineType Cover, combineNumber 1, snapshot True, exitBattleClear True, elementType DotDamageElement
 
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  damage per tick: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   </details>
 

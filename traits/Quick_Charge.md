@@ -19,7 +19,7 @@ When gaining a Lightning Mark, increases this Kibo's CRIT Rate by 2.4% (max 3 st
   - condition 13 with param 250
   - then applies element `510162002`: **CRI flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Crit rate increased by 10%, lasts 20s, stacks up to 3 times.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -30,11 +30,11 @@ When gaining a Lightning Mark, increases this Kibo's CRIT Rate by 2.4% (max 3 st
 - **CRI flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Crit rate increased by 10%, lasts 20s, stacks up to 3 times.*
 
-  duration: 1 · amount: 20 s
+  duration: 20 s · amount: 240
 
   <details><summary>raw data</summary>
 
-  element `510162002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 3, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `510162002` (ConfigTChangePropertyElementParams) · maxCount -1, time 20000, combineType Overlying, combineNumber 3, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

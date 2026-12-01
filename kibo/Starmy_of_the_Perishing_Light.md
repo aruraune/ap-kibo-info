@@ -62,68 +62,44 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 1 — Attach trail effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520181005` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `520181005` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 1 — Hang bell effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520181006` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `520181006` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 1 — Attach tail effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520181007` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `520181007` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -135,13 +111,7 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
   - then applies element `520181009`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 2 — Attach tail effect*
   - then applies element `500753055`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive skill switches to tier 2 — Permanent*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -152,30 +122,18 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 2 — Attach trail effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520181003` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520181003` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Clear effect — Charge 2 dispels Charge 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -188,47 +146,29 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 2 — Hang bell effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520181008` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520181008` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 2 — Attach tail effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520181009` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520181009` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive skill switches to tier 2 — Permanent*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -244,13 +184,7 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
   - then applies element `520181014`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 3 — Attach tail effect*
   - then applies element `500753056`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive skill switches to tier 3 — Permanent*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -261,30 +195,18 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 3 — Attach trail effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520181011` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520181011` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Clear effect — Charge 3 dispels Charge 2*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -297,47 +219,29 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 3 — Hang bell effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520181013` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520181013` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 3 — Attach tail effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520181014` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520181014` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive skill switches to tier 3 — Permanent*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -348,13 +252,7 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - clear all marks — Dispel Charge 2 and Charge 3*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -367,13 +265,7 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive skill switches to tier 1 — Permanent*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -384,30 +276,18 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -420,13 +300,7 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -468,17 +342,11 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
 - **DEF +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Starmy of the Perishing Light - defense down*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | -1.6% |
-  | 2 | 16 s | -1.6% |
-  | 3 | 16 s | -1.6% |
-  | 4 | 16 s | -1.6% |
-  | 5 | 16 s | -1.6% |
+  duration: 16 s · amount: -1.6% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500753060` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 10, frequency -1, attributeID DEF, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `500753060` (ConfigTChangePropertyElementParams) · time 16000, combineType Overlying, combineNumber 10, frequency -1, attributeID DEF, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -519,13 +387,7 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
   *Developer note (machine-translated): Starmy exclusive skill trigger 1 — Self trigger*
   - condition 2 with param 520181008
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -537,13 +399,7 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
   *Developer note (machine-translated): Starmy exclusive skill trigger 2 — Self trigger*
   - condition 2 with param 520181013
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -556,13 +412,7 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
   - condition 2 with param 520181008
   - condition 2 with param 520181013
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -597,17 +447,11 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 - **Buff** · re-apply: block (阻挡)
   *Developer note (machine-translated): Curse - (Pet) Multi Ghostfire - apply buff — For 6s, deal damage every second, then deal high damage at the end*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
-  | 2 | 6 s |
-  | 3 | 6 s |
-  | 4 | 6 s |
-  | 5 | 6 s |
+  duration: 6 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `509002152` (ConfigTBuffElementParams) · combineType Block, combineNumber 1, elementType BuffElement
+  element `509002152` (ConfigTBuffElementParams) · time 6000, combineType Block, combineNumber 1, elementType BuffElement
 
   </details>
 
@@ -615,13 +459,7 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
   *Developer note (machine-translated): Curse - (Pet) Multi Ghostfire - trigger — Triggers once every 1s for 6s, dealing extra damage at the end*
   - then applies element `509002155`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Curse - (Pet) Multi Will-o'-Wisp - Damage Per-Tick Damage — Caster's 10% ATK*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
-  | 2 | 6 s |
-  | 3 | 6 s |
-  | 4 | 6 s |
-  | 5 | 6 s |
+  duration: 6 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -719,13 +557,7 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Pet] Cabbird - Ultimate instant - Horizontal Slash — 14%*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -862,51 +694,33 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 1 — Attach trail effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520181005` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `520181005` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 1 — Hang bell effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520181006` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `520181006` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 1 — Attach tail effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520181007` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `520181007` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -918,13 +732,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
   - then applies element `520181009`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 2 — Attach tail effect*
   - then applies element `500753055`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive skill switches to tier 2 — Permanent*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -935,30 +743,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 2 — Attach trail effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520181003` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520181003` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Clear effect — Charge 2 dispels Charge 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -971,47 +767,29 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 2 — Hang bell effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520181008` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520181008` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 2 — Attach tail effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520181009` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520181009` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive skill switches to tier 2 — Permanent*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1027,13 +805,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
   - then applies element `520181014`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 3 — Attach tail effect*
   - then applies element `500753056`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive skill switches to tier 3 — Permanent*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1044,30 +816,18 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 3 — Attach trail effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520181011` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520181011` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Clear effect — Charge 3 dispels Charge 2*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1080,47 +840,29 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 3 — Hang bell effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520181013` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520181013` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 3 — Attach tail effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `520181014` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520181014` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive skill switches to tier 3 — Permanent*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1131,13 +873,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - clear all marks — Dispel Charge 2 and Charge 3*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1150,13 +886,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Starmy exclusive skill damage (small) — 70%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 70% of current ATK[0] of self |
-  | 2 | none | 70% of current ATK[0] of self |
-  | 3 | none | 70% of current ATK[0] of self |
-  | 4 | none | 70% of current ATK[0] of self |
-  | 5 | none | 70% of current ATK[0] of self |
+  duration: none · damage: 70% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1169,17 +899,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 - **DEF +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Starmy of the Perishing Light - defense down*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | -1.6% |
-  | 2 | 16 s | -1.6% |
-  | 3 | 16 s | -1.6% |
-  | 4 | 16 s | -1.6% |
-  | 5 | 16 s | -1.6% |
+  duration: 16 s · amount: -1.6% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500753060` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 10, frequency -1, attributeID DEF, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `500753060` (ConfigTChangePropertyElementParams) · time 16000, combineType Overlying, combineNumber 10, frequency -1, attributeID DEF, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -1188,13 +912,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Starmy exclusive skill damage (large) — 70%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 70% of current ATK[0] of self |
-  | 2 | none | 70% of current ATK[0] of self |
-  | 3 | none | 70% of current ATK[0] of self |
-  | 4 | none | 70% of current ATK[0] of self |
-  | 5 | none | 70% of current ATK[0] of self |
+  duration: none · damage: 70% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1267,7 +985,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -1324,11 +1042,11 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Encapsulation — Contains 5 buffs*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520181001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `520181001` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -1340,7 +1058,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
   - then applies element `520181009`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 2 — Attach tail effect*
   - then applies element `500753055`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive skill switches to tier 2 — Permanent*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1351,18 +1069,18 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 2 — Attach trail effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520181003` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520181003` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Clear effect — Charge 2 dispels Charge 1*
 
-  duration: 1
+  duration: 0.3 s
 
   <details><summary>raw data</summary>
 
@@ -1375,62 +1093,62 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 1 — Attach trail effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520181005` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `520181005` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 1 — Hang bell effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520181006` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `520181006` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 1 — Attach tail effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520181007` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `520181007` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 2 — Hang bell effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520181008` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520181008` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 2 — Attach tail effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520181009` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520181009` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive skill switches to tier 2 — Permanent*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1446,7 +1164,7 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
   - then applies element `520181014`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 3 — Attach tail effect*
   - then applies element `500753056`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive skill switches to tier 3 — Permanent*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1457,18 +1175,18 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 3 — Attach trail effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520181011` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520181011` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Clear effect — Charge 3 dispels Charge 2*
 
-  duration: 1
+  duration: 0.3 s
 
   <details><summary>raw data</summary>
 
@@ -1481,29 +1199,29 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 3 — Hang bell effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520181013` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520181013` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 3 — Attach tail effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520181014` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520181014` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive skill switches to tier 3 — Permanent*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 

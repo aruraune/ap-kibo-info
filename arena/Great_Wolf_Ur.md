@@ -23,7 +23,7 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ice Spike - Damage — 20% - Ice Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires an Ice Spear at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Ice Attribute) - Damage — 160% - Ice Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Attacks with ice pillars multiple times, dealing Ice DMG and inflicting "Freeze"
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Great Wolf Ur - small bullet damage — 35%-ice attribute-physical*
 
-  duration: 1 · damage: none
+  duration: none · damage: 24% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,7 +90,7 @@ Attacks with ice pillars multiple times, dealing Ice DMG and inflicting "Freeze"
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Great Wolf Ur - large bullet damage — 35%-ice attribute-physical*
 
-  duration: 1 · damage: none
+  duration: none · damage: 137% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -105,7 +105,7 @@ Attacks with ice pillars multiple times, dealing Ice DMG and inflicting "Freeze"
 - **Control** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze effect - 3s (has floating text)*
 
-  duration: 1
+  duration: 3 s
 
   <details><summary>raw data</summary>
 
@@ -118,7 +118,7 @@ Attacks with ice pillars multiple times, dealing Ice DMG and inflicting "Freeze"
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Great Wolf Ur - large bullet ground break damage — 35%-ice attribute-physical*
 
-  duration: 1 · damage: none
+  duration: none · damage: 152% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -152,7 +152,7 @@ Continuously restores this Kibo's Energy while off-field. Dealing DMG to enemies
   *Developer note (machine-translated): [Arena] Ur - Wolf God Descent - attack trigger — Apply 1 stack of Chill to the target*
   - then applies element `510203562`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Ulr Wolf God Descent - Chill — Reduce healing received by 1%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -163,22 +163,22 @@ Continuously restores this Kibo's Energy while off-field. Dealing DMG to enemies
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Ulr Wolf God Descent - Chill — Reduce healing received by 1%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `510203562` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 50, elementType BuffElement
+  element `510203562` (ConfigTBuffElementParams) · time -1, combineType Overlying, combineNumber 50, elementType BuffElement
 
   </details>
 
 - **SUFFER_HEALUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Chill - healing received reduced — 1%*
 
-  duration: 1 · amount: 12 s
+  duration: 12 s · amount: -160
 
   <details><summary>raw data</summary>
 
-  element `510203563` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 50, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  element `510203563` (ConfigTChangePropertyElementParams) · maxCount -1, time 12000, combineType Overlying, combineNumber 50, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -188,7 +188,7 @@ Continuously restores this Kibo's Energy while off-field. Dealing DMG to enemies
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -199,11 +199,11 @@ Continuously restores this Kibo's Energy while off-field. Dealing DMG to enemies
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -213,7 +213,7 @@ Continuously restores this Kibo's Energy while off-field. Dealing DMG to enemies
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -224,7 +224,7 @@ Continuously restores this Kibo's Energy while off-field. Dealing DMG to enemies
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 

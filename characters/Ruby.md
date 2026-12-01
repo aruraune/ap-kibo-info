@@ -79,20 +79,7 @@ id `10300201` · JP インスピレーション · internal 红宝石（小红�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dodge before switching enhancement — Dodge before switching enhancement*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
-  | 2 | 4 s |
-  | 3 | 4 s |
-  | 4 | 4 s |
-  | 5 | 4 s |
-  | 6 | 4 s |
-  | 7 | 4 s |
-  | 8 | 4 s |
-  | 9 | 4 s |
-  | 10 | 4 s |
-  | 11 | 4 s |
-  | 12 | 4 s |
+  duration: 4 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -103,20 +90,7 @@ id `10300201` · JP インスピレーション · internal 红宝石（小红�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dodge after switching enhancement — Dodge after switching enhancement*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
-  | 2 | 4 s |
-  | 3 | 4 s |
-  | 4 | 4 s |
-  | 5 | 4 s |
-  | 6 | 4 s |
-  | 7 | 4 s |
-  | 8 | 4 s |
-  | 9 | 4 s |
-  | 10 | 4 s |
-  | 11 | 4 s |
-  | 12 | 4 s |
+  duration: 4 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -127,44 +101,18 @@ id `10300201` · JP インスピレーション · internal 红宝石（小红�
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Buff Enhanced normal attack marker 4 s, checks for extreme counter*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
-  | 2 | 4 s |
-  | 3 | 4 s |
-  | 4 | 4 s |
-  | 5 | 4 s |
-  | 6 | 4 s |
-  | 7 | 4 s |
-  | 8 | 4 s |
-  | 9 | 4 s |
-  | 10 | 4 s |
-  | 11 | 4 s |
-  | 12 | 4 s |
+  duration: 4 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002283` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `103002283` (ConfigTBuffElementParams) · time 4000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Remove Red Spear buff 1 stack*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.02 s |
-  | 2 | 0.02 s |
-  | 3 | 0.02 s |
-  | 4 | 0.02 s |
-  | 5 | 0.02 s |
-  | 6 | 0.02 s |
-  | 7 | 0.02 s |
-  | 8 | 0.02 s |
-  | 9 | 0.02 s |
-  | 10 | 0.02 s |
-  | 11 | 0.02 s |
-  | 12 | 0.02 s |
+  duration: 0.02 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -177,116 +125,51 @@ id `10300201` · JP インスピレーション · internal 红宝石（小红�
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): buff resource Reload pre_peipei_skill2_buff_sle — 12 bullets*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002047` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 12, elementType BuffElement
+  element `103002047` (ConfigTBuffElementParams) · time -1, combineType Overlying, combineNumber 12, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): buff display - enhanced normal attack arm — Right hand 12 stacks*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002087` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 12, elementType BuffElement
+  element `103002087` (ConfigTBuffElementParams) · time -1, combineType Overlying, combineNumber 12, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): buff resource Reload pre_peipei_skill2_buff_sle — 18 shots*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002411` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 18, elementType BuffElement
+  element `103002411` (ConfigTBuffElementParams) · time -1, combineType Overlying, combineNumber 18, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): buff display - enhanced normal attack arm — 18 shots*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002412` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 18, elementType BuffElement
+  element `103002412` (ConfigTBuffElementParams) · time -1, combineType Overlying, combineNumber 18, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch enhanced normal attack 2 — 4s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -297,20 +180,7 @@ id `10300201` · JP インスピレーション · internal 红宝石（小红�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch enhanced normal attack 2 — Dodge A switch enhanced normal attack 2*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -321,24 +191,11 @@ id `10300201` · JP インスピレーション · internal 红宝石（小红�
 - **CRI flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Crit rate 4% — 6 stacks*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 22 s | 400 |
-  | 2 | 22 s | 400 |
-  | 3 | 22 s | 400 |
-  | 4 | 22 s | 400 |
-  | 5 | 22 s | 400 |
-  | 6 | 22 s | 400 |
-  | 7 | 22 s | 400 |
-  | 8 | 22 s | 400 |
-  | 9 | 22 s | 400 |
-  | 10 | 22 s | 400 |
-  | 11 | 22 s | 400 |
-  | 12 | 22 s | 400 |
+  duration: 22 s · amount: 400 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002276` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 6, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `103002276` (ConfigTChangePropertyElementParams) · time 22000, combineType Overlying, combineNumber 6, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -347,24 +204,11 @@ id `10300201` · JP インスピレーション · internal 红宝石（小红�
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Normal attack damage amplification 4%, stackable up to 6 stacks. — Lasts 22 s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 22 s | 400 |
-  | 2 | 22 s | 400 |
-  | 3 | 22 s | 400 |
-  | 4 | 22 s | 400 |
-  | 5 | 22 s | 400 |
-  | 6 | 22 s | 400 |
-  | 7 | 22 s | 400 |
-  | 8 | 22 s | 400 |
-  | 9 | 22 s | 400 |
-  | 10 | 22 s | 400 |
-  | 11 | 22 s | 400 |
-  | 12 | 22 s | 400 |
+  duration: 22 s · amount: 400 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002292` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 6, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `103002292` (ConfigTChangePropertyElementParams) · time 22000, combineType Overlying, combineNumber 6, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -373,24 +217,11 @@ id `10300201` · JP インスピレーション · internal 红宝石（小红�
 - **CRI flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Crit rate 4% 9 stacks — Attribute change base*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 22 s | 400 |
-  | 2 | 22 s | 400 |
-  | 3 | 22 s | 400 |
-  | 4 | 22 s | 400 |
-  | 5 | 22 s | 400 |
-  | 6 | 22 s | 400 |
-  | 7 | 22 s | 400 |
-  | 8 | 22 s | 400 |
-  | 9 | 22 s | 400 |
-  | 10 | 22 s | 400 |
-  | 11 | 22 s | 400 |
-  | 12 | 22 s | 400 |
+  duration: 22 s · amount: 400 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002289` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 9, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `103002289` (ConfigTChangePropertyElementParams) · time 22000, combineType Overlying, combineNumber 9, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -399,24 +230,11 @@ id `10300201` · JP インスピレーション · internal 红宝石（小红�
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Damage amplification 2% 9 stacks — Attribute change base*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 22 s | 200 |
-  | 2 | 22 s | 200 |
-  | 3 | 22 s | 200 |
-  | 4 | 22 s | 200 |
-  | 5 | 22 s | 200 |
-  | 6 | 22 s | 200 |
-  | 7 | 22 s | 200 |
-  | 8 | 22 s | 200 |
-  | 9 | 22 s | 200 |
-  | 10 | 22 s | 200 |
-  | 11 | 22 s | 200 |
-  | 12 | 22 s | 200 |
+  duration: 22 s · amount: 200 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002416` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 9, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `103002416` (ConfigTChangePropertyElementParams) · time 22000, combineType Overlying, combineNumber 9, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -425,24 +243,11 @@ id `10300201` · JP インスピレーション · internal 红宝石（小红�
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Normal attack damage amplification 4%, stacks up to 9 stacks. — Lasts 22 s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 22 s | 400 |
-  | 2 | 22 s | 400 |
-  | 3 | 22 s | 400 |
-  | 4 | 22 s | 400 |
-  | 5 | 22 s | 400 |
-  | 6 | 22 s | 400 |
-  | 7 | 22 s | 400 |
-  | 8 | 22 s | 400 |
-  | 9 | 22 s | 400 |
-  | 10 | 22 s | 400 |
-  | 11 | 22 s | 400 |
-  | 12 | 22 s | 400 |
+  duration: 22 s · amount: 400 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002434` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 9, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `103002434` (ConfigTChangePropertyElementParams) · time 22000, combineType Overlying, combineNumber 9, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -451,24 +256,11 @@ id `10300201` · JP インスピレーション · internal 红宝石（小红�
 - **PERPIERCING flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Tuning 6 DEF penetration 0.6% — 50 stacks*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 60 |
-  | 2 | -1 (as stored) | 60 |
-  | 3 | -1 (as stored) | 60 |
-  | 4 | -1 (as stored) | 60 |
-  | 5 | -1 (as stored) | 60 |
-  | 6 | -1 (as stored) | 60 |
-  | 7 | -1 (as stored) | 60 |
-  | 8 | -1 (as stored) | 60 |
-  | 9 | -1 (as stored) | 60 |
-  | 10 | -1 (as stored) | 60 |
-  | 11 | -1 (as stored) | 60 |
-  | 12 | -1 (as stored) | 60 |
+  duration: -1 (as stored) · amount: 60 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002443` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 50, attributeID PERPIERCING, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `103002443` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 50, attributeID PERPIERCING, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -527,44 +319,18 @@ id `10300201` · JP インスピレーション · internal 红宝石（小红�
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch enhanced normal attack 3 — 4s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -575,20 +341,7 @@ id `10300201` · JP インスピレーション · internal 红宝石（小红�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch enhanced normal attack 3 — Dodge A switches to Strong Attack 3*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -599,20 +352,7 @@ id `10300201` · JP インスピレーション · internal 红宝石（小红�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 4 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -623,20 +363,7 @@ id `10300201` · JP インスピレーション · internal 红宝石（小红�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 4 — Dodge A switches to Strong Attack 4*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -667,20 +394,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Remove all Strong Attack buffs*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.03 s |
-  | 2 | 0.03 s |
-  | 3 | 0.03 s |
-  | 4 | 0.03 s |
-  | 5 | 0.03 s |
-  | 6 | 0.03 s |
-  | 7 | 0.03 s |
-  | 8 | 0.03 s |
-  | 9 | 0.03 s |
-  | 10 | 0.03 s |
-  | 11 | 0.03 s |
-  | 12 | 0.03 s |
+  duration: 0.03 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -693,20 +407,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 1 — Lasts 1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -717,20 +418,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 1 — Lasts 1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
-  | 2 | 4 s |
-  | 3 | 4 s |
-  | 4 | 4 s |
-  | 5 | 4 s |
-  | 6 | 4 s |
-  | 7 | 4 s |
-  | 8 | 4 s |
-  | 9 | 4 s |
-  | 10 | 4 s |
-  | 11 | 4 s |
-  | 12 | 4 s |
+  duration: 4 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -741,20 +429,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch enhanced normal attack 2 — 4s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -765,20 +440,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch enhanced normal attack 2 — Dodge A switch enhanced normal attack 2*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -789,20 +451,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch enhanced normal attack 3 — 4s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -813,20 +462,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch enhanced normal attack 3 — Dodge A switches to Strong Attack 3*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -837,20 +473,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 4 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -861,20 +484,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 4 — Dodge A switches to Strong Attack 4*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -885,20 +495,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 5 — 1.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -909,20 +506,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 5 — Dodge A switches to Strong Attack 5*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -933,20 +517,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 6 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -957,20 +528,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 6 — Dodge A switches to Strong Attack 6*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -981,20 +539,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 7 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1005,20 +550,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 7 — Dodge A switches to Strong Attack 7*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1029,20 +561,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 8 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1053,20 +572,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 8 — Dodge A switches to Strong Attack 8*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1077,20 +583,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 9 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1101,20 +594,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 9 — Dodge A switches to Strong Attack 9*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1125,20 +605,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 10 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1149,20 +616,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 10 — Dodge A switches to Strong Attack 10*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1173,20 +627,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 11 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1197,20 +638,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 11 — Dodge A switches to Strong Attack 11*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1221,20 +649,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 12 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1245,20 +660,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 12 — Dodge A switches to Strong Attack 12*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1269,20 +671,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dodge before switching enhancement — Dodge before switching enhancement*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
-  | 2 | 4 s |
-  | 3 | 4 s |
-  | 4 | 4 s |
-  | 5 | 4 s |
-  | 6 | 4 s |
-  | 7 | 4 s |
-  | 8 | 4 s |
-  | 9 | 4 s |
-  | 10 | 4 s |
-  | 11 | 4 s |
-  | 12 | 4 s |
+  duration: 4 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1293,20 +682,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dodge after switching enhancement — Dodge after switching enhancement*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
-  | 2 | 4 s |
-  | 3 | 4 s |
-  | 4 | 4 s |
-  | 5 | 4 s |
-  | 6 | 4 s |
-  | 7 | 4 s |
-  | 8 | 4 s |
-  | 9 | 4 s |
-  | 10 | 4 s |
-  | 11 | 4 s |
-  | 12 | 4 s |
+  duration: 4 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1317,48 +693,22 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Buff Enhanced normal attack marker 4 s, checks for extreme counter*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
-  | 2 | 4 s |
-  | 3 | 4 s |
-  | 4 | 4 s |
-  | 5 | 4 s |
-  | 6 | 4 s |
-  | 7 | 4 s |
-  | 8 | 4 s |
-  | 9 | 4 s |
-  | 10 | 4 s |
-  | 11 | 4 s |
-  | 12 | 4 s |
+  duration: 4 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002283` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `103002283` (ConfigTBuffElementParams) · time 4000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -1415,20 +765,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Check Ruby tuning to add buff — Final*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1439,20 +776,7 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Layer Control** · re-apply: coexist (共存)
   *Developer note (machine-translated): Inject multiple layers of elements at once, magazine — 12-layer magazine*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1463,92 +787,40 @@ id `10300212` · JP 芸術の舞曲 · internal 红宝石（小红帽） - 技�
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): buff resource Reload pre_peipei_skill2_buff_sle — 12 bullets*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002047` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 12, elementType BuffElement
+  element `103002047` (ConfigTBuffElementParams) · time -1, combineType Overlying, combineNumber 12, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): buff display - enhanced normal attack arm — Right hand 12 stacks*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002087` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 12, elementType BuffElement
+  element `103002087` (ConfigTBuffElementParams) · time -1, combineType Overlying, combineNumber 12, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ruby skill gains ammo mark (for combat guidance)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.5 s |
-  | 2 | 0.5 s |
-  | 3 | 0.5 s |
-  | 4 | 0.5 s |
-  | 5 | 0.5 s |
-  | 6 | 0.5 s |
-  | 7 | 0.5 s |
-  | 8 | 0.5 s |
-  | 9 | 0.5 s |
-  | 10 | 0.5 s |
-  | 11 | 0.5 s |
-  | 12 | 0.5 s |
+  duration: 0.5 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002449` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `103002449` (ConfigTBuffElementParams) · time 500, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Check Ruby Strong Attack overdrive — Final*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1627,20 +899,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Remove all Strong Attack buffs*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.03 s |
-  | 2 | 0.03 s |
-  | 3 | 0.03 s |
-  | 4 | 0.03 s |
-  | 5 | 0.03 s |
-  | 6 | 0.03 s |
-  | 7 | 0.03 s |
-  | 8 | 0.03 s |
-  | 9 | 0.03 s |
-  | 10 | 0.03 s |
-  | 11 | 0.03 s |
-  | 12 | 0.03 s |
+  duration: 0.03 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1653,20 +912,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 1 — Lasts 1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1677,20 +923,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 1 — Lasts 1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
-  | 2 | 4 s |
-  | 3 | 4 s |
-  | 4 | 4 s |
-  | 5 | 4 s |
-  | 6 | 4 s |
-  | 7 | 4 s |
-  | 8 | 4 s |
-  | 9 | 4 s |
-  | 10 | 4 s |
-  | 11 | 4 s |
-  | 12 | 4 s |
+  duration: 4 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1701,20 +934,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch enhanced normal attack 2 — 4s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1725,20 +945,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch enhanced normal attack 2 — Dodge A switch enhanced normal attack 2*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1749,20 +956,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch enhanced normal attack 3 — 4s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1773,20 +967,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch enhanced normal attack 3 — Dodge A switches to Strong Attack 3*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1797,20 +978,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 4 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1821,20 +989,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 4 — Dodge A switches to Strong Attack 4*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1845,20 +1000,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 5 — 1.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1869,20 +1011,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 5 — Dodge A switches to Strong Attack 5*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1893,20 +1022,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 6 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1917,20 +1033,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 6 — Dodge A switches to Strong Attack 6*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1941,20 +1044,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 7 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1965,20 +1055,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 7 — Dodge A switches to Strong Attack 7*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1989,20 +1066,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 8 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2013,20 +1077,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 8 — Dodge A switches to Strong Attack 8*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2037,20 +1088,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 9 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2061,20 +1099,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 9 — Dodge A switches to Strong Attack 9*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2085,20 +1110,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 10 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2109,20 +1121,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 10 — Dodge A switches to Strong Attack 10*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2133,20 +1132,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 11 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2157,20 +1143,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 11 — Dodge A switches to Strong Attack 11*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2181,20 +1154,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 12 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2205,20 +1165,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 12 — Dodge A switches to Strong Attack 12*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2229,20 +1176,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Layer Control** · re-apply: coexist (共存)
   *Developer note (machine-translated): Inject 6 stacks of elemental buff at once — Attack 5% buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2253,24 +1187,11 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **CRI flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Crit rate 4% — 6 stacks*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 22 s | 400 |
-  | 2 | 22 s | 400 |
-  | 3 | 22 s | 400 |
-  | 4 | 22 s | 400 |
-  | 5 | 22 s | 400 |
-  | 6 | 22 s | 400 |
-  | 7 | 22 s | 400 |
-  | 8 | 22 s | 400 |
-  | 9 | 22 s | 400 |
-  | 10 | 22 s | 400 |
-  | 11 | 22 s | 400 |
-  | 12 | 22 s | 400 |
+  duration: 22 s · amount: 400 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002276` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 6, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `103002276` (ConfigTChangePropertyElementParams) · time 22000, combineType Overlying, combineNumber 6, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -2279,24 +1200,11 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Normal attack damage amplification 4%, stackable up to 6 stacks. — Lasts 22 s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 22 s | 400 |
-  | 2 | 22 s | 400 |
-  | 3 | 22 s | 400 |
-  | 4 | 22 s | 400 |
-  | 5 | 22 s | 400 |
-  | 6 | 22 s | 400 |
-  | 7 | 22 s | 400 |
-  | 8 | 22 s | 400 |
-  | 9 | 22 s | 400 |
-  | 10 | 22 s | 400 |
-  | 11 | 22 s | 400 |
-  | 12 | 22 s | 400 |
+  duration: 22 s · amount: 400 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002292` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 6, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `103002292` (ConfigTChangePropertyElementParams) · time 22000, combineType Overlying, combineNumber 6, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -2305,24 +1213,11 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ruby ultimate infinite bullets, when 1 stack of buff is detected — 5s infinite*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 2 s |
-  | 2 | 2 s |
-  | 3 | 2 s |
-  | 4 | 2 s |
-  | 5 | 2 s |
-  | 6 | 2 s |
-  | 7 | 2 s |
-  | 8 | 2 s |
-  | 9 | 2 s |
-  | 10 | 2 s |
-  | 11 | 2 s |
-  | 12 | 2 s |
+  duration: 2 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002440` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `103002440` (ConfigTBuffElementParams) · time 2000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -2330,20 +1225,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
   *Developer note (machine-translated): Ruby - ultimate bullets infinite 5s*
   - then applies element `103002048`: **Layer Control** · re-apply: coexist (共存) — *Developer note (machine-translated): Inject multiple layers of elements at once, magazine — 12-layer magazine*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 5 s |
-  | 2 | 5 s |
-  | 3 | 5 s |
-  | 4 | 5 s |
-  | 5 | 5 s |
-  | 6 | 5 s |
-  | 7 | 5 s |
-  | 8 | 5 s |
-  | 9 | 5 s |
-  | 10 | 5 s |
-  | 11 | 5 s |
-  | 12 | 5 s |
+  duration: 5 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2354,20 +1236,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Layer Control** · re-apply: coexist (共存)
   *Developer note (machine-translated): Inject multiple layers of elements at once, magazine — 12-layer magazine*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2378,72 +1247,33 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): buff resource Reload pre_peipei_skill2_buff_sle — 12 bullets*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002047` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 12, elementType BuffElement
+  element `103002047` (ConfigTBuffElementParams) · time -1, combineType Overlying, combineNumber 12, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): buff display - enhanced normal attack arm — Right hand 12 stacks*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002087` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 12, elementType BuffElement
+  element `103002087` (ConfigTBuffElementParams) · time -1, combineType Overlying, combineNumber 12, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ruby ultimate infinite bullets, when 2 stacks of buff are detected — 10s infinite*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 2 s |
-  | 2 | 2 s |
-  | 3 | 2 s |
-  | 4 | 2 s |
-  | 5 | 2 s |
-  | 6 | 2 s |
-  | 7 | 2 s |
-  | 8 | 2 s |
-  | 9 | 2 s |
-  | 10 | 2 s |
-  | 11 | 2 s |
-  | 12 | 2 s |
+  duration: 2 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002441` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `103002441` (ConfigTBuffElementParams) · time 2000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -2451,20 +1281,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
   *Developer note (machine-translated): Ruby - ultimate bullets infinite 10s*
   - then applies element `103002048`: **Layer Control** · re-apply: coexist (共存) — *Developer note (machine-translated): Inject multiple layers of elements at once, magazine — 12-layer magazine*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
-  | 2 | 10 s |
-  | 3 | 10 s |
-  | 4 | 10 s |
-  | 5 | 10 s |
-  | 6 | 10 s |
-  | 7 | 10 s |
-  | 8 | 10 s |
-  | 9 | 10 s |
-  | 10 | 10 s |
-  | 11 | 10 s |
-  | 12 | 10 s |
+  duration: 10 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2475,20 +1292,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dodge before switching enhancement — Dodge before switching enhancement*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
-  | 2 | 4 s |
-  | 3 | 4 s |
-  | 4 | 4 s |
-  | 5 | 4 s |
-  | 6 | 4 s |
-  | 7 | 4 s |
-  | 8 | 4 s |
-  | 9 | 4 s |
-  | 10 | 4 s |
-  | 11 | 4 s |
-  | 12 | 4 s |
+  duration: 4 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2499,48 +1303,22 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Buff Enhanced normal attack marker 4 s, checks for extreme counter*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
-  | 2 | 4 s |
-  | 3 | 4 s |
-  | 4 | 4 s |
-  | 5 | 4 s |
-  | 6 | 4 s |
-  | 7 | 4 s |
-  | 8 | 4 s |
-  | 9 | 4 s |
-  | 10 | 4 s |
-  | 11 | 4 s |
-  | 12 | 4 s |
+  duration: 4 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002283` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `103002283` (ConfigTBuffElementParams) · time 4000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 2 Ruby ultimate infinite bullets, when 1 stack of buff is detected — 7s infinite*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 2 s |
-  | 2 | 2 s |
-  | 3 | 2 s |
-  | 4 | 2 s |
-  | 5 | 2 s |
-  | 6 | 2 s |
-  | 7 | 2 s |
-  | 8 | 2 s |
-  | 9 | 2 s |
-  | 10 | 2 s |
-  | 11 | 2 s |
-  | 12 | 2 s |
+  duration: 2 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002444` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `103002444` (ConfigTBuffElementParams) · time 2000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -2548,20 +1326,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
   *Developer note (machine-translated): Ruby - ultimate bullets infinite 7s*
   - then applies element `103002048`: **Layer Control** · re-apply: coexist (共存) — *Developer note (machine-translated): Inject multiple layers of elements at once, magazine — 12-layer magazine*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 7 s |
-  | 2 | 7 s |
-  | 3 | 7 s |
-  | 4 | 7 s |
-  | 5 | 7 s |
-  | 6 | 7 s |
-  | 7 | 7 s |
-  | 8 | 7 s |
-  | 9 | 7 s |
-  | 10 | 7 s |
-  | 11 | 7 s |
-  | 12 | 7 s |
+  duration: 7 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2572,24 +1337,11 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 2 Ruby ultimate infinite bullets, when 2 stacks of buff are detected — 14s infinite*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 2 s |
-  | 2 | 2 s |
-  | 3 | 2 s |
-  | 4 | 2 s |
-  | 5 | 2 s |
-  | 6 | 2 s |
-  | 7 | 2 s |
-  | 8 | 2 s |
-  | 9 | 2 s |
-  | 10 | 2 s |
-  | 11 | 2 s |
-  | 12 | 2 s |
+  duration: 2 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002445` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `103002445` (ConfigTBuffElementParams) · time 2000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -2597,20 +1349,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
   *Developer note (machine-translated): Ruby - ultimate bullets infinite 14s*
   - then applies element `103002048`: **Layer Control** · re-apply: coexist (共存) — *Developer note (machine-translated): Inject multiple layers of elements at once, magazine — 12-layer magazine*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 14 s |
-  | 2 | 14 s |
-  | 3 | 14 s |
-  | 4 | 14 s |
-  | 5 | 14 s |
-  | 6 | 14 s |
-  | 7 | 14 s |
-  | 8 | 14 s |
-  | 9 | 14 s |
-  | 10 | 14 s |
-  | 11 | 14 s |
-  | 12 | 14 s |
+  duration: 14 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2621,20 +1360,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Layer Control** · re-apply: coexist (共存)
   *Developer note (machine-translated): Inject 9 stacks of elemental buff at once — Attack buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2645,24 +1371,11 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **CRI flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Crit rate 4% 9 stacks — Attribute change base*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 22 s | 400 |
-  | 2 | 22 s | 400 |
-  | 3 | 22 s | 400 |
-  | 4 | 22 s | 400 |
-  | 5 | 22 s | 400 |
-  | 6 | 22 s | 400 |
-  | 7 | 22 s | 400 |
-  | 8 | 22 s | 400 |
-  | 9 | 22 s | 400 |
-  | 10 | 22 s | 400 |
-  | 11 | 22 s | 400 |
-  | 12 | 22 s | 400 |
+  duration: 22 s · amount: 400 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002289` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 9, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `103002289` (ConfigTChangePropertyElementParams) · time 22000, combineType Overlying, combineNumber 9, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -2671,24 +1384,11 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Damage amplification 2% 9 stacks — Attribute change base*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 22 s | 200 |
-  | 2 | 22 s | 200 |
-  | 3 | 22 s | 200 |
-  | 4 | 22 s | 200 |
-  | 5 | 22 s | 200 |
-  | 6 | 22 s | 200 |
-  | 7 | 22 s | 200 |
-  | 8 | 22 s | 200 |
-  | 9 | 22 s | 200 |
-  | 10 | 22 s | 200 |
-  | 11 | 22 s | 200 |
-  | 12 | 22 s | 200 |
+  duration: 22 s · amount: 200 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002416` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 9, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `103002416` (ConfigTChangePropertyElementParams) · time 22000, combineType Overlying, combineNumber 9, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -2697,24 +1397,11 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Normal attack damage amplification 4%, stacks up to 9 stacks. — Lasts 22 s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 22 s | 400 |
-  | 2 | 22 s | 400 |
-  | 3 | 22 s | 400 |
-  | 4 | 22 s | 400 |
-  | 5 | 22 s | 400 |
-  | 6 | 22 s | 400 |
-  | 7 | 22 s | 400 |
-  | 8 | 22 s | 400 |
-  | 9 | 22 s | 400 |
-  | 10 | 22 s | 400 |
-  | 11 | 22 s | 400 |
-  | 12 | 22 s | 400 |
+  duration: 22 s · amount: 400 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002434` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 9, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `103002434` (ConfigTChangePropertyElementParams) · time 22000, combineType Overlying, combineNumber 9, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -2723,24 +1410,11 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - rhythmic vibration - loop [must be paired with stop] — L3*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510007` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510007` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -2797,20 +1471,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ultimate laser enemy-gather displacement — Implements push, pull, and area push/pull centered on a target*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.085 s |
-  | 2 | 0.085 s |
-  | 3 | 0.085 s |
-  | 4 | 0.085 s |
-  | 5 | 0.085 s |
-  | 6 | 0.085 s |
-  | 7 | 0.085 s |
-  | 8 | 0.085 s |
-  | 9 | 0.085 s |
-  | 10 | 0.085 s |
-  | 11 | 0.085 s |
-  | 12 | 0.085 s |
+  duration: 0.085 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2821,20 +1482,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ultimate laser enemy-gather displacement — Implements push, pull, and area push/pull centered on a target*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.085 s |
-  | 2 | 0.085 s |
-  | 3 | 0.085 s |
-  | 4 | 0.085 s |
-  | 5 | 0.085 s |
-  | 6 | 0.085 s |
-  | 7 | 0.085 s |
-  | 8 | 0.085 s |
-  | 9 | 0.085 s |
-  | 10 | 0.085 s |
-  | 11 | 0.085 s |
-  | 12 | 0.085 s |
+  duration: 0.085 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2845,20 +1493,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ruby ultimate: add buff when lightning mark is present — Final*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -2869,68 +1504,29 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Ruby ultimate overdrive mark, stackable up to 2 stacks*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 3 s |
-  | 2 | 3 s |
-  | 3 | 3 s |
-  | 4 | 3 s |
-  | 5 | 3 s |
-  | 6 | 3 s |
-  | 7 | 3 s |
-  | 8 | 3 s |
-  | 9 | 3 s |
-  | 10 | 3 s |
-  | 11 | 3 s |
-  | 12 | 3 s |
+  duration: 3 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002438` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 2, elementType BuffElement
+  element `103002438` (ConfigTBuffElementParams) · time 3000, combineType Overlying, combineNumber 2, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ruby ultimate gains ammo mark (for battle guidance)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002450` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `103002450` (ConfigTBuffElementParams) · time 100, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Detect Ruby ultimate overdrive 1~2 — Final*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3091,20 +1687,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ruby ultimate: add buff when fire mark is present — Final*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3115,20 +1698,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Detect Ruby ultimate fire overdrive 3~4 — Final*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3139,24 +1709,11 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 2: own ATK increased by 10% — 30s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 30 s | 10% |
-  | 2 | 30 s | 10% |
-  | 3 | 30 s | 10% |
-  | 4 | 30 s | 10% |
-  | 5 | 30 s | 10% |
-  | 6 | 30 s | 10% |
-  | 7 | 30 s | 10% |
-  | 8 | 30 s | 10% |
-  | 9 | 30 s | 10% |
-  | 10 | 30 s | 10% |
-  | 11 | 30 s | 10% |
-  | 12 | 30 s | 10% |
+  duration: 30 s · amount: 10% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002420` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `103002420` (ConfigTChangePropertyElementParams) · time 30000, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -3215,72 +1772,33 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - stop vibration*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510013` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510013` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - medium hit — L3, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510009` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510009` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -3307,20 +1825,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Remove all Strong Attack buffs*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.03 s |
-  | 2 | 0.03 s |
-  | 3 | 0.03 s |
-  | 4 | 0.03 s |
-  | 5 | 0.03 s |
-  | 6 | 0.03 s |
-  | 7 | 0.03 s |
-  | 8 | 0.03 s |
-  | 9 | 0.03 s |
-  | 10 | 0.03 s |
-  | 11 | 0.03 s |
-  | 12 | 0.03 s |
+  duration: 0.03 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3333,20 +1838,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 1 — Lasts 1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3357,20 +1849,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 1 — Lasts 1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
-  | 2 | 4 s |
-  | 3 | 4 s |
-  | 4 | 4 s |
-  | 5 | 4 s |
-  | 6 | 4 s |
-  | 7 | 4 s |
-  | 8 | 4 s |
-  | 9 | 4 s |
-  | 10 | 4 s |
-  | 11 | 4 s |
-  | 12 | 4 s |
+  duration: 4 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3381,20 +1860,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch enhanced normal attack 2 — 4s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3405,20 +1871,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch enhanced normal attack 2 — Dodge A switch enhanced normal attack 2*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3429,20 +1882,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch enhanced normal attack 3 — 4s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3453,20 +1893,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch enhanced normal attack 3 — Dodge A switches to Strong Attack 3*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3477,20 +1904,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 4 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3501,20 +1915,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 4 — Dodge A switches to Strong Attack 4*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3525,20 +1926,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 5 — 1.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3549,20 +1937,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 5 — Dodge A switches to Strong Attack 5*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3573,20 +1948,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 6 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3597,20 +1959,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 6 — Dodge A switches to Strong Attack 6*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3621,20 +1970,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 7 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3645,20 +1981,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 7 — Dodge A switches to Strong Attack 7*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3669,20 +1992,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 8 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3693,20 +2003,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 8 — Dodge A switches to Strong Attack 8*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3717,20 +2014,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 9 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3741,20 +2025,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 9 — Dodge A switches to Strong Attack 9*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3765,20 +2036,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 10 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3789,20 +2047,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 10 — Dodge A switches to Strong Attack 10*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3813,20 +2058,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 11 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3837,20 +2069,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 11 — Dodge A switches to Strong Attack 11*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3861,20 +2080,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 12 — 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3885,20 +2091,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 12 — Dodge A switches to Strong Attack 12*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3909,44 +2102,18 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Track Group Select** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Track group select Tuning 0 — After casting skill, enhanced normal attack is enabled*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002281` (ConfigTTrackGroupSelectElementParams) · maxCount 1, combineType Cover, combineNumber 1, elementType TrackGroupSelectElement
+  element `103002281` (ConfigTTrackGroupSelectElementParams) · maxCount 1, time -1, combineType Cover, combineNumber 1, elementType TrackGroupSelectElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dodge before switching enhancement — Dodge before switching enhancement*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
-  | 2 | 4 s |
-  | 3 | 4 s |
-  | 4 | 4 s |
-  | 5 | 4 s |
-  | 6 | 4 s |
-  | 7 | 4 s |
-  | 8 | 4 s |
-  | 9 | 4 s |
-  | 10 | 4 s |
-  | 11 | 4 s |
-  | 12 | 4 s |
+  duration: 4 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -3957,48 +2124,22 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Buff Enhanced normal attack marker 4 s, checks for extreme counter*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
-  | 2 | 4 s |
-  | 3 | 4 s |
-  | 4 | 4 s |
-  | 5 | 4 s |
-  | 6 | 4 s |
-  | 7 | 4 s |
-  | 8 | 4 s |
-  | 9 | 4 s |
-  | 10 | 4 s |
-  | 11 | 4 s |
-  | 12 | 4 s |
+  duration: 4 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002283` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `103002283` (ConfigTBuffElementParams) · time 4000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -4055,20 +2196,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Check Ruby tuning to add buff — Final*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -4079,20 +2207,7 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Layer Control** · re-apply: coexist (共存)
   *Developer note (machine-translated): Inject multiple layers of elements at once, magazine — 12-layer magazine*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -4103,92 +2218,40 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): buff resource Reload pre_peipei_skill2_buff_sle — 12 bullets*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002047` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 12, elementType BuffElement
+  element `103002047` (ConfigTBuffElementParams) · time -1, combineType Overlying, combineNumber 12, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): buff display - enhanced normal attack arm — Right hand 12 stacks*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002087` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 12, elementType BuffElement
+  element `103002087` (ConfigTBuffElementParams) · time -1, combineType Overlying, combineNumber 12, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ruby skill gains ammo mark (for combat guidance)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.5 s |
-  | 2 | 0.5 s |
-  | 3 | 0.5 s |
-  | 4 | 0.5 s |
-  | 5 | 0.5 s |
-  | 6 | 0.5 s |
-  | 7 | 0.5 s |
-  | 8 | 0.5 s |
-  | 9 | 0.5 s |
-  | 10 | 0.5 s |
-  | 11 | 0.5 s |
-  | 12 | 0.5 s |
+  duration: 0.5 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `103002449` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `103002449` (ConfigTBuffElementParams) · time 500, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Detect Ruby ultimate overdrive 1~2 — Final*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -4269,7 +2332,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
   - condition 11 with param 2
   - then applies element `150`: **Stack** · re-apply: stack (叠加) — *Developer note (machine-translated): Fire Attribute Resonance — Self*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4280,7 +2343,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire Attribute Resonance — Self*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -4293,11 +2356,11 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire Resonance ATK boost ATK boost — ATK boost*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 0.5%
 
   <details><summary>raw data</summary>
 
-  element `151` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `151` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -4306,22 +2369,22 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Track Group Select** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Track group select Tuning 0 — After casting skill, enhanced normal attack is enabled*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `103002281` (ConfigTTrackGroupSelectElementParams) · maxCount 1, combineType Cover, combineNumber 1, elementType TrackGroupSelectElement
+  element `103002281` (ConfigTTrackGroupSelectElementParams) · maxCount 1, time -1, combineType Cover, combineNumber 1, elementType TrackGroupSelectElement
 
   </details>
 
 - **Accumulated Consume** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 0: consume Tuning; for a short time, enhanced normal attack combo starts from 1*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `103002451` (ConfigTAccumulatedConsumeElementParams) · combineType Cover, elementType AccumulatedConsume
+  element `103002451` (ConfigTAccumulatedConsumeElementParams) · time -1, combineType Cover, elementType AccumulatedConsume
 
   </details>
 
@@ -4331,7 +2394,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
   - condition 13 with param 103002047
   - then applies element `103002242`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Remove all Strong Attack buffs*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4342,7 +2405,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Remove all Strong Attack buffs*
 
-  duration: 1
+  duration: 0.03 s
 
   <details><summary>raw data</summary>
 
@@ -4355,7 +2418,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 1 — Lasts 1s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4366,7 +2429,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 1 — Lasts 1s*
 
-  duration: 1
+  duration: 4 s
 
   <details><summary>raw data</summary>
 
@@ -4377,7 +2440,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch enhanced normal attack 2 — 4s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4388,7 +2451,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch enhanced normal attack 2 — Dodge A switch enhanced normal attack 2*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4399,7 +2462,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch enhanced normal attack 3 — 4s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4410,7 +2473,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch enhanced normal attack 3 — Dodge A switches to Strong Attack 3*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4421,7 +2484,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 4 — 2s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4432,7 +2495,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 4 — Dodge A switches to Strong Attack 4*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4443,7 +2506,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 5 — 1.5s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4454,7 +2517,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 5 — Dodge A switches to Strong Attack 5*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4465,7 +2528,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 6 — 2s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4476,7 +2539,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 6 — Dodge A switches to Strong Attack 6*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4487,7 +2550,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 7 — 2s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4498,7 +2561,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 7 — Dodge A switches to Strong Attack 7*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4509,7 +2572,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 8 — 2s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4520,7 +2583,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 8 — Dodge A switches to Strong Attack 8*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4531,7 +2594,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 9 — 2s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4542,7 +2605,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 9 — Dodge A switches to Strong Attack 9*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4553,7 +2616,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 10 — 2s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4564,7 +2627,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 10 — Dodge A switches to Strong Attack 10*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4575,7 +2638,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 11 — 2s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4586,7 +2649,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 11 — Dodge A switches to Strong Attack 11*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4597,7 +2660,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 12 — 2s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4608,7 +2671,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch to Strong Attack 12 — Dodge A switches to Strong Attack 12*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4621,7 +2684,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
   - condition 13 with param 103002283
   - then applies element `103002242`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Remove all Strong Attack buffs*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -4632,11 +2695,11 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Sustained Block] hit-targeting Buff marker*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
-  element `65` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `65` (ConfigTBuffElementParams) · time 100, combineType Cover, elementType BuffElement
 
   </details>
 

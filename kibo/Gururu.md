@@ -89,7 +89,7 @@ Deals Dark DMG to nearby enemies, reducing their Movement Speed and increasing t
 
   <details><summary>raw data</summary>
 
-  element `500213017` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `500213017` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, combineNumber 1, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2085 `F_MAX(B,(source.ATK[4]*A)/10000+H)`
 
@@ -108,17 +108,11 @@ Deals Dark DMG to nearby enemies, reducing their Movement Speed and increasing t
 - **SPEED_RATIO flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Pet Gururu Gururu Gas Slow*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 5 s | -1000 |
-  | 2 | 5 s | -1000 |
-  | 3 | 5 s | -1000 |
-  | 4 | 5 s | -1000 |
-  | 5 | 5 s | -1000 |
+  duration: 5 s · amount: -1000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500213006` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
+  element `500213006` (ConfigTChangePropertyElementParams) · time 5000, combineType Cover, combineNumber 1, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 11 `A`
 
@@ -156,47 +150,29 @@ Deals Dark DMG to nearby enemies, reducing their Movement Speed and increasing t
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -209,13 +185,7 @@ Deals Dark DMG to nearby enemies, reducing their Movement Speed and increasing t
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -228,17 +198,11 @@ Deals Dark DMG to nearby enemies, reducing their Movement Speed and increasing t
 - **SPEED_RATIO flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Pet Gururu Gurgle Gas Movement Speed Reduction*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 5 s | -1000 |
-  | 2 | 5 s | -1000 |
-  | 3 | 5 s | -1000 |
-  | 4 | 5 s | -1000 |
-  | 5 | 5 s | -1000 |
+  duration: 5 s · amount: -1000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500213004` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
+  element `500213004` (ConfigTChangePropertyElementParams) · time 5000, combineType Cover, combineNumber 1, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -267,7 +231,7 @@ Deals Dark DMG to nearby enemies, reducing their Movement Speed and increasing t
 
   <details><summary>raw data</summary>
 
-  element `500213014` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID MASTERY, changeType SpacialProperty, calculateType Extra, elementType ChangePropertyElement
+  element `500213014` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, combineNumber 1, attributeID MASTERY, changeType SpacialProperty, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -483,7 +447,7 @@ After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dea
   - then applies element `510131202`: **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Self and partner gain 10% Dark damage boost for 15s.*
   - then applies element `510131202`: **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Self and partner gain 10% Dark damage boost for 15s.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -494,11 +458,11 @@ After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dea
 - **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Self and partner gain 10% Dark damage boost for 15s.*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510131202` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DARK_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `510131202` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Cover, attributeID DARK_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

@@ -17,7 +17,7 @@ All allies become immune to "Laceration" and "Poison".
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ancient Bloodline — All allies immune to bleed and poison effects.*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 

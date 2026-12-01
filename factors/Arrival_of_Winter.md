@@ -19,11 +19,11 @@ Deals 20% more DMG to enemies affected by "Freeze".
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage to [Frozen] units increased by 20%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `536013002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
+  element `536013002` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

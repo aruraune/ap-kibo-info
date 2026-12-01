@@ -80,34 +80,22 @@ Leaps in anger 3 times. Each landing deals Wood DMG to enemies in the area and l
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -172,30 +160,18 @@ Leaps in anger 3 times. Each landing deals Wood DMG to enemies in the area and l
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -208,13 +184,7 @@ Leaps in anger 3 times. Each landing deals Wood DMG to enemies in the area and l
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -227,17 +197,11 @@ Leaps in anger 3 times. Each landing deals Wood DMG to enemies in the area and l
 - **SUFFER_DMGDOWN flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Garlicbird - Pungent Gas - Vulnerability*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 1 s | -200 |
-  | 2 | 1 s | -200 |
-  | 3 | 1 s | -200 |
-  | 4 | 1 s | -200 |
-  | 5 | 1 s | -200 |
+  duration: 1 s · amount: -200 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500897005` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 1, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+  element `500897005` (ConfigTChangePropertyElementParams) · time 1000, combineType Overlying, combineNumber 1, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -266,7 +230,7 @@ Leaps in anger 3 times. Each landing deals Wood DMG to enemies in the area and l
 
   <details><summary>raw data</summary>
 
-  element `500897006` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 1, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+  element `500897006` (ConfigTChangePropertyElementParams) · time 1000, combineType Overlying, combineNumber 1, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2060 `F_MIN(B,(source.BREAK_VALUE[4]*A)/10000+H)`
 
@@ -419,11 +383,11 @@ Beats its wings hard to rise straight up.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -446,7 +410,7 @@ Wood Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -542,7 +506,7 @@ When dealing Wood DMG, has a 15% chance to inflict "Poison" on enemies (max 9 st
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>8500,1,0)` = **14.99%** chance
   - then applies element `14001`: **Dot Damage** · re-apply: stack (叠加) — *Developer note (machine-translated): DoT Damage Generic Poison*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -553,13 +517,14 @@ When dealing Wood DMG, has a 15% chance to inflict "Poison" on enemies (max 9 st
 - **Dot Damage** · re-apply: stack (叠加)
   *Developer note (machine-translated): DoT Damage Generic Poison*
 
-  duration: 1 · damage: 30 s
+  duration: 30 s · damage per tick: `target.ELEMENT_LAYERS[14001]*source.ATK[0]*40/10000`
+  ticks every 1 s
 
   <details><summary>raw data</summary>
 
-  element `14001` (ConfigTDotDamageElementParams) · maxCount -1, combineType Overlying, combineNumber 9, snapshot True, exitBattleClear True, elementType DotDamageElement
+  element `14001` (ConfigTDotDamageElementParams) · maxCount -1, dotTimeType LoopTimeEvent, timeInterval 1000, time 30000, combineType Overlying, combineNumber 9, snapshot True, exitBattleClear True, elementType DotDamageElement
 
-  damage: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
+  damage per tick: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
 
   </details>
 

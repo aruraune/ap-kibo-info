@@ -17,7 +17,7 @@ Increases Earth allies' ATK by 30% of this Kibo's base DEF.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trigger*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -28,11 +28,11 @@ Increases Earth allies' ATK by 30% of this Kibo's base DEF.
 - **ATK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 5101309*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 30% of base DEF[4] of self
 
   <details><summary>raw data</summary>
 
-  element `510130901` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ATK, calculateType Extra, elementType ChangePropertyElement
+  element `510130901` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ATK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 22 `(self.DEF[4]*A)/10000`
 

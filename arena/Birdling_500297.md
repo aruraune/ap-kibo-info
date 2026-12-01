@@ -23,7 +23,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flying Leaf - damage — 20% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -56,7 +56,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -69,7 +69,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Energy Orb Rework - damage — 12.5% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 12.5% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -100,7 +100,7 @@ Fires seeds, dealing Wood DMG to enemies.
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Damage element — Single trigger, deal [type] damage 128 to the target*
 
-  duration: 1 · damage: none
+  duration: none · damage: 445% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -115,7 +115,7 @@ Fires seeds, dealing Wood DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Drifting Leaf Scatter - Damage — - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -128,7 +128,7 @@ Fires seeds, dealing Wood DMG to enemies.
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Scatter Bomb collision damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 0
 
   <details><summary>raw data</summary>
 
@@ -160,7 +160,7 @@ While on-field, periodically restores Deployment Cost.
   *Developer note (machine-translated): [Arena] Rookie - while on the field, restore action points every 15s*
   - then applies element `510200245`: **Change Ki Bo Versus Cost** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Rookie - restore action points — Immediately gain 1 COST*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -171,7 +171,7 @@ While on-field, periodically restores Deployment Cost.
 - **Change Ki Bo Versus Cost** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Rookie - restore action points — Immediately gain 1 COST*
 
-  duration: 1
+  duration: none
 
   <details><summary>raw data</summary>
 
@@ -184,7 +184,7 @@ While on-field, periodically restores Deployment Cost.
 - **Trigger** · re-apply: mutually exclusive (互斥)
   *Developer note (machine-translated): Deploy Support II - passive trigger — Triggers once every 8s*
 
-  duration: 1
+  duration: 114.514 s
 
   <details><summary>raw data</summary>
 
@@ -195,11 +195,11 @@ While on-field, periodically restores Deployment Cost.
 - **ATK +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): Attack decreased by 60%.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -60%
 
   <details><summary>raw data</summary>
 
-  element `5102105` (ConfigTChangePropertyElementParams) · combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `5102105` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -208,7 +208,7 @@ While on-field, periodically restores Deployment Cost.
 - **Change Ki Bo Versus Cost** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Rookie - when an allied Kibo on the field dies, restore COST — Immediately gain 1 COST*
 
-  duration: 1
+  duration: none
 
   <details><summary>raw data</summary>
 
@@ -221,11 +221,11 @@ While on-field, periodically restores Deployment Cost.
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Rookie - HP increased by 15%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 20%
 
   <details><summary>raw data</summary>
 
-  element `510200244` (ConfigTChangePropertyElementParams) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  element `510200244` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

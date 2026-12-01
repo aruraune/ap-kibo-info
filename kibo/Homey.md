@@ -106,17 +106,11 @@ Deals Lightning DMG to enemies and grants all allies 1 Lightning Mark.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -152,13 +146,7 @@ Deals Lightning DMG to enemies and grants all allies 1 Lightning Mark.
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -171,17 +159,11 @@ Deals Lightning DMG to enemies and grants all allies 1 Lightning Mark.
 - **CRI_DMG flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance Crit DMG increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `253` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `253` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -190,17 +172,11 @@ Deals Lightning DMG to enemies and grants all allies 1 Lightning Mark.
 - **CRI flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance Crit Rate increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20 |
-  | 2 | -1 (as stored) | 20 |
-  | 3 | -1 (as stored) | 20 |
-  | 4 | -1 (as stored) | 20 |
-  | 5 | -1 (as stored) | 20 |
+  duration: -1 (as stored) · amount: 20 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `252` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `252` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -209,30 +185,18 @@ Deals Lightning DMG to enemies and grants all allies 1 Lightning Mark.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -245,13 +209,7 @@ Deals Lightning DMG to enemies and grants all allies 1 Lightning Mark.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -351,17 +309,11 @@ Releases Chain Lightning, dealing Lightning DMG to 1 enemy and inflicting "Shock
 - **Link** · re-apply: mutually exclusive (互斥)
   *Developer note (machine-translated): [Final] Discharge - chain*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.7 s |
-  | 2 | 0.7 s |
-  | 3 | 0.7 s |
-  | 4 | 0.7 s |
-  | 5 | 0.7 s |
+  duration: 0.7 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `50702102` (ConfigTLinkElementParams) · combineType MutuallyExclusive, elementType LinkElement
+  element `50702102` (ConfigTLinkElementParams) · time 700, combineType MutuallyExclusive, elementType LinkElement
 
   </details>
 
@@ -537,7 +489,7 @@ Critical hits inflict "Laceration" on enemies, dealing Non-elemental DMG equal t
   *Developer note (machine-translated): Blade Tail — On crit, apply Bleed to the target, dealing 20% of ATK as non-elemental true damage, lasting 15s, stacking up to 3 times;*
   - then applies element `14003`: **Dot Damage** · re-apply: stack (叠加) — *Developer note (machine-translated): Dot Damage Universal Bleed*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -548,13 +500,14 @@ Critical hits inflict "Laceration" on enemies, dealing Non-elemental DMG equal t
 - **Dot Damage** · re-apply: stack (叠加)
   *Developer note (machine-translated): Dot Damage Universal Bleed*
 
-  duration: 1 · damage: 30 s
+  duration: 30 s · damage per tick: `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000`
+  ticks every 1 s
 
   <details><summary>raw data</summary>
 
-  element `14003` (ConfigTDotDamageElementParams) · maxCount -1, combineType Overlying, combineNumber 3, snapshot True, exitBattleClear True, elementType DotDamageElement
+  element `14003` (ConfigTDotDamageElementParams) · maxCount -1, dotTimeType LoopTimeEvent, timeInterval 1000, time 30000, combineType Overlying, combineNumber 3, snapshot True, exitBattleClear True, elementType DotDamageElement
 
-  damage: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
+  damage per tick: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
 
   </details>
 

@@ -62,30 +62,18 @@ Deals Fire DMG to enemies, increases the Fire DMG they take, and gains "Candied 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -98,13 +86,7 @@ Deals Fire DMG to enemies, increases the Fire DMG they take, and gains "Candied 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -118,13 +100,7 @@ Deals Fire DMG to enemies, increases the Fire DMG they take, and gains "Candied 
   *Developer note (machine-translated): [Final] Exclusive ver2 - Trigger switch to four-bird phase*
   - then applies element `500748003`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive ver2 four sugar bird buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -135,30 +111,18 @@ Deals Fire DMG to enemies, increases the Fire DMG they take, and gains "Candied 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 four sugar bird buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500748003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500748003` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 bullet launch 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -169,68 +133,44 @@ Deals Fire DMG to enemies, increases the Fire DMG they take, and gains "Candied 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Sugar bird minion 1 display buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500748008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500748008` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Sugar bird minion 2 display buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500748009` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500748009` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Sugar bird minion 3 display buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500748010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500748010` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -266,17 +206,11 @@ Deals Fire DMG to enemies, increases the Fire DMG they take, and gains "Candied 
 - **FIRE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fire resistance down 1 — Fire element resistance reduced [4.5%], lasts 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | -450 |
-  | 2 | 16 s | -450 |
-  | 3 | 16 s | -450 |
-  | 4 | 16 s | -450 |
-  | 5 | 16 s | -450 |
+  duration: 16 s · amount: -450 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `540050` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID FIRE_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `540050` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID FIRE_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -295,7 +229,7 @@ Deals Fire DMG to enemies, increases the Fire DMG they take, and gains "Candied 
 
   <details><summary>raw data</summary>
 
-  element `500748001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `500748001` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -359,13 +293,7 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 clear all buffs*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.5 s |
-  | 2 | 0.5 s |
-  | 3 | 0.5 s |
-  | 4 | 0.5 s |
-  | 5 | 0.5 s |
+  duration: 0.5 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -378,30 +306,18 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 four sugar bird buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500748003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500748003` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 bullet launch 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -412,81 +328,51 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Sugar bird minion 1 display buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500748008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500748008` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Sugar bird minion 2 display buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500748009` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500748009` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Sugar bird minion 3 display buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500748010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500748010` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 three sugar bird buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500748004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500748004` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 bullet launch 2*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -497,30 +383,18 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 two sugar bird buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500748005` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500748005` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 bullet launch 3*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -531,13 +405,7 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 three birds to two birds*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -550,30 +418,18 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 one sugar bird buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500748006` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500748006` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 bullet launch 4*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -584,13 +440,7 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 two birds to one bird*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -603,30 +453,18 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
 - **Stealth** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 sugar bird main body hidden element*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500748011` (ConfigStealthElementParamas) · combineType Cover, elementType Stealth
+  element `500748011` (ConfigStealthElementParamas) · time -1, combineType Cover, elementType Stealth
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 one bird to zero birds*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -741,7 +579,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -814,7 +652,7 @@ id `50074803`
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 clear all buffs*
 
-  duration: 1
+  duration: 0.5 s
 
   <details><summary>raw data</summary>
 
@@ -827,18 +665,18 @@ id `50074803`
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 four sugar bird buff*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `500748003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500748003` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 bullet launch 1*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -849,51 +687,51 @@ id `50074803`
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Sugar bird minion 1 display buff*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `500748008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500748008` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Sugar bird minion 2 display buff*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `500748009` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500748009` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Sugar bird minion 3 display buff*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `500748010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500748010` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 three sugar bird buff*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `500748004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500748004` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 bullet launch 2*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -904,18 +742,18 @@ id `50074803`
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 two sugar bird buff*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `500748005` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500748005` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 bullet launch 3*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -926,7 +764,7 @@ id `50074803`
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 three birds to two birds*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
@@ -939,18 +777,18 @@ id `50074803`
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 one sugar bird buff*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `500748006` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500748006` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 bullet launch 4*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -961,7 +799,7 @@ id `50074803`
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 two birds to one bird*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
@@ -974,11 +812,11 @@ id `50074803`
 - **Stealth** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive ver2 sugar bird main body hidden element*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `500748011` (ConfigStealthElementParamas) · combineType Cover, elementType Stealth
+  element `500748011` (ConfigStealthElementParamas) · time -1, combineType Cover, elementType Stealth
 
   </details>
 
@@ -1001,7 +839,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
   - then applies element `510151401`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*
   - then applies element `510151402`: **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Phantom — On entry, toughness break increased by 30% for 5s.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1012,11 +850,11 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 14%
 
   <details><summary>raw data</summary>
 
-  element `510151401` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `510151401` (ConfigTChangePropertyElementParams) · maxCount -1, time 16000, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -1027,11 +865,11 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, toughness break increased by 30% for 5s.*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510151402` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `510151402` (ConfigTChangePropertyElementParams) · maxCount -1, time 16000, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

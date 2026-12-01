@@ -19,11 +19,11 @@ Reduces this Kibo's ATK by 1.5%.
 - **ATK +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor effect - Unconditional - ATK% - X — Light Red*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -1.5%
 
   <details><summary>raw data</summary>
 
-  element `53112301` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `53112301` (ConfigTChangePropertyElementParams) · time -1, combineType Coexist, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

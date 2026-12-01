@@ -62,17 +62,11 @@ Fires several Ice Pillars at the target enemy, dealing Ice DMG and inflicting "F
 - **ICE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ice element damage bonus increased by 1 — Ice element damage increased by [4.5%], lasting 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 450 |
-  | 2 | 16 s | 450 |
-  | 3 | 16 s | 450 |
-  | 4 | 16 s | 450 |
-  | 5 | 16 s | 450 |
+  duration: 16 s · amount: 450 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `540020` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `540020` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -81,47 +75,29 @@ Fires several Ice Pillars at the target enemy, dealing Ice DMG and inflicting "F
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -134,13 +110,7 @@ Fires several Ice Pillars at the target enemy, dealing Ice DMG and inflicting "F
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -211,13 +181,7 @@ Fires several Ice Pillars at the target enemy, dealing Ice DMG and inflicting "F
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Great Wolf Ur - freeze effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 5 s |
-  | 2 | 5 s |
-  | 3 | 5 s |
-  | 4 | 5 s |
-  | 5 | 5 s |
+  duration: 5 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -473,7 +437,7 @@ Ice Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -506,7 +470,7 @@ id `700106`
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -573,11 +537,11 @@ Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wolf God Descent - main buff*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `510163900` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `510163900` (ConfigTBuffElementParams) · time -1, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
@@ -586,7 +550,7 @@ Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases
   - condition 13 with param 350
   - then applies element `510163902`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Wolf God Descent - trigger effect - Attack +1%, lasts 40s, stacks up to 6*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -597,11 +561,11 @@ Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wolf God Descent - trigger effect - Attack +1%, lasts 40s, stacks up to 6*
 
-  duration: 1 · amount: 40 s
+  duration: 40 s · amount: 1%
 
   <details><summary>raw data</summary>
 
-  element `510163902` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 6, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `510163902` (ConfigTChangePropertyElementParams) · maxCount -1, time 40000, combineType Overlying, combineNumber 6, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -612,11 +576,11 @@ Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wolf God Descent - normal effect — Defense penetration +30%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 500
 
   <details><summary>raw data</summary>
 
-  element `510163903` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+  element `510163903` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

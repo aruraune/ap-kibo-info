@@ -17,11 +17,11 @@ Increases Lightning DMG dealt by Lightning allies by 14%.
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Conductor — All Lightning-attribute characters and Kibo in the team gain 13% increased Lightning damage.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510130301` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510130301` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

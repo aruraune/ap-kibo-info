@@ -23,11 +23,11 @@ Increases this Kibo's Skill Cooldown Efficiency and CRIT Rate by 7.5%.
 - **CD_SKILL +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Agile Colossus — Cooldown reduction and crit rate increased by 25%;*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -7.5%
 
   <details><summary>raw data</summary>
 
-  element `536015001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CD_SKILL, calculateType Percentage, elementType ChangePropertyElement
+  element `536015001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID CD_SKILL, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

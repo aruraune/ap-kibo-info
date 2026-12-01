@@ -18,7 +18,7 @@ When using a Kibo Special Skill, increases this Kibo's DEF Penetration by 18% fo
   *Developer note (machine-translated): Sky Lord — When using a skill, increase own defense penetration by 30%, lasting 16s*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 

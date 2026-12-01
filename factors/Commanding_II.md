@@ -23,11 +23,11 @@ Increases this Kibo's DEF by 75.
 - **DEF flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Guardian II — Defense +200*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 200
 
   <details><summary>raw data</summary>
 
-  element `533014001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID DEF, calculateType Extra, elementType ChangePropertyElement
+  element `533014001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID DEF, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

@@ -23,11 +23,11 @@ Increases this Kibo's Fire DMG by 15%.
 - **FIRE_SHOOTDMGUP +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Flame Offensive II — Fire Damage +10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 100000%
 
   <details><summary>raw data</summary>
 
-  element `533044001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Percentage, elementType ChangePropertyElement
+  element `533044001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

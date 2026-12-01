@@ -19,11 +19,11 @@ When an enemy becomes Broken, increases this Kibo's EX DMG by 100%.
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack - Break Realm III — When the target is in break, transcendence damage increases by 30%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 100%
 
   <details><summary>raw data</summary>
 
-  element `532046001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID MASTERY, calculateType Percentage, checkType OnCalculateDamage, elementType ChangePropertyElement
+  element `532046001` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID MASTERY, calculateType Percentage, checkType OnCalculateDamage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

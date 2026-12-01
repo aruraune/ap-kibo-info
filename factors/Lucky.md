@@ -22,7 +22,7 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
   - then applies element `533824002`: **MASTERY +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Transcendence intensity increases by 10% for 10s*
   - then applies element `533824003`: **CRI_DMG flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Crit damage increases by 10% for 10s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -33,11 +33,11 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Transcendence intensity increases by 10% for 10s*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 30%
 
   <details><summary>raw data</summary>
 
-  element `533824002` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+  element `533824002` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -48,11 +48,11 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit damage increases by 10% for 10s*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 3000
 
   <details><summary>raw data</summary>
 
-  element `533824003` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `533824003` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

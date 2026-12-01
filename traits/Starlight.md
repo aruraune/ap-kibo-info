@@ -17,22 +17,22 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight (small) - encapsulation — Contains 3 buffs*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520180001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `520180001` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 1 — Hang bell effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520180002` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `520180002` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -42,7 +42,7 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
   - then applies element `520180006`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Clear effect — Charge 2 dispels Charge 1*
   - then applies element `500117007`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive skill switches to tier 2 — Permanent*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -53,18 +53,18 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 2 — Hang bell effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520180003` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520180003` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Clear effect — Charge 2 dispels Charge 1*
 
-  duration: 1
+  duration: 0.3 s
 
   <details><summary>raw data</summary>
 
@@ -77,7 +77,7 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive skill switches to tier 2 — Permanent*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -91,7 +91,7 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
   - then applies element `520180007`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Clear effect — Charge 3 dispels Charge 2*
   - then applies element `500117008`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive skill switches to tier 3 — Permanent*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -102,18 +102,18 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Charge 3 — Hang bell effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `520180004` (ConfigTBuffElementParams) · combineType Cover, exitBattleClear True, elementType BuffElement
+  element `520180004` (ConfigTBuffElementParams) · time -1, combineType Cover, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Clear effect — Charge 3 dispels Charge 2*
 
-  duration: 1
+  duration: 0.3 s
 
   <details><summary>raw data</summary>
 
@@ -126,7 +126,7 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive skill switches to tier 3 — Permanent*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 

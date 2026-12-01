@@ -19,11 +19,11 @@ Increases all allies' Fire DMG by 5%, and increases their CRIT Rate and ATK by 5
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Disenchant — Team Fire Element Damage increased by 6*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 500
 
   <details><summary>raw data</summary>
 
-  element `536020001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `536020001` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -34,11 +34,11 @@ Increases all allies' Fire DMG by 5%, and increases their CRIT Rate and ATK by 5
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Disenchant — Team Crit increased by 6%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 500
 
   <details><summary>raw data</summary>
 
-  element `538038002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `538038002` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -47,11 +47,11 @@ Increases all allies' Fire DMG by 5%, and increases their CRIT Rate and ATK by 5
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Disenchant — Team ATK increased by 6%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 5%
 
   <details><summary>raw data</summary>
 
-  element `538038003` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `538038003` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

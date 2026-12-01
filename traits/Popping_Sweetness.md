@@ -19,7 +19,7 @@ Each time its Kibo Special Skill deals DMG, increases this Kibo's ATK by 0.8% fo
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `520201004`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Starlight Convergence - effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -30,11 +30,11 @@ Each time its Kibo Special Skill deals DMG, increases this Kibo's ATK by 0.8% fo
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Starlight Convergence - effect*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 0.8%
 
   <details><summary>raw data</summary>
 
-  element `520201004` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 20, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `520201004` (ConfigTChangePropertyElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 20, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

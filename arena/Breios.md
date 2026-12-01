@@ -23,7 +23,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Final] Fireball-Damage — 20% - Fire attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -36,7 +36,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Scatter - damage — 17%-Fire attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 17% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -49,11 +49,11 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn buff*
 
-  duration: 1
+  duration: 6 s
 
   <details><summary>raw data</summary>
 
-  element `51000117` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 3, elementType BuffElement
+  element `51000117` (ConfigTBuffElementParams) · time 6000, combineType Overlying, combineNumber 3, elementType BuffElement
 
   </details>
 
@@ -61,7 +61,7 @@ Launches a small homing Fireball that deals Fire DMG.
   *Developer note (machine-translated): [Final] Flame Scatter - Burn - Damage Trigger — Triggers every 0.5s*
   - then applies element `51000108`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
-  duration: 1
+  duration: 6 s
 
   <details><summary>raw data</summary>
 
@@ -72,7 +72,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
-  duration: 1 · damage: none
+  duration: none · damage: 10% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -105,7 +105,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -118,7 +118,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Barrage - Damage — 35% - fire attribute - magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -149,7 +149,7 @@ Attacks enemies and triggers an explosion, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Blazehorn Sheep - Exclusive 1 - Bursting Stomp First Hit — 67.2%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 320% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -164,7 +164,7 @@ Attacks enemies and triggers an explosion, dealing Fire DMG.
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Blazing Horned Sheep - Knockback*
 
-  duration: 1
+  duration: 0.15 s
 
   <details><summary>raw data</summary>
 
@@ -175,7 +175,7 @@ Attacks enemies and triggers an explosion, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Blazehorn Sheep - Exclusive 1 - Bursting Stomp Second Hit Knockup — 67.2%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 347% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -190,11 +190,11 @@ Attacks enemies and triggers an explosion, dealing Fire DMG.
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Fire Attribute Damage Up — 18%*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 1000
 
   <details><summary>raw data</summary>
 
-  element `500039021` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `500039021` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -223,11 +223,11 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **ATK +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Blazehorn Sheep - Attack Increased by 30%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 10%
 
   <details><summary>raw data</summary>
 
-  element `510200392` (ConfigTChangePropertyElementParams) · combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510200392` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -238,11 +238,11 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Blazehorn Sheep - HP Reduced by 20%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -10%
 
   <details><summary>raw data</summary>
 
-  element `510200391` (ConfigTChangePropertyElementParams) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  element `510200391` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -254,7 +254,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -265,11 +265,11 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -279,7 +279,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -290,7 +290,7 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -303,11 +303,11 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Blazehorn Sheep - Crit Rate Up — 13%.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 500
 
   <details><summary>raw data</summary>
 
-  element `510200393` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `510200393` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -318,11 +318,11 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Surprise Attack - (Opening) Restores energy per second while in hand — 30 points per second, lasting 10s*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 20
 
   <details><summary>raw data</summary>
 
-  element `510202464` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202464` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -331,11 +331,11 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Warm-Up III — Within 16s of entering the field, crit rate increases by 100%.*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 10000
 
   <details><summary>raw data</summary>
 
-  element `51020018` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `51020018` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -344,11 +344,11 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **ATK +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): Attack increases by 100%.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 100%
 
   <details><summary>raw data</summary>
 
-  element `51020191` (ConfigTChangePropertyElementParams) · combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `51020191` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -357,11 +357,11 @@ Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuo
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): HP decreases by 30%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -30%
 
   <details><summary>raw data</summary>
 
-  element `5102101` (ConfigTChangePropertyElementParams) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  element `5102101` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

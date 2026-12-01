@@ -23,7 +23,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flying Leaf - damage — 20% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -56,7 +56,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -69,7 +69,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Energy Orb Rework - damage — 12.5% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 12.5% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -100,7 +100,7 @@ Attacks enemies, dealing Wood DMG and inflicting "Bind". "Bind": The target cann
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Woodel - Damage — 70% - Wood Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 269% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -115,7 +115,7 @@ Attacks enemies, dealing Wood DMG and inflicting "Bind". "Bind": The target cann
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Bind control effect*
 
-  duration: 1
+  duration: 5 s
 
   <details><summary>raw data</summary>
 
@@ -142,7 +142,7 @@ While on-field, increases the Energy Recovery Efficiency of allied Wood Kibo on 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Vine Spirit Doll - Energy Full - Death Trigger — All allied Kibo recover 300 energy*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -154,7 +154,7 @@ While on-field, increases the Energy Recovery Efficiency of allied Wood Kibo on 
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -165,11 +165,11 @@ While on-field, increases the Energy Recovery Efficiency of allied Wood Kibo on 
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -179,7 +179,7 @@ While on-field, increases the Energy Recovery Efficiency of allied Wood Kibo on 
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -190,7 +190,7 @@ While on-field, increases the Energy Recovery Efficiency of allied Wood Kibo on 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -203,7 +203,7 @@ While on-field, increases the Energy Recovery Efficiency of allied Wood Kibo on 
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Vine Spirit Doll - Increase ally energy recovery*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -214,7 +214,7 @@ While on-field, increases the Energy Recovery Efficiency of allied Wood Kibo on 
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Vine Sprite - Energy Surge - death energy regen — Instantly gain 300 energy*
 
-  duration: 1 · cooldown change (SetCoolDown): none
+  duration: none · cooldown change (SetCoolDown): 30000%
 
   <details><summary>raw data</summary>
 
@@ -229,11 +229,11 @@ While on-field, increases the Energy Recovery Efficiency of allied Wood Kibo on 
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): HP increased by 30%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 30%
 
   <details><summary>raw data</summary>
 
-  element `5102102` (ConfigTChangePropertyElementParams) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  element `5102102` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -244,7 +244,7 @@ While on-field, increases the Energy Recovery Efficiency of allied Wood Kibo on 
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `5102103`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Self exits field — 200%*
 
-  duration: 1
+  duration: 114.514 s
 
   <details><summary>raw data</summary>
 
@@ -255,7 +255,7 @@ While on-field, increases the Energy Recovery Efficiency of allied Wood Kibo on 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Self exits field — 200%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 200% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 
@@ -268,11 +268,11 @@ While on-field, increases the Energy Recovery Efficiency of allied Wood Kibo on 
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Natural Decay III - Ultimate damage increase — 70%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 7000
 
   <details><summary>raw data</summary>
 
-  element `51020105` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID SHOOT_DMGUP, calculateType Extra, checkType Away, elementType ChangePropertyElement
+  element `51020105` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID SHOOT_DMGUP, calculateType Extra, checkType Away, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -281,11 +281,11 @@ While on-field, increases the Energy Recovery Efficiency of allied Wood Kibo on 
 - **SPGETUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Vine Sprite - Energy Surge - energy regen effect — Wood attribute Kibo energy regen efficiency +20%*
 
-  duration: 1 · amount: 2 s
+  duration: 2 s · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510201493` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `510201493` (ConfigTChangePropertyElementParams) · time 2000, combineType Overlying, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

@@ -77,17 +77,11 @@ Deals Light DMG to nearby enemies and increases all allies' ATK. Also grants all
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Taurick Echo buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
-  | 2 | 10 s |
-  | 3 | 10 s |
-  | 4 | 10 s |
-  | 5 | 10 s |
+  duration: 10 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500206001` (ConfigTBuffElementParams) · combineType Cover, combineNumber 1, elementType BuffElement
+  element `500206001` (ConfigTBuffElementParams) · time 10000, combineType Cover, combineNumber 1, elementType BuffElement
 
   </details>
 
@@ -104,7 +98,7 @@ Deals Light DMG to nearby enemies and increases all allies' ATK. Also grants all
 
   <details><summary>raw data</summary>
 
-  element `500206013` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, checkType Away, elementType ChangePropertyElement
+  element `500206013` (ConfigTChangePropertyElementParams) · time 8000, combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, checkType Away, elementType ChangePropertyElement
 
   amount: formula 2073 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)/10000`
 
@@ -152,13 +146,7 @@ Deals Light DMG to nearby enemies and increases all allies' ATK. Also grants all
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Light Attribute Resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -171,47 +159,29 @@ Deals Light DMG to nearby enemies and increases all allies' ATK. Also grants all
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512002` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512002` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -224,13 +194,7 @@ Deals Light DMG to nearby enemies and increases all allies' ATK. Also grants all
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -274,17 +238,11 @@ Deals Light DMG to nearby enemies and increases all allies' ATK. Also grants all
 - **ATK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trango - Echoing Trample - damage boost effect — Effect is 1% of Trango's ATK +100*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 100 |
-  | 2 | 16 s | 100 |
-  | 3 | 16 s | 100 |
-  | 4 | 16 s | 100 |
-  | 5 | 16 s | 100 |
+  duration: 16 s · amount: 100 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500206004` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Extra, checkType Away, elementType ChangePropertyElement
+  element `500206004` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID ATK, calculateType Extra, checkType Away, elementType ChangePropertyElement
 
   amount: formula 231 `(self.ATK[0]*B)/10000+H`
 
@@ -413,13 +371,7 @@ Fires a Piercing Laser at enemies, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final Version] - Piercing Laser - laser hit*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 17% of current ATK[0] of self |
-  | 2 | none | 17% of current ATK[0] of self |
-  | 3 | none | 17% of current ATK[0] of self |
-  | 4 | none | 17% of current ATK[0] of self |
-  | 5 | none | 17% of current ATK[0] of self |
+  duration: none · damage: 17% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -525,7 +477,7 @@ Light Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -610,11 +562,11 @@ Increases all allies' Light EX DMG by 22%.
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Refractive Fur — All-team Light transcend damage increased by 20%.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 22%
 
   <details><summary>raw data</summary>
 
-  element `510131101` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+  element `510131101` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

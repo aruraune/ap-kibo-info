@@ -23,7 +23,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Final] Fireball-Damage — 20% - Fire attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -36,7 +36,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Scatter - damage — 17%-Fire attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 17% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -49,11 +49,11 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn buff*
 
-  duration: 1
+  duration: 6 s
 
   <details><summary>raw data</summary>
 
-  element `51000117` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 3, elementType BuffElement
+  element `51000117` (ConfigTBuffElementParams) · time 6000, combineType Overlying, combineNumber 3, elementType BuffElement
 
   </details>
 
@@ -61,7 +61,7 @@ Launches a small homing Fireball that deals Fire DMG.
   *Developer note (machine-translated): [Final] Flame Scatter - Burn - Damage Trigger — Triggers every 0.5s*
   - then applies element `51000108`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
-  duration: 1
+  duration: 6 s
 
   <details><summary>raw data</summary>
 
@@ -72,7 +72,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
-  duration: 1 · damage: none
+  duration: none · damage: 10% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -105,7 +105,7 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -130,7 +130,7 @@ Gathers flames and deals Fire DMG to enemies. While "Interwoven Bonds" is active
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Crimson Spirit Flame - bullet damage — 35% - fire attribute - magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 60% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -145,7 +145,7 @@ Gathers flames and deals Fire DMG to enemies. While "Interwoven Bonds" is active
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Crimson Spirit Flame - Enhanced Bullet Explosion Damage — 35% - fire attribute - magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 91% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -190,7 +190,7 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
   - then applies element `510206112`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Bond - [Bond] buff*
   - then applies element `510206102`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Qihua Spirit Fox - bond - stack count detection trigger - 9 stacks*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -201,22 +201,22 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Bond - [Bond] buff*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `510206112` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 9, elementType BuffElement
+  element `510206112` (ConfigTBuffElementParams) · maxCount -1, time -1, combineType Overlying, combineNumber 9, elementType BuffElement
 
   </details>
 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Bond - [Bond] Effect - Fire Attribute Damage Increase — 3%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 300
 
   <details><summary>raw data</summary>
 
-  element `510206118` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 9, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510206118` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 9, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -230,7 +230,7 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
   - then applies element `510206103`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Bonding - Bond formed switches ultimate sub-skill - Qihua Spirit Fox — Switch to enhanced form*
   - then applies element `510206105`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond Formed] tail visual - Qihua Spirit Fox*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -241,22 +241,22 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Bond - [Bond Formed] buff*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `510206116` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+  element `510206116` (ConfigTBuffElementParams) · maxCount -1, time -1, combineType Overlying, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Bond - [Bond Formed!] Effect - Fire Attribute Damage Increase — 20%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510206119` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `510206119` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Overlying, combineNumber 1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -265,7 +265,7 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Bonding - Bond formed switches ultimate sub-skill - Qihua Spirit Fox — Switch to enhanced form*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -276,18 +276,18 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond Formed] tail visual - Qihua Spirit Fox*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `510206105` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+  element `510206105` (ConfigTBuffElementParams) · maxCount -1, time -1, combineType Overlying, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Immune to Overworld Bond effect*
 
-  duration: 1
+  duration: 300 s
 
   <details><summary>raw data</summary>
 
@@ -300,11 +300,11 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 - **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] Effect - Fire Attribute Damage Increase — 0.3% + (0.18% per 100 own Tuning Strength), up to 3%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: min(300, 30 + 18% of base MASTERY[4] of source)
 
   <details><summary>raw data</summary>
 
-  element `520174002` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 9, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `520174002` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 9, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2061 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)`
 
@@ -313,11 +313,11 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 - **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond Formed!] Effect - Fire Attribute Damage Increase — 5%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 500
 
   <details><summary>raw data</summary>
 
-  element `520174003` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `520174003` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Overlying, combineNumber 1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -327,7 +327,7 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
   *Developer note (machine-translated): [Arena] Generic Death Return Action Point Trigger — 0.5*
   - then applies element `510200003`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Generic Death Return Action Point Trigger — 0.5*
 
-  duration: 1
+  duration: none
 
   <details><summary>raw data</summary>
 
@@ -338,7 +338,7 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 - **Change Ki Bo Versus Cost** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Generic Kibo Death Return Cost — Immediately gain 0.5 COST*
 
-  duration: 1
+  duration: none
 
   <details><summary>raw data</summary>
 
@@ -349,7 +349,7 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Dreambloom Nine-Tail - Crimson Blaze Fireball - Damage — 35% - fire attribute - magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -368,7 +368,7 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
   - then applies element `520174005`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - detect stack count trigger - greater than 0 stacks*
   - then applies element `520174005`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - detect stack count trigger - greater than 0 stacks*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -379,11 +379,11 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] buff*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
-  element `520174004` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 9, elementType BuffElement
+  element `520174004` (ConfigTBuffElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 9, elementType BuffElement
 
   </details>
 
@@ -394,7 +394,7 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
   - then applies element `520174009`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond] buff display (1-3 stacks)*
   - then applies element `520174006`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - detect stack count trigger - greater than 3 stacks*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -405,11 +405,11 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] buff display (1-3 stacks)*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
-  element `520174009` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+  element `520174009` (ConfigTBuffElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 1, elementType BuffElement
 
   </details>
 
@@ -420,7 +420,7 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
   - then applies element `520174010`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond] buff display (4-6 stacks)*
   - then applies element `520174007`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - detect stack count trigger - greater than 6 stacks*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
@@ -431,18 +431,18 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] buff display (4-6 stacks)*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
-  element `520174010` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+  element `520174010` (ConfigTBuffElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bond - remove buff display (1-3 stacks)*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -459,7 +459,7 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
   - then applies element `520174011`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond] buff display (7-9 stacks)*
   - then applies element `520174008`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - detect stack count trigger - 9 stacks*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
@@ -470,18 +470,18 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond] buff display (7-9 stacks)*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
-  element `520174011` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+  element `520174011` (ConfigTBuffElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bond - remove buff display (4-6 stacks)*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -497,7 +497,7 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[520174004]>8,10000,0)`
   - then applies element `520174012`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond Formed] buff*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
@@ -508,11 +508,11 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond Formed] buff*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
-  element `520174012` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+  element `520174012` (ConfigTBuffElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 1, elementType BuffElement
 
   </details>
 
@@ -522,7 +522,7 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
   - then applies element `520174021`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond Formed] Tail Visual - Menghua Nine-Tailed Fox*
   - then applies element `520174025`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - Bond Formed Switch Ultimate Sub-skill - Menghua Nine-Tailed Fox — Switch to enhanced form*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -533,18 +533,18 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Bond - [Bond Formed] Tail Visual - Menghua Nine-Tailed Fox*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
-  element `520174021` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+  element `520174021` (ConfigTBuffElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bond - Bond Formed Switch Ultimate Sub-skill - Menghua Nine-Tailed Fox — Switch to enhanced form*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 

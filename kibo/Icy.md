@@ -78,17 +78,11 @@ Attacks enemies for Ice DMG and grants all allies 1 Ice Mark.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -124,13 +118,7 @@ Attacks enemies for Ice DMG and grants all allies 1 Ice Mark.
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Ice attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -143,17 +131,11 @@ Attacks enemies for Ice DMG and grants all allies 1 Ice Mark.
 - **PERPIERCING flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Ice attribute resonance physical defense percentage penetration*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 30 |
-  | 2 | -1 (as stored) | 30 |
-  | 3 | -1 (as stored) | 30 |
-  | 4 | -1 (as stored) | 30 |
-  | 5 | -1 (as stored) | 30 |
+  duration: -1 (as stored) · amount: 30 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `352` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+  element `352` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -162,30 +144,18 @@ Attacks enemies for Ice DMG and grants all allies 1 Ice Mark.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -198,13 +168,7 @@ Attacks enemies for Ice DMG and grants all allies 1 Ice Mark.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -298,13 +262,7 @@ Summons 1 small Ice Pillar nearby. It fires 1 small beam at enemies, then disapp
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Ice Cone Floating Cannon L2 - Small Ice Cone - Damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 7% of current ATK[0] of self |
-  | 2 | none | 7% of current ATK[0] of self |
-  | 3 | none | 7% of current ATK[0] of self |
-  | 4 | none | 7% of current ATK[0] of self |
-  | 5 | none | 7% of current ATK[0] of self |
+  duration: none · damage: 7% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -317,13 +275,7 @@ Summons 1 small Ice Pillar nearby. It fires 1 small beam at enemies, then disapp
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Winter Spear Strike - damage — 70% - Ice element - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 70% of current ATK[0] of self |
-  | 2 | none | 70% of current ATK[0] of self |
-  | 3 | none | 70% of current ATK[0] of self |
-  | 4 | none | 70% of current ATK[0] of self |
-  | 5 | none | 70% of current ATK[0] of self |
+  duration: none · damage: 70% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -336,34 +288,22 @@ Summons 1 small Ice Pillar nearby. It fires 1 small beam at enemies, then disapp
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Winter Spear Strike - defense reduction buff - buff element — All elements under a buff element are removed when the buff element is removed.*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
-  | 2 | 10 s |
-  | 3 | 10 s |
-  | 4 | 10 s |
-  | 5 | 10 s |
+  duration: 10 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `50701375` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `50701375` (ConfigTBuffElementParams) · time 10000, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Winter Spear Strike - physical defense decrease — Physical defense decrease*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -3% |
-  | 2 | 10 s | -3% |
-  | 3 | 10 s | -3% |
-  | 4 | 10 s | -3% |
-  | 5 | 10 s | -3% |
+  duration: 10 s · amount: -3% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `50701376` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, frequency 1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `50701376` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, combineNumber -1, frequency 1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -372,17 +312,11 @@ Summons 1 small Ice Pillar nearby. It fires 1 small beam at enemies, then disapp
 - **MDEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Winter Spear Strike - magic defense decrease — Magic defense decrease*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | -3% |
-  | 2 | 10 s | -3% |
-  | 3 | 10 s | -3% |
-  | 4 | 10 s | -3% |
-  | 5 | 10 s | -3% |
+  duration: 10 s · amount: -3% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `50701377` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, frequency 1, attributeID MDEF, calculateType Percentage, elementType ChangePropertyElement
+  element `50701377` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, combineNumber -1, frequency 1, attributeID MDEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -420,13 +354,7 @@ Summons 1 small Ice Pillar nearby. It fires 1 small beam at enemies, then disapp
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Super Ice Laser - drone laser damage — 15% - Ice attribute*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 15% of current ATK[0] of self |
-  | 2 | none | 15% of current ATK[0] of self |
-  | 3 | none | 15% of current ATK[0] of self |
-  | 4 | none | 15% of current ATK[0] of self |
-  | 5 | none | 15% of current ATK[0] of self |
+  duration: none · damage: 15% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -514,7 +442,7 @@ Ice Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -547,7 +475,7 @@ id `700106`
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -614,11 +542,11 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
 - **SPGETUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1200
 
   <details><summary>raw data</summary>
 
-  element `510130201` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `510130201` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -631,7 +559,7 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
   - then applies element `510130201`: **SPGETUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*
   - then applies element `510130201`: **SPGETUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 

@@ -23,7 +23,7 @@ Increases this Kibo's Healing Bonus by 10% when healing with a Kibo Special Skil
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `532086001`: **SHOOT_HEALUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Heal - Overflow I — [Class Factor] When healing, additionally apply 1.1x% healing effect;*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -34,11 +34,11 @@ Increases this Kibo's Healing Bonus by 10% when healing with a Kibo Special Skil
 - **SHOOT_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Heal - Overflow I — [Class Factor] When healing, additionally apply 1.1x% healing effect;*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 1000
 
   <details><summary>raw data</summary>
 
-  element `532086001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 6, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  element `532086001` (ConfigTChangePropertyElementParams) · maxCount -1, time 16000, combineType Cover, combineNumber 6, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

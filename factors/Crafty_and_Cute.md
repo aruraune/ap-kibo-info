@@ -21,7 +21,7 @@ When this Kibo uses its Kibo Special Skill, increases its CRIT Rate by 3.8% for 
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `536005002`: **CRI flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): When casting a Kibo skill, Crit increases by 1%, stacking up to 15 times;*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -32,11 +32,11 @@ When this Kibo uses its Kibo Special Skill, increases its CRIT Rate by 3.8% for 
 - **CRI flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): When casting a Kibo skill, Crit increases by 1%, stacking up to 15 times;*
 
-  duration: 1 · amount: 30 s
+  duration: 30 s · amount: 380
 
   <details><summary>raw data</summary>
 
-  element `536005002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `536005002` (ConfigTChangePropertyElementParams) · maxCount -1, time 30000, combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

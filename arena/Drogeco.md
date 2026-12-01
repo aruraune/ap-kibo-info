@@ -23,7 +23,7 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Fireball (Dark) - damage — 20% - Dark - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame bullet (Dark attribute) - damage — 160%-Dark attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Hits enemies ahead repeatedly, dealing Dark DMG and repeatedly pushing them back
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Mist Ball Poison Strike — 70%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 419% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,7 +90,7 @@ Hits enemies ahead repeatedly, dealing Dark DMG and repeatedly pushing them back
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mistball Poison Strike - knockback*
 
-  duration: 1
+  duration: 0.8 s
 
   <details><summary>raw data</summary>
 
@@ -101,18 +101,18 @@ Hits enemies ahead repeatedly, dealing Dark DMG and repeatedly pushing them back
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -125,7 +125,7 @@ Hits enemies ahead repeatedly, dealing Dark DMG and repeatedly pushing them back
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -151,7 +151,7 @@ Reduces Max HP and increases Kibo Special Skill DMG. Continuously restores this 
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -162,11 +162,11 @@ Reduces Max HP and increases Kibo Special Skill DMG. Continuously restores this 
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -176,7 +176,7 @@ Reduces Max HP and increases Kibo Special Skill DMG. Continuously restores this 
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -187,7 +187,7 @@ Reduces Max HP and increases Kibo Special Skill DMG. Continuously restores this 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -200,11 +200,11 @@ Reduces Max HP and increases Kibo Special Skill DMG. Continuously restores this 
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): HP Reduced by 10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -10%
 
   <details><summary>raw data</summary>
 
-  element `510200962` (ConfigTChangePropertyElementParams) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  element `510200962` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -215,11 +215,11 @@ Reduces Max HP and increases Kibo Special Skill DMG. Continuously restores this 
 - **SHOOT_DMGUP flat +** · re-apply: block (阻挡)
   *Developer note (machine-translated): Skill Damage Increase*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510200963` (ConfigTChangePropertyElementParams) · combineType Block, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510200963` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

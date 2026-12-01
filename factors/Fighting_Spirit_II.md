@@ -22,7 +22,7 @@ After this Kibo deals DMG, increases its ATK by 0.6%, up to 12%, for 16s.
   *Developer note (machine-translated): ATK - Break Toughness II — After dealing damage, ATK increases by 1.5% for 16s, up to a maximum of 30%*
   - then applies element `532042002`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): ATK increased by 1.5% for 16s, up to a maximum of 30%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -33,11 +33,11 @@ After this Kibo deals DMG, increases its ATK by 0.6%, up to 12%, for 16s.
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): ATK increased by 1.5% for 16s, up to a maximum of 30%*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 0.6%
 
   <details><summary>raw data</summary>
 
-  element `532042002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 20, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `532042002` (ConfigTChangePropertyElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 20, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

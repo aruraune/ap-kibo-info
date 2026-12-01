@@ -24,11 +24,11 @@ Increases this Kibo's ATK by 6% and HP by 1.5%.
 - **WDM_TAG_HEAVYATTACK set to** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Break II — Toughness Break +10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1500
 
   <details><summary>raw data</summary>
 
-  element `533056001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WDM_TAG_HEAVYATTACK, elementType ChangePropertyElement
+  element `533056001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

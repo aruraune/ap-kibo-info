@@ -23,11 +23,11 @@ Increases this Kibo's CRIT DMG by 10%.
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit DMG I — Crit DMG +10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1000
 
   <details><summary>raw data</summary>
 
-  element `533004001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `533004001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

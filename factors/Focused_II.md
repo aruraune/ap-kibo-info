@@ -23,7 +23,7 @@ After gaining a Mark, increases this Kibo's EX DMG by 23.4% for 15s. Does not st
   - condition 8 with param 41
   - then applies element `532054002`: **MASTERY +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): 532054 - Overlimit intensity increased*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -34,11 +34,11 @@ After gaining a Mark, increases this Kibo's EX DMG by 23.4% for 15s. Does not st
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 532054 - Overlimit intensity increased*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: 23.4%
 
   <details><summary>raw data</summary>
 
-  element `532054002` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+  element `532054002` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

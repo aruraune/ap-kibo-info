@@ -21,7 +21,7 @@ After gaining a Mark, increases this Kibo's EX DMG by 31.2% for 15s. Does not st
   - condition 8 with param 41
   - then applies element `532055002`: **MASTERY +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Overlimit damage bonus increased by 60% for 15s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -32,11 +32,11 @@ After gaining a Mark, increases this Kibo's EX DMG by 31.2% for 15s. Does not st
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Overlimit damage bonus increased by 60% for 15s*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: 31.2%
 
   <details><summary>raw data</summary>
 
-  element `532055002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+  element `532055002` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

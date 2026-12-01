@@ -19,11 +19,11 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor Effect - Kill - Fire Attribute DMG Bonus - X — Crimson*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53109603` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `53109603` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, combineNumber -1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -34,11 +34,11 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor Effect - Kill - Water Attribute DMG Bonus - X — Crimson*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53109604` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `53109604` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -49,11 +49,11 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 - **ICE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor Effect - Kill - Ice Attribute DMG Bonus - X — Crimson*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53109605` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID ICE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `53109605` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, combineNumber -1, attributeID ICE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -64,11 +64,11 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor Effect - Kill - Wind Attribute DMG Bonus - X — Crimson*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53109606` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID WIND_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `53109606` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, combineNumber -1, attributeID WIND_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -79,11 +79,11 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 - **WOOD_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor Effect - Kill - Wood Attribute DMG Bonus - X — Crimson*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53109607` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID WOOD_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `53109607` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, combineNumber -1, attributeID WOOD_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -94,11 +94,11 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 - **EARTH_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor effect - On kill - Earth damage bonus - X — Crimson*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53109608` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID EARTH_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `53109608` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, combineNumber -1, attributeID EARTH_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -109,11 +109,11 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor effect - On kill - Lightning damage bonus - X — Crimson*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53109609` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID ELEC_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `53109609` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, combineNumber -1, attributeID ELEC_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -124,11 +124,11 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor effect - On kill - Light damage bonus - X — Crimson*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53109610` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `53109610` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, combineNumber -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -139,11 +139,11 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 - **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor effect - On kill - Dark damage bonus - X — Crimson*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53109611` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID DARK_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `53109611` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, combineNumber -1, attributeID DARK_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -154,11 +154,11 @@ After defeating an enemy, reduces All Elemental DMG by 2.5%.
 - **NORMAL_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Factor effect - On kill - Non-elemental damage bonus - X — Crimson*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53109612` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `53109612` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, combineNumber -1, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

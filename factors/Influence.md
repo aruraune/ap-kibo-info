@@ -17,11 +17,11 @@ Increases allied Kibo Skill Cooldown Efficiency by 10% and Kibo Special Skill DM
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Whole team Kibo skill damage +3.0%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 300
 
   <details><summary>raw data</summary>
 
-  element `533805002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `533805002` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -32,11 +32,11 @@ Increases allied Kibo Skill Cooldown Efficiency by 10% and Kibo Special Skill DM
 - **CD_SKILL +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Whole team Kibo cooldown reduction +4.0%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -4%
 
   <details><summary>raw data</summary>
 
-  element `533805001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CD_SKILL, calculateType Percentage, elementType ChangePropertyElement
+  element `533805001` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID CD_SKILL, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

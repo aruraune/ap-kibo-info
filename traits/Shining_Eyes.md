@@ -17,11 +17,11 @@ Deals 14% more DMG to Dark enemies.
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Radiant Eye — Damage to dark-attribute enemies increased by 20%.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510122201` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, frequency 9999999, frequencyType CauseDmgCount, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
+  element `510122201` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, frequency 9999999, frequencyType CauseDmgCount, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

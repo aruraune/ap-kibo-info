@@ -23,11 +23,11 @@ Increases this Kibo's Healing Bonus by 15%.
 - **SHOOT_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Healing Bonus II — Healing Bonus +10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 0.1
 
   <details><summary>raw data</summary>
 
-  element `533074001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  element `533074001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

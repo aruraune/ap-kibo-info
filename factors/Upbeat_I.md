@@ -21,11 +21,11 @@ Increases all allies' ATK by 1%, CRIT Rate by 1%, and CRIT DMG by 1.5%.
 - **ATK +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Support - Pursuit Break I — All-team ATK +1%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1%
 
   <details><summary>raw data</summary>
 
-  element `532080001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Coexist, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `532080001` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Coexist, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -36,11 +36,11 @@ Increases all allies' ATK by 1%, CRIT Rate by 1%, and CRIT DMG by 1.5%.
 - **CRI flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Support - Pursuit Break I — All-team ATK crit +2%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 100
 
   <details><summary>raw data</summary>
 
-  element `532080002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Coexist, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `532080002` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Coexist, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -51,11 +51,11 @@ Increases all allies' ATK by 1%, CRIT Rate by 1%, and CRIT DMG by 1.5%.
 - **CRI_DMG flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Support - Pursuit Break I — All-team crit DMG +1.5%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 150
 
   <details><summary>raw data</summary>
 
-  element `532080003` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Coexist, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `532080003` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Coexist, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

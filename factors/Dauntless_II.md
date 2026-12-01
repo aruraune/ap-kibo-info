@@ -21,11 +21,11 @@ Increases this Kibo's Kibo Special Skill CRIT Rate by 8% and CRIT DMG by 17%.
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK - Break Edge II — [Class Factor] Skill Damage's Crit DMG increases by 40%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1700
 
   <details><summary>raw data</summary>
 
-  element `532048002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 6, frequency -1, frequencyType CauseDmgCount, attributeID CRI_DMG, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
+  element `532048002` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber 6, frequency -1, frequencyType CauseDmgCount, attributeID CRI_DMG, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -36,11 +36,11 @@ Increases this Kibo's Kibo Special Skill CRIT Rate by 8% and CRIT DMG by 17%.
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK - Break Edge II — [Class Factor] Skill Damage's Crit increases by 6%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 800
 
   <details><summary>raw data</summary>
 
-  element `532048001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 6, frequency -1, frequencyType CauseDmgCount, attributeID CRI, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
+  element `532048001` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber 6, frequency -1, frequencyType CauseDmgCount, attributeID CRI, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

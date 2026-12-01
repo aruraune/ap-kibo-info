@@ -77,30 +77,18 @@ Hits enemies multiple times for Dark DMG and increases all allies' CRIT DMG. Als
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -113,13 +101,7 @@ Hits enemies multiple times for Dark DMG and increases all allies' CRIT DMG. Als
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -132,17 +114,11 @@ Hits enemies multiple times for Dark DMG and increases all allies' CRIT DMG. Als
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -159,7 +135,7 @@ Hits enemies multiple times for Dark DMG and increases all allies' CRIT DMG. Als
 
   <details><summary>raw data</summary>
 
-  element `500557008` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID CRI_DMG, calculateType Percentage, elementType ChangePropertyElement
+  element `500557008` (ConfigTChangePropertyElementParams) · time 12000, combineType Cover, combineNumber 1, frequency 1, attributeID CRI_DMG, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 2074 `F_MIN(B,(source.CRI[4]*A)/10000+H)/10000`
 
@@ -178,13 +154,7 @@ Hits enemies multiple times for Dark DMG and increases all allies' CRIT DMG. Als
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Dark attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -197,17 +167,11 @@ Hits enemies multiple times for Dark DMG and increases all allies' CRIT DMG. Als
 - **None flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): All-attribute damage bonus*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 200 |
-  | 2 | -1 (as stored) | 200 |
-  | 3 | -1 (as stored) | 200 |
-  | 4 | -1 (as stored) | 200 |
-  | 5 | -1 (as stored) | 200 |
+  duration: -1 (as stored) · amount: 200 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `452` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, calculateType Extra, elementType ChangePropertyElement
+  element `452` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -245,13 +209,7 @@ Hits enemies multiple times for Dark DMG and increases all allies' CRIT DMG. Als
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Inky & Chalky self recovery*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
-  | 2 | none | 20% of current ATK[0] of self |
-  | 3 | none | 20% of current ATK[0] of self |
-  | 4 | none | 20% of current ATK[0] of self |
-  | 5 | none | 20% of current ATK[0] of self |
+  duration: none · damage: 20% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -374,17 +332,11 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
 - **Buff** · re-apply: block (阻挡)
   *Developer note (machine-translated): Curse - (Pet) Will-o'-Wisp - attach buff — For 6s, deal damage every second, then deal high damage at the end*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
-  | 2 | 6 s |
-  | 3 | 6 s |
-  | 4 | 6 s |
-  | 5 | 6 s |
+  duration: 6 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `509002148` (ConfigTBuffElementParams) · combineType Block, combineNumber 1, elementType BuffElement
+  element `509002148` (ConfigTBuffElementParams) · time 6000, combineType Block, combineNumber 1, elementType BuffElement
 
   </details>
 
@@ -392,13 +344,7 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
   *Developer note (machine-translated): Curse - (Pet) Will-o'-Wisp - trigger — Triggers once every 1s for 6s, dealing extra damage at the end*
   - then applies element `509002151`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Curse - (pet) Will-o'-Wisp - damage per-tick damage — Caster's 10% ATK*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
-  | 2 | 6 s |
-  | 3 | 6 s |
-  | 4 | 6 s |
-  | 5 | 6 s |
+  duration: 6 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -608,11 +554,11 @@ Increases all allies' CRIT Rate by 9.5%.
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ghostfire — Whole team crit rate +10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 950
 
   <details><summary>raw data</summary>
 
-  element `510131701` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `510131701` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

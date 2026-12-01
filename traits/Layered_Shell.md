@@ -18,7 +18,7 @@ While above 80% HP, reduces DMG Taken by 60%.
   *Developer note (machine-translated): Layered Keratin — When HP is above 80%, Damage Reduction increased by 200%.*
   - chance roll: formula 222 `IF(self.CURRENT_HEALTH/self.MAXHP[0]>Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]>8000/10000,1,0)`
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -29,11 +29,11 @@ While above 80% HP, reduces DMG Taken by 60%.
 - **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Layered Keratin — When HP is above 80%, Damage Reduction increased by 200%.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 6000
 
   <details><summary>raw data</summary>
 
-  element `510110901` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, checkType Away, elementType ChangePropertyElement
+  element `510110901` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, checkType Away, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -46,7 +46,7 @@ While above 80% HP, reduces DMG Taken by 60%.
   - chance roll: formula 222 `IF(self.CURRENT_HEALTH/self.MAXHP[0]>Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]>8000/10000,1,0)`
   - then applies element `510110901`: **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Layered Keratin — When HP is above 80%, Damage Reduction increased by 200%.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -59,7 +59,7 @@ While above 80% HP, reduces DMG Taken by 60%.
   - chance roll: formula 211 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<8000/10000,1,0)`
   - then applies element `510110904`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): When HP is above 80%, damage reduction increased by 200%.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -70,7 +70,7 @@ While above 80% HP, reduces DMG Taken by 60%.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): When HP is above 80%, damage reduction increased by 200%.*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 

@@ -23,7 +23,7 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Rams enemies and releases a field of lightning, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Arena - Discharge - Electric Shock*
 
-  duration: 1 · damage: none
+  duration: none · damage: 182% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,7 +90,7 @@ Rams enemies and releases a field of lightning, dealing Lightning DMG.
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive 1 - Discharge - pull*
 
-  duration: 1
+  duration: 0.2 s
 
   <details><summary>raw data</summary>
 
@@ -101,7 +101,7 @@ Rams enemies and releases a field of lightning, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Arena - Discharge - Final Shock*
 
-  duration: 1 · damage: none
+  duration: none · damage: 198% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -116,7 +116,7 @@ Rams enemies and releases a field of lightning, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Arena - Discharge - Current*
 
-  duration: 1 · damage: none
+  duration: none · damage: 23.6% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -131,7 +131,7 @@ Rams enemies and releases a field of lightning, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Arena - Discharge - Ball Lightning*
 
-  duration: 1 · damage: none
+  duration: none · damage: 93% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -165,7 +165,7 @@ Dealing DMG to enemies increases the Lightning DMG they take.
   *Developer note (machine-translated): Lightning resistance reduction — On hitting an enemy, reduces the enemy's Lightning elemental resistance for 10s;*
   - then applies element `510224902`: **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Lightning resistance reduced by 30%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -176,11 +176,11 @@ Dealing DMG to enemies increases the Lightning DMG they take.
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Lightning resistance reduced by 30%*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -2000
 
   <details><summary>raw data</summary>
 
-  element `510224902` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510224902` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

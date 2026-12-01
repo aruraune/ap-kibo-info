@@ -82,17 +82,11 @@ Attacks enemies for Fire DMG.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -157,30 +151,18 @@ Attacks enemies for Fire DMG.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -193,13 +175,7 @@ Attacks enemies for Fire DMG.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -473,13 +449,7 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Charge - Damage — 35% - Fire Attribute - Physical*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
-  | 2 | none | 35% of current ATK[0] of self |
-  | 3 | none | 35% of current ATK[0] of self |
-  | 4 | none | 35% of current ATK[0] of self |
-  | 5 | none | 35% of current ATK[0] of self |
+  duration: none · damage: 35% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -492,13 +462,7 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Explosive Strike - Additional Explosion — 35% - Fire Attribute - Physical*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
-  | 2 | none | 35% of current ATK[0] of self |
-  | 3 | none | 35% of current ATK[0] of self |
-  | 4 | none | 35% of current ATK[0] of self |
-  | 5 | none | 35% of current ATK[0] of self |
+  duration: none · damage: 35% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -592,11 +556,11 @@ Rushes forward, increasing this Kibo's Movement Speed by 15% for 5s.
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Mount] Speed-up buff effect — Effect playback only, no logic*
 
-  duration: 1
+  duration: 5 s
 
   <details><summary>raw data</summary>
 
-  element `500216016` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 5, elementType BuffElement
+  element `500216016` (ConfigTBuffElementParams) · time 5000, combineType Overlying, combineNumber 5, elementType BuffElement
 
   </details>
 
@@ -604,7 +568,7 @@ Rushes forward, increasing this Kibo's Movement Speed by 15% for 5s.
   *Developer note (machine-translated): [Mount] Effect playback trigger*
   - then applies element `500216018`: **SPEED_RATIO flat +** · re-apply: coexist (共存) — *Developer note (machine-translated): [Mount] - Leoburn - Effect playback*
 
-  duration: 1
+  duration: 5 s
 
   <details><summary>raw data</summary>
 
@@ -615,11 +579,11 @@ Rushes forward, increasing this Kibo's Movement Speed by 15% for 5s.
 - **SPEED_RATIO flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Mount] - Leoburn - Effect playback*
 
-  duration: 1 · amount: 0.81 s
+  duration: 0.81 s · amount: 0
 
   <details><summary>raw data</summary>
 
-  element `500216018` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 999, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
+  element `500216018` (ConfigTChangePropertyElementParams) · time 810, combineType Coexist, combineNumber 999, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -628,11 +592,11 @@ Rushes forward, increasing this Kibo's Movement Speed by 15% for 5s.
 - **SPEED_RATIO flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Mount]-attribute change-movement speed*
 
-  duration: 1 · amount: 5 s
+  duration: 5 s · amount: 1500
 
   <details><summary>raw data</summary>
 
-  element `500216014` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
+  element `500216014` (ConfigTChangePropertyElementParams) · time 5000, combineType Cover, combineNumber 1, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -643,11 +607,11 @@ Rushes forward, increasing this Kibo's Movement Speed by 15% for 5s.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -668,7 +632,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -755,7 +719,7 @@ Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG e
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>9000,1,0)` = **9.99%** chance
   - then applies element `14002`: **Dot Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Dot damage generic burn*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -768,13 +732,14 @@ Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG e
 - **Dot Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dot damage generic burn*
 
-  duration: 1 · damage: 16 s
+  duration: 16 s · damage per tick: 4% of current ATK[0] of self
+  ticks every 1 s
 
   <details><summary>raw data</summary>
 
-  element `14002` (ConfigTDotDamageElementParams) · maxCount -1, combineType Cover, combineNumber 1, snapshot True, exitBattleClear True, elementType DotDamageElement
+  element `14002` (ConfigTDotDamageElementParams) · maxCount -1, dotTimeType LoopTimeEvent, timeInterval 1000, time 16000, combineType Cover, combineNumber 1, snapshot True, exitBattleClear True, elementType DotDamageElement
 
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+  damage per tick: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
   </details>
 

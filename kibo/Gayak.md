@@ -83,30 +83,18 @@ Creates a field that increases DEF for allies in range. Grants all allies 1 Eart
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth Attribute Resonance - Main Body*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -119,17 +107,11 @@ Creates a field that increases DEF for allies in range. Grants all allies 1 Eart
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth break efficiency increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 60 |
-  | 2 | -1 (as stored) | 60 |
-  | 3 | -1 (as stored) | 60 |
-  | 4 | -1 (as stored) | 60 |
-  | 5 | -1 (as stored) | 60 |
+  duration: -1 (as stored) · amount: 60 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `654` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+  element `654` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -138,30 +120,18 @@ Creates a field that increases DEF for allies in range. Grants all allies 1 Eart
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -174,13 +144,7 @@ Creates a field that increases DEF for allies in range. Grants all allies 1 Eart
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -203,7 +167,7 @@ Creates a field that increases DEF for allies in range. Grants all allies 1 Eart
 
   <details><summary>raw data</summary>
 
-  element `500134008` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+  element `500134008` (ConfigTChangePropertyElementParams) · time 500, combineType Cover, combineNumber -1, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -232,7 +196,7 @@ Creates a field that increases DEF for allies in range. Grants all allies 1 Eart
 
   <details><summary>raw data</summary>
 
-  element `500134003` (ConfigTChangePropertyElementParams) · combineType Block, combineNumber -1, frequency 3, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `500134003` (ConfigTChangePropertyElementParams) · time 15000, combineType Block, combineNumber -1, frequency 3, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 2072 `F_MIN(B,(source.DEF[4]*A)/10000+H)/10000`
 
@@ -500,18 +464,18 @@ Stomps the ground, dealing up to {0} of ATK as Earth DMG to nearby enemies. Deal
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
-  element `512002` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512002` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Gayak Mount Skill Damage - vs. Gatherables*
 
-  duration: 1 · damage: none
+  duration: none · damage: 1800
 
   <details><summary>raw data</summary>
 
@@ -526,7 +490,7 @@ Stomps the ground, dealing up to {0} of ATK as Earth DMG to nearby enemies. Deal
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Gayak - Mount Skill Damage to Enemies — 70%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 152.7% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -557,7 +521,7 @@ Earth Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -642,11 +606,11 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **FIRE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fire damage taken increased 30% — Fire damage taken increased 30%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -600
 
   <details><summary>raw data</summary>
 
-  element `510110501` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110501` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -657,11 +621,11 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **WIND_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased 20% - Wind*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510110503` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WIND_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110503` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID WIND_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -672,11 +636,11 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Lightning damage taken increased 30%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -600
 
   <details><summary>raw data</summary>
 
-  element `510110502` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110502` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -687,11 +651,11 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **EARTH_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased by 20% - Earth*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510110504` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID EARTH_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110504` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID EARTH_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -700,11 +664,11 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **WOOD_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased by 20% - Wood*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510110505` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WOOD_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110505` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID WOOD_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -713,11 +677,11 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **ICE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased by 20% - Ice*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510110506` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110506` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -726,11 +690,11 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased by 20% - Water*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510110507` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110507` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -739,11 +703,11 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **LIGHT_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased by 20% - Light*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510110508` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110508` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -752,11 +716,11 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased by 20% - Dark*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510110509` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110509` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

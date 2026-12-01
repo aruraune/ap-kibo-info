@@ -23,7 +23,7 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Rams enemies and releases a field of lightning, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Discharge - Impact*
 
-  duration: 1 · damage: none
+  duration: none · damage: 122% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,7 +90,7 @@ Rams enemies and releases a field of lightning, dealing Lightning DMG.
 - **Consume Pack** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive 1 - Discharge - mark consumption*
 
-  duration: 1
+  duration: none
 
   <details><summary>raw data</summary>
 
@@ -101,18 +101,18 @@ Rams enemies and releases a field of lightning, dealing Lightning DMG.
 - **Buff** · re-apply: coexist (共存)
   *Developer note (machine-translated): Lightning-attribute overdrive*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
-  element `299` (ConfigTBuffElementParams) · combineType Coexist, elementType BuffElement
+  element `299` (ConfigTBuffElementParams) · time 100, combineType Coexist, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Lightning-attribute overdrive damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000`
 
   <details><summary>raw data</summary>
 
@@ -125,7 +125,7 @@ Rams enemies and releases a field of lightning, dealing Lightning DMG.
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Lightning-attribute overdrive*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
@@ -136,11 +136,11 @@ Rams enemies and releases a field of lightning, dealing Lightning DMG.
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Lightning-attribute overdrive defense percentage penetration*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: `source.CONSUME_PACK_ELEMENT_COUNT [250]*30`
 
   <details><summary>raw data</summary>
 
-  element `293` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+  element `293` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, combineNumber 1, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
 
@@ -149,7 +149,7 @@ Rams enemies and releases a field of lightning, dealing Lightning DMG.
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive 1 - Discharge - pull*
 
-  duration: 1
+  duration: 0.2 s
 
   <details><summary>raw data</summary>
 
@@ -160,7 +160,7 @@ Rams enemies and releases a field of lightning, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Discharge - Final Impact*
 
-  duration: 1 · damage: none
+  duration: none · damage: 198% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -195,7 +195,7 @@ Dealing DMG to enemies increases the Lightning DMG they take.
   *Developer note (machine-translated): Lightning resistance reduction — On hitting an enemy, reduces the enemy's Lightning elemental resistance for 10s;*
   - then applies element `510224902`: **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Lightning resistance reduced by 30%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -206,11 +206,11 @@ Dealing DMG to enemies increases the Lightning DMG they take.
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Lightning resistance reduced by 30%*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -2000
 
   <details><summary>raw data</summary>
 
-  element `510224902` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510224902` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

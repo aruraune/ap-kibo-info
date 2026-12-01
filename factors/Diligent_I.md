@@ -23,11 +23,11 @@ Increases this Kibo's DEF by 5%.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Stalwart I — DEF +5%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 5%
 
   <details><summary>raw data</summary>
 
-  element `533016001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `533016001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

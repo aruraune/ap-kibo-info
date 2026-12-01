@@ -23,7 +23,7 @@ Increases this Kibo's DEF Penetration by 21%.
 - **PERPIERCING set to** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): DEF Penetration +15%*
 
-  duration: 1 · amount: none
+  duration: none · amount: 1500
 
   <details><summary>raw data</summary>
 

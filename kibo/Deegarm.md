@@ -206,13 +206,7 @@ Summons Eye in the Mist at the enemy's location. It continuously draws in nearby
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Mist Eye - damage — 35% - Dark attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
-  | 2 | none | 35% of current ATK[0] of self |
-  | 3 | none | 35% of current ATK[0] of self |
-  | 4 | none | 35% of current ATK[0] of self |
-  | 5 | none | 35% of current ATK[0] of self |
+  duration: none · damage: 35% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 

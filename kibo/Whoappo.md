@@ -76,51 +76,33 @@ Continuously heals nearby allies and increases their Movement Speed.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Windfluff Guard buff integrated buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
-  | 2 | 16 s |
-  | 3 | 16 s |
-  | 4 | 16 s |
-  | 5 | 16 s |
+  duration: 16 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500358001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500358001` (ConfigTBuffElementParams) · time 16000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **SPEED_RATIO flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Movement speed increased 3 — Movement speed increased [20%], lasts 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 1000 |
-  | 2 | 16 s | 1000 |
-  | 3 | 16 s | 1000 |
-  | 4 | 16 s | 1000 |
-  | 5 | 16 s | 1000 |
+  duration: 16 s · amount: 1000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `540084` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 10, attributeID SPEED_RATIO, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `540084` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, combineNumber 10, attributeID SPEED_RATIO, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -158,30 +140,18 @@ Continuously heals nearby allies and increases their Movement Speed.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -194,13 +164,7 @@ Continuously heals nearby allies and increases their Movement Speed.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -404,22 +368,22 @@ Rides the wind, increasing this Kibo's Movement Speed by 15% and reducing Fullne
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Mount skill speed boost integrated*
 
-  duration: 1
+  duration: 15 s
 
   <details><summary>raw data</summary>
 
-  element `500358008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500358008` (ConfigTBuffElementParams) · time 15000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **SPEED_RATIO flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Mount skill speed boost*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1500
 
   <details><summary>raw data</summary>
 
-  element `500358009` (ConfigTChangePropertyElementParams) · combineType Cover, frequency 1, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
+  element `500358009` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, frequency 1, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -428,11 +392,11 @@ Rides the wind, increasing this Kibo's Movement Speed by 15% and reducing Fullne
 - **MOUNT_MOVECOST_RUN +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Mount skill reduce satiety consumption*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -50%
 
   <details><summary>raw data</summary>
 
-  element `500358012` (ConfigTChangePropertyElementParams) · combineType Cover, frequency 1, attributeID MOUNT_MOVECOST_RUN, calculateType Percentage, elementType ChangePropertyElement
+  element `500358012` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, frequency 1, attributeID MOUNT_MOVECOST_RUN, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -441,11 +405,11 @@ Rides the wind, increasing this Kibo's Movement Speed by 15% and reducing Fullne
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -518,7 +482,7 @@ Wood Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -575,11 +539,11 @@ Increases all allies' Healing Received by 14%.
 - **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fluff Fluff Fluff — All team healing received increased by 14%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510140201` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  element `510140201` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

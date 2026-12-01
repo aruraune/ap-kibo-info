@@ -23,7 +23,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Final] Fireball-Damage — 20% - Fire attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -36,7 +36,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Scatter - damage — 17%-Fire attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 17% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -49,11 +49,11 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn buff*
 
-  duration: 1
+  duration: 6 s
 
   <details><summary>raw data</summary>
 
-  element `51000117` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 3, elementType BuffElement
+  element `51000117` (ConfigTBuffElementParams) · time 6000, combineType Overlying, combineNumber 3, elementType BuffElement
 
   </details>
 
@@ -61,7 +61,7 @@ Launches a small homing Fireball that deals Fire DMG.
   *Developer note (machine-translated): [Final] Flame Scatter - Burn - Damage Trigger — Triggers every 0.5s*
   - then applies element `51000108`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
-  duration: 1
+  duration: 6 s
 
   <details><summary>raw data</summary>
 
@@ -72,7 +72,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
-  duration: 1 · damage: none
+  duration: none · damage: 10% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -105,7 +105,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -118,7 +118,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Barrage - Damage — 35% - fire attribute - magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -149,11 +149,11 @@ Increases own Fire DMG dealt. Then fires a spread of flame feathers, dealing Fir
 - **SPGETUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Add Energy Regen Effect — Energy Regen Efficiency increased by 40%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `500058011` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `500058011` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 3, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -164,18 +164,18 @@ Increases own Fire DMG dealt. Then fires a spread of flame feathers, dealing Fir
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -188,7 +188,7 @@ Increases own Fire DMG dealt. Then fires a spread of flame feathers, dealing Fir
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -201,11 +201,11 @@ Increases own Fire DMG dealt. Then fires a spread of flame feathers, dealing Fir
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fire Element Damage Bonus increased by 2 — Fire Element Damage increased by [18%], lasts 8s*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `500058012` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `500058012` (ConfigTChangePropertyElementParams) · time 8000, combineType Cover, combineNumber 1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -216,7 +216,7 @@ Increases own Fire DMG dealt. Then fires a spread of flame feathers, dealing Fir
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Salamand - Exclusive 1 - Fire Feather Arrow — 54%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 70% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -249,11 +249,11 @@ Reduces this Kibo's DEF and increases DMG dealt by its Kibo Special Skill.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Salamand - Passive — Defense reduced by 10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -10%
 
   <details><summary>raw data</summary>
 
-  element `510200582` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `510200582` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -264,11 +264,11 @@ Reduces this Kibo's DEF and increases DMG dealt by its Kibo Special Skill.
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Salamand - Passive — Skill Damage Increase*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510200583` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510200583` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -281,7 +281,7 @@ Reduces this Kibo's DEF and increases DMG dealt by its Kibo Special Skill.
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[500058011]>2,10000,0)`
   - then applies element `510200585`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Flame Plume Dragon - max passive stacks display*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -292,10 +292,10 @@ Reduces this Kibo's DEF and increases DMG dealt by its Kibo Special Skill.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Flame Plume Dragon - max passive stacks display*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `510200585` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510200585` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>

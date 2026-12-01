@@ -19,11 +19,11 @@ Increases all allies' Healing Received by 20%. Does not stack.
 - **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Divine Blessing of Abundance — Whole team's healing received increases by 10%;*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `536012001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  element `536012001` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

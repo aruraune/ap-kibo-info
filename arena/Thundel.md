@@ -23,7 +23,7 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Expands a ring of lightning, dealing Lightning DMG to nearby enemies. Then chang
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Thundel - exclusive 2 - damage — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 177% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,7 +90,7 @@ Expands a ring of lightning, dealing Lightning DMG to nearby enemies. Then chang
 - **Weather Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Weather Control - Thunder Sky*
 
-  duration: 1
+  duration: 30 s
 
   <details><summary>raw data</summary>
 
@@ -114,7 +114,7 @@ While on-field, increases Energy Recovery Efficiency of allied Lightning Kibo on
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -125,11 +125,11 @@ While on-field, increases Energy Recovery Efficiency of allied Lightning Kibo on
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -139,7 +139,7 @@ While on-field, increases Energy Recovery Efficiency of allied Lightning Kibo on
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -150,7 +150,7 @@ While on-field, increases Energy Recovery Efficiency of allied Lightning Kibo on
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -163,7 +163,7 @@ While on-field, increases Energy Recovery Efficiency of allied Lightning Kibo on
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Electric Spirit Idol - Energy Overflow - death trigger — All allied Thunder Kibo recover 300 energy*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -174,7 +174,7 @@ While on-field, increases Energy Recovery Efficiency of allied Lightning Kibo on
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Electric Spirit Idol - increased Thunder attribute energy refund*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -185,7 +185,7 @@ While on-field, increases Energy Recovery Efficiency of allied Lightning Kibo on
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Electric Spirit Idol - Energy Overflow - death energy refund — Instantly gain 300 energy*
 
-  duration: 1 · cooldown change (SetCoolDown): none
+  duration: none · cooldown change (SetCoolDown): 30000%
 
   <details><summary>raw data</summary>
 

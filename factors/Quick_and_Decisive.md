@@ -19,11 +19,11 @@ Increases this Kibo's Skill Cooldown Efficiency by 10% and Energy Recovery Effic
 - **SPGETUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Energy recovery increased — Purple*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1100
 
   <details><summary>raw data</summary>
 
-  element `533809002` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `533809002` (ConfigTChangePropertyElementParams) · time -1, combineType Coexist, combineNumber -1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -32,11 +32,11 @@ Increases this Kibo's Skill Cooldown Efficiency by 10% and Energy Recovery Effic
 - **CD_SKILL flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Cooldown reduction +2.6% — Purple*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -0.1
 
   <details><summary>raw data</summary>
 
-  element `533809001` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID CD_SKILL, calculateType Extra, elementType ChangePropertyElement
+  element `533809001` (ConfigTChangePropertyElementParams) · time -1, combineType Coexist, combineNumber -1, attributeID CD_SKILL, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

@@ -64,30 +64,18 @@ Attacks enemies for Wind DMG and increases this Kibo's and partner CRIT Rate. Af
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -100,13 +88,7 @@ Attacks enemies for Wind DMG and increases this Kibo's and partner CRIT Rate. Af
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -119,51 +101,33 @@ Attacks enemies for Wind DMG and increases this Kibo's and partner CRIT Rate. Af
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Wingriff - Holy Light enhancement*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 30 s |
-  | 2 | 30 s |
-  | 3 | 30 s |
-  | 4 | 30 s |
-  | 5 | 30 s |
+  duration: 30 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500056002` (ConfigTBuffElementParams) · combineType Cover, combineNumber 1, elementType BuffElement
+  element `500056002` (ConfigTBuffElementParams) · time 30000, combineType Cover, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit rate up 3 — Crit rate up [5%], lasts 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 500 |
-  | 2 | 16 s | 500 |
-  | 3 | 16 s | 500 |
-  | 4 | 16 s | 500 |
-  | 5 | 16 s | 500 |
+  duration: 16 s · amount: 500 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `540013` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `540013` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 11 `A`
 
@@ -240,7 +204,7 @@ Attacks enemies for Wind DMG and increases this Kibo's and partner CRIT Rate. Af
 
   <details><summary>raw data</summary>
 
-  element `500056014` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `500056014` (ConfigTChangePropertyElementParams) · time 30000, combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 11 `A`
 
@@ -483,18 +447,18 @@ Fires a barrage of feathers forward, dealing {0} of ATK as Wind DMG per 1 feathe
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Consume 1 stack of Wind Attunement to trigger Overlimit intensity increase Large — Wind*
 
-  duration: 1
+  duration: none
 
   <details><summary>raw data</summary>
 
@@ -505,7 +469,7 @@ Fires a barrage of feathers forward, dealing {0} of ATK as Wind DMG per 1 feathe
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Mount] Wing Attack - Bullet Damage — Wind attribute damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 32.6% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -520,7 +484,7 @@ Fires a barrage of feathers forward, dealing {0} of ATK as Wind DMG per 1 feathe
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Mount] Wing Attack - Storm Damage — Wind attribute damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 48.9% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -535,7 +499,7 @@ Fires a barrage of feathers forward, dealing {0} of ATK as Wind DMG per 1 feathe
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wing Attack - bullet damage — Wind attribute damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -548,11 +512,11 @@ Fires a barrage of feathers forward, dealing {0} of ATK as Wind DMG per 1 feathe
 - **WIND_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wind element resistance decreased 2 — Wind resistance decreased by [9.0%], lasting 16s*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: -900
 
   <details><summary>raw data</summary>
 
-  element `540057` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WIND_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `540057` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID WIND_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -561,7 +525,7 @@ Fires a barrage of feathers forward, dealing {0} of ATK as Wind DMG per 1 feathe
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Wing Attack - Storm damage — Wind attribute damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -646,7 +610,7 @@ Light Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -704,7 +668,7 @@ When using a Kibo Special Skill, increases this Kibo's DEF Penetration by 18% fo
   *Developer note (machine-translated): Sky Lord — When using a skill, increase own defense penetration by 30%, lasting 16s*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -733,7 +697,7 @@ After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and part
   - then applies element `510132202`: **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Self and partner gain minor Wind damage increase for 8s;*
   - then applies element `510132202`: **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Self and partner gain minor Wind damage increase for 8s;*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -744,11 +708,11 @@ After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and part
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Self and partner gain minor Wind damage increase for 8s;*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: 900
 
   <details><summary>raw data</summary>
 
-  element `510132202` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510132202` (ConfigTChangePropertyElementParams) · maxCount -1, time 8000, combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

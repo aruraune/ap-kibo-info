@@ -23,7 +23,7 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Fireball (Dark) - damage — 20% - Dark - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame bullet (Dark attribute) - damage — 160%-Dark attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Repeatedly pounces on enemies and slams them, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Owlnighter Night Cat Owl Shadow Slam Damage — 257%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 247% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,7 +90,7 @@ Repeatedly pounces on enemies and slams them, dealing Dark DMG.
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Owlnighter - Knockback*
 
-  duration: 1
+  duration: 0.25 s
 
   <details><summary>raw data</summary>
 
@@ -101,7 +101,7 @@ Repeatedly pounces on enemies and slams them, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Owlnighter Night Cat Owl Shadow Slam Finishing Follow-up — 257%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 18% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -129,7 +129,7 @@ While on-field, increases CRIT Rate of allied Kibo on the field. While off-field
   *Developer note (machine-translated): [Arena] While On Field, Allied Kibo Crit Rate Increased*
   - then applies element `510355002`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Nightfall — On-field Kibo Crit Increased*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -140,22 +140,22 @@ While on-field, increases CRIT Rate of allied Kibo on the field. While off-field
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Nightfall — On-field Kibo Crit Increased*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
-  element `510355002` (ConfigTBuffElementParams) · combineType Cover, combineNumber 1, frequency 1, elementType BuffElement
+  element `510355002` (ConfigTBuffElementParams) · time 1000, combineType Cover, combineNumber 1, frequency 1, elementType BuffElement
 
   </details>
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Nightfall - All Kibo Crit Rate +20%*
 
-  duration: 1 · amount: 1 s
+  duration: 1 s · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510355001` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `510355001` (ConfigTChangePropertyElementParams) · time 1000, combineType Cover, combineNumber 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -166,11 +166,11 @@ While on-field, increases CRIT Rate of allied Kibo on the field. While off-field
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

@@ -23,7 +23,7 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Slams the ground, dealing Lightning DMG to enemies and granting this Kibo a shie
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Raikaumo - Exclusive 1 - Thunderfall Power stomp damage — 60%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 256% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,7 +90,7 @@ Slams the ground, dealing Lightning DMG to enemies and granting this Kibo a shie
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Raikaumo - knockback*
 
-  duration: 1
+  duration: 0.25 s
 
   <details><summary>raw data</summary>
 
@@ -101,7 +101,7 @@ Slams the ground, dealing Lightning DMG to enemies and granting this Kibo a shie
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Raikaumo] Exclusive - Self shield — 10% max HP*
 
-  duration: 1 · shield: 10 s
+  duration: 10 s · shield: 10% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 
@@ -118,7 +118,7 @@ Slams the ground, dealing Lightning DMG to enemies and granting this Kibo a shie
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Raikaumo - Exclusive 1 - Thunderfall Power bullet damage — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 60% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -133,7 +133,7 @@ Slams the ground, dealing Lightning DMG to enemies and granting this Kibo a shie
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Raikaumo - Exclusive 1 - Thunderfall Power bullet damage — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -146,11 +146,11 @@ Slams the ground, dealing Lightning DMG to enemies and granting this Kibo a shie
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Raikaumo - Exclusive 1 - Thunderfall Power attack buff — 16*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: 10%
 
   <details><summary>raw data</summary>
 
-  element `500082008` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `500082008` (ConfigTChangePropertyElementParams) · time 8000, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -161,11 +161,11 @@ Slams the ground, dealing Lightning DMG to enemies and granting this Kibo a shie
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Thunder element damage bonus increased — 20%, 16s*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `500082009` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `500082009` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -194,11 +194,11 @@ Increases this Kibo's Max HP. Increases this Kibo's CRIT Rate each time it takes
 - **MAXHP +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Raikaumo - HP increased — 10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 10%
 
   <details><summary>raw data</summary>
 
-  element `510200821` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  element `510200821` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -210,7 +210,7 @@ Increases this Kibo's Max HP. Increases this Kibo's CRIT Rate each time it takes
   *Developer note (machine-translated): [Arena] Raikaumo - on hit trigger — Each stack adds 2% crit*
   - then applies element `510200823`: **CRI flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Thunder Crown - Crit rate increased 2%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -221,11 +221,11 @@ Increases this Kibo's Max HP. Increases this Kibo's CRIT Rate each time it takes
 - **CRI flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Thunder Crown - Crit rate increased 2%*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 200
 
   <details><summary>raw data</summary>
 
-  element `510200823` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `510200823` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Overlying, combineNumber 10, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -236,11 +236,11 @@ Increases this Kibo's Max HP. Increases this Kibo's CRIT Rate each time it takes
 - **CRI_DMG flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Thunder Crown - Crit damage increased 1%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 400
 
   <details><summary>raw data</summary>
 
-  element `510200824` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 12, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `510200824` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 12, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

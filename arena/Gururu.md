@@ -23,7 +23,7 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Fireball (Dark) - damage — 20% - Dark - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame bullet (Dark attribute) - damage — 160%-Dark attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Deals Dark DMG to nearby enemies and Taunts them, then increases this Kibo's DEF
 - **Control** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Gururu - Taunt, lasting 5s — 5s*
 
-  duration: 1
+  duration: 6 s
 
   <details><summary>raw data</summary>
 
@@ -88,7 +88,7 @@ Deals Dark DMG to nearby enemies and Taunts them, then increases this Kibo's DEF
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Pet Gururu Gurgle Gas Damage — 95%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 162% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -103,11 +103,11 @@ Deals Dark DMG to nearby enemies and Taunts them, then increases this Kibo's DEF
 - **DEF +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Gururu-Self Defense Increase — 10%*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 10%
 
   <details><summary>raw data</summary>
 
-  element `500213011` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `500213011` (ConfigTChangePropertyElementParams) · time 16000, combineType Overlying, combineNumber 3, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -132,7 +132,7 @@ When taking DMG, has a chance to inflict "Corrosion" on nearby enemies. "Corrosi
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>7000,1,0)` = **29.99%** chance
   - then applies element `500360317`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Corrosion — Within 10s, deals 0.4% max HP damage per second, 20% of which is true damage*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -143,11 +143,11 @@ When taking DMG, has a chance to inflict "Corrosion" on nearby enemies. "Corrosi
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Corrosion — Within 10s, deals 0.4% max HP damage per second, 20% of which is true damage*
 
-  duration: 1
+  duration: 10 s
 
   <details><summary>raw data</summary>
 
-  element `500360317` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 20, elementType BuffElement
+  element `500360317` (ConfigTBuffElementParams) · time 10000, combineType Overlying, combineNumber 20, elementType BuffElement
 
   </details>
 
@@ -156,7 +156,7 @@ When taking DMG, has a chance to inflict "Corrosion" on nearby enemies. "Corrosi
   - then applies element `500360321`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Corrosion damage - non-true damage — Damage of 0.32% max HP*
   - then applies element `500360322`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Corrosion damage - true damage — True damage of 0.08% max HP*
 
-  duration: 1
+  duration: 114.514 s
 
   <details><summary>raw data</summary>
 
@@ -167,7 +167,7 @@ When taking DMG, has a chance to inflict "Corrosion" on nearby enemies. "Corrosi
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - non-true damage — Damage of 0.32% max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*32/10000`
 
   <details><summary>raw data</summary>
 
@@ -180,7 +180,7 @@ When taking DMG, has a chance to inflict "Corrosion" on nearby enemies. "Corrosi
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - true damage — True damage of 0.08% max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*8/10000`
 
   <details><summary>raw data</summary>
 

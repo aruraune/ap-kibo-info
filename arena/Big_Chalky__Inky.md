@@ -23,7 +23,7 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Fireball (Dark) - damage — 20% - Dark - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame bullet (Dark attribute) - damage — 160%-Dark attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Deals Dark DMG to nearby enemies multiple times and restores HP to allied Kibo.
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Big Chalky & Inky - healing aura*
 
-  duration: 1
+  duration: 0.5 s
 
   <details><summary>raw data</summary>
 
@@ -86,7 +86,7 @@ Deals Dark DMG to nearby enemies multiple times and restores HP to allied Kibo.
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Big Chalky & Inky damage — 34%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 60% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -101,7 +101,7 @@ Deals Dark DMG to nearby enemies multiple times and restores HP to allied Kibo.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Default heal - effect version — 25%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 30% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -128,7 +128,7 @@ While on-field, grants a shield when an allied Kibo at full HP receives healing.
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Big Chalky & Inky - healing plus shield when at full HP*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -140,7 +140,7 @@ While on-field, grants a shield when an allied Kibo at full HP receives healing.
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -151,11 +151,11 @@ While on-field, grants a shield when an allied Kibo at full HP receives healing.
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -165,7 +165,7 @@ While on-field, grants a shield when an allied Kibo at full HP receives healing.
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -176,7 +176,7 @@ While on-field, grants a shield when an allied Kibo at full HP receives healing.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -189,7 +189,7 @@ While on-field, grants a shield when an allied Kibo at full HP receives healing.
 - **Shield** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Big Chalky & Inky - heal overflow shield — 3% shield*
 
-  duration: 1 · shield: 10 s
+  duration: 10 s · shield: 7% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 

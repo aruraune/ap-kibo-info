@@ -105,19 +105,14 @@ Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 
 - **Dot Damage** · re-apply: stack (叠加)
   *Developer note (machine-translated): Dot Damage Universal Bleed*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
-  | 2 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
-  | 3 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
-  | 4 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
-  | 5 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
+  duration: 30 s · damage per tick: `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` (all levels)
+  ticks every 1 s
 
   <details><summary>raw data</summary>
 
-  element `14003` (ConfigTDotDamageElementParams) · maxCount -1, combineType Overlying, combineNumber 3, snapshot True, exitBattleClear True, elementType DotDamageElement
+  element `14003` (ConfigTDotDamageElementParams) · maxCount -1, dotTimeType LoopTimeEvent, timeInterval 1000, time 30000, combineType Overlying, combineNumber 3, snapshot True, exitBattleClear True, elementType DotDamageElement
 
-  damage: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
+  damage per tick: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
 
   </details>
 
@@ -211,13 +206,7 @@ Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth Attribute Resonance - Main Body*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -230,17 +219,11 @@ Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth break efficiency increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 60 |
-  | 2 | -1 (as stored) | 60 |
-  | 3 | -1 (as stored) | 60 |
-  | 4 | -1 (as stored) | 60 |
-  | 5 | -1 (as stored) | 60 |
+  duration: -1 (as stored) · amount: 60 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `654` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+  element `654` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -249,30 +232,18 @@ Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -285,13 +256,7 @@ Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -304,13 +269,7 @@ Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Rock Tenacity Slash - Damage — 35% - Earth Attribute - Physical*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
-  | 2 | none | 35% of current ATK[0] of self |
-  | 3 | none | 35% of current ATK[0] of self |
-  | 4 | none | 35% of current ATK[0] of self |
-  | 5 | none | 35% of current ATK[0] of self |
+  duration: none · damage: 35% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -323,13 +282,7 @@ Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Rock Spike - Damage — 35% - Earth Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
-  | 2 | none | 35% of current ATK[0] of self |
-  | 3 | none | 35% of current ATK[0] of self |
-  | 4 | none | 35% of current ATK[0] of self |
-  | 5 | none | 35% of current ATK[0] of self |
+  duration: none · damage: 35% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -539,7 +492,7 @@ Earth Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -626,7 +579,7 @@ When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-e
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>8000,1,0)` = **19.99%** chance
   - then applies element `510120402`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): 20% chance to deal additional 10% ATK non-elemental damage*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -637,7 +590,7 @@ When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-e
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 20% chance to deal additional 10% ATK non-elemental damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 46% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 

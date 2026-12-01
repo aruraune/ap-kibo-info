@@ -23,7 +23,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flying Leaf - damage — 20% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -56,7 +56,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -69,7 +69,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Energy Orb Rework - damage — 12.5% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 12.5% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -100,11 +100,11 @@ Creates a beam of Wood energy at the target location, dealing Wood DMG to nearby
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Skill damage increased by 30%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2500
 
   <details><summary>raw data</summary>
 
-  element `500259016` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `500259016` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 3, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -115,7 +115,7 @@ Creates a beam of Wood energy at the target location, dealing Wood DMG to nearby
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive skill switched to lv3 — Permanent*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -126,7 +126,7 @@ Creates a beam of Wood energy at the target location, dealing Wood DMG to nearby
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flattail - Exclusive 1 - Flower Word Falling Star — 391% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 260% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -141,7 +141,7 @@ Creates a beam of Wood energy at the target location, dealing Wood DMG to nearby
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Luo Crown Spirit Fox arena ultimate immune to damage — Prevent taking two hits*
 
-  duration: 1
+  duration: 2 s
 
   <details><summary>raw data</summary>
 
@@ -154,11 +154,11 @@ Creates a beam of Wood energy at the target location, dealing Wood DMG to nearby
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Special skill damage increased by 40%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 4000
 
   <details><summary>raw data</summary>
 
-  element `500260023` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 6, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `500260023` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 6, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -167,7 +167,7 @@ Creates a beam of Wood energy at the target location, dealing Wood DMG to nearby
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive skill switched to lv3 — Permanent*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -178,7 +178,7 @@ Creates a beam of Wood energy at the target location, dealing Wood DMG to nearby
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive skill switched to lv4 — Permanent*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -207,7 +207,7 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Luo Crown Spirit Fox - Unity Aura*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -218,11 +218,11 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unity - Attack buff effect — Attack increased by 10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 10%
 
   <details><summary>raw data</summary>
 
-  element `510202603` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510202603` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -233,11 +233,11 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
 - **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unity - Healing received buff effect — Healing received increased by 14%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 0.15
 
   <details><summary>raw data</summary>
 
-  element `510202605` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  element `510202605` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

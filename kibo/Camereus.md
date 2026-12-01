@@ -76,17 +76,11 @@ Taunts nearby enemies. Restores this Kibo's HP each time it takes DMG.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -94,13 +88,7 @@ Taunts nearby enemies. Restores this Kibo's HP each time it takes DMG.
   *Developer note (machine-translated): Leaf-Crown Camel Hit Trigger — Heal on Hit*
   - then applies element `500035032`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Leafcrown Camel heals on being hit*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
-  | 2 | 10 s |
-  | 3 | 10 s |
-  | 4 | 10 s |
-  | 5 | 10 s |
+  duration: 10 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -140,13 +128,7 @@ Taunts nearby enemies. Restores this Kibo's HP each time it takes DMG.
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive - Taunt — 10s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
-  | 2 | 10 s |
-  | 3 | 10 s |
-  | 4 | 10 s |
-  | 5 | 10 s |
+  duration: 10 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -159,30 +141,18 @@ Taunts nearby enemies. Restores this Kibo's HP each time it takes DMG.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -195,13 +165,7 @@ Taunts nearby enemies. Restores this Kibo's HP each time it takes DMG.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -243,17 +207,11 @@ Taunts nearby enemies. Restores this Kibo's HP each time it takes DMG.
 - **MDEF +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Magic defense increased 30% for 10s — Leafcrown Camel exclusive 1*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 3% |
-  | 2 | 10 s | 3% |
-  | 3 | 10 s | 3% |
-  | 4 | 10 s | 3% |
-  | 5 | 10 s | 3% |
+  duration: 10 s · amount: 3% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500035023` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID MDEF, calculateType Percentage, elementType ChangePropertyElement
+  element `500035023` (ConfigTChangePropertyElementParams) · time 10000, combineType Coexist, combineNumber -1, attributeID MDEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -468,18 +426,18 @@ Stomps the ground, dealing {0} of ATK as Wood DMG to nearby enemies. Deals 1200 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
-  element `512002` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512002` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Leafcrown Camel - Mount skill damage to enemies — 70%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 122.2% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -494,7 +452,7 @@ Stomps the ground, dealing {0} of ATK as Wood DMG to nearby enemies. Deals 1200 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Leaf-Crown Camel - Mount Skill: Gathering Damage — 70%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 100
 
   <details><summary>raw data</summary>
 
@@ -529,7 +487,7 @@ Wood Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -617,11 +575,11 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **FIRE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fire damage taken increased 30% — Fire damage taken increased 30%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -600
 
   <details><summary>raw data</summary>
 
-  element `510110501` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110501` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -632,11 +590,11 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **WIND_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased 20% - Wind*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510110503` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WIND_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110503` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID WIND_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -647,11 +605,11 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Lightning damage taken increased 30%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -600
 
   <details><summary>raw data</summary>
 
-  element `510110502` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110502` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -662,11 +620,11 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **EARTH_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased by 20% - Earth*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510110504` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID EARTH_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110504` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID EARTH_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -675,11 +633,11 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **WOOD_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased by 20% - Wood*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510110505` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WOOD_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110505` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID WOOD_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -688,11 +646,11 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **ICE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased by 20% - Ice*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510110506` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110506` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -701,11 +659,11 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased by 20% - Water*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510110507` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110507` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -714,11 +672,11 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **LIGHT_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased by 20% - Light*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510110508` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110508` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -727,11 +685,11 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Other damage reduction increased by 20% - Dark*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510110509` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110509` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

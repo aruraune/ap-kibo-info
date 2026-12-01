@@ -19,11 +19,11 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 - **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Factor effect - hit - fire attribute damage bonus - X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -50
 
   <details><summary>raw data</summary>
 
-  element `53101903` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `53101903` (ConfigTChangePropertyElementParams) · time 8000, combineType Overlying, combineNumber 5, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -34,11 +34,11 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 - **WATER_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Factor effect - hit - water attribute damage bonus - X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -50
 
   <details><summary>raw data</summary>
 
-  element `53101904` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `53101904` (ConfigTChangePropertyElementParams) · time 8000, combineType Overlying, combineNumber 5, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -49,11 +49,11 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 - **ICE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Factor effect - hit - ice attribute damage bonus - X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -50
 
   <details><summary>raw data</summary>
 
-  element `53101905` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `53101905` (ConfigTChangePropertyElementParams) · time 8000, combineType Overlying, combineNumber 5, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -64,11 +64,11 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 - **WIND_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Factor effect - hit - wind attribute damage bonus - X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -50
 
   <details><summary>raw data</summary>
 
-  element `53101906` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `53101906` (ConfigTChangePropertyElementParams) · time 8000, combineType Overlying, combineNumber 5, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -79,11 +79,11 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 - **WOOD_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Factor effect - hit - wood attribute damage bonus - X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -50
 
   <details><summary>raw data</summary>
 
-  element `53101907` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `53101907` (ConfigTChangePropertyElementParams) · time 8000, combineType Overlying, combineNumber 5, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -94,11 +94,11 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 - **EARTH_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Factor effect - hit - earth attribute damage bonus - X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -50
 
   <details><summary>raw data</summary>
 
-  element `53101908` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `53101908` (ConfigTChangePropertyElementParams) · time 8000, combineType Overlying, combineNumber 5, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -109,11 +109,11 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 - **ELEC_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Factor effect-Hit-Lightning damage bonus-X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -50
 
   <details><summary>raw data</summary>
 
-  element `53101909` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `53101909` (ConfigTChangePropertyElementParams) · time 8000, combineType Overlying, combineNumber 5, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -124,11 +124,11 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Factor effect-Hit-Light damage bonus-X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -50
 
   <details><summary>raw data</summary>
 
-  element `53101910` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `53101910` (ConfigTChangePropertyElementParams) · time 8000, combineType Overlying, combineNumber 5, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -139,11 +139,11 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 - **DARK_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Factor effect-Hit-Dark damage bonus-X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -50
 
   <details><summary>raw data</summary>
 
-  element `53101911` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID DARK_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `53101911` (ConfigTChangePropertyElementParams) · time 8000, combineType Overlying, combineNumber 5, attributeID DARK_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -154,11 +154,11 @@ After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2
 - **NORMAL_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Factor effect-Hit-Non-elemental damage bonus-X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -50
 
   <details><summary>raw data</summary>
 
-  element `53101912` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `53101912` (ConfigTChangePropertyElementParams) · time 8000, combineType Overlying, combineNumber 5, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

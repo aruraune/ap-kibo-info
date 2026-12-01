@@ -19,7 +19,7 @@ Enemies hit by its Kibo Special Skill take 1.4% more Light DMG for 24s. Max 10 s
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `520171002`: **LIGHT_DEFENSE flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Reduce light resistance of enemies hit by exclusive skill by 4.3%, stacks up to 10 times, lasts 5s,*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -30,11 +30,11 @@ Enemies hit by its Kibo Special Skill take 1.4% more Light DMG for 24s. Max 10 s
 - **LIGHT_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Reduce light resistance of enemies hit by exclusive skill by 4.3%, stacks up to 10 times, lasts 5s,*
 
-  duration: 1 · amount: 24 s
+  duration: 24 s · amount: -140
 
   <details><summary>raw data</summary>
 
-  element `520171002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `520171002` (ConfigTChangePropertyElementParams) · maxCount -1, time 24000, combineType Overlying, combineNumber 10, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

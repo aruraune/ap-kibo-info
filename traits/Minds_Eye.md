@@ -17,11 +17,11 @@ Increases this Kibo's CRIT DMG by 22%.
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mind's Eye — Critical damage increased by 20%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2200
 
   <details><summary>raw data</summary>
 
-  element `510131601` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `510131601` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

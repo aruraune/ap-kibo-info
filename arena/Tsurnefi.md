@@ -23,7 +23,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flying Leaf - damage — 20% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -56,7 +56,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -69,7 +69,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Energy Orb Rework - damage — 12.5% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 12.5% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -100,7 +100,7 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
 - **Weather Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Weather Control - Wood attribute*
 
-  duration: 1
+  duration: 30 s
 
   <details><summary>raw data</summary>
 
@@ -111,18 +111,18 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -135,7 +135,7 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -148,11 +148,11 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
 - **SPR_SEC_BACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Vine Melody Flower-Increase Backline Energy Regen*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 10
 
   <details><summary>raw data</summary>
 
-  element `500048020` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `500048020` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 3, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -163,7 +163,7 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Forest Breath Weather - Area Detection - Healing — Continuous healing to all allies*
 
-  duration: 1
+  duration: 30 s
 
   <details><summary>raw data</summary>
 
@@ -174,7 +174,7 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Forest Breath Weather - Area Detection - buff — Wood-attribute Kibo gains a Wood-attribute damage boost buff*
 
-  duration: 1
+  duration: 30 s
 
   <details><summary>raw data</summary>
 
@@ -185,7 +185,7 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Forest Breath Weather-Recovery — 0.5%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 0.2% of current Max HP[0] of target
 
   <details><summary>raw data</summary>
 
@@ -200,7 +200,7 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Default Heal — 234%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 39% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -228,7 +228,7 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -239,11 +239,11 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -253,7 +253,7 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -264,7 +264,7 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -277,7 +277,7 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Vinemelody Flower - Unity Aura*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -288,11 +288,11 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unity - Attack buff effect — ATK increased by 16%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 10%
 
   <details><summary>raw data</summary>
 
-  element `510200482` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510200482` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -303,11 +303,11 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
 - **MATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unity - Attack buff effect — ATK increased by 16%*
 
-  duration: 1 · amount: 1.5 s
+  duration: 1.5 s · amount: 16%
 
   <details><summary>raw data</summary>
 
-  element `510200484` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID MATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510200484` (ConfigTChangePropertyElementParams) · time 1500, combineType Cover, combineNumber 1, attributeID MATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -316,11 +316,11 @@ Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
 - **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unity - Healing received buff effect — Healing received increased by 22%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1500
 
   <details><summary>raw data</summary>
 
-  element `510200483` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  element `510200483` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

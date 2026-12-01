@@ -17,11 +17,11 @@ Increases this Kibo's DEF Penetration by 12%.
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Blade — Self gains 20% Defense Penetration*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1200
 
   <details><summary>raw data</summary>
 
-  element `510120801` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+  element `510120801` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

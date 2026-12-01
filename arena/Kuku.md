@@ -23,7 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Creates a storm field, dealing Wind DMG to enemies inside and inflicting "Armor 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Kuku exclusive 1 - Wind Play - burst — 10%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 110% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,7 +90,7 @@ Creates a storm field, dealing Wind DMG to enemies inside and inflicting "Armor 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Kuku exclusive 1 - Wind Play - spear pull — 36%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 25% of ELEMENT_LAYERS[500518022] of target
 
   <details><summary>raw data</summary>
 
@@ -105,18 +105,18 @@ Creates a storm field, dealing Wind DMG to enemies inside and inflicting "Armor 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -129,7 +129,7 @@ Creates a storm field, dealing Wind DMG to enemies inside and inflicting "Armor 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -142,7 +142,7 @@ Creates a storm field, dealing Wind DMG to enemies inside and inflicting "Armor 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Kuku exclusive 1 - Wind Play - damage over time — 10%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 40% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -157,11 +157,11 @@ Creates a storm field, dealing Wind DMG to enemies inside and inflicting "Armor 
 - **SUFFER_DMGDOWN flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): General-stackable vulnerability*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: -10000% of ELEMENT_LAYERS[500518022] of target
 
   <details><summary>raw data</summary>
 
-  element `500518022` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 150, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+  element `500518022` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Overlying, combineNumber 150, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 115 `target.ELEMENT_LAYERS[H]*I`
 
@@ -170,11 +170,11 @@ Creates a storm field, dealing Wind DMG to enemies inside and inflicting "Armor 
 - **WIND_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Reduce enemy wind resistance — 10%*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -1000
 
   <details><summary>raw data</summary>
 
-  element `500304009` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID WIND_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `500304009` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, combineNumber 1, attributeID WIND_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -197,11 +197,11 @@ Reduces Max HP and increases Kibo Special Skill DMG. Continuously restores this 
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): HP Reduced by 10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -10%
 
   <details><summary>raw data</summary>
 
-  element `510203061` (ConfigTChangePropertyElementParams) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  element `510203061` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -212,11 +212,11 @@ Reduces Max HP and increases Kibo Special Skill DMG. Continuously restores this 
 - **SHOOT_DMGUP flat +** · re-apply: block (阻挡)
   *Developer note (machine-translated): Skill Damage Increase*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1000
 
   <details><summary>raw data</summary>
 
-  element `510203062` (ConfigTChangePropertyElementParams) · combineType Block, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510203062` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -228,7 +228,7 @@ Reduces Max HP and increases Kibo Special Skill DMG. Continuously restores this 
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -239,11 +239,11 @@ Reduces Max HP and increases Kibo Special Skill DMG. Continuously restores this 
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -253,7 +253,7 @@ Reduces Max HP and increases Kibo Special Skill DMG. Continuously restores this 
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -264,7 +264,7 @@ Reduces Max HP and increases Kibo Special Skill DMG. Continuously restores this 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 

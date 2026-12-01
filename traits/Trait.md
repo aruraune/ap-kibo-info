@@ -18,7 +18,7 @@ Increases this Kibo's ATK each time it deals DMG to an enemy. Can stack.
   *Developer note (machine-translated): Star Ray passive - apply trigger to self*
   - then applies element `510200681`: **ATK +%** · re-apply: coexist (共存) — *Developer note (machine-translated): Hitting an enemy increases attack — Attack increased by 3%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -29,11 +29,11 @@ Increases this Kibo's ATK each time it deals DMG to an enemy. Can stack.
 - **ATK +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Hitting an enemy increases attack — Attack increased by 3%*
 
-  duration: 1 · amount: 3 s
+  duration: 3 s · amount: 5%
 
   <details><summary>raw data</summary>
 
-  element `510200681` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 8, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510200681` (ConfigTChangePropertyElementParams) · time 3000, combineType Coexist, combineNumber 8, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

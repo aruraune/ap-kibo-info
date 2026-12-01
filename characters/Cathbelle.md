@@ -147,44 +147,18 @@ id `11200112` · JP メイドの挨拶 · internal 姬瑟贝露_Skill3 技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -197,24 +171,11 @@ id `11200112` · JP メイドの挨拶 · internal 姬瑟贝露_Skill3 技能
 - **CRI_DMG flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance Crit DMG increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
-  | 6 | -1 (as stored) | 40 |
-  | 7 | -1 (as stored) | 40 |
-  | 8 | -1 (as stored) | 40 |
-  | 9 | -1 (as stored) | 40 |
-  | 10 | -1 (as stored) | 40 |
-  | 11 | -1 (as stored) | 40 |
-  | 12 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `253` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `253` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -223,24 +184,11 @@ id `11200112` · JP メイドの挨拶 · internal 姬瑟贝露_Skill3 技能
 - **CRI flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance Crit Rate increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20 |
-  | 2 | -1 (as stored) | 20 |
-  | 3 | -1 (as stored) | 20 |
-  | 4 | -1 (as stored) | 20 |
-  | 5 | -1 (as stored) | 20 |
-  | 6 | -1 (as stored) | 20 |
-  | 7 | -1 (as stored) | 20 |
-  | 8 | -1 (as stored) | 20 |
-  | 9 | -1 (as stored) | 20 |
-  | 10 | -1 (as stored) | 20 |
-  | 11 | -1 (as stored) | 20 |
-  | 12 | -1 (as stored) | 20 |
+  duration: -1 (as stored) · amount: 20 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `252` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `252` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -249,20 +197,7 @@ id `11200112` · JP メイドの挨拶 · internal 姬瑟贝露_Skill3 技能
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Dark attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -275,24 +210,11 @@ id `11200112` · JP メイドの挨拶 · internal 姬瑟贝露_Skill3 技能
 - **None flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): All-attribute damage bonus*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 200 |
-  | 2 | -1 (as stored) | 200 |
-  | 3 | -1 (as stored) | 200 |
-  | 4 | -1 (as stored) | 200 |
-  | 5 | -1 (as stored) | 200 |
-  | 6 | -1 (as stored) | 200 |
-  | 7 | -1 (as stored) | 200 |
-  | 8 | -1 (as stored) | 200 |
-  | 9 | -1 (as stored) | 200 |
-  | 10 | -1 (as stored) | 200 |
-  | 11 | -1 (as stored) | 200 |
-  | 12 | -1 (as stored) | 200 |
+  duration: -1 (as stored) · amount: 200 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `452` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, calculateType Extra, elementType ChangePropertyElement
+  element `452` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -401,24 +323,11 @@ id `11200112` · JP メイドの挨拶 · internal 姬瑟贝露_Skill3 技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -493,24 +402,11 @@ id `11200113` · JP メイドのお見送り · internal 姬瑟贝露_Skill1 必
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -518,20 +414,7 @@ id `11200113` · JP メイドのお見送り · internal 姬瑟贝露_Skill1 必
   *Developer note (machine-translated): When knocking an enemy into break state (trigger)*
   - then applies element `112001272`: **ATK +%** · re-apply: coexist (共存) — *Developer note (machine-translated): ATK boost*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 12 s |
-  | 2 | 12 s |
-  | 3 | 12 s |
-  | 4 | 12 s |
-  | 5 | 12 s |
-  | 6 | 12 s |
-  | 7 | 12 s |
-  | 8 | 12 s |
-  | 9 | 12 s |
-  | 10 | 12 s |
-  | 11 | 12 s |
-  | 12 | 12 s |
+  duration: 12 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -559,7 +442,7 @@ id `11200113` · JP メイドのお見送り · internal 姬瑟贝露_Skill1 必
 
   <details><summary>raw data</summary>
 
-  element `112001272` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `112001272` (ConfigTChangePropertyElementParams) · time 15000, combineType Coexist, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -592,48 +475,22 @@ id `11200113` · JP メイドのお見送り · internal 姬瑟贝露_Skill1 必
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Super armor BUFF — Super armor BUFF*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 12 s |
-  | 2 | 12 s |
-  | 3 | 12 s |
-  | 4 | 12 s |
-  | 5 | 12 s |
-  | 6 | 12 s |
-  | 7 | 12 s |
-  | 8 | 12 s |
-  | 9 | 12 s |
-  | 10 | 12 s |
-  | 11 | 12 s |
-  | 12 | 12 s |
+  duration: 12 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `112001255` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `112001255` (ConfigTBuffElementParams) · time 12000, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **InterruptionLevel flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Base stat change — Attribute change base*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 99 |
-  | 2 | -1 (as stored) | 99 |
-  | 3 | -1 (as stored) | 99 |
-  | 4 | -1 (as stored) | 99 |
-  | 5 | -1 (as stored) | 99 |
-  | 6 | -1 (as stored) | 99 |
-  | 7 | -1 (as stored) | 99 |
-  | 8 | -1 (as stored) | 99 |
-  | 9 | -1 (as stored) | 99 |
-  | 10 | -1 (as stored) | 99 |
-  | 11 | -1 (as stored) | 99 |
-  | 12 | -1 (as stored) | 99 |
+  duration: -1 (as stored) · amount: 99 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `112001257` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID InterruptionLevel, calculateType Extra, elementType ChangePropertyElement
+  element `112001257` (ConfigTChangePropertyElementParams) · time -1, combineType Coexist, combineNumber -1, attributeID InterruptionLevel, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -642,20 +499,7 @@ id `11200113` · JP メイドのお見送り · internal 姬瑟贝露_Skill1 必
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Resonance Echo cost - Tuning 6 — Resonance Echo group consumption*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -666,24 +510,11 @@ id `11200113` · JP メイドのお見送り · internal 姬瑟贝露_Skill1 必
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attribute change - Tuning 6 ultimate grants teamwide crit rate - crit rate — 8% for 24s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 800 |
-  | 2 | 24 s | 800 |
-  | 3 | 24 s | 800 |
-  | 4 | 24 s | 800 |
-  | 5 | 24 s | 800 |
-  | 6 | 24 s | 800 |
-  | 7 | 24 s | 800 |
-  | 8 | 24 s | 800 |
-  | 9 | 24 s | 800 |
-  | 10 | 24 s | 800 |
-  | 11 | 24 s | 800 |
-  | 12 | 24 s | 800 |
+  duration: 24 s · amount: 800 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `112001285` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `112001285` (ConfigTChangePropertyElementParams) · time 24000, combineType Cover, combineNumber 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -692,24 +523,11 @@ id `11200113` · JP メイドのお見送り · internal 姬瑟贝露_Skill1 必
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attribute change - Tuning 6 ultimate grants teamwide crit - crit DMG — 16% for 24s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 1600 |
-  | 2 | 24 s | 1600 |
-  | 3 | 24 s | 1600 |
-  | 4 | 24 s | 1600 |
-  | 5 | 24 s | 1600 |
-  | 6 | 24 s | 1600 |
-  | 7 | 24 s | 1600 |
-  | 8 | 24 s | 1600 |
-  | 9 | 24 s | 1600 |
-  | 10 | 24 s | 1600 |
-  | 11 | 24 s | 1600 |
-  | 12 | 24 s | 1600 |
+  duration: 24 s · amount: 1600 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `112001286` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `112001286` (ConfigTChangePropertyElementParams) · time 24000, combineType Cover, combineNumber 1, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -718,20 +536,7 @@ id `11200113` · JP メイドのお見送り · internal 姬瑟贝露_Skill1 必
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Resonance Echo consumption — Resonance Echo group consumption*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -842,24 +647,11 @@ id `11200113` · JP メイドのお見送り · internal 姬瑟贝露_Skill1 必
 - **WDM_PHYSICAL flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Attribute change - Tuning 4 target's break gauge absorption increased — Break gauge absorption +6%, stacks up to 3, lasts 24s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 600 |
-  | 2 | 24 s | 600 |
-  | 3 | 24 s | 600 |
-  | 4 | 24 s | 600 |
-  | 5 | 24 s | 600 |
-  | 6 | 24 s | 600 |
-  | 7 | 24 s | 600 |
-  | 8 | 24 s | 600 |
-  | 9 | 24 s | 600 |
-  | 10 | 24 s | 600 |
-  | 11 | 24 s | 600 |
-  | 12 | 24 s | 600 |
+  duration: 24 s · amount: 600 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `112001282` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID WDM_PHYSICAL, calculateType Extra, elementType ChangePropertyElement
+  element `112001282` (ConfigTChangePropertyElementParams) · time 24000, combineType Overlying, combineNumber 3, attributeID WDM_PHYSICAL, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -918,24 +710,11 @@ id `11200113` · JP メイドのお見送り · internal 姬瑟贝露_Skill1 必
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -1012,24 +791,11 @@ id `11200121` · JP メイドの心得 · internal 入场技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -1136,24 +902,11 @@ id `11200121` · JP メイドの心得 · internal 入场技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -1210,24 +963,11 @@ id `11200121` · JP メイドの心得 · internal 入场技
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Attribute change - String 1 entry skill break efficiency — Break efficiency increased by 20%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 2000 |
-  | 2 | 15 s | 2000 |
-  | 3 | 15 s | 2000 |
-  | 4 | 15 s | 2000 |
-  | 5 | 15 s | 2000 |
-  | 6 | 15 s | 2000 |
-  | 7 | 15 s | 2000 |
-  | 8 | 15 s | 2000 |
-  | 9 | 15 s | 2000 |
-  | 10 | 15 s | 2000 |
-  | 11 | 15 s | 2000 |
-  | 12 | 15 s | 2000 |
+  duration: 15 s · amount: 2000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `112001279` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+  element `112001279` (ConfigTChangePropertyElementParams) · time 15000, combineType Coexist, combineNumber -1, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1254,33 +994,33 @@ When Charged Attack Form 2 or Form 3 hits an enemy, reduces Star Echo Skill cool
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive 1 attack buff marker — Heavy attack final hit detection*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `112001132` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `112001132` (ConfigTBuffElementParams) · time -1, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **Track Group Select** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Orbit group selection - String 0 add element — Skill activation 10 orbit group*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `112001280` (ConfigTTrackGroupSelectElementParams) · combineType Cover, combineNumber 1, elementType TrackGroupSelectElement
+  element `112001280` (ConfigTTrackGroupSelectElementParams) · time -1, combineType Cover, combineNumber 1, elementType TrackGroupSelectElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Sustained Block] hit-targeting Buff marker*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
-  element `65` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `65` (ConfigTBuffElementParams) · time 100, combineType Cover, elementType BuffElement
 
   </details>
 

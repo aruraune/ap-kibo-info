@@ -78,30 +78,18 @@ Deals Dark DMG to nearby enemies, restores this Kibo's HP, and inflicts "Lacerat
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -114,13 +102,7 @@ Deals Dark DMG to nearby enemies, restores this Kibo's HP, and inflicts "Lacerat
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -133,17 +115,11 @@ Deals Dark DMG to nearby enemies, restores this Kibo's HP, and inflicts "Lacerat
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -208,32 +184,21 @@ Deals Dark DMG to nearby enemies, restores this Kibo's HP, and inflicts "Lacerat
 - **Dot Damage** · re-apply: stack (叠加)
   *Developer note (machine-translated): Dot Damage Universal Bleed*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
-  | 2 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
-  | 3 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
-  | 4 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
-  | 5 | 30 s | `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` |
+  duration: 30 s · damage per tick: `target.ELEMENT_LAYERS[14003]*source.ATK[0]*200/10000` (all levels)
+  ticks every 1 s
 
   <details><summary>raw data</summary>
 
-  element `14003` (ConfigTDotDamageElementParams) · maxCount -1, combineType Overlying, combineNumber 3, snapshot True, exitBattleClear True, elementType DotDamageElement
+  element `14003` (ConfigTDotDamageElementParams) · maxCount -1, dotTimeType LoopTimeEvent, timeInterval 1000, time 30000, combineType Overlying, combineNumber 3, snapshot True, exitBattleClear True, elementType DotDamageElement
 
-  damage: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
+  damage per tick: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
 
   </details>
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Niybat Self Recovery*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | current ATK[0] of self |
-  | 2 | none | current ATK[0] of self |
-  | 3 | none | current ATK[0] of self |
-  | 4 | none | current ATK[0] of self |
-  | 5 | none | current ATK[0] of self |
+  duration: none · damage: current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -256,13 +221,7 @@ Deals Dark DMG to nearby enemies, restores this Kibo's HP, and inflicts "Lacerat
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Lifesteal damage - First hit*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
-  | 2 | none | 20% of current ATK[0] of self |
-  | 3 | none | 20% of current ATK[0] of self |
-  | 4 | none | 20% of current ATK[0] of self |
-  | 5 | none | 20% of current ATK[0] of self |
+  duration: none · damage: 20% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -548,11 +507,11 @@ Grants this Kibo 7% Lifesteal.
 - **LEECH flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Vampiric Fang — Own lifesteal increased by 15%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510121001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID LEECH, calculateType Extra, elementType ChangePropertyElement
+  element `510121001` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID LEECH, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -577,11 +536,11 @@ When attacking an enemy affected by "Laceration", increases this Kibo's CRIT DMG
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): When attacking a bleeding target, crit damage increases by 22%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2200
 
   <details><summary>raw data</summary>
 
-  element `510161501` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
+  element `510161501` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

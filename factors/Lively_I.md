@@ -23,7 +23,7 @@ At the start of battle, increases all allies' CRIT Rate by 3% for 10s.
   - then applies element `532071002`: **CRI flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Support - Crit boost I — [Class Factor] After battle starts, whole team crit increases by 3% for 10s*
   - then applies element `532071002`: **CRI flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Support - Crit boost I — [Class Factor] After battle starts, whole team crit increases by 3% for 10s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -34,11 +34,11 @@ At the start of battle, increases all allies' CRIT Rate by 3% for 10s.
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Support - Crit boost I — [Class Factor] After battle starts, whole team crit increases by 3% for 10s*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 300
 
   <details><summary>raw data</summary>
 
-  element `532071002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `532071002` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Cover, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

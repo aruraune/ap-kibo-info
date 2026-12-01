@@ -21,7 +21,7 @@ After using a Kibo Special Skill, reduces CRIT Rate by 1.7% for 8s.
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `53106902`: **CRI flat +** · re-apply: coexist (共存) — *Developer note (machine-translated): Factor effect - ultimate - crit rate - X — Crimson*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -32,11 +32,11 @@ After using a Kibo Special Skill, reduces CRIT Rate by 1.7% for 8s.
 - **CRI flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor effect - ultimate - crit rate - X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -170
 
   <details><summary>raw data</summary>
 
-  element `53106902` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `53106902` (ConfigTChangePropertyElementParams) · time 8000, combineType Coexist, combineNumber -1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

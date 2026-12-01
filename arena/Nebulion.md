@@ -23,7 +23,7 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Fireball (Dark) - damage — 20% - Dark - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame bullet (Dark attribute) - damage — 160%-Dark attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,18 +75,18 @@ Fires nebula missiles and summons a dark vortex, repeatedly dealing Dark DMG to 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -99,7 +99,7 @@ Fires nebula missiles and summons a dark vortex, repeatedly dealing Dark DMG to 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -112,7 +112,7 @@ Fires nebula missiles and summons a dark vortex, repeatedly dealing Dark DMG to 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Pet Nebulion Nebula Barrage Damage — 20%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 57% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -127,11 +127,11 @@ Fires nebula missiles and summons a dark vortex, repeatedly dealing Dark DMG to 
 - **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Nebulion - Special Skill - Increase Enemy Damage Taken — 20%*
 
-  duration: 1 · amount: 12 s
+  duration: 12 s · amount: -2000
 
   <details><summary>raw data</summary>
 
-  element `500220031` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `500220031` (ConfigTChangePropertyElementParams) · maxCount -1, time 12000, combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -142,7 +142,7 @@ Fires nebula missiles and summons a dark vortex, repeatedly dealing Dark DMG to 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Pet Nebulion Nebula Barrage Black Hole Collision Continuous Damage — 5%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 96% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -157,7 +157,7 @@ Fires nebula missiles and summons a dark vortex, repeatedly dealing Dark DMG to 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Pet Nebulion Nebula Barrage Black Hole Final Explosion — 40%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 127% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -172,7 +172,7 @@ Fires nebula missiles and summons a dark vortex, repeatedly dealing Dark DMG to 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Pet Nebulion Nebula Barrage black hole final explosion — 40%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 40% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -204,7 +204,7 @@ While on-field, increases DMG taken by all enemies. Continuously restores this K
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -215,11 +215,11 @@ While on-field, increases DMG taken by all enemies. Continuously restores this K
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -229,7 +229,7 @@ While on-field, increases DMG taken by all enemies. Continuously restores this K
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -240,7 +240,7 @@ While on-field, increases DMG taken by all enemies. Continuously restores this K
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -253,7 +253,7 @@ While on-field, increases DMG taken by all enemies. Continuously restores this K
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Nebula Io - aura increasing enemy damage taken*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -264,11 +264,11 @@ While on-field, increases DMG taken by all enemies. Continuously restores this K
 - **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Increase enemy damage taken by 20%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -2000
 
   <details><summary>raw data</summary>
 
-  element `510222002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+  element `510222002` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

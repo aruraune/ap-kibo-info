@@ -194,34 +194,22 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -315,13 +303,7 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 - **Consume Pack** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dark Mark consumption*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -332,30 +314,18 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 - **Buff** · re-apply: coexist (共存)
   *Developer note (machine-translated): Dark attribute overdrive*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `499` (ConfigTBuffElementParams) · combineType Coexist, elementType BuffElement
+  element `499` (ConfigTBuffElementParams) · time 100, combineType Coexist, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Dark resonance overlimit damage — Dark resonance overlimit damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [450]*source.ATK[0]*4000/10000` |
-  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [450]*source.ATK[0]*4000/10000` |
-  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [450]*source.ATK[0]*4000/10000` |
-  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [450]*source.ATK[0]*4000/10000` |
-  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [450]*source.ATK[0]*4000/10000` |
+  duration: none · damage: `source.CONSUME_PACK_ELEMENT_COUNT [450]*source.ATK[0]*4000/10000` (all levels)
 
   <details><summary>raw data</summary>
 
@@ -368,17 +338,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 - **FIRE_DEFENSE flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Dark attribute echo — Level 1 - Fire attribute damage reduction decreased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  duration: 15 s · amount: `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` (all levels)
 
   <details><summary>raw data</summary>
 
-  element `421` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID FIRE_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
+  element `421` (ConfigTChangePropertyElementParams) · time 15000, combineType Coexist, combineNumber 5, attributeID FIRE_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
 
@@ -387,17 +351,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 - **WATER_DEFENSE flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Dark attribute echo — Level 1 - Water attribute damage reduction decreased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  duration: 15 s · amount: `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` (all levels)
 
   <details><summary>raw data</summary>
 
-  element `422` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID WATER_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
+  element `422` (ConfigTChangePropertyElementParams) · time 15000, combineType Coexist, combineNumber 5, attributeID WATER_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
 
@@ -406,17 +364,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 - **ICE_DEFENSE flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Dark attribute echo — Level 1 - Ice attribute damage reduction decreased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  duration: 15 s · amount: `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` (all levels)
 
   <details><summary>raw data</summary>
 
-  element `423` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID ICE_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
+  element `423` (ConfigTChangePropertyElementParams) · time 15000, combineType Coexist, combineNumber 5, attributeID ICE_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
 
@@ -425,17 +377,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 - **WIND_DEFENSE flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Dark attribute echo — Lv.1 - Wind resistance reduction decreased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  duration: 15 s · amount: `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` (all levels)
 
   <details><summary>raw data</summary>
 
-  element `424` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID WIND_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
+  element `424` (ConfigTChangePropertyElementParams) · time 15000, combineType Coexist, combineNumber 5, attributeID WIND_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
 
@@ -444,17 +390,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 - **WOOD_DEFENSE flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Dark attribute echo — Lv.1 - Wood resistance reduction decreased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  duration: 15 s · amount: `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` (all levels)
 
   <details><summary>raw data</summary>
 
-  element `425` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID WOOD_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
+  element `425` (ConfigTChangePropertyElementParams) · time 15000, combineType Coexist, combineNumber 5, attributeID WOOD_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
 
@@ -463,17 +403,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 - **EARTH_DEFENSE flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Dark attribute echo — Lv.1 - Earth resistance reduction decreased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  duration: 15 s · amount: `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` (all levels)
 
   <details><summary>raw data</summary>
 
-  element `426` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID EARTH_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
+  element `426` (ConfigTChangePropertyElementParams) · time 15000, combineType Coexist, combineNumber 5, attributeID EARTH_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
 
@@ -482,17 +416,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 - **ELEC_DEFENSE flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Dark attribute echo — Lv.1 - Thunder resistance reduction decreased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  duration: 15 s · amount: `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` (all levels)
 
   <details><summary>raw data</summary>
 
-  element `427` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID ELEC_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
+  element `427` (ConfigTChangePropertyElementParams) · time 15000, combineType Coexist, combineNumber 5, attributeID ELEC_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
 
@@ -501,17 +429,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 - **LIGHT_DEFENSE flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Dark attribute echo — Lv.1 - Light resistance reduction decreased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  duration: 15 s · amount: `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` (all levels)
 
   <details><summary>raw data</summary>
 
-  element `428` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID LIGHT_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
+  element `428` (ConfigTChangePropertyElementParams) · time 15000, combineType Coexist, combineNumber 5, attributeID LIGHT_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
 
@@ -520,17 +442,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 - **DARK_DEFENSE flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Dark attribute echo — Lv.1 - Dark resistance reduction decreased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  duration: 15 s · amount: `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` (all levels)
 
   <details><summary>raw data</summary>
 
-  element `429` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID DARK_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
+  element `429` (ConfigTChangePropertyElementParams) · time 15000, combineType Coexist, combineNumber 5, attributeID DARK_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
 
@@ -539,17 +455,11 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 - **NORMAL_DEFENSE flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Non-attribute Echo — Lv.1 - Non-attribute resistance reduction decreased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
-  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` |
+  duration: 15 s · amount: `source.CONSUME_PACK_ELEMENT_COUNT [450]*-40` (all levels)
 
   <details><summary>raw data</summary>
 
-  element `430` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID NORMAL_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
+  element `430` (ConfigTChangePropertyElementParams) · time 15000, combineType Coexist, combineNumber 5, attributeID NORMAL_DEFENSE, calculateType Extra, snapshot True, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
 
@@ -558,30 +468,18 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -594,13 +492,7 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -850,7 +742,7 @@ Earth Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -907,11 +799,11 @@ Increases this Kibo's DEF Penetration by 12%.
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Blade — Self gains 20% Defense Penetration*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1200
 
   <details><summary>raw data</summary>
 
-  element `510120801` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+  element `510120801` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

@@ -82,30 +82,18 @@ Shields and heals all allies, and grants them 1 Light Mark.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Light Attribute Resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -147,13 +135,7 @@ Shields and heals all allies, and grants them 1 Light Mark.
 - **Shield** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Exclusive - shield*
 
-  | Lv | duration | shield |
-  |---|---|---|
-  | 1 | 10 s | 5% of current Max HP[0] of self |
-  | 2 | 10 s | 5% of current Max HP[0] of self |
-  | 3 | 10 s | 5% of current Max HP[0] of self |
-  | 4 | 10 s | 5% of current Max HP[0] of self |
-  | 5 | 10 s | 5% of current Max HP[0] of self |
+  duration: 10 s · shield: 5% of current Max HP[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -207,30 +189,18 @@ Shields and heals all allies, and grants them 1 Light Mark.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -243,13 +213,7 @@ Shields and heals all allies, and grants them 1 Light Mark.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -447,7 +411,7 @@ Light Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -535,7 +499,7 @@ After using a Kibo Special Skill, restores HP equal to 27% of this Kibo's ATK to
   - then applies element `510140302`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Restore HP to all allies equal to 20% of own Attack*
   - then applies element `510140302`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Restore HP to all allies equal to 20% of own Attack*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -546,7 +510,7 @@ After using a Kibo Special Skill, restores HP equal to 27% of this Kibo's ATK to
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Restore HP to all allies equal to 20% of own Attack*
 
-  duration: 1 · damage: none
+  duration: none · damage: 27% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 

@@ -71,34 +71,22 @@ Restores HP to all allies and increases their EX Power.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mokyun - luggage display element (no effect)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
-  | 2 | 10 s |
-  | 3 | 10 s |
-  | 4 | 10 s |
-  | 5 | 10 s |
+  duration: 10 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500371005` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500371005` (ConfigTBuffElementParams) · time 10000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -115,7 +103,7 @@ Restores HP to all allies and increases their EX Power.
 
   <details><summary>raw data</summary>
 
-  element `500371014` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+  element `500371014` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 2071 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)/10000`
 
@@ -241,13 +229,7 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
   - then applies element `50406201`: **Switch Skill Index** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Whirlwind Bullet - switch sub-skill*
   - then applies element `50406206`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Clear trigger*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1000 s |
-  | 2 | 1000 s |
-  | 3 | 1000 s |
-  | 4 | 1000 s |
-  | 5 | 1000 s |
+  duration: 1000 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -258,13 +240,7 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 - **Switch Skill Index** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Whirlwind Bullet - switch sub-skill*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -275,13 +251,7 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Clear trigger*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -323,13 +293,7 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Clear skill switch*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -525,7 +489,7 @@ After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and part
   - then applies element `510132202`: **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Self and partner gain minor Wind damage increase for 8s;*
   - then applies element `510132202`: **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Self and partner gain minor Wind damage increase for 8s;*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -536,11 +500,11 @@ After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and part
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Self and partner gain minor Wind damage increase for 8s;*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: 900
 
   <details><summary>raw data</summary>
 
-  element `510132202` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510132202` (ConfigTChangePropertyElementParams) · maxCount -1, time 8000, combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

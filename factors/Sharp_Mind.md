@@ -28,7 +28,7 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
   - then applies element `533817010`: **LIGHT_DEFENSE flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
   - then applies element `533817011`: **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -39,11 +39,11 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - **NORMAL_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -1500
 
   <details><summary>raw data</summary>
 
-  element `533817002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID NORMAL_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `533817002` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Cover, attributeID NORMAL_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -54,11 +54,11 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - **WIND_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -1500
 
   <details><summary>raw data</summary>
 
-  element `533817004` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WIND_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `533817004` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Cover, attributeID WIND_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -69,11 +69,11 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - **EARTH_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -1500
 
   <details><summary>raw data</summary>
 
-  element `533817005` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID EARTH_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `533817005` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Cover, attributeID EARTH_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -84,11 +84,11 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - **WOOD_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -1500
 
   <details><summary>raw data</summary>
 
-  element `533817006` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WOOD_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `533817006` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Cover, attributeID WOOD_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -99,11 +99,11 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - **ICE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -1500
 
   <details><summary>raw data</summary>
 
-  element `533817007` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ICE_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `533817007` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Cover, attributeID ICE_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -114,11 +114,11 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -1500
 
   <details><summary>raw data</summary>
 
-  element `533817008` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `533817008` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -129,11 +129,11 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -1500
 
   <details><summary>raw data</summary>
 
-  element `533817009` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `533817009` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -144,11 +144,11 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - **LIGHT_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -1500
 
   <details><summary>raw data</summary>
 
-  element `533817010` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID LIGHT_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `533817010` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Cover, attributeID LIGHT_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -159,11 +159,11 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -1500
 
   <details><summary>raw data</summary>
 
-  element `533817011` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DARK_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `533817011` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Cover, attributeID DARK_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

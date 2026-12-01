@@ -23,7 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -63,7 +63,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Energy Orb Rework - damage — 12.5% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 12.5% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -95,7 +95,7 @@ Grants allied Kibo on the field effects that continuously restore HP and Energy.
   *Developer note (machine-translated): [Arena] Popoty Guard Buff - Heal Trigger*
   - then applies element `500357005`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Popoty Guard buff - recovery*
 
-  duration: 1
+  duration: 12.1 s
 
   <details><summary>raw data</summary>
 
@@ -106,7 +106,7 @@ Grants allied Kibo on the field effects that continuously restore HP and Energy.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Popoty Guard buff - recovery*
 
-  duration: 1 · damage: none
+  duration: none · damage: 0.2% of current Max HP[0] of target
 
   <details><summary>raw data</summary>
 
@@ -122,7 +122,7 @@ Grants allied Kibo on the field effects that continuously restore HP and Energy.
   *Developer note (machine-translated): [Arena] Popoty Guard Buff - Energy Restore Trigger*
   - then applies element `500357008`: **Sp** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Popoty Guard buff - energy regen*
 
-  duration: 1
+  duration: 12.1 s
 
   <details><summary>raw data</summary>
 
@@ -133,7 +133,7 @@ Grants allied Kibo on the field effects that continuously restore HP and Energy.
 - **Sp** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Popoty Guard buff - energy regen*
 
-  duration: 1 · cooldown change (SetCoolDown): none
+  duration: none · cooldown change (SetCoolDown): 400%
 
   <details><summary>raw data</summary>
 
@@ -148,18 +148,18 @@ Grants allied Kibo on the field effects that continuously restore HP and Energy.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -172,7 +172,7 @@ Grants allied Kibo on the field effects that continuously restore HP and Energy.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -197,7 +197,7 @@ Increases the ATK of allied Kibo on the field.
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fluffy Cloud - Passive Attack Buff Aura*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -208,11 +208,11 @@ Increases the ATK of allied Kibo on the field.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fluffcloud - passive attack boost — Attack +20%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 12%
 
   <details><summary>raw data</summary>
 
-  element `510203582` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510203582` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

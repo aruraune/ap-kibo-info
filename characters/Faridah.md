@@ -79,44 +79,18 @@ id `11100101` · JP 疾風の羽槍 · internal 法兰塔_普通攻击
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Follow-up attack hit1 — Right hit*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
-  | 2 | none | 10% of current ATK[0] of self |
-  | 3 | none | 10% of current ATK[0] of self |
-  | 4 | none | 10% of current ATK[0] of self |
-  | 5 | none | 10% of current ATK[0] of self |
-  | 6 | none | 10% of current ATK[0] of self |
-  | 7 | none | 10% of current ATK[0] of self |
-  | 8 | none | 10% of current ATK[0] of self |
-  | 9 | none | 10% of current ATK[0] of self |
-  | 10 | none | 10% of current ATK[0] of self |
-  | 11 | none | 10% of current ATK[0] of self |
-  | 12 | none | 10% of current ATK[0] of self |
+  duration: none · damage: 10% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -129,44 +103,18 @@ id `11100101` · JP 疾風の羽槍 · internal 法兰塔_普通攻击
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Falanta follow-up hit buff, check break detection*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.2 s |
-  | 2 | 0.2 s |
-  | 3 | 0.2 s |
-  | 4 | 0.2 s |
-  | 5 | 0.2 s |
-  | 6 | 0.2 s |
-  | 7 | 0.2 s |
-  | 8 | 0.2 s |
-  | 9 | 0.2 s |
-  | 10 | 0.2 s |
-  | 11 | 0.2 s |
-  | 12 | 0.2 s |
+  duration: 0.2 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `111001101` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `111001101` (ConfigTBuffElementParams) · time 200, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Follow-up 2 hit4 — Right hit*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
-  | 2 | none | 10% of current ATK[0] of self |
-  | 3 | none | 10% of current ATK[0] of self |
-  | 4 | none | 10% of current ATK[0] of self |
-  | 5 | none | 10% of current ATK[0] of self |
-  | 6 | none | 10% of current ATK[0] of self |
-  | 7 | none | 10% of current ATK[0] of self |
-  | 8 | none | 10% of current ATK[0] of self |
-  | 9 | none | 10% of current ATK[0] of self |
-  | 10 | none | 10% of current ATK[0] of self |
-  | 11 | none | 10% of current ATK[0] of self |
-  | 12 | none | 10% of current ATK[0] of self |
+  duration: none · damage: 10% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -179,20 +127,7 @@ id `11100101` · JP 疾風の羽槍 · internal 法兰塔_普通攻击
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Follow-up 2 hit5~8 — Right hit*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
-  | 2 | none | 10% of current ATK[0] of self |
-  | 3 | none | 10% of current ATK[0] of self |
-  | 4 | none | 10% of current ATK[0] of self |
-  | 5 | none | 10% of current ATK[0] of self |
-  | 6 | none | 10% of current ATK[0] of self |
-  | 7 | none | 10% of current ATK[0] of self |
-  | 8 | none | 10% of current ATK[0] of self |
-  | 9 | none | 10% of current ATK[0] of self |
-  | 10 | none | 10% of current ATK[0] of self |
-  | 11 | none | 10% of current ATK[0] of self |
-  | 12 | none | 10% of current ATK[0] of self |
+  duration: none · damage: 10% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -205,48 +140,22 @@ id `11100101` · JP 疾風の羽槍 · internal 法兰塔_普通攻击
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Increase crit damage by 8%*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `111001054` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 6, elementType BuffElement
+  element `111001054` (ConfigTBuffElementParams) · time 24000, combineType Overlying, combineNumber 6, elementType BuffElement
 
   </details>
 
 - **CRI_DMG flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Increase crit damage by 8%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 800 |
-  | 2 | -1 (as stored) | 800 |
-  | 3 | -1 (as stored) | 800 |
-  | 4 | -1 (as stored) | 800 |
-  | 5 | -1 (as stored) | 800 |
-  | 6 | -1 (as stored) | 800 |
-  | 7 | -1 (as stored) | 800 |
-  | 8 | -1 (as stored) | 800 |
-  | 9 | -1 (as stored) | 800 |
-  | 10 | -1 (as stored) | 800 |
-  | 11 | -1 (as stored) | 800 |
-  | 12 | -1 (as stored) | 800 |
+  duration: -1 (as stored) · amount: 800 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `111001059` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 6, frequency -1, attributeID CRI_DMG, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `111001059` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 6, frequency -1, attributeID CRI_DMG, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -255,20 +164,7 @@ id `11100101` · JP 疾風の羽槍 · internal 法兰塔_普通攻击
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Normal attack 5 hit1 — Left hit*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
-  | 2 | none | 10% of current ATK[0] of self |
-  | 3 | none | 10% of current ATK[0] of self |
-  | 4 | none | 10% of current ATK[0] of self |
-  | 5 | none | 10% of current ATK[0] of self |
-  | 6 | none | 10% of current ATK[0] of self |
-  | 7 | none | 10% of current ATK[0] of self |
-  | 8 | none | 10% of current ATK[0] of self |
-  | 9 | none | 10% of current ATK[0] of self |
-  | 10 | none | 10% of current ATK[0] of self |
-  | 11 | none | 10% of current ATK[0] of self |
-  | 12 | none | 10% of current ATK[0] of self |
+  duration: none · damage: 10% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -281,20 +177,7 @@ id `11100101` · JP 疾風の羽槍 · internal 法兰塔_普通攻击
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Normal attack 5 hit2~5 — Mid hit*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
-  | 2 | none | 10% of current ATK[0] of self |
-  | 3 | none | 10% of current ATK[0] of self |
-  | 4 | none | 10% of current ATK[0] of self |
-  | 5 | none | 10% of current ATK[0] of self |
-  | 6 | none | 10% of current ATK[0] of self |
-  | 7 | none | 10% of current ATK[0] of self |
-  | 8 | none | 10% of current ATK[0] of self |
-  | 9 | none | 10% of current ATK[0] of self |
-  | 10 | none | 10% of current ATK[0] of self |
-  | 11 | none | 10% of current ATK[0] of self |
-  | 12 | none | 10% of current ATK[0] of self |
+  duration: none · damage: 10% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -307,44 +190,18 @@ id `11100101` · JP 疾風の羽槍 · internal 法兰塔_普通攻击
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Normal attack 5 hit buff, trigger follow-up 1 — Normal attack 5 hit buff, trigger follow-up 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
-  | 6 | 0.3 s |
-  | 7 | 0.3 s |
-  | 8 | 0.3 s |
-  | 9 | 0.3 s |
-  | 10 | 0.3 s |
-  | 11 | 0.3 s |
-  | 12 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `111001277` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `111001277` (ConfigTBuffElementParams) · time 300, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): (New break) Follow-up 2 hitting enemy triggers overdrive*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -355,20 +212,7 @@ id `11100101` · JP 疾風の羽槍 · internal 法兰塔_普通攻击
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): (New break) Follow-up 2 hit4 1 stack — Damage element*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
-  | 2 | none | 10% of current ATK[0] of self |
-  | 3 | none | 10% of current ATK[0] of self |
-  | 4 | none | 10% of current ATK[0] of self |
-  | 5 | none | 10% of current ATK[0] of self |
-  | 6 | none | 10% of current ATK[0] of self |
-  | 7 | none | 10% of current ATK[0] of self |
-  | 8 | none | 10% of current ATK[0] of self |
-  | 9 | none | 10% of current ATK[0] of self |
-  | 10 | none | 10% of current ATK[0] of self |
-  | 11 | none | 10% of current ATK[0] of self |
-  | 12 | none | 10% of current ATK[0] of self |
+  duration: none · damage: 10% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -381,20 +225,7 @@ id `11100101` · JP 疾風の羽槍 · internal 法兰塔_普通攻击
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): (New break) Follow-up 2 hit4 detonate 1 stack — Damage element*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
-  | 2 | none | 20% of current ATK[0] of self |
-  | 3 | none | 20% of current ATK[0] of self |
-  | 4 | none | 20% of current ATK[0] of self |
-  | 5 | none | 20% of current ATK[0] of self |
-  | 6 | none | 20% of current ATK[0] of self |
-  | 7 | none | 20% of current ATK[0] of self |
-  | 8 | none | 20% of current ATK[0] of self |
-  | 9 | none | 20% of current ATK[0] of self |
-  | 10 | none | 20% of current ATK[0] of self |
-  | 11 | none | 20% of current ATK[0] of self |
-  | 12 | none | 20% of current ATK[0] of self |
+  duration: none · damage: 20% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -407,20 +238,7 @@ id `11100101` · JP 疾風の羽槍 · internal 法兰塔_普通攻击
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): (New break) Clear sub-track detection check element*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -453,20 +271,7 @@ id `11100112` · JP 裂空の刃 · internal 法兰塔_星鸣技
 - **Layer Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Stack control*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -477,44 +282,18 @@ id `11100112` · JP 裂空の刃 · internal 法兰塔_星鸣技
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): String 1 - buff for number of follow-up attacks that can be triggered, max 6 stacks*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 20 s |
-  | 2 | 20 s |
-  | 3 | 20 s |
-  | 4 | 20 s |
-  | 5 | 20 s |
-  | 6 | 20 s |
-  | 7 | 20 s |
-  | 8 | 20 s |
-  | 9 | 20 s |
-  | 10 | 20 s |
-  | 11 | 20 s |
-  | 12 | 20 s |
+  duration: 20 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `111001553` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 6, elementType BuffElement
+  element `111001553` (ConfigTBuffElementParams) · time 20000, combineType Overlying, combineNumber 6, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: stack (叠加)
   *Developer note (machine-translated): String 1 - Normal attack 1 replaced with follow-up 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -525,20 +304,7 @@ id `11100112` · JP 裂空の刃 · internal 法兰塔_星鸣技
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -551,24 +317,11 @@ id `11100112` · JP 裂空の刃 · internal 法兰塔_星鸣技
 - **SPGETUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Energy recovery amplification*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
-  | 6 | -1 (as stored) | 40 |
-  | 7 | -1 (as stored) | 40 |
-  | 8 | -1 (as stored) | 40 |
-  | 9 | -1 (as stored) | 40 |
-  | 10 | -1 (as stored) | 40 |
-  | 11 | -1 (as stored) | 40 |
-  | 12 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `751` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `751` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -627,20 +380,7 @@ id `11100112` · JP 裂空の刃 · internal 法兰塔_星鸣技
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Skill attack enemy gathering — Falanta enemy gathering*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -653,20 +393,7 @@ id `11100112` · JP 裂空の刃 · internal 法兰塔_星鸣技
   - condition 13 with param 40
   - then applies element `111001512`: **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): (New break) Skill - damage taken increased after enemy enters break state*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -677,24 +404,11 @@ id `11100112` · JP 裂空の刃 · internal 法兰塔_星鸣技
 - **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): (New break) Skill - damage taken increased after enemy enters break state*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | -1500 |
-  | 2 | 15 s | -1500 |
-  | 3 | 15 s | -1500 |
-  | 4 | 15 s | -1500 |
-  | 5 | 15 s | -1500 |
-  | 6 | 15 s | -1500 |
-  | 7 | 15 s | -1500 |
-  | 8 | 15 s | -1500 |
-  | 9 | 15 s | -1500 |
-  | 10 | 15 s | -1500 |
-  | 11 | 15 s | -1500 |
-  | 12 | 15 s | -1500 |
+  duration: 15 s · amount: -1500 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `111001512` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+  element `111001512` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, combineNumber 1, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -703,20 +417,7 @@ id `11100112` · JP 裂空の刃 · internal 法兰塔_星鸣技
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): (New break) Skill hits enemy, replaces normal attack 1 — Normal attack 1 replaced with sub-skill 13*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 2 s |
-  | 2 | 2 s |
-  | 3 | 2 s |
-  | 4 | 2 s |
-  | 5 | 2 s |
-  | 6 | 2 s |
-  | 7 | 2 s |
-  | 8 | 2 s |
-  | 9 | 2 s |
-  | 10 | 2 s |
-  | 11 | 2 s |
-  | 12 | 2 s |
+  duration: 2 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -727,72 +428,33 @@ id `11100112` · JP 裂空の刃 · internal 法兰塔_星鸣技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - medium hit — L3, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510009` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510009` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -899,44 +561,18 @@ id `11100112` · JP 裂空の刃 · internal 法兰塔_星鸣技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): On hitting an enemy, replace Normal Attack 1 — Normal Attack 1 replaces Sub-skill 2*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -947,44 +583,18 @@ id `11100112` · JP 裂空の刃 · internal 法兰塔_星鸣技
 - **Buff** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anemo overdrive — 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `799` (ConfigTBuffElementParams) · combineType Coexist, elementType BuffElement
+  element `799` (ConfigTBuffElementParams) · time 100, combineType Coexist, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anemo overdrive damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 6 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 7 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 8 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 9 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 10 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 11 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 12 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
+  duration: none · damage: `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` (all levels)
 
   <details><summary>raw data</summary>
 
@@ -997,20 +607,7 @@ id `11100112` · JP 裂空の刃 · internal 法兰塔_星鸣技
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anemo overdrive energy recovery trigger*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1021,20 +618,7 @@ id `11100112` · JP 裂空の刃 · internal 法兰塔_星鸣技
 - **Sp** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anemo overdrive energy recovery*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 6 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 7 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 8 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 9 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 10 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 11 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 12 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
+  duration: none · cooldown change (SetCoolDown): `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1065,24 +649,11 @@ id `11100113` · JP 再臨する嵐 · internal 法兰塔_星决技
 - **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 4 - Damage taken by enemies increased by 15%, lasting 24s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | -1500 |
-  | 2 | 24 s | -1500 |
-  | 3 | 24 s | -1500 |
-  | 4 | 24 s | -1500 |
-  | 5 | 24 s | -1500 |
-  | 6 | 24 s | -1500 |
-  | 7 | 24 s | -1500 |
-  | 8 | 24 s | -1500 |
-  | 9 | 24 s | -1500 |
-  | 10 | 24 s | -1500 |
-  | 11 | 24 s | -1500 |
-  | 12 | 24 s | -1500 |
+  duration: 24 s · amount: -1500 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `111001567` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+  element `111001567` (ConfigTChangePropertyElementParams) · time 24000, combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1193,20 +764,7 @@ id `11100113` · JP 再臨する嵐 · internal 法兰塔_星决技
   - condition 8 with param 43
   - then applies element `111001577`: **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Falanta Ultimate - Break Efficiency increased by 20% — Effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.12 s |
-  | 2 | 0.12 s |
-  | 3 | 0.12 s |
-  | 4 | 0.12 s |
-  | 5 | 0.12 s |
-  | 6 | 0.12 s |
-  | 7 | 0.12 s |
-  | 8 | 0.12 s |
-  | 9 | 0.12 s |
-  | 10 | 0.12 s |
-  | 11 | 0.12 s |
-  | 12 | 0.12 s |
+  duration: 0.12 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1234,7 +792,7 @@ id `11100113` · JP 再臨する嵐 · internal 法兰塔_星决技
 
   <details><summary>raw data</summary>
 
-  element `111001577` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+  element `111001577` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, combineNumber 1, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1267,92 +825,40 @@ id `11100113` · JP 再臨する嵐 · internal 法兰塔_星决技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - medium hit — L3, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510009` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510009` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ultimate hit5 Resonance Echo consumption — Tuning consumption check*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1513,20 +1019,7 @@ id `11100113` · JP 再臨する嵐 · internal 法兰塔_星决技
 - **Layer Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Stack control*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1537,44 +1030,18 @@ id `11100113` · JP 再臨する嵐 · internal 法兰塔_星决技
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): String 1 - buff for number of follow-up attacks that can be triggered, max 6 stacks*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 20 s |
-  | 2 | 20 s |
-  | 3 | 20 s |
-  | 4 | 20 s |
-  | 5 | 20 s |
-  | 6 | 20 s |
-  | 7 | 20 s |
-  | 8 | 20 s |
-  | 9 | 20 s |
-  | 10 | 20 s |
-  | 11 | 20 s |
-  | 12 | 20 s |
+  duration: 20 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `111001553` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 6, elementType BuffElement
+  element `111001553` (ConfigTBuffElementParams) · time 20000, combineType Overlying, combineNumber 6, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: stack (叠加)
   *Developer note (machine-translated): String 1 - Normal attack 1 replaced with follow-up 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1587,20 +1054,7 @@ id `11100113` · JP 再臨する嵐 · internal 法兰塔_星决技
   - chance roll: formula 1010 `IF(self.CONFIG_ID=E,1,0)` → `IF(self.CONFIG_ID=480118,1,0)`
   - then applies element `108002023`: **Sp** · re-apply: coexist (共存) — *Developer note (machine-translated): Owl recovers 0.8 sp per hit — Recover 0.8*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 114.514 s |
-  | 2 | 114.514 s |
-  | 3 | 114.514 s |
-  | 4 | 114.514 s |
-  | 5 | 114.514 s |
-  | 6 | 114.514 s |
-  | 7 | 114.514 s |
-  | 8 | 114.514 s |
-  | 9 | 114.514 s |
-  | 10 | 114.514 s |
-  | 11 | 114.514 s |
-  | 12 | 114.514 s |
+  duration: 114.514 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1611,20 +1065,7 @@ id `11100113` · JP 再臨する嵐 · internal 法兰塔_星决技
 - **Sp** · re-apply: coexist (共存)
   *Developer note (machine-translated): Owl recovers 0.8 sp per hit — Recover 0.8*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 80% |
-  | 2 | none | 80% |
-  | 3 | none | 80% |
-  | 4 | none | 80% |
-  | 5 | none | 80% |
-  | 6 | none | 80% |
-  | 7 | none | 80% |
-  | 8 | none | 80% |
-  | 9 | none | 80% |
-  | 10 | none | 80% |
-  | 11 | none | 80% |
-  | 12 | none | 80% |
+  duration: none · cooldown change (SetCoolDown): 80% (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1637,20 +1078,7 @@ id `11100113` · JP 再臨する嵐 · internal 法兰塔_星决技
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ultimate hit1~2 Resonance Echo consumption — Tuning consumption check*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1661,20 +1089,7 @@ id `11100113` · JP 再臨する嵐 · internal 法兰塔_星决技
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ultimate detonate hit1~2 — Detonate 2 stacks*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
-  | 2 | none | 10% of current ATK[0] of self |
-  | 3 | none | 10% of current ATK[0] of self |
-  | 4 | none | 10% of current ATK[0] of self |
-  | 5 | none | 10% of current ATK[0] of self |
-  | 6 | none | 10% of current ATK[0] of self |
-  | 7 | none | 10% of current ATK[0] of self |
-  | 8 | none | 10% of current ATK[0] of self |
-  | 9 | none | 10% of current ATK[0] of self |
-  | 10 | none | 10% of current ATK[0] of self |
-  | 11 | none | 10% of current ATK[0] of self |
-  | 12 | none | 10% of current ATK[0] of self |
+  duration: none · damage: 10% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1687,20 +1102,7 @@ id `11100113` · JP 再臨する嵐 · internal 法兰塔_星决技
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ultimate hit3~4 Resonance Echo consumption — Tuning consumption check*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1711,20 +1113,7 @@ id `11100113` · JP 再臨する嵐 · internal 法兰塔_星决技
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ultimate detonate hit3~4 — Detonate 2 stacks*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
-  | 2 | none | 10% of current ATK[0] of self |
-  | 3 | none | 10% of current ATK[0] of self |
-  | 4 | none | 10% of current ATK[0] of self |
-  | 5 | none | 10% of current ATK[0] of self |
-  | 6 | none | 10% of current ATK[0] of self |
-  | 7 | none | 10% of current ATK[0] of self |
-  | 8 | none | 10% of current ATK[0] of self |
-  | 9 | none | 10% of current ATK[0] of self |
-  | 10 | none | 10% of current ATK[0] of self |
-  | 11 | none | 10% of current ATK[0] of self |
-  | 12 | none | 10% of current ATK[0] of self |
+  duration: none · damage: 10% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1758,20 +1147,7 @@ id `11100121` · JP 追猟の翼 · internal 法兰塔_入场技
   *Developer note (machine-translated): Heavy Attack follow-up trigger — After skill2 charged hit lands*
   - condition 10 with param 111001111
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.4 s |
-  | 2 | 0.4 s |
-  | 3 | 0.4 s |
-  | 4 | 0.4 s |
-  | 5 | 0.4 s |
-  | 6 | 0.4 s |
-  | 7 | 0.4 s |
-  | 8 | 0.4 s |
-  | 9 | 0.4 s |
-  | 10 | 0.4 s |
-  | 11 | 0.4 s |
-  | 12 | 0.4 s |
+  duration: 0.4 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1832,24 +1208,11 @@ id `11100121` · JP 追猟の翼 · internal 法兰塔_入场技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -1906,48 +1269,22 @@ id `11100121` · JP 追猟の翼 · internal 法兰塔_入场技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Falanta follow-up hit buff, check break detection*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.2 s |
-  | 2 | 0.2 s |
-  | 3 | 0.2 s |
-  | 4 | 0.2 s |
-  | 5 | 0.2 s |
-  | 6 | 0.2 s |
-  | 7 | 0.2 s |
-  | 8 | 0.2 s |
-  | 9 | 0.2 s |
-  | 10 | 0.2 s |
-  | 11 | 0.2 s |
-  | 12 | 0.2 s |
+  duration: 0.2 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `111001101` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `111001101` (ConfigTBuffElementParams) · time 200, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -2054,48 +1391,22 @@ id `11100121` · JP 追猟の翼 · internal 法兰塔_入场技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - medium hit — L3, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510009` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510009` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Stealth** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Story battle NPC generic invisibility*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 5 s |
-  | 2 | 5 s |
-  | 3 | 5 s |
-  | 4 | 5 s |
-  | 5 | 5 s |
-  | 6 | 5 s |
-  | 7 | 5 s |
-  | 8 | 5 s |
-  | 9 | 5 s |
-  | 10 | 5 s |
-  | 11 | 5 s |
-  | 12 | 5 s |
+  duration: 5 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `400075110` (ConfigStealthElementParamas) · combineType Cover, combineNumber 1, elementType Stealth
+  element `400075110` (ConfigStealthElementParamas) · time 5000, combineType Cover, combineNumber 1, elementType Stealth
 
   </details>
 
@@ -2122,7 +1433,7 @@ When using a follow-up attack, increases the active character's CRIT DMG by 8% (
   - condition 5 with param 11100105
   - then applies element `111001054`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Increase crit damage by 8%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -2133,22 +1444,22 @@ When using a follow-up attack, increases the active character's CRIT DMG by 8% (
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Increase crit damage by 8%*
 
-  duration: 1
+  duration: 24 s
 
   <details><summary>raw data</summary>
 
-  element `111001054` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 6, elementType BuffElement
+  element `111001054` (ConfigTBuffElementParams) · time 24000, combineType Overlying, combineNumber 6, elementType BuffElement
 
   </details>
 
 - **CRI_DMG flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Increase crit damage by 8%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 800
 
   <details><summary>raw data</summary>
 
-  element `111001059` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 6, frequency -1, attributeID CRI_DMG, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `111001059` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 6, frequency -1, attributeID CRI_DMG, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -2160,7 +1471,7 @@ When using a follow-up attack, increases the active character's CRIT DMG by 8% (
   - then applies element `111001554`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Tuning 1 - reduce pursuit count buff by 1 stack*
   - then applies element `111001557`: **Conditional Selection** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Activates a specific track group based on whether the pursuit buff is present (branch selection)*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -2171,7 +1482,7 @@ When using a follow-up attack, increases the active character's CRIT DMG by 8% (
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 1 - reduce pursuit count buff by 1 stack*
 
-  duration: 1
+  duration: 0.05 s
 
   <details><summary>raw data</summary>
 
@@ -2184,18 +1495,18 @@ When using a follow-up attack, increases the active character's CRIT DMG by 8% (
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): String 1 - buff for number of follow-up attacks that can be triggered, max 6 stacks*
 
-  duration: 1
+  duration: 20 s
 
   <details><summary>raw data</summary>
 
-  element `111001553` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 6, elementType BuffElement
+  element `111001553` (ConfigTBuffElementParams) · time 20000, combineType Overlying, combineNumber 6, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: stack (叠加)
   *Developer note (machine-translated): String 1 - Normal attack 1 replaced with follow-up 1*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -2206,7 +1517,7 @@ When using a follow-up attack, increases the active character's CRIT DMG by 8% (
 - **Conditional Selection** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Activates a specific track group based on whether the pursuit buff is present (branch selection)*
 
-  duration: 1
+  duration: 0.001 s
 
   <details><summary>raw data</summary>
 
@@ -2217,11 +1528,11 @@ When using a follow-up attack, increases the active character's CRIT DMG by 8% (
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Sustained Block] hit-targeting Buff marker*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
-  element `65` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `65` (ConfigTBuffElementParams) · time 100, combineType Cover, elementType BuffElement
 
   </details>
 

@@ -79,13 +79,7 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
   - then applies element `500820001`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Final] Exclusive - Intermittent Lightning Strike damage — 15%*
   - then applies element `600014`: **Fx** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16.5 s |
-  | 2 | 16.5 s |
-  | 3 | 16.5 s |
-  | 4 | 16.5 s |
-  | 5 | 16.5 s |
+  duration: 16.5 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -135,7 +129,7 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
 
   <details><summary>raw data</summary>
 
-  element `500820008` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `500820008` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2085 `F_MAX(B,(source.ATK[4]*A)/10000+H)`
 
@@ -154,47 +148,29 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -207,13 +183,7 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -342,17 +312,11 @@ Throws 1 lightning spear at enemies. It deals Lightning DMG on hit and sticks in
 - **Link** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Binding javelin - chain*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.5 s |
-  | 2 | 0.5 s |
-  | 3 | 0.5 s |
-  | 4 | 0.5 s |
-  | 5 | 0.5 s |
+  duration: 0.5 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `50705202` (ConfigTLinkElementParams) · combineType Coexist, elementType LinkElement
+  element `50705202` (ConfigTLinkElementParams) · time 500, combineType Coexist, elementType LinkElement
 
   </details>
 
@@ -467,18 +431,18 @@ Calls down lightning, dealing {0} of ATK as Lightning DMG to enemies.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Thunder Slash - damage — 35% - Lightning Attribute - Physical*
 
-  duration: 1 · damage: none
+  duration: none · damage: 203.6% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -588,7 +552,7 @@ After using a Kibo Special Skill, increases Lightning allies' CRIT DMG by 22% fo
   - then applies element `510151602`: **CRI_DMG flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All Electric-attribute allies' Crit DMG increased by 15%*
   - then applies element `510151602`: **CRI_DMG flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All Electric-attribute allies' Crit DMG increased by 15%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -599,11 +563,11 @@ After using a Kibo Special Skill, increases Lightning allies' CRIT DMG by 22% fo
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All Electric-attribute allies' Crit DMG increased by 15%*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 2200
 
   <details><summary>raw data</summary>
 
-  element `510151602` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `510151602` (ConfigTChangePropertyElementParams) · maxCount -1, time 16000, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

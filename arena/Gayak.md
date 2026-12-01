@@ -23,13 +23,7 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Spike - Damage — 20% - Earth Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
-  | 2 | none | 20% of current ATK[0] of self |
-  | 3 | none | 20% of current ATK[0] of self |
-  | 4 | none | 20% of current ATK[0] of self |
-  | 5 | none | 20% of current ATK[0] of self |
+  duration: none · damage: 20% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -52,13 +46,7 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
-  | 2 | none | 35% of current ATK[0] of self |
-  | 3 | none | 35% of current ATK[0] of self |
-  | 4 | none | 35% of current ATK[0] of self |
-  | 5 | none | 35% of current ATK[0] of self |
+  duration: none · damage: 35% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -91,7 +79,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -116,18 +104,18 @@ Grants a shield to allied Kibo in range. If no other allied Kibo are in range, g
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -140,7 +128,7 @@ Grants a shield to allied Kibo in range. If no other allied Kibo are in range, g
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -153,7 +141,7 @@ Grants a shield to allied Kibo in range. If no other allied Kibo are in range, g
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Second-stage shield — 5% max HP*
 
-  duration: 1 · shield: 10 s
+  duration: 10 s · shield: 16% of current Max HP[0] of target
 
   <details><summary>raw data</summary>
 
@@ -170,7 +158,7 @@ Grants a shield to allied Kibo in range. If no other allied Kibo are in range, g
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Shield — 10% max HP*
 
-  duration: 1 · shield: 10 s
+  duration: 10 s · shield: 10% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 
@@ -188,7 +176,7 @@ Grants a shield to allied Kibo in range. If no other allied Kibo are in range, g
   *Developer note (machine-translated): Gadori - Shield Trigger — Trigger once*
   - then applies element `500134014`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune Second-stage Shield*
 
-  duration: 1
+  duration: 114.514 s
 
   <details><summary>raw data</summary>
 
@@ -199,7 +187,7 @@ Grants a shield to allied Kibo in range. If no other allied Kibo are in range, g
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune Second-stage Shield*
 
-  duration: 1
+  duration: 3 s
 
   <details><summary>raw data</summary>
 
@@ -224,11 +212,11 @@ Increases the effectiveness of shields this Kibo receives.
 - **SUFFER_SHIELDUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Gadori - Passive — Apply shield amplification 60%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 4000
 
   <details><summary>raw data</summary>
 
-  element `510201341` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SUFFER_SHIELDUP, calculateType Extra, elementType ChangePropertyElement
+  element `510201341` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SUFFER_SHIELDUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

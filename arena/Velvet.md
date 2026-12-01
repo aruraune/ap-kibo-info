@@ -23,7 +23,7 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -63,7 +63,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Barrage - Damage — 35% - fire attribute - magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -94,7 +94,7 @@ Spins and fires pillars of energy, dealing Light DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 3-Laser Damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 221% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -109,7 +109,7 @@ Spins and fires pillars of energy, dealing Light DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 3-Laser Damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -122,7 +122,7 @@ Spins and fires pillars of energy, dealing Light DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Exclusive 3 - ground collision damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 70% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -135,7 +135,7 @@ Spins and fires pillars of energy, dealing Light DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 3 - Laser Damage (extra damage from consuming Tuning)*
 
-  duration: 1 · damage: none
+  duration: none · damage: 1% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -168,11 +168,11 @@ While off-field, continuously restores this Kibo's Energy. At the start of comba
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Surprise Attack - (Opening) Restores energy per second while in hand — 30 points per second, lasting 10s*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 20
 
   <details><summary>raw data</summary>
 
-  element `510202464` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202464` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -182,7 +182,7 @@ While off-field, continuously restores this Kibo's Energy. At the start of comba
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -193,11 +193,11 @@ While off-field, continuously restores this Kibo's Energy. At the start of comba
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -207,7 +207,7 @@ While off-field, continuously restores this Kibo's Energy. At the start of comba
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -218,7 +218,7 @@ While off-field, continuously restores this Kibo's Energy. At the start of comba
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -232,7 +232,7 @@ While off-field, continuously restores this Kibo's Energy. At the start of comba
   *Developer note (machine-translated): [Arena] Downybrinny - Attack boost on entry*
   - then applies element `510755001`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Fluffheart Brinny - Attack Up — Attack increased by 27%.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -243,11 +243,11 @@ While off-field, continuously restores this Kibo's Energy. At the start of comba
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Fluffheart Brinny - Attack Up — Attack increased by 27%.*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 20%
 
   <details><summary>raw data</summary>
 
-  element `510755001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510755001` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

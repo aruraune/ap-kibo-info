@@ -23,7 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Charges forward and rams enemies, dealing Wind DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wild Harcha-Exclusive 2-Harcha Great Charge — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 174% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,18 +90,18 @@ Charges forward and rams enemies, dealing Wind DMG on hit.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -114,7 +114,7 @@ Charges forward and rams enemies, dealing Wind DMG on hit.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -145,11 +145,11 @@ Reduces this Kibo's Max HP and increases its ATK. Restores its HP when it deals 
 - **LEECH flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Absorb — After dealing damage, restore HP equal to 20% of that damage.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 300
 
   <details><summary>raw data</summary>
 
-  element `51020178` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID LEECH, calculateType Extra, elementType ChangePropertyElement
+  element `51020178` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID LEECH, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -160,11 +160,11 @@ Reduces this Kibo's Max HP and increases its ATK. Restores its HP when it deals 
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): HP decreased by 15%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -10%
 
   <details><summary>raw data</summary>
 
-  element `510203601` (ConfigTChangePropertyElementParams) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  element `510203601` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -175,11 +175,11 @@ Reduces this Kibo's Max HP and increases its ATK. Restores its HP when it deals 
 - **ATK +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): Attack increased by 20%.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 10%
 
   <details><summary>raw data</summary>
 
-  element `510203602` (ConfigTChangePropertyElementParams) · combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510203602` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

@@ -23,7 +23,7 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Grants this Kibo a shield, then cloaks itself in lightning and charges forward, 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] King Raga - charge collision damage — 150*
 
-  duration: 1 · damage: none
+  duration: none · damage: 157% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,7 +90,7 @@ Grants this Kibo a shield, then cloaks itself in lightning and charges forward, 
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] King Raga exclusive - self shield — 10% max HP*
 
-  duration: 1 · shield: 10 s
+  duration: 10 s · shield: 5% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 
@@ -107,7 +107,7 @@ Grants this Kibo a shield, then cloaks itself in lightning and charges forward, 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive-Residual lightning orb bullet damage — 9%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 52% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -122,7 +122,7 @@ Grants this Kibo a shield, then cloaks itself in lightning and charges forward, 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Boaraga - Wild Charge explosion damage — 150*
 
-  duration: 1 · damage: none
+  duration: none · damage: 140% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -159,7 +159,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
   - then applies element `510202314`: **CRI flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Ironmane Overlord-Extra crit when HP below 50% — 5%*
   - then applies element `510202315`: **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Ironmane Overlord-Extra damage reduction when HP below 50% — 5%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -170,7 +170,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ironmane Overlord-Triggers shield when HP below 50% — 10% shield*
 
-  duration: 1 · shield: 10 s
+  duration: 10 s · shield: 10% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 
@@ -187,11 +187,11 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Ironmane Overlord-Extra crit when HP below 50% — 5%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 500
 
   <details><summary>raw data</summary>
 
-  element `510202314` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `510202314` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -202,11 +202,11 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Ironmane Overlord-Extra damage reduction when HP below 50% — 5%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 500
 
   <details><summary>raw data</summary>
 
-  element `510202315` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+  element `510202315` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -217,11 +217,11 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Ironmane Overlord-Wild Burst-Base crit increase — Crit rate increased by 10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 500
 
   <details><summary>raw data</summary>
 
-  element `510202311` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `510202311` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -233,7 +233,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -244,11 +244,11 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -258,7 +258,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -269,7 +269,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 

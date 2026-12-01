@@ -20,7 +20,7 @@ Each time this Kibo deals DMG, increases its Break Efficiency by an additional 3
   *Developer note (machine-translated): Ice Shatter — Each time damage is dealt, stack 10% break; stacks up to 5 times;*
   - then applies element `536027002`: **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Each time damage is dealt, stack 3% break; max 5 stacks;*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -31,11 +31,11 @@ Each time this Kibo deals DMG, increases its Break Efficiency by an additional 3
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Each time damage is dealt, stack 3% break; max 5 stacks;*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 300
 
   <details><summary>raw data</summary>
 
-  element `536027002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+  element `536027002` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

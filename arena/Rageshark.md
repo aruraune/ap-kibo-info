@@ -23,7 +23,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -63,7 +63,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Barrage - Damage — 35% - fire attribute - magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -97,7 +97,7 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
   - then applies element `500294409`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Rageshark - Extra damage to [Wet] — 70%*
   - then applies element `500294408`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Rageshark - Remove target's [Wet]*
 
-  duration: 1
+  duration: 15 s
 
   <details><summary>raw data</summary>
 
@@ -108,7 +108,7 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Rageshark - Remove target's [Wet]*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
@@ -121,18 +121,18 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Wet state*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
-  element `500004036` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500004036` (ConfigTBuffElementParams) · time 16000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rageshark - Extra damage to [Wet] — 70%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 70% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -147,7 +147,7 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Stealth Bomb - Impact - Water — 70%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 431% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -162,7 +162,7 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Stealth invincibility*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -175,7 +175,7 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Clear invincibility*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
@@ -188,7 +188,7 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Stealth Crit - Slash — 70%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 204% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -222,7 +222,7 @@ Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -233,11 +233,11 @@ Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -247,7 +247,7 @@ Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -258,7 +258,7 @@ Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -273,7 +273,7 @@ Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `510200297`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Huntburn Shark Attack Boost*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -284,11 +284,11 @@ Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Huntburn Shark Attack Boost*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: 5%
 
   <details><summary>raw data</summary>
 
-  element `510200297` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 10, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510200297` (ConfigTChangePropertyElementParams) · time 15000, combineType Overlying, combineNumber 10, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -299,7 +299,7 @@ Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Huntburn Shark Detonation Damage — 160%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 

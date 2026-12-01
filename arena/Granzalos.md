@@ -23,13 +23,7 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Spike - Damage — 20% - Earth Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
-  | 2 | none | 20% of current ATK[0] of self |
-  | 3 | none | 20% of current ATK[0] of self |
-  | 4 | none | 20% of current ATK[0] of self |
-  | 5 | none | 20% of current ATK[0] of self |
+  duration: none · damage: 20% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -52,13 +46,7 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
-  | 2 | none | 35% of current ATK[0] of self |
-  | 3 | none | 35% of current ATK[0] of self |
-  | 4 | none | 35% of current ATK[0] of self |
-  | 5 | none | 35% of current ATK[0] of self |
+  duration: none · damage: 35% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -91,7 +79,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -116,7 +104,7 @@ Rams forward, dealing Earth DMG to enemies and shielding allied Kibo on the fiel
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive - Head Armor Bombardment Damage — 53%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 419% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -131,7 +119,7 @@ Rams forward, dealing Earth DMG to enemies and shielding allied Kibo on the fiel
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Displacement - Push Away*
 
-  duration: 1
+  duration: 0.3 s
 
   <details><summary>raw data</summary>
 
@@ -142,7 +130,7 @@ Rams forward, dealing Earth DMG to enemies and shielding allied Kibo on the fiel
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): Shield — 13% max HP*
 
-  duration: 1 · shield: 10 s
+  duration: 10 s · shield: 8% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 
@@ -159,7 +147,7 @@ Rams forward, dealing Earth DMG to enemies and shielding allied Kibo on the fiel
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 2 - Boiling Blood Hammer Damage — 70%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 70% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -184,11 +172,11 @@ Increases this Kibo's DEF and shield effectiveness.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Drill Lizard - Passive — Defense +26%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 15%
 
   <details><summary>raw data</summary>
 
-  element `51020036` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `51020036` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -199,11 +187,11 @@ Increases this Kibo's DEF and shield effectiveness.
 - **SHOOT_SHIELDUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Drill Lizard - Passive — Apply shield amplification 60%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2500
 
   <details><summary>raw data</summary>
 
-  element `51020034` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SHOOT_SHIELDUP, calculateType Extra, elementType ChangePropertyElement
+  element `51020034` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SHOOT_SHIELDUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

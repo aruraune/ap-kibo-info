@@ -63,30 +63,18 @@ Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wood-attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -99,17 +87,11 @@ Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants
 - **MASTERY_INC flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wood ball sustained overlimit crit increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20 |
-  | 2 | -1 (as stored) | 20 |
-  | 3 | -1 (as stored) | 20 |
-  | 4 | -1 (as stored) | 20 |
-  | 5 | -1 (as stored) | 20 |
+  duration: -1 (as stored) · amount: 20 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `554` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
+  element `554` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -118,17 +100,11 @@ Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Flattail - Crit rate boost Buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
-  | 2 | 16 s |
-  | 3 | 16 s |
-  | 4 | 16 s |
-  | 5 | 16 s |
+  duration: 16 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500259020` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500259020` (ConfigTBuffElementParams) · time 16000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -145,7 +121,7 @@ Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants
 
   <details><summary>raw data</summary>
 
-  element `500259021` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `500259021` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, combineNumber 1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2064 `F_MIN(B,(source.CRI[4]*A)/10000+H)`
 
@@ -164,30 +140,18 @@ Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -200,13 +164,7 @@ Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -272,13 +230,7 @@ Fires a beam forward, dealing Wood DMG to enemies.
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Charged beam - Damage — 35%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
-  | 2 | none | 35% of current ATK[0] of self |
-  | 3 | none | 35% of current ATK[0] of self |
-  | 4 | none | 35% of current ATK[0] of self |
-  | 5 | none | 35% of current ATK[0] of self |
+  duration: none · damage: 35% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -452,7 +404,7 @@ Wood Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -542,7 +494,7 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
   - then applies element `510111102`: **CRI_DMG flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Crit Damage increased by 15%*
   - then applies element `510111103`: **MASTERY_INC flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): 🇰Overlimit crit increased by 15%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -553,11 +505,11 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crit Damage increased by 15%*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: 650
 
   <details><summary>raw data</summary>
 
-  element `510111102` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `510111102` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -568,11 +520,11 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
 - **MASTERY_INC flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 🇰Overlimit crit increased by 15%*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: 650
 
   <details><summary>raw data</summary>
 
-  element `510111103` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
+  element `510111103` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Cover, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -583,7 +535,7 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unaffected by abnormal status — Control immunity*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 

@@ -23,13 +23,7 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Spike - Damage — 20% - Earth Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
-  | 2 | none | 20% of current ATK[0] of self |
-  | 3 | none | 20% of current ATK[0] of self |
-  | 4 | none | 20% of current ATK[0] of self |
-  | 5 | none | 20% of current ATK[0] of self |
+  duration: none · damage: 20% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -52,13 +46,7 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
-  | 2 | none | 35% of current ATK[0] of self |
-  | 3 | none | 35% of current ATK[0] of self |
-  | 4 | none | 35% of current ATK[0] of self |
-  | 5 | none | 35% of current ATK[0] of self |
+  duration: none · damage: 35% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -91,7 +79,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -116,7 +104,7 @@ Fires a shockwave at enemies, repeatedly dealing Earth DMG and increasing this K
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth Attribute Resonance - Main Body*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -129,11 +117,11 @@ Fires a shockwave at enemies, repeatedly dealing Earth DMG and increasing this K
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth break efficiency increased*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 595
 
   <details><summary>raw data</summary>
 
-  element `500468008` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+  element `500468008` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -142,7 +130,7 @@ Fires a shockwave at enemies, repeatedly dealing Earth DMG and increasing this K
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Heavylo Stomp - Damage — 189% - Earth - Physical*
 
-  duration: 1 · damage: none
+  duration: none · damage: 168% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -157,11 +145,11 @@ Fires a shockwave at enemies, repeatedly dealing Earth DMG and increasing this K
 - **DEF +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Heavylo Hoof - Defense increased by 6%, stackable up to 5 times — 6% increase, 5 stacks, 20s*
 
-  duration: 1 · amount: 20 s
+  duration: 20 s · amount: 6%
 
   <details><summary>raw data</summary>
 
-  element `500468009` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, frequency 99999, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `500468009` (ConfigTChangePropertyElementParams) · time 20000, combineType Overlying, combineNumber 5, frequency 99999, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -191,7 +179,7 @@ When taking DMG, restores Energy to allied Kibo on the field.
   *Developer note (machine-translated): [Arena] Heavy Rock Hoof - triggered on taking damage — All allied Kibo restore 50 energy*
   - then applies element `510468023`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Heavylo Hoof - Energy restored when taking damage — Immediately gain 50 energy*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -202,7 +190,7 @@ When taking DMG, restores Energy to allied Kibo on the field.
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Heavylo Hoof - Energy restored when taking damage — Immediately gain 50 energy*
 
-  duration: 1 · cooldown change (SetCoolDown): none
+  duration: none · cooldown change (SetCoolDown): 6500%
 
   <details><summary>raw data</summary>
 

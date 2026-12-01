@@ -23,7 +23,7 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Fireball (Dark) - damage — 20% - Dark - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame bullet (Dark attribute) - damage — 160%-Dark attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Releases a sound wave that deals Dark DMG to enemies and increases the Dark DMG 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1 Clamor Sound Wave - continuous attack*
 
-  duration: 1 · damage: none
+  duration: none · damage: 63% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,11 +90,11 @@ Releases a sound wave that deals Dark DMG to enemies and increases the Dark DMG 
 - **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Hiphop Bat - Dark element resistance reduction 1 — Dark Element Resistance Down [0.91%], lasts 16s*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: -2000
 
   <details><summary>raw data</summary>
 
-  element `500180008` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `500180008` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, combineNumber 1, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -105,7 +105,7 @@ Releases a sound wave that deals Dark DMG to enemies and increases the Dark DMG 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1 Clamor Sound Wave - finishing hit*
 
-  duration: 1 · damage: none
+  duration: none · damage: 74% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -132,11 +132,11 @@ While on-field, increases Energy Recovery Efficiency of allied Dark Kibo. While 
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Surprise Attack - (Opening) Restores energy per second while in hand — 30 points per second, lasting 10s*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 20
 
   <details><summary>raw data</summary>
 
-  element `510202464` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202464` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -146,7 +146,7 @@ While on-field, increases Energy Recovery Efficiency of allied Dark Kibo. While 
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -157,11 +157,11 @@ While on-field, increases Energy Recovery Efficiency of allied Dark Kibo. While 
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -171,7 +171,7 @@ While on-field, increases Energy Recovery Efficiency of allied Dark Kibo. While 
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -182,7 +182,7 @@ While on-field, increases Energy Recovery Efficiency of allied Dark Kibo. While 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -196,7 +196,7 @@ While on-field, increases Energy Recovery Efficiency of allied Dark Kibo. While 
   *Developer note (machine-translated): [Arena] Cheshabat - Energy Fullness - Energy regen trigger — While on field, continuously increases energy regen efficiency for all Dark attribute allied Kibo*
   - then applies element `510181001`: **SPGETUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Smiling Bat - Energy Fullness - energy regen boost effect — Energy regen efficiency increased 43%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -207,11 +207,11 @@ While on-field, increases Energy Recovery Efficiency of allied Dark Kibo. While 
 - **SPGETUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Smiling Bat - Energy Fullness - energy regen boost effect — Energy regen efficiency increased 43%*
 
-  duration: 1 · amount: 1.5 s
+  duration: 1.5 s · amount: 0.2
 
   <details><summary>raw data</summary>
 
-  element `510181001` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `510181001` (ConfigTChangePropertyElementParams) · time 1500, combineType Cover, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

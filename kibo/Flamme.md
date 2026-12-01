@@ -109,13 +109,7 @@ Attacks enemies for Fire DMG. Consumes 1 Fire Mark to also deal EX DMG.
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Consume 1 stack of Fire Tuning — 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -126,30 +120,18 @@ Attacks enemies for Fire DMG. Consumes 1 Fire Mark to also deal EX DMG.
 - **Buff** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute overdrive*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `199` (ConfigTBuffElementParams) · combineType Coexist, elementType BuffElement
+  element `199` (ConfigTBuffElementParams) · time 100, combineType Coexist, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire resonance overlimit damage — Fire resonance overlimit damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*4000/10000` |
-  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*4000/10000` |
-  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*4000/10000` |
-  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*4000/10000` |
-  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*4000/10000` |
+  duration: none · damage: `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*4000/10000` (all levels)
 
   <details><summary>raw data</summary>
 
@@ -163,13 +145,7 @@ Attacks enemies for Fire DMG. Consumes 1 Fire Mark to also deal EX DMG.
   *Developer note (machine-translated): Fire attribute resonance DoT damage lasts 6s — Triggers once every 1s*
   - then applies element `197`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Fire attribute echo — 100 stacks DoT damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6.1 s |
-  | 2 | 6.1 s |
-  | 3 | 6.1 s |
-  | 4 | 6.1 s |
-  | 5 | 6.1 s |
+  duration: 6.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -180,13 +156,7 @@ Attacks enemies for Fire DMG. Consumes 1 Fire Mark to also deal EX DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute echo — 100 stacks DoT damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*1000/10000` |
-  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*1000/10000` |
-  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*1000/10000` |
-  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*1000/10000` |
-  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*1000/10000` |
+  duration: none · damage: `source.CONSUME_PACK_ELEMENT_COUNT [150]*source.ATK[0]*1000/10000` (all levels)
 
   <details><summary>raw data</summary>
 
@@ -199,47 +169,29 @@ Attacks enemies for Fire DMG. Consumes 1 Fire Mark to also deal EX DMG.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -252,13 +204,7 @@ Attacks enemies for Fire DMG. Consumes 1 Fire Mark to also deal EX DMG.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -330,13 +276,7 @@ Fires a Fireball at the enemy, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
-  | 2 | none | 35% of current ATK[0] of self |
-  | 3 | none | 35% of current ATK[0] of self |
-  | 4 | none | 35% of current ATK[0] of self |
-  | 5 | none | 35% of current ATK[0] of self |
+  duration: none · damage: 35% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -479,7 +419,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -564,11 +504,11 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510122101` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510122101` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -579,11 +519,11 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510122102` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510122102` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -594,11 +534,11 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **EARTH_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510122103` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510122103` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -609,11 +549,11 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **WOOD_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510122104` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510122104` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -624,11 +564,11 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **ICE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510122105` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510122105` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -639,11 +579,11 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510122106` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510122106` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -654,11 +594,11 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510122107` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510122107` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -669,11 +609,11 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510122109` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DARK_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510122109` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID DARK_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -684,11 +624,11 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510122108` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510122108` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -699,11 +639,11 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - **NORMAL_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Elemental Horn — All elemental damage increased by 20%;*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510122110` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510122110` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

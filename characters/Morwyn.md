@@ -79,24 +79,11 @@ id `10900101` · JP ハクオン剣舞 · internal 末音 - 普通攻击
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -153,20 +140,7 @@ id `10900101` · JP ハクオン剣舞 · internal 末音 - 普通攻击
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Extreme counter hit1~3 — 2nd hit*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
-  | 2 | none | 10% of current ATK[0] of self |
-  | 3 | none | 10% of current ATK[0] of self |
-  | 4 | none | 10% of current ATK[0] of self |
-  | 5 | none | 10% of current ATK[0] of self |
-  | 6 | none | 10% of current ATK[0] of self |
-  | 7 | none | 10% of current ATK[0] of self |
-  | 8 | none | 10% of current ATK[0] of self |
-  | 9 | none | 10% of current ATK[0] of self |
-  | 10 | none | 10% of current ATK[0] of self |
-  | 11 | none | 10% of current ATK[0] of self |
-  | 12 | none | 10% of current ATK[0] of self |
+  duration: none · damage: 10% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -179,48 +153,22 @@ id `10900101` · JP ハクオン剣舞 · internal 末音 - 普通攻击
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Crystal buff — Crystal buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 8 s |
-  | 2 | 8 s |
-  | 3 | 8 s |
-  | 4 | 8 s |
-  | 5 | 8 s |
-  | 6 | 8 s |
-  | 7 | 8 s |
-  | 8 | 8 s |
-  | 9 | 8 s |
-  | 10 | 8 s |
-  | 11 | 8 s |
-  | 12 | 8 s |
+  duration: 8 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `109001270` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `109001270` (ConfigTBuffElementParams) · time 8000, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **InterruptionLevel flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive: stagger resistance increased by 1 level*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 10 |
-  | 2 | -1 (as stored) | 10 |
-  | 3 | -1 (as stored) | 10 |
-  | 4 | -1 (as stored) | 10 |
-  | 5 | -1 (as stored) | 10 |
-  | 6 | -1 (as stored) | 10 |
-  | 7 | -1 (as stored) | 10 |
-  | 8 | -1 (as stored) | 10 |
-  | 9 | -1 (as stored) | 10 |
-  | 10 | -1 (as stored) | 10 |
-  | 11 | -1 (as stored) | 10 |
-  | 12 | -1 (as stored) | 10 |
+  duration: -1 (as stored) · amount: 10 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `109001365` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID InterruptionLevel, calculateType Extra, elementType ChangePropertyElement
+  element `109001365` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID InterruptionLevel, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -229,24 +177,11 @@ id `10900101` · JP ハクオン剣舞 · internal 末音 - 普通攻击
 - **MASTERY +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): 6-string: overlimit intensity increased by 3 stacks*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | 10% |
-  | 2 | 8 s | 10% |
-  | 3 | 8 s | 10% |
-  | 4 | 8 s | 10% |
-  | 5 | 8 s | 10% |
-  | 6 | 8 s | 10% |
-  | 7 | 8 s | 10% |
-  | 8 | 8 s | 10% |
-  | 9 | 8 s | 10% |
-  | 10 | 8 s | 10% |
-  | 11 | 8 s | 10% |
-  | 12 | 8 s | 10% |
+  duration: 8 s · amount: 10% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `109001372` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+  element `109001372` (ConfigTChangePropertyElementParams) · time 8000, combineType Overlying, combineNumber 3, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -375,48 +310,22 @@ id `10900112` · JP 躍動せし雷轟 · internal 末音 - 技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -641,20 +550,7 @@ id `10900113` · JP 華麗なる剣舞楽章 · internal 末音 - 大招
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Consume up to 2 stacks of Lightning Resonance*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -665,44 +561,18 @@ id `10900113` · JP 華麗なる剣舞楽章 · internal 末音 - 大招
 - **Buff** · re-apply: coexist (共存)
   *Developer note (machine-translated): Lightning-attribute overdrive*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `299` (ConfigTBuffElementParams) · combineType Coexist, elementType BuffElement
+  element `299` (ConfigTBuffElementParams) · time 100, combineType Coexist, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Lightning-attribute overdrive damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
-  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
-  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
-  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
-  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
-  | 6 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
-  | 7 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
-  | 8 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
-  | 9 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
-  | 10 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
-  | 11 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
-  | 12 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
+  duration: none · damage: `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` (all levels)
 
   <details><summary>raw data</summary>
 
@@ -715,20 +585,7 @@ id `10900113` · JP 華麗なる剣舞楽章 · internal 末音 - 大招
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Lightning-attribute overdrive*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -739,24 +596,11 @@ id `10900113` · JP 華麗なる剣舞楽章 · internal 末音 - 大招
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Lightning-attribute overdrive defense percentage penetration*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
-  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
-  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
-  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
-  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
-  | 6 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
-  | 7 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
-  | 8 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
-  | 9 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
-  | 10 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
-  | 11 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
-  | 12 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
+  duration: 15 s · amount: `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` (all levels)
 
   <details><summary>raw data</summary>
 
-  element `293` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+  element `293` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, combineNumber 1, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
 
@@ -765,20 +609,7 @@ id `10900113` · JP 華麗なる剣舞楽章 · internal 末音 - 大招
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Consume up to 2 stacks of Wind Resonance*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -789,44 +620,18 @@ id `10900113` · JP 華麗なる剣舞楽章 · internal 末音 - 大招
 - **Buff** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anemo overdrive — 1*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `799` (ConfigTBuffElementParams) · combineType Coexist, elementType BuffElement
+  element `799` (ConfigTBuffElementParams) · time 100, combineType Coexist, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anemo overdrive damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 6 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 7 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 8 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 9 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 10 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 11 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
-  | 12 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` |
+  duration: none · damage: `source.CONSUME_PACK_ELEMENT_COUNT [750]*source.ATK[0]*4000/10000` (all levels)
 
   <details><summary>raw data</summary>
 
@@ -839,20 +644,7 @@ id `10900113` · JP 華麗なる剣舞楽章 · internal 末音 - 大招
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anemo overdrive energy recovery trigger*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -863,20 +655,7 @@ id `10900113` · JP 華麗なる剣舞楽章 · internal 末音 - 大招
 - **Sp** · re-apply: coexist (共存)
   *Developer note (machine-translated): Anemo overdrive energy recovery*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 6 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 7 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 8 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 9 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 10 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 11 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
-  | 12 | none | `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` |
+  duration: none · cooldown change (SetCoolDown): `source.CONSUME_PACK_ELEMENT_COUNT [750]*3000/10000` (all levels)
 
   <details><summary>raw data</summary>
 
@@ -889,20 +668,7 @@ id `10900113` · JP 華麗なる剣舞楽章 · internal 末音 - 大招
 - **Sp** · re-apply: coexist (共存)
   *Developer note (machine-translated): Reduce CD — Reduce CD*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | -2000% |
-  | 2 | none | -2000% |
-  | 3 | none | -2000% |
-  | 4 | none | -2000% |
-  | 5 | none | -2000% |
-  | 6 | none | -2000% |
-  | 7 | none | -2000% |
-  | 8 | none | -2000% |
-  | 9 | none | -2000% |
-  | 10 | none | -2000% |
-  | 11 | none | -2000% |
-  | 12 | none | -2000% |
+  duration: none · cooldown change (SetCoolDown): -2000% (all levels)
 
   <details><summary>raw data</summary>
 
@@ -915,92 +681,40 @@ id `10900113` · JP 華麗なる剣舞楽章 · internal 末音 - 大招
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - medium hit — L3, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510009` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510009` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - impact short — L2, about 1.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 3 s |
-  | 2 | 3 s |
-  | 3 | 3 s |
-  | 4 | 3 s |
-  | 5 | 3 s |
-  | 6 | 3 s |
-  | 7 | 3 s |
-  | 8 | 3 s |
-  | 9 | 3 s |
-  | 10 | 3 s |
-  | 11 | 3 s |
-  | 12 | 3 s |
+  duration: 3 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510005` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510005` (ConfigTBuffElementParams) · time 3000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 6th String: Clear enhancement effects after using Ultimate — It doesn't matter if 0th String is placed in the Ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1013,24 +727,11 @@ id `10900113` · JP 華麗なる剣舞楽章 · internal 末音 - 大招
 - **MASTERY +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): 6-string: overlimit intensity increased by 3 stacks*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | 10% |
-  | 2 | 8 s | 10% |
-  | 3 | 8 s | 10% |
-  | 4 | 8 s | 10% |
-  | 5 | 8 s | 10% |
-  | 6 | 8 s | 10% |
-  | 7 | 8 s | 10% |
-  | 8 | 8 s | 10% |
-  | 9 | 8 s | 10% |
-  | 10 | 8 s | 10% |
-  | 11 | 8 s | 10% |
-  | 12 | 8 s | 10% |
+  duration: 8 s · amount: 10% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `109001372` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+  element `109001372` (ConfigTChangePropertyElementParams) · time 8000, combineType Overlying, combineNumber 3, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -1159,48 +860,22 @@ id `10900121` · JP 烈風旋 · internal 入场技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -1319,11 +994,11 @@ Increases own final EX DMG by 20%. While "Glimmer" is active, increases own Stag
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): New Passive: Overdrive damage increased*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `109001316` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `109001316` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1332,11 +1007,11 @@ Increases own final EX DMG by 20%. While "Glimmer" is active, increases own Stag
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Sustained Block] hit-targeting Buff marker*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
-  element `65` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `65` (ConfigTBuffElementParams) · time 100, combineType Cover, elementType BuffElement
 
   </details>
 

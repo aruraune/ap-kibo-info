@@ -24,7 +24,7 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX DMG by 3% 
   - then applies element `532075002`: **MASTERY +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Overlimit Damage increases by 1.5%, up to a maximum of 4.5%*
   - then applies element `532075002`: **MASTERY +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Overlimit Damage increases by 1.5%, up to a maximum of 4.5%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -35,11 +35,11 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX DMG by 3% 
 - **MASTERY +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Overlimit Damage increases by 1.5%, up to a maximum of 4.5%*
 
-  duration: 1 · amount: 30 s
+  duration: 30 s · amount: 3%
 
   <details><summary>raw data</summary>
 
-  element `532075002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 3, attributeID MASTERY, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `532075002` (ConfigTChangePropertyElementParams) · maxCount -1, time 30000, combineType Overlying, combineNumber 3, attributeID MASTERY, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

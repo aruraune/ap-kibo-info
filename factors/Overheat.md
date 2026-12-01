@@ -27,7 +27,7 @@ Increases this Kibo's Fire DMG by 10% and CRIT DMG by 15%.
   - chance roll: formula 110001 `IF((self.ELEMENT_LAYERS[150]+self.ELEMENT_LAYERS[250]+self.ELEMENT_LAYERS[350]+self.ELEMENT_LAYERS[450]+self.ELEMENT_LAYERS[550]+self.ELEMENT_LAYERS[650]+self.ELEMENT_LAYERS[750]+self.ELEMENT_LAYERS[850]+self.ELEMENT_LAYERS[950])>=M,1,0)` → `IF((self.ELEMENT_LAYERS[150]+self.ELEMENT_LAYERS[250]+self.ELEMENT_LAYERS[350]+self.ELEMENT_LAYERS[450]+self.ELEMENT_LAYERS[550]+self.ELEMENT_LAYERS[650]+self.ELEMENT_LAYERS[750]+self.ELEMENT_LAYERS[850]+self.ELEMENT_LAYERS[950])>=2,1,0)`
   - then applies element `536024002`: **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All Damage +30%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -38,11 +38,11 @@ Increases this Kibo's Fire DMG by 10% and CRIT DMG by 15%.
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All Damage +30%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 3000
 
   <details><summary>raw data</summary>
 
-  element `536024002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `536024002` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

@@ -19,7 +19,7 @@ Deals 25% more DMG to bosses.
   - condition 20 with param 2
   - then applies element `533811002`: **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Damage increased by 10%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -30,11 +30,11 @@ Deals 25% more DMG to bosses.
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage increased by 10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1000
 
   <details><summary>raw data</summary>
 
-  element `533811002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `533811002` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

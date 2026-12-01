@@ -88,7 +88,7 @@ Increases its Wind partner's EX Power and grants the party 1 Wind Mark. Then att
 
   <details><summary>raw data</summary>
 
-  element `500185021` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+  element `500185021` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, combineNumber 1, frequency 1, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 2071 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)/10000`
 
@@ -107,13 +107,7 @@ Increases its Wind partner's EX Power and grants the party 1 Wind Mark. Then att
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -126,17 +120,11 @@ Increases its Wind partner's EX Power and grants the party 1 Wind Mark. Then att
 - **SPGETUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Energy recovery amplification*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `751` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `751` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -145,30 +133,18 @@ Increases its Wind partner's EX Power and grants the party 1 Wind Mark. Then att
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -181,13 +157,7 @@ Increases its Wind partner's EX Power and grants the party 1 Wind Mark. Then att
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -229,17 +199,11 @@ Increases its Wind partner's EX Power and grants the party 1 Wind Mark. Then att
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive 2 - Butterfly Scale Powder - crit boost — Gain 5% crit rate of Rainbow Butterfly + 1 crit rate*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 1 |
-  | 2 | 16 s | 1 |
-  | 3 | 16 s | 1 |
-  | 4 | 16 s | 1 |
-  | 5 | 16 s | 1 |
+  duration: 16 s · amount: 1 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500185009` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `500185009` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, combineNumber 1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2002 `(self.CRI[4]*B)/10000+H`
 
@@ -466,7 +430,7 @@ Passive: While mounted, increases this Kibo's Movement Speed by 5% every 10s. Ma
   - then applies element `500185016`: **SPEED_RATIO flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): [Mount] - Attribute change - speed up*
   - then applies element `500185023`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated):  — Effect playback only, no logic*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -477,11 +441,11 @@ Passive: While mounted, increases this Kibo's Movement Speed by 5% every 10s. Ma
 - **SPEED_RATIO flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Mount] - Attribute change - speed up*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 500
 
   <details><summary>raw data</summary>
 
-  element `500185016` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
+  element `500185016` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 3, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -492,11 +456,11 @@ Passive: While mounted, increases this Kibo's Movement Speed by 5% every 10s. Ma
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Mount] Speed-up buff effect — Effect playback only, no logic*
 
-  duration: 1
+  duration: 5 s
 
   <details><summary>raw data</summary>
 
-  element `500216016` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 5, elementType BuffElement
+  element `500216016` (ConfigTBuffElementParams) · time 5000, combineType Overlying, combineNumber 5, elementType BuffElement
 
   </details>
 
@@ -504,7 +468,7 @@ Passive: While mounted, increases this Kibo's Movement Speed by 5% every 10s. Ma
   *Developer note (machine-translated): [Mount] Effect playback trigger*
   - then applies element `500216018`: **SPEED_RATIO flat +** · re-apply: coexist (共存) — *Developer note (machine-translated): [Mount] - Leoburn - Effect playback*
 
-  duration: 1
+  duration: 5 s
 
   <details><summary>raw data</summary>
 
@@ -515,11 +479,11 @@ Passive: While mounted, increases this Kibo's Movement Speed by 5% every 10s. Ma
 - **SPEED_RATIO flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Mount] - Leoburn - Effect playback*
 
-  duration: 1 · amount: 0.81 s
+  duration: 0.81 s · amount: 0
 
   <details><summary>raw data</summary>
 
-  element `500216018` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 999, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
+  element `500216018` (ConfigTChangePropertyElementParams) · time 810, combineType Coexist, combineNumber 999, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -594,7 +558,7 @@ Light Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -654,7 +618,7 @@ After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7
   - then applies element `510160102`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Kibo and partner character attack increased by 2%, stacks up to 6 times, lasts 30s.*
   - then applies element `510160102`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Kibo and partner character attack increased by 2%, stacks up to 6 times, lasts 30s.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -665,11 +629,11 @@ After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Kibo and partner character attack increased by 2%, stacks up to 6 times, lasts 30s.*
 
-  duration: 1 · amount: 30 s
+  duration: 30 s · amount: 1.7%
 
   <details><summary>raw data</summary>
 
-  element `510160102` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 6, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510160102` (ConfigTChangePropertyElementParams) · maxCount -1, time 30000, combineType Overlying, combineNumber 6, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -696,7 +660,7 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
   - then applies element `510151401`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*
   - then applies element `510151402`: **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Phantom — On entry, toughness break increased by 30% for 5s.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -707,11 +671,11 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 14%
 
   <details><summary>raw data</summary>
 
-  element `510151401` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `510151401` (ConfigTChangePropertyElementParams) · maxCount -1, time 16000, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -722,11 +686,11 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Phantom — On entry, toughness break increased by 30% for 5s.*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510151402` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `510151402` (ConfigTChangePropertyElementParams) · maxCount -1, time 16000, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

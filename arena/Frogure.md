@@ -23,7 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -79,7 +79,7 @@ Plays a tune that continuously restores HP and Energy to allied Kibo on the fiel
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Recovery*
 
-  duration: 1 · damage: none
+  duration: none · damage: 2% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 
@@ -94,7 +94,7 @@ Plays a tune that continuously restores HP and Energy to allied Kibo on the fiel
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Recovery - Final*
 
-  duration: 1 · damage: none
+  duration: none · damage: 2% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 
@@ -109,7 +109,7 @@ Plays a tune that continuously restores HP and Energy to allied Kibo on the fiel
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Exclusive 1-Energy gain*
 
-  duration: 1 · cooldown change (SetCoolDown): none
+  duration: none · cooldown change (SetCoolDown): 1500%
 
   <details><summary>raw data</summary>
 
@@ -124,7 +124,7 @@ Plays a tune that continuously restores HP and Energy to allied Kibo on the fiel
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Exclusive 1-Energy gain-Final*
 
-  duration: 1 · cooldown change (SetCoolDown): none
+  duration: none · cooldown change (SetCoolDown): 3000%
 
   <details><summary>raw data</summary>
 
@@ -139,7 +139,7 @@ Plays a tune that continuously restores HP and Energy to allied Kibo on the fiel
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Immunity Buff — Immune to the energy element of its own ultimate*
 
-  duration: 1
+  duration: 8 s
 
   <details><summary>raw data</summary>
 
@@ -165,7 +165,7 @@ Increases Wind and Lightning DMG of allied Kibo on the field. Continuously resto
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -176,11 +176,11 @@ Increases Wind and Lightning DMG of allied Kibo on the field. Continuously resto
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -190,7 +190,7 @@ Increases Wind and Lightning DMG of allied Kibo on the field. Continuously resto
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -201,7 +201,7 @@ Increases Wind and Lightning DMG of allied Kibo on the field. Continuously resto
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -214,7 +214,7 @@ Increases Wind and Lightning DMG of allied Kibo on the field. Continuously resto
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Soundfrog - area detection adds buff — Wind and Lightning attribute damage increased by 15%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -225,11 +225,11 @@ Increases Wind and Lightning DMG of allied Kibo on the field. Continuously resto
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Soundfrog - Trait increases Wind element damage — Increase 15%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510203702` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 1, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510203702` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber 1, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -240,11 +240,11 @@ Increases Wind and Lightning DMG of allied Kibo on the field. Continuously resto
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Soundfrog - Trait increases Thunder element damage — Increase 15%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510203703` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 1, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510203703` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber 1, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

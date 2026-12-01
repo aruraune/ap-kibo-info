@@ -23,11 +23,11 @@ Reduces this Kibo's DMG Taken by 4.2%.
 - **SUFFER_DMGDOWN set to** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Reduction I — Damage Reduction +10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1000
 
   <details><summary>raw data</summary>
 
-  element `533025001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SUFFER_DMGDOWN, elementType ChangePropertyElement
+  element `533025001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SUFFER_DMGDOWN, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

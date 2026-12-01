@@ -17,11 +17,11 @@ Increases allied Kibo ATK by 9% and DMG Dealt by 12.5%. Does not stack.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team Kibo ATK +1.4%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1.4%
 
   <details><summary>raw data</summary>
 
-  element `533808001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `533808001` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -32,11 +32,11 @@ Increases allied Kibo ATK by 9% and DMG Dealt by 12.5%. Does not stack.
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team Kibo damage amplification +2.0%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 200
 
   <details><summary>raw data</summary>
 
-  element `533808002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `533808002` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, combineNumber -1, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

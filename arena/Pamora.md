@@ -23,7 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,11 +75,11 @@ Increases this Kibo's CRIT Rate and rushes forward, dealing Lightning DMG to ene
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Electric-attribute generic - electrified state*
 
-  duration: 1
+  duration: 6 s
 
   <details><summary>raw data</summary>
 
-  element `500175024` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500175024` (ConfigTBuffElementParams) · time 6000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -88,7 +88,7 @@ Increases this Kibo's CRIT Rate and rushes forward, dealing Lightning DMG to ene
   - condition 8 with param 37
   - then applies element `500175026`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Electric-attribute generic - electrified triggers lightning damage — 3% max HP*
 
-  duration: 1
+  duration: 6 s
 
   <details><summary>raw data</summary>
 
@@ -99,7 +99,7 @@ Increases this Kibo's CRIT Rate and rushes forward, dealing Lightning DMG to ene
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Electric-attribute generic - electrified triggers lightning damage — 3% max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: 3% of current Max HP[0] of target
 
   <details><summary>raw data</summary>
 
@@ -112,7 +112,7 @@ Increases this Kibo's CRIT Rate and rushes forward, dealing Lightning DMG to ene
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Charge damage — 160%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 567% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -127,11 +127,11 @@ Increases this Kibo's CRIT Rate and rushes forward, dealing Lightning DMG to ene
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Pamora - Exclusive - Crit Rate Up — Crit rate increased by 10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `500296106` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `500296106` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -155,7 +155,7 @@ Dealing DMG to an enemy increases the Lightning DMG that enemy takes. Continuous
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -166,11 +166,11 @@ Dealing DMG to an enemy increases the Lightning DMG that enemy takes. Continuous
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -180,7 +180,7 @@ Dealing DMG to an enemy increases the Lightning DMG that enemy takes. Continuous
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -191,7 +191,7 @@ Dealing DMG to an enemy increases the Lightning DMG that enemy takes. Continuous
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -205,7 +205,7 @@ Dealing DMG to an enemy increases the Lightning DMG that enemy takes. Continuous
   *Developer note (machine-translated): [Arena] Pamora - Attack Target Trigger — Apply Lightning Resistance Down to target*
   - then applies element `510202962`: **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Pamora - Lightning Element Resistance Down — 15%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -216,11 +216,11 @@ Dealing DMG to an enemy increases the Lightning DMG that enemy takes. Continuous
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Pamora - Lightning Element Resistance Down — 15%*
 
-  duration: 1 · amount: 12 s
+  duration: 12 s · amount: -1500
 
   <details><summary>raw data</summary>
 
-  element `510202962` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510202962` (ConfigTChangePropertyElementParams) · time 12000, combineType Cover, combineNumber 1, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

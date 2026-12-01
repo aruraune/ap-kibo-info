@@ -23,7 +23,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Water Attribute) - Damage — 160% - Water Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Deals Water DMG to enemies multiple times.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Master Billiver - Exclusive 2 - Torrent Combo - first two hits — 84%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 88% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,7 +90,7 @@ Deals Water DMG to enemies multiple times.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Master Billiver - Exclusive 2 - Torrent Combo - ground slam damage — 70%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 205% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -105,7 +105,7 @@ Deals Water DMG to enemies multiple times.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Master Billiver - Exclusive 2 - Torrent Combo final hit damage — 70%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 239% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -120,7 +120,7 @@ Deals Water DMG to enemies multiple times.
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Beaver Master - Knockback*
 
-  duration: 1
+  duration: 0.25 s
 
   <details><summary>raw data</summary>
 
@@ -151,7 +151,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
   - condition 7 with param 500004036
   - then applies element `510200984`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Water Rock Guard - consume Wet state*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -162,7 +162,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Water Rock Guard - consume Wet state*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
@@ -175,18 +175,18 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Wet state*
 
-  duration: 1
+  duration: 16 s
 
   <details><summary>raw data</summary>
 
-  element `500004036` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500004036` (ConfigTBuffElementParams) · time 16000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Master Billiver - Ripple Water Ring - heal — 39% ATK*
 
-  duration: 1 · damage: none
+  duration: none · damage: 60% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -201,7 +201,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Master Billiver - Ripple Water Ring - damage — 216% damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 120% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -216,7 +216,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Master Waver - Ripple secondary water ring - damage — 10% damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 25% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -229,7 +229,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Master Waver - Ripple secondary water ring - healing — Restore HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: 11% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 

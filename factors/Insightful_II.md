@@ -24,7 +24,7 @@ Increases this Kibo's EX Power by 200 and CRIT Rate by 4.5%.
 - **MASTERY set to** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning Crit Boost II — Tuning Intensity +2%, Crit +2%*
 
-  duration: 1 · amount: none
+  duration: none · amount: 0.02
 
   <details><summary>raw data</summary>
 

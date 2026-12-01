@@ -76,30 +76,18 @@ Rams enemies and creates an electric field, dealing Lightning DMG. Consumes 1 Li
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -112,13 +100,7 @@ Rams enemies and creates an electric field, dealing Lightning DMG. Consumes 1 Li
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -131,34 +113,22 @@ Rams enemies and creates an electric field, dealing Lightning DMG. Consumes 1 Li
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -194,13 +164,7 @@ Rams enemies and creates an electric field, dealing Lightning DMG. Consumes 1 Li
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive 1 - Discharge - pull*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.2 s |
-  | 2 | 0.2 s |
-  | 3 | 0.2 s |
-  | 4 | 0.2 s |
-  | 5 | 0.2 s |
+  duration: 0.2 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -211,13 +175,7 @@ Rams enemies and creates an electric field, dealing Lightning DMG. Consumes 1 Li
 - **Consume Pack** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive 1 - Discharge - mark consumption*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -228,30 +186,18 @@ Rams enemies and creates an electric field, dealing Lightning DMG. Consumes 1 Li
 - **Buff** · re-apply: coexist (共存)
   *Developer note (machine-translated): Lightning-attribute overdrive*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `299` (ConfigTBuffElementParams) · combineType Coexist, elementType BuffElement
+  element `299` (ConfigTBuffElementParams) · time 100, combineType Coexist, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Lightning-attribute overdrive damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
-  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
-  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
-  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
-  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` |
+  duration: none · damage: `source.CONSUME_PACK_ELEMENT_COUNT [250]*source.ATK[0]*4000/10000` (all levels)
 
   <details><summary>raw data</summary>
 
@@ -264,13 +210,7 @@ Rams enemies and creates an electric field, dealing Lightning DMG. Consumes 1 Li
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Lightning-attribute overdrive*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -281,17 +221,11 @@ Rams enemies and creates an electric field, dealing Lightning DMG. Consumes 1 Li
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Lightning-attribute overdrive defense percentage penetration*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
-  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
-  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
-  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
-  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` |
+  duration: 15 s · amount: `source.CONSUME_PACK_ELEMENT_COUNT [250]*30` (all levels)
 
   <details><summary>raw data</summary>
 
-  element `293` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+  element `293` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, combineNumber 1, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 107207 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I`
 
@@ -300,17 +234,11 @@ Rams enemies and creates an electric field, dealing Lightning DMG. Consumes 1 Li
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive 1 - Discharge - Lightning vulnerability debuff*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 12 s | -410 |
-  | 2 | 12 s | -410 |
-  | 3 | 12 s | -410 |
-  | 4 | 12 s | -410 |
-  | 5 | 12 s | -410 |
+  duration: 12 s · amount: -410 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500249006` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency -1, attributeID ELEC_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `500249006` (ConfigTChangePropertyElementParams) · time 12000, combineType Cover, combineNumber 1, frequency -1, attributeID ELEC_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -416,13 +344,7 @@ Rams enemies and creates an electric field, dealing Lightning DMG. Consumes 1 Li
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Exclusive 1 - Discharge - Lightning DoT*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 61.1% of current ATK[0] of self |
-  | 2 | none | 61.1% of current ATK[0] of self |
-  | 3 | none | 61.1% of current ATK[0] of self |
-  | 4 | none | 61.1% of current ATK[0] of self |
-  | 5 | none | 61.1% of current ATK[0] of self |
+  duration: none · damage: 61.1% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -529,13 +451,7 @@ Launches small Thunder Balls in quick succession over 2 volleys, dealing Lightni
   - then applies element `50708202`: **Switch Skill Index** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Switch Sub-skill*
   - then applies element `50708203`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Clear Trigger*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1000 s |
-  | 2 | 1000 s |
-  | 3 | 1000 s |
-  | 4 | 1000 s |
-  | 5 | 1000 s |
+  duration: 1000 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -546,13 +462,7 @@ Launches small Thunder Balls in quick succession over 2 volleys, dealing Lightni
 - **Switch Skill Index** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Switch Sub-skill*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -563,13 +473,7 @@ Launches small Thunder Balls in quick succession over 2 volleys, dealing Lightni
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Clear Trigger*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -611,13 +515,7 @@ Launches small Thunder Balls in quick succession over 2 volleys, dealing Lightni
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Clear Skill Switch*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -775,11 +673,11 @@ Increases DMG dealt by its Kibo Skills by 80%.
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Condensed Light Fluff Feather — Kibo skill (non-special skill) damage increased by 50%.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 8000
 
   <details><summary>raw data</summary>
 
-  element `510121301` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, frequency 999999, frequencyType CauseDmgCount, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
+  element `510121301` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, frequency 999999, frequencyType CauseDmgCount, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

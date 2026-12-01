@@ -17,11 +17,11 @@ Grants this Kibo 7% Lifesteal.
 - **LEECH flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Vampiric Fang — Own lifesteal increased by 15%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510121001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID LEECH, calculateType Extra, elementType ChangePropertyElement
+  element `510121001` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID LEECH, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

@@ -23,7 +23,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Water Attribute) - Damage — 160% - Water Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -79,7 +79,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Staray Water Surge continuous attack*
 
-  duration: 1 · damage: none
+  duration: none · damage: 30% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -94,11 +94,11 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **SUFFER_DMGDOWN flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): General-stackable vulnerability*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: -10000% of ELEMENT_LAYERS[500518022] of target
 
   <details><summary>raw data</summary>
 
-  element `500518022` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 150, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+  element `500518022` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Overlying, combineNumber 150, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 115 `target.ELEMENT_LAYERS[H]*I`
 
@@ -107,7 +107,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Staray Water Surge finishing explosion*
 
-  duration: 1 · damage: none
+  duration: none · damage: 50% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -122,18 +122,18 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -146,7 +146,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -159,7 +159,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flyly Water Surge Continuous Attack*
 
-  duration: 1 · damage: none
+  duration: none · damage: 5% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -172,7 +172,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flyly Water Surge Finishing Explosion*
 
-  duration: 1 · damage: none
+  duration: none · damage: 15% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -185,7 +185,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flyly Water Surge Continuous Attack*
 
-  duration: 1 · damage: none
+  duration: none · damage: 5% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -198,7 +198,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flyly Water Surge Finishing Explosion*
 
-  duration: 1 · damage: none
+  duration: none · damage: 15% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -211,7 +211,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Staray Water Surge continuous attack long knock-up*
 
-  duration: 1 · damage: none
+  duration: none · damage: 0
 
   <details><summary>raw data</summary>
 
@@ -244,7 +244,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Staray Water Surge continuous attack*
 
-  duration: 1 · damage: none
+  duration: none · damage: 30% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -259,11 +259,11 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **SUFFER_DMGDOWN flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): General-stackable vulnerability*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: -10000% of ELEMENT_LAYERS[500518022] of target
 
   <details><summary>raw data</summary>
 
-  element `500518022` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 150, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+  element `500518022` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Overlying, combineNumber 150, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 115 `target.ELEMENT_LAYERS[H]*I`
 
@@ -272,7 +272,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Staray Water Surge finishing explosion*
 
-  duration: 1 · damage: none
+  duration: none · damage: 50% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -287,18 +287,18 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -311,7 +311,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -324,7 +324,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mark element — No effect*
 
-  duration: 1
+  duration: 12 s
 
   <details><summary>raw data</summary>
 
@@ -335,7 +335,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flyly Water Surge Continuous Attack*
 
-  duration: 1 · damage: none
+  duration: none · damage: 5% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -348,7 +348,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flyly Water Surge Finishing Explosion*
 
-  duration: 1 · damage: none
+  duration: none · damage: 15% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -361,7 +361,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flyly Water Surge Continuous Attack*
 
-  duration: 1 · damage: none
+  duration: none · damage: 5% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -374,7 +374,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flyly Water Surge Finishing Explosion*
 
-  duration: 1 · damage: none
+  duration: none · damage: 15% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -387,7 +387,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Staray Water Surge continuous attack long knock-up*
 
-  duration: 1 · damage: none
+  duration: none · damage: 0
 
   <details><summary>raw data</summary>
 
@@ -421,7 +421,7 @@ Increases this Kibo's ATK each time it deals DMG to an enemy. Can stack.
   *Developer note (machine-translated): Star Ray passive - apply trigger to self*
   - then applies element `510200681`: **ATK +%** · re-apply: coexist (共存) — *Developer note (machine-translated): Hitting an enemy increases attack — Attack increased by 3%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -432,11 +432,11 @@ Increases this Kibo's ATK each time it deals DMG to an enemy. Can stack.
 - **ATK +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Hitting an enemy increases attack — Attack increased by 3%*
 
-  duration: 1 · amount: 3 s
+  duration: 3 s · amount: 5%
 
   <details><summary>raw data</summary>
 
-  element `510200681` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 8, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510200681` (ConfigTChangePropertyElementParams) · time 3000, combineType Coexist, combineNumber 8, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

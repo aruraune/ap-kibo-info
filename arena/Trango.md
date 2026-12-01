@@ -23,7 +23,7 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,18 +75,18 @@ Deals Light DMG to nearby enemies and shields allied Kibo on the field. Allied K
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Taurick Echo buff*
 
-  duration: 1
+  duration: 10 s
 
   <details><summary>raw data</summary>
 
-  element `500206006` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500206006` (ConfigTBuffElementParams) · time 10000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Echoing Trample - shield effect*
 
-  duration: 1 · shield: 10 s
+  duration: 10 s · shield: 8% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 
@@ -103,11 +103,11 @@ Deals Light DMG to nearby enemies and shields allied Kibo on the field. Allied K
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Echoing Trample - damage boost effect*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `500206008` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, checkType Away, elementType ChangePropertyElement
+  element `500206008` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, checkType Away, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -118,7 +118,7 @@ Deals Light DMG to nearby enemies and shields allied Kibo on the field. Allied K
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Echoing Trample damage — Single trigger, deals [type] damage to the target*
 
-  duration: 1 · damage: none
+  duration: none · damage: 172% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -151,11 +151,11 @@ Reduces own ATK and increases allied Kibo's DEF and Light DMG.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trango - ATK reduction*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -10%
 
   <details><summary>raw data</summary>
 
-  element `510202061` (ConfigTChangePropertyElementParams) · combineType Cover, frequency 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510202061` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, frequency 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -166,11 +166,11 @@ Reduces own ATK and increases allied Kibo's DEF and Light DMG.
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trango - Light element damage increase*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1000
 
   <details><summary>raw data</summary>
 
-  element `510202063` (ConfigTChangePropertyElementParams) · combineType Cover, frequency 1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510202063` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, frequency 1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -181,11 +181,11 @@ Reduces own ATK and increases allied Kibo's DEF and Light DMG.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trango - DEF increase*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 20%
 
   <details><summary>raw data</summary>
 
-  element `510202062` (ConfigTChangePropertyElementParams) · combineType Cover, frequency 1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `510202062` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, frequency 1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

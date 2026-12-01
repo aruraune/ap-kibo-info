@@ -99,20 +99,7 @@ id `10101412` · JP 幽寒柩 · internal 兰香子_Skill3技能
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ultimate coffin buff removal*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -125,44 +112,18 @@ id `10101412` · JP 幽寒柩 · internal 兰香子_Skill3技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Coffin ultimate summon marker*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
-  | 2 | 10 s |
-  | 3 | 10 s |
-  | 4 | 10 s |
-  | 5 | 10 s |
-  | 6 | 10 s |
-  | 7 | 10 s |
-  | 8 | 10 s |
-  | 9 | 10 s |
-  | 10 | 10 s |
-  | 11 | 10 s |
-  | 12 | 10 s |
+  duration: 10 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101014087` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `101014087` (ConfigTBuffElementParams) · time 10000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Ice attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -175,24 +136,11 @@ id `10101412` · JP 幽寒柩 · internal 兰香子_Skill3技能
 - **PERPIERCING flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Ice attribute resonance physical defense percentage penetration*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 30 |
-  | 2 | -1 (as stored) | 30 |
-  | 3 | -1 (as stored) | 30 |
-  | 4 | -1 (as stored) | 30 |
-  | 5 | -1 (as stored) | 30 |
-  | 6 | -1 (as stored) | 30 |
-  | 7 | -1 (as stored) | 30 |
-  | 8 | -1 (as stored) | 30 |
-  | 9 | -1 (as stored) | 30 |
-  | 10 | -1 (as stored) | 30 |
-  | 11 | -1 (as stored) | 30 |
-  | 12 | -1 (as stored) | 30 |
+  duration: -1 (as stored) · amount: 30 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `352` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+  element `352` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -201,48 +149,22 @@ id `10101412` · JP 幽寒柩 · internal 兰香子_Skill3技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Lanxiangzi coffin: whole team overlimit crit rate 15%*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101014139` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `101014139` (ConfigTBuffElementParams) · time 24000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **MASTERY_INC flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 2: whole team overlimit crit rate 15% 24s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1500 |
-  | 2 | -1 (as stored) | 1500 |
-  | 3 | -1 (as stored) | 1500 |
-  | 4 | -1 (as stored) | 1500 |
-  | 5 | -1 (as stored) | 1500 |
-  | 6 | -1 (as stored) | 1500 |
-  | 7 | -1 (as stored) | 1500 |
-  | 8 | -1 (as stored) | 1500 |
-  | 9 | -1 (as stored) | 1500 |
-  | 10 | -1 (as stored) | 1500 |
-  | 11 | -1 (as stored) | 1500 |
-  | 12 | -1 (as stored) | 1500 |
+  duration: -1 (as stored) · amount: 1500 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101014140` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
+  element `101014140` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -253,20 +175,7 @@ id `10101412` · JP 幽寒柩 · internal 兰香子_Skill3技能
   - condition 13 with param 480141032
   - then applies element `350`: **Stack** · re-apply: stack (叠加) — *Developer note (machine-translated): Ice attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -277,24 +186,11 @@ id `10101412` · JP 幽寒柩 · internal 兰香子_Skill3技能
 - **None flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Upgrade coffin Tuning 0: whole team all attributes increased by x%, 3 stacks*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 2 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 3 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 4 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 5 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 6 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 7 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 8 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 9 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 10 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 11 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 12 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
+  duration: 24 s · amount: min(1000, 500 + 41.67% of base MASTERY[4] of source) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101014153` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, calculateType Extra, elementType ChangePropertyElement
+  element `101014153` (ConfigTChangePropertyElementParams) · time 24000, combineType Overlying, combineNumber 3, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2061 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)`
 
@@ -327,24 +223,11 @@ id `10101412` · JP 幽寒柩 · internal 兰香子_Skill3技能
 - **None flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Upgrade coffin Tuning 6: whole team all attributes xx% 3 stacks*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 2 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 3 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 4 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 5 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 6 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 7 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 8 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 9 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 10 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 11 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 12 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
+  duration: 24 s · amount: min(2000, 1500 + 41.67% of base MASTERY[4] of source) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101014154` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, calculateType Extra, elementType ChangePropertyElement
+  element `101014154` (ConfigTChangePropertyElementParams) · time 24000, combineType Overlying, combineNumber 3, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2061 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)`
 
@@ -389,20 +272,7 @@ id `10101413` · JP 深窟の幽蘭 · internal 兰香子_Skill1 必杀技
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Dark attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -415,24 +285,11 @@ id `10101413` · JP 深窟の幽蘭 · internal 兰香子_Skill1 必杀技
 - **None flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): All-attribute damage bonus*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 200 |
-  | 2 | -1 (as stored) | 200 |
-  | 3 | -1 (as stored) | 200 |
-  | 4 | -1 (as stored) | 200 |
-  | 5 | -1 (as stored) | 200 |
-  | 6 | -1 (as stored) | 200 |
-  | 7 | -1 (as stored) | 200 |
-  | 8 | -1 (as stored) | 200 |
-  | 9 | -1 (as stored) | 200 |
-  | 10 | -1 (as stored) | 200 |
-  | 11 | -1 (as stored) | 200 |
-  | 12 | -1 (as stored) | 200 |
+  duration: -1 (as stored) · amount: 200 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `452` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, calculateType Extra, elementType ChangePropertyElement
+  element `452` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -441,24 +298,11 @@ id `10101413` · JP 深窟の幽蘭 · internal 兰香子_Skill1 必杀技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Buff - Ultimate: whole team damage increased 15%, lasts 24s — Lanxiangzi ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101014123` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `101014123` (ConfigTBuffElementParams) · time 24000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -482,7 +326,7 @@ id `10101413` · JP 深窟の幽蘭 · internal 兰香子_Skill1 必杀技
 
   <details><summary>raw data</summary>
 
-  element `101014142` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `101014142` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -515,24 +359,11 @@ id `10101413` · JP 深窟の幽蘭 · internal 兰香子_Skill1 必杀技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Coffin ultimate summon marker*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
-  | 2 | 10 s |
-  | 3 | 10 s |
-  | 4 | 10 s |
-  | 5 | 10 s |
-  | 6 | 10 s |
-  | 7 | 10 s |
-  | 8 | 10 s |
-  | 9 | 10 s |
-  | 10 | 10 s |
-  | 11 | 10 s |
-  | 12 | 10 s |
+  duration: 10 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101014087` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `101014087` (ConfigTBuffElementParams) · time 10000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -689,48 +520,22 @@ id `10101413` · JP 深窟の幽蘭 · internal 兰香子_Skill1 必杀技
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Lanxiangzi coffin: whole team overlimit crit rate 15%*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101014139` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `101014139` (ConfigTBuffElementParams) · time 24000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **MASTERY_INC flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 2: whole team overlimit crit rate 15% 24s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 1500 |
-  | 2 | -1 (as stored) | 1500 |
-  | 3 | -1 (as stored) | 1500 |
-  | 4 | -1 (as stored) | 1500 |
-  | 5 | -1 (as stored) | 1500 |
-  | 6 | -1 (as stored) | 1500 |
-  | 7 | -1 (as stored) | 1500 |
-  | 8 | -1 (as stored) | 1500 |
-  | 9 | -1 (as stored) | 1500 |
-  | 10 | -1 (as stored) | 1500 |
-  | 11 | -1 (as stored) | 1500 |
-  | 12 | -1 (as stored) | 1500 |
+  duration: -1 (as stored) · amount: 1500 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101014140` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
+  element `101014140` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -741,20 +546,7 @@ id `10101413` · JP 深窟の幽蘭 · internal 兰香子_Skill1 必杀技
   - condition 13 with param 480141032
   - then applies element `350`: **Stack** · re-apply: stack (叠加) — *Developer note (machine-translated): Ice attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -765,20 +557,7 @@ id `10101413` · JP 深窟の幽蘭 · internal 兰香子_Skill1 必杀技
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Ice attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -791,24 +570,11 @@ id `10101413` · JP 深窟の幽蘭 · internal 兰香子_Skill1 必杀技
 - **PERPIERCING flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Ice attribute resonance physical defense percentage penetration*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 30 |
-  | 2 | -1 (as stored) | 30 |
-  | 3 | -1 (as stored) | 30 |
-  | 4 | -1 (as stored) | 30 |
-  | 5 | -1 (as stored) | 30 |
-  | 6 | -1 (as stored) | 30 |
-  | 7 | -1 (as stored) | 30 |
-  | 8 | -1 (as stored) | 30 |
-  | 9 | -1 (as stored) | 30 |
-  | 10 | -1 (as stored) | 30 |
-  | 11 | -1 (as stored) | 30 |
-  | 12 | -1 (as stored) | 30 |
+  duration: -1 (as stored) · amount: 30 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `352` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+  element `352` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -817,24 +583,11 @@ id `10101413` · JP 深窟の幽蘭 · internal 兰香子_Skill1 必杀技
 - **None flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Upgrade coffin Tuning 0: whole team all attributes increased by x%, 3 stacks*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 2 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 3 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 4 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 5 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 6 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 7 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 8 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 9 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 10 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 11 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
-  | 12 | 24 s | min(1000, 500 + 41.67% of base MASTERY[4] of source) |
+  duration: 24 s · amount: min(1000, 500 + 41.67% of base MASTERY[4] of source) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101014153` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, calculateType Extra, elementType ChangePropertyElement
+  element `101014153` (ConfigTChangePropertyElementParams) · time 24000, combineType Overlying, combineNumber 3, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2061 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)`
 
@@ -867,24 +620,11 @@ id `10101413` · JP 深窟の幽蘭 · internal 兰香子_Skill1 必杀技
 - **None flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Upgrade coffin Tuning 6: whole team all attributes xx% 3 stacks*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 2 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 3 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 4 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 5 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 6 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 7 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 8 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 9 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 10 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 11 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
-  | 12 | 24 s | min(2000, 1500 + 41.67% of base MASTERY[4] of source) |
+  duration: 24 s · amount: min(2000, 1500 + 41.67% of base MASTERY[4] of source) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101014154` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, calculateType Extra, elementType ChangePropertyElement
+  element `101014154` (ConfigTChangePropertyElementParams) · time 24000, combineType Overlying, combineNumber 3, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2061 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)`
 
@@ -937,24 +677,11 @@ id `10101422` · JP 護影の札 · internal 兰香子_Skill4留场
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Coffin enhancement buff 1 stack*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 21 s |
-  | 2 | 21 s |
-  | 3 | 21 s |
-  | 4 | 21 s |
-  | 5 | 21 s |
-  | 6 | 21 s |
-  | 7 | 21 s |
-  | 8 | 21 s |
-  | 9 | 21 s |
-  | 10 | 21 s |
-  | 11 | 21 s |
-  | 12 | 21 s |
+  duration: 21 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101014086` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 3, frequency 9999, elementType BuffElement
+  element `101014086` (ConfigTBuffElementParams) · time 21000, combineType Overlying, combineNumber 3, frequency 9999, elementType BuffElement
 
   </details>
 
@@ -1011,20 +738,7 @@ id `10101422` · JP 護影の札 · internal 兰香子_Skill4留场
 - **Control** · re-apply: block (阻挡)
   *Developer note (machine-translated): On-field skill freeze control*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1037,20 +751,7 @@ id `10101422` · JP 護影の札 · internal 兰香子_Skill4留场
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Ice attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1063,24 +764,11 @@ id `10101422` · JP 護影の札 · internal 兰香子_Skill4留场
 - **PERPIERCING flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Ice attribute resonance physical defense percentage penetration*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 30 |
-  | 2 | -1 (as stored) | 30 |
-  | 3 | -1 (as stored) | 30 |
-  | 4 | -1 (as stored) | 30 |
-  | 5 | -1 (as stored) | 30 |
-  | 6 | -1 (as stored) | 30 |
-  | 7 | -1 (as stored) | 30 |
-  | 8 | -1 (as stored) | 30 |
-  | 9 | -1 (as stored) | 30 |
-  | 10 | -1 (as stored) | 30 |
-  | 11 | -1 (as stored) | 30 |
-  | 12 | -1 (as stored) | 30 |
+  duration: -1 (as stored) · amount: 30 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `352` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+  element `352` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1092,20 +780,7 @@ id `10101422` · JP 護影の札 · internal 兰香子_Skill4留场
   - condition 13 with param 101014097
   - then applies element `480141022`: **DEF +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Physical defense reduced 4% — Lasts 24s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1116,24 +791,11 @@ id `10101422` · JP 護影の札 · internal 兰香子_Skill4留场
 - **DEF +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Physical defense reduced 4% — Lasts 24s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | -4% |
-  | 2 | 24 s | -4% |
-  | 3 | 24 s | -4% |
-  | 4 | 24 s | -4% |
-  | 5 | 24 s | -4% |
-  | 6 | 24 s | -4% |
-  | 7 | 24 s | -4% |
-  | 8 | 24 s | -4% |
-  | 9 | 24 s | -4% |
-  | 10 | 24 s | -4% |
-  | 11 | 24 s | -4% |
-  | 12 | 24 s | -4% |
+  duration: 24 s · amount: -4% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `480141022` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `480141022` (ConfigTChangePropertyElementParams) · time 24000, combineType Overlying, combineNumber 3, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -1163,7 +825,7 @@ Each time the Wooden Coffin is summoned or upgraded, increases the party's All E
   - condition 13 with param 101014097
   - then applies element `480141022`: **DEF +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Physical defense reduced 4% — Lasts 24s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1174,11 +836,11 @@ Each time the Wooden Coffin is summoned or upgraded, increases the party's All E
 - **DEF +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Physical defense reduced 4% — Lasts 24s*
 
-  duration: 1 · amount: 24 s
+  duration: 24 s · amount: -4%
 
   <details><summary>raw data</summary>
 
-  element `480141022` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `480141022` (ConfigTChangePropertyElementParams) · time 24000, combineType Overlying, combineNumber 3, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -1187,11 +849,11 @@ Each time the Wooden Coffin is summoned or upgraded, increases the party's All E
 - **Track Group Select** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Lanxiangzi: orbit group selects Tuning 0 — After casting skill, enhanced normal attack is enabled*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `101014135` (ConfigTTrackGroupSelectElementParams) · maxCount 1, combineType Cover, combineNumber 1, elementType TrackGroupSelectElement
+  element `101014135` (ConfigTTrackGroupSelectElementParams) · maxCount 1, time -1, combineType Cover, combineNumber 1, elementType TrackGroupSelectElement
 
   </details>
 
@@ -1200,7 +862,7 @@ Each time the Wooden Coffin is summoned or upgraded, increases the party's All E
   - condition 13 with param 480141015
   - then applies element `480141022`: **DEF +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Physical defense reduced 4% — Lasts 24s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1213,7 +875,7 @@ Each time the Wooden Coffin is summoned or upgraded, increases the party's All E
   - condition 13 with param 480141032
   - then applies element `350`: **Stack** · re-apply: stack (叠加) — *Developer note (machine-translated): Ice attribute resonance — Self*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -1224,7 +886,7 @@ Each time the Wooden Coffin is summoned or upgraded, increases the party's All E
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Ice attribute resonance — Self*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -1237,11 +899,11 @@ Each time the Wooden Coffin is summoned or upgraded, increases the party's All E
 - **PERPIERCING flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Ice attribute resonance physical defense percentage penetration*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 30
 
   <details><summary>raw data</summary>
 
-  element `352` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+  element `352` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1250,11 +912,11 @@ Each time the Wooden Coffin is summoned or upgraded, increases the party's All E
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Sustained Block] hit-targeting Buff marker*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
-  element `65` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `65` (ConfigTBuffElementParams) · time 100, combineType Cover, elementType BuffElement
 
   </details>
 

@@ -62,17 +62,11 @@ Attacks enemies, dealing Light DMG.
 - **InterruptionLevel set to** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Knockback resistance modifier — 50*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500309068` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID InterruptionLevel, elementType ChangePropertyElement
+  element `500309068` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID InterruptionLevel, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -81,47 +75,29 @@ Attacks enemies, dealing Light DMG.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500309029` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `500309029` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -134,13 +110,7 @@ Attacks enemies, dealing Light DMG.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -240,17 +210,11 @@ Attacks enemies, dealing Light DMG.
 - **LIGHT_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Royle Exclusive 1 - Light Feather Fall light pillar light resistance reduction — Reduce light resistance*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 7 s | -300 |
-  | 2 | 7 s | -300 |
-  | 3 | 7 s | -300 |
-  | 4 | 7 s | -300 |
-  | 5 | 7 s | -300 |
+  duration: 7 s · amount: -300 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500309004` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `500309004` (ConfigTChangePropertyElementParams) · time 7000, combineType Cover, combineNumber 1, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -259,17 +223,11 @@ Attacks enemies, dealing Light DMG.
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Royle Exclusive 1 - Falling Light Feathers light pillar Light attribute damage bonus — Increase Light attribute damage bonus*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 7 s | 500 |
-  | 2 | 7 s | 500 |
-  | 3 | 7 s | 500 |
-  | 4 | 7 s | 500 |
-  | 5 | 7 s | 500 |
+  duration: 7 s · amount: 500 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500309003` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `500309003` (ConfigTChangePropertyElementParams) · time 7000, combineType Cover, combineNumber 1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -278,13 +236,7 @@ Attacks enemies, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Royle Exclusive 1 - Light Feather Fall large light pillar damage — 30%*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 10% of current ATK[0] of self |
-  | 2 | none | 10% of current ATK[0] of self |
-  | 3 | none | 10% of current ATK[0] of self |
-  | 4 | none | 10% of current ATK[0] of self |
-  | 5 | none | 10% of current ATK[0] of self |
+  duration: none · damage: 10% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -413,13 +365,7 @@ Continuously fires a beam at enemies, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final Version] - Piercing Laser - laser hit*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 4.5% of current ATK[0] of self |
-  | 2 | none | 4.5% of current ATK[0] of self |
-  | 3 | none | 4.5% of current ATK[0] of self |
-  | 4 | none | 4.5% of current ATK[0] of self |
-  | 5 | none | 4.5% of current ATK[0] of self |
+  duration: none · damage: 4.5% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -513,22 +459,22 @@ Receives light's blessing, increasing this Kibo's Movement Speed by 15% for 9s.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **SPEED_RATIO flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Mount]-attribute change-movement speed*
 
-  duration: 1 · amount: 9 s
+  duration: 9 s · amount: 1500
 
   <details><summary>raw data</summary>
 
-  element `500309063` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
+  element `500309063` (ConfigTChangePropertyElementParams) · time 9000, combineType Cover, combineNumber 1, attributeID SPEED_RATIO, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -555,7 +501,7 @@ Light Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -642,7 +588,7 @@ Enemies hit by its Kibo Special Skill take 1.4% more Light DMG for 24s. Max 10 s
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `520171002`: **LIGHT_DEFENSE flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Reduce light resistance of enemies hit by exclusive skill by 4.3%, stacks up to 10 times, lasts 5s,*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -653,11 +599,11 @@ Enemies hit by its Kibo Special Skill take 1.4% more Light DMG for 24s. Max 10 s
 - **LIGHT_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Reduce light resistance of enemies hit by exclusive skill by 4.3%, stacks up to 10 times, lasts 5s,*
 
-  duration: 1 · amount: 24 s
+  duration: 24 s · amount: -140
 
   <details><summary>raw data</summary>
 
-  element `520171002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `520171002` (ConfigTChangePropertyElementParams) · maxCount -1, time 24000, combineType Overlying, combineNumber 10, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

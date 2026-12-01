@@ -23,7 +23,7 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Hits enemies repeatedly for Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Yellow Albi Strike — 20%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 180% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,7 +90,7 @@ Hits enemies repeatedly for Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Yellow Albi Strike Ground — 20%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 297% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -105,7 +105,7 @@ Hits enemies repeatedly for Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Yellow Albi - Light Array Damage — 30%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 396% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -138,11 +138,11 @@ Increases this Kibo's Light DMG. Takes more Dark DMG and less DMG from other ele
 - **FIRE_DEFENSE flat +** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Yellow Albi - Damage taken from non-dark attributes reduced, dark attribute damage increased*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1000
 
   <details><summary>raw data</summary>
 
-  element `510209332` (ConfigTChangePropertyElementParams) · combineType Block, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510209332` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -151,11 +151,11 @@ Increases this Kibo's Light DMG. Takes more Dark DMG and less DMG from other ele
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Yellow Albi - Light attribute damage increased*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510209331` (ConfigTChangePropertyElementParams) · combineType Block, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510209331` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

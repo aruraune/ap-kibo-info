@@ -17,11 +17,11 @@ Increases this Kibo's ATK by 15% when attacking a Broken enemy.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bad Temper — When attacking a Break enemy, attack increases by 30%.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 15%
 
   <details><summary>raw data</summary>
 
-  element `510130501` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, checkType OnCalculateDamage, elementType ChangePropertyElement
+  element `510130501` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ATK, calculateType Percentage, checkType OnCalculateDamage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

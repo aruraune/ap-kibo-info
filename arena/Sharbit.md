@@ -23,7 +23,7 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ice Spike - Damage — 20% - Ice Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires an Ice Spear at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Ice Attribute) - Damage — 160% - Ice Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Rains 7 ice spears on the target in succession, dealing Ice DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Sharbit - Exclusive 1 - Lament of Winter - First hit damage - High launch — 72%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 78% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,11 +90,11 @@ Rains 7 ice spears on the target in succession, dealing Ice DMG.
 - **ICE_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Sharbit - Exclusive 2 - Eternal Frost Curse - Ice RES decrease — 8%*
 
-  duration: 1 · amount: 20 s
+  duration: 20 s · amount: -800
 
   <details><summary>raw data</summary>
 
-  element `500081052` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, frequency 1, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `500081052` (ConfigTChangePropertyElementParams) · time 20000, combineType Overlying, combineNumber 3, frequency 1, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -127,7 +127,7 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
   - then applies element `510200816`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Sharbit - trait - Ice Shatter Buff — Each stack increases ice element damage by 2% + DEF penetration by 2%*
   - then applies element `510200815`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Sharbit - Trait - Extra damage on hitting frozen enemies — 2% Max HP*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -138,22 +138,22 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Sharbit - trait - Ice Shatter Buff — Each stack increases ice element damage by 2% + DEF penetration by 2%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `510200816` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 99, elementType BuffElement
+  element `510200816` (ConfigTBuffElementParams) · time -1, combineType Overlying, combineNumber 99, elementType BuffElement
 
   </details>
 
 - **ICE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Own Ice element DMG increased by 2%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 200
 
   <details><summary>raw data</summary>
 
-  element `510200813` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 99, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510200813` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Overlying, combineNumber 99, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -164,11 +164,11 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
 - **PERPIERCING flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Physical DMG penetration increased by 1%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 200
 
   <details><summary>raw data</summary>
 
-  element `510200814` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 99, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+  element `510200814` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Overlying, combineNumber 99, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -179,7 +179,7 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Sharbit - Trait - Extra damage on hitting frozen enemies — 2% Max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: 2% of current Max HP[0] of target
 
   <details><summary>raw data</summary>
 
@@ -198,7 +198,7 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
   - then applies element `510200816`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Sharbit - trait - Ice Shatter Buff — Each stack increases ice element damage by 2% + DEF penetration by 2%*
   - then applies element `510200815`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Sharbit - Trait - Extra damage on hitting frozen enemies — 2% Max HP*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -212,7 +212,7 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[510200816]>49,10000,0)`
   - then applies element `510200810`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Sharbit - passive full 50 stacks visual*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -223,10 +223,10 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Sharbit - passive full 50 stacks visual*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `510200810` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510200810` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>

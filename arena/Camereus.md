@@ -23,7 +23,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flying Leaf - damage — 20% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -56,7 +56,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -69,7 +69,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Energy Orb Rework - damage — 12.5% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 12.5% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -100,11 +100,11 @@ Taunts nearby enemies and increases DEF of allied Kibo on the field. Also grants
 - **SPR_SEC_BACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Leafcrown Camel - Increase backline energy regen*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 10
 
   <details><summary>raw data</summary>
 
-  element `500035034` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `500035034` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 3, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -115,11 +115,11 @@ Taunts nearby enemies and increases DEF of allied Kibo on the field. Also grants
 - **DEF +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Physical defense increased 38% for 6s — Leafcrown Camel exclusive 1*
 
-  duration: 1 · amount: 6 s
+  duration: 6 s · amount: 30%
 
   <details><summary>raw data</summary>
 
-  element `500035029` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `500035029` (ConfigTChangePropertyElementParams) · time 6000, combineType Coexist, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -130,7 +130,7 @@ Taunts nearby enemies and increases DEF of allied Kibo on the field. Also grants
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive - Taunt — 10s*
 
-  duration: 1
+  duration: 6 s
 
   <details><summary>raw data</summary>
 
@@ -145,18 +145,18 @@ Taunts nearby enemies and increases DEF of allied Kibo on the field. Also grants
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -169,7 +169,7 @@ Taunts nearby enemies and increases DEF of allied Kibo on the field. Also grants
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -194,7 +194,7 @@ Increases nearby allies' ATK. Wood allies also gain Healing Received.
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Leaf-Crown Camel - Unity Aura*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -205,11 +205,11 @@ Increases nearby allies' ATK. Wood allies also gain Healing Received.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unity - Attack buff effect — Attack increased 6%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 10%
 
   <details><summary>raw data</summary>
 
-  element `510200352` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510200352` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -220,11 +220,11 @@ Increases nearby allies' ATK. Wood allies also gain Healing Received.
 - **MATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unity - Attack buff effect — Attack increased 6%*
 
-  duration: 1 · amount: 1.5 s
+  duration: 1.5 s · amount: 6%
 
   <details><summary>raw data</summary>
 
-  element `510200353` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID MATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510200353` (ConfigTChangePropertyElementParams) · time 1500, combineType Cover, combineNumber 1, attributeID MATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -233,11 +233,11 @@ Increases nearby allies' ATK. Wood allies also gain Healing Received.
 - **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Unity - Healing received buff effect — Healing received increased 10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1500
 
   <details><summary>raw data</summary>
 
-  element `510200354` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  element `510200354` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

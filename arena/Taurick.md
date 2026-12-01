@@ -23,7 +23,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Final] Fireball-Damage — 20% - Fire attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -36,7 +36,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Scatter - damage — 17%-Fire attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 17% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -49,11 +49,11 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn buff*
 
-  duration: 1
+  duration: 6 s
 
   <details><summary>raw data</summary>
 
-  element `51000117` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 3, elementType BuffElement
+  element `51000117` (ConfigTBuffElementParams) · time 6000, combineType Overlying, combineNumber 3, elementType BuffElement
 
   </details>
 
@@ -61,7 +61,7 @@ Launches a small homing Fireball that deals Fire DMG.
   *Developer note (machine-translated): [Final] Flame Scatter - Burn - Damage Trigger — Triggers every 0.5s*
   - then applies element `51000108`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
-  duration: 1
+  duration: 6 s
 
   <details><summary>raw data</summary>
 
@@ -72,7 +72,7 @@ Launches a small homing Fireball that deals Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
-  duration: 1 · damage: none
+  duration: none · damage: 10% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -105,7 +105,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -118,7 +118,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Barrage - Damage — 35% - fire attribute - magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -149,7 +149,7 @@ Sweeps ahead, dealing Fire DMG to enemies and inflicting "Ignite". "Ignite": Eac
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Final] Taurick - exclusive 1 - Blazing Rush Fist — 63%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 182% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -164,11 +164,11 @@ Sweeps ahead, dealing Fire DMG to enemies and inflicting "Ignite". "Ignite": Eac
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Taurick - Ignite buff*
 
-  duration: 1
+  duration: 10 s
 
   <details><summary>raw data</summary>
 
-  element `500246034` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 1, elementType BuffElement
+  element `500246034` (ConfigTBuffElementParams) · time 10000, combineType Overlying, combineNumber 1, elementType BuffElement
 
   </details>
 
@@ -177,7 +177,7 @@ Sweeps ahead, dealing Fire DMG to enemies and inflicting "Ignite". "Ignite": Eac
   - condition 4 with param 9
   - then applies element `500246036`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Taurick - Ignite trigger damage — 40%*
 
-  duration: 1
+  duration: 10 s
 
   <details><summary>raw data</summary>
 
@@ -188,7 +188,7 @@ Sweeps ahead, dealing Fire DMG to enemies and inflicting "Ignite". "Ignite": Eac
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Taurick - Ignite trigger damage — 40%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 50% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -201,7 +201,7 @@ Sweeps ahead, dealing Fire DMG to enemies and inflicting "Ignite". "Ignite": Eac
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Blaze Horned Ox - knockback*
 
-  duration: 1
+  duration: 0.15 s
 
   <details><summary>raw data</summary>
 
@@ -230,11 +230,11 @@ Increases its Kibo Special Skill DMG, but takes DMG each time a Kibo Special Ski
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mighty Flame III - Ultimate damage increased — 40%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 3000
 
   <details><summary>raw data</summary>
 
-  element `51020146` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `51020146` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -247,7 +247,7 @@ Increases its Kibo Special Skill DMG, but takes DMG each time a Kibo Special Ski
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `51020148`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Mighty Flame III - Reduce own max HP damage — 20%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -258,7 +258,7 @@ Increases its Kibo Special Skill DMG, but takes DMG each time a Kibo Special Ski
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mighty Flame III - Reduce own max HP damage — 20%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 10% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 
@@ -273,11 +273,11 @@ Increases its Kibo Special Skill DMG, but takes DMG each time a Kibo Special Ski
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Surprise Attack - (Opening) Restores energy per second while in hand — 30 points per second, lasting 10s*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 20
 
   <details><summary>raw data</summary>
 
-  element `510202464` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202464` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -287,7 +287,7 @@ Increases its Kibo Special Skill DMG, but takes DMG each time a Kibo Special Ski
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -298,11 +298,11 @@ Increases its Kibo Special Skill DMG, but takes DMG each time a Kibo Special Ski
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -312,7 +312,7 @@ Increases its Kibo Special Skill DMG, but takes DMG each time a Kibo Special Ski
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -323,7 +323,7 @@ Increases its Kibo Special Skill DMG, but takes DMG each time a Kibo Special Ski
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 

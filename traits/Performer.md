@@ -20,7 +20,7 @@ After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (ma
   - then applies element `510131302`: **ATK +%** · re-apply: coexist (共存) — *Developer note (machine-translated): Allied units gain ATK increased by 10%*
   - then applies element `510131302`: **ATK +%** · re-apply: coexist (共存) — *Developer note (machine-translated): Allied units gain ATK increased by 10%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -31,11 +31,11 @@ After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (ma
 - **ATK +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Allied units gain ATK increased by 10%*
 
-  duration: 1 · amount: 24 s
+  duration: 24 s · amount: 2%
 
   <details><summary>raw data</summary>
 
-  element `510131302` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Coexist, combineNumber 2, attributeID ATK, calculateType Percentage, checkType Away, exitBattleClear True, elementType ChangePropertyElement
+  element `510131302` (ConfigTChangePropertyElementParams) · maxCount -1, time 24000, combineType Coexist, combineNumber 2, attributeID ATK, calculateType Percentage, checkType Away, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

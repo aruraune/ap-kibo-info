@@ -23,7 +23,7 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,18 +75,18 @@ Deals continuous Lightning DMG to enemies and inflicts "Shock". "Shock": Taking 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -99,7 +99,7 @@ Deals continuous Lightning DMG to enemies and inflicts "Shock". "Shock": Taking 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -113,7 +113,7 @@ Deals continuous Lightning DMG to enemies and inflicts "Shock". "Shock": Taking 
   *Developer note (machine-translated): [Arena] Exclusive - trigger element*
   - then applies element `500819006`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Exclusive - Intermittent Lightning Strike damage — 15%*
 
-  duration: 1
+  duration: 15.5 s
 
   <details><summary>raw data</summary>
 
@@ -124,7 +124,7 @@ Deals continuous Lightning DMG to enemies and inflicts "Shock". "Shock": Taking 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Exclusive - Intermittent Lightning Strike damage — 15%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 94% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -139,11 +139,11 @@ Deals continuous Lightning DMG to enemies and inflicts "Shock". "Shock": Taking 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Electric-attribute generic - electrified state*
 
-  duration: 1
+  duration: 6 s
 
   <details><summary>raw data</summary>
 
-  element `500175024` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500175024` (ConfigTBuffElementParams) · time 6000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -152,7 +152,7 @@ Deals continuous Lightning DMG to enemies and inflicts "Shock". "Shock": Taking 
   - condition 8 with param 37
   - then applies element `500175026`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Electric-attribute generic - electrified triggers lightning damage — 3% max HP*
 
-  duration: 1
+  duration: 6 s
 
   <details><summary>raw data</summary>
 
@@ -163,7 +163,7 @@ Deals continuous Lightning DMG to enemies and inflicts "Shock". "Shock": Taking 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Electric-attribute generic - electrified triggers lightning damage — 3% max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: 3% of current Max HP[0] of target
 
   <details><summary>raw data</summary>
 
@@ -188,7 +188,7 @@ While on-field, increases Lightning DMG Taken by all enemies on the field.
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Nebula Io - aura increasing enemy damage taken*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -199,11 +199,11 @@ While on-field, increases Lightning DMG Taken by all enemies on the field.
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Reduce enemy Lightning Resistance*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -2000
 
   <details><summary>raw data</summary>
 
-  element `510282002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510282002` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

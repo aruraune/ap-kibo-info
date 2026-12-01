@@ -23,11 +23,11 @@ Increases this Kibo's ATK by 7.1%.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Frenzy I — ATK +5%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 5%
 
   <details><summary>raw data</summary>
 
-  element `533034001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `533034001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

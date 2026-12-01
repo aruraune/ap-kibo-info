@@ -25,11 +25,11 @@ Increases this Kibo's ATK and CRIT Rate by 1.8% each, and CRIT DMG by 1.8%.
 - **BREAK_VALUE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Break II — Break +20*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 20
 
   <details><summary>raw data</summary>
 
-  element `533053001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID BREAK_VALUE, calculateType Extra, elementType ChangePropertyElement
+  element `533053001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID BREAK_VALUE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

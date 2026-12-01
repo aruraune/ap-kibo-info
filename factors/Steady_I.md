@@ -23,7 +23,7 @@ Every 10s, increases this Kibo's ATK and DEF by 5% each for 5s.
   - then applies element `532062002`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Increase Attack by 5%, lasts 5s*
   - then applies element `532062003`: **DEF +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Increase Defense by 5%, lasts 5s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -34,11 +34,11 @@ Every 10s, increases this Kibo's ATK and DEF by 5% each for 5s.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Increase Attack by 5%, lasts 5s*
 
-  duration: 1 · amount: 5 s
+  duration: 5 s · amount: 5%
 
   <details><summary>raw data</summary>
 
-  element `532062002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `532062002` (ConfigTChangePropertyElementParams) · maxCount -1, time 5000, combineType Cover, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -49,11 +49,11 @@ Every 10s, increases this Kibo's ATK and DEF by 5% each for 5s.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Increase Defense by 5%, lasts 5s*
 
-  duration: 1 · amount: 5 s
+  duration: 5 s · amount: 5%
 
   <details><summary>raw data</summary>
 
-  element `532062003` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `532062003` (ConfigTChangePropertyElementParams) · maxCount -1, time 5000, combineType Cover, combineNumber -1, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

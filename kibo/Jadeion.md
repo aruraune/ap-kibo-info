@@ -59,30 +59,18 @@ Rains ice pillars ahead, dealing Ice DMG to enemies in range and deploying an ar
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -95,13 +83,7 @@ Rains ice pillars ahead, dealing Ice DMG to enemies in range and deploying an ar
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -114,13 +96,7 @@ Rains ice pillars ahead, dealing Ice DMG to enemies in range and deploying an ar
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Ice attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -133,17 +109,11 @@ Rains ice pillars ahead, dealing Ice DMG to enemies in range and deploying an ar
 - **PERPIERCING flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Ice attribute resonance physical defense percentage penetration*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 30 |
-  | 2 | -1 (as stored) | 30 |
-  | 3 | -1 (as stored) | 30 |
-  | 4 | -1 (as stored) | 30 |
-  | 5 | -1 (as stored) | 30 |
+  duration: -1 (as stored) · amount: 30 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `352` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+  element `352` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -239,13 +209,7 @@ Rains ice pillars ahead, dealing Ice DMG to enemies in range and deploying an ar
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Super Ice Laser - drone laser damage — 15% - Ice attribute*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 15% of current ATK[0] of self |
-  | 2 | none | 15% of current ATK[0] of self |
-  | 3 | none | 15% of current ATK[0] of self |
-  | 4 | none | 15% of current ATK[0] of self |
-  | 5 | none | 15% of current ATK[0] of self |
+  duration: none · damage: 15% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -258,17 +222,11 @@ Rains ice pillars ahead, dealing Ice DMG to enemies in range and deploying an ar
 - **ICE_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Deprecated] Ice Rhombus Matrix - Ice resistance down — Ice resistance decreased [5% + Overlimit Intensity/100*2%], lasting 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | max(-1500, -500 − 2% of base MASTERY[4] of source) |
-  | 2 | 16 s | max(-1500, -500 − 2% of base MASTERY[4] of source) |
-  | 3 | 16 s | max(-1500, -500 − 2% of base MASTERY[4] of source) |
-  | 4 | 16 s | max(-1500, -500 − 2% of base MASTERY[4] of source) |
-  | 5 | 16 s | max(-1500, -500 − 2% of base MASTERY[4] of source) |
+  duration: 16 s · amount: max(-1500, -500 − 2% of base MASTERY[4] of source) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500871002` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `500871002` (ConfigTChangePropertyElementParams) · time 16000, combineType Overlying, combineNumber 5, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2081 `F_MAX(B,(source.MASTERY[4]*A)/10000+H)`
 
@@ -277,13 +235,7 @@ Rains ice pillars ahead, dealing Ice DMG to enemies in range and deploying an ar
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Deprecated] Ice Rhombus Matrix - Freeze for 2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 2 s |
-  | 2 | 2 s |
-  | 3 | 2 s |
-  | 4 | 2 s |
-  | 5 | 2 s |
+  duration: 2 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -487,7 +439,7 @@ Ice Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -520,7 +472,7 @@ id `700106`
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -592,7 +544,7 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
   - then applies element `520201028`: **ICE_DEFENSE flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Glacier Curse - Ice element resistance down — Ice resistance decreased [5% + Overlimit Intensity/100*2%], lasting 16s*
   - then applies element `520201031`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note: 冰河诅咒-冰冻触发*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -603,11 +555,11 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
 - **ICE_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Glacier Curse - Ice element resistance down — Ice resistance decreased [5% + Overlimit Intensity/100*2%], lasting 16s*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: min(-270, -50 − 14.67% of base MASTERY[4] of source)
 
   <details><summary>raw data</summary>
 
-  element `520201028` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `520201028` (ConfigTChangePropertyElementParams) · time 16000, combineType Overlying, combineNumber 5, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2061 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)`
 
@@ -618,7 +570,7 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Glacier Curse - Freeze for 2s*
 
-  duration: 1
+  duration: 2 s
 
   <details><summary>raw data</summary>
 
@@ -645,11 +597,11 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dragon Bloodline — Attack and HP increased by 20%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 4.7%
 
   <details><summary>raw data</summary>
 
-  element `510120101` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510120101` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -660,11 +612,11 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 - **MAXHP +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dragon Bloodline — Attack and HP increased by 20%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 4.7%
 
   <details><summary>raw data</summary>
 
-  element `510120102` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  element `510120102` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -675,11 +627,11 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dragon Bloodline — Defense increased by 20%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 4.7%
 
   <details><summary>raw data</summary>
 
-  element `510120103` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `510120103` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

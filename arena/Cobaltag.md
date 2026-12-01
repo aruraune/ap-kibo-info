@@ -23,7 +23,7 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ice Spike - Damage — 20% - Ice Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Attacks enemies, dealing Ice DMG and inflicting "Freeze". "Freeze": The target c
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Cobaltag Spike Charge - damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 165% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,7 +90,7 @@ Attacks enemies, dealing Ice DMG and inflicting "Freeze". "Freeze": The target c
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Cobaltag Spike Charge - explosion damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 242% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -105,7 +105,7 @@ Attacks enemies, dealing Ice DMG and inflicting "Freeze". "Freeze": The target c
 - **Control** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze effect - 3s (has floating text)*
 
-  duration: 1
+  duration: 3 s
 
   <details><summary>raw data</summary>
 
@@ -118,7 +118,7 @@ Attacks enemies, dealing Ice DMG and inflicting "Freeze". "Freeze": The target c
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Spike Launch - damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 182% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -133,11 +133,11 @@ Attacks enemies, dealing Ice DMG and inflicting "Freeze". "Freeze": The target c
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Ice Spike attack-down debuff*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -5%
 
   <details><summary>raw data</summary>
 
-  element `500715026` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 3, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `500715026` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, combineNumber 3, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -166,7 +166,7 @@ When taking DMG, deals Ice DMG to nearby enemies and inflicts "Frostbite". "Fros
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Blue Crystal Spike - Ice Crystal Shell - Triggered on hit*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -177,22 +177,22 @@ When taking DMG, deals Ice DMG to nearby enemies and inflicts "Frostbite". "Fros
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Ulr Wolf God Descent - Chill — Reduce healing received by 1%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `510203562` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 50, elementType BuffElement
+  element `510203562` (ConfigTBuffElementParams) · time -1, combineType Overlying, combineNumber 50, elementType BuffElement
 
   </details>
 
 - **SUFFER_HEALUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Chill - healing received reduced — 1%*
 
-  duration: 1 · amount: 12 s
+  duration: 12 s · amount: -160
 
   <details><summary>raw data</summary>
 
-  element `510203563` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 50, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  element `510203563` (ConfigTChangePropertyElementParams) · maxCount -1, time 12000, combineType Overlying, combineNumber 50, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -203,7 +203,7 @@ When taking DMG, deals Ice DMG to nearby enemies and inflicts "Frostbite". "Fros
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Cobaltag - trait Ice Spike explosion damage — 50%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 50% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -218,7 +218,7 @@ When taking DMG, deals Ice DMG to nearby enemies and inflicts "Frostbite". "Fros
 - **Shield** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Cobaltag - Resonance Shield - add shield — Shield equal to 5% Max HP*
 
-  duration: 1 · shield: 10 s
+  duration: 10 s · shield: 6% of current Max HP[0] of target
 
   <details><summary>raw data</summary>
 

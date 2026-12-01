@@ -19,7 +19,7 @@ id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
   - then applies element `520168002`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Slow Burn - trigger 1 — Triggers at 20s*
   - then applies element `520168004`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Slow Burn - trigger 2 — Triggers at 40s*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -31,7 +31,7 @@ id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
   *Developer note (machine-translated): Slow Burn - trigger 1 — Triggers at 20s*
   - then applies element `520168003`: **CRI flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Slow Burn-Effect 1 — Crit rate increased*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -42,11 +42,11 @@ id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Slow Burn-Effect 1 — Crit rate increased*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 500
 
   <details><summary>raw data</summary>
 
-  element `520168003` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `520168003` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -59,7 +59,7 @@ id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
   - then applies element `520168005`: **CRI flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Slow Burn - Effect 2 — Crit rate increased*
   - then applies element `520168006`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Slow Burn - clear effect*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -70,11 +70,11 @@ id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Slow Burn - Effect 2 — Crit rate increased*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1000
 
   <details><summary>raw data</summary>
 
-  element `520168005` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `520168005` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -85,7 +85,7 @@ id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Slow Burn - clear effect*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 

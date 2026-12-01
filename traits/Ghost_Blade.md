@@ -19,7 +19,7 @@ Per 1 Mark, increases this Kibo's CRIT DMG by 2.2% (max 10 stacks).
   - condition 8 with param 2
   - then applies element `510161602`: **CRI_DMG flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Spectral Sword — For each mark, own crit damage increases by 10%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -30,11 +30,11 @@ Per 1 Mark, increases this Kibo's CRIT DMG by 2.2% (max 10 stacks).
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Spectral Sword — For each mark, own crit damage increases by 10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: min(2200, 22000% of ELEMENT_LAYERS[150] of sourceplayer + 22000% of ELEMENT_LAYERS[250] of sourceplayer + 22000% of ELEMENT_LAYERS[350] of sourceplayer + 22000% of ELEMENT_LAYERS[450] of sourceplayer + 22000% of ELEMENT_LAYERS[550] of sourceplayer + 22000% of ELEMENT_LAYERS[650] of sourceplayer + 22000% of ELEMENT_LAYERS[750] of sourceplayer + 22000% of ELEMENT_LAYERS[850] of sourceplayer + 22000% of ELEMENT_LAYERS[950] of sourceplayer)
 
   <details><summary>raw data</summary>
 
-  element `510161602` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `510161602` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 110012 `F_MIN(N,(sourceplayer.ELEMENT_LAYERS[150]+sourceplayer.ELEMENT_LAYERS[250]+sourceplayer.ELEMENT_LAYERS[350]+sourceplayer.ELEMENT_LAYERS[450]+sourceplayer.ELEMENT_LAYERS[550]+sourceplayer.ELEMENT_LAYERS[650]+sourceplayer.ELEMENT_LAYERS[750]+sourceplayer.ELEMENT_LAYERS[850]+sourceplayer.ELEMENT_LAYERS[950]))*A`
 

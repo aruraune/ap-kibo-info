@@ -20,7 +20,7 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
   - then applies element `510121902`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): ATK increased 20% for 6s;*
   - then applies element `510121903`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Restore 20% max HP*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -31,11 +31,11 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK increased 20% for 6s;*
 
-  duration: 1 · amount: 6 s
+  duration: 6 s · amount: 20%
 
   <details><summary>raw data</summary>
 
-  element `510121902` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, frequency 999999, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `510121902` (ConfigTChangePropertyElementParams) · maxCount -1, time 6000, combineType Cover, frequency 999999, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -46,7 +46,7 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Restore 20% max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: 14% of current Max HP[0] of target
 
   <details><summary>raw data</summary>
 

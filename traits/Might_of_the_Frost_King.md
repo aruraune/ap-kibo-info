@@ -22,7 +22,7 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
   - then applies element `520201028`: **ICE_DEFENSE flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Glacier Curse - Ice element resistance down — Ice resistance decreased [5% + Overlimit Intensity/100*2%], lasting 16s*
   - then applies element `520201031`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note: 冰河诅咒-冰冻触发*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -33,11 +33,11 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
 - **ICE_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Glacier Curse - Ice element resistance down — Ice resistance decreased [5% + Overlimit Intensity/100*2%], lasting 16s*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: min(-270, -50 − 14.67% of base MASTERY[4] of source)
 
   <details><summary>raw data</summary>
 
-  element `520201028` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `520201028` (ConfigTChangePropertyElementParams) · time 16000, combineType Overlying, combineNumber 5, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2061 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)`
 
@@ -48,7 +48,7 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Glacier Curse - Freeze for 2s*
 
-  duration: 1
+  duration: 2 s
 
   <details><summary>raw data</summary>
 
@@ -62,7 +62,7 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
   *Developer note: 冰河诅咒-冰冻触发*
   - condition 12 with param 520201031
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 

@@ -23,7 +23,7 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Lightning Orb - damage — 20%-Lightning element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Lightning element) - damage — 160%-Lightning element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Calls down lightning on the target, dealing Lightning DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Young Claw Thunderwing - Thunder Bullet - Multi-hit — 20%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 537% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,11 +90,11 @@ Calls down lightning on the target, dealing Lightning DMG.
 - **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Damage taken increased 1 — Damage taken increased by [2.05%], lasts 16s*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 1500
 
   <details><summary>raw data</summary>
 
-  element `500167003` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+  element `500167003` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -125,7 +125,7 @@ On first deployment, increases own CRIT Rate and CRIT DMG.
   - then applies element `510216802`: **CRI flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Crit increase 15%*
   - then applies element `510216803`: **CRI_DMG flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Crit damage increase 50%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -136,11 +136,11 @@ On first deployment, increases own CRIT Rate and CRIT DMG.
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Crit increase 15%*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: 1000
 
   <details><summary>raw data</summary>
 
-  element `510216802` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `510216802` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -151,11 +151,11 @@ On first deployment, increases own CRIT Rate and CRIT DMG.
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Crit damage increase 50%*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510216803` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `510216803` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

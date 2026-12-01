@@ -64,17 +64,11 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -110,34 +104,22 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Grinmask Buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
-  | 2 | 16 s |
-  | 3 | 16 s |
-  | 4 | 16 s |
-  | 5 | 16 s |
+  duration: 16 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500321009` (ConfigTBuffElementParams) · maxCount 9999, combineType Cover, combineNumber -1, frequency -1, elementType BuffElement
+  element `500321009` (ConfigTBuffElementParams) · maxCount 9999, time 16000, combineType Cover, combineNumber -1, frequency -1, elementType BuffElement
 
   </details>
 
 - **WDM_DARK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Dark stance break efficiency increased by 3 [20%]*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 2500 |
-  | 2 | 16 s | 2500 |
-  | 3 | 16 s | 2500 |
-  | 4 | 16 s | 2500 |
-  | 5 | 16 s | 2500 |
+  duration: 16 s · amount: 2500 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500321010` (ConfigTChangePropertyElementParams) · maxCount 9999, combineType Cover, combineNumber 1, attributeID WDM_DARK, calculateType Extra, elementType ChangePropertyElement
+  element `500321010` (ConfigTChangePropertyElementParams) · maxCount 9999, time 16000, combineType Cover, combineNumber 1, attributeID WDM_DARK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -272,30 +254,18 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -308,13 +278,7 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -415,17 +379,11 @@ Detonates dark ghostfire around itself, dealing Dark DMG to enemies. Then fires 
 - **Buff** · re-apply: block (阻挡)
   *Developer note (machine-translated): Curse - (Pet) Night Parade of a Hundred Demons - attach buff — For 6s, deal damage every second, then deal high damage at the end*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
-  | 2 | 6 s |
-  | 3 | 6 s |
-  | 4 | 6 s |
-  | 5 | 6 s |
+  duration: 6 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `509002156` (ConfigTBuffElementParams) · combineType Block, combineNumber 1, elementType BuffElement
+  element `509002156` (ConfigTBuffElementParams) · time 6000, combineType Block, combineNumber 1, elementType BuffElement
 
   </details>
 
@@ -433,13 +391,7 @@ Detonates dark ghostfire around itself, dealing Dark DMG to enemies. Then fires 
   *Developer note (machine-translated): Curse - (Pet) Night Parade of a Hundred Demons - trigger — Triggers once every 1s for 6s, dealing extra damage at the end*
   - then applies element `509002159`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Curse - (pet) Night Parade of One Hundred Demons - Damage per-tick damage — Caster's 10% ATK*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
-  | 2 | 6 s |
-  | 3 | 6 s |
-  | 4 | 6 s |
-  | 5 | 6 s |
+  duration: 6 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -684,7 +636,7 @@ Fire Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -744,7 +696,7 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
   - then applies element `510160903`: **DARK_DEFENSE flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Dark resistance reduced by 1%, stacks 10 times*
   - then applies element `510160904`: **FIRE_DEFENSE flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Fire resistance reduced by 1%, stacks 10 times*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -755,11 +707,11 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Attack increased by 1%, stacks 10 times*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 0.5%
 
   <details><summary>raw data</summary>
 
-  element `510160902` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510160902` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Overlying, combineNumber 10, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -770,11 +722,11 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
 - **DARK_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Dark resistance reduced by 1%, stacks 10 times*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -40
 
   <details><summary>raw data</summary>
 
-  element `510160903` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510160903` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Overlying, combineNumber 10, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -785,11 +737,11 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
 - **FIRE_DEFENSE flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Fire resistance reduced by 1%, stacks 10 times*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: -40
 
   <details><summary>raw data</summary>
 
-  element `510160904` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510160904` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Overlying, combineNumber 10, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -816,7 +768,7 @@ Per 1 Mark, increases this Kibo's CRIT DMG by 2.2% (max 10 stacks).
   - condition 8 with param 2
   - then applies element `510161602`: **CRI_DMG flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Spectral Sword — For each mark, own crit damage increases by 10%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -827,11 +779,11 @@ Per 1 Mark, increases this Kibo's CRIT DMG by 2.2% (max 10 stacks).
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Spectral Sword — For each mark, own crit damage increases by 10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: min(2200, 22000% of ELEMENT_LAYERS[150] of sourceplayer + 22000% of ELEMENT_LAYERS[250] of sourceplayer + 22000% of ELEMENT_LAYERS[350] of sourceplayer + 22000% of ELEMENT_LAYERS[450] of sourceplayer + 22000% of ELEMENT_LAYERS[550] of sourceplayer + 22000% of ELEMENT_LAYERS[650] of sourceplayer + 22000% of ELEMENT_LAYERS[750] of sourceplayer + 22000% of ELEMENT_LAYERS[850] of sourceplayer + 22000% of ELEMENT_LAYERS[950] of sourceplayer)
 
   <details><summary>raw data</summary>
 
-  element `510161602` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `510161602` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 110012 `F_MIN(N,(sourceplayer.ELEMENT_LAYERS[150]+sourceplayer.ELEMENT_LAYERS[250]+sourceplayer.ELEMENT_LAYERS[350]+sourceplayer.ELEMENT_LAYERS[450]+sourceplayer.ELEMENT_LAYERS[550]+sourceplayer.ELEMENT_LAYERS[650]+sourceplayer.ELEMENT_LAYERS[750]+sourceplayer.ELEMENT_LAYERS[850]+sourceplayer.ELEMENT_LAYERS[950]))*A`
 

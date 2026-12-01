@@ -17,11 +17,11 @@ Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wolf God Descent - main buff*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `510163900` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `510163900` (ConfigTBuffElementParams) · time -1, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
@@ -30,7 +30,7 @@ Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases
   - condition 13 with param 350
   - then applies element `510163902`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Wolf God Descent - trigger effect - Attack +1%, lasts 40s, stacks up to 6*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -41,11 +41,11 @@ Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wolf God Descent - trigger effect - Attack +1%, lasts 40s, stacks up to 6*
 
-  duration: 1 · amount: 40 s
+  duration: 40 s · amount: 1%
 
   <details><summary>raw data</summary>
 
-  element `510163902` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 6, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `510163902` (ConfigTChangePropertyElementParams) · maxCount -1, time 40000, combineType Overlying, combineNumber 6, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -56,11 +56,11 @@ Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wolf God Descent - normal effect — Defense penetration +30%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 500
 
   <details><summary>raw data</summary>
 
-  element `510163903` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
+  element `510163903` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, attributeID PERPIERCING, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

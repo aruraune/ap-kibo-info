@@ -64,30 +64,18 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -100,13 +88,7 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -119,30 +101,18 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 - **Special** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Untargetable State*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.52 s |
-  | 2 | 0.52 s |
-  | 3 | 0.52 s |
-  | 4 | 0.52 s |
-  | 5 | 0.52 s |
+  duration: 0.52 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500168004` (ConfigTSpecialElementParams) · combineType Cover, elementType SpecialElement
+  element `500168004` (ConfigTSpecialElementParams) · time 520, combineType Cover, elementType SpecialElement
 
   </details>
 
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -155,17 +125,11 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 - **CRI_DMG flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance Crit DMG increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `253` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `253` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -174,17 +138,11 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 - **CRI flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance Crit Rate increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20 |
-  | 2 | -1 (as stored) | 20 |
-  | 3 | -1 (as stored) | 20 |
-  | 4 | -1 (as stored) | 20 |
-  | 5 | -1 (as stored) | 20 |
+  duration: -1 (as stored) · amount: 20 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `252` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `252` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -222,17 +180,11 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 - **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Taken increased by 2 — Damage Taken increased by [4.0%], lasts 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | -400 |
-  | 2 | 16 s | -400 |
-  | 3 | 16 s | -400 |
-  | 4 | 16 s | -400 |
-  | 5 | 16 s | -400 |
+  duration: 16 s · amount: -400 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `540069` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `540069` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -241,17 +193,11 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -511,18 +457,18 @@ Rushes forward, dealing up to {0} of ATK as Lightning DMG to enemies and inflict
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive — Mount Radiva dash — 20%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 217.2% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -537,11 +483,11 @@ Rushes forward, dealing up to {0} of ATK as Lightning DMG to enemies and inflict
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Lightning Element Resistance Down 2 — Lightning Element Resistance Down [9.0%], lasts 16s*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: -900
 
   <details><summary>raw data</summary>
 
-  element `540063` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `540063` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -550,22 +496,22 @@ Rushes forward, dealing up to {0} of ATK as Lightning DMG to enemies and inflict
 - **Special** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Untargetable State*
 
-  duration: 1
+  duration: 0.52 s
 
   <details><summary>raw data</summary>
 
-  element `500168004` (ConfigTSpecialElementParams) · combineType Cover, elementType SpecialElement
+  element `500168004` (ConfigTSpecialElementParams) · time 520, combineType Cover, elementType SpecialElement
 
   </details>
 
 - **Stealth** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Radiva - Mount Stealth*
 
-  duration: 1
+  duration: 0.52 s
 
   <details><summary>raw data</summary>
 
-  element `500168009` (ConfigStealthElementParamas) · combineType Cover, combineNumber 1, elementType Stealth
+  element `500168009` (ConfigStealthElementParamas) · time 520, combineType Cover, combineNumber 1, elementType Stealth
 
   </details>
 
@@ -674,30 +620,18 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -710,13 +644,7 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -729,30 +657,18 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 - **Special** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Untargetable State*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.52 s |
-  | 2 | 0.52 s |
-  | 3 | 0.52 s |
-  | 4 | 0.52 s |
-  | 5 | 0.52 s |
+  duration: 0.52 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500168004` (ConfigTSpecialElementParams) · combineType Cover, elementType SpecialElement
+  element `500168004` (ConfigTSpecialElementParams) · time 520, combineType Cover, elementType SpecialElement
 
   </details>
 
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -765,17 +681,11 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 - **CRI_DMG flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance Crit DMG increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `253` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `253` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -784,17 +694,11 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 - **CRI flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance Crit Rate increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20 |
-  | 2 | -1 (as stored) | 20 |
-  | 3 | -1 (as stored) | 20 |
-  | 4 | -1 (as stored) | 20 |
-  | 5 | -1 (as stored) | 20 |
+  duration: -1 (as stored) · amount: 20 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `252` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `252` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -832,17 +736,11 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 - **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage Taken increased by 2 — Damage Taken increased by [4.0%], lasts 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | -400 |
-  | 2 | 16 s | -400 |
-  | 3 | 16 s | -400 |
-  | 4 | 16 s | -400 |
-  | 5 | 16 s | -400 |
+  duration: 16 s · amount: -400 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `540069` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `540069` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID SUFFER_DMGDOWN, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -851,17 +749,11 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -946,11 +838,11 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **NORMAL_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - none*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510110301` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510110301` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -961,11 +853,11 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - fire*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510110302` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510110302` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -976,11 +868,11 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - wind*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510110303` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510110303` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -991,11 +883,11 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **EARTH_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - earth*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510110304` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510110304` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1006,11 +898,11 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **WOOD_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - wood*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510110305` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510110305` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1021,11 +913,11 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **ICE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - ice*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510110306` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510110306` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ICE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1036,11 +928,11 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - water*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510110307` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510110307` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1051,11 +943,11 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **ELEC_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - lightning*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510110308` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510110308` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1066,11 +958,11 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage amplification +15% - light*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510110309` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510110309` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1081,11 +973,11 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - dark*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510110310` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DARK_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510110310` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID DARK_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1096,11 +988,11 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **NORMAL_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - none*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510110311` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID NORMAL_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110311` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID NORMAL_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1111,11 +1003,11 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **FIRE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - fire*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510110312` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110312` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID FIRE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1126,11 +1018,11 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **WIND_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - wind*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510110313` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WIND_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110313` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID WIND_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1141,11 +1033,11 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **EARTH_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - earth*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510110314` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID EARTH_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110314` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID EARTH_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1156,11 +1048,11 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **WOOD_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - wood*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510110315` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WOOD_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110315` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID WOOD_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1171,11 +1063,11 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **ICE_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - ice*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510110316` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110316` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ICE_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1186,11 +1078,11 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - water*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510110317` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110317` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID WATER_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1201,11 +1093,11 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - lightning*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510110318` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110318` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID ELEC_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1216,11 +1108,11 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **LIGHT_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - light*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510110319` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110319` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1231,11 +1123,11 @@ Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All 
 - **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Viviparous species — All-team Kibo all-attribute damage reduction +15% - dark*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 700
 
   <details><summary>raw data</summary>
 
-  element `510110320` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `510110320` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

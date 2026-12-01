@@ -72,17 +72,11 @@ Increases Water and Light DMG dealt by all allies and restores their HP.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Buff Wrapper — Light DMG Bonus + Water DMG Bonus + Healing*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
-  | 2 | 16 s |
-  | 3 | 16 s |
-  | 4 | 16 s |
-  | 5 | 16 s |
+  duration: 16 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500364010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500364010` (ConfigTBuffElementParams) · time 16000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -99,7 +93,7 @@ Increases Water and Light DMG dealt by all allies and restores their HP.
 
   <details><summary>raw data</summary>
 
-  element `500364011` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `500364011` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 2063 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)`
 
@@ -128,7 +122,7 @@ Increases Water and Light DMG dealt by all allies and restores their HP.
 
   <details><summary>raw data</summary>
 
-  element `500364015` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `500364015` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 2063 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)`
 
@@ -176,47 +170,29 @@ Increases Water and Light DMG dealt by all allies and restores their HP.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -229,13 +205,7 @@ Increases Water and Light DMG dealt by all allies and restores their HP.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -421,7 +391,7 @@ Water Element Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -486,7 +456,7 @@ Light Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Light Attribute Decryption — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -543,7 +513,7 @@ All allies become immune to "Laceration" and "Poison".
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ancient Bloodline — All allies immune to bleed and poison effects.*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -576,7 +546,7 @@ Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% fo
   - then applies element `510160703`: **SHOOT_DMGUP flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Light-attribute allies' damage increased — 0.7%, max 7%*
   - then applies element `510160703`: **SHOOT_DMGUP flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Light-attribute allies' damage increased — 0.7%, max 7%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -587,11 +557,11 @@ Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% fo
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Water-attribute allies' damage increased — 0.7%, max 7%*
 
-  duration: 1 · amount: 5 s
+  duration: 5 s · amount: 70
 
   <details><summary>raw data</summary>
 
-  element `510160702` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID SHOOT_DMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `510160702` (ConfigTChangePropertyElementParams) · maxCount -1, time 5000, combineType Overlying, combineNumber 10, attributeID SHOOT_DMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -602,11 +572,11 @@ Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% fo
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Light-attribute allies' damage increased — 0.7%, max 7%*
 
-  duration: 1 · amount: 5 s
+  duration: 5 s · amount: 70
 
   <details><summary>raw data</summary>
 
-  element `510160703` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 10, attributeID SHOOT_DMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `510160703` (ConfigTChangePropertyElementParams) · maxCount -1, time 5000, combineType Overlying, combineNumber 10, attributeID SHOOT_DMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

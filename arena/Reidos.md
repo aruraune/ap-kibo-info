@@ -23,7 +23,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flying Leaf - damage — 20% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -56,7 +56,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Energy Orb - damage — 160%-Wood element-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -69,7 +69,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Energy Orb Rework - damage — 12.5% - Wood attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 12.5% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -100,7 +100,7 @@ Attacks enemies, dealing Wood DMG and inflicting "Bind". "Bind": The target cann
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Pet Latia Forest Binding control effect — 6s*
 
-  duration: 1
+  duration: 5 s
 
   <details><summary>raw data</summary>
 
@@ -115,7 +115,7 @@ Attacks enemies, dealing Wood DMG and inflicting "Bind". "Bind": The target cann
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Pet Latia Forest Binding damage — 246%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 460% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -143,7 +143,7 @@ When using a Special Skill, grants shields to allied Kibo on the field and heals
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -154,11 +154,11 @@ When using a Special Skill, grants shields to allied Kibo on the field and heals
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -168,7 +168,7 @@ When using a Special Skill, grants shields to allied Kibo on the field and heals
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -179,7 +179,7 @@ When using a Special Skill, grants shields to allied Kibo on the field and heals
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -195,7 +195,7 @@ When using a Special Skill, grants shields to allied Kibo on the field and heals
   - then applies element `510207512`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Latia - continuous heal trigger — 1% max HP per second*
   - then applies element `510207513`: **Shield** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Latia - trait shield — 5% shield*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -207,7 +207,7 @@ When using a Special Skill, grants shields to allied Kibo on the field and heals
   *Developer note (machine-translated): [Arena] Latia - continuous heal trigger — 1% max HP per second*
   - then applies element `510207514`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Latia - trait recovery — Restore 1% max HP*
 
-  duration: 1
+  duration: 10 s
 
   <details><summary>raw data</summary>
 
@@ -218,7 +218,7 @@ When using a Special Skill, grants shields to allied Kibo on the field and heals
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Latia - trait recovery — Restore 1% max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: 0.5% of current Max HP[0] of target
 
   <details><summary>raw data</summary>
 
@@ -233,7 +233,7 @@ When using a Special Skill, grants shields to allied Kibo on the field and heals
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Latia - trait shield — 5% shield*
 
-  duration: 1 · shield: 10 s
+  duration: 10 s · shield: 5% of current Max HP[0] of target
 
   <details><summary>raw data</summary>
 

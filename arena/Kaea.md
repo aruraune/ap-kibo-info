@@ -23,7 +23,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Water Ball - Damage — 20% - Water element - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Water Attribute) - Damage — 160% - Water Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -77,7 +77,7 @@ Summons a field that increases DEF and Healing Received for allied Kibo inside. 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Deals damage to enemies within the field*
 
-  duration: 1 · damage: none
+  duration: none · damage: 38% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -92,22 +92,22 @@ Summons a field that increases DEF and Healing Received for allied Kibo inside. 
 - **Buff** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Kaea - Healing received bonus, defense bonus*
 
-  duration: 1
+  duration: 4 s
 
   <details><summary>raw data</summary>
 
-  element `500752009` (ConfigTBuffElementParams) · combineType Block, elementType BuffElement
+  element `500752009` (ConfigTBuffElementParams) · time 4000, combineType Block, elementType BuffElement
 
   </details>
 
 - **SUFFER_HEALUP flat +** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Kaea - healing received buff 1 — Healing received increased [10%], lasting 4s*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 1500
 
   <details><summary>raw data</summary>
 
-  element `500752010` (ConfigTChangePropertyElementParams) · combineType Block, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  element `500752010` (ConfigTChangePropertyElementParams) · time 10000, combineType Block, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -118,11 +118,11 @@ Summons a field that increases DEF and Healing Received for allied Kibo inside. 
 - **DEF +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Kaea - physical defense buff 1 — Physical defense increased [2.40%], lasting 4s*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 20%
 
   <details><summary>raw data</summary>
 
-  element `500752011` (ConfigTChangePropertyElementParams) · combineType Block, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `500752011` (ConfigTChangePropertyElementParams) · time 10000, combineType Block, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -133,11 +133,11 @@ Summons a field that increases DEF and Healing Received for allied Kibo inside. 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Kaea - Healing received bonus, defense bonus shield visual (no effect)*
 
-  duration: 1
+  duration: 4 s
 
   <details><summary>raw data</summary>
 
-  element `500752012` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500752012` (ConfigTBuffElementParams) · time 4000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -156,11 +156,11 @@ When dealing DMG, has a chance to restore HP to allied Kibo on the field. While 
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Surprise Attack - (Opening) Restores energy per second while in hand — 30 points per second, lasting 10s*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 20
 
   <details><summary>raw data</summary>
 
-  element `510202464` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202464` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -170,7 +170,7 @@ When dealing DMG, has a chance to restore HP to allied Kibo on the field. While 
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -181,11 +181,11 @@ When dealing DMG, has a chance to restore HP to allied Kibo on the field. While 
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -195,7 +195,7 @@ When dealing DMG, has a chance to restore HP to allied Kibo on the field. While 
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -206,7 +206,7 @@ When dealing DMG, has a chance to restore HP to allied Kibo on the field. While 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -221,7 +221,7 @@ When dealing DMG, has a chance to restore HP to allied Kibo on the field. While 
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>7000,1,0)` = **29.99%** chance
   - then applies element `510752002`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Floating Cloud healing — target 8%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -232,7 +232,7 @@ When dealing DMG, has a chance to restore HP to allied Kibo on the field. While 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Floating Cloud healing — target 8%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 1% of current Max HP[0] of target
 
   <details><summary>raw data</summary>
 

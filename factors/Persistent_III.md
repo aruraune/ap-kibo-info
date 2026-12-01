@@ -19,11 +19,11 @@ Increases all allies' Healing Received by 3.2%.
 - **SUFFER_HEALUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): All allies' healing received increased by 3.2% — Purple*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 320
 
   <details><summary>raw data</summary>
 
-  element `532094006` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  element `532094006` (ConfigTChangePropertyElementParams) · time -1, combineType Coexist, combineNumber 5, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -35,7 +35,7 @@ Increases all allies' Healing Received by 3.2%.
   - then applies element `532094002`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note: 宠物触发器*
   - then applies element `532094004`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note: 角色触发器*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 

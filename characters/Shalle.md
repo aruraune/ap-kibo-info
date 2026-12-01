@@ -149,20 +149,7 @@ id `10900212` · JP 旋光 · internal 夏儿 - 技能
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Minor skill: gather enemies, displacement — Implements push, pull, and area push/pull centered on a target*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.085 s |
-  | 2 | 0.085 s |
-  | 3 | 0.085 s |
-  | 4 | 0.085 s |
-  | 5 | 0.085 s |
-  | 6 | 0.085 s |
-  | 7 | 0.085 s |
-  | 8 | 0.085 s |
-  | 9 | 0.085 s |
-  | 10 | 0.085 s |
-  | 11 | 0.085 s |
-  | 12 | 0.085 s |
+  duration: 0.085 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -223,24 +210,11 @@ id `10900212` · JP 旋光 · internal 夏儿 - 技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -297,24 +271,11 @@ id `10900212` · JP 旋光 · internal 夏儿 - 技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - medium hit — L3, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510009` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510009` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -371,48 +332,22 @@ id `10900212` · JP 旋光 · internal 夏儿 - 技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive 1: minor skill hits increase ATK by 15% — Passive effect 1: buff marker*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 16 s |
-  | 2 | 16 s |
-  | 3 | 16 s |
-  | 4 | 16 s |
-  | 5 | 16 s |
-  | 6 | 16 s |
-  | 7 | 16 s |
-  | 8 | 16 s |
-  | 9 | 16 s |
-  | 10 | 16 s |
-  | 11 | 16 s |
-  | 12 | 16 s |
+  duration: 16 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `109002181` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `109002181` (ConfigTBuffElementParams) · time 16000, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Increase physical ATK by 20% — Attribute change base*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20% |
-  | 2 | -1 (as stored) | 20% |
-  | 3 | -1 (as stored) | 20% |
-  | 4 | -1 (as stored) | 20% |
-  | 5 | -1 (as stored) | 20% |
-  | 6 | -1 (as stored) | 20% |
-  | 7 | -1 (as stored) | 20% |
-  | 8 | -1 (as stored) | 20% |
-  | 9 | -1 (as stored) | 20% |
-  | 10 | -1 (as stored) | 20% |
-  | 11 | -1 (as stored) | 20% |
-  | 12 | -1 (as stored) | 20% |
+  duration: -1 (as stored) · amount: 20% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `109002182` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `109002182` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -421,48 +356,22 @@ id `10900212` · JP 旋光 · internal 夏儿 - 技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Buff: super armor, 8s — Minor skill buff: gain super armor enhancement, 8s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 8 s |
-  | 2 | 8 s |
-  | 3 | 8 s |
-  | 4 | 8 s |
-  | 5 | 8 s |
-  | 6 | 8 s |
-  | 7 | 8 s |
-  | 8 | 8 s |
-  | 9 | 8 s |
-  | 10 | 8 s |
-  | 11 | 8 s |
-  | 12 | 8 s |
+  duration: 8 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `109002157` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `109002157` (ConfigTBuffElementParams) · time 8000, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **InterruptionLevel flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Minor skill cast: assign 40 stagger resistance — Attribute change base*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | 98 |
-  | 2 | 8 s | 98 |
-  | 3 | 8 s | 98 |
-  | 4 | 8 s | 98 |
-  | 5 | 8 s | 98 |
-  | 6 | 8 s | 98 |
-  | 7 | 8 s | 98 |
-  | 8 | 8 s | 98 |
-  | 9 | 8 s | 98 |
-  | 10 | 8 s | 98 |
-  | 11 | 8 s | 98 |
-  | 12 | 8 s | 98 |
+  duration: 8 s · amount: 98 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `109002379` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID InterruptionLevel, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `109002379` (ConfigTChangePropertyElementParams) · time 8000, combineType Cover, combineNumber -1, attributeID InterruptionLevel, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -471,24 +380,11 @@ id `10900212` · JP 旋光 · internal 夏儿 - 技能
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Xia'er Tuning 2 — when gaining a super armor buff, self gains Light element damage amplification*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 1000 |
-  | 2 | 15 s | 1000 |
-  | 3 | 15 s | 1000 |
-  | 4 | 15 s | 1000 |
-  | 5 | 15 s | 1000 |
-  | 6 | 15 s | 1000 |
-  | 7 | 15 s | 1000 |
-  | 8 | 15 s | 1000 |
-  | 9 | 15 s | 1000 |
-  | 10 | 15 s | 1000 |
-  | 11 | 15 s | 1000 |
-  | 12 | 15 s | 1000 |
+  duration: 15 s · amount: 1000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `109002437` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `109002437` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -497,24 +393,11 @@ id `10900212` · JP 旋光 · internal 夏儿 - 技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Buff: heavy attack 2 damage increased after E skill or ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 8 s |
-  | 2 | 8 s |
-  | 3 | 8 s |
-  | 4 | 8 s |
-  | 5 | 8 s |
-  | 6 | 8 s |
-  | 7 | 8 s |
-  | 8 | 8 s |
-  | 9 | 8 s |
-  | 10 | 8 s |
-  | 11 | 8 s |
-  | 12 | 8 s |
+  duration: 8 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `109002438` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `109002438` (ConfigTBuffElementParams) · time 8000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -539,48 +422,22 @@ id `10900213` · JP 永世の槍 · internal 夏儿 - 大招
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Buff: super armor, 8s — Minor skill buff: gain super armor enhancement, 8s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 8 s |
-  | 2 | 8 s |
-  | 3 | 8 s |
-  | 4 | 8 s |
-  | 5 | 8 s |
-  | 6 | 8 s |
-  | 7 | 8 s |
-  | 8 | 8 s |
-  | 9 | 8 s |
-  | 10 | 8 s |
-  | 11 | 8 s |
-  | 12 | 8 s |
+  duration: 8 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `109002157` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `109002157` (ConfigTBuffElementParams) · time 8000, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **InterruptionLevel flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Minor skill cast: assign 40 stagger resistance — Attribute change base*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 8 s | 98 |
-  | 2 | 8 s | 98 |
-  | 3 | 8 s | 98 |
-  | 4 | 8 s | 98 |
-  | 5 | 8 s | 98 |
-  | 6 | 8 s | 98 |
-  | 7 | 8 s | 98 |
-  | 8 | 8 s | 98 |
-  | 9 | 8 s | 98 |
-  | 10 | 8 s | 98 |
-  | 11 | 8 s | 98 |
-  | 12 | 8 s | 98 |
+  duration: 8 s · amount: 98 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `109002379` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID InterruptionLevel, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `109002379` (ConfigTChangePropertyElementParams) · time 8000, combineType Cover, combineNumber -1, attributeID InterruptionLevel, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -589,24 +446,11 @@ id `10900213` · JP 永世の槍 · internal 夏儿 - 大招
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Xia'er Tuning 2 — when gaining a super armor buff, self gains Light element damage amplification*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | 1000 |
-  | 2 | 15 s | 1000 |
-  | 3 | 15 s | 1000 |
-  | 4 | 15 s | 1000 |
-  | 5 | 15 s | 1000 |
-  | 6 | 15 s | 1000 |
-  | 7 | 15 s | 1000 |
-  | 8 | 15 s | 1000 |
-  | 9 | 15 s | 1000 |
-  | 10 | 15 s | 1000 |
-  | 11 | 15 s | 1000 |
-  | 12 | 15 s | 1000 |
+  duration: 15 s · amount: 1000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `109002437` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `109002437` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -615,24 +459,11 @@ id `10900213` · JP 永世の槍 · internal 夏儿 - 大招
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Buff: heavy attack 2 damage increased after E skill or ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 8 s |
-  | 2 | 8 s |
-  | 3 | 8 s |
-  | 4 | 8 s |
-  | 5 | 8 s |
-  | 6 | 8 s |
-  | 7 | 8 s |
-  | 8 | 8 s |
-  | 9 | 8 s |
-  | 10 | 8 s |
-  | 11 | 8 s |
-  | 12 | 8 s |
+  duration: 8 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `109002438` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `109002438` (ConfigTBuffElementParams) · time 8000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -689,44 +520,18 @@ id `10900213` · JP 永世の槍 · internal 夏儿 - 大招
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Light Attribute Resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -789,20 +594,7 @@ id `10900213` · JP 永世の槍 · internal 夏儿 - 大招
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ultimate: gather enemies, displacement 2 — Implements push, pull, and area push/pull centered on a target*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.12 s |
-  | 2 | 0.12 s |
-  | 3 | 0.12 s |
-  | 4 | 0.12 s |
-  | 5 | 0.12 s |
-  | 6 | 0.12 s |
-  | 7 | 0.12 s |
-  | 8 | 0.12 s |
-  | 9 | 0.12 s |
-  | 10 | 0.12 s |
-  | 11 | 0.12 s |
-  | 12 | 0.12 s |
+  duration: 0.12 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -863,24 +655,11 @@ id `10900213` · JP 永世の槍 · internal 夏儿 - 大招
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -890,20 +669,7 @@ id `10900213` · JP 永世の槍 · internal 夏儿 - 大招
   - condition 11 with param 4
   - then applies element `950`: **Stack** · re-apply: stack (叠加) — *Developer note (machine-translated): Light Attribute Resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 3 s |
-  | 2 | 3 s |
-  | 3 | 3 s |
-  | 4 | 3 s |
-  | 5 | 3 s |
-  | 6 | 3 s |
-  | 7 | 3 s |
-  | 8 | 3 s |
-  | 9 | 3 s |
-  | 10 | 3 s |
-  | 11 | 3 s |
-  | 12 | 3 s |
+  duration: 3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1084,48 +850,22 @@ id `10900221` · JP 踏波 · internal 入场技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - medium hit — L3, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510009` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510009` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -1150,11 +890,11 @@ When the final hit of a Star Echo Skill lands, increases own ATK by 20% for 16s.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive 1 attack buff marker — Heavy attack final hit detection*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `109002180` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `109002180` (ConfigTBuffElementParams) · time -1, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 

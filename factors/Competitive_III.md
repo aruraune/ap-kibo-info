@@ -23,11 +23,11 @@ Increases this Kibo's ATK by 300.
 - **ATK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fighter III — Attack +300*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 300
 
   <details><summary>raw data</summary>
 
-  element `533012001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Extra, elementType ChangePropertyElement
+  element `533012001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID ATK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

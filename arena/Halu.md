@@ -23,7 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Phantom Butterfly-Healing based on ally [Corrosion] stacks*
 
-  duration: 1 · damage: none
+  duration: none · damage: `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*800/10000`
 
   <details><summary>raw data</summary>
 
@@ -90,7 +90,7 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Halcy - Clear Corrosion*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
@@ -103,11 +103,11 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Corrosion — Within 10s, deals 0.4% max HP damage per second, 20% of which is true damage*
 
-  duration: 1
+  duration: 10 s
 
   <details><summary>raw data</summary>
 
-  element `500360317` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 20, elementType BuffElement
+  element `500360317` (ConfigTBuffElementParams) · time 10000, combineType Overlying, combineNumber 20, elementType BuffElement
 
   </details>
 
@@ -116,7 +116,7 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
   - then applies element `500360321`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Corrosion damage - non-true damage — Damage of 0.32% max HP*
   - then applies element `500360322`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Corrosion damage - true damage — True damage of 0.08% max HP*
 
-  duration: 1
+  duration: 114.514 s
 
   <details><summary>raw data</summary>
 
@@ -127,7 +127,7 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - non-true damage — Damage of 0.32% max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*32/10000`
 
   <details><summary>raw data</summary>
 
@@ -140,7 +140,7 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - true damage — True damage of 0.08% max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*8/10000`
 
   <details><summary>raw data</summary>
 
@@ -153,7 +153,7 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Phantom Butterfly Base Damage — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 130% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -168,7 +168,7 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Phantom Butterfly-Damage based on enemy [Corrosion] stacks*
 
-  duration: 1 · damage: none
+  duration: none · damage: `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*2000/10000`
 
   <details><summary>raw data</summary>
 
@@ -183,11 +183,11 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive 1-Butterfly Phosphor Powder: adds crit — 8%*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 2400
 
   <details><summary>raw data</summary>
 
-  element `500043006` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `500043006` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, combineNumber 1, frequency 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 11 `A`
 
@@ -213,7 +213,7 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
   - condition 12 with param 500360317
   - then applies element `510201854`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Forest Spirit Butterfly-Attack Stacking*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -224,11 +224,11 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Forest Spirit Butterfly-Attack Stacking*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2%
 
   <details><summary>raw data</summary>
 
-  element `510201854` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 20, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510201854` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 20, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -240,7 +240,7 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -251,11 +251,11 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -265,7 +265,7 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -276,7 +276,7 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -292,7 +292,7 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
   - condition 12 with param 500360317
   - then applies element `510201854`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Forest Spirit Butterfly-Attack Stacking*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -303,11 +303,11 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): Forest Spirit Butterfly-HP Reduction*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -15%
 
   <details><summary>raw data</summary>
 
-  element `510201851` (ConfigTChangePropertyElementParams) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  element `510201851` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -318,11 +318,11 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
 - **ATK +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): Forest Spirit Butterfly-Attack Increase*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 30%
 
   <details><summary>raw data</summary>
 
-  element `510201852` (ConfigTChangePropertyElementParams) · combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510201852` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

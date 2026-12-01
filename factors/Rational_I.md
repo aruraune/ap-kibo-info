@@ -22,7 +22,7 @@ When this Kibo's HP falls below 50%, heals all allies for 3.3% of their respecti
   *Developer note (machine-translated): Heal - Shared Healing I - Enter Battle Trigger — When own HP is below 50%, all allies recover 10% max HP; (once per battle)*
   - then applies element `532089001`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Heal - Shared Healing I — When own HP is below 50%, all allies recover 10% max HP; (once per battle)*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -37,7 +37,7 @@ When this Kibo's HP falls below 50%, heals all allies for 3.3% of their respecti
   - then applies element `532089002`: **Damage** — *Developer note (machine-translated): All team restores 3.3% max HP*
   - then applies element `532089002`: **Damage** — *Developer note (machine-translated): All team restores 3.3% max HP*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -48,7 +48,7 @@ When this Kibo's HP falls below 50%, heals all allies for 3.3% of their respecti
 - **Damage**
   *Developer note (machine-translated): All team restores 3.3% max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: 3.3% of current Max HP[0] of target
 
   <details><summary>raw data</summary>
 
@@ -64,7 +64,7 @@ When this Kibo's HP falls below 50%, heals all allies for 3.3% of their respecti
   *Developer note (machine-translated): Heal - Shared Healing I - [Arena] Enter Battle Trigger — When own HP is below 50%, all allies recover 10% max HP; (once per battle)*
   - then applies element `532089001`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Heal - Shared Healing I — When own HP is below 50%, all allies recover 10% max HP; (once per battle)*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 

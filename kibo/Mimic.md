@@ -58,47 +58,29 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -111,13 +93,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -161,13 +137,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
   - condition 2 with param 500602011
   - then applies element `500602019`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - Burst Damage — 35%*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -209,13 +179,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
   - condition 2 with param 500602010
   - then applies element `500602011`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - 5-stack mark*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -226,13 +190,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mist - 5-stack mark*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.6 s |
-  | 2 | 0.6 s |
-  | 3 | 0.6 s |
-  | 4 | 0.6 s |
-  | 5 | 0.6 s |
+  duration: 0.6 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -245,13 +203,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mist - 4-stack mark*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.6 s |
-  | 2 | 0.6 s |
-  | 3 | 0.6 s |
-  | 4 | 0.6 s |
-  | 5 | 0.6 s |
+  duration: 0.6 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -264,13 +216,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mist - 3-stack mark*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.6 s |
-  | 2 | 0.6 s |
-  | 3 | 0.6 s |
-  | 4 | 0.6 s |
-  | 5 | 0.6 s |
+  duration: 0.6 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -283,13 +229,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mist - 2-stack mark*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.6 s |
-  | 2 | 0.6 s |
-  | 3 | 0.6 s |
-  | 4 | 0.6 s |
-  | 5 | 0.6 s |
+  duration: 0.6 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -302,13 +242,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Mist - 1-stack mark*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.6 s |
-  | 2 | 0.6 s |
-  | 3 | 0.6 s |
-  | 4 | 0.6 s |
-  | 5 | 0.6 s |
+  duration: 0.6 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -323,13 +257,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
   - condition 2 with param 500602009
   - then applies element `500602010`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - 4-stack mark*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -342,13 +270,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
   - condition 2 with param 500602008
   - then applies element `500602009`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - 3-stack mark*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -361,13 +283,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
   - condition 2 with param 500602007
   - then applies element `500602008`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - 2-stack mark*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -380,13 +296,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
   - condition 2 with param 500602036
   - then applies element `500602007`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - 1-stack mark*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -407,7 +317,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 
   <details><summary>raw data</summary>
 
-  element `500602018` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `500602018` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, combineNumber 1, attributeID DARK_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2085 `F_MAX(B,(source.ATK[4]*A)/10000+H)`
 
@@ -426,19 +336,14 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 - **Dot Damage** · re-apply: stack (叠加)
   *Developer note (machine-translated): Gloomy Mist - Poison*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | 30 s | `target.ELEMENT_LAYERS[500602035]*source.ATK[0]*40/10000` |
-  | 2 | 30 s | `target.ELEMENT_LAYERS[500602035]*source.ATK[0]*40/10000` |
-  | 3 | 30 s | `target.ELEMENT_LAYERS[500602035]*source.ATK[0]*40/10000` |
-  | 4 | 30 s | `target.ELEMENT_LAYERS[500602035]*source.ATK[0]*40/10000` |
-  | 5 | 30 s | `target.ELEMENT_LAYERS[500602035]*source.ATK[0]*40/10000` |
+  duration: 30 s · damage per tick: `target.ELEMENT_LAYERS[500602035]*source.ATK[0]*40/10000` (all levels)
+  ticks every 1 s
 
   <details><summary>raw data</summary>
 
-  element `500602035` (ConfigTDotDamageElementParams) · combineType Overlying, combineNumber 9, snapshot True, elementType DotDamageElement
+  element `500602035` (ConfigTDotDamageElementParams) · dotTimeType LoopTimeEvent, timeInterval 1000, time 30000, combineType Overlying, combineNumber 9, snapshot True, elementType DotDamageElement
 
-  damage: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
+  damage per tick: formula 116 `target.ELEMENT_LAYERS[H]*source.ATK[0]*I/10000`
 
   Lv1: valueParam `1#40\|2#0\|7#10000\|8#500602035\|9#40`
 
@@ -455,13 +360,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mist - 0-stack mark*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.6 s |
-  | 2 | 0.6 s |
-  | 3 | 0.6 s |
-  | 4 | 0.6 s |
-  | 5 | 0.6 s |
+  duration: 0.6 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -498,17 +397,11 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 - **Buff** · re-apply: block (阻挡)
   *Developer note (machine-translated): Curse - (Pet) Multi Ghostfire - apply buff — For 6s, deal damage every second, then deal high damage at the end*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
-  | 2 | 6 s |
-  | 3 | 6 s |
-  | 4 | 6 s |
-  | 5 | 6 s |
+  duration: 6 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `509002152` (ConfigTBuffElementParams) · combineType Block, combineNumber 1, elementType BuffElement
+  element `509002152` (ConfigTBuffElementParams) · time 6000, combineType Block, combineNumber 1, elementType BuffElement
 
   </details>
 
@@ -516,13 +409,7 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
   *Developer note (machine-translated): Curse - (Pet) Multi Ghostfire - trigger — Triggers once every 1s for 6s, dealing extra damage at the end*
   - then applies element `509002155`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Curse - (Pet) Multi Will-o'-Wisp - Damage Per-Tick Damage — Caster's 10% ATK*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 6 s |
-  | 2 | 6 s |
-  | 3 | 6 s |
-  | 4 | 6 s |
-  | 5 | 6 s |
+  duration: 6 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -620,13 +507,7 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Pet] Cabbird - Ultimate instant - Horizontal Slash — 14%*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -847,7 +728,7 @@ Taking damage over time increases this Kibo's ATK by 10% for 15s.
   - condition 8 with param 312
   - then applies element `510131401`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Mystic Space — When gaining a Debuff, Attack increases by 20% for 15s.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -858,11 +739,11 @@ Taking damage over time increases this Kibo's ATK by 10% for 15s.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mystic Space — When gaining a Debuff, Attack increases by 20% for 15s.*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: 10%
 
   <details><summary>raw data</summary>
 
-  element `510131401` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, frequency -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510131401` (ConfigTChangePropertyElementParams) · maxCount -1, time 15000, combineType Cover, frequency -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

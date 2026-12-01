@@ -143,44 +143,18 @@ id `10700212` · JP 疾る若葉 · internal 米砂_花之刺
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Summon** · re-apply: coexist (共存)
   *Developer note (machine-translated): Summon — SP residue*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -191,20 +165,7 @@ id `10700212` · JP 疾る若葉 · internal 米砂_花之刺
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -217,24 +178,11 @@ id `10700212` · JP 疾る若葉 · internal 米砂_花之刺
 - **SPGETUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Energy recovery amplification*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
-  | 6 | -1 (as stored) | 40 |
-  | 7 | -1 (as stored) | 40 |
-  | 8 | -1 (as stored) | 40 |
-  | 9 | -1 (as stored) | 40 |
-  | 10 | -1 (as stored) | 40 |
-  | 11 | -1 (as stored) | 40 |
-  | 12 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `751` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `751` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -243,24 +191,11 @@ id `10700212` · JP 疾る若葉 · internal 米砂_花之刺
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -317,20 +252,7 @@ id `10700212` · JP 疾る若葉 · internal 米砂_花之刺
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Basic attack 3 hit1~4*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | current ATK[0] of self |
-  | 2 | none | current ATK[0] of self |
-  | 3 | none | current ATK[0] of self |
-  | 4 | none | current ATK[0] of self |
-  | 5 | none | current ATK[0] of self |
-  | 6 | none | current ATK[0] of self |
-  | 7 | none | current ATK[0] of self |
-  | 8 | none | current ATK[0] of self |
-  | 9 | none | current ATK[0] of self |
-  | 10 | none | current ATK[0] of self |
-  | 11 | none | current ATK[0] of self |
-  | 12 | none | current ATK[0] of self |
+  duration: none · damage: current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -343,20 +265,7 @@ id `10700212` · JP 疾る若葉 · internal 米砂_花之刺
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Basic attack 1 — Bullet*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | current ATK[0] of self |
-  | 2 | none | current ATK[0] of self |
-  | 3 | none | current ATK[0] of self |
-  | 4 | none | current ATK[0] of self |
-  | 5 | none | current ATK[0] of self |
-  | 6 | none | current ATK[0] of self |
-  | 7 | none | current ATK[0] of self |
-  | 8 | none | current ATK[0] of self |
-  | 9 | none | current ATK[0] of self |
-  | 10 | none | current ATK[0] of self |
-  | 11 | none | current ATK[0] of self |
-  | 12 | none | current ATK[0] of self |
+  duration: none · damage: current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -369,20 +278,7 @@ id `10700212` · JP 疾る若葉 · internal 米砂_花之刺
 - **Sp** · re-apply: coexist (共存)
   *Developer note (machine-translated): Attack energy recovery — 0.6sp*
 
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 60% |
-  | 2 | none | 60% |
-  | 3 | none | 60% |
-  | 4 | none | 60% |
-  | 5 | none | 60% |
-  | 6 | none | 60% |
-  | 7 | none | 60% |
-  | 8 | none | 60% |
-  | 9 | none | 60% |
-  | 10 | none | 60% |
-  | 11 | none | 60% |
-  | 12 | none | 60% |
+  duration: none · cooldown change (SetCoolDown): 60% (all levels)
 
   <details><summary>raw data</summary>
 
@@ -463,20 +359,7 @@ id `10700213` · JP 翠緑の祈り · internal 米砂_绽放
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Resonance Echo consumption — Resonance Echo group consumption*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -487,48 +370,22 @@ id `10700213` · JP 翠緑の祈り · internal 米砂_绽放
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 4 Tuning effect bonus damage — Bonus damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `107002283` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `107002283` (ConfigTBuffElementParams) · time 24000, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **WOOD_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wood attribute damage — Attribute change base*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 2 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 3 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 4 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 5 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 6 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 7 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 8 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 9 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 10 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 11 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 12 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
+  duration: -1 (as stored) · amount: min(4800, 3200 + 10% of base Max HP[4] of source) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `107002284` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `107002284` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2063 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)`
 
@@ -561,24 +418,11 @@ id `10700213` · JP 翠緑の祈り · internal 米砂_绽放
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wind attribute damage — Attribute change base*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 2 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 3 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 4 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 5 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 6 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 7 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 8 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 9 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 10 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 11 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
-  | 12 | -1 (as stored) | min(4800, 3200 + 10% of base Max HP[4] of source) |
+  duration: -1 (as stored) · amount: min(4800, 3200 + 10% of base Max HP[4] of source) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `107002285` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `107002285` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2063 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)`
 
@@ -611,48 +455,22 @@ id `10700213` · JP 翠緑の祈り · internal 米砂_绽放
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 0 Tuning effect bonus damage — Bonus damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 24 s |
-  | 2 | 24 s |
-  | 3 | 24 s |
-  | 4 | 24 s |
-  | 5 | 24 s |
-  | 6 | 24 s |
-  | 7 | 24 s |
-  | 8 | 24 s |
-  | 9 | 24 s |
-  | 10 | 24 s |
-  | 11 | 24 s |
-  | 12 | 24 s |
+  duration: 24 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `107002265` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `107002265` (ConfigTBuffElementParams) · time 24000, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **WOOD_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wood attribute damage — Attribute change base*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 2 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 3 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 4 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 5 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 6 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 7 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 8 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 9 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 10 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 11 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 12 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
+  duration: -1 (as stored) · amount: min(3200, 1600 + 10% of base Max HP[4] of source) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `107002266` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `107002266` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2063 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)`
 
@@ -685,24 +503,11 @@ id `10700213` · JP 翠緑の祈り · internal 米砂_绽放
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wind attribute damage — Attribute change base*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 2 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 3 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 4 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 5 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 6 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 7 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 8 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 9 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 10 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 11 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
-  | 12 | -1 (as stored) | min(3200, 1600 + 10% of base Max HP[4] of source) |
+  duration: -1 (as stored) · amount: min(3200, 1600 + 10% of base Max HP[4] of source) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `107002267` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `107002267` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2063 `F_MIN(B,(source.MAXHP[4]*A)/10000+H)`
 
@@ -735,20 +540,7 @@ id `10700213` · JP 翠緑の祈り · internal 米砂_绽放
 - **Consume Pack** · re-apply: coexist (共存)
   *Developer note (machine-translated): Resonance Echo consumption — Resonance Echo group consumption*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -809,24 +601,11 @@ id `10700213` · JP 翠緑の祈り · internal 米砂_绽放
 - **WOOD_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Tuning 6 whole team bonus wood damage — 4%, 6 stacks, 24s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 400 |
-  | 2 | 24 s | 400 |
-  | 3 | 24 s | 400 |
-  | 4 | 24 s | 400 |
-  | 5 | 24 s | 400 |
-  | 6 | 24 s | 400 |
-  | 7 | 24 s | 400 |
-  | 8 | 24 s | 400 |
-  | 9 | 24 s | 400 |
-  | 10 | 24 s | 400 |
-  | 11 | 24 s | 400 |
-  | 12 | 24 s | 400 |
+  duration: 24 s · amount: 400 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `107002286` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 6, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `107002286` (ConfigTChangePropertyElementParams) · time 24000, combineType Overlying, combineNumber 6, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -835,24 +614,11 @@ id `10700213` · JP 翠緑の祈り · internal 米砂_绽放
 - **WIND_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Tuning 6 whole team bonus wind damage — 4%, 6 stacks, 24s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 400 |
-  | 2 | 24 s | 400 |
-  | 3 | 24 s | 400 |
-  | 4 | 24 s | 400 |
-  | 5 | 24 s | 400 |
-  | 6 | 24 s | 400 |
-  | 7 | 24 s | 400 |
-  | 8 | 24 s | 400 |
-  | 9 | 24 s | 400 |
-  | 10 | 24 s | 400 |
-  | 11 | 24 s | 400 |
-  | 12 | 24 s | 400 |
+  duration: 24 s · amount: 400 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `107002292` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 6, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `107002292` (ConfigTChangePropertyElementParams) · time 24000, combineType Overlying, combineNumber 6, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -861,20 +627,7 @@ id `10700213` · JP 翠緑の祈り · internal 米砂_绽放
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wood-attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -887,24 +640,11 @@ id `10700213` · JP 翠緑の祈り · internal 米砂_绽放
 - **MASTERY_INC flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wood ball sustained overlimit crit increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20 |
-  | 2 | -1 (as stored) | 20 |
-  | 3 | -1 (as stored) | 20 |
-  | 4 | -1 (as stored) | 20 |
-  | 5 | -1 (as stored) | 20 |
-  | 6 | -1 (as stored) | 20 |
-  | 7 | -1 (as stored) | 20 |
-  | 8 | -1 (as stored) | 20 |
-  | 9 | -1 (as stored) | 20 |
-  | 10 | -1 (as stored) | 20 |
-  | 11 | -1 (as stored) | 20 |
-  | 12 | -1 (as stored) | 20 |
+  duration: -1 (as stored) · amount: 20 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `554` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
+  element `554` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID MASTERY_INC, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -913,20 +653,7 @@ id `10700213` · JP 翠緑の祈り · internal 米砂_绽放
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -939,24 +666,11 @@ id `10700213` · JP 翠緑の祈り · internal 米砂_绽放
 - **SPGETUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Energy recovery amplification*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
-  | 6 | -1 (as stored) | 40 |
-  | 7 | -1 (as stored) | 40 |
-  | 8 | -1 (as stored) | 40 |
-  | 9 | -1 (as stored) | 40 |
-  | 10 | -1 (as stored) | 40 |
-  | 11 | -1 (as stored) | 40 |
-  | 12 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `751` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `751` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -965,20 +679,7 @@ id `10700213` · JP 翠緑の祈り · internal 米砂_绽放
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch sub-skill*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -989,24 +690,11 @@ id `10700213` · JP 翠緑の祈り · internal 米砂_绽放
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -1083,24 +771,11 @@ id `10700222` · JP 森の残影 · internal 留场技
 - **WOOD_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Tuning 6 whole team bonus wood damage — 4%, 6 stacks, 24s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 400 |
-  | 2 | 24 s | 400 |
-  | 3 | 24 s | 400 |
-  | 4 | 24 s | 400 |
-  | 5 | 24 s | 400 |
-  | 6 | 24 s | 400 |
-  | 7 | 24 s | 400 |
-  | 8 | 24 s | 400 |
-  | 9 | 24 s | 400 |
-  | 10 | 24 s | 400 |
-  | 11 | 24 s | 400 |
-  | 12 | 24 s | 400 |
+  duration: 24 s · amount: 400 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `107002286` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 6, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `107002286` (ConfigTChangePropertyElementParams) · time 24000, combineType Overlying, combineNumber 6, attributeID WOOD_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1109,24 +784,11 @@ id `10700222` · JP 森の残影 · internal 留场技
 - **WIND_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Tuning 6 whole team bonus wind damage — 4%, 6 stacks, 24s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 400 |
-  | 2 | 24 s | 400 |
-  | 3 | 24 s | 400 |
-  | 4 | 24 s | 400 |
-  | 5 | 24 s | 400 |
-  | 6 | 24 s | 400 |
-  | 7 | 24 s | 400 |
-  | 8 | 24 s | 400 |
-  | 9 | 24 s | 400 |
-  | 10 | 24 s | 400 |
-  | 11 | 24 s | 400 |
-  | 12 | 24 s | 400 |
+  duration: 24 s · amount: 400 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `107002292` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 6, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `107002292` (ConfigTChangePropertyElementParams) · time 24000, combineType Overlying, combineNumber 6, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1147,22 +809,22 @@ Picking up a "Butterfly Seed" or "Spiritwood Seed" increases party Wood DMG and 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Residue bonus attack — Residue bonus attack*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `107002271` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, frequency 1, elementType BuffElement
+  element `107002271` (ConfigTBuffElementParams) · time -1, combineType Cover, combineNumber -1, frequency 1, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Sustained Block] hit-targeting Buff marker*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
-  element `65` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `65` (ConfigTBuffElementParams) · time 100, combineType Cover, elementType BuffElement
 
   </details>
 

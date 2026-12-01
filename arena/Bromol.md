@@ -23,13 +23,7 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Spike - Damage — 20% - Earth Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
-  | 2 | none | 20% of current ATK[0] of self |
-  | 3 | none | 20% of current ATK[0] of self |
-  | 4 | none | 20% of current ATK[0] of self |
-  | 5 | none | 20% of current ATK[0] of self |
+  duration: none · damage: 20% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -52,13 +46,7 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
-  | 2 | none | 35% of current ATK[0] of self |
-  | 3 | none | 35% of current ATK[0] of self |
-  | 4 | none | 35% of current ATK[0] of self |
-  | 5 | none | 35% of current ATK[0] of self |
+  duration: none · damage: 35% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -91,7 +79,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -116,7 +104,7 @@ Lets out a short roar, shielding nearby allied Kibo and Taunting nearby enemies.
 - **Shield** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Shield — Shield equal to 5% Max HP*
 
-  duration: 1 · shield: 0 s
+  duration: 0 s · shield: 5% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 
@@ -135,7 +123,7 @@ Lets out a short roar, shielding nearby allied Kibo and Taunting nearby enemies.
   - condition 13 with param 500137019
   - then applies element `500137021`: **Buff** · re-apply: block (阻挡) — *Developer note (machine-translated): [Arena] Shield Dissipation Effect*
 
-  duration: 1
+  duration: 6.1 s
 
   <details><summary>raw data</summary>
 
@@ -146,18 +134,18 @@ Lets out a short roar, shielding nearby allied Kibo and Taunting nearby enemies.
 - **Buff** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Shield Dissipation Effect*
 
-  duration: 1
+  duration: 3 s
 
   <details><summary>raw data</summary>
 
-  element `500137021` (ConfigTBuffElementParams) · combineType Block, elementType BuffElement
+  element `500137021` (ConfigTBuffElementParams) · time 3000, combineType Block, elementType BuffElement
 
   </details>
 
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Armored Charge - taunt — 6s*
 
-  duration: 1
+  duration: 6 s
 
   <details><summary>raw data</summary>
 
@@ -170,7 +158,7 @@ Lets out a short roar, shielding nearby allied Kibo and Taunting nearby enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] 1-hit collision damage — Damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 86% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -185,7 +173,7 @@ Lets out a short roar, shielding nearby allied Kibo and Taunting nearby enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] 1-hit ram damage — Damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 129% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -200,18 +188,18 @@ Lets out a short roar, shielding nearby allied Kibo and Taunting nearby enemies.
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -224,7 +212,7 @@ Lets out a short roar, shielding nearby allied Kibo and Taunting nearby enemies.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  duration: 1
+  duration: -0.001 s
 
   <details><summary>raw data</summary>
 
@@ -237,7 +225,7 @@ Lets out a short roar, shielding nearby allied Kibo and Taunting nearby enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] 1-hit ram damage — Damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -250,7 +238,7 @@ Lets out a short roar, shielding nearby allied Kibo and Taunting nearby enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] 1-hit ram damage - multi-hit hit1 — Damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -263,7 +251,7 @@ Lets out a short roar, shielding nearby allied Kibo and Taunting nearby enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] 2nd-stage Collision Damage — Damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -276,7 +264,7 @@ Lets out a short roar, shielding nearby allied Kibo and Taunting nearby enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] 2nd-stage Ram Damage — Damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -289,7 +277,7 @@ Lets out a short roar, shielding nearby allied Kibo and Taunting nearby enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] 2nd-stage Ram Damage - Multi-hit 3 — Damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -302,7 +290,7 @@ Lets out a short roar, shielding nearby allied Kibo and Taunting nearby enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] 1-hit ram damage - multi-hit hit1 — Damage*
 
-  duration: 1 · damage: none
+  duration: none · damage: 43.33% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -331,7 +319,7 @@ After using a Kibo Special Skill, reduces this Kibo's DMG Taken.
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `510201374`: **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Boulderbeast - Intimidate - damage reduction*
 
-  duration: 1
+  duration: 999.999 s
 
   <details><summary>raw data</summary>
 
@@ -342,11 +330,11 @@ After using a Kibo Special Skill, reduces this Kibo's DMG Taken.
 - **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Boulderbeast - Intimidate - damage reduction*
 
-  duration: 1 · amount: 5 s
+  duration: 5 s · amount: 4000
 
   <details><summary>raw data</summary>
 
-  element `510201374` (ConfigTChangePropertyElementParams) · combineType Cover, frequency 1, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+  element `510201374` (ConfigTChangePropertyElementParams) · time 5000, combineType Cover, frequency 1, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -357,7 +345,7 @@ After using a Kibo Special Skill, reduces this Kibo's DMG Taken.
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Boulderbeast - Rage Buildup - energy on hit taken*
 
-  duration: 1 · cooldown change (SetCoolDown): none
+  duration: none · cooldown change (SetCoolDown): 1000%
 
   <details><summary>raw data</summary>
 

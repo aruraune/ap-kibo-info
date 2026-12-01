@@ -82,13 +82,7 @@ Plays a melody of lightning, increasing Lightning DMG dealt by other allies. Als
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to own attack buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10.1 s |
-  | 2 | 10.1 s |
-  | 3 | 10.1 s |
-  | 4 | 10.1 s |
-  | 5 | 10.1 s |
+  duration: 10.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -102,13 +96,7 @@ Plays a melody of lightning, increasing Lightning DMG dealt by other allies. Als
   *Developer note (machine-translated): Attack buff persistent effect loop playback*
   - then applies element `500166007`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Attack buff persistent display buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
-  | 2 | 10 s |
-  | 3 | 10 s |
-  | 4 | 10 s |
-  | 5 | 10 s |
+  duration: 10 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -119,17 +107,11 @@ Plays a melody of lightning, increasing Lightning DMG dealt by other allies. Als
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack buff persistent display buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `500166007` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `500166007` (ConfigTBuffElementParams) · time 100, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -146,7 +128,7 @@ Plays a melody of lightning, increasing Lightning DMG dealt by other allies. Als
 
   <details><summary>raw data</summary>
 
-  element `500166010` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `500166010` (ConfigTChangePropertyElementParams) · time 16000, combineType Overlying, combineNumber 3, attributeID ELEC_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2051 `(source.MASTERY[4]*A)/10000+H`
 
@@ -165,30 +147,18 @@ Plays a melody of lightning, increasing Lightning DMG dealt by other allies. Als
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -201,17 +171,11 @@ Plays a melody of lightning, increasing Lightning DMG dealt by other allies. Als
 - **CRI_DMG flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance Crit DMG increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `253` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `253` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -220,17 +184,11 @@ Plays a melody of lightning, increasing Lightning DMG dealt by other allies. Als
 - **CRI flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Lightning element resonance Crit Rate increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20 |
-  | 2 | -1 (as stored) | 20 |
-  | 3 | -1 (as stored) | 20 |
-  | 4 | -1 (as stored) | 20 |
-  | 5 | -1 (as stored) | 20 |
+  duration: -1 (as stored) · amount: 20 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `252` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `252` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -239,30 +197,18 @@ Plays a melody of lightning, increasing Lightning DMG dealt by other allies. Als
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -275,13 +221,7 @@ Plays a melody of lightning, increasing Lightning DMG dealt by other allies. Als
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -304,7 +244,7 @@ Plays a melody of lightning, increasing Lightning DMG dealt by other allies. Als
 
   <details><summary>raw data</summary>
 
-  element `500166002` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 1, attributeID CRI_DMG, calculateType Percentage, elementType ChangePropertyElement
+  element `500166002` (ConfigTChangePropertyElementParams) · time 10000, combineType Coexist, combineNumber 1, attributeID CRI_DMG, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -333,7 +273,7 @@ Plays a melody of lightning, increasing Lightning DMG dealt by other allies. Als
 
   <details><summary>raw data</summary>
 
-  element `500166003` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `500166003` (ConfigTChangePropertyElementParams) · time 10000, combineType Coexist, combineNumber 1, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -601,11 +541,11 @@ Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and par
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Flower Spirit — Crit technique decreased by 20%; own and partner's tuning intensity increased by 30%.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -1000
 
   <details><summary>raw data</summary>
 
-  element `510131801` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `510131801` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -616,11 +556,11 @@ Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and par
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Flower Spirit — Own and partner's tuning intensity increased by 30%.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 13%
 
   <details><summary>raw data</summary>
 
-  element `510131802` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+  element `510131802` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

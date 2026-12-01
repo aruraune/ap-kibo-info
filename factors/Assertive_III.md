@@ -24,11 +24,11 @@ Increases this Kibo's ATK by 6% and CRIT DMG by 17.5%.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack & Crit Boost III — Crit DMG +15%, ATK +1.5%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1.5%
 
   <details><summary>raw data</summary>
 
-  element `533081001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `533081001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

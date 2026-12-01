@@ -19,7 +19,7 @@ After using a Kibo Special Skill, has a 20% chance to inflict a random effect fr
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>8000,1,0)` = **19.99%** chance
   - then applies element `510160402`: **Conditional Selection** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Select Element*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -32,7 +32,7 @@ After using a Kibo Special Skill, has a 20% chance to inflict a random effect fr
 - **Conditional Selection** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Select Element*
 
-  duration: 1
+  duration: -1.0 (as stored)
 
   <details><summary>raw data</summary>
 

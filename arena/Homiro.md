@@ -23,7 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Continuously restores HP to nearby allied Kibo.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Healing — target 8%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 3.8% of current Max HP[0] of self
 
   <details><summary>raw data</summary>
 
@@ -103,7 +103,7 @@ When using a Kibo Special Skill, increases this Kibo's Healing Bonus. Can stack.
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -114,11 +114,11 @@ When using a Kibo Special Skill, increases this Kibo's Healing Bonus. Can stack.
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -128,7 +128,7 @@ When using a Kibo Special Skill, increases this Kibo's Healing Bonus. Can stack.
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -139,7 +139,7 @@ When using a Kibo Special Skill, increases this Kibo's Healing Bonus. Can stack.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -154,7 +154,7 @@ When using a Kibo Special Skill, increases this Kibo's Healing Bonus. Can stack.
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `510206064`: **SHOOT_HEALUP flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Homiro - passive healing effect increase*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -165,11 +165,11 @@ When using a Kibo Special Skill, increases this Kibo's Healing Bonus. Can stack.
 - **SHOOT_HEALUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Homiro - passive healing effect increase*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 600
 
   <details><summary>raw data</summary>
 
-  element `510206064` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  element `510206064` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -180,11 +180,11 @@ When using a Kibo Special Skill, increases this Kibo's Healing Bonus. Can stack.
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): Homiro - passive — HP Reduced by 10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -10%
 
   <details><summary>raw data</summary>
 
-  element `510206062` (ConfigTChangePropertyElementParams) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  element `510206062` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -195,11 +195,11 @@ When using a Kibo Special Skill, increases this Kibo's Healing Bonus. Can stack.
 - **SHOOT_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Homiro - passive — Healing effect increased by 42%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 3000
 
   <details><summary>raw data</summary>
 
-  element `510206063` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  element `510206063` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

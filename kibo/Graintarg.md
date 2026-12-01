@@ -76,47 +76,29 @@ Releases 5 unripe wheat seeds. When an ally picks one up, it restores Energy and
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -129,13 +111,7 @@ Releases 5 unripe wheat seeds. When an ally picks one up, it restores Energy and
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -449,7 +425,7 @@ Wood Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Wood attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -514,7 +490,7 @@ Earth Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Earth attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -576,7 +552,7 @@ When using a Kibo Special Skill, heals this Kibo and partner for 15% of their Ma
   - then applies element `510140503`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Partner and self restore 25% Max HP*
   - then applies element `510140502`: **CRI flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): and gain +10% Crit Rate for 5s;*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -587,7 +563,7 @@ When using a Kibo Special Skill, heals this Kibo and partner for 15% of their Ma
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Partner and self restore 25% Max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: 15% of current Max HP[0] of target
 
   <details><summary>raw data</summary>
 
@@ -602,11 +578,11 @@ When using a Kibo Special Skill, heals this Kibo and partner for 15% of their Ma
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): and gain +10% Crit Rate for 5s;*
 
-  duration: 1 · amount: 5 s
+  duration: 5 s · amount: 400
 
   <details><summary>raw data</summary>
 
-  element `510140502` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `510140502` (ConfigTChangePropertyElementParams) · maxCount -1, time 5000, combineType Cover, attributeID CRI, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

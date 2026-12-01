@@ -105,13 +105,7 @@ Attacks enemies, dealing Lightning DMG to nearby enemies. Consumes 1 Lightning M
 - **Consume Pack** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Consume 1 Tuning to add Paralysis*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -122,17 +116,11 @@ Attacks enemies, dealing Lightning DMG to nearby enemies. Consumes 1 Lightning M
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Lightning element - universal paralysis buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 9.5 s |
-  | 2 | 9.5 s |
-  | 3 | 9.5 s |
-  | 4 | 9.5 s |
-  | 5 | 9.5 s |
+  duration: 9.5 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600075` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 10, exitBattleClear True, elementType BuffElement
+  element `600075` (ConfigTBuffElementParams) · maxCount -1, time 9500, combineType Overlying, combineNumber 10, exitBattleClear True, elementType BuffElement
 
   </details>
 
@@ -140,13 +128,7 @@ Attacks enemies, dealing Lightning DMG to nearby enemies. Consumes 1 Lightning M
   *Developer note (machine-translated): [Final] Lightning element - universal paralysis buff - trigger*
   - then applies element `600071`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Final] Lightning element - universal paralysis buff - interrupt effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 9.5 s |
-  | 2 | 9.5 s |
-  | 3 | 9.5 s |
-  | 4 | 9.5 s |
-  | 5 | 9.5 s |
+  duration: 9.5 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -157,13 +139,7 @@ Attacks enemies, dealing Lightning DMG to nearby enemies. Consumes 1 Lightning M
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Lightning element - universal paralysis - clear stacked layers after trigger*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 11 s |
-  | 2 | 11 s |
-  | 3 | 11 s |
-  | 4 | 11 s |
-  | 5 | 11 s |
+  duration: 11 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -176,30 +152,18 @@ Attacks enemies, dealing Lightning DMG to nearby enemies. Consumes 1 Lightning M
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Lightning element - universal paralysis - for stacking*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 30 s |
-  | 2 | 30 s |
-  | 3 | 30 s |
-  | 4 | 30 s |
-  | 5 | 30 s |
+  duration: 30 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600073` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 10, exitBattleClear True, elementType BuffElement
+  element `600073` (ConfigTBuffElementParams) · maxCount -1, time 30000, combineType Overlying, combineNumber 10, exitBattleClear True, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Lightning element - universal paralysis buff - interrupt effect*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 8% of current ATK[0] of self |
-  | 2 | none | 8% of current ATK[0] of self |
-  | 3 | none | 8% of current ATK[0] of self |
-  | 4 | none | 8% of current ATK[0] of self |
-  | 5 | none | 8% of current ATK[0] of self |
+  duration: none · damage: 8% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -212,47 +176,29 @@ Attacks enemies, dealing Lightning DMG to nearby enemies. Consumes 1 Lightning M
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -265,13 +211,7 @@ Attacks enemies, dealing Lightning DMG to nearby enemies. Consumes 1 Lightning M
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -482,11 +422,11 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
 - **SPGETUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1200
 
   <details><summary>raw data</summary>
 
-  element `510130201` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `510130201` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -499,7 +439,7 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
   - then applies element `510130201`: **SPGETUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*
   - then applies element `510130201`: **SPGETUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 

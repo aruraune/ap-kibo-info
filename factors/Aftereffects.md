@@ -19,11 +19,11 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 - **FIRE_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Fire Element Damage Boost - X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53106803` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `53106803` (ConfigTChangePropertyElementParams) · time 8000, combineType Coexist, combineNumber -1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -34,11 +34,11 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 - **WATER_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Water Element Damage Boost - X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53106804` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `53106804` (ConfigTChangePropertyElementParams) · time 8000, combineType Coexist, combineNumber -1, attributeID WATER_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -49,11 +49,11 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 - **ICE_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Ice Element Damage Boost - X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53106805` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID ICE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `53106805` (ConfigTChangePropertyElementParams) · time 8000, combineType Coexist, combineNumber -1, attributeID ICE_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -64,11 +64,11 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 - **WIND_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Wind Element Damage Boost - X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53106806` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID WIND_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `53106806` (ConfigTChangePropertyElementParams) · time 8000, combineType Coexist, combineNumber -1, attributeID WIND_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -79,11 +79,11 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 - **WOOD_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Wood Element Damage Boost - X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53106807` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID WOOD_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `53106807` (ConfigTChangePropertyElementParams) · time 8000, combineType Coexist, combineNumber -1, attributeID WOOD_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -94,11 +94,11 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 - **EARTH_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Earth Element Damage Boost - X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53106808` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID EARTH_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `53106808` (ConfigTChangePropertyElementParams) · time 8000, combineType Coexist, combineNumber -1, attributeID EARTH_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -109,11 +109,11 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 - **ELEC_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Lightning Element Damage Boost - X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53106809` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID ELEC_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `53106809` (ConfigTChangePropertyElementParams) · time 8000, combineType Coexist, combineNumber -1, attributeID ELEC_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -124,11 +124,11 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Light Element Damage Boost - X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53106810` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `53106810` (ConfigTChangePropertyElementParams) · time 8000, combineType Coexist, combineNumber -1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -139,11 +139,11 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 - **DARK_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Dark Element Damage Boost - X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53106811` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID DARK_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `53106811` (ConfigTChangePropertyElementParams) · time 8000, combineType Coexist, combineNumber -1, attributeID DARK_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -154,11 +154,11 @@ After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s.
 - **NORMAL_SHOOTDMGUP flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor Effect - Ultimate - Non-Element Damage Boost - X — Crimson*
 
-  duration: 1 · amount: 8 s
+  duration: 8 s · amount: -250
 
   <details><summary>raw data</summary>
 
-  element `53106812` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `53106812` (ConfigTChangePropertyElementParams) · time 8000, combineType Coexist, combineNumber -1, attributeID NORMAL_SHOOTDMGUP, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

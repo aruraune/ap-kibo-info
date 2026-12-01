@@ -23,13 +23,7 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Spike - Damage — 20% - Earth Attribute - Magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
-  | 2 | none | 20% of current ATK[0] of self |
-  | 3 | none | 20% of current ATK[0] of self |
-  | 4 | none | 20% of current ATK[0] of self |
-  | 5 | none | 20% of current ATK[0] of self |
+  duration: none · damage: 20% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -52,13 +46,7 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Fireball - damage — 35% - fire attribute - magic*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
-  | 2 | none | 35% of current ATK[0] of self |
-  | 3 | none | 35% of current ATK[0] of self |
-  | 4 | none | 35% of current ATK[0] of self |
-  | 5 | none | 35% of current ATK[0] of self |
+  duration: none · damage: 35% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -91,7 +79,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Rock Throw - Damage — 160%-Earth attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -116,7 +104,7 @@ Attacks in succession, dealing Earth DMG and inflicting "Feast" for 10s. "Feast"
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Damage — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 136% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -132,7 +120,7 @@ Attacks in succession, dealing Earth DMG and inflicting "Feast" for 10s. "Feast"
   *Developer note (machine-translated): Maefon adds a trigger to the enemy for healing*
   - then applies element `500599014`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Heal on death*
 
-  duration: 1
+  duration: 10 s
 
   <details><summary>raw data</summary>
 
@@ -143,7 +131,7 @@ Attacks in succession, dealing Earth DMG and inflicting "Feast" for 10s. "Feast"
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Heal on death*
 
-  duration: 1 · damage: none
+  duration: none · damage: 25% of current Max HP[0] of target
 
   <details><summary>raw data</summary>
 
@@ -158,7 +146,7 @@ Attacks in succession, dealing Earth DMG and inflicting "Feast" for 10s. "Feast"
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Exclusive 1 - Roar damage — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 182% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -173,7 +161,7 @@ Attacks in succession, dealing Earth DMG and inflicting "Feast" for 10s. "Feast"
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Rock Spike - Damage — 35% - Earth Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -186,7 +174,7 @@ Attacks in succession, dealing Earth DMG and inflicting "Feast" for 10s. "Feast"
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Mieao Zai - smash damage — 70*
 
-  duration: 1 · damage: none
+  duration: none · damage: 70% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -199,7 +187,7 @@ Attacks in succession, dealing Earth DMG and inflicting "Feast" for 10s. "Feast"
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1 - Damage — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -231,7 +219,7 @@ Reduces this Kibo's DEF and increases this Kibo's ATK. Continuously restores thi
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -242,11 +230,11 @@ Reduces this Kibo's DEF and increases this Kibo's ATK. Continuously restores thi
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -256,7 +244,7 @@ Reduces this Kibo's DEF and increases this Kibo's ATK. Continuously restores thi
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -267,7 +255,7 @@ Reduces this Kibo's DEF and increases this Kibo's ATK. Continuously restores thi
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -280,11 +268,11 @@ Reduces this Kibo's DEF and increases this Kibo's ATK. Continuously restores thi
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Maewolf - Attack increased — Attack increased by 30%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 20%
 
   <details><summary>raw data</summary>
 
-  element `510755003` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510755003` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -295,11 +283,11 @@ Reduces this Kibo's DEF and increases this Kibo's ATK. Continuously restores thi
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Maewolf - Defense decreased — Defense decreased by 10%.*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -10%
 
   <details><summary>raw data</summary>
 
-  element `510755004` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `510755004` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

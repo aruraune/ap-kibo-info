@@ -22,7 +22,7 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 5
   - then applies element `532085002`: **MASTERY +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All-team overlimit intensity increased by 5%, lasting 10s, non-stackable.*
   - then applies element `532085003`: **MASTERY_INC flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All-team overlimit crit increased by 6%, lasting 10s, non-stackable.*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -33,11 +33,11 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 5
 - **MASTERY +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team overlimit intensity increased by 5%, lasting 10s, non-stackable.*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 5%
 
   <details><summary>raw data</summary>
 
-  element `532085002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 3, attributeID MASTERY, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `532085002` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Cover, combineNumber 3, attributeID MASTERY, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -48,11 +48,11 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 5
 - **MASTERY_INC flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): All-team overlimit crit increased by 6%, lasting 10s, non-stackable.*
 
-  duration: 1 · amount: 10 s
+  duration: 10 s · amount: 600
 
   <details><summary>raw data</summary>
 
-  element `532085003` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, combineNumber 3, attributeID MASTERY_INC, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `532085003` (ConfigTChangePropertyElementParams) · maxCount -1, time 10000, combineType Cover, combineNumber 3, attributeID MASTERY_INC, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

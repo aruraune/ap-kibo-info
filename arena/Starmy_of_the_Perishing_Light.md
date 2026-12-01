@@ -23,7 +23,7 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Fireball (Dark) - damage — 20% - Dark - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Flame Bomb - damage — 160%-Fire attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -63,7 +63,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flame Barrage - Damage — 35% - fire attribute - magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -96,7 +96,7 @@ Fires a barrage of starlight projectiles, dealing Dark DMG to enemies. Deals add
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Kirami exclusive skill damage (small) — 6%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 25% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -111,7 +111,7 @@ Fires a barrage of starlight projectiles, dealing Dark DMG to enemies. Deals add
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Night Meow exclusive - extra damage based on enemy's [Corrosion] stacks (small) — For each Corrosion stack, additionally add damage equal to 5% of own physical attack*
 
-  duration: 1 · damage: none
+  duration: none · damage: `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*2400/10000`
 
   <details><summary>raw data</summary>
 
@@ -126,7 +126,7 @@ Fires a barrage of starlight projectiles, dealing Dark DMG to enemies. Deals add
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Kirami exclusive skill damage (large) — 40%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 92% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -141,7 +141,7 @@ Fires a barrage of starlight projectiles, dealing Dark DMG to enemies. Deals add
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Night Meow exclusive - extra damage based on enemy's [Corrosion] stacks (large) — For each Corrosion stack, additionally add damage equal to 10% of own physical attack*
 
-  duration: 1 · damage: none
+  duration: none · damage: `target.ELEMENT_LAYERS[500360317]*source.ATK[0]*2400/10000`
 
   <details><summary>raw data</summary>
 
@@ -177,7 +177,7 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
   - condition 4 with param 1
   - then applies element `500360317`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Corrosion — Within 10s, deals 0.4% max HP damage per second, 20% of which is true damage*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -188,11 +188,11 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Corrosion — Within 10s, deals 0.4% max HP damage per second, 20% of which is true damage*
 
-  duration: 1
+  duration: 10 s
 
   <details><summary>raw data</summary>
 
-  element `500360317` (ConfigTBuffElementParams) · combineType Overlying, combineNumber 20, elementType BuffElement
+  element `500360317` (ConfigTBuffElementParams) · time 10000, combineType Overlying, combineNumber 20, elementType BuffElement
 
   </details>
 
@@ -201,7 +201,7 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
   - then applies element `500360321`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Corrosion damage - non-true damage — Damage of 0.32% max HP*
   - then applies element `500360322`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Corrosion damage - true damage — True damage of 0.08% max HP*
 
-  duration: 1
+  duration: 114.514 s
 
   <details><summary>raw data</summary>
 
@@ -212,7 +212,7 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - non-true damage — Damage of 0.32% max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*32/10000`
 
   <details><summary>raw data</summary>
 
@@ -225,7 +225,7 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Corrosion damage - true damage — True damage of 0.08% max HP*
 
-  duration: 1 · damage: none
+  duration: none · damage: `target.ELEMENT_LAYERS[500360317]*target.MAXHP[0]*8/10000`
 
   <details><summary>raw data</summary>
 
@@ -239,7 +239,7 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -250,11 +250,11 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -264,7 +264,7 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -275,7 +275,7 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 

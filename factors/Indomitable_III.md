@@ -21,7 +21,7 @@ While this Kibo is below 50% HP, increases its Healing Bonus by 40%.
   - chance roll: formula 211 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<5000/10000,1,0)`
   - then applies element `532097002`: **SHOOT_HEALUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): When own HP is below 50%, healing effect increases by 30%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -32,11 +32,11 @@ While this Kibo is below 50% HP, increases its Healing Bonus by 40%.
 - **SHOOT_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): When own HP is below 50%, healing effect increases by 30%*
 
-  duration: 1 · amount: 1.2 s
+  duration: 1.2 s · amount: 4000
 
   <details><summary>raw data</summary>
 
-  element `532097002` (ConfigTChangePropertyElementParams) · maxCount 99999999, combineType Cover, combineNumber 1, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  element `532097002` (ConfigTChangePropertyElementParams) · maxCount 99999999, time 1200, combineType Cover, combineNumber 1, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

@@ -19,11 +19,11 @@ Reduces DEF by 45.
 - **DEF flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor effect-Unconditional-Physical DEF-X — Light Red*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -45
 
   <details><summary>raw data</summary>
 
-  element `53115901` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID DEF, calculateType Extra, elementType ChangePropertyElement
+  element `53115901` (ConfigTChangePropertyElementParams) · time -1, combineType Coexist, combineNumber -1, attributeID DEF, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

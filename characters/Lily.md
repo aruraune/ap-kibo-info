@@ -149,20 +149,7 @@ id `10200112` · JP 不屈の心 · internal 莉莉 - 技能
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -175,24 +162,11 @@ id `10200112` · JP 不屈の心 · internal 莉莉 - 技能
 - **SPGETUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Energy recovery amplification*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
-  | 6 | -1 (as stored) | 40 |
-  | 7 | -1 (as stored) | 40 |
-  | 8 | -1 (as stored) | 40 |
-  | 9 | -1 (as stored) | 40 |
-  | 10 | -1 (as stored) | 40 |
-  | 11 | -1 (as stored) | 40 |
-  | 12 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `751` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `751` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -201,24 +175,11 @@ id `10200112` · JP 不屈の心 · internal 莉莉 - 技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): GPbuff (adds different buffs based on different Tunings)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.2 s |
-  | 2 | 0.2 s |
-  | 3 | 0.2 s |
-  | 4 | 0.2 s |
-  | 5 | 0.2 s |
-  | 6 | 0.2 s |
-  | 7 | 0.2 s |
-  | 8 | 0.2 s |
-  | 9 | 0.2 s |
-  | 10 | 0.2 s |
-  | 11 | 0.2 s |
-  | 12 | 0.2 s |
+  duration: 0.2 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `102001422` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `102001422` (ConfigTBuffElementParams) · time 200, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -275,48 +236,22 @@ id `10200112` · JP 不屈の心 · internal 莉莉 - 技能
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Lili skill — whole team wind attribute damage increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 2000 |
-  | 2 | 24 s | 2000 |
-  | 3 | 24 s | 2000 |
-  | 4 | 24 s | 2000 |
-  | 5 | 24 s | 2000 |
-  | 6 | 24 s | 2000 |
-  | 7 | 24 s | 2000 |
-  | 8 | 24 s | 2000 |
-  | 9 | 24 s | 2000 |
-  | 10 | 24 s | 2000 |
-  | 11 | 24 s | 2000 |
-  | 12 | 24 s | 2000 |
+  duration: 24 s · amount: 2000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `102001429` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `102001429` (ConfigTChangePropertyElementParams) · time 24000, combineType Cover, combineNumber 1, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -378,20 +313,7 @@ id `10200112` · JP 不屈の心 · internal 莉莉 - 技能
   - then applies element `199001234`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Immune to damage*
   - then applies element `199001259`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Immune to monster freeze frames*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.5 s |
-  | 2 | 0.5 s |
-  | 3 | 0.5 s |
-  | 4 | 0.5 s |
-  | 5 | 0.5 s |
-  | 6 | 0.5 s |
-  | 7 | 0.5 s |
-  | 8 | 0.5 s |
-  | 9 | 0.5 s |
-  | 10 | 0.5 s |
-  | 11 | 0.5 s |
-  | 12 | 0.5 s |
+  duration: 0.5 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -402,24 +324,11 @@ id `10200112` · JP 不屈の心 · internal 莉莉 - 技能
 - **InterruptionLevel flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Base stat change — Attribute change base*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 0.5 s | 50 |
-  | 2 | 0.5 s | 50 |
-  | 3 | 0.5 s | 50 |
-  | 4 | 0.5 s | 50 |
-  | 5 | 0.5 s | 50 |
-  | 6 | 0.5 s | 50 |
-  | 7 | 0.5 s | 50 |
-  | 8 | 0.5 s | 50 |
-  | 9 | 0.5 s | 50 |
-  | 10 | 0.5 s | 50 |
-  | 11 | 0.5 s | 50 |
-  | 12 | 0.5 s | 50 |
+  duration: 0.5 s · amount: 50 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `102001089` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID InterruptionLevel, calculateType Extra, elementType ChangePropertyElement
+  element `102001089` (ConfigTChangePropertyElementParams) · time 500, combineType Coexist, combineNumber -1, attributeID InterruptionLevel, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -428,20 +337,7 @@ id `10200112` · JP 不屈の心 · internal 莉莉 - 技能
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.2 s |
-  | 2 | 0.2 s |
-  | 3 | 0.2 s |
-  | 4 | 0.2 s |
-  | 5 | 0.2 s |
-  | 6 | 0.2 s |
-  | 7 | 0.2 s |
-  | 8 | 0.2 s |
-  | 9 | 0.2 s |
-  | 10 | 0.2 s |
-  | 11 | 0.2 s |
-  | 12 | 0.2 s |
+  duration: 0.2 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -454,20 +350,7 @@ id `10200112` · JP 不屈の心 · internal 莉莉 - 技能
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Immune to monster freeze frames*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -548,48 +431,22 @@ id `10200113` · JP 絶境の高壁 · internal 莉莉 - 大招
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -646,24 +503,11 @@ id `10200113` · JP 絶境の高壁 · internal 莉莉 - 大招
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -720,20 +564,7 @@ id `10200113` · JP 絶境の高壁 · internal 莉莉 - 大招
 - **Layer Control** · re-apply: coexist (共存)
   *Developer note (machine-translated): Inject multiple layers of elements at once — Inject multiple layers of elements at once*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -744,20 +575,7 @@ id `10200113` · JP 絶境の高壁 · internal 莉莉 - 大招
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -770,24 +588,11 @@ id `10200113` · JP 絶境の高壁 · internal 莉莉 - 大招
 - **SPGETUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Wind attribute resonance — Energy recovery amplification*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
-  | 6 | -1 (as stored) | 40 |
-  | 7 | -1 (as stored) | 40 |
-  | 8 | -1 (as stored) | 40 |
-  | 9 | -1 (as stored) | 40 |
-  | 10 | -1 (as stored) | 40 |
-  | 11 | -1 (as stored) | 40 |
-  | 12 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `751` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `751` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -796,24 +601,11 @@ id `10200113` · JP 絶境の高壁 · internal 莉莉 - 大招
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): GPbuff (adds different buffs based on different Tunings)*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.2 s |
-  | 2 | 0.2 s |
-  | 3 | 0.2 s |
-  | 4 | 0.2 s |
-  | 5 | 0.2 s |
-  | 6 | 0.2 s |
-  | 7 | 0.2 s |
-  | 8 | 0.2 s |
-  | 9 | 0.2 s |
-  | 10 | 0.2 s |
-  | 11 | 0.2 s |
-  | 12 | 0.2 s |
+  duration: 0.2 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `102001422` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `102001422` (ConfigTBuffElementParams) · time 200, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -840,22 +632,22 @@ id `10200122` · JP 騎士の加護 · internal 追加
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 2 - Increase all-team Wind damage by 15%*
 
-  duration: 1
+  duration: 15 s
 
   <details><summary>raw data</summary>
 
-  element `102001405` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `102001405` (ConfigTBuffElementParams) · time 15000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 2 - Increase all-team Wind damage by 15% (effect)*
 
-  duration: 1 · amount: 15 s
+  duration: 15 s · amount: 1500
 
   <details><summary>raw data</summary>
 
-  element `102001404` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `102001404` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -876,22 +668,22 @@ While "Willpower" is active, automatically triggers a Perfect Guard or Perfect P
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive buff marker 1 — Passive buff marker 1*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `102001141` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `102001141` (ConfigTBuffElementParams) · time -1, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Sustained Block] hit-targeting Buff marker*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
-  element `65` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `65` (ConfigTBuffElementParams) · time 100, combineType Cover, elementType BuffElement
 
   </details>
 

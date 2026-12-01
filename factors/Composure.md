@@ -21,11 +21,11 @@ Reduces this Kibo's Kibo Special Skill DMG by 7.5% and increases Break Efficienc
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Skill Damage -5%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -500
 
   <details><summary>raw data</summary>
 
-  element `533814001` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
+  element `533814001` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -36,11 +36,11 @@ Reduces this Kibo's Kibo Special Skill DMG by 7.5% and increases Break Efficienc
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Break Efficiency +10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1000
 
   <details><summary>raw data</summary>
 
-  element `533814002` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+  element `533814002` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

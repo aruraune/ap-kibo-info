@@ -89,17 +89,11 @@ Restores HP to all allies. Water allies gain increased Healing Received. Grants 
 - **SUFFER_HEALUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Healing received bonus increased by 1 — Healing bonus increased by [4%], lasts 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 400 |
-  | 2 | 16 s | 400 |
-  | 3 | 16 s | 400 |
-  | 4 | 16 s | 400 |
-  | 5 | 16 s | 400 |
+  duration: 16 s · amount: 400 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `540079` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  element `540079` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID SUFFER_HEALUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -108,13 +102,7 @@ Restores HP to all allies. Water allies gain increased Healing Received. Grants 
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Water attribute resonance — Self*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -127,17 +115,11 @@ Restores HP to all allies. Water allies gain increased Healing Received. Grants 
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Water Ball damage amplification increase*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
+  duration: -1 (as stored) · amount: 40 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `854` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `854` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -146,17 +128,11 @@ Restores HP to all allies. Water allies gain increased Healing Received. Grants 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512004` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -192,30 +168,18 @@ Restores HP to all allies. Water allies gain increased Healing Received. Grants 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -228,13 +192,7 @@ Restores HP to all allies. Water allies gain increased Healing Received. Grants 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -337,17 +295,11 @@ Fires several small bubbles at enemies, dealing Water DMG and reducing ATK.
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Physical ATK down 1 — Physical ATK down by [2.50%] for 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | -2.5% |
-  | 2 | 16 s | -2.5% |
-  | 3 | 16 s | -2.5% |
-  | 4 | 16 s | -2.5% |
-  | 5 | 16 s | -2.5% |
+  duration: 16 s · amount: -2.5% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `540042` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `540042` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -482,7 +434,7 @@ Water Element Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -569,7 +521,7 @@ Every 20s, removes 1 damage-over-time effect each from this Kibo and partner.
   - then applies element `510140402`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Dispel — Dispel all current Debuffs on self*
   - then applies element `510140402`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Dispel — Dispel all current Debuffs on self*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -582,7 +534,7 @@ Every 20s, removes 1 damage-over-time effect each from this Kibo and partner.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dispel — Dispel all current Debuffs on self*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 

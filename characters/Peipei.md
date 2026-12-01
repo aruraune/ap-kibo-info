@@ -97,20 +97,7 @@ id `10100812` · JP 陰陽巡気 · internal 佩佩_炎舞
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): E Skill displacement element — Implements push, pull, and area push/pull centered on a target*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
-  | 6 | 0.3 s |
-  | 7 | 0.3 s |
-  | 8 | 0.3 s |
-  | 9 | 0.3 s |
-  | 10 | 0.3 s |
-  | 11 | 0.3 s |
-  | 12 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -121,20 +108,7 @@ id `10100812` · JP 陰陽巡気 · internal 佩佩_炎舞
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): E Skill displacement element — Implements push, pull, and area push/pull centered on a target*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.2 s |
-  | 2 | 0.2 s |
-  | 3 | 0.2 s |
-  | 4 | 0.2 s |
-  | 5 | 0.2 s |
-  | 6 | 0.2 s |
-  | 7 | 0.2 s |
-  | 8 | 0.2 s |
-  | 9 | 0.2 s |
-  | 10 | 0.2 s |
-  | 11 | 0.2 s |
-  | 12 | 0.2 s |
+  duration: 0.2 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -145,20 +119,7 @@ id `10100812` · JP 陰陽巡気 · internal 佩佩_炎舞
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): E Skill displacement element — Implements push, pull, and area push/pull centered on a target*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.2 s |
-  | 2 | 0.2 s |
-  | 3 | 0.2 s |
-  | 4 | 0.2 s |
-  | 5 | 0.2 s |
-  | 6 | 0.2 s |
-  | 7 | 0.2 s |
-  | 8 | 0.2 s |
-  | 9 | 0.2 s |
-  | 10 | 0.2 s |
-  | 11 | 0.2 s |
-  | 12 | 0.2 s |
+  duration: 0.2 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -169,20 +130,7 @@ id `10100812` · JP 陰陽巡気 · internal 佩佩_炎舞
 - **Displacement** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): E Skill displacement element — Implements push, pull, and area push/pull centered on a target*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.2 s |
-  | 2 | 0.2 s |
-  | 3 | 0.2 s |
-  | 4 | 0.2 s |
-  | 5 | 0.2 s |
-  | 6 | 0.2 s |
-  | 7 | 0.2 s |
-  | 8 | 0.2 s |
-  | 9 | 0.2 s |
-  | 10 | 0.2 s |
-  | 11 | 0.2 s |
-  | 12 | 0.2 s |
+  duration: 0.2 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -193,48 +141,22 @@ id `10100812` · JP 陰陽巡気 · internal 佩佩_炎舞
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): E Skill Buff: Yin-Yang Qi Gathering — State*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 15 s |
-  | 2 | 15 s |
-  | 3 | 15 s |
-  | 4 | 15 s |
-  | 5 | 15 s |
-  | 6 | 15 s |
-  | 7 | 15 s |
-  | 8 | 15 s |
-  | 9 | 15 s |
-  | 10 | 15 s |
-  | 11 | 15 s |
-  | 12 | 15 s |
+  duration: 15 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101008038` (ConfigTBuffElementParams) · combineType Cover, combineNumber 1, elementType BuffElement
+  element `101008038` (ConfigTBuffElementParams) · time 15000, combineType Cover, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attribute Change: Tuning 4, Defense increased by 30%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 30% |
-  | 2 | -1 (as stored) | 30% |
-  | 3 | -1 (as stored) | 30% |
-  | 4 | -1 (as stored) | 30% |
-  | 5 | -1 (as stored) | 30% |
-  | 6 | -1 (as stored) | 30% |
-  | 7 | -1 (as stored) | 30% |
-  | 8 | -1 (as stored) | 30% |
-  | 9 | -1 (as stored) | 30% |
-  | 10 | -1 (as stored) | 30% |
-  | 11 | -1 (as stored) | 30% |
-  | 12 | -1 (as stored) | 30% |
+  duration: -1 (as stored) · amount: 30% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101008210` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `101008210` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -243,24 +165,11 @@ id `10100812` · JP 陰陽巡気 · internal 佩佩_炎舞
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attribute Change: Tuning 4, Crit DMG increased by 50%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 5000 |
-  | 2 | -1 (as stored) | 5000 |
-  | 3 | -1 (as stored) | 5000 |
-  | 4 | -1 (as stored) | 5000 |
-  | 5 | -1 (as stored) | 5000 |
-  | 6 | -1 (as stored) | 5000 |
-  | 7 | -1 (as stored) | 5000 |
-  | 8 | -1 (as stored) | 5000 |
-  | 9 | -1 (as stored) | 5000 |
-  | 10 | -1 (as stored) | 5000 |
-  | 11 | -1 (as stored) | 5000 |
-  | 12 | -1 (as stored) | 5000 |
+  duration: -1 (as stored) · amount: 5000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101008220` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `101008220` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -269,44 +178,18 @@ id `10100812` · JP 陰陽巡気 · internal 佩佩_炎舞
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Skill Switch Buff — Burst State*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101008191` (ConfigTBuffElementParams) · combineType Cover, combineNumber 1, elementType BuffElement
+  element `101008191` (ConfigTBuffElementParams) · time -1, combineType Cover, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch Heavy Attack*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -317,20 +200,7 @@ id `10100812` · JP 陰陽巡気 · internal 佩佩_炎舞
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch Normal Attack*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -343,20 +213,7 @@ id `10100812` · JP 陰陽巡気 · internal 佩佩_炎舞
   - condition 7 with param 101008038
   - then applies element `101008193`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Clear Skill Switch Buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -367,20 +224,7 @@ id `10100812` · JP 陰陽巡気 · internal 佩佩_炎舞
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Clear Skill Switch Buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -396,20 +240,7 @@ id `10100812` · JP 陰陽巡気 · internal 佩佩_炎舞
   - condition 18 with param 0
   - then applies element `101008193`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Clear Skill Switch Buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -470,20 +301,7 @@ id `10100812` · JP 陰陽巡気 · internal 佩佩_炎舞
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth Attribute Resonance - Main Body*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -496,24 +314,11 @@ id `10100812` · JP 陰陽巡気 · internal 佩佩_炎舞
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth break efficiency increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 60 |
-  | 2 | -1 (as stored) | 60 |
-  | 3 | -1 (as stored) | 60 |
-  | 4 | -1 (as stored) | 60 |
-  | 5 | -1 (as stored) | 60 |
-  | 6 | -1 (as stored) | 60 |
-  | 7 | -1 (as stored) | 60 |
-  | 8 | -1 (as stored) | 60 |
-  | 9 | -1 (as stored) | 60 |
-  | 10 | -1 (as stored) | 60 |
-  | 11 | -1 (as stored) | 60 |
-  | 12 | -1 (as stored) | 60 |
+  duration: -1 (as stored) · amount: 60 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `654` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+  element `654` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -522,24 +327,11 @@ id `10100812` · JP 陰陽巡気 · internal 佩佩_炎舞
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -646,24 +438,11 @@ id `10100812` · JP 陰陽巡気 · internal 佩佩_炎舞
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - medium hit — L3, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510009` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510009` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -738,48 +517,22 @@ id `10100813` · JP ペイペイ大気弾 · internal 佩佩_天登
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): E Skill Buff: Yin-Yang Qi Gathering — State*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 15 s |
-  | 2 | 15 s |
-  | 3 | 15 s |
-  | 4 | 15 s |
-  | 5 | 15 s |
-  | 6 | 15 s |
-  | 7 | 15 s |
-  | 8 | 15 s |
-  | 9 | 15 s |
-  | 10 | 15 s |
-  | 11 | 15 s |
-  | 12 | 15 s |
+  duration: 15 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101008038` (ConfigTBuffElementParams) · combineType Cover, combineNumber 1, elementType BuffElement
+  element `101008038` (ConfigTBuffElementParams) · time 15000, combineType Cover, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attribute Change: Tuning 4, Defense increased by 30%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 30% |
-  | 2 | -1 (as stored) | 30% |
-  | 3 | -1 (as stored) | 30% |
-  | 4 | -1 (as stored) | 30% |
-  | 5 | -1 (as stored) | 30% |
-  | 6 | -1 (as stored) | 30% |
-  | 7 | -1 (as stored) | 30% |
-  | 8 | -1 (as stored) | 30% |
-  | 9 | -1 (as stored) | 30% |
-  | 10 | -1 (as stored) | 30% |
-  | 11 | -1 (as stored) | 30% |
-  | 12 | -1 (as stored) | 30% |
+  duration: -1 (as stored) · amount: 30% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101008210` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `101008210` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -788,24 +541,11 @@ id `10100813` · JP ペイペイ大気弾 · internal 佩佩_天登
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attribute Change: Tuning 4, Crit DMG increased by 50%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 5000 |
-  | 2 | -1 (as stored) | 5000 |
-  | 3 | -1 (as stored) | 5000 |
-  | 4 | -1 (as stored) | 5000 |
-  | 5 | -1 (as stored) | 5000 |
-  | 6 | -1 (as stored) | 5000 |
-  | 7 | -1 (as stored) | 5000 |
-  | 8 | -1 (as stored) | 5000 |
-  | 9 | -1 (as stored) | 5000 |
-  | 10 | -1 (as stored) | 5000 |
-  | 11 | -1 (as stored) | 5000 |
-  | 12 | -1 (as stored) | 5000 |
+  duration: -1 (as stored) · amount: 5000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101008220` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `101008220` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -814,44 +554,18 @@ id `10100813` · JP ペイペイ大気弾 · internal 佩佩_天登
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Skill Switch Buff — Burst State*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101008191` (ConfigTBuffElementParams) · combineType Cover, combineNumber 1, elementType BuffElement
+  element `101008191` (ConfigTBuffElementParams) · time -1, combineType Cover, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch Heavy Attack*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -862,20 +576,7 @@ id `10100813` · JP ペイペイ大気弾 · internal 佩佩_天登
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch Normal Attack*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -888,20 +589,7 @@ id `10100813` · JP ペイペイ大気弾 · internal 佩佩_天登
   - condition 7 with param 101008038
   - then applies element `101008193`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Clear Skill Switch Buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -912,20 +600,7 @@ id `10100813` · JP ペイペイ大気弾 · internal 佩佩_天登
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Clear Skill Switch Buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -941,20 +616,7 @@ id `10100813` · JP ペイペイ大気弾 · internal 佩佩_天登
   - condition 18 with param 0
   - then applies element `101008193`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Clear Skill Switch Buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1015,20 +677,7 @@ id `10100813` · JP ペイペイ大気弾 · internal 佩佩_天登
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth Attribute Resonance - Main Body*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1041,24 +690,11 @@ id `10100813` · JP ペイペイ大気弾 · internal 佩佩_天登
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth break efficiency increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 60 |
-  | 2 | -1 (as stored) | 60 |
-  | 3 | -1 (as stored) | 60 |
-  | 4 | -1 (as stored) | 60 |
-  | 5 | -1 (as stored) | 60 |
-  | 6 | -1 (as stored) | 60 |
-  | 7 | -1 (as stored) | 60 |
-  | 8 | -1 (as stored) | 60 |
-  | 9 | -1 (as stored) | 60 |
-  | 10 | -1 (as stored) | 60 |
-  | 11 | -1 (as stored) | 60 |
-  | 12 | -1 (as stored) | 60 |
+  duration: -1 (as stored) · amount: 60 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `654` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+  element `654` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1067,20 +703,7 @@ id `10100813` · JP ペイペイ大気弾 · internal 佩佩_天登
 - **Consume Pack** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ultimate tuning check — 2 Earth/2 Light*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-  | 6 | none |
-  | 7 | none |
-  | 8 | none |
-  | 9 | none |
-  | 10 | none |
-  | 11 | none |
-  | 12 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1291,72 +914,33 @@ id `10100813` · JP ペイペイ大気弾 · internal 佩佩_天登
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - light hit — L2, about 0.1s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510008` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510008` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -1483,20 +1067,7 @@ id `10100821` · JP 侠佩掌 · internal 佩佩_猛攻
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth Attribute Resonance - Main Body*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1509,24 +1080,11 @@ id `10100821` · JP 侠佩掌 · internal 佩佩_猛攻
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth break efficiency increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 60 |
-  | 2 | -1 (as stored) | 60 |
-  | 3 | -1 (as stored) | 60 |
-  | 4 | -1 (as stored) | 60 |
-  | 5 | -1 (as stored) | 60 |
-  | 6 | -1 (as stored) | 60 |
-  | 7 | -1 (as stored) | 60 |
-  | 8 | -1 (as stored) | 60 |
-  | 9 | -1 (as stored) | 60 |
-  | 10 | -1 (as stored) | 60 |
-  | 11 | -1 (as stored) | 60 |
-  | 12 | -1 (as stored) | 60 |
+  duration: -1 (as stored) · amount: 60 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `654` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+  element `654` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1585,96 +1143,44 @@ id `10100821` · JP 侠佩掌 · internal 佩佩_猛攻
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - medium hit — L3, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510009` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510009` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - reload — L2, approx. 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510012` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510012` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Buff Tuning 2: Entry skill grants Yin-Yang Qi Gathering buff, crit rate increased — 10%, lasts 10s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 10 s |
-  | 2 | 10 s |
-  | 3 | 10 s |
-  | 4 | 10 s |
-  | 5 | 10 s |
-  | 6 | 10 s |
-  | 7 | 10 s |
-  | 8 | 10 s |
-  | 9 | 10 s |
-  | 10 | 10 s |
-  | 11 | 10 s |
-  | 12 | 10 s |
+  duration: 10 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101008208` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `101008208` (ConfigTBuffElementParams) · time 10000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **CRI flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attribute change Tuning 2: crit rate increased — 10%, lasts 10s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 10 s | 2000 |
-  | 2 | 10 s | 2000 |
-  | 3 | 10 s | 2000 |
-  | 4 | 10 s | 2000 |
-  | 5 | 10 s | 2000 |
-  | 6 | 10 s | 2000 |
-  | 7 | 10 s | 2000 |
-  | 8 | 10 s | 2000 |
-  | 9 | 10 s | 2000 |
-  | 10 | 10 s | 2000 |
-  | 11 | 10 s | 2000 |
-  | 12 | 10 s | 2000 |
+  duration: 10 s · amount: 2000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101008209` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
+  element `101008209` (ConfigTChangePropertyElementParams) · time 10000, combineType Cover, attributeID CRI, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1683,48 +1189,22 @@ id `10100821` · JP 侠佩掌 · internal 佩佩_猛攻
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): E Skill Buff: Yin-Yang Qi Gathering — State*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 15 s |
-  | 2 | 15 s |
-  | 3 | 15 s |
-  | 4 | 15 s |
-  | 5 | 15 s |
-  | 6 | 15 s |
-  | 7 | 15 s |
-  | 8 | 15 s |
-  | 9 | 15 s |
-  | 10 | 15 s |
-  | 11 | 15 s |
-  | 12 | 15 s |
+  duration: 15 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101008038` (ConfigTBuffElementParams) · combineType Cover, combineNumber 1, elementType BuffElement
+  element `101008038` (ConfigTBuffElementParams) · time 15000, combineType Cover, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **DEF +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attribute Change: Tuning 4, Defense increased by 30%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 30% |
-  | 2 | -1 (as stored) | 30% |
-  | 3 | -1 (as stored) | 30% |
-  | 4 | -1 (as stored) | 30% |
-  | 5 | -1 (as stored) | 30% |
-  | 6 | -1 (as stored) | 30% |
-  | 7 | -1 (as stored) | 30% |
-  | 8 | -1 (as stored) | 30% |
-  | 9 | -1 (as stored) | 30% |
-  | 10 | -1 (as stored) | 30% |
-  | 11 | -1 (as stored) | 30% |
-  | 12 | -1 (as stored) | 30% |
+  duration: -1 (as stored) · amount: 30% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101008210` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `101008210` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -1733,24 +1213,11 @@ id `10100821` · JP 侠佩掌 · internal 佩佩_猛攻
 - **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attribute Change: Tuning 4, Crit DMG increased by 50%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 5000 |
-  | 2 | -1 (as stored) | 5000 |
-  | 3 | -1 (as stored) | 5000 |
-  | 4 | -1 (as stored) | 5000 |
-  | 5 | -1 (as stored) | 5000 |
-  | 6 | -1 (as stored) | 5000 |
-  | 7 | -1 (as stored) | 5000 |
-  | 8 | -1 (as stored) | 5000 |
-  | 9 | -1 (as stored) | 5000 |
-  | 10 | -1 (as stored) | 5000 |
-  | 11 | -1 (as stored) | 5000 |
-  | 12 | -1 (as stored) | 5000 |
+  duration: -1 (as stored) · amount: 5000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101008220` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+  element `101008220` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1759,44 +1226,18 @@ id `10100821` · JP 侠佩掌 · internal 佩佩_猛攻
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Skill Switch Buff — Burst State*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101008191` (ConfigTBuffElementParams) · combineType Cover, combineNumber 1, elementType BuffElement
+  element `101008191` (ConfigTBuffElementParams) · time -1, combineType Cover, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch Heavy Attack*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1807,20 +1248,7 @@ id `10100821` · JP 侠佩掌 · internal 佩佩_猛攻
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Switch Normal Attack*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1833,20 +1261,7 @@ id `10100821` · JP 侠佩掌 · internal 佩佩_猛攻
   - condition 7 with param 101008038
   - then applies element `101008193`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Clear Skill Switch Buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1857,20 +1272,7 @@ id `10100821` · JP 侠佩掌 · internal 佩佩_猛攻
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Clear Skill Switch Buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
-  | 6 | 0.1 s |
-  | 7 | 0.1 s |
-  | 8 | 0.1 s |
-  | 9 | 0.1 s |
-  | 10 | 0.1 s |
-  | 11 | 0.1 s |
-  | 12 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1886,20 +1288,7 @@ id `10100821` · JP 侠佩掌 · internal 佩佩_猛攻
   - condition 18 with param 0
   - then applies element `101008193`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Clear Skill Switch Buff*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1928,11 +1317,11 @@ When an Enhanced Charged Attack hits, increases own DEF Penetration by 8% (max 3
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive skill 1 mark*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `101008155` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `101008155` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
 
   </details>
 

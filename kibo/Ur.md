@@ -62,17 +62,11 @@ Increases this Kibo's DEF Penetration, then roars and charges forward, dealing I
 - **PERPIERCING flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Defense penetration +1 — Defense penetration increased by [4%], lasts 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | 400 |
-  | 2 | 16 s | 400 |
-  | 3 | 16 s | 400 |
-  | 4 | 16 s | 400 |
-  | 5 | 16 s | 400 |
+  duration: 16 s · amount: 400 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `540085` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 10, attributeID PERPIERCING, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `540085` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, combineNumber 10, attributeID PERPIERCING, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -110,17 +104,11 @@ Increases this Kibo's DEF Penetration, then roars and charges forward, dealing I
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -156,13 +144,7 @@ Increases this Kibo's DEF Penetration, then roars and charges forward, dealing I
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ur-Freeze Effect*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 4 s |
-  | 2 | 4 s |
-  | 3 | 4 s |
-  | 4 | 4 s |
-  | 5 | 4 s |
+  duration: 4 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -175,30 +157,18 @@ Increases this Kibo's DEF Penetration, then roars and charges forward, dealing I
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -211,13 +181,7 @@ Increases this Kibo's DEF Penetration, then roars and charges forward, dealing I
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -399,13 +363,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Calamity Fallen special05 remove second-stage trigger*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0 s |
-  | 2 | 0 s |
-  | 3 | 0 s |
-  | 4 | 0 s |
-  | 5 | 0 s |
+  duration: 0 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -423,13 +381,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
   - condition 11 with param 10
   - then applies element `400075806`: **Trigger** · re-apply: stack (叠加) — *Developer note (machine-translated): [Final] Calamity Fallen special05 triggers second stage after normal attack hit — Logic portion*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 2 s |
-  | 2 | 2 s |
-  | 3 | 2 s |
-  | 4 | 2 s |
-  | 5 | 2 s |
+  duration: 2 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -440,13 +392,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 - **Trigger** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Calamity Fallen special05 triggers second stage after normal attack hit — Logic portion*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -457,17 +403,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 - **InterruptionLevel flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Base stat change — Increase stagger resistance*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 2 s | 99 |
-  | 2 | 2 s | 99 |
-  | 3 | 2 s | 99 |
-  | 4 | 2 s | 99 |
-  | 5 | 2 s | 99 |
+  duration: 2 s · amount: 99 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `400075042` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID InterruptionLevel, calculateType Extra, elementType ChangePropertyElement
+  element `400075042` (ConfigTChangePropertyElementParams) · time 2000, combineType Coexist, combineNumber -1, attributeID InterruptionLevel, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -476,17 +416,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 - **SUFFER_DMGDOWN flat +** · re-apply: coexist (共存)
   *Developer note (machine-translated): Base stat change — Damage reduction 90%*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 0.5 s | 9000 |
-  | 2 | 0.5 s | 9000 |
-  | 3 | 0.5 s | 9000 |
-  | 4 | 0.5 s | 9000 |
-  | 5 | 0.5 s | 9000 |
+  duration: 0.5 s · amount: 9000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `400075043` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber -1, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
+  element `400075043` (ConfigTChangePropertyElementParams) · time 500, combineType Coexist, combineNumber -1, attributeID SUFFER_DMGDOWN, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -495,13 +429,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.2 s |
-  | 2 | 0.2 s |
-  | 3 | 0.2 s |
-  | 4 | 0.2 s |
-  | 5 | 0.2 s |
+  duration: 0.2 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -514,13 +442,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Calamity Fallen special05 remove first-stage trigger*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0 s |
-  | 2 | 0 s |
-  | 3 | 0 s |
-  | 4 | 0 s |
-  | 5 | 0 s |
+  duration: 0 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -538,13 +460,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
   - condition 11 with param 10
   - then applies element `400075805`: **Trigger** · re-apply: stack (叠加) — *Developer note (machine-translated): [Final] Calamity Fallen special05 triggers first stage after normal attack hit — Logic portion*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 2 s |
-  | 2 | 2 s |
-  | 3 | 2 s |
-  | 4 | 2 s |
-  | 5 | 2 s |
+  duration: 2 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -555,13 +471,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 - **Trigger** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Calamity Fallen special05 triggers first stage after normal attack hit — Logic portion*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -572,13 +482,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Calamity Fallen story: remove story-only combo element*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -591,13 +495,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Story-only combo — Story-only combo*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -608,13 +506,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Mount Ur Charge-Roar Damage — 35%-ice attribute-physical*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 35% of current ATK[0] of self |
-  | 2 | none | 35% of current ATK[0] of self |
-  | 3 | none | 35% of current ATK[0] of self |
-  | 4 | none | 35% of current ATK[0] of self |
-  | 5 | none | 35% of current ATK[0] of self |
+  duration: none · damage: 35% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -653,7 +545,7 @@ Charges forward quickly, dealing up to {0} of ATK as Ice DMG to enemies and infl
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Mount Ur Charge-Roar Damage — 35%-ice attribute-physical*
 
-  duration: 1 · damage: none
+  duration: none · damage: 36.7% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -668,29 +560,29 @@ Charges forward quickly, dealing up to {0} of ATK as Ice DMG to enemies and infl
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate cast-Heavy — L5, 0.5s*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
-  element `512002` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512002` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Mount Ur Charge-Damage — 35%-ice attribute-physical*
 
-  duration: 1 · damage: none
+  duration: none · damage: 73.3% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -705,7 +597,7 @@ Charges forward quickly, dealing up to {0} of ATK as Ice DMG to enemies and infl
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ur-Freeze Effect*
 
-  duration: 1
+  duration: 3 s
 
   <details><summary>raw data</summary>
 
@@ -748,7 +640,7 @@ Ice Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -781,7 +673,7 @@ id `700106`
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ice attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -848,11 +740,11 @@ Deals 14% more DMG to targets taking damage over time.
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Hunter's Scent — When the target has a debuff, damage increased by 15%;*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510120901` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, frequency -1, frequencyType CauseDmgCount, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
+  element `510120901` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, frequency -1, frequencyType CauseDmgCount, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

@@ -23,7 +23,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind bullet - damage — 20%-Wind attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Wind Blade - Damage — 160% - Wind Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Charges forward quickly, dealing Wind DMG to enemies hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Charge damage — 70%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 606% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,11 +90,11 @@ Charges forward quickly, dealing Wind DMG to enemies hit.
 - **WDM_PHYSICAL +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Stance break efficiency increased — 30%*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 30%
 
   <details><summary>raw data</summary>
 
-  element `500353003` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID WDM_PHYSICAL, calculateType Percentage, elementType ChangePropertyElement
+  element `500353003` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID WDM_PHYSICAL, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -123,7 +123,7 @@ After an allied Kibo uses a Special Skill, increases this Kibo's next Special Sk
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `510200657`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Hawkle - Immune to skill DMG increase*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -134,7 +134,7 @@ After an allied Kibo uses a Special Skill, increases this Kibo's next Special Sk
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Hawkle - Immune to skill DMG increase*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
@@ -147,11 +147,11 @@ After an allied Kibo uses a Special Skill, increases this Kibo's next Special Sk
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Windcutter Hawk - Skill damage increased*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1500
 
   <details><summary>raw data</summary>
 
-  element `510200656` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 3, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510200656` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 3, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -162,11 +162,11 @@ After an allied Kibo uses a Special Skill, increases this Kibo's next Special Sk
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -177,7 +177,7 @@ After an allied Kibo uses a Special Skill, increases this Kibo's next Special Sk
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - then applies element `510200656`: **SHOOT_DMGUP flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Windcutter Hawk - Skill damage increased*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -188,11 +188,11 @@ After an allied Kibo uses a Special Skill, increases this Kibo's next Special Sk
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): HP decreased*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -8%
 
   <details><summary>raw data</summary>
 
-  element `510200651` (ConfigTChangePropertyElementParams) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  element `510200651` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -203,11 +203,11 @@ After an allied Kibo uses a Special Skill, increases this Kibo's next Special Sk
 - **ATK +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): Attack increased*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 30%
 
   <details><summary>raw data</summary>
 
-  element `510200652` (ConfigTChangePropertyElementParams) · combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `510200652` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 

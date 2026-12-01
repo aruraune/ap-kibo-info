@@ -23,7 +23,7 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Ice Spike - Damage — 20% - Ice Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires an Ice Spear at enemies, dealing Ice DMG on hit.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena Temporary] Flame Bomb (Ice Attribute) - Damage — 160% - Ice Attribute - Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,7 +75,7 @@ Creates a field of frost, dealing Ice DMG to enemies and inflicting "Freeze". "F
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Icel - exclusive 2 — 70%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 235% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -90,7 +90,7 @@ Creates a field of frost, dealing Ice DMG to enemies and inflicting "Freeze". "F
 - **Control** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze effect - 3s (has floating text)*
 
-  duration: 1
+  duration: 3 s
 
   <details><summary>raw data</summary>
 
@@ -103,7 +103,7 @@ Creates a field of frost, dealing Ice DMG to enemies and inflicting "Freeze". "F
 - **Control** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Frozest - freeze effect 1s*
 
-  duration: 1
+  duration: 2 s
 
   <details><summary>raw data</summary>
 
@@ -130,7 +130,7 @@ While on-field, increases the Energy Recovery Efficiency of allied Ice Kibo on t
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Frostling - energy fill - death trigger — All allied Ice Kibo recover 300 energy*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -142,7 +142,7 @@ While on-field, increases the Energy Recovery Efficiency of allied Ice Kibo on t
   *Developer note (machine-translated): Charge trigger*
   - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -153,11 +153,11 @@ While on-field, increases the Energy Recovery Efficiency of allied Ice Kibo on t
 - **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 25
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510202463` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -167,7 +167,7 @@ While on-field, increases the Energy Recovery Efficiency of allied Ice Kibo on t
   *Developer note (machine-translated): Charge trigger 2*
   - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -178,7 +178,7 @@ While on-field, increases the Energy Recovery Efficiency of allied Ice Kibo on t
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Immune to Charge*
 
-  duration: 1
+  duration: 1 s
 
   <details><summary>raw data</summary>
 
@@ -191,7 +191,7 @@ While on-field, increases the Energy Recovery Efficiency of allied Ice Kibo on t
 - **Area** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Frostling - increase Ice attribute energy recovery*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -202,7 +202,7 @@ While on-field, increases the Energy Recovery Efficiency of allied Ice Kibo on t
 - **Sp** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Frozest - Energy Fullness - Death energy recovery — Immediately gain 232 energy*
 
-  duration: 1 · cooldown change (SetCoolDown): none
+  duration: none · cooldown change (SetCoolDown): 30000%
 
   <details><summary>raw data</summary>
 
@@ -217,11 +217,11 @@ While on-field, increases the Energy Recovery Efficiency of allied Ice Kibo on t
 - **SPGETUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Frozest - Energy Fullness - Added energy recovery effect — Energy recovery efficiency increased 20%*
 
-  duration: 1 · amount: 2 s
+  duration: 2 s · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510201164` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
+  element `510201164` (ConfigTChangePropertyElementParams) · time 2000, combineType Overlying, combineNumber 1, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

@@ -20,7 +20,7 @@ Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% fo
   - then applies element `510151202`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): ATK up 10%*
   - then applies element `510151203`: **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Break efficiency up 10%*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
@@ -31,11 +31,11 @@ Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% fo
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): ATK up 10%*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 1%
 
   <details><summary>raw data</summary>
 
-  element `510151202` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `510151202` (ConfigTChangePropertyElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 5, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -44,11 +44,11 @@ Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% fo
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Break efficiency up 10%*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: 300
 
   <details><summary>raw data</summary>
 
-  element `510151203` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `510151203` (ConfigTChangePropertyElementParams) · maxCount -1, time 16000, combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

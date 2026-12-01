@@ -29,20 +29,7 @@ id `10100701` · JP ポン流截拳 · internal 芃芃_普通攻击
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Heavy Attack follow-up trigger — After skill2 charged hit lands*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.4 s |
-  | 2 | 0.4 s |
-  | 3 | 0.4 s |
-  | 4 | 0.4 s |
-  | 5 | 0.4 s |
-  | 6 | 0.4 s |
-  | 7 | 0.4 s |
-  | 8 | 0.4 s |
-  | 9 | 0.4 s |
-  | 10 | 0.4 s |
-  | 11 | 0.4 s |
-  | 12 | 0.4 s |
+  duration: 0.4 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -103,44 +90,18 @@ id `10100701` · JP ポン流截拳 · internal 芃芃_普通攻击
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Buff element template — All elements under a buff element are removed when the buff element is removed.*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.3 s |
-  | 2 | 0.3 s |
-  | 3 | 0.3 s |
-  | 4 | 0.3 s |
-  | 5 | 0.3 s |
-  | 6 | 0.3 s |
-  | 7 | 0.3 s |
-  | 8 | 0.3 s |
-  | 9 | 0.3 s |
-  | 10 | 0.3 s |
-  | 11 | 0.3 s |
-  | 12 | 0.3 s |
+  duration: 0.3 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101007169` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, elementType BuffElement
+  element `101007169` (ConfigTBuffElementParams) · time 300, combineType Cover, combineNumber -1, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Physical standard 1 65% — 65% attack*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
-  | 2 | none | 20% of current ATK[0] of self |
-  | 3 | none | 20% of current ATK[0] of self |
-  | 4 | none | 20% of current ATK[0] of self |
-  | 5 | none | 20% of current ATK[0] of self |
-  | 6 | none | 20% of current ATK[0] of self |
-  | 7 | none | 20% of current ATK[0] of self |
-  | 8 | none | 20% of current ATK[0] of self |
-  | 9 | none | 20% of current ATK[0] of self |
-  | 10 | none | 20% of current ATK[0] of self |
-  | 11 | none | 20% of current ATK[0] of self |
-  | 12 | none | 20% of current ATK[0] of self |
+  duration: none · damage: 20% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -153,20 +114,7 @@ id `10100701` · JP ポン流截拳 · internal 芃芃_普通攻击
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Physical standard 1 65% — 65% attack*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
-  | 2 | none | 20% of current ATK[0] of self |
-  | 3 | none | 20% of current ATK[0] of self |
-  | 4 | none | 20% of current ATK[0] of self |
-  | 5 | none | 20% of current ATK[0] of self |
-  | 6 | none | 20% of current ATK[0] of self |
-  | 7 | none | 20% of current ATK[0] of self |
-  | 8 | none | 20% of current ATK[0] of self |
-  | 9 | none | 20% of current ATK[0] of self |
-  | 10 | none | 20% of current ATK[0] of self |
-  | 11 | none | 20% of current ATK[0] of self |
-  | 12 | none | 20% of current ATK[0] of self |
+  duration: none · damage: 20% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -179,20 +127,7 @@ id `10100701` · JP ポン流截拳 · internal 芃芃_普通攻击
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Physical standard 1 65% — 65% attack*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 20% of current ATK[0] of self |
-  | 2 | none | 20% of current ATK[0] of self |
-  | 3 | none | 20% of current ATK[0] of self |
-  | 4 | none | 20% of current ATK[0] of self |
-  | 5 | none | 20% of current ATK[0] of self |
-  | 6 | none | 20% of current ATK[0] of self |
-  | 7 | none | 20% of current ATK[0] of self |
-  | 8 | none | 20% of current ATK[0] of self |
-  | 9 | none | 20% of current ATK[0] of self |
-  | 10 | none | 20% of current ATK[0] of self |
-  | 11 | none | 20% of current ATK[0] of self |
-  | 12 | none | 20% of current ATK[0] of self |
+  duration: none · damage: 20% of current ATK[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -275,20 +210,7 @@ id `10100712` · JP 蛟龍戯珠 · internal 芃芃_炎舞
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth Attribute Resonance - Main Body*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -301,24 +223,11 @@ id `10100712` · JP 蛟龍戯珠 · internal 芃芃_炎舞
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth break efficiency increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 60 |
-  | 2 | -1 (as stored) | 60 |
-  | 3 | -1 (as stored) | 60 |
-  | 4 | -1 (as stored) | 60 |
-  | 5 | -1 (as stored) | 60 |
-  | 6 | -1 (as stored) | 60 |
-  | 7 | -1 (as stored) | 60 |
-  | 8 | -1 (as stored) | 60 |
-  | 9 | -1 (as stored) | 60 |
-  | 10 | -1 (as stored) | 60 |
-  | 11 | -1 (as stored) | 60 |
-  | 12 | -1 (as stored) | 60 |
+  duration: -1 (as stored) · amount: 60 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `654` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+  element `654` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -377,24 +286,11 @@ id `10100712` · JP 蛟龍戯珠 · internal 芃芃_炎舞
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - medium hit — L3, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510009` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510009` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -501,24 +397,11 @@ id `10100712` · JP 蛟龍戯珠 · internal 芃芃_炎舞
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Enhanced skill effect - Fire damage increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 1000 |
-  | 2 | 24 s | 1000 |
-  | 3 | 24 s | 1000 |
-  | 4 | 24 s | 1000 |
-  | 5 | 24 s | 1000 |
-  | 6 | 24 s | 1000 |
-  | 7 | 24 s | 1000 |
-  | 8 | 24 s | 1000 |
-  | 9 | 24 s | 1000 |
-  | 10 | 24 s | 1000 |
-  | 11 | 24 s | 1000 |
-  | 12 | 24 s | 1000 |
+  duration: 24 s · amount: 1000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101007424` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `101007424` (ConfigTChangePropertyElementParams) · time 24000, combineType Cover, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -527,24 +410,11 @@ id `10100712` · JP 蛟龍戯珠 · internal 芃芃_炎舞
 - **EARTH_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Enhanced skill effect - Earth damage increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 1000 |
-  | 2 | 24 s | 1000 |
-  | 3 | 24 s | 1000 |
-  | 4 | 24 s | 1000 |
-  | 5 | 24 s | 1000 |
-  | 6 | 24 s | 1000 |
-  | 7 | 24 s | 1000 |
-  | 8 | 24 s | 1000 |
-  | 9 | 24 s | 1000 |
-  | 10 | 24 s | 1000 |
-  | 11 | 24 s | 1000 |
-  | 12 | 24 s | 1000 |
+  duration: 24 s · amount: 1000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101007425` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `101007425` (ConfigTChangePropertyElementParams) · time 24000, combineType Cover, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -653,20 +523,7 @@ id `10100712` · JP 蛟龍戯珠 · internal 芃芃_炎舞
 - **Immune** · re-apply: coexist (共存)
   *Developer note (machine-translated): Base immunity — Base immunity damage - Physical*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.06 s |
-  | 2 | 0.06 s |
-  | 3 | 0.06 s |
-  | 4 | 0.06 s |
-  | 5 | 0.06 s |
-  | 6 | 0.06 s |
-  | 7 | 0.06 s |
-  | 8 | 0.06 s |
-  | 9 | 0.06 s |
-  | 10 | 0.06 s |
-  | 11 | 0.06 s |
-  | 12 | 0.06 s |
+  duration: 0.06 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -679,20 +536,7 @@ id `10100712` · JP 蛟龍戯珠 · internal 芃芃_炎舞
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Sub-skill element — Modify sub-skill index*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-  | 6 | -1 (as stored) |
-  | 7 | -1 (as stored) |
-  | 8 | -1 (as stored) |
-  | 9 | -1 (as stored) |
-  | 10 | -1 (as stored) |
-  | 11 | -1 (as stored) |
-  | 12 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
@@ -703,24 +547,11 @@ id `10100712` · JP 蛟龍戯珠 · internal 芃芃_炎舞
 - **FIRE_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Tuning 2: Enhanced skill increases whole team's Fire damage*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 800 |
-  | 2 | 24 s | 800 |
-  | 3 | 24 s | 800 |
-  | 4 | 24 s | 800 |
-  | 5 | 24 s | 800 |
-  | 6 | 24 s | 800 |
-  | 7 | 24 s | 800 |
-  | 8 | 24 s | 800 |
-  | 9 | 24 s | 800 |
-  | 10 | 24 s | 800 |
-  | 11 | 24 s | 800 |
-  | 12 | 24 s | 800 |
+  duration: 24 s · amount: 800 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101007405` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 1, frequency 1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `101007405` (ConfigTChangePropertyElementParams) · time 24000, combineType Overlying, combineNumber 1, frequency 1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -729,24 +560,11 @@ id `10100712` · JP 蛟龍戯珠 · internal 芃芃_炎舞
 - **EARTH_SHOOTDMGUP flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Tuning 2 Enhanced skill increases the whole team's Earth attribute damage*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 800 |
-  | 2 | 24 s | 800 |
-  | 3 | 24 s | 800 |
-  | 4 | 24 s | 800 |
-  | 5 | 24 s | 800 |
-  | 6 | 24 s | 800 |
-  | 7 | 24 s | 800 |
-  | 8 | 24 s | 800 |
-  | 9 | 24 s | 800 |
-  | 10 | 24 s | 800 |
-  | 11 | 24 s | 800 |
-  | 12 | 24 s | 800 |
+  duration: 24 s · amount: 800 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101007406` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 1, frequency 1, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `101007406` (ConfigTChangePropertyElementParams) · time 24000, combineType Overlying, combineNumber 1, frequency 1, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -873,44 +691,18 @@ id `10100713` · JP 猛虎撲食 · internal 芃芃_天登
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - fire shot — L2, about 0.2s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510003` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510003` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth Attribute Resonance - Main Body*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -923,24 +715,11 @@ id `10100713` · JP 猛虎撲食 · internal 芃芃_天登
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth break efficiency increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 60 |
-  | 2 | -1 (as stored) | 60 |
-  | 3 | -1 (as stored) | 60 |
-  | 4 | -1 (as stored) | 60 |
-  | 5 | -1 (as stored) | 60 |
-  | 6 | -1 (as stored) | 60 |
-  | 7 | -1 (as stored) | 60 |
-  | 8 | -1 (as stored) | 60 |
-  | 9 | -1 (as stored) | 60 |
-  | 10 | -1 (as stored) | 60 |
-  | 11 | -1 (as stored) | 60 |
-  | 12 | -1 (as stored) | 60 |
+  duration: -1 (as stored) · amount: 60 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `654` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+  element `654` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1049,24 +828,11 @@ id `10100713` · JP 猛虎撲食 · internal 芃芃_天登
 - **FIRE_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fire attribute damage — Fire attribute damage*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 2000 |
-  | 2 | 24 s | 2000 |
-  | 3 | 24 s | 2000 |
-  | 4 | 24 s | 2000 |
-  | 5 | 24 s | 2000 |
-  | 6 | 24 s | 2000 |
-  | 7 | 24 s | 2000 |
-  | 8 | 24 s | 2000 |
-  | 9 | 24 s | 2000 |
-  | 10 | 24 s | 2000 |
-  | 11 | 24 s | 2000 |
-  | 12 | 24 s | 2000 |
+  duration: 24 s · amount: 2000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101007411` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `101007411` (ConfigTChangePropertyElementParams) · time 24000, combineType Cover, combineNumber 1, frequency 1, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1075,24 +841,11 @@ id `10100713` · JP 猛虎撲食 · internal 芃芃_天登
 - **EARTH_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Earth attribute damage — Earth attribute damage*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 2000 |
-  | 2 | 24 s | 2000 |
-  | 3 | 24 s | 2000 |
-  | 4 | 24 s | 2000 |
-  | 5 | 24 s | 2000 |
-  | 6 | 24 s | 2000 |
-  | 7 | 24 s | 2000 |
-  | 8 | 24 s | 2000 |
-  | 9 | 24 s | 2000 |
-  | 10 | 24 s | 2000 |
-  | 11 | 24 s | 2000 |
-  | 12 | 24 s | 2000 |
+  duration: 24 s · amount: 2000 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101007228` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, frequency 1, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `101007228` (ConfigTChangePropertyElementParams) · time 24000, combineType Cover, combineNumber 1, frequency 1, attributeID EARTH_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1101,24 +854,11 @@ id `10100713` · JP 猛虎撲食 · internal 芃芃_天登
 - **ATK +%** · re-apply: stack (叠加)
   *Developer note (machine-translated): Tuning 6 Ultimate's last hit increases own ATK by X% for Y s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 24 s | 15% |
-  | 2 | 24 s | 15% |
-  | 3 | 24 s | 15% |
-  | 4 | 24 s | 15% |
-  | 5 | 24 s | 15% |
-  | 6 | 24 s | 15% |
-  | 7 | 24 s | 15% |
-  | 8 | 24 s | 15% |
-  | 9 | 24 s | 15% |
-  | 10 | 24 s | 15% |
-  | 11 | 24 s | 15% |
-  | 12 | 24 s | 15% |
+  duration: 24 s · amount: 15% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101007410` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 1, frequency 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+  element `101007410` (ConfigTChangePropertyElementParams) · time 24000, combineType Overlying, combineNumber 1, frequency 1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -1127,48 +867,22 @@ id `10100713` · JP 猛虎撲食 · internal 芃芃_天登
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 6 - Ultimate's last hit adds 1 Earth mark*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.05 s |
-  | 2 | 0.05 s |
-  | 3 | 0.05 s |
-  | 4 | 0.05 s |
-  | 5 | 0.05 s |
-  | 6 | 0.05 s |
-  | 7 | 0.05 s |
-  | 8 | 0.05 s |
-  | 9 | 0.05 s |
-  | 10 | 0.05 s |
-  | 11 | 0.05 s |
-  | 12 | 0.05 s |
+  duration: 0.05 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `101007409` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `101007409` (ConfigTBuffElementParams) · time 50, combineType Cover, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration - heavy hit — L5, 0.5s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
-  | 6 | 1 s |
-  | 7 | 1 s |
-  | 8 | 1 s |
-  | 9 | 1 s |
-  | 10 | 1 s |
-  | 11 | 1 s |
-  | 12 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `510010` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `510010` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -1395,20 +1109,7 @@ id `10100722` · JP かかってこい！ · internal 芃芃_猛攻
 - **Stack** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth Attribute Resonance - Main Body*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-  | 6 | -0.001 s |
-  | 7 | -0.001 s |
-  | 8 | -0.001 s |
-  | 9 | -0.001 s |
-  | 10 | -0.001 s |
-  | 11 | -0.001 s |
-  | 12 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1421,24 +1122,11 @@ id `10100722` · JP かかってこい！ · internal 芃芃_猛攻
 - **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加)
   *Developer note (machine-translated): Earth break efficiency increased*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 60 |
-  | 2 | -1 (as stored) | 60 |
-  | 3 | -1 (as stored) | 60 |
-  | 4 | -1 (as stored) | 60 |
-  | 5 | -1 (as stored) | 60 |
-  | 6 | -1 (as stored) | 60 |
-  | 7 | -1 (as stored) | 60 |
-  | 8 | -1 (as stored) | 60 |
-  | 9 | -1 (as stored) | 60 |
-  | 10 | -1 (as stored) | 60 |
-  | 11 | -1 (as stored) | 60 |
-  | 12 | -1 (as stored) | 60 |
+  duration: -1 (as stored) · amount: 60 (all levels)
 
   <details><summary>raw data</summary>
 
-  element `654` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
+  element `654` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 5, attributeID WDM_TAG_HEAVYATTACK, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1447,20 +1135,7 @@ id `10100722` · JP かかってこい！ · internal 芃芃_猛攻
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Ultimate: whole team heal — Whole team recovery*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 2% of current Max HP[0] of self |
-  | 2 | none | 2% of current Max HP[0] of self |
-  | 3 | none | 2% of current Max HP[0] of self |
-  | 4 | none | 2% of current Max HP[0] of self |
-  | 5 | none | 2% of current Max HP[0] of self |
-  | 6 | none | 2% of current Max HP[0] of self |
-  | 7 | none | 2% of current Max HP[0] of self |
-  | 8 | none | 2% of current Max HP[0] of self |
-  | 9 | none | 2% of current Max HP[0] of self |
-  | 10 | none | 2% of current Max HP[0] of self |
-  | 11 | none | 2% of current Max HP[0] of self |
-  | 12 | none | 2% of current Max HP[0] of self |
+  duration: none · damage: 2% of current Max HP[0] of self (all levels)
 
   <details><summary>raw data</summary>
 
@@ -1485,22 +1160,22 @@ When the 4th Normal Attack hit lands, increases the party's Charged Attack DMG b
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive effect marker*
 
-  duration: 1
+  duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `101007156` (ConfigTBuffElementParams) · combineType Cover, combineNumber -1, frequency 1, elementType BuffElement
+  element `101007156` (ConfigTBuffElementParams) · time -1, combineType Cover, combineNumber -1, frequency 1, elementType BuffElement
 
   </details>
 
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Sustained Block] hit-targeting Buff marker*
 
-  duration: 1
+  duration: 0.1 s
 
   <details><summary>raw data</summary>
 
-  element `65` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `65` (ConfigTBuffElementParams) · time 100, combineType Cover, elementType BuffElement
 
   </details>
 

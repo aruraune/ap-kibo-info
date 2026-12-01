@@ -118,17 +118,11 @@ Attacks in a cone, dealing Water DMG to enemies. Consumes 1 Water Mark to deal E
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-  | 2 | 1 s |
-  | 3 | 1 s |
-  | 4 | 1 s |
-  | 5 | 1 s |
+  duration: 1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · time 1000, combineType Cover, elementType BuffElement
 
   </details>
 
@@ -164,13 +158,7 @@ Attacks in a cone, dealing Water DMG to enemies. Consumes 1 Water Mark to deal E
 - **Consume Pack** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Flyly Resonance Echo consumption*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
+  duration: none (all levels)
 
   <details><summary>raw data</summary>
 
@@ -181,30 +169,18 @@ Attacks in a cone, dealing Water DMG to enemies. Consumes 1 Water Mark to deal E
 - **Buff** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute overdrive*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | 0.1 s |
-  | 2 | 0.1 s |
-  | 3 | 0.1 s |
-  | 4 | 0.1 s |
-  | 5 | 0.1 s |
+  duration: 0.1 s (all levels)
 
   <details><summary>raw data</summary>
 
-  element `899` (ConfigTBuffElementParams) · combineType Coexist, elementType BuffElement
+  element `899` (ConfigTBuffElementParams) · time 100, combineType Coexist, elementType BuffElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water Resonance Overlimit damage — Water Resonance Overlimit damage*
 
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | `source.CONSUME_PACK_ELEMENT_COUNT [850]*source.ATK[0]*4000/10000` |
-  | 2 | none | `source.CONSUME_PACK_ELEMENT_COUNT [850]*source.ATK[0]*4000/10000` |
-  | 3 | none | `source.CONSUME_PACK_ELEMENT_COUNT [850]*source.ATK[0]*4000/10000` |
-  | 4 | none | `source.CONSUME_PACK_ELEMENT_COUNT [850]*source.ATK[0]*4000/10000` |
-  | 5 | none | `source.CONSUME_PACK_ELEMENT_COUNT [850]*source.ATK[0]*4000/10000` |
+  duration: none · damage: `source.CONSUME_PACK_ELEMENT_COUNT [850]*source.ATK[0]*4000/10000` (all levels)
 
   <details><summary>raw data</summary>
 
@@ -217,17 +193,11 @@ Attacks in a cone, dealing Water DMG to enemies. Consumes 1 Water Mark to deal E
 - **DEF +%** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water Resonance — Water Resonance defense reduction*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [850]*-50/10000` |
-  | 2 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [850]*-50/10000` |
-  | 3 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [850]*-50/10000` |
-  | 4 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [850]*-50/10000` |
-  | 5 | 15 s | `source.CONSUME_PACK_ELEMENT_COUNT [850]*-50/10000` |
+  duration: 15 s · amount: `source.CONSUME_PACK_ELEMENT_COUNT [850]*-50/10000` (all levels)
 
   <details><summary>raw data</summary>
 
-  element `898` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 5, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
+  element `898` (ConfigTChangePropertyElementParams) · time 15000, combineType Coexist, combineNumber 5, attributeID DEF, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 107203 `source.CONSUME_PACK_ELEMENT_COUNT [M]*I/10000`
 
@@ -236,30 +206,18 @@ Attacks in a cone, dealing Water DMG to enemies. Consumes 1 Water Mark to deal E
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invincible during pet ultimate*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
+  duration: -1 (as stored) (all levels)
 
   <details><summary>raw data</summary>
 
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
+  element `600041` (ConfigTBuffElementParams) · time -1, combineType Cover, frequency 1, elementType BuffElement
 
   </details>
 
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -272,13 +230,7 @@ Attacks in a cone, dealing Water DMG to enemies. Consumes 1 Water Mark to deal E
 - **Immune** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
 
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
+  duration: -0.001 s (all levels)
 
   <details><summary>raw data</summary>
 
@@ -401,17 +353,11 @@ Creates a bubble near the enemy. It explodes on hit, dealing Water DMG and reduc
 - **ATK +%** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Physical attack decreased by 2 — Physical attack decreased by [5.0%] for 16s*
 
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | 16 s | -5% |
-  | 2 | 16 s | -5% |
-  | 3 | 16 s | -5% |
-  | 4 | 16 s | -5% |
-  | 5 | 16 s | -5% |
+  duration: 16 s · amount: -5% (all levels)
 
   <details><summary>raw data</summary>
 
-  element `540043` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
+  element `540043` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, attributeID ATK, calculateType Percentage, exitBattleClear True, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -495,7 +441,7 @@ Water Element Puzzle Skill
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Water attribute puzzle — 35%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 35% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -580,11 +526,11 @@ Increases this Kibo's Water DMG by 14%.
 - **WATER_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Water Storage Throat — Every 20s, self gains large Water attribute damage increase, lasting 5s*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 1400
 
   <details><summary>raw data</summary>
 
-  element `510122501` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510122501` (ConfigTChangePropertyElementParams) · maxCount -1, time -1, combineType Cover, attributeID WATER_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 

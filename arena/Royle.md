@@ -23,7 +23,7 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Light Missile - Damage — 20%-Light Attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 20% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -50,7 +50,7 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Big Light Orb-Damage — 160%-Light Attribute-Magic*
 
-  duration: 1 · damage: none
+  duration: none · damage: 160% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -75,11 +75,11 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 - **LIGHT_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Royle Exclusive 1 - Light Feather Fall light pillar light resistance reduction — Reduce light resistance*
 
-  duration: 1 · amount: 16 s
+  duration: 16 s · amount: -2000
 
   <details><summary>raw data</summary>
 
-  element `500309054` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `500309054` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, combineNumber 1, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -90,7 +90,7 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1 - integrated beam damage — 10%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 82% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -105,7 +105,7 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Exclusive 1 - 3-hit smash damage — 30%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 70% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -120,7 +120,7 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Royle Exclusive 1 - Light Feather Fall light pillar damage — 10%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 36% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -135,7 +135,7 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Royle Exclusive 1 - Light Feather Fall light pillar damage — 10%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 10% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -148,11 +148,11 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 - **LIGHT_DEFENSE flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Royle Exclusive 1 - Light Feather Fall light pillar light resistance reduction — Reduce light resistance*
 
-  duration: 1 · amount: 7 s
+  duration: 7 s · amount: -300
 
   <details><summary>raw data</summary>
 
-  element `500309004` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
+  element `500309004` (ConfigTChangePropertyElementParams) · time 7000, combineType Cover, combineNumber 1, attributeID LIGHT_DEFENSE, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -161,11 +161,11 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 - **LIGHT_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Royle Exclusive 1 - Falling Light Feathers light pillar Light attribute damage bonus — Increase Light attribute damage bonus*
 
-  duration: 1 · amount: 7 s
+  duration: 7 s · amount: 500
 
   <details><summary>raw data</summary>
 
-  element `500309003` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber 1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `500309003` (ConfigTChangePropertyElementParams) · time 7000, combineType Cover, combineNumber 1, attributeID LIGHT_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -174,7 +174,7 @@ Rains beams down on enemies, dealing Light DMG and increasing their Light DMG Ta
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Royle Exclusive 1 - Light Feather Fall large light pillar damage — 30%*
 
-  duration: 1 · damage: none
+  duration: none · damage: 10% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
@@ -205,11 +205,11 @@ Deals more DMG to enemies under crowd control. Reduces this Kibo's Max HP and in
 - **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Royle - suppression — Damage dealt to enemies in a controlled state increases by 38%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 3000
 
   <details><summary>raw data</summary>
 
-  element `510309001` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
+  element `510309001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -220,11 +220,11 @@ Deals more DMG to enemies under crowd control. Reduces this Kibo's Max HP and in
 - **MAXHP +%** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Royle - HP decreased by 10%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: -10%
 
   <details><summary>raw data</summary>
 
-  element `510309005` (ConfigTChangePropertyElementParams) · combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
+  element `510309005` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID MAXHP, calculateType Percentage, elementType ChangePropertyElement
 
   amount: formula 3 `A/10000`
 
@@ -235,11 +235,11 @@ Deals more DMG to enemies under crowd control. Reduces this Kibo's Max HP and in
 - **SHOOT_DMGUP flat +** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Arena] Royle - skill damage increased by 46%*
 
-  duration: 1 · amount: -1 (as stored)
+  duration: -1 (as stored) · amount: 2000
 
   <details><summary>raw data</summary>
 
-  element `510309006` (ConfigTChangePropertyElementParams) · combineType Block, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `510309006` (ConfigTChangePropertyElementParams) · time -1, combineType Block, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
