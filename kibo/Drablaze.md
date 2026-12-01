@@ -17,8 +17,8 @@ JP ドラグブレイズ · id `500766` · element Fire Attribute · tier 6 · r
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- map 901 — 1 point
-- map 933 — 1 point
+- **map 901** — 1 point
+- **map 933** — 1 point
 
 ## Special Skill
 

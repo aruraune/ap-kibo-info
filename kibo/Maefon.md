@@ -17,19 +17,22 @@ JP メーフォン · id `500600` · element Earth · tier 4 · race Unique, Bea
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 14 points
-- map 6557 — 2 points
-- map 6830 — 2 points
-- map 6308 — 1 point
-- map 6319 — 1 point
-- map 6359 — 1 point
-- map 6554 — 1 point
-- map 6574 — 1 point
-- map 6575 — 1 point
-- map 6576 — 1 point
-- map 6577 — 1 point
-- map 6587 — 1 point
-- map 6834 — 1 point
+- **Fleece City** — 14 points
+
+  <img src="../img/spawn/500600_101.jpg" width="480" alt="Fleece City">
+
+- **map 6557** — 2 points
+- **map 6830** — 2 points
+- **map 6308** — 1 point
+- **map 6319** — 1 point
+- **map 6359** — 1 point
+- **map 6554** — 1 point
+- **map 6574** — 1 point
+- **map 6575** — 1 point
+- **map 6576** — 1 point
+- **map 6577** — 1 point
+- **map 6587** — 1 point
+- **map 6834** — 1 point
 
 ## Special Skill
 

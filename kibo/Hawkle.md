@@ -17,14 +17,20 @@ JP ホークル · id `500064` · element Wind · tier 4 · race Unique, Feather
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 28 points
-- Charlulu Village Mirror — 4 points
-- map 6209 — 4 points
-- Skyward Ward Lv. 3 — 1 point
-- Skyward Ward Lv. 4 — 1 point
-- Skyward Ward Lv. 5 — 1 point
-- TBD 1 Lv. 3 — 1 point
-- TBD 1 Lv. 4 — 1 point
+- **Sprout Valley** — 28 points
+
+  <img src="../img/spawn/500064_100.jpg" width="480" alt="Sprout Valley">
+
+- **Charlulu Village Mirror** — 4 points
+
+  <img src="../img/spawn/500064_201.jpg" width="480" alt="Charlulu Village Mirror">
+
+- **map 6209** — 4 points
+- **Skyward Ward Lv. 3** — 1 point
+- **Skyward Ward Lv. 4** — 1 point
+- **Skyward Ward Lv. 5** — 1 point
+- **TBD 1 Lv. 3** — 1 point
+- **TBD 1 Lv. 4** — 1 point
 
 ## Special Skill
 

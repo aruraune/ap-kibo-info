@@ -19,18 +19,24 @@ Variant name: Variant Tsurnefi
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 4 points
-- Fleece City — 3 points
-- map 901 — 2 points
-- map 933 — 2 points
-- Evergreen Ward Lv. 2 — 1 point
-- Blazing Ward Lv. 1 — 1 point
-- Blazing Ward Lv. 2 — 1 point
-- Blazing Ward Lv. 3 — 1 point
-- TBD 2 Lv. 2 — 1 point
-- TBD 2 Lv. 3 — 1 point
-- map 6288 — 1 point
-- Sprout Valley - Low — 1 point
+- **Sprout Valley** — 4 points
+
+  <img src="../img/spawn/500048_100.jpg" width="480" alt="Sprout Valley">
+
+- **Fleece City** — 3 points
+
+  <img src="../img/spawn/500048_101.jpg" width="480" alt="Fleece City">
+
+- **map 901** — 2 points
+- **map 933** — 2 points
+- **Evergreen Ward Lv. 2** — 1 point
+- **Blazing Ward Lv. 1** — 1 point
+- **Blazing Ward Lv. 2** — 1 point
+- **Blazing Ward Lv. 3** — 1 point
+- **TBD 2 Lv. 2** — 1 point
+- **TBD 2 Lv. 3** — 1 point
+- **map 6288** — 1 point
+- **Sprout Valley - Low** — 1 point
 
 ## Special Skill
 

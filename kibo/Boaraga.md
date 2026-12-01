@@ -19,32 +19,41 @@ Variant name: Variant Boaraga
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 23 points
-- "Deeper in the Forest" — 3 points
-- Sprout Valley - Medium — 3 points
-- Charlulu Village — 2 points
-- map 901 — 2 points
-- map 933 — 2 points
-- Sprout Valley - Low — 2 points
-- Fleece City — 1 point
-- map 1069 — 1 point
-- map 1109 — 1 point
-- Giant Tree Ruins — 1 point
-- Azure Thunder Boon Lv. 3 — 1 point
-- Azure Thunder Boon Lv. 4 — 1 point
-- Azure Thunder Boon Lv. 5 — 1 point
-- Skyward Ward Lv. 4 — 1 point
-- map 610 — 1 point
-- map 6219 — 1 point
-- map 633 — 1 point
-- map 634 — 1 point
-- map 661 — 1 point
-- map 674 — 1 point
-- map 6820 — 1 point
-- map 902 — 1 point
-- map 903 — 1 point
-- map 918 — 1 point
-- map 942 — 1 point
+- **Sprout Valley** — 23 points
+
+  <img src="../img/spawn/500025_100.jpg" width="480" alt="Sprout Valley">
+
+- **"Deeper in the Forest"** — 3 points
+- **Sprout Valley - Medium** — 3 points
+- **Charlulu Village** — 2 points
+
+  <img src="../img/spawn/500025_200.jpg" width="480" alt="Charlulu Village">
+
+- **map 901** — 2 points
+- **map 933** — 2 points
+- **Sprout Valley - Low** — 2 points
+- **Fleece City** — 1 point
+
+  <img src="../img/spawn/500025_101.jpg" width="480" alt="Fleece City">
+
+- **map 1069** — 1 point
+- **map 1109** — 1 point
+- **Giant Tree Ruins** — 1 point
+- **Azure Thunder Boon Lv. 3** — 1 point
+- **Azure Thunder Boon Lv. 4** — 1 point
+- **Azure Thunder Boon Lv. 5** — 1 point
+- **Skyward Ward Lv. 4** — 1 point
+- **map 610** — 1 point
+- **map 6219** — 1 point
+- **map 633** — 1 point
+- **map 634** — 1 point
+- **map 661** — 1 point
+- **map 674** — 1 point
+- **map 6820** — 1 point
+- **map 902** — 1 point
+- **map 903** — 1 point
+- **map 918** — 1 point
+- **map 942** — 1 point
 
 ## Special Skill
 

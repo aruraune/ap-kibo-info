@@ -17,7 +17,10 @@ JP ララティ · id `500819` · element Lightning · tier 3 · race Fantasy, S
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 9 points
+- **Sprout Valley** — 9 points
+
+  <img src="../img/spawn/500819_100.jpg" width="480" alt="Sprout Valley">
+
 
 ## Special Skill
 

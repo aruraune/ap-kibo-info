@@ -17,17 +17,23 @@ JP フリィフ · id `500124` · element Wind · tier 2 · race Fantasy, Spirit
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 7 points
-- Fleece City — 5 points
-- Skyward Ward Lv. 2 — 1 point
-- Bittercold Wall Lv. 2 — 1 point
-- TBD 1 Lv. 2 — 1 point
-- map 6300 — 1 point
-- map 6350 — 1 point
-- map 655 — 1 point
-- map 6558 — 1 point
-- map 6561 — 1 point
-- map 667 — 1 point
+- **Sprout Valley** — 7 points
+
+  <img src="../img/spawn/500124_100.jpg" width="480" alt="Sprout Valley">
+
+- **Fleece City** — 5 points
+
+  <img src="../img/spawn/500124_101.jpg" width="480" alt="Fleece City">
+
+- **Skyward Ward Lv. 2** — 1 point
+- **Bittercold Wall Lv. 2** — 1 point
+- **TBD 1 Lv. 2** — 1 point
+- **map 6300** — 1 point
+- **map 6350** — 1 point
+- **map 655** — 1 point
+- **map 6558** — 1 point
+- **map 6561** — 1 point
+- **map 667** — 1 point
 
 ## Special Skill
 

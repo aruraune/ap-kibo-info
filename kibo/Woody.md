@@ -17,8 +17,11 @@ JP ウッディ · id `500147` · element Wood Attribute · tier 1 · race Fanta
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 15 points
-- map 6806 — 1 point
+- **Sprout Valley** — 15 points
+
+  <img src="../img/spawn/500147_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 6806** — 1 point
 
 ## Special Skill
 

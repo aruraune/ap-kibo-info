@@ -17,8 +17,11 @@ JP リーフォ · id `500258` · element Wood Attribute · tier 5 · race Uniqu
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 7 points
-- map 924 — 1 point
+- **Sprout Valley** — 7 points
+
+  <img src="../img/spawn/500258_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 924** — 1 point
 
 ## Special Skill
 

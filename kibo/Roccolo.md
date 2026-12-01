@@ -17,16 +17,22 @@ JP ロッコロ · id `500051` · element Earth · tier 4 · race Unique, Scale 
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 13 points
-- Fleece City — 8 points
-- map 6856 — 2 points
-- map 1101 — 1 point
-- map 6563 — 1 point
-- map 6564 — 1 point
-- map 6587 — 1 point
-- map 6812 — 1 point
-- map 6816 — 1 point
-- map 942 — 1 point
+- **Sprout Valley** — 13 points
+
+  <img src="../img/spawn/500051_100.jpg" width="480" alt="Sprout Valley">
+
+- **Fleece City** — 8 points
+
+  <img src="../img/spawn/500051_101.jpg" width="480" alt="Fleece City">
+
+- **map 6856** — 2 points
+- **map 1101** — 1 point
+- **map 6563** — 1 point
+- **map 6564** — 1 point
+- **map 6587** — 1 point
+- **map 6812** — 1 point
+- **map 6816** — 1 point
+- **map 942** — 1 point
 
 ## Special Skill
 

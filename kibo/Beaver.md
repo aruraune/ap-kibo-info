@@ -17,8 +17,14 @@ JP ビリバー · id `500261` · element Water Attribute · tier 5 · race Uniq
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Charlulu Village — 4 points
-- Sprout Valley — 2 points
+- **Charlulu Village** — 4 points
+
+  <img src="../img/spawn/500261_200.jpg" width="480" alt="Charlulu Village">
+
+- **Sprout Valley** — 2 points
+
+  <img src="../img/spawn/500261_100.jpg" width="480" alt="Sprout Valley">
+
 
 ## Special Skill
 

@@ -19,8 +19,11 @@ Variant name: Variant Kuku
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 8 points
-- map 942 — 2 points
+- **Sprout Valley** — 8 points
+
+  <img src="../img/spawn/500304_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 942** — 2 points
 
 ## Special Skill
 

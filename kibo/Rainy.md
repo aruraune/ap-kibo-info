@@ -19,10 +19,16 @@ Variant name: Variant Rainy
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 9 points
-- Sprout Valley - Medium — 8 points
-- Sprout Valley - Low — 5 points
-- Uncharted Woodland — 2 points
+- **Sprout Valley** — 9 points
+
+  <img src="../img/spawn/500002_100.jpg" width="480" alt="Sprout Valley">
+
+- **Sprout Valley - Medium** — 8 points
+- **Sprout Valley - Low** — 5 points
+- **Uncharted Woodland** — 2 points
+
+  <img src="../img/spawn/500002_102.jpg" width="480" alt="Uncharted Woodland">
+
 
 ## Special Skill
 

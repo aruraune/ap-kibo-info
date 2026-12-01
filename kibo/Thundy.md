@@ -17,7 +17,10 @@ JP サンディ · id `500173` · element Lightning · tier 1 · race Fantasy, E
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 7 points
+- **Sprout Valley** — 7 points
+
+  <img src="../img/spawn/500173_100.jpg" width="480" alt="Sprout Valley">
+
 
 ## Special Skill
 

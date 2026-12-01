@@ -17,10 +17,13 @@ JP ララッポ · id `500820` · element Lightning · tier 3 · race Fantasy, S
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 5 points
-- map 901 — 2 points
-- map 933 — 2 points
-- map 6340 — 1 point
+- **Sprout Valley** — 5 points
+
+  <img src="../img/spawn/500820_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 901** — 2 points
+- **map 933** — 2 points
+- **map 6340** — 1 point
 
 ## Special Skill
 

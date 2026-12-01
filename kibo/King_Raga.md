@@ -19,26 +19,32 @@ Variant name: Variant King Raga
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 3 points
-- Fleece City — 1 point
-- map 610 — 1 point
-- map 6317 — 1 point
-- map 6318 — 1 point
-- map 632 — 1 point
-- map 634 — 1 point
-- map 6361 — 1 point
-- map 6365 — 1 point
-- map 6371 — 1 point
-- map 6374 — 1 point
-- map 900 — 1 point
-- map 901 — 1 point
-- map 903 — 1 point
-- map 918 — 1 point
-- map 919 — 1 point
-- map 933 — 1 point
-- Sprout Valley - Low — 1 point
-- Sprout Valley - Medium — 1 point
-- map 996 — 1 point
+- **Sprout Valley** — 3 points
+
+  <img src="../img/spawn/500231_100.jpg" width="480" alt="Sprout Valley">
+
+- **Fleece City** — 1 point
+
+  <img src="../img/spawn/500231_101.jpg" width="480" alt="Fleece City">
+
+- **map 610** — 1 point
+- **map 6317** — 1 point
+- **map 6318** — 1 point
+- **map 632** — 1 point
+- **map 634** — 1 point
+- **map 6361** — 1 point
+- **map 6365** — 1 point
+- **map 6371** — 1 point
+- **map 6374** — 1 point
+- **map 900** — 1 point
+- **map 901** — 1 point
+- **map 903** — 1 point
+- **map 918** — 1 point
+- **map 919** — 1 point
+- **map 933** — 1 point
+- **Sprout Valley - Low** — 1 point
+- **Sprout Valley - Medium** — 1 point
+- **map 996** — 1 point
 
 ## Special Skill
 

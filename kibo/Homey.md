@@ -17,20 +17,23 @@ JP ホーミィ · id `500129` · element Lightning · tier 4 · race Unique, Be
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 10 points
-- map 942 — 2 points
-- Sprout Valley - Medium — 2 points
-- map 6309 — 1 point
-- map 6312 — 1 point
-- map 6324 — 1 point
-- map 6354 — 1 point
-- map 6364 — 1 point
-- map 6377 — 1 point
-- map 6378 — 1 point
-- map 6581 — 1 point
-- map 6582 — 1 point
-- map 6587 — 1 point
-- map 6808 — 1 point
+- **Fleece City** — 10 points
+
+  <img src="../img/spawn/500129_101.jpg" width="480" alt="Fleece City">
+
+- **map 942** — 2 points
+- **Sprout Valley - Medium** — 2 points
+- **map 6309** — 1 point
+- **map 6312** — 1 point
+- **map 6324** — 1 point
+- **map 6354** — 1 point
+- **map 6364** — 1 point
+- **map 6377** — 1 point
+- **map 6378** — 1 point
+- **map 6581** — 1 point
+- **map 6582** — 1 point
+- **map 6587** — 1 point
+- **map 6808** — 1 point
 
 ## Special Skill
 

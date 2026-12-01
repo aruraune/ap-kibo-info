@@ -17,11 +17,14 @@ JP ポニーロ · id `500467` · element Earth · tier 4 · race Unique, Beast 
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 28 points
-- map 942 — 2 points
-- map 6328 — 1 point
-- map 6332 — 1 point
-- map 6853 — 1 point
+- **Fleece City** — 28 points
+
+  <img src="../img/spawn/500467_101.jpg" width="480" alt="Fleece City">
+
+- **map 942** — 2 points
+- **map 6328** — 1 point
+- **map 6332** — 1 point
+- **map 6853** — 1 point
 
 ## Special Skill
 

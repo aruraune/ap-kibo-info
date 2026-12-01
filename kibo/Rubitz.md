@@ -17,12 +17,18 @@ JP ルビッツ · id `500138` · element Fire Attribute, Earth · tier 4 · rac
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 24 points
-- Fleece City — 3 points
-- map 6574 — 2 points
-- map 6565 — 1 point
-- map 6587 — 1 point
-- map 942 — 1 point
+- **Sprout Valley** — 24 points
+
+  <img src="../img/spawn/500138_100.jpg" width="480" alt="Sprout Valley">
+
+- **Fleece City** — 3 points
+
+  <img src="../img/spawn/500138_101.jpg" width="480" alt="Fleece City">
+
+- **map 6574** — 2 points
+- **map 6565** — 1 point
+- **map 6587** — 1 point
+- **map 942** — 1 point
 
 ## Special Skill
 

@@ -17,11 +17,14 @@ JP スキャーク · id `500469` · element Earth · tier 4 · race Fantasy, Au
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 17 points
-- Rockwall Shield Lv. 5 — 1 point
-- map 6557 — 1 point
-- map 6587 — 1 point
-- map 6849 — 1 point
+- **Fleece City** — 17 points
+
+  <img src="../img/spawn/500469_101.jpg" width="480" alt="Fleece City">
+
+- **Rockwall Shield Lv. 5** — 1 point
+- **map 6557** — 1 point
+- **map 6587** — 1 point
+- **map 6849** — 1 point
 
 ## Special Skill
 

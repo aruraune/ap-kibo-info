@@ -12,7 +12,10 @@ JP 進化教団宣教師 · id `500555` · element Dark · tier 0 · race Specia
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 2 points
+- **Sprout Valley** — 2 points
+
+  <img src="../img/spawn/500555_100.jpg" width="480" alt="Sprout Valley">
+
 
 ## Special Skill
 

@@ -10,7 +10,10 @@ JP オータミット · id `500562` · element Earth · tier 0 · race Fantasy,
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 1 point
+- **Fleece City** — 1 point
+
+  <img src="../img/spawn/500562_101.jpg" width="480" alt="Fleece City">
+
 
 ## Special Skill
 

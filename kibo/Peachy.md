@@ -19,12 +19,15 @@ Variant name: Variant Peachy
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 18 points
-- Sprout Valley - Low — 8 points
-- Sprout Valley - Medium — 4 points
-- map 6857 — 2 points
-- Lampblack Mine: Upper — 1 point
-- map 6354 — 1 point
+- **Sprout Valley** — 18 points
+
+  <img src="../img/spawn/500156_100.jpg" width="480" alt="Sprout Valley">
+
+- **Sprout Valley - Low** — 8 points
+- **Sprout Valley - Medium** — 4 points
+- **map 6857** — 2 points
+- **Lampblack Mine: Upper** — 1 point
+- **map 6354** — 1 point
 
 ## Special Skill
 

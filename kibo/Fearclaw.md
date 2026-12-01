@@ -17,10 +17,13 @@ JP フィアーク · id `500815` · element Dark, Earth · tier 4 · race Fanta
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 11 points
-- map 6551 — 2 points
-- map 6557 — 2 points
-- map 6587 — 1 point
+- **Fleece City** — 11 points
+
+  <img src="../img/spawn/500815_101.jpg" width="480" alt="Fleece City">
+
+- **map 6551** — 2 points
+- **map 6557** — 2 points
+- **map 6587** — 1 point
 
 ## Special Skill
 

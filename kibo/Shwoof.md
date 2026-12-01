@@ -17,18 +17,21 @@ JP メーフィ · id `500599` · element Earth · tier 4 · race Unique, Beast 
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 12 points
-- map 62008 — 1 point
-- map 62010 — 1 point
-- Tutorial - Lily SR — 1 point
-- Tutorial - Symphoria SR — 1 point
-- Tutorial - Tushan Xiaoyu SSR — 1 point
-- map 6554 — 1 point
-- map 6574 — 1 point
-- map 6575 — 1 point
-- map 6576 — 1 point
-- map 6577 — 1 point
-- map 6587 — 1 point
+- **Fleece City** — 12 points
+
+  <img src="../img/spawn/500599_101.jpg" width="480" alt="Fleece City">
+
+- **map 62008** — 1 point
+- **map 62010** — 1 point
+- **Tutorial - Lily SR** — 1 point
+- **Tutorial - Symphoria SR** — 1 point
+- **Tutorial - Tushan Xiaoyu SSR** — 1 point
+- **map 6554** — 1 point
+- **map 6574** — 1 point
+- **map 6575** — 1 point
+- **map 6576** — 1 point
+- **map 6577** — 1 point
+- **map 6587** — 1 point
 
 ## Special Skill
 

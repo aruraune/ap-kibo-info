@@ -17,12 +17,15 @@ JP ブロン · id `500135` · element Earth · tier 4 · race Unique, Beast · 
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 10 points
-- Evergreen Ward Lv. 4 — 1 point
-- Rockwall Shield Lv. 3 — 1 point
-- Rockwall Shield Lv. 4 — 1 point
-- Rockwall Shield Lv. 5 — 1 point
-- map 6853 — 1 point
+- **Sprout Valley** — 10 points
+
+  <img src="../img/spawn/500135_100.jpg" width="480" alt="Sprout Valley">
+
+- **Evergreen Ward Lv. 4** — 1 point
+- **Rockwall Shield Lv. 3** — 1 point
+- **Rockwall Shield Lv. 4** — 1 point
+- **Rockwall Shield Lv. 5** — 1 point
+- **map 6853** — 1 point
 
 ## Special Skill
 

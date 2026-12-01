@@ -17,7 +17,10 @@ JP エレキカッター · id `500070` · element Lightning, Light · tier 6 ·
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 3 points
+- **Fleece City** — 3 points
+
+  <img src="../img/spawn/500070_101.jpg" width="480" alt="Fleece City">
+
 
 ## Special Skill
 

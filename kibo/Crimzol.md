@@ -17,16 +17,22 @@ JP クリムゾル · id `500140` · element Fire Attribute, Earth · tier 4 · 
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- map 901 — 3 points
-- map 933 — 3 points
-- map 6217 — 2 points
-- Sprout Valley — 1 point
-- Fleece City — 1 point
-- map 6345 — 1 point
-- map 6566 — 1 point
-- map 6587 — 1 point
-- map 673 — 1 point
-- map 942 — 1 point
+- **map 901** — 3 points
+- **map 933** — 3 points
+- **map 6217** — 2 points
+- **Sprout Valley** — 1 point
+
+  <img src="../img/spawn/500140_100.jpg" width="480" alt="Sprout Valley">
+
+- **Fleece City** — 1 point
+
+  <img src="../img/spawn/500140_101.jpg" width="480" alt="Fleece City">
+
+- **map 6345** — 1 point
+- **map 6566** — 1 point
+- **map 6587** — 1 point
+- **map 673** — 1 point
+- **map 942** — 1 point
 
 ## Special Skill
 

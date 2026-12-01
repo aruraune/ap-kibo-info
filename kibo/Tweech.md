@@ -17,10 +17,13 @@ JP ツイーチ · id `500605` · element Wind · tier 4 · race Unique, Feather
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 34 points
-- Tutorial - Cathbelle SR — 1 point
-- Tutorial - Morwyn SSR — 1 point
-- Tutorial - Mitty SR — 1 point
+- **Fleece City** — 34 points
+
+  <img src="../img/spawn/500605_101.jpg" width="480" alt="Fleece City">
+
+- **Tutorial - Cathbelle SR** — 1 point
+- **Tutorial - Morwyn SSR** — 1 point
+- **Tutorial - Mitty SR** — 1 point
 
 ## Special Skill
 

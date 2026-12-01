@@ -19,23 +19,29 @@ Variant name: 2147672626571264|2147672626571265|2147672626571266
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 30 points
-- map 644 — 2 points
-- Fleece City — 1 point
-- Bittercold Wall Lv. 3 — 1 point
-- Bittercold Wall Lv. 4 — 1 point
-- TBD 1 Lv. 5 — 1 point
-- "Deeper in the Forest" — 1 point
-- map 630 — 1 point
-- map 639 — 1 point
-- map 6561 — 1 point
-- map 6569 — 1 point
-- map 657 — 1 point
-- map 661 — 1 point
-- map 6843 — 1 point
-- map 6903 — 1 point
-- map 924 — 1 point
-- map 942 — 1 point
+- **Sprout Valley** — 30 points
+
+  <img src="../img/spawn/500044_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 644** — 2 points
+- **Fleece City** — 1 point
+
+  <img src="../img/spawn/500044_101.jpg" width="480" alt="Fleece City">
+
+- **Bittercold Wall Lv. 3** — 1 point
+- **Bittercold Wall Lv. 4** — 1 point
+- **TBD 1 Lv. 5** — 1 point
+- **"Deeper in the Forest"** — 1 point
+- **map 630** — 1 point
+- **map 639** — 1 point
+- **map 6561** — 1 point
+- **map 6569** — 1 point
+- **map 657** — 1 point
+- **map 661** — 1 point
+- **map 6843** — 1 point
+- **map 6903** — 1 point
+- **map 924** — 1 point
+- **map 942** — 1 point
 
 ## Special Skill
 

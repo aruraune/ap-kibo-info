@@ -17,7 +17,7 @@ JP テンペスト · id `500128` · element Wind · tier 1 · race Fantasy, Ele
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- map 6565 — 1 point
+- **map 6565** — 1 point
 
 ## Special Skill
 

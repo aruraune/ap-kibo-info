@@ -12,8 +12,11 @@ JP メイズキーパー · id `500234` · element Non-elemental · tier 0 · ra
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- map 6224 — 5 points
-- Fleece City — 3 points
+- **map 6224** — 5 points
+- **Fleece City** — 3 points
+
+  <img src="../img/spawn/500234_101.jpg" width="480" alt="Fleece City">
+
 
 ## World / fixed-slot skills
 

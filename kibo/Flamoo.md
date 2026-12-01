@@ -17,8 +17,14 @@ JP モーモ · id `500244` · element Fire Attribute · tier 5 · race Unique, 
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 5 points
-- Charlulu Village — 4 points
+- **Sprout Valley** — 5 points
+
+  <img src="../img/spawn/500244_100.jpg" width="480" alt="Sprout Valley">
+
+- **Charlulu Village** — 4 points
+
+  <img src="../img/spawn/500244_200.jpg" width="480" alt="Charlulu Village">
+
 
 ## Special Skill
 

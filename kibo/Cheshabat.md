@@ -17,17 +17,26 @@ JP チェシャバット · id `500181` · element Dark · tier 4 · race Fantas
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 4 points
-- Fleece City — 3 points
-- map 901 — 3 points
-- map 933 — 3 points
-- Charlulu Village — 2 points
-- TBD Lv. 2 — 1 point
-- TBD Lv. 3 — 1 point
-- map 6314 — 1 point
-- map 6557 — 1 point
-- map 6902 — 1 point
-- map 942 — 1 point
+- **Sprout Valley** — 4 points
+
+  <img src="../img/spawn/500181_100.jpg" width="480" alt="Sprout Valley">
+
+- **Fleece City** — 3 points
+
+  <img src="../img/spawn/500181_101.jpg" width="480" alt="Fleece City">
+
+- **map 901** — 3 points
+- **map 933** — 3 points
+- **Charlulu Village** — 2 points
+
+  <img src="../img/spawn/500181_200.jpg" width="480" alt="Charlulu Village">
+
+- **TBD Lv. 2** — 1 point
+- **TBD Lv. 3** — 1 point
+- **map 6314** — 1 point
+- **map 6557** — 1 point
+- **map 6902** — 1 point
+- **map 942** — 1 point
 
 ## Special Skill
 

@@ -12,14 +12,26 @@ JP キクギ · id `500754` · element Earth · tier 3 · race Unique, Beast · 
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 10 points
-- Charlulu Village — 8 points
-- Charlulu Village Mirror — 5 points
-- map 6209 — 5 points
-- Sprout Valley — 2 points
-- map 1001 — 1 point
-- Delivery Dash Dungeon 1-1 — 1 point
-- Delivery Dash Dungeon 2 — 1 point
+- **Fleece City** — 10 points
+
+  <img src="../img/spawn/500754_101.jpg" width="480" alt="Fleece City">
+
+- **Charlulu Village** — 8 points
+
+  <img src="../img/spawn/500754_200.jpg" width="480" alt="Charlulu Village">
+
+- **Charlulu Village Mirror** — 5 points
+
+  <img src="../img/spawn/500754_201.jpg" width="480" alt="Charlulu Village Mirror">
+
+- **map 6209** — 5 points
+- **Sprout Valley** — 2 points
+
+  <img src="../img/spawn/500754_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 1001** — 1 point
+- **Delivery Dash Dungeon 1-1** — 1 point
+- **Delivery Dash Dungeon 2** — 1 point
 
 ## Special Skill
 

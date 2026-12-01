@@ -19,20 +19,26 @@ Variant name: 2147676921538560|2147676921538561|2147676921538562
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 12 points
-- map 901 — 2 points
-- map 933 — 2 points
-- Charlulu Village — 1 point
-- TBD Lv. 4 — 1 point
-- Bittercold Wall Lv. 3 — 1 point
-- Bittercold Wall Lv. 4 — 1 point
-- TBD 1 Lv. 5 — 1 point
-- map 6339 — 1 point
-- map 637 — 1 point
-- map 639 — 1 point
-- map 6565 — 1 point
-- map 6843 — 1 point
-- map 942 — 1 point
+- **Sprout Valley** — 12 points
+
+  <img src="../img/spawn/500045_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 901** — 2 points
+- **map 933** — 2 points
+- **Charlulu Village** — 1 point
+
+  <img src="../img/spawn/500045_200.jpg" width="480" alt="Charlulu Village">
+
+- **TBD Lv. 4** — 1 point
+- **Bittercold Wall Lv. 3** — 1 point
+- **Bittercold Wall Lv. 4** — 1 point
+- **TBD 1 Lv. 5** — 1 point
+- **map 6339** — 1 point
+- **map 637** — 1 point
+- **map 639** — 1 point
+- **map 6565** — 1 point
+- **map 6843** — 1 point
+- **map 942** — 1 point
 
 ## Special Skill
 

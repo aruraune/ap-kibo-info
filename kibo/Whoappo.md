@@ -17,11 +17,14 @@ JP ホワッポ · id `500358` · element Wind, Wood Attribute · tier 4 · race
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 30 points
-- map 901 — 2 points
-- map 933 — 2 points
-- map 6557 — 1 point
-- map 6860 — 1 point
+- **Fleece City** — 30 points
+
+  <img src="../img/spawn/500358_101.jpg" width="480" alt="Fleece City">
+
+- **map 901** — 2 points
+- **map 933** — 2 points
+- **map 6557** — 1 point
+- **map 6860** — 1 point
 
 ## Special Skill
 

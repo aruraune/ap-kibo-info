@@ -17,14 +17,17 @@ JP サピーラス · id `500714` · element Ice, Earth · tier 4 · race Unique
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 10 points
-- Lampblack Mine: Upper — 2 points
-- map 6587 — 2 points
-- Bittercold Wall Lv. 5 — 1 point
-- map 6553 — 1 point
-- map 6816 — 1 point
-- map 6824 — 1 point
-- map 6858 — 1 point
+- **Fleece City** — 10 points
+
+  <img src="../img/spawn/500714_101.jpg" width="480" alt="Fleece City">
+
+- **Lampblack Mine: Upper** — 2 points
+- **map 6587** — 2 points
+- **Bittercold Wall Lv. 5** — 1 point
+- **map 6553** — 1 point
+- **map 6816** — 1 point
+- **map 6824** — 1 point
+- **map 6858** — 1 point
 
 ## Special Skill
 

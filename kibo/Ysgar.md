@@ -17,45 +17,54 @@ JP イースガル · id `500021` · element Ice · tier 4 · race Unique, Beast
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Charlulu Village — 2 points
-- map 6213 — 2 points
-- map 6345 — 2 points
-- map 6832 — 2 points
-- map 923 — 2 points
-- map 942 — 2 points
-- Sprout Valley — 1 point
-- Charlulu Village Mirror — 1 point
-- Rapids Ward Lv. 2 — 1 point
-- Rapids Ward Lv. 3 — 1 point
-- Rapids Ward Lv. 4 — 1 point
-- Bittercold Wall Lv. 2 — 1 point
-- Bittercold Wall Lv. 3 — 1 point
-- Bittercold Wall Lv. 4 — 1 point
-- Bittercold Wall Lv. 5 — 1 point
-- map 611 — 1 point
-- map 6209 — 1 point
-- map 6227 — 1 point
-- map 6327 — 1 point
-- map 6329 — 1 point
-- map 6351 — 1 point
-- map 6352 — 1 point
-- map 6355 — 1 point
-- map 6357 — 1 point
-- map 6362 — 1 point
-- map 647 — 1 point
-- map 655 — 1 point
-- map 6559 — 1 point
-- map 6567 — 1 point
-- map 662 — 1 point
-- map 663 — 1 point
-- map 667 — 1 point
-- map 6806 — 1 point
-- map 6810 — 1 point
-- map 6811 — 1 point
-- map 6813 — 1 point
-- map 6841 — 1 point
-- map 685 — 1 point
-- map 809 — 1 point
+- **Charlulu Village** — 2 points
+
+  <img src="../img/spawn/500021_200.jpg" width="480" alt="Charlulu Village">
+
+- **map 6213** — 2 points
+- **map 6345** — 2 points
+- **map 6832** — 2 points
+- **map 923** — 2 points
+- **map 942** — 2 points
+- **Sprout Valley** — 1 point
+
+  <img src="../img/spawn/500021_100.jpg" width="480" alt="Sprout Valley">
+
+- **Charlulu Village Mirror** — 1 point
+
+  <img src="../img/spawn/500021_201.jpg" width="480" alt="Charlulu Village Mirror">
+
+- **Rapids Ward Lv. 2** — 1 point
+- **Rapids Ward Lv. 3** — 1 point
+- **Rapids Ward Lv. 4** — 1 point
+- **Bittercold Wall Lv. 2** — 1 point
+- **Bittercold Wall Lv. 3** — 1 point
+- **Bittercold Wall Lv. 4** — 1 point
+- **Bittercold Wall Lv. 5** — 1 point
+- **map 611** — 1 point
+- **map 6209** — 1 point
+- **map 6227** — 1 point
+- **map 6327** — 1 point
+- **map 6329** — 1 point
+- **map 6351** — 1 point
+- **map 6352** — 1 point
+- **map 6355** — 1 point
+- **map 6357** — 1 point
+- **map 6362** — 1 point
+- **map 647** — 1 point
+- **map 655** — 1 point
+- **map 6559** — 1 point
+- **map 6567** — 1 point
+- **map 662** — 1 point
+- **map 663** — 1 point
+- **map 667** — 1 point
+- **map 6806** — 1 point
+- **map 6810** — 1 point
+- **map 6811** — 1 point
+- **map 6813** — 1 point
+- **map 6841** — 1 point
+- **map 685** — 1 point
+- **map 809** — 1 point
 
 ## Special Skill
 

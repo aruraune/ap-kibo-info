@@ -17,17 +17,20 @@ JP ワオッキー · id `500130` · element Lightning · tier 4 · race Unique,
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 23 points
-- map 6587 — 6 points
-- map 6808 — 2 points
-- Azure Thunder Boon Lv. 5 — 1 point
-- map 6336 — 1 point
-- map 6557 — 1 point
-- map 6581 — 1 point
-- map 6582 — 1 point
-- map 6827 — 1 point
-- map 942 — 1 point
-- Sprout Valley - Medium — 1 point
+- **Fleece City** — 23 points
+
+  <img src="../img/spawn/500130_101.jpg" width="480" alt="Fleece City">
+
+- **map 6587** — 6 points
+- **map 6808** — 2 points
+- **Azure Thunder Boon Lv. 5** — 1 point
+- **map 6336** — 1 point
+- **map 6557** — 1 point
+- **map 6581** — 1 point
+- **map 6582** — 1 point
+- **map 6827** — 1 point
+- **map 942** — 1 point
+- **Sprout Valley - Medium** — 1 point
 
 ## Special Skill
 

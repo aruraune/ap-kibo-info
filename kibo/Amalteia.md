@@ -12,12 +12,15 @@ JP アマルテイア · id `500364` · element Water Attribute, Light · tier 8
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 4 points
-- map 6855 — 1 point
-- map 6867 — 1 point
-- map 6902 — 1 point
-- map 901 — 1 point
-- map 933 — 1 point
+- **Fleece City** — 4 points
+
+  <img src="../img/spawn/500364_101.jpg" width="480" alt="Fleece City">
+
+- **map 6855** — 1 point
+- **map 6867** — 1 point
+- **map 6902** — 1 point
+- **map 901** — 1 point
+- **map 933** — 1 point
 
 ## Special Skill
 

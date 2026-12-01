@@ -12,8 +12,11 @@ JP モーキュン · id `500371` · element Wind · tier 3 · race Unique, Feat
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 22 points
-- Fleece Lord's Manor — 2 points
+- **Fleece City** — 22 points
+
+  <img src="../img/spawn/500371_101.jpg" width="480" alt="Fleece City">
+
+- **Fleece Lord's Manor** — 2 points
 
 ## Special Skill
 

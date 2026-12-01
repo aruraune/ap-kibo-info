@@ -17,14 +17,20 @@ JP スピークル · id `500367` · element Light · tier 3 · race Fantasy, Sp
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 12 points
-- Sprout Valley — 2 points
-- map 901 — 2 points
-- map 933 — 2 points
-- TBD Lv. 4 — 1 point
-- TBD Lv. 5 — 1 point
-- map 6563 — 1 point
-- map 6587 — 1 point
+- **Fleece City** — 12 points
+
+  <img src="../img/spawn/500367_101.jpg" width="480" alt="Fleece City">
+
+- **Sprout Valley** — 2 points
+
+  <img src="../img/spawn/500367_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 901** — 2 points
+- **map 933** — 2 points
+- **TBD Lv. 4** — 1 point
+- **TBD Lv. 5** — 1 point
+- **map 6563** — 1 point
+- **map 6587** — 1 point
 
 ## Special Skill
 

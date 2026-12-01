@@ -19,8 +19,11 @@ Variant name: 2147668331603968|2147668331603969|2147668331603970
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 12 points
-- map 942 — 1 point
+- **Sprout Valley** — 12 points
+
+  <img src="../img/spawn/500043_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 942** — 1 point
 
 ## Special Skill
 

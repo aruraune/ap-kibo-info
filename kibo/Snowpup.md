@@ -17,16 +17,28 @@ JP モフンガ · id `500020` · element Ice · tier 4 · race Unique, Beast ·
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- map 809 — 7 points
-- Charlulu Village — 6 points
-- map 6213 — 4 points
-- Sprout Valley — 3 points
-- Fleece City — 3 points
-- Charlulu Village Mirror — 3 points
-- map 6209 — 3 points
-- map 6227 — 1 point
-- map 923 — 1 point
-- map 942 — 1 point
+- **map 809** — 7 points
+- **Charlulu Village** — 6 points
+
+  <img src="../img/spawn/500020_200.jpg" width="480" alt="Charlulu Village">
+
+- **map 6213** — 4 points
+- **Sprout Valley** — 3 points
+
+  <img src="../img/spawn/500020_100.jpg" width="480" alt="Sprout Valley">
+
+- **Fleece City** — 3 points
+
+  <img src="../img/spawn/500020_101.jpg" width="480" alt="Fleece City">
+
+- **Charlulu Village Mirror** — 3 points
+
+  <img src="../img/spawn/500020_201.jpg" width="480" alt="Charlulu Village Mirror">
+
+- **map 6209** — 3 points
+- **map 6227** — 1 point
+- **map 923** — 1 point
+- **map 942** — 1 point
 
 ## Special Skill
 

@@ -17,17 +17,20 @@ JP チーキィ · id `500179` · element Dark · tier 4 · race Fantasy, Spirit
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- map 942 — 2 points
-- Fleece City — 1 point
-- Lampblack Mine: Upper — 1 point
-- map 6351 — 1 point
-- map 6360 — 1 point
-- map 6363 — 1 point
-- map 6377 — 1 point
-- map 6378 — 1 point
-- map 6552 — 1 point
-- map 6583 — 1 point
-- map 6584 — 1 point
+- **map 942** — 2 points
+- **Fleece City** — 1 point
+
+  <img src="../img/spawn/500179_101.jpg" width="480" alt="Fleece City">
+
+- **Lampblack Mine: Upper** — 1 point
+- **map 6351** — 1 point
+- **map 6360** — 1 point
+- **map 6363** — 1 point
+- **map 6377** — 1 point
+- **map 6378** — 1 point
+- **map 6552** — 1 point
+- **map 6583** — 1 point
+- **map 6584** — 1 point
 
 ## Special Skill
 

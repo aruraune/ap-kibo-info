@@ -17,19 +17,22 @@ JP フィーロック · id `500212` · element Fire Attribute · tier 5 · race
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 5 points
-- map 901 — 2 points
-- map 933 — 2 points
-- Blazing Ward Lv. 5 — 1 point
-- map 6331 — 1 point
-- map 6337 — 1 point
-- map 6349 — 1 point
-- map 646 — 1 point
-- map 6510 — 1 point
-- map 6569 — 1 point
-- map 659 — 1 point
-- map 670 — 1 point
-- map 6844 — 1 point
+- **Sprout Valley** — 5 points
+
+  <img src="../img/spawn/500212_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 901** — 2 points
+- **map 933** — 2 points
+- **Blazing Ward Lv. 5** — 1 point
+- **map 6331** — 1 point
+- **map 6337** — 1 point
+- **map 6349** — 1 point
+- **map 646** — 1 point
+- **map 6510** — 1 point
+- **map 6569** — 1 point
+- **map 659** — 1 point
+- **map 670** — 1 point
+- **map 6844** — 1 point
 
 ## Special Skill
 

@@ -19,23 +19,26 @@ Variant name: Variant Vespervamp
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 3 points
-- map 600 — 1 point
-- map 62139 — 1 point
-- map 6218 — 1 point
-- map 6310 — 1 point
-- map 6320 — 1 point
-- map 6323 — 1 point
-- map 6366 — 1 point
-- map 6369 — 1 point
-- map 6825 — 1 point
-- map 6835 — 1 point
-- map 6900 — 1 point
-- map 901 — 1 point
-- map 919 — 1 point
-- map 923 — 1 point
-- map 933 — 1 point
-- map 942 — 1 point
+- **Sprout Valley** — 3 points
+
+  <img src="../img/spawn/500360_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 600** — 1 point
+- **map 62139** — 1 point
+- **map 6218** — 1 point
+- **map 6310** — 1 point
+- **map 6320** — 1 point
+- **map 6323** — 1 point
+- **map 6366** — 1 point
+- **map 6369** — 1 point
+- **map 6825** — 1 point
+- **map 6835** — 1 point
+- **map 6900** — 1 point
+- **map 901** — 1 point
+- **map 919** — 1 point
+- **map 923** — 1 point
+- **map 933** — 1 point
+- **map 942** — 1 point
 
 ## Special Skill
 

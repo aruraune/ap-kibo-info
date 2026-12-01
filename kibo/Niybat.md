@@ -19,9 +19,12 @@ Variant name: Variant Niybat
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 7 points
-- map 6355 — 1 point
-- map 6559 — 1 point
+- **Sprout Valley** — 7 points
+
+  <img src="../img/spawn/500574_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 6355** — 1 point
+- **map 6559** — 1 point
 
 ## Special Skill
 

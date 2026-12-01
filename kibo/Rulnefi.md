@@ -17,16 +17,25 @@ JP ルルネフィ · id `500166` · element Lightning · tier 2 · race Fantasy
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 9 points
-- Charlulu Village — 3 points
-- Luruka's House — 2 points
-- map 901 — 2 points
-- map 933 — 2 points
-- Azure Thunder Boon Lv. 1 — 1 point
-- Azure Thunder Boon Lv. 2 — 1 point
-- Skyward Ward Lv. 2 — 1 point
-- Skyward Ward Lv. 3 — 1 point
-- map 672 — 1 point
+- **Sprout Valley** — 9 points
+
+  <img src="../img/spawn/500166_100.jpg" width="480" alt="Sprout Valley">
+
+- **Charlulu Village** — 3 points
+
+  <img src="../img/spawn/500166_200.jpg" width="480" alt="Charlulu Village">
+
+- **Luruka's House** — 2 points
+
+  <img src="../img/spawn/500166_251.jpg" width="480" alt="Luruka's House">
+
+- **map 901** — 2 points
+- **map 933** — 2 points
+- **Azure Thunder Boon Lv. 1** — 1 point
+- **Azure Thunder Boon Lv. 2** — 1 point
+- **Skyward Ward Lv. 2** — 1 point
+- **Skyward Ward Lv. 3** — 1 point
+- **map 672** — 1 point
 
 ## Special Skill
 

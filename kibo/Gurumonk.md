@@ -17,16 +17,19 @@ JP グルマンク · id `500131` · element Lightning · tier 4 · race Unique,
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- map 901 — 3 points
-- map 933 — 3 points
-- Fleece City — 2 points
-- Azure Thunder Boon Lv. 5 — 1 point
-- Tutorial - Peipei SSR2 — 1 point
-- Tutorial - Pengpeng SR — 1 point
-- Tutorial - Nono SR — 1 point
-- map 6587 — 1 point
-- map 6827 — 1 point
-- map 942 — 1 point
+- **map 901** — 3 points
+- **map 933** — 3 points
+- **Fleece City** — 2 points
+
+  <img src="../img/spawn/500131_101.jpg" width="480" alt="Fleece City">
+
+- **Azure Thunder Boon Lv. 5** — 1 point
+- **Tutorial - Peipei SSR2** — 1 point
+- **Tutorial - Pengpeng SR** — 1 point
+- **Tutorial - Nono SR** — 1 point
+- **map 6587** — 1 point
+- **map 6827** — 1 point
+- **map 942** — 1 point
 
 ## Special Skill
 

@@ -17,8 +17,14 @@ JP ボールモウ · id `500248` · element Lightning · tier 4 · race Unique,
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 17 points
-- Sprout Valley — 1 point
+- **Fleece City** — 17 points
+
+  <img src="../img/spawn/500248_101.jpg" width="480" alt="Fleece City">
+
+- **Sprout Valley** — 1 point
+
+  <img src="../img/spawn/500248_100.jpg" width="480" alt="Sprout Valley">
+
 
 ## Special Skill
 

@@ -17,10 +17,13 @@ JP ヴォルテスト · id `500175` · element Lightning · tier 1 · race Fant
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 3 points
-- map 6827 — 2 points
-- map 6336 — 1 point
-- map 672 — 1 point
+- **Sprout Valley** — 3 points
+
+  <img src="../img/spawn/500175_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 6827** — 2 points
+- **map 6336** — 1 point
+- **map 672** — 1 point
 
 ## Special Skill
 

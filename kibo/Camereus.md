@@ -14,19 +14,31 @@ Variant name: Variant Camereus
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 20 points
-- map 610 — 4 points
-- Sprout Valley - Medium — 4 points
-- Delivery Dash Dungeon 1-1 — 3 points
-- Delivery Dash Dungeon 2 — 3 points
-- Charlulu Village — 2 points
-- Charlulu Village Mirror — 2 points
-- map 6209 — 2 points
-- Sprout Valley - Low — 2 points
-- map 620 — 1 point
-- map 642 — 1 point
-- map 6902 — 1 point
-- Farm — 1 point
+- **Sprout Valley** — 20 points
+
+  <img src="../img/spawn/500035_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 610** — 4 points
+- **Sprout Valley - Medium** — 4 points
+- **Delivery Dash Dungeon 1-1** — 3 points
+- **Delivery Dash Dungeon 2** — 3 points
+- **Charlulu Village** — 2 points
+
+  <img src="../img/spawn/500035_200.jpg" width="480" alt="Charlulu Village">
+
+- **Charlulu Village Mirror** — 2 points
+
+  <img src="../img/spawn/500035_201.jpg" width="480" alt="Charlulu Village Mirror">
+
+- **map 6209** — 2 points
+- **Sprout Valley - Low** — 2 points
+- **map 620** — 1 point
+- **map 642** — 1 point
+- **map 6902** — 1 point
+- **Farm** — 1 point
+
+  <img src="../img/spawn/500035_701.jpg" width="480" alt="Farm">
+
 
 ## Special Skill
 

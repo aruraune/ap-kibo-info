@@ -12,12 +12,21 @@ JP ブルル · id `500091` · element Lightning, Earth · tier 5 · race Unique
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Charlulu Village — 7 points
-- Sprout Valley — 3 points
-- Charlulu Village Mirror — 2 points
-- Delivery Dash Dungeon 1-1 — 2 points
-- Delivery Dash Dungeon 2 — 2 points
-- map 6209 — 1 point
+- **Charlulu Village** — 7 points
+
+  <img src="../img/spawn/500091_200.jpg" width="480" alt="Charlulu Village">
+
+- **Sprout Valley** — 3 points
+
+  <img src="../img/spawn/500091_100.jpg" width="480" alt="Sprout Valley">
+
+- **Charlulu Village Mirror** — 2 points
+
+  <img src="../img/spawn/500091_201.jpg" width="480" alt="Charlulu Village Mirror">
+
+- **Delivery Dash Dungeon 1-1** — 2 points
+- **Delivery Dash Dungeon 2** — 2 points
+- **map 6209** — 1 point
 
 ## Special Skill
 

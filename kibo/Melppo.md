@@ -19,26 +19,35 @@ Variant name: Variant Melppo
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 12 points
-- Sprout Valley - Low — 7 points
-- map 610 — 5 points
-- Sprout Valley - Medium — 4 points
-- Lampblack Mine: Upper — 2 points
-- map 6217 — 2 points
-- map 640 — 2 points
-- Fleece City — 1 point
-- Charlulu Village Mirror — 1 point
-- Azure Thunder Boon Lv. 1 — 1 point
-- Azure Thunder Boon Lv. 2 — 1 point
-- Azure Thunder Boon Lv. 3 — 1 point
-- Blazing Ward Lv. 1 — 1 point
-- Blazing Ward Lv. 2 — 1 point
-- TBD 1 Lv. 2 — 1 point
-- TBD 1 Lv. 3 — 1 point
-- map 6209 — 1 point
-- map 635 — 1 point
-- map 642 — 1 point
-- map 643 — 1 point
+- **Sprout Valley** — 12 points
+
+  <img src="../img/spawn/500157_100.jpg" width="480" alt="Sprout Valley">
+
+- **Sprout Valley - Low** — 7 points
+- **map 610** — 5 points
+- **Sprout Valley - Medium** — 4 points
+- **Lampblack Mine: Upper** — 2 points
+- **map 6217** — 2 points
+- **map 640** — 2 points
+- **Fleece City** — 1 point
+
+  <img src="../img/spawn/500157_101.jpg" width="480" alt="Fleece City">
+
+- **Charlulu Village Mirror** — 1 point
+
+  <img src="../img/spawn/500157_201.jpg" width="480" alt="Charlulu Village Mirror">
+
+- **Azure Thunder Boon Lv. 1** — 1 point
+- **Azure Thunder Boon Lv. 2** — 1 point
+- **Azure Thunder Boon Lv. 3** — 1 point
+- **Blazing Ward Lv. 1** — 1 point
+- **Blazing Ward Lv. 2** — 1 point
+- **TBD 1 Lv. 2** — 1 point
+- **TBD 1 Lv. 3** — 1 point
+- **map 6209** — 1 point
+- **map 635** — 1 point
+- **map 642** — 1 point
+- **map 643** — 1 point
 
 ## Special Skill
 

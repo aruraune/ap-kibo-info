@@ -19,15 +19,27 @@ Variant name: Variant Airo
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 19 points
-- Fleece City — 10 points
-- Charlulu Village — 2 points
-- Charlulu Village Mirror — 2 points
-- map 6209 — 2 points
-- map 6805 — 1 point
-- map 6809 — 1 point
-- map 6812 — 1 point
-- map 942 — 1 point
+- **Sprout Valley** — 19 points
+
+  <img src="../img/spawn/500040_100.jpg" width="480" alt="Sprout Valley">
+
+- **Fleece City** — 10 points
+
+  <img src="../img/spawn/500040_101.jpg" width="480" alt="Fleece City">
+
+- **Charlulu Village** — 2 points
+
+  <img src="../img/spawn/500040_200.jpg" width="480" alt="Charlulu Village">
+
+- **Charlulu Village Mirror** — 2 points
+
+  <img src="../img/spawn/500040_201.jpg" width="480" alt="Charlulu Village Mirror">
+
+- **map 6209** — 2 points
+- **map 6805** — 1 point
+- **map 6809** — 1 point
+- **map 6812** — 1 point
+- **map 942** — 1 point
 
 ## Special Skill
 

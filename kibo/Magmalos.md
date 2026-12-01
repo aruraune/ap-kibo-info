@@ -17,12 +17,15 @@ JP マグマロス · id `500085` · element Fire Attribute, Earth · tier 4 · 
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 3 points
-- map 901 — 2 points
-- map 933 — 2 points
-- map 6565 — 1 point
-- map 6819 — 1 point
-- Sprout Valley - Medium — 1 point
+- **Sprout Valley** — 3 points
+
+  <img src="../img/spawn/500085_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 901** — 2 points
+- **map 933** — 2 points
+- **map 6565** — 1 point
+- **map 6819** — 1 point
+- **Sprout Valley - Medium** — 1 point
 
 ## Special Skill
 

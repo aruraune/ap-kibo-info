@@ -17,15 +17,18 @@ JP フレイムラーガ · id `500814` · element Fire Attribute, Earth · tier
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 1 point
-- map 6538 — 1 point
-- map 6574 — 1 point
-- map 6575 — 1 point
-- map 6576 — 1 point
-- map 6577 — 1 point
-- map 6822 — 1 point
-- map 901 — 1 point
-- map 933 — 1 point
+- **Fleece City** — 1 point
+
+  <img src="../img/spawn/500814_101.jpg" width="480" alt="Fleece City">
+
+- **map 6538** — 1 point
+- **map 6574** — 1 point
+- **map 6575** — 1 point
+- **map 6576** — 1 point
+- **map 6577** — 1 point
+- **map 6822** — 1 point
+- **map 901** — 1 point
+- **map 933** — 1 point
 
 ## Special Skill
 

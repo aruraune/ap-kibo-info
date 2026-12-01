@@ -12,8 +12,14 @@ JP 進化教団護教家 · id `500554` · element Dark · tier 0 · race Specia
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 2 points
-- Fleece City — 1 point
+- **Sprout Valley** — 2 points
+
+  <img src="../img/spawn/500554_100.jpg" width="480" alt="Sprout Valley">
+
+- **Fleece City** — 1 point
+
+  <img src="../img/spawn/500554_101.jpg" width="480" alt="Fleece City">
+
 
 ## Special Skill
 

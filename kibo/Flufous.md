@@ -17,7 +17,10 @@ JP フルーフォウス · id `500249` · element Lightning · tier 4 · race U
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 5 points
+- **Fleece City** — 5 points
+
+  <img src="../img/spawn/500249_101.jpg" width="480" alt="Fleece City">
+
 
 ## Special Skill
 

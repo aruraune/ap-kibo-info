@@ -17,13 +17,19 @@ JP アイシエル · id `500115` · element Ice · tier 1 · race Fantasy, Elem
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 11 points
-- Sprout Valley - Medium — 8 points
-- Sprout Valley - Low — 3 points
-- Fleece City — 1 point
-- map 675 — 1 point
-- map 6805 — 1 point
-- map 6809 — 1 point
+- **Sprout Valley** — 11 points
+
+  <img src="../img/spawn/500115_100.jpg" width="480" alt="Sprout Valley">
+
+- **Sprout Valley - Medium** — 8 points
+- **Sprout Valley - Low** — 3 points
+- **Fleece City** — 1 point
+
+  <img src="../img/spawn/500115_101.jpg" width="480" alt="Fleece City">
+
+- **map 675** — 1 point
+- **map 6805** — 1 point
+- **map 6809** — 1 point
 
 ## Special Skill
 

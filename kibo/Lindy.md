@@ -17,12 +17,15 @@ JP リンディ · id `500517` · element Wood Attribute · tier 5 · race Fanta
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 14 points
-- map 6584 — 2 points
-- Evergreen Ward Lv. 5 — 1 point
-- Rapids Ward Lv. 5 — 1 point
-- TBD 2 Lv. 5 — 1 point
-- map 6587 — 1 point
+- **Fleece City** — 14 points
+
+  <img src="../img/spawn/500517_101.jpg" width="480" alt="Fleece City">
+
+- **map 6584** — 2 points
+- **Evergreen Ward Lv. 5** — 1 point
+- **Rapids Ward Lv. 5** — 1 point
+- **TBD 2 Lv. 5** — 1 point
+- **map 6587** — 1 point
 
 ## Special Skill
 

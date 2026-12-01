@@ -17,10 +17,13 @@ JP シュラーク · id `500353` · element Wind · tier 4 · race Unique, Feat
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 7 points
-- map 6560 — 1 point
-- map 6568 — 1 point
-- map 672 — 1 point
+- **Sprout Valley** — 7 points
+
+  <img src="../img/spawn/500353_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 6560** — 1 point
+- **map 6568** — 1 point
+- **map 672** — 1 point
 
 ## Special Skill
 

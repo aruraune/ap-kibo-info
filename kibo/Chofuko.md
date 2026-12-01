@@ -17,13 +17,16 @@ JP チョフコ · id `500812` · element Fire Attribute, Earth · tier 5 · rac
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 4 points
-- map 6572 — 2 points
-- map 6587 — 2 points
-- map 6557 — 1 point
-- map 6570 — 1 point
-- map 6571 — 1 point
-- map 6573 — 1 point
+- **Fleece City** — 4 points
+
+  <img src="../img/spawn/500812_101.jpg" width="480" alt="Fleece City">
+
+- **map 6572** — 2 points
+- **map 6587** — 2 points
+- **map 6557** — 1 point
+- **map 6570** — 1 point
+- **map 6571** — 1 point
+- **map 6573** — 1 point
 
 ## Special Skill
 

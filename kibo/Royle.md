@@ -12,7 +12,10 @@ JP ロイレー · id `500309` · element Light · tier 5 · race Unique, Beast 
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 4 points
+- **Fleece City** — 4 points
+
+  <img src="../img/spawn/500309_101.jpg" width="480" alt="Fleece City">
+
 
 ## Special Skill
 

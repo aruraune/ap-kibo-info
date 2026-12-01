@@ -17,8 +17,8 @@ JP 憤怨坊 · id `500320` · element Dark, Fire Attribute · tier 5 · race Fa
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Tutorial - Lan Xiangzi SR — 1 point
-- map 6309 — 1 point
+- **Tutorial - Lan Xiangzi SR** — 1 point
+- **map 6309** — 1 point
 
 ## Special Skill
 

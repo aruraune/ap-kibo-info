@@ -17,12 +17,15 @@ JP ティーガ · id `500255` · element Ice · tier 5 · race Unique, Beast ·
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 10 points
-- map 6355 — 1 point
-- map 6557 — 1 point
-- map 6578 — 1 point
-- map 6587 — 1 point
-- map 6868 — 1 point
+- **Fleece City** — 10 points
+
+  <img src="../img/spawn/500255_101.jpg" width="480" alt="Fleece City">
+
+- **map 6355** — 1 point
+- **map 6557** — 1 point
+- **map 6578** — 1 point
+- **map 6587** — 1 point
+- **map 6868** — 1 point
 
 ## Special Skill
 

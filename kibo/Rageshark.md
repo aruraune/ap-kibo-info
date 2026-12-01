@@ -17,13 +17,16 @@ JP レイジャーク · id `500294` · element Water Attribute, Fire Attribute 
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 9 points
-- map 6587 — 4 points
-- map 6328 — 1 point
-- map 6557 — 1 point
-- map 6579 — 1 point
-- map 6580 — 1 point
-- map 6823 — 1 point
+- **Fleece City** — 9 points
+
+  <img src="../img/spawn/500294_101.jpg" width="480" alt="Fleece City">
+
+- **map 6587** — 4 points
+- **map 6328** — 1 point
+- **map 6557** — 1 point
+- **map 6579** — 1 point
+- **map 6580** — 1 point
+- **map 6823** — 1 point
 
 ## Special Skill
 

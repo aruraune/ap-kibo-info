@@ -17,14 +17,17 @@ JP キラミィ · id `500117` · element Light · tier 4 · race Unique, Beast 
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 5 points
-- map 6587 — 2 points
-- TBD Lv. 5 — 1 point
-- map 6570 — 1 point
-- map 6571 — 1 point
-- map 6572 — 1 point
-- map 6573 — 1 point
-- map 6861 — 1 point
+- **Fleece City** — 5 points
+
+  <img src="../img/spawn/500117_101.jpg" width="480" alt="Fleece City">
+
+- **map 6587** — 2 points
+- **TBD Lv. 5** — 1 point
+- **map 6570** — 1 point
+- **map 6571** — 1 point
+- **map 6572** — 1 point
+- **map 6573** — 1 point
+- **map 6861** — 1 point
 
 ## Special Skill
 

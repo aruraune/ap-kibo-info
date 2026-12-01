@@ -17,15 +17,18 @@ JP モーニャ · id `500214` · element Fire Attribute · tier 5 · race Uniqu
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 6 points
-- Azure Thunder Boon Lv. 4 — 1 point
-- Blazing Ward Lv. 3 — 1 point
-- Blazing Ward Lv. 4 — 1 point
-- Blazing Ward Lv. 5 — 1 point
-- TBD 1 Lv. 4 — 1 point
-- TBD 1 Lv. 5 — 1 point
-- map 901 — 1 point
-- map 933 — 1 point
+- **Fleece City** — 6 points
+
+  <img src="../img/spawn/500214_101.jpg" width="480" alt="Fleece City">
+
+- **Azure Thunder Boon Lv. 4** — 1 point
+- **Blazing Ward Lv. 3** — 1 point
+- **Blazing Ward Lv. 4** — 1 point
+- **Blazing Ward Lv. 5** — 1 point
+- **TBD 1 Lv. 4** — 1 point
+- **TBD 1 Lv. 5** — 1 point
+- **map 901** — 1 point
+- **map 933** — 1 point
 
 ## Special Skill
 

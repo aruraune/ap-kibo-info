@@ -10,9 +10,15 @@ JP ディディ · id `500182` · element Earth · tier 0 · race Fantasy, Eleme
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Charlulu Village — 3 points
-- Charlulu Village Mirror — 1 point
-- map 6209 — 1 point
+- **Charlulu Village** — 3 points
+
+  <img src="../img/spawn/500182_200.jpg" width="480" alt="Charlulu Village">
+
+- **Charlulu Village Mirror** — 1 point
+
+  <img src="../img/spawn/500182_201.jpg" width="480" alt="Charlulu Village Mirror">
+
+- **map 6209** — 1 point
 
 ## World / fixed-slot skills
 

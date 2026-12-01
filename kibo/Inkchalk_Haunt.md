@@ -17,10 +17,13 @@ JP 黒白無安 · id `500558` · element Dark · tier 4 · race Fantasy, Spirit
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 2 points
-- Tutorial - Lan Xiangzi SR — 1 point
-- map 901 — 1 point
-- map 933 — 1 point
+- **Fleece City** — 2 points
+
+  <img src="../img/spawn/500558_101.jpg" width="480" alt="Fleece City">
+
+- **Tutorial - Lan Xiangzi SR** — 1 point
+- **map 901** — 1 point
+- **map 933** — 1 point
 
 ## Special Skill
 

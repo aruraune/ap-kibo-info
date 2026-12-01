@@ -17,18 +17,24 @@ JP フログーレ · id `500369` · element Wind, Lightning · tier 4 · race U
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 38 points
-- Sprout Valley — 15 points
-- map 6587 — 3 points
-- Skyward Ward Lv. 5 — 1 point
-- map 648 — 1 point
-- map 6557 — 1 point
-- map 6570 — 1 point
-- map 6571 — 1 point
-- map 6572 — 1 point
-- map 6573 — 1 point
-- map 6815 — 1 point
-- map 6823 — 1 point
+- **Fleece City** — 38 points
+
+  <img src="../img/spawn/500369_101.jpg" width="480" alt="Fleece City">
+
+- **Sprout Valley** — 15 points
+
+  <img src="../img/spawn/500369_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 6587** — 3 points
+- **Skyward Ward Lv. 5** — 1 point
+- **map 648** — 1 point
+- **map 6557** — 1 point
+- **map 6570** — 1 point
+- **map 6571** — 1 point
+- **map 6572** — 1 point
+- **map 6573** — 1 point
+- **map 6815** — 1 point
+- **map 6823** — 1 point
 
 ## Special Skill
 

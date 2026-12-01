@@ -17,15 +17,21 @@ JP ドロゲコ · id `500095` · element Dark · tier 3 · race Unique, Molt ·
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 8 points
-- Fleece City — 5 points
-- TBD Lv. 3 — 1 point
-- map 6300 — 1 point
-- map 6314 — 1 point
-- map 6324 — 1 point
-- map 6343 — 1 point
-- map 6561 — 1 point
-- map 662 — 1 point
+- **Sprout Valley** — 8 points
+
+  <img src="../img/spawn/500095_100.jpg" width="480" alt="Sprout Valley">
+
+- **Fleece City** — 5 points
+
+  <img src="../img/spawn/500095_101.jpg" width="480" alt="Fleece City">
+
+- **TBD Lv. 3** — 1 point
+- **map 6300** — 1 point
+- **map 6314** — 1 point
+- **map 6324** — 1 point
+- **map 6343** — 1 point
+- **map 6561** — 1 point
+- **map 662** — 1 point
 
 ## Special Skill
 

@@ -19,13 +19,16 @@ Variant name: Variant Kukulk
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 2 points
-- map 901 — 2 points
-- map 933 — 2 points
-- Tutorial - Metsa SSR — 1 point
-- Tutorial - Cathbelle SR — 1 point
-- map 6302 — 1 point
-- map 942 — 1 point
+- **Sprout Valley** — 2 points
+
+  <img src="../img/spawn/500306_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 901** — 2 points
+- **map 933** — 2 points
+- **Tutorial - Metsa SSR** — 1 point
+- **Tutorial - Cathbelle SR** — 1 point
+- **map 6302** — 1 point
+- **map 942** — 1 point
 
 ## Special Skill
 

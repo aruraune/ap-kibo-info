@@ -17,13 +17,16 @@ JP オータミット · id `500470` · element Earth · tier 4 · race Fantasy,
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 24 points
-- Rockwall Shield Lv. 5 — 1 point
-- map 6359 — 1 point
-- map 6557 — 1 point
-- map 6833 — 1 point
-- map 901 — 1 point
-- map 933 — 1 point
+- **Fleece City** — 24 points
+
+  <img src="../img/spawn/500470_101.jpg" width="480" alt="Fleece City">
+
+- **Rockwall Shield Lv. 5** — 1 point
+- **map 6359** — 1 point
+- **map 6557** — 1 point
+- **map 6833** — 1 point
+- **map 901** — 1 point
+- **map 933** — 1 point
 
 ## Special Skill
 

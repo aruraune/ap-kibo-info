@@ -19,8 +19,11 @@ Variant name: Variant Batty
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 6 points
-- map 6566 — 1 point
+- **Sprout Valley** — 6 points
+
+  <img src="../img/spawn/500573_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 6566** — 1 point
 
 ## Special Skill
 

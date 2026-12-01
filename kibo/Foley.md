@@ -17,11 +17,14 @@ JP フォーリー · id `500518` · element Wood Attribute · tier 5 · race Fa
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 9 points
-- Evergreen Ward Lv. 5 — 1 point
-- map 6821 — 1 point
-- map 901 — 1 point
-- map 933 — 1 point
+- **Fleece City** — 9 points
+
+  <img src="../img/spawn/500518_101.jpg" width="480" alt="Fleece City">
+
+- **Evergreen Ward Lv. 5** — 1 point
+- **map 6821** — 1 point
+- **map 901** — 1 point
+- **map 933** — 1 point
 
 ## Special Skill
 

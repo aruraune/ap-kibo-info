@@ -17,28 +17,40 @@ JP アルマロ · id `500084` · element Fire Attribute, Earth · tier 4 · rac
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 8 points
-- Charlulu Village — 4 points
-- map 643 — 2 points
-- map 1109 — 1 point
-- Charlulu Village Mirror — 1 point
-- map 204 — 1 point
-- Chief's House — 1 point
-- map 631 — 1 point
-- map 6335 — 1 point
-- map 6338 — 1 point
-- map 6347 — 1 point
-- map 6358 — 1 point
-- map 6360 — 1 point
-- map 645 — 1 point
-- map 6515 — 1 point
-- map 654 — 1 point
-- map 656 — 1 point
-- map 666 — 1 point
-- map 669 — 1 point
-- map 6901 — 1 point
-- map 6905 — 1 point
-- Sprout Valley - Medium — 1 point
+- **Sprout Valley** — 8 points
+
+  <img src="../img/spawn/500084_100.jpg" width="480" alt="Sprout Valley">
+
+- **Charlulu Village** — 4 points
+
+  <img src="../img/spawn/500084_200.jpg" width="480" alt="Charlulu Village">
+
+- **map 643** — 2 points
+- **map 1109** — 1 point
+- **Charlulu Village Mirror** — 1 point
+
+  <img src="../img/spawn/500084_201.jpg" width="480" alt="Charlulu Village Mirror">
+
+- **map 204** — 1 point
+- **Chief's House** — 1 point
+
+  <img src="../img/spawn/500084_250.jpg" width="480" alt="Chief's House">
+
+- **map 631** — 1 point
+- **map 6335** — 1 point
+- **map 6338** — 1 point
+- **map 6347** — 1 point
+- **map 6358** — 1 point
+- **map 6360** — 1 point
+- **map 645** — 1 point
+- **map 6515** — 1 point
+- **map 654** — 1 point
+- **map 656** — 1 point
+- **map 666** — 1 point
+- **map 669** — 1 point
+- **map 6901** — 1 point
+- **map 6905** — 1 point
+- **Sprout Valley - Medium** — 1 point
 
 ## Special Skill
 

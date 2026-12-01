@@ -17,8 +17,8 @@ JP タウリック · id `500246` · element Fire Attribute · tier 5 · race Un
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- map 901 — 1 point
-- map 933 — 1 point
+- **map 901** — 1 point
+- **map 933** — 1 point
 
 ## Special Skill
 

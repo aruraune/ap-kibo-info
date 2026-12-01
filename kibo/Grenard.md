@@ -17,10 +17,13 @@ JP グレナード · id `500420` · element Wood Attribute, Earth · tier 5 · 
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 11 points
-- map 6577 — 2 points
-- map 6587 — 2 points
-- map 6358 — 1 point
+- **Fleece City** — 11 points
+
+  <img src="../img/spawn/500420_101.jpg" width="480" alt="Fleece City">
+
+- **map 6577** — 2 points
+- **map 6587** — 2 points
+- **map 6358** — 1 point
 
 ## Special Skill
 

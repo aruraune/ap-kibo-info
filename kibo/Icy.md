@@ -17,10 +17,13 @@ JP アイシィ · id `500114` · element Ice · tier 1 · race Fantasy, Element
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 6 points
-- Sprout Valley - Low — 2 points
-- Sprout Valley - Medium — 2 points
-- map 6562 — 1 point
+- **Sprout Valley** — 6 points
+
+  <img src="../img/spawn/500114_100.jpg" width="480" alt="Sprout Valley">
+
+- **Sprout Valley - Low** — 2 points
+- **Sprout Valley - Medium** — 2 points
+- **map 6562** — 1 point
 
 ## Special Skill
 

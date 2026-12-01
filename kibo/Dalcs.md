@@ -12,11 +12,17 @@ JP ダルク · id `500063` · element Dark · tier 0 · race Common · role
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 14 points
-- map 841 — 9 points
-- Fleece City — 6 points
-- map 3000 — 4 points
-- map 3010 — 1 point
+- **Sprout Valley** — 14 points
+
+  <img src="../img/spawn/500063_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 841** — 9 points
+- **Fleece City** — 6 points
+
+  <img src="../img/spawn/500063_101.jpg" width="480" alt="Fleece City">
+
+- **map 3000** — 4 points
+- **map 3010** — 1 point
 
 ## World / fixed-slot skills
 

@@ -17,10 +17,13 @@ JP ホーミーロウ · id `500606` · element Wind · tier 4 · race Unique, F
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 27 points
-- map 6332 — 1 point
-- map 901 — 1 point
-- map 933 — 1 point
+- **Fleece City** — 27 points
+
+  <img src="../img/spawn/500606_101.jpg" width="480" alt="Fleece City">
+
+- **map 6332** — 1 point
+- **map 901** — 1 point
+- **map 933** — 1 point
 
 ## Special Skill
 

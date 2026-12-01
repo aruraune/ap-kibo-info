@@ -17,16 +17,16 @@ JP フローゼスト · id `500116` · element Ice · tier 1 · race Fantasy, E
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley - Medium — 6 points
-- map 6812 — 2 points
-- map 6830 — 2 points
-- map 6841 — 2 points
-- map 6858 — 2 points
-- map 6567 — 1 point
-- map 6809 — 1 point
-- map 6817 — 1 point
-- map 6821 — 1 point
-- Sprout Valley - Low — 1 point
+- **Sprout Valley - Medium** — 6 points
+- **map 6812** — 2 points
+- **map 6830** — 2 points
+- **map 6841** — 2 points
+- **map 6858** — 2 points
+- **map 6567** — 1 point
+- **map 6809** — 1 point
+- **map 6817** — 1 point
+- **map 6821** — 1 point
+- **Sprout Valley - Low** — 1 point
 
 ## Special Skill
 

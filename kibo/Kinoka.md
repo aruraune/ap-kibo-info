@@ -17,10 +17,16 @@ JP キノカ · id `500207` · element Wood Attribute · tier 4 · race Unique, 
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 17 points
-- Fleece City — 15 points
-- map 901 — 1 point
-- map 933 — 1 point
+- **Sprout Valley** — 17 points
+
+  <img src="../img/spawn/500207_100.jpg" width="480" alt="Sprout Valley">
+
+- **Fleece City** — 15 points
+
+  <img src="../img/spawn/500207_101.jpg" width="480" alt="Fleece City">
+
+- **map 901** — 1 point
+- **map 933** — 1 point
 
 ## Special Skill
 

@@ -17,24 +17,27 @@ JP レオバーンド · id `500216` · element Fire Attribute · tier 5 · race
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 11 points
-- map 901 — 3 points
-- map 933 — 3 points
-- Azure Thunder Boon Lv. 4 — 1 point
-- Blazing Ward Lv. 3 — 1 point
-- Blazing Ward Lv. 4 — 1 point
-- Blazing Ward Lv. 5 — 1 point
-- TBD 1 Lv. 4 — 1 point
-- TBD 1 Lv. 5 — 1 point
-- map 6312 — 1 point
-- map 6314 — 1 point
-- map 6322 — 1 point
-- map 6557 — 1 point
-- map 6807 — 1 point
-- map 6814 — 1 point
-- map 6836 — 1 point
-- map 6902 — 1 point
-- map 942 — 1 point
+- **Fleece City** — 11 points
+
+  <img src="../img/spawn/500216_101.jpg" width="480" alt="Fleece City">
+
+- **map 901** — 3 points
+- **map 933** — 3 points
+- **Azure Thunder Boon Lv. 4** — 1 point
+- **Blazing Ward Lv. 3** — 1 point
+- **Blazing Ward Lv. 4** — 1 point
+- **Blazing Ward Lv. 5** — 1 point
+- **TBD 1 Lv. 4** — 1 point
+- **TBD 1 Lv. 5** — 1 point
+- **map 6312** — 1 point
+- **map 6314** — 1 point
+- **map 6322** — 1 point
+- **map 6557** — 1 point
+- **map 6807** — 1 point
+- **map 6814** — 1 point
+- **map 6836** — 1 point
+- **map 6902** — 1 point
+- **map 942** — 1 point
 
 ## Special Skill
 

@@ -17,13 +17,16 @@ JP ルリィフ · id `500165` · element Lightning · tier 2 · race Fantasy, S
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 4 points
-- Azure Thunder Boon Lv. 1 — 1 point
-- Azure Thunder Boon Lv. 2 — 1 point
-- Skyward Ward Lv. 2 — 1 point
-- Skyward Ward Lv. 3 — 1 point
-- map 6339 — 1 point
-- map 667 — 1 point
+- **Sprout Valley** — 4 points
+
+  <img src="../img/spawn/500165_100.jpg" width="480" alt="Sprout Valley">
+
+- **Azure Thunder Boon Lv. 1** — 1 point
+- **Azure Thunder Boon Lv. 2** — 1 point
+- **Skyward Ward Lv. 2** — 1 point
+- **Skyward Ward Lv. 3** — 1 point
+- **map 6339** — 1 point
+- **map 667** — 1 point
 
 ## Special Skill
 

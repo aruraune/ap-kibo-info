@@ -19,13 +19,16 @@ Variant name: Variant Gadori
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 10 points
-- map 942 — 2 points
-- map 6300 — 1 point
-- map 6314 — 1 point
-- map 6326 — 1 point
-- map 6352 — 1 point
-- map 6856 — 1 point
+- **Sprout Valley** — 10 points
+
+  <img src="../img/spawn/500133_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 942** — 2 points
+- **map 6300** — 1 point
+- **map 6314** — 1 point
+- **map 6326** — 1 point
+- **map 6352** — 1 point
+- **map 6856** — 1 point
 
 ## Special Skill
 

@@ -17,7 +17,10 @@ JP イエローダ · id `500932` · element Light · tier 5 · race Unique, Fea
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 6 points
+- **Sprout Valley** — 6 points
+
+  <img src="../img/spawn/500932_100.jpg" width="480" alt="Sprout Valley">
+
 
 ## Special Skill
 

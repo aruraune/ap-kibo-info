@@ -17,12 +17,18 @@ JP スウィーガ · id `500092` · element Wind · tier 3 · race Unique, Beas
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 6 points
-- Fleece City — 2 points
-- map 1500 — 2 points
-- Sprout Valley - Low — 2 points
-- map 6560 — 1 point
-- map 6562 — 1 point
+- **Sprout Valley** — 6 points
+
+  <img src="../img/spawn/500092_100.jpg" width="480" alt="Sprout Valley">
+
+- **Fleece City** — 2 points
+
+  <img src="../img/spawn/500092_101.jpg" width="480" alt="Fleece City">
+
+- **map 1500** — 2 points
+- **Sprout Valley - Low** — 2 points
+- **map 6560** — 1 point
+- **map 6562** — 1 point
 
 ## Special Skill
 

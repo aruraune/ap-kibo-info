@@ -19,24 +19,27 @@ Variant name: 2148278216960000|2148278216960001|2148278216960002
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 8 points
-- map 996 — 2 points
-- map 610 — 1 point
-- map 62139 — 1 point
-- map 6218 — 1 point
-- map 6306 — 1 point
-- map 6320 — 1 point
-- map 6330 — 1 point
-- map 6366 — 1 point
-- map 639 — 1 point
-- map 641 — 1 point
-- map 658 — 1 point
-- map 6852 — 1 point
-- map 6869 — 1 point
-- map 6900 — 1 point
-- map 901 — 1 point
-- map 919 — 1 point
-- map 933 — 1 point
+- **Sprout Valley** — 8 points
+
+  <img src="../img/spawn/500185_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 996** — 2 points
+- **map 610** — 1 point
+- **map 62139** — 1 point
+- **map 6218** — 1 point
+- **map 6306** — 1 point
+- **map 6320** — 1 point
+- **map 6330** — 1 point
+- **map 6366** — 1 point
+- **map 639** — 1 point
+- **map 641** — 1 point
+- **map 658** — 1 point
+- **map 6852** — 1 point
+- **map 6869** — 1 point
+- **map 6900** — 1 point
+- **map 901** — 1 point
+- **map 919** — 1 point
+- **map 933** — 1 point
 
 ## Special Skill
 

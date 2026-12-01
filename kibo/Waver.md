@@ -17,7 +17,7 @@ JP ウェイバー · id `500262` · element Water Attribute · tier 5 · race U
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- map 666 — 1 point
+- **map 666** — 1 point
 
 ## Special Skill
 

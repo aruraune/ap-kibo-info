@@ -12,7 +12,10 @@ JP シークリッド · id `500359` · element Fire Attribute · tier 0 · race
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 1 point
+- **Sprout Valley** — 1 point
+
+  <img src="../img/spawn/500359_100.jpg" width="480" alt="Sprout Valley">
+
 
 ## Special Skill
 

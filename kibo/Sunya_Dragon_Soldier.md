@@ -12,7 +12,7 @@ JP スーニヤ竜兵 · id `500629` · element Dark · tier 0 · race Common ·
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- map 6228 — 2 points
+- **map 6228** — 2 points
 
 ## World / fixed-slot skills
 

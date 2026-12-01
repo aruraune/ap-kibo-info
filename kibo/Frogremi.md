@@ -17,21 +17,27 @@ JP フログレーミ · id `500370` · element Wind, Lightning · tier 4 · rac
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 7 points
-- map 901 — 3 points
-- map 933 — 3 points
-- Sprout Valley — 1 point
-- Skyward Ward Lv. 5 — 1 point
-- map 62139 — 1 point
-- map 6346 — 1 point
-- map 6373 — 1 point
-- map 6520 — 1 point
-- map 653 — 1 point
-- map 6572 — 1 point
-- map 6587 — 1 point
-- map 665 — 1 point
-- map 668 — 1 point
-- map 679 — 1 point
+- **Fleece City** — 7 points
+
+  <img src="../img/spawn/500370_101.jpg" width="480" alt="Fleece City">
+
+- **map 901** — 3 points
+- **map 933** — 3 points
+- **Sprout Valley** — 1 point
+
+  <img src="../img/spawn/500370_100.jpg" width="480" alt="Sprout Valley">
+
+- **Skyward Ward Lv. 5** — 1 point
+- **map 62139** — 1 point
+- **map 6346** — 1 point
+- **map 6373** — 1 point
+- **map 6520** — 1 point
+- **map 653** — 1 point
+- **map 6572** — 1 point
+- **map 6587** — 1 point
+- **map 665** — 1 point
+- **map 668** — 1 point
+- **map 679** — 1 point
 
 ## Special Skill
 

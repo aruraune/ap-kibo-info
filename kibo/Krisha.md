@@ -12,13 +12,16 @@ JP セレーシャ · id `500537` · element Wood Attribute, Light · tier 8 · 
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 1 point
-- map 6220 — 1 point
-- map 6376 — 1 point
-- map 6854 — 1 point
-- map 6903 — 1 point
-- map 901 — 1 point
-- map 933 — 1 point
+- **Fleece City** — 1 point
+
+  <img src="../img/spawn/500537_101.jpg" width="480" alt="Fleece City">
+
+- **map 6220** — 1 point
+- **map 6376** — 1 point
+- **map 6854** — 1 point
+- **map 6903** — 1 point
+- **map 901** — 1 point
+- **map 933** — 1 point
 
 ## Special Skill
 

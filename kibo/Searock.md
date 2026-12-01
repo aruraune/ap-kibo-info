@@ -17,15 +17,18 @@ JP シーロック · id `500098` · element Water Attribute · tier 5 · race F
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 6 points
-- map 901 — 3 points
-- map 933 — 3 points
-- map 6217 — 2 points
-- map 942 — 2 points
-- Rapids Ward Lv. 5 — 1 point
-- TBD 2 Lv. 5 — 1 point
-- map 652 — 1 point
-- map 6557 — 1 point
+- **Fleece City** — 6 points
+
+  <img src="../img/spawn/500098_101.jpg" width="480" alt="Fleece City">
+
+- **map 901** — 3 points
+- **map 933** — 3 points
+- **map 6217** — 2 points
+- **map 942** — 2 points
+- **Rapids Ward Lv. 5** — 1 point
+- **TBD 2 Lv. 5** — 1 point
+- **map 652** — 1 point
+- **map 6557** — 1 point
 
 ## Special Skill
 

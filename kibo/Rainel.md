@@ -19,16 +19,28 @@ Variant name: Variant Rainel
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 18 points
-- Sprout Valley - Medium — 8 points
-- Sprout Valley - Low — 6 points
-- Fleece City — 4 points
-- Uncharted Woodland — 2 points
-- Charlulu Village — 2 points
-- map 1104 — 1 point
-- map 6350 — 1 point
-- map 655 — 1 point
-- map 902 — 1 point
+- **Sprout Valley** — 18 points
+
+  <img src="../img/spawn/500003_100.jpg" width="480" alt="Sprout Valley">
+
+- **Sprout Valley - Medium** — 8 points
+- **Sprout Valley - Low** — 6 points
+- **Fleece City** — 4 points
+
+  <img src="../img/spawn/500003_101.jpg" width="480" alt="Fleece City">
+
+- **Uncharted Woodland** — 2 points
+
+  <img src="../img/spawn/500003_102.jpg" width="480" alt="Uncharted Woodland">
+
+- **Charlulu Village** — 2 points
+
+  <img src="../img/spawn/500003_200.jpg" width="480" alt="Charlulu Village">
+
+- **map 1104** — 1 point
+- **map 6350** — 1 point
+- **map 655** — 1 point
+- **map 902** — 1 point
 
 ## Special Skill
 

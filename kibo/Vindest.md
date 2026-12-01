@@ -17,9 +17,15 @@ JP バインデスト · id `500149` · element Wood Attribute · tier 1 · race
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 1 point
-- Fleece City — 1 point
-- map 6817 — 1 point
+- **Sprout Valley** — 1 point
+
+  <img src="../img/spawn/500149_100.jpg" width="480" alt="Sprout Valley">
+
+- **Fleece City** — 1 point
+
+  <img src="../img/spawn/500149_101.jpg" width="480" alt="Fleece City">
+
+- **map 6817** — 1 point
 
 ## Special Skill
 

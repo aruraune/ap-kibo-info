@@ -19,14 +19,20 @@ Variant name: Variant Airay
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 9 points
-- Fleece City — 5 points
-- map 942 — 3 points
-- Sprout Valley - Low — 2 points
-- Tutorial - Metsa SSR — 1 point
-- map 6300 — 1 point
-- map 6564 — 1 point
-- Sprout Valley - Medium — 1 point
+- **Sprout Valley** — 9 points
+
+  <img src="../img/spawn/500066_100.jpg" width="480" alt="Sprout Valley">
+
+- **Fleece City** — 5 points
+
+  <img src="../img/spawn/500066_101.jpg" width="480" alt="Fleece City">
+
+- **map 942** — 3 points
+- **Sprout Valley - Low** — 2 points
+- **Tutorial - Metsa SSR** — 1 point
+- **map 6300** — 1 point
+- **map 6564** — 1 point
+- **Sprout Valley - Medium** — 1 point
 
 ## Special Skill
 

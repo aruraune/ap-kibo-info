@@ -14,13 +14,25 @@ Variant name: Variant Dur
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 31 points
-- Charlulu Village — 16 points
-- Charlulu Village Mirror — 7 points
-- map 6209 — 7 points
-- Fleece City — 6 points
-- Sprout Valley - Low — 5 points
-- Sprout Valley - Medium — 5 points
+- **Sprout Valley** — 31 points
+
+  <img src="../img/spawn/500132_100.jpg" width="480" alt="Sprout Valley">
+
+- **Charlulu Village** — 16 points
+
+  <img src="../img/spawn/500132_200.jpg" width="480" alt="Charlulu Village">
+
+- **Charlulu Village Mirror** — 7 points
+
+  <img src="../img/spawn/500132_201.jpg" width="480" alt="Charlulu Village Mirror">
+
+- **map 6209** — 7 points
+- **Fleece City** — 6 points
+
+  <img src="../img/spawn/500132_101.jpg" width="480" alt="Fleece City">
+
+- **Sprout Valley - Low** — 5 points
+- **Sprout Valley - Medium** — 5 points
 
 ## Special Skill
 

@@ -17,8 +17,14 @@ JP 蒜鳥 · id `500897` · element Wood Attribute · tier 3 · race Unique, Fea
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 7 points
-- Fleece City — 5 points
+- **Sprout Valley** — 7 points
+
+  <img src="../img/spawn/500897_100.jpg" width="480" alt="Sprout Valley">
+
+- **Fleece City** — 5 points
+
+  <img src="../img/spawn/500897_101.jpg" width="480" alt="Fleece City">
+
 
 ## Special Skill
 

@@ -17,12 +17,18 @@ JP ニャアホ · id `500354` · element Dark · tier 4 · race Unique, Feather
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 19 points
-- Sprout Valley — 9 points
-- map 6557 — 2 points
-- map 6578 — 2 points
-- map 6587 — 2 points
-- map 942 — 2 points
+- **Fleece City** — 19 points
+
+  <img src="../img/spawn/500354_101.jpg" width="480" alt="Fleece City">
+
+- **Sprout Valley** — 9 points
+
+  <img src="../img/spawn/500354_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 6557** — 2 points
+- **map 6578** — 2 points
+- **map 6587** — 2 points
+- **map 942** — 2 points
 
 ## Special Skill
 

@@ -17,28 +17,34 @@ JP シュネルフ · id `500001` · element Wind · tier 3 · race Unique, Beas
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 58 points
-- Fleece City — 19 points
-- Sprout Valley - Medium — 5 points
-- map 610 — 4 points
-- map 6557 — 3 points
-- map 1500 — 2 points
-- map 6552 — 2 points
-- map 6843 — 2 points
-- Sprout Valley - Low — 2 points
-- map 62139 — 1 point
-- map 6237 — 1 point
-- map 6337 — 1 point
-- map 6342 — 1 point
-- map 6349 — 1 point
-- map 646 — 1 point
-- map 6510 — 1 point
-- map 657 — 1 point
-- map 659 — 1 point
-- map 668 — 1 point
-- map 670 — 1 point
-- map 918 — 1 point
-- map 942 — 1 point
+- **Sprout Valley** — 58 points
+
+  <img src="../img/spawn/500001_100.jpg" width="480" alt="Sprout Valley">
+
+- **Fleece City** — 19 points
+
+  <img src="../img/spawn/500001_101.jpg" width="480" alt="Fleece City">
+
+- **Sprout Valley - Medium** — 5 points
+- **map 610** — 4 points
+- **map 6557** — 3 points
+- **map 1500** — 2 points
+- **map 6552** — 2 points
+- **map 6843** — 2 points
+- **Sprout Valley - Low** — 2 points
+- **map 62139** — 1 point
+- **map 6237** — 1 point
+- **map 6337** — 1 point
+- **map 6342** — 1 point
+- **map 6349** — 1 point
+- **map 646** — 1 point
+- **map 6510** — 1 point
+- **map 657** — 1 point
+- **map 659** — 1 point
+- **map 668** — 1 point
+- **map 670** — 1 point
+- **map 918** — 1 point
+- **map 942** — 1 point
 
 ## Special Skill
 

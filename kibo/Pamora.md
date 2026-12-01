@@ -12,10 +12,16 @@ JP パモーラ · id `500296` · element Lightning, Wind · tier 4 · race Uniq
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 2 points
-- Charlulu Village Mirror — 1 point
-- map 6205 — 1 point
-- map 6209 — 1 point
+- **Sprout Valley** — 2 points
+
+  <img src="../img/spawn/500296_100.jpg" width="480" alt="Sprout Valley">
+
+- **Charlulu Village Mirror** — 1 point
+
+  <img src="../img/spawn/500296_201.jpg" width="480" alt="Charlulu Village Mirror">
+
+- **map 6205** — 1 point
+- **map 6209** — 1 point
 
 ## Special Skill
 

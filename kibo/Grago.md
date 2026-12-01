@@ -17,12 +17,18 @@ JP グラゴ · id `500083` · element Fire Attribute, Earth · tier 4 · race U
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 14 points
-- Fleece City — 4 points
-- Lampblack Mine: Upper — 2 points
-- map 648 — 1 point
-- map 666 — 1 point
-- map 6819 — 1 point
+- **Sprout Valley** — 14 points
+
+  <img src="../img/spawn/500083_100.jpg" width="480" alt="Sprout Valley">
+
+- **Fleece City** — 4 points
+
+  <img src="../img/spawn/500083_101.jpg" width="480" alt="Fleece City">
+
+- **Lampblack Mine: Upper** — 2 points
+- **map 648** — 1 point
+- **map 666** — 1 point
+- **map 6819** — 1 point
 
 ## Special Skill
 

@@ -19,18 +19,21 @@ Variant name: Variant Blue Signa
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 33 points
-- map 901 — 3 points
-- map 933 — 3 points
-- Rockwall Shield Lv. 4 — 1 point
-- Rapids Ward Lv. 3 — 1 point
-- Rapids Ward Lv. 4 — 1 point
-- Rapids Ward Lv. 5 — 1 point
-- TBD 2 Lv. 4 — 1 point
-- Tutorial - Morwyn SSR — 1 point
-- Tutorial - Mitty SR — 1 point
-- map 6847 — 1 point
-- map 942 — 1 point
+- **Fleece City** — 33 points
+
+  <img src="../img/spawn/500187_101.jpg" width="480" alt="Fleece City">
+
+- **map 901** — 3 points
+- **map 933** — 3 points
+- **Rockwall Shield Lv. 4** — 1 point
+- **Rapids Ward Lv. 3** — 1 point
+- **Rapids Ward Lv. 4** — 1 point
+- **Rapids Ward Lv. 5** — 1 point
+- **TBD 2 Lv. 4** — 1 point
+- **Tutorial - Morwyn SSR** — 1 point
+- **Tutorial - Mitty SR** — 1 point
+- **map 6847** — 1 point
+- **map 942** — 1 point
 
 ## Special Skill
 

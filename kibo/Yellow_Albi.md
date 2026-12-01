@@ -17,8 +17,11 @@ JP イエローアルビ · id `500933` · element Light · tier 5 · race Uniqu
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 4 points
-- map 6853 — 1 point
+- **Sprout Valley** — 4 points
+
+  <img src="../img/spawn/500933_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 6853** — 1 point
 
 ## Special Skill
 

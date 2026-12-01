@@ -17,12 +17,15 @@ JP フルネフィ · id `500125` · element Wind · tier 2 · race Fantasy, Spi
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- map 901 — 2 points
-- map 933 — 2 points
-- Fleece City — 1 point
-- Skyward Ward Lv. 2 — 1 point
-- Bittercold Wall Lv. 2 — 1 point
-- TBD 1 Lv. 2 — 1 point
+- **map 901** — 2 points
+- **map 933** — 2 points
+- **Fleece City** — 1 point
+
+  <img src="../img/spawn/500125_101.jpg" width="480" alt="Fleece City">
+
+- **Skyward Ward Lv. 2** — 1 point
+- **Bittercold Wall Lv. 2** — 1 point
+- **TBD 1 Lv. 2** — 1 point
 
 ## Special Skill
 

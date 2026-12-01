@@ -17,8 +17,8 @@ JP 獄鬼面 · id `500321` · element Dark, Fire Attribute · tier 5 · race Fa
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- map 901 — 1 point
-- map 933 — 1 point
+- **map 901** — 1 point
+- **map 933** — 1 point
 
 ## Special Skill
 

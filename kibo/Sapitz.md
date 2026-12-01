@@ -17,11 +17,14 @@ JP サピッツ · id `500713` · element Ice, Earth · tier 4 · race Unique, B
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Lampblack Mine: Upper — 7 points
-- Fleece City — 3 points
-- map 6553 — 1 point
-- map 6587 — 1 point
-- map 6824 — 1 point
+- **Lampblack Mine: Upper** — 7 points
+- **Fleece City** — 3 points
+
+  <img src="../img/spawn/500713_101.jpg" width="480" alt="Fleece City">
+
+- **map 6553** — 1 point
+- **map 6587** — 1 point
+- **map 6824** — 1 point
 
 ## Special Skill
 

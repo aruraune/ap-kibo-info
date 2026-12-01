@@ -17,12 +17,15 @@ JP カラバード · id `500818` · element Fire Attribute · tier 3 · race Un
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 17 points
-- map 6309 — 1 point
-- map 6557 — 1 point
-- map 6857 — 1 point
-- map 901 — 1 point
-- map 933 — 1 point
+- **Fleece City** — 17 points
+
+  <img src="../img/spawn/500818_101.jpg" width="480" alt="Fleece City">
+
+- **map 6309** — 1 point
+- **map 6557** — 1 point
+- **map 6857** — 1 point
+- **map 901** — 1 point
+- **map 933** — 1 point
 
 ## Special Skill
 

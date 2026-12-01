@@ -17,7 +17,10 @@ JP 小黒小白 · id `500557` · element Dark · tier 4 · race Fantasy, Spirit
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 6 points
+- **Fleece City** — 6 points
+
+  <img src="../img/spawn/500557_101.jpg" width="480" alt="Fleece City">
+
 
 ## Special Skill
 

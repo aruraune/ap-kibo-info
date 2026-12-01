@@ -17,23 +17,32 @@ JP ファウンディ · id `500209` · element Wood Attribute · tier 4 · race
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Fleece City — 11 points
-- Sprout Valley — 6 points
-- map 901 — 3 points
-- map 933 — 3 points
-- Charlulu Village — 1 point
-- Evergreen Ward Lv. 3 — 1 point
-- Evergreen Ward Lv. 4 — 1 point
-- Evergreen Ward Lv. 5 — 1 point
-- Blazing Ward Lv. 4 — 1 point
-- TBD 2 Lv. 4 — 1 point
-- TBD 2 Lv. 5 — 1 point
-- map 631 — 1 point
-- map 6363 — 1 point
-- map 6587 — 1 point
-- map 660 — 1 point
-- map 6901 — 1 point
-- map 6905 — 1 point
+- **Fleece City** — 11 points
+
+  <img src="../img/spawn/500209_101.jpg" width="480" alt="Fleece City">
+
+- **Sprout Valley** — 6 points
+
+  <img src="../img/spawn/500209_100.jpg" width="480" alt="Sprout Valley">
+
+- **map 901** — 3 points
+- **map 933** — 3 points
+- **Charlulu Village** — 1 point
+
+  <img src="../img/spawn/500209_200.jpg" width="480" alt="Charlulu Village">
+
+- **Evergreen Ward Lv. 3** — 1 point
+- **Evergreen Ward Lv. 4** — 1 point
+- **Evergreen Ward Lv. 5** — 1 point
+- **Blazing Ward Lv. 4** — 1 point
+- **TBD 2 Lv. 4** — 1 point
+- **TBD 2 Lv. 5** — 1 point
+- **map 631** — 1 point
+- **map 6363** — 1 point
+- **map 6587** — 1 point
+- **map 660** — 1 point
+- **map 6901** — 1 point
+- **map 6905** — 1 point
 
 ## Special Skill
 

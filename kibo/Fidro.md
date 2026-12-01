@@ -17,9 +17,12 @@ JP フィドロ · id `500211` · element Fire Attribute · tier 5 · race Fanta
 
 *Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
 
-- Sprout Valley — 4 points
-- Blazing Ward Lv. 5 — 1 point
-- map 6844 — 1 point
+- **Sprout Valley** — 4 points
+
+  <img src="../img/spawn/500211_100.jpg" width="480" alt="Sprout Valley">
+
+- **Blazing Ward Lv. 5** — 1 point
+- **map 6844** — 1 point
 
 ## Special Skill
 
