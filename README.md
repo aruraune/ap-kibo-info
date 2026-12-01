@@ -34,7 +34,7 @@ Each skill lists its **effects** as the game's battle config defines them.
 
 ## Kibo
 
-| | Kibo | JP | id | element | tier | role | evolves into | |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | JP | id | element | tier | role | evolves into | |
 |---|---|---|---|---|---|---|---|---|
 | <img src="img/kibo/500264.png" width="160" alt=""> | [Abby](kibo/Abby.md) | アビィ | `500264` | Water Attribute, Wood Attribute | 0 |  |  | [arena](arena/Abby.md) |
 | <img src="img/kibo/500040.png" width="160" alt=""> | [Airo](kibo/Airo.md) | アイロ | `500040` | Earth | 5 | Attack | [Trimanda](kibo/Trimanda.md) Lv40 | [arena](arena/Airo.md) |
