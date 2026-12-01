@@ -10,7 +10,9 @@ JP ハイディ · id `500544` · element Wind, Light · tier 6 · race Unique, 
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Tending | 30–30 |
 

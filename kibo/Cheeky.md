@@ -15,7 +15,9 @@ JP チーキィ · id `500179` · element Dark · tier 4 · race Fantasy, Spirit
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Handiwork | 50–70 |
 | Smithing | 50–70 |

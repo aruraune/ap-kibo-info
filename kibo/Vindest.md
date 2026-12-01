@@ -15,7 +15,9 @@ JP バインデスト · id `500149` · element Wood Attribute · tier 1 · race
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Element | 20–35 |
 | Farming | 20–35 |

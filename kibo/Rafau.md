@@ -15,7 +15,9 @@ JP ラファウ · id `500167` · element Lightning · tier 5 · race Unique, Be
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Element | 10–70 |
 | Mining | 10–70 |

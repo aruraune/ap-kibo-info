@@ -15,7 +15,9 @@ JP シーロック · id `500098` · element Water Attribute · tier 5 · race F
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Element | 50–70 |
 | Watering | 50–70 |

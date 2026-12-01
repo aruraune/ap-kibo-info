@@ -10,7 +10,9 @@ JP ベルベット · id `500755` · element Light, Fire Attribute · tier 9 · 
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Handiwork | 30–30 |
 | Smithing | 30–30 |

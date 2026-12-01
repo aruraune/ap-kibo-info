@@ -15,7 +15,9 @@ JP 憤怨坊 · id `500320` · element Dark, Fire Attribute · tier 5 · race Fa
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Smithing | 10–70 |
 | Element | 10–70 |

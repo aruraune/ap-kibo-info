@@ -15,7 +15,9 @@ JP シャルビット · id `500081` · element Ice · tier 6 · race Fantasy, S
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Element | 10–70 |
 | Handiwork | 10–70 |

@@ -17,7 +17,9 @@ Variant name: Variant Kukulk
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Smithing | 40–60 |
 

@@ -15,7 +15,9 @@ JP フルネフィ · id `500125` · element Wind · tier 2 · race Fantasy, Spi
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Handiwork | 35–55 |
 | Tending | 35–55 |

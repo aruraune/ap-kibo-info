@@ -15,7 +15,9 @@ JP フィアーク · id `500815` · element Dark, Earth · tier 4 · race Fanta
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Handiwork | 25–45 |
 | Smithing | 25–45 |

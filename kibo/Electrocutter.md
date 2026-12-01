@@ -15,7 +15,9 @@ JP エレキカッター · id `500070` · element Lightning, Light · tier 6 ·
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Element | 10–70 |
 | Logging | 10–70 |

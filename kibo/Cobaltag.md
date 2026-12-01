@@ -15,7 +15,9 @@ JP コボルターグ · id `500715` · element Ice, Earth · tier 4 · race Uni
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Mining | 45–65 |
 

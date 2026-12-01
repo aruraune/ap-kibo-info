@@ -17,7 +17,9 @@ Variant name: 2148278216960000|2148278216960001|2148278216960002
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Smithing | 35–50 |
 

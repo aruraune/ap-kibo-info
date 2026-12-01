@@ -10,7 +10,9 @@ JP 滅びゆく光のスターミィ · id `500753` · element Dark, Fire Attrib
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Kindling | 40–40 |
 

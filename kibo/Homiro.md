@@ -15,7 +15,9 @@ JP ホーミーロウ · id `500606` · element Wind · tier 4 · race Unique, F
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Tending | 35–55 |
 | Farming | 35–55 |

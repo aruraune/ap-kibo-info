@@ -15,7 +15,9 @@ JP カラベッコ · id `500817` · element Fire Attribute · tier 3 · race Un
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Farming | 35–55 |
 | Kindling | 35–55 |

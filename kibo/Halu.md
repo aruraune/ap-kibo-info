@@ -17,7 +17,9 @@ Variant name: 2147668331603968|2147668331603969|2147668331603970
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Handiwork | 25–40 |
 | Tending | 25–40 |

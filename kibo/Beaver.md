@@ -15,7 +15,9 @@ JP ビリバー · id `500261` · element Water Attribute · tier 5 · race Uniq
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Watering | 40–60 |
 

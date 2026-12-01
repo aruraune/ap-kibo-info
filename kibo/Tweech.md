@@ -15,7 +15,9 @@ JP ツイーチ · id `500605` · element Wind · tier 4 · race Unique, Feather
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Tending | 35–55 |
 | Farming | 35–55 |

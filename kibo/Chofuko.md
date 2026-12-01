@@ -15,7 +15,9 @@ JP チョフコ · id `500812` · element Fire Attribute, Earth · tier 5 · rac
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Kindling | 50–70 |
 

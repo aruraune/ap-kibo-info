@@ -2,11 +2,11 @@
 
 [← index](../README.md)
 
-Best Kibo for each farm job, by the highest job score they can roll (`pet_home_talent.laborScoreLimit`; each individual rolls a score within its range).
+Best Kibo for each farm job, by the highest **starting** job score they can roll (`pet_home_talent.laborScoreLimit`). A Kibo's score then grows with job experience up to a per-Kibo limit that the server sets; that growth and any bonuses are not in the game files, so they are not included here.
 
 ## Kindling
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | score range |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|
 | <img src="../img/kibo/500814.png" width="64" alt=""> | [Flame Raga](../kibo/Flame_Raga.md) | 50–75 |
 | <img src="../img/kibo/500812.png" width="64" alt=""> | [Chofuko](../kibo/Chofuko.md) | 50–70 |
@@ -26,7 +26,7 @@ Best Kibo for each farm job, by the highest job score they can roll (`pet_home_t
 
 ## Handiwork
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | score range |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|
 | <img src="../img/kibo/500248.png" width="64" alt=""> | [Ballmou](../kibo/Ballmou.md) | 50–70 |
 | <img src="../img/kibo/500179.png" width="64" alt=""> | [Cheeky](../kibo/Cheeky.md) | 50–70 |
@@ -46,7 +46,7 @@ Best Kibo for each farm job, by the highest job score they can roll (`pet_home_t
 
 ## Logging
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | score range |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|
 | <img src="../img/kibo/500069.png" width="64" alt=""> | [Electrily](../kibo/Electrily.md) | 10–70 |
 | <img src="../img/kibo/500070.png" width="64" alt=""> | [Electrocutter](../kibo/Electrocutter.md) | 10–70 |
@@ -66,7 +66,7 @@ Best Kibo for each farm job, by the highest job score they can roll (`pet_home_t
 
 ## Element
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | score range |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|
 | <img src="../img/kibo/500097.png" width="64" alt=""> | [Seadro](../kibo/Seadro.md) | 50–70 |
 | <img src="../img/kibo/500098.png" width="64" alt=""> | [Searock](../kibo/Searock.md) | 50–70 |
@@ -86,7 +86,7 @@ Best Kibo for each farm job, by the highest job score they can roll (`pet_home_t
 
 ## Farming
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | score range |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|
 | <img src="../img/kibo/500026.png" width="64" alt=""> | [Azudran](../kibo/Azudran.md) | 10–70 |
 | <img src="../img/kibo/500111.png" width="64" alt=""> | [Lazaduna](../kibo/Lazaduna.md) | 10–70 |
@@ -106,7 +106,7 @@ Best Kibo for each farm job, by the highest job score they can roll (`pet_home_t
 
 ## Watering
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | score range |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|
 | <img src="../img/kibo/500097.png" width="64" alt=""> | [Seadro](../kibo/Seadro.md) | 50–70 |
 | <img src="../img/kibo/500098.png" width="64" alt=""> | [Searock](../kibo/Searock.md) | 50–70 |
@@ -126,7 +126,7 @@ Best Kibo for each farm job, by the highest job score they can roll (`pet_home_t
 
 ## Mining
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | score range |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|
 | <img src="../img/kibo/500766.png" width="64" alt=""> | [Drablaze](../kibo/Drablaze.md) | 10–70 |
 | <img src="../img/kibo/500765.png" width="64" alt=""> | [Draforg](../kibo/Draforg.md) | 10–70 |
@@ -146,7 +146,7 @@ Best Kibo for each farm job, by the highest job score they can roll (`pet_home_t
 
 ## Tending
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | score range |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|
 | <img src="../img/kibo/500054.png" width="64" alt=""> | [Griffa](../kibo/Griffa.md) | 50–75 |
 | <img src="../img/kibo/500055.png" width="64" alt=""> | [Griffon](../kibo/Griffon.md) | 50–75 |
@@ -166,7 +166,7 @@ Best Kibo for each farm job, by the highest job score they can roll (`pet_home_t
 
 ## Smithing
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | score range |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|
 | <img src="../img/kibo/500179.png" width="64" alt=""> | [Cheeky](../kibo/Cheeky.md) | 50–70 |
 | <img src="../img/kibo/500181.png" width="64" alt=""> | [Cheshabat](../kibo/Cheshabat.md) | 50–70 |

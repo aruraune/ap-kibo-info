@@ -15,7 +15,9 @@ JP フィーロック · id `500212` · element Fire Attribute · tier 5 · race
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Kindling | 35–55 |
 | Element | 35–55 |

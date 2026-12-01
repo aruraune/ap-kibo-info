@@ -15,7 +15,9 @@ JP 黒白無安 · id `500558` · element Dark · tier 4 · race Fantasy, Spirit
 
 ## Farm jobs
 
-| job | score range |
+*Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
+
+| job | starting score |
 |---|---|
 | Handiwork | 40–60 |
 | Element | 40–60 |
