@@ -13,6 +13,13 @@ JP ラディーバ · id `500168` · element Lightning · tier 5 · race Unique,
 | <img src="../img/kibo/500167.png" width="96" alt=""><br>[Rafau](../kibo/Rafau.md) | → Lv40 | <img src="../img/kibo/500168.png" width="96" alt=""><br>**Radiva** |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- map 901 — 1 point
+- map 933 — 1 point
+
 ## Special Skill
 
 ### Flash of Thunder — Special Skill

@@ -79,7 +79,7 @@ Increases all allies' ATK by 2%, CRIT Rate by 2%, and CRIT DMG by 3%.
 - [Kronek](../kibo/Kronek.md) — innate factor pool
 - [Larappo](../kibo/Larappo.md) — innate factor pool
 - [Larati](../kibo/Larati.md) — innate factor pool
-- [Leafo](../kibo/Leafo.md) — innate factor pool
+- [Leafox](../kibo/Leafox.md) — innate factor pool
 - [Melomey](../kibo/Melomey.md) — innate factor pool
 - [Radiva](../kibo/Radiva.md) — innate factor pool
 - [Rafau](../kibo/Rafau.md) — innate factor pool

@@ -13,6 +13,13 @@ JP 蒜鳥 · id `500897` · element Wood Attribute · tier 3 · race Unique, Fea
 | <img src="../img/kibo/500896.png" width="96" alt=""><br>[Garlicfluff](../kibo/Garlicfluff.md) | → Lv60 | <img src="../img/kibo/500897.png" width="96" alt=""><br>**Garlicbird** |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 7 points
+- Fleece City — 5 points
+
 ## Special Skill
 
 ### Soaked in Flavor — Special Skill

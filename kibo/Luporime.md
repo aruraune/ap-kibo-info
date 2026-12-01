@@ -10,8 +10,47 @@ JP フィンヴォルフ · id `500022` · element Ice · tier 4 · race Unique,
 
 ## Evolution
 
-| <img src="../img/kibo/500020.png" width="96" alt=""><br>[Mohunga](../kibo/Mohunga.md) | → Lv30 | <img src="../img/kibo/500021.png" width="96" alt=""><br>[Ysgar](../kibo/Ysgar.md) | → Lv60 | <img src="../img/kibo/500022.png" width="96" alt=""><br>**Luporime** |
+| <img src="../img/kibo/500020.png" width="96" alt=""><br>[Snowpup](../kibo/Snowpup.md) | → Lv30 | <img src="../img/kibo/500021.png" width="96" alt=""><br>[Ysgar](../kibo/Ysgar.md) | → Lv60 | <img src="../img/kibo/500022.png" width="96" alt=""><br>**Luporime** |
 |---|---|---|---|---|
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 10 points
+- map 6227 — 7 points
+- map 809 — 7 points
+- "Deeper in the Forest" — 4 points
+- map 6213 — 3 points
+- map 901 — 3 points
+- map 933 — 3 points
+- Charlulu Village — 1 point
+- Charlulu Village Mirror — 1 point
+- Giant Tree Ruins — 1 point
+- Rapids Ward Lv. 2 — 1 point
+- Rapids Ward Lv. 3 — 1 point
+- Rapids Ward Lv. 4 — 1 point
+- Bittercold Wall Lv. 2 — 1 point
+- Bittercold Wall Lv. 3 — 1 point
+- Bittercold Wall Lv. 4 — 1 point
+- Bittercold Wall Lv. 5 — 1 point
+- map 6209 — 1 point
+- map 6219 — 1 point
+- map 6302 — 1 point
+- map 6564 — 1 point
+- map 6568 — 1 point
+- map 6569 — 1 point
+- map 662 — 1 point
+- map 6806 — 1 point
+- map 6810 — 1 point
+- map 6813 — 1 point
+- map 6829 — 1 point
+- map 6832 — 1 point
+- map 6838 — 1 point
+- map 6841 — 1 point
+- map 6845 — 1 point
+- map 923 — 1 point
+- map 942 — 1 point
 
 ## Special Skill
 

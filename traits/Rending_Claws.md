@@ -49,6 +49,6 @@ When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-e
 - [Azaley](../kibo/Azaley.md) — fixed trait
 - [Maefon](../kibo/Maefon.md) — fixed trait
 - [Maewolf](../kibo/Maewolf.md) — fixed trait
-- [Mephi](../kibo/Mephi.md) — fixed trait
 - [Nyahoo](../kibo/Nyahoo.md) — fixed trait
 - [Owlnighter](../kibo/Owlnighter.md) — fixed trait
+- [Shwoof](../kibo/Shwoof.md) — fixed trait

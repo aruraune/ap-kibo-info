@@ -242,4 +242,4 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 
 ## Kibo with this trait
 
-- [Seresha](../kibo/Seresha.md) — fixed trait
+- [Krisha](../kibo/Krisha.md) — fixed trait

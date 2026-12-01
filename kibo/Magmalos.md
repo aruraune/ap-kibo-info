@@ -13,6 +13,17 @@ JP マグマロス · id `500085` · element Fire Attribute, Earth · tier 4 · 
 | <img src="../img/kibo/500083.png" width="96" alt=""><br>[Grago](../kibo/Grago.md) | → Lv30 | <img src="../img/kibo/500084.png" width="96" alt=""><br>[Almaro](../kibo/Almaro.md) | → Lv60, Scorching Lava ×1 | <img src="../img/kibo/500085.png" width="96" alt=""><br>**Magmalos** |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 3 points
+- map 901 — 2 points
+- map 933 — 2 points
+- map 6565 — 1 point
+- map 6819 — 1 point
+- Sprout Valley - Medium — 1 point
+
 ## Special Skill
 
 ### Scorching Meteor — Special Skill

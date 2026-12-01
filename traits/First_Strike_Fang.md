@@ -46,6 +46,6 @@ After entering combat, increases DEF Penetration by 40% for 16s.
 ## Kibo with this trait
 
 - [Luporime](../kibo/Luporime.md) — fixed trait
-- [Mohunga](../kibo/Mohunga.md) — fixed trait
 - [Salamand](../kibo/Salamand.md) — fixed trait
+- [Snowpup](../kibo/Snowpup.md) — fixed trait
 - [Ysgar](../kibo/Ysgar.md) — fixed trait

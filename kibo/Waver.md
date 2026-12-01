@@ -10,8 +10,14 @@ JP ウェイバー · id `500262` · element Water Attribute · tier 5 · race U
 
 ## Evolution
 
-| <img src="../img/kibo/500261.png" width="96" alt=""><br>[Billiver](../kibo/Billiver.md) | → Lv40 | <img src="../img/kibo/500262.png" width="96" alt=""><br>**Waver** | → Lv60 | <img src="../img/kibo/500263.png" width="96" alt=""><br>[Mustiva](../kibo/Mustiva.md) |
+| <img src="../img/kibo/500261.png" width="96" alt=""><br>[Beaver](../kibo/Beaver.md) | → Lv40 | <img src="../img/kibo/500262.png" width="96" alt=""><br>**Waver** | → Lv60 | <img src="../img/kibo/500263.png" width="96" alt=""><br>[Mustiva](../kibo/Mustiva.md) |
 |---|---|---|---|---|
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- map 666 — 1 point
 
 ## Special Skill
 

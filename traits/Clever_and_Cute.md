@@ -69,5 +69,5 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 - [Sharbit](../kibo/Sharbit.md) — fixed trait
 - [Snowbow](../kibo/Snowbow.md) — fixed trait
 - [Snowmy](../kibo/Snowmy.md) — fixed trait
-- [Sugarcheep](../kibo/Sugarcheep.md) — fixed trait
+- [Tangtang](../kibo/Tangtang.md) — fixed trait
 - [Udda](../kibo/Udda.md) — fixed trait

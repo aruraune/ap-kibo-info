@@ -15,6 +15,15 @@ Variant name: Variant Rainy
 | <img src="../img/kibo/500002.png" width="96" alt=""><br>**Rainy** | → Lv20 | <img src="../img/kibo/500003.png" width="96" alt=""><br>[Rainel](../kibo/Rainel.md) | → Lv40 | <img src="../img/kibo/500004.png" width="96" alt=""><br>[Tidalest](../kibo/Tidalest.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 9 points
+- Sprout Valley - Medium — 8 points
+- Sprout Valley - Low — 5 points
+- Uncharted Woodland — 2 points
+
 ## Special Skill
 
 ### Water Sprite Ripple — Special Skill

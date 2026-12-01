@@ -12,8 +12,26 @@ Variant name: Variant Staray
 
 ## Evolution
 
-| <img src="../img/kibo/500066.png" width="96" alt=""><br>[Pyonru](../kibo/Pyonru.md) | → Lv30 | <img src="../img/kibo/500067.png" width="96" alt=""><br>[Flyly](../kibo/Flyly.md) | → Lv60 | <img src="../img/kibo/500068.png" width="96" alt=""><br>**Staray** |
+| <img src="../img/kibo/500066.png" width="96" alt=""><br>[Airay](../kibo/Airay.md) | → Lv30 | <img src="../img/kibo/500067.png" width="96" alt=""><br>[Flyly](../kibo/Flyly.md) | → Lv60 | <img src="../img/kibo/500068.png" width="96" alt=""><br>**Staray** |
 |---|---|---|---|---|
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 7 points
+- map 901 — 4 points
+- map 933 — 4 points
+- Rockwall Shield Lv. 2 — 1 point
+- Rockwall Shield Lv. 3 — 1 point
+- Rapids Ward Lv. 2 — 1 point
+- TBD 2 Lv. 2 — 1 point
+- TBD 2 Lv. 3 — 1 point
+- map 6363 — 1 point
+- map 649 — 1 point
+- map 6562 — 1 point
+- map 942 — 1 point
+- Sprout Valley - Medium — 1 point
 
 ## Special Skill
 

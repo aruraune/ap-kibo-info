@@ -8,6 +8,19 @@ JP キクギ · id `500754` · element Earth · tier 3 · race Unique, Beast · 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Kikugi.md)
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 10 points
+- Charlulu Village — 8 points
+- Charlulu Village Mirror — 5 points
+- map 6209 — 5 points
+- Sprout Valley — 2 points
+- map 1001 — 1 point
+- Delivery Dash Dungeon 1-1 — 1 point
+- Delivery Dash Dungeon 2 — 1 point
+
 ## Special Skill
 
 ### Kikugi's Ward — Special Skill

@@ -1,12 +1,24 @@
-# Seresha
+# Krisha
 
-<img src="../img/kibo/500537.png" width="256" alt="Seresha">
+<img src="../img/kibo/500537.png" width="256" alt="Krisha">
 
 JP セレーシャ · id `500537` · element Wood Attribute, Light · tier 8 · race Fantasy, Spirit · role Healing
 
-> A mysterious Kibo that symbolizes "gold" and "abundance." Some say it embodies the will of the elements and nature itself. Seresha governs the Star Vessel energy of "maturation" and "transmutation," turning intangible wishes into full ears of wheat or gleaming gold. It's said to appear only in the "Golden Land of Plenty" and never set foot outside it. The truth is the other way around: wherever Seresha goes becomes a Golden Land of Plenty.
+> A mysterious Kibo that symbolizes "gold" and "abundance." Some say it embodies the will of the elements and nature itself. Krisha governs the Star Vessel energy of "maturation" and "transmutation," turning intangible wishes into full ears of wheat or gleaming gold. It's said to appear only in the "Golden Land of Plenty" and never set foot outside it. The truth is the other way around: wherever Krisha goes becomes a Golden Land of Plenty.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Seresha.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Krisha.md)
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 1 point
+- map 6220 — 1 point
+- map 6376 — 1 point
+- map 6854 — 1 point
+- map 6903 — 1 point
+- map 901 — 1 point
+- map 933 — 1 point
 
 ## Special Skill
 

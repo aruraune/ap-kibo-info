@@ -1,8 +1,8 @@
-# Mephi — Kibo Arena
+# Shwoof — Kibo Arena
 
 JP メーフィ · id `500599` · element Earth · tier 4 · race Unique, Beast · role Attack
 
-[← Mephi](../kibo/Mephi.md) · [arena index](README.md)
+[← Shwoof](../kibo/Shwoof.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 

@@ -107,6 +107,6 @@ id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
 
 ## Kibo with this trait
 
-- [Bomark](../kibo/Bomark.md) — fixed trait
 - [Maelshark](../kibo/Maelshark.md) — fixed trait
+- [Puffershark](../kibo/Puffershark.md) — fixed trait
 - [Rageshark](../kibo/Rageshark.md) — fixed trait

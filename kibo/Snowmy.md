@@ -13,6 +13,15 @@ JP スノウミー · id `500080` · element Ice · tier 6 · race Fantasy, Spir
 | <img src="../img/kibo/500079.png" width="96" alt=""><br>[Snowbow](../kibo/Snowbow.md) | → Lv40 | <img src="../img/kibo/500080.png" width="96" alt=""><br>**Snowmy** | → Lv60 | <img src="../img/kibo/500081.png" width="96" alt=""><br>[Sharbit](../kibo/Sharbit.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- map 6864 — 2 points
+- map 6817 — 1 point
+- map 6868 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Curse of Snow — Special Skill

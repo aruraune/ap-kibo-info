@@ -15,6 +15,53 @@ Variant name: Variant Cabbird
 | <img src="../img/kibo/500023.png" width="96" alt=""><br>[Birdling](../kibo/Birdling.md) | → Lv40 | <img src="../img/kibo/500024.png" width="96" alt=""><br>**Cabbird** |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 31 points
+- Fleece City — 20 points
+- Charlulu Village — 12 points
+- Sprout Valley - Medium — 8 points
+- map 6557 — 7 points
+- Sprout Valley - Low — 7 points
+- map 6219 — 6 points
+- map 610 — 5 points
+- Charlulu Village Mirror — 4 points
+- map 6209 — 4 points
+- map 6587 — 3 points
+- map 6550 — 2 points
+- map 6811 — 2 points
+- map 918 — 2 points
+- map 924 — 2 points
+- map 942 — 2 points
+- Xiaoyu Event Quest — 1 point
+- Uncharted Woodland — 1 point
+- map 1114 — 1 point
+- "Deeper in the Forest" — 1 point
+- map 6335 — 1 point
+- map 6347 — 1 point
+- map 647 — 1 point
+- map 6515 — 1 point
+- map 654 — 1 point
+- map 655 — 1 point
+- map 6551 — 1 point
+- map 656 — 1 point
+- map 6572 — 1 point
+- map 6573 — 1 point
+- map 669 — 1 point
+- map 677 — 1 point
+- map 6813 — 1 point
+- map 6817 — 1 point
+- map 807 — 1 point
+- map 901 — 1 point
+- map 902 — 1 point
+- map 923 — 1 point
+- map 933 — 1 point
+- map 935 — 1 point
+- Ruby's Tower — 1 point
+- map 996 — 1 point
+
 ## Special Skill
 
 ### Leafwing Flurry — Special Skill

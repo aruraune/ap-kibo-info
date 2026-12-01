@@ -15,6 +15,18 @@ Variant name: Variant Gadori
 | <img src="../img/kibo/500133.png" width="96" alt=""><br>**Gadori** | → Lv20 | <img src="../img/kibo/500134.png" width="96" alt=""><br>[Gayak](../kibo/Gayak.md) |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 10 points
+- map 942 — 2 points
+- map 6300 — 1 point
+- map 6314 — 1 point
+- map 6326 — 1 point
+- map 6352 — 1 point
+- map 6856 — 1 point
+
 ## Special Skill
 
 ### Protective Power — Special Skill

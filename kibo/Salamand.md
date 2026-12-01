@@ -8,6 +8,21 @@ JP サラマンド · id `500058` · element Fire Attribute · tier 4 · race Un
 
 [← index](../README.md) · [Kibo Arena version](../arena/Salamand.md)
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 11 points
+- Fleece City — 10 points
+- map 901 — 2 points
+- map 933 — 2 points
+- map 610 — 1 point
+- map 62004 — 1 point
+- Tutorial - Abby SSR — 1 point
+- Tutorial - Luruka SSR — 1 point
+- map 6567 — 1 point
+- map 661 — 1 point
+
 ## Special Skill
 
 ### Flamefeather Arrow — Special Skill

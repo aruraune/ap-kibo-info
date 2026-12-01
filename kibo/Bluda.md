@@ -15,6 +15,24 @@ Variant name: Variant Bluda
 | <img src="../img/kibo/500186.png" width="96" alt=""><br>**Bluda** | → Lv60 | <img src="../img/kibo/500187.png" width="96" alt=""><br>[Blue Signa](../kibo/Blue_Signa.md) |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 48 points
+- map 942 — 3 points
+- Rockwall Shield Lv. 4 — 1 point
+- Rapids Ward Lv. 3 — 1 point
+- Rapids Ward Lv. 4 — 1 point
+- Rapids Ward Lv. 5 — 1 point
+- TBD 2 Lv. 4 — 1 point
+- map 6303 — 1 point
+- map 6329 — 1 point
+- map 6357 — 1 point
+- map 6362 — 1 point
+- map 6364 — 1 point
+- map 6847 — 1 point
+
 ## Special Skill
 
 ### Raging Wave Spin — Special Skill

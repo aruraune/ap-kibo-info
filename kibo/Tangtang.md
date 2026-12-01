@@ -1,12 +1,12 @@
-# Sugarcheep
+# Tangtang
 
-<img src="../img/kibo/500748.png" width="256" alt="Sugarcheep">
+<img src="../img/kibo/500748.png" width="256" alt="Tangtang">
 
 JP 糖啾 · id `500748` · element Fire Attribute · tier 2 · race Unique, Feather · role Attack
 
-> Sugarbirds usually travel in flocks, but Sugarcheep has such a poor sense of direction that it can't keep up and often gets left behind. This doesn't seem to bother it at all. It sips flower nectar at its leisure, then flops down in the grass for a sound sleep once it's full. It's remarkably unflappable. Curiosity about other species outweighs its caution. And, very fortunately, it has never come across real danger or a natural predator.
+> Sugarbirds usually travel in flocks, but Tangtang has such a poor sense of direction that it can't keep up and often gets left behind. This doesn't seem to bother it at all. It sips flower nectar at its leisure, then flops down in the grass for a sound sleep once it's full. It's remarkably unflappable. Curiosity about other species outweighs its caution. And, very fortunately, it has never come across real danger or a natural predator.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Sugarcheep.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Tangtang.md)
 
 ## Special Skill
 

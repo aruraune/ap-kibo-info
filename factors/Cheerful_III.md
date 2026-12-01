@@ -53,8 +53,8 @@ Increases this Kibo's Lightning DMG by 20%.
 - [Larappo](../kibo/Larappo.md) — recommended
 - [Larati](../kibo/Larati.md) — recommended
 - [Nebulion](../kibo/Nebulion.md) — recommended
+- [Notepole](../kibo/Notepole.md) — recommended
 - [Pamora](../kibo/Pamora.md) — recommended
-- [Piad](../kibo/Piad.md) — recommended
 - [Radiva](../kibo/Radiva.md) — recommended
 - [Rafau](../kibo/Rafau.md) — recommended
 - [Raikaumo](../kibo/Raikaumo.md) — recommended

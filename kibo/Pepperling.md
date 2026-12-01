@@ -13,6 +13,16 @@ JP カラベッコ · id `500817` · element Fire Attribute · tier 3 · race Un
 | <img src="../img/kibo/500817.png" width="96" alt=""><br>**Pepperling** | → Lv60 | <img src="../img/kibo/500818.png" width="96" alt=""><br>[Pepperbird](../kibo/Pepperbird.md) |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 15 points
+- map 6557 — 4 points
+- map 6551 — 2 points
+- map 6309 — 1 point
+- map 6857 — 1 point
+
 ## Special Skill
 
 ### It's Getting Hot — Special Skill

@@ -13,6 +13,13 @@ JP イエローアルビ · id `500933` · element Light · tier 5 · race Uniqu
 | <img src="../img/kibo/500932.png" width="96" alt=""><br>[Yellowda](../kibo/Yellowda.md) | → Lv60 | <img src="../img/kibo/500933.png" width="96" alt=""><br>**Yellow Albi** |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 4 points
+- map 6853 — 1 point
+
 ## Special Skill
 
 ### Iron Fist of Wisdom — Special Skill

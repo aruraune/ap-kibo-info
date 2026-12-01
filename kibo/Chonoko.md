@@ -15,6 +15,38 @@ Variant name: Variant Chonoko
 | <img src="../img/kibo/500057.png" width="96" alt=""><br>**Chonoko** | → Lv40 | <img src="../img/kibo/500025.png" width="96" alt=""><br>[Boaraga](../kibo/Boaraga.md) | → Lv60, Thunderous Crown ×1 | <img src="../img/kibo/500231.png" width="96" alt=""><br>[King Raga](../kibo/King_Raga.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 11 points
+- Charlulu Village — 4 points
+- Sprout Valley - Medium — 3 points
+- map 6346 — 2 points
+- map 6373 — 2 points
+- map 6520 — 2 points
+- map 653 — 2 points
+- map 665 — 2 points
+- map 679 — 2 points
+- map 6819 — 2 points
+- Sprout Valley - Low — 2 points
+- Azure Thunder Boon Lv. 3 — 1 point
+- Azure Thunder Boon Lv. 4 — 1 point
+- Azure Thunder Boon Lv. 5 — 1 point
+- Skyward Ward Lv. 4 — 1 point
+- map 6322 — 1 point
+- map 6329 — 1 point
+- map 6338 — 1 point
+- map 634 — 1 point
+- map 6357 — 1 point
+- map 6362 — 1 point
+- map 6364 — 1 point
+- map 648 — 1 point
+- map 673 — 1 point
+- map 6820 — 1 point
+- map 903 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Headlong Charge — Special Skill

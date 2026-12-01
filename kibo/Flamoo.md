@@ -1,21 +1,28 @@
-# Moomo
+# Flamoo
 
-<img src="../img/kibo/500244.png" width="256" alt="Moomo">
+<img src="../img/kibo/500244.png" width="256" alt="Flamoo">
 
 JP モーモ · id `500244` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
 
-> Straightforward and just, Moomo is small but never hesitates to rush over and put its own strength to use when another Kibo is in trouble.
+> Straightforward and just, Flamoo is small but never hesitates to rush over and put its own strength to use when another Kibo is in trouble.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Moomo.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Flamoo.md)
 
 ## Evolution
 
-| <img src="../img/kibo/500244.png" width="96" alt=""><br>**Moomo** | → Lv40 | <img src="../img/kibo/500245.png" width="96" alt=""><br>[Flaimo](../kibo/Flaimo.md) | → Lv60 | <img src="../img/kibo/500246.png" width="96" alt=""><br>[Taurick](../kibo/Taurick.md) |
+| <img src="../img/kibo/500244.png" width="96" alt=""><br>**Flamoo** | → Lv40 | <img src="../img/kibo/500245.png" width="96" alt=""><br>[Flaimo](../kibo/Flaimo.md) | → Lv60 | <img src="../img/kibo/500246.png" width="96" alt=""><br>[Taurick](../kibo/Taurick.md) |
 |---|---|---|---|---|
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 5 points
+- Charlulu Village — 4 points
 
 ## Special Skill
 
-### Moomo's Charge — Special Skill
+### Flamoo's Charge — Special Skill
 
 id `50024401` · JP モーモの突撃 · internal 焰哞冲击 · element Fire Attribute
 
@@ -436,7 +443,7 @@ Releases 1 rapidly expanding flame shockwave around itself, dealing Fire DMG.
 
 ## Co-op Attack
 
-### Moomo's Gore — Co-op Attack
+### Flamoo's Gore — Co-op Attack
 
 id `50024404` · JP モーモの角突き · internal 哞哞顶 · element Fire Attribute
 

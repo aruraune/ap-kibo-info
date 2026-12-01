@@ -56,12 +56,12 @@ Every 8s, this Kibo and its partner each restore 4% of their own Max HP.
 - [Grainy](../kibo/Grainy.md) — shiny factor pool
 - [Grenard](../kibo/Grenard.md) — shiny factor pool
 - [Homiro](../kibo/Homiro.md) — shiny factor pool
+- [Krisha](../kibo/Krisha.md) — shiny factor pool
 - [Melomey](../kibo/Melomey.md) — shiny factor pool
 - [Picarin](../kibo/Picarin.md) — shiny factor pool
 - [Popoty](../kibo/Popoty.md) — shiny factor pool
 - [Rainel](../kibo/Rainel.md) — shiny factor pool
 - [Rainy](../kibo/Rainy.md) — shiny factor pool
-- [Seresha](../kibo/Seresha.md) — shiny factor pool
 - [Speekle](../kibo/Speekle.md) — shiny factor pool
 - [Tidalest](../kibo/Tidalest.md) — shiny factor pool
 - [Tsulief](../kibo/Tsulief.md) — shiny factor pool

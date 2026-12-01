@@ -64,7 +64,7 @@ Increases this Kibo's ATK and DEF by 0.6% every 1s, up to 24%. This bonus ends w
 
 ## Kibo with this trait
 
-- [Seresha](../kibo/Seresha.md) — fixed trait
+- [Krisha](../kibo/Krisha.md) — fixed trait
 - [Tsulief](../kibo/Tsulief.md) — fixed trait
 - [Tsumo](../kibo/Tsumo.md) — fixed trait
 - [Tsurnefi](../kibo/Tsurnefi.md) — fixed trait

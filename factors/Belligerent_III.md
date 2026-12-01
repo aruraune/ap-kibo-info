@@ -21,7 +21,7 @@ Increases this Kibo's CRIT DMG by 16% and HP by 2.3%.
 
 ## Kibo that list it
 
-- [Billiver](../kibo/Billiver.md) — recommended
+- [Beaver](../kibo/Beaver.md) — recommended
 - [Bluda](../kibo/Bluda.md) — recommended
 - [Blue Signa](../kibo/Blue_Signa.md) — recommended
 - [Bromol](../kibo/Bromol.md) — recommended
@@ -30,6 +30,7 @@ Increases this Kibo's CRIT DMG by 16% and HP by 2.3%.
 - [Fireraga](../kibo/Fireraga.md) — recommended
 - [Flame Raga](../kibo/Flame_Raga.md) — recommended
 - [Grinmask](../kibo/Grinmask.md) — recommended
+- [Gusthawk](../kibo/Gusthawk.md) — recommended
 - [Hawkle](../kibo/Hawkle.md) — recommended
 - [Heavylo](../kibo/Heavylo.md) — recommended
 - [Hellmask](../kibo/Hellmask.md) — recommended
@@ -37,7 +38,6 @@ Increases this Kibo's CRIT DMG by 16% and HP by 2.3%.
 - [Pamora](../kibo/Pamora.md) — recommended
 - [Ponylo](../kibo/Ponylo.md) — recommended
 - [Sharbit](../kibo/Sharbit.md) — recommended
-- [Shurak](../kibo/Shurak.md) — recommended
 - [Skyhawk](../kibo/Skyhawk.md) — recommended
 - [Snowbow](../kibo/Snowbow.md) — recommended
 - [Snowmy](../kibo/Snowmy.md) — recommended

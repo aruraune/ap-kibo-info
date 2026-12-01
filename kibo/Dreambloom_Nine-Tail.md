@@ -10,8 +10,15 @@ JP 夢華の九尾 · id `500611` · element Fire Attribute, Wind · tier 6 · r
 
 ## Evolution
 
-| <img src="../img/kibo/500609.png" width="96" alt=""><br>[Bluebloom Kit](../kibo/Bluebloom_Kit.md) | → Lv40 | <img src="../img/kibo/500610.png" width="96" alt=""><br>[Silkbloom Spiritfox](../kibo/Silkbloom_Spiritfox.md) | → Lv60 | <img src="../img/kibo/500611.png" width="96" alt=""><br>**Dreambloom Nine-Tail** |
+| <img src="../img/kibo/500609.png" width="96" alt=""><br>[Jadefox](../kibo/Jadefox.md) | → Lv40 | <img src="../img/kibo/500610.png" width="96" alt=""><br>[Silkbloom Spiritfox](../kibo/Silkbloom_Spiritfox.md) | → Lv60 | <img src="../img/kibo/500611.png" width="96" alt=""><br>**Dreambloom Nine-Tail** |
 |---|---|---|---|---|
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- map 901 — 1 point
+- map 933 — 1 point
 
 ## Special Skill
 
@@ -1102,7 +1109,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 
   </details>
 
-[other Kibo with this trait](../traits/Interwoven_Bonds_520174.md)
+[other Kibo with this trait](../traits/Interwoven_Bonds.md)
 
 ### Flammable Body — Trait
 

@@ -52,8 +52,8 @@ When this Kibo uses its Kibo Special Skill, increases its ATK by 15% for 8s.
 
 ## Kibo that list it
 
+- [Airay](../kibo/Airay.md) — innate factor pool
 - [Autamit](../kibo/Autamit.md) — innate factor pool
-- [Bomark](../kibo/Bomark.md) — innate factor pool
 - [Breios](../kibo/Breios.md) — innate factor pool
 - [Chiko](../kibo/Chiko.md) — innate factor pool
 - [Flamme](../kibo/Flamme.md) — innate factor pool
@@ -69,20 +69,20 @@ When this Kibo uses its Kibo Special Skill, increases its ATK by 15% for 8s.
 - [Maelshark](../kibo/Maelshark.md) — innate factor pool
 - [Maewolf](../kibo/Maewolf.md) — innate factor pool
 - [Melareed](../kibo/Melareed.md) — innate factor pool
-- [Mephi](../kibo/Mephi.md) — innate factor pool
 - [Monya](../kibo/Monya.md) — innate factor pool
 - [Pepperbird](../kibo/Pepperbird.md) — innate factor pool
 - [Pepperling](../kibo/Pepperling.md) — innate factor pool
-- [Pyonru](../kibo/Pyonru.md) — innate factor pool
+- [Puffershark](../kibo/Puffershark.md) — innate factor pool
 - [Rageshark](../kibo/Rageshark.md) — innate factor pool
 - [Raikaumo](../kibo/Raikaumo.md) — innate factor pool
 - [Raithump](../kibo/Raithump.md) — innate factor pool
 - [Scareclaw](../kibo/Scareclaw.md) — innate factor pool
 - [Schnelf](../kibo/Schnelf.md) — innate factor pool
+- [Shwoof](../kibo/Shwoof.md) — innate factor pool
 - [Staray](../kibo/Staray.md) — innate factor pool
 - [Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md) — innate factor pool
-- [Sugarcheep](../kibo/Sugarcheep.md) — innate factor pool
 - [Sweega](../kibo/Sweega.md) — innate factor pool
+- [Tangtang](../kibo/Tangtang.md) — innate factor pool
 - [Teaga](../kibo/Teaga.md) — innate factor pool
 - [Thundel](../kibo/Thundel.md) — innate factor pool
 - [Thundy](../kibo/Thundy.md) — innate factor pool

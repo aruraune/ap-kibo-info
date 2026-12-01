@@ -1,17 +1,26 @@
-# Shurak
+# Gusthawk
 
-<img src="../img/kibo/500353.png" width="256" alt="Shurak">
+<img src="../img/kibo/500353.png" width="256" alt="Gusthawk">
 
 JP シュラーク · id `500353` · element Wind · tier 4 · race Unique, Feather · role Burst
 
-> Shurak craves excitement and cares deeply about winning. It competes against others on every measure: speed, endurance, difficulty of maneuvers, and obstacles in the surroundings. A win perks it up and a loss leaves it dejected, but only until word of the next contest arrives.
+> Gusthawk craves excitement and cares deeply about winning. It competes against others on every measure: speed, endurance, difficulty of maneuvers, and obstacles in the surroundings. A win perks it up and a loss leaves it dejected, but only until word of the next contest arrives.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Shurak.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Gusthawk.md)
 
 ## Evolution
 
-| <img src="../img/kibo/500064.png" width="96" alt=""><br>[Hawkle](../kibo/Hawkle.md) | → Lv30 | <img src="../img/kibo/500353.png" width="96" alt=""><br>**Shurak** | → Lv60 | <img src="../img/kibo/500065.png" width="96" alt=""><br>[Skyhawk](../kibo/Skyhawk.md) |
+| <img src="../img/kibo/500064.png" width="96" alt=""><br>[Hawkle](../kibo/Hawkle.md) | → Lv30 | <img src="../img/kibo/500353.png" width="96" alt=""><br>**Gusthawk** | → Lv60 | <img src="../img/kibo/500065.png" width="96" alt=""><br>[Skyhawk](../kibo/Skyhawk.md) |
 |---|---|---|---|---|
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 7 points
+- map 6560 — 1 point
+- map 6568 — 1 point
+- map 672 — 1 point
 
 ## Special Skill
 

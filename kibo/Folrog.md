@@ -13,6 +13,21 @@ JP フォローグ · id `500096` · element Dark · tier 3 · race Unique, Molt
 | <img src="../img/kibo/500095.png" width="96" alt=""><br>[Drogeco](../kibo/Drogeco.md) | → Lv40, Breath of Resentment ×1 | <img src="../img/kibo/500096.png" width="96" alt=""><br>**Folrog** |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 6 points
+- Lampblack Mine: Upper — 2 points
+- map 901 — 2 points
+- map 933 — 2 points
+- Fleece City — 1 point
+- TBD Lv. 3 — 1 point
+- map 6327 — 1 point
+- map 6343 — 1 point
+- map 651 — 1 point
+- map 6564 — 1 point
+
 ## Special Skill
 
 ### Poison Orb Tongue — Special Skill

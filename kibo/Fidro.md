@@ -13,6 +13,14 @@ JP フィドロ · id `500211` · element Fire Attribute · tier 5 · race Fanta
 | <img src="../img/kibo/500211.png" width="96" alt=""><br>**Fidro** | → Lv60 | <img src="../img/kibo/500212.png" width="96" alt=""><br>[Firock](../kibo/Firock.md) |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 4 points
+- Blazing Ward Lv. 5 — 1 point
+- map 6844 — 1 point
+
 ## Special Skill
 
 ### Flaming Rock Ward — Special Skill

@@ -13,6 +13,24 @@ JP ニャバット · id `500180` · element Dark · tier 4 · race Fantasy, Spi
 | <img src="../img/kibo/500179.png" width="96" alt=""><br>[Cheeky](../kibo/Cheeky.md) | → Lv40 | <img src="../img/kibo/500180.png" width="96" alt=""><br>**Titterbat** | → Lv60 | <img src="../img/kibo/500181.png" width="96" alt=""><br>[Cheshabat](../kibo/Cheshabat.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 7 points
+- Lampblack Mine: Upper — 7 points
+- map 6557 — 3 points
+- Sprout Valley — 2 points
+- Hall of Plenty — 1 point
+- TBD Lv. 2 — 1 point
+- TBD Lv. 3 — 1 point
+- map 652 — 1 point
+- map 6552 — 1 point
+- map 6583 — 1 point
+- map 6584 — 1 point
+- map 6587 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Deafening Sound Wave — Special Skill

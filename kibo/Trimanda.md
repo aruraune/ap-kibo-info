@@ -15,6 +15,38 @@ Variant name: Variant Trimanda
 | <img src="../img/kibo/500040.png" width="96" alt=""><br>[Airo](../kibo/Airo.md) | → Lv40 | <img src="../img/kibo/500041.png" width="96" alt=""><br>**Trimanda** | → Lv60, Veteran's Medal of Honor ×1 | <img src="../img/kibo/500042.png" width="96" alt=""><br>[Giganshaula](../kibo/Giganshaula.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 4 points
+- map 610 — 4 points
+- Fleece City — 2 points
+- map 6217 — 2 points
+- map 6826 — 2 points
+- map 6849 — 2 points
+- Lampblack Mine: Upper — 1 point
+- map 630 — 1 point
+- map 6312 — 1 point
+- map 6324 — 1 point
+- map 6332 — 1 point
+- map 6354 — 1 point
+- map 637 — 1 point
+- map 6377 — 1 point
+- map 6378 — 1 point
+- map 645 — 1 point
+- map 651 — 1 point
+- map 6566 — 1 point
+- map 6569 — 1 point
+- map 660 — 1 point
+- map 674 — 1 point
+- map 676 — 1 point
+- map 677 — 1 point
+- map 6805 — 1 point
+- map 6809 — 1 point
+- map 6812 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Ground Smash — Special Skill

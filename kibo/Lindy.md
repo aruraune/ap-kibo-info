@@ -13,6 +13,17 @@ JP リンディ · id `500517` · element Wood Attribute · tier 5 · race Fanta
 | <img src="../img/kibo/500516.png" width="96" alt=""><br>[Udda](../kibo/Udda.md) | → Lv40 | <img src="../img/kibo/500517.png" width="96" alt=""><br>**Lindy** | → Lv60 | <img src="../img/kibo/500518.png" width="96" alt=""><br>[Foley](../kibo/Foley.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 14 points
+- map 6584 — 2 points
+- Evergreen Ward Lv. 5 — 1 point
+- Rapids Ward Lv. 5 — 1 point
+- TBD 2 Lv. 5 — 1 point
+- map 6587 — 1 point
+
 ## Special Skill
 
 ### Thorn Growth — Special Skill

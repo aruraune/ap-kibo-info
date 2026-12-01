@@ -53,14 +53,14 @@ Increases this Kibo's Wood DMG by 10%.
 - [Grainy](../kibo/Grainy.md) — recommended
 - [Grenard](../kibo/Grenard.md) — recommended
 - [Kinoka](../kibo/Kinoka.md) — recommended
+- [Krisha](../kibo/Krisha.md) — recommended
 - [Kronek](../kibo/Kronek.md) — recommended
 - [Lazaduna](../kibo/Lazaduna.md) — recommended
 - [Lazulin](../kibo/Lazulin.md) — recommended
-- [Leafo](../kibo/Leafo.md) — recommended
+- [Leafox](../kibo/Leafox.md) — recommended
 - [Lindy](../kibo/Lindy.md) — recommended
 - [Popoty](../kibo/Popoty.md) — recommended
 - [Reidos](../kibo/Reidos.md) — recommended
-- [Seresha](../kibo/Seresha.md) — recommended
 - [Tsulief](../kibo/Tsulief.md) — recommended
 - [Tsumo](../kibo/Tsumo.md) — recommended
 - [Tsurnefi](../kibo/Tsurnefi.md) — recommended

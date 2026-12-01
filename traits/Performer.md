@@ -50,4 +50,4 @@ After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (ma
 
 - [Frogremi](../kibo/Frogremi.md) — fixed trait
 - [Frogure](../kibo/Frogure.md) — fixed trait
-- [Piad](../kibo/Piad.md) — fixed trait
+- [Notepole](../kibo/Notepole.md) — fixed trait

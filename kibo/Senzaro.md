@@ -13,6 +13,55 @@ JP センザロ · id `500052` · element Earth · tier 4 · race Unique, Scale 
 | <img src="../img/kibo/500051.png" width="96" alt=""><br>[Roccolo](../kibo/Roccolo.md) | → Lv40 | <img src="../img/kibo/500052.png" width="96" alt=""><br>**Senzaro** | → Lv60, Buried Treasure ×1 | <img src="../img/kibo/500053.png" width="96" alt=""><br>[Granzalos](../kibo/Granzalos.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 9 points
+- Sprout Valley — 8 points
+- map 802 — 8 points
+- Lampblack Mine: Upper — 5 points
+- map 6557 — 5 points
+- map 610 — 4 points
+- map 6587 — 4 points
+- map 6217 — 2 points
+- map 645 — 2 points
+- map 6550 — 2 points
+- map 6580 — 2 points
+- map 676 — 2 points
+- map 1101 — 1 point
+- map 1109 — 1 point
+- Evergreen Ward Lv. 2 — 1 point
+- Evergreen Ward Lv. 3 — 1 point
+- Rockwall Shield Lv. 2 — 1 point
+- map 62003 — 1 point
+- map 62004 — 1 point
+- Tutorial - Abby SSR — 1 point
+- Tutorial - Luruka SSR — 1 point
+- map 630 — 1 point
+- map 6303 — 1 point
+- map 631 — 1 point
+- map 6335 — 1 point
+- map 6347 — 1 point
+- map 637 — 1 point
+- map 6515 — 1 point
+- map 654 — 1 point
+- map 656 — 1 point
+- map 6568 — 1 point
+- map 660 — 1 point
+- map 663 — 1 point
+- map 669 — 1 point
+- map 673 — 1 point
+- map 674 — 1 point
+- map 6805 — 1 point
+- map 6812 — 1 point
+- map 6816 — 1 point
+- map 6826 — 1 point
+- map 6834 — 1 point
+- map 6901 — 1 point
+- map 6905 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Armor-Piercing Charge — Special Skill

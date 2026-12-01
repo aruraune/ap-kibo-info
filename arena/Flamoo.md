@@ -1,8 +1,8 @@
-# Moomo — Kibo Arena
+# Flamoo — Kibo Arena
 
 JP モーモ · id `500244` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
 
-[← Moomo](../kibo/Moomo.md) · [arena index](README.md)
+[← Flamoo](../kibo/Flamoo.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 
@@ -158,7 +158,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
   </details>
 
-## Moomo's Charge — Arena Special Skill
+## Flamoo's Charge — Arena Special Skill
 
 id `50024405` · JP モーモの突撃 · internal 焰哞冲击 · element Fire Attribute
 

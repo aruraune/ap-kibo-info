@@ -12,8 +12,43 @@ Variant name: Variant Flyly
 
 ## Evolution
 
-| <img src="../img/kibo/500066.png" width="96" alt=""><br>[Pyonru](../kibo/Pyonru.md) | → Lv30 | <img src="../img/kibo/500067.png" width="96" alt=""><br>**Flyly** | → Lv60 | <img src="../img/kibo/500068.png" width="96" alt=""><br>[Staray](../kibo/Staray.md) |
+| <img src="../img/kibo/500066.png" width="96" alt=""><br>[Airay](../kibo/Airay.md) | → Lv30 | <img src="../img/kibo/500067.png" width="96" alt=""><br>**Flyly** | → Lv60 | <img src="../img/kibo/500068.png" width="96" alt=""><br>[Staray](../kibo/Staray.md) |
 |---|---|---|---|---|
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 18 points
+- Charlulu Village — 5 points
+- Fleece City — 3 points
+- map 6847 — 2 points
+- Sprout Valley - Low — 2 points
+- Sprout Valley - Medium — 2 points
+- Rockwall Shield Lv. 2 — 1 point
+- Rockwall Shield Lv. 3 — 1 point
+- Rapids Ward Lv. 2 — 1 point
+- TBD 2 Lv. 2 — 1 point
+- TBD 2 Lv. 3 — 1 point
+- map 62139 — 1 point
+- map 6308 — 1 point
+- map 6327 — 1 point
+- map 6329 — 1 point
+- map 6346 — 1 point
+- map 6351 — 1 point
+- map 6352 — 1 point
+- map 6357 — 1 point
+- map 6362 — 1 point
+- map 6373 — 1 point
+- map 649 — 1 point
+- map 652 — 1 point
+- map 6520 — 1 point
+- map 653 — 1 point
+- map 6558 — 1 point
+- map 665 — 1 point
+- map 668 — 1 point
+- map 679 — 1 point
+- map 942 — 1 point
 
 ## Special Skill
 

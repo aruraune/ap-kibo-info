@@ -15,6 +15,13 @@ Variant name: Variant Kuku
 | <img src="../img/kibo/500304.png" width="96" alt=""><br>**Kuku** | → Lv40 | <img src="../img/kibo/500305.png" width="96" alt=""><br>[Kukul](../kibo/Kukul.md) | → Lv60 | <img src="../img/kibo/500306.png" width="96" alt=""><br>[Kukulk](../kibo/Kukulk.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 8 points
+- map 942 — 2 points
+
 ## Special Skill
 
 ### Whirlwind — Special Skill

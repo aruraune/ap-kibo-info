@@ -1,8 +1,8 @@
-# Sugarcheep — Kibo Arena
+# Tangtang — Kibo Arena
 
 JP 糖啾 · id `500748` · element Fire Attribute · tier 2 · race Unique, Feather · role Attack
 
-[← Sugarcheep](../kibo/Sugarcheep.md) · [arena index](README.md)
+[← Tangtang](../kibo/Tangtang.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 

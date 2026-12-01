@@ -21,6 +21,7 @@ Increases this Kibo's ATK by 110 and HP by 300.
 
 ## Kibo that list it
 
+- [Airay](../kibo/Airay.md) — recommended
 - [Airo](../kibo/Airo.md) — recommended
 - [Autamit](../kibo/Autamit.md) — recommended
 - [Azaley](../kibo/Azaley.md) — recommended
@@ -30,9 +31,7 @@ Increases this Kibo's ATK by 110 and HP by 300.
 - [Big Chalky & Inky](../kibo/Big_Chalky__Inky.md) — recommended
 - [Birdling](../kibo/Birdling.md) — recommended
 - [Birdling](../kibo/Birdling_500297.md) — recommended
-- [Bluebloom Kit](../kibo/Bluebloom_Kit.md) — recommended
 - [Boaraga](../kibo/Boaraga.md) — recommended
-- [Bomark](../kibo/Bomark.md) — recommended
 - [Breios](../kibo/Breios.md) — recommended
 - [Browdy](../kibo/Browdy.md) — recommended
 - [Cabbird](../kibo/Cabbird.md) — recommended
@@ -56,6 +55,7 @@ Increases this Kibo's ATK by 110 and HP by 300.
 - [Flaimo](../kibo/Flaimo.md) — recommended
 - [Flamme](../kibo/Flamme.md) — recommended
 - [Flammy](../kibo/Flammy.md) — recommended
+- [Flamoo](../kibo/Flamoo.md) — recommended
 - [Flufous](../kibo/Flufous.md) — recommended
 - [Flyly](../kibo/Flyly.md) — recommended
 - [Foley](../kibo/Foley.md) — recommended
@@ -85,6 +85,7 @@ Increases this Kibo's ATK by 110 and HP by 300.
 - [Icy](../kibo/Icy.md) — recommended
 - [Igneep](../kibo/Igneep.md) — recommended
 - [Ignest](../kibo/Ignest.md) — recommended
+- [Jadefox](../kibo/Jadefox.md) — recommended
 - [Jadeion](../kibo/Jadeion.md) — recommended
 - [King Raga](../kibo/King_Raga.md) — recommended
 - [Kinoka](../kibo/Kinoka.md) — recommended
@@ -106,11 +107,8 @@ Increases this Kibo's ATK by 110 and HP by 300.
 - [Melareed](../kibo/Melareed.md) — recommended
 - [Melomey](../kibo/Melomey.md) — recommended
 - [Melppo](../kibo/Melppo.md) — recommended
-- [Mephi](../kibo/Mephi.md) — recommended
 - [Mimic](../kibo/Mimic.md) — recommended
-- [Mohunga](../kibo/Mohunga.md) — recommended
 - [Monya](../kibo/Monya.md) — recommended
-- [Moomo](../kibo/Moomo.md) — recommended
 - [Nebulion](../kibo/Nebulion.md) — recommended
 - [Nightmit](../kibo/Nightmit.md) — recommended
 - [Niybat](../kibo/Niybat.md) — recommended
@@ -120,7 +118,7 @@ Increases this Kibo's ATK by 110 and HP by 300.
 - [Pepperbird](../kibo/Pepperbird.md) — recommended
 - [Pepperling](../kibo/Pepperling.md) — recommended
 - [Phantomfly](../kibo/Phantomfly.md) — recommended
-- [Pyonru](../kibo/Pyonru.md) — recommended
+- [Puffershark](../kibo/Puffershark.md) — recommended
 - [Radiva](../kibo/Radiva.md) — recommended
 - [Rafau](../kibo/Rafau.md) — recommended
 - [Rageshark](../kibo/Rageshark.md) — recommended
@@ -138,13 +136,15 @@ Increases this Kibo's ATK by 110 and HP by 300.
 - [Scarleck](../kibo/Scarleck.md) — recommended
 - [Schnelf](../kibo/Schnelf.md) — recommended
 - [Shadiva](../kibo/Shadiva.md) — recommended
+- [Shwoof](../kibo/Shwoof.md) — recommended
 - [Silkbloom Spiritfox](../kibo/Silkbloom_Spiritfox.md) — recommended
+- [Snowpup](../kibo/Snowpup.md) — recommended
 - [Staray](../kibo/Staray.md) — recommended
 - [Starmy](../kibo/Starmy.md) — recommended
 - [Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md) — recommended
-- [Sugarcheep](../kibo/Sugarcheep.md) — recommended
 - [Sweega](../kibo/Sweega.md) — recommended
 - [Tana](../kibo/Tana.md) — recommended
+- [Tangtang](../kibo/Tangtang.md) — recommended
 - [Taurick](../kibo/Taurick.md) — recommended
 - [Teaga](../kibo/Teaga.md) — recommended
 - [Tempest](../kibo/Tempest.md) — recommended

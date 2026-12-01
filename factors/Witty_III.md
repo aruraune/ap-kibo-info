@@ -38,7 +38,6 @@ Increases this Kibo's Wind DMG by 20%.
 ## Kibo that list it
 
 - [Batty](../kibo/Batty.md) — recommended
-- [Bluebloom Kit](../kibo/Bluebloom_Kit.md) — recommended
 - [Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) — recommended
 - [Frogremi](../kibo/Frogremi.md) — recommended
 - [Frogure](../kibo/Frogure.md) — recommended
@@ -47,25 +46,26 @@ Increases this Kibo's Wind DMG by 20%.
 - [Furnefi](../kibo/Furnefi.md) — recommended
 - [Griffa](../kibo/Griffa.md) — recommended
 - [Griffon](../kibo/Griffon.md) — recommended
+- [Gusthawk](../kibo/Gusthawk.md) — recommended
 - [Halcy](../kibo/Halcy.md) — recommended
 - [Halu](../kibo/Halu.md) — recommended
 - [Harcha](../kibo/Harcha.md) — recommended
 - [Hawkle](../kibo/Hawkle.md) — recommended
 - [Heidi](../kibo/Heidi.md) — recommended
 - [Homiro](../kibo/Homiro.md) — recommended
+- [Jadefox](../kibo/Jadefox.md) — recommended
 - [Kuku](../kibo/Kuku.md) — recommended
 - [Kukul](../kibo/Kukul.md) — recommended
 - [Kukulk](../kibo/Kukulk.md) — recommended
 - [Lepidelic](../kibo/Lepidelic.md) — recommended
-- [Mokyun](../kibo/Mokyun.md) — recommended
+- [Mokoon](../kibo/Mokoon.md) — recommended
 - [Niybat](../kibo/Niybat.md) — recommended
+- [Notepole](../kibo/Notepole.md) — recommended
 - [Pamora](../kibo/Pamora.md) — recommended
 - [Phantomfly](../kibo/Phantomfly.md) — recommended
-- [Piad](../kibo/Piad.md) — recommended
 - [Popoty](../kibo/Popoty.md) — recommended
 - [Schnelf](../kibo/Schnelf.md) — recommended
 - [Shadiva](../kibo/Shadiva.md) — recommended
-- [Shurak](../kibo/Shurak.md) — recommended
 - [Silkbloom Spiritfox](../kibo/Silkbloom_Spiritfox.md) — recommended
 - [Skyhawk](../kibo/Skyhawk.md) — recommended
 - [Sweega](../kibo/Sweega.md) — recommended

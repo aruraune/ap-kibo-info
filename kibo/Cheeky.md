@@ -13,6 +13,22 @@ JP チーキィ · id `500179` · element Dark · tier 4 · race Fantasy, Spirit
 | <img src="../img/kibo/500179.png" width="96" alt=""><br>**Cheeky** | → Lv40 | <img src="../img/kibo/500180.png" width="96" alt=""><br>[Titterbat](../kibo/Titterbat.md) | → Lv60 | <img src="../img/kibo/500181.png" width="96" alt=""><br>[Cheshabat](../kibo/Cheshabat.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- map 942 — 2 points
+- Fleece City — 1 point
+- Lampblack Mine: Upper — 1 point
+- map 6351 — 1 point
+- map 6360 — 1 point
+- map 6363 — 1 point
+- map 6377 — 1 point
+- map 6378 — 1 point
+- map 6552 — 1 point
+- map 6583 — 1 point
+- map 6584 — 1 point
+
 ## Special Skill
 
 ### Sound Wave — Special Skill

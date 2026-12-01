@@ -13,6 +13,13 @@ JP 憤怨坊 · id `500320` · element Dark, Fire Attribute · tier 5 · race Fa
 | <img src="../img/kibo/500319.png" width="96" alt=""><br>[Grinmask](../kibo/Grinmask.md) | → Lv40 | <img src="../img/kibo/500320.png" width="96" alt=""><br>**Wrathmask** | → Lv60 | <img src="../img/kibo/500321.png" width="96" alt=""><br>[Hellmask](../kibo/Hellmask.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Tutorial - Lan Xiangzi SR — 1 point
+- map 6309 — 1 point
+
 ## Special Skill
 
 ### Hellfire Burst — Special Skill

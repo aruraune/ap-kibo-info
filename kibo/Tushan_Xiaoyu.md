@@ -1086,7 +1086,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 
   </details>
 
-[other Kibo with this trait](../traits/Interwoven_Bonds_520174.md)
+[other Kibo with this trait](../traits/Interwoven_Bonds.md)
 
 ### 锁血 — Trait
 

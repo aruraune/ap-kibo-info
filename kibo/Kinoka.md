@@ -13,6 +13,15 @@ JP キノカ · id `500207` · element Wood Attribute · tier 4 · race Unique, 
 | <img src="../img/kibo/500207.png" width="96" alt=""><br>**Kinoka** | → Lv40 | <img src="../img/kibo/500208.png" width="96" alt=""><br>[Browdy](../kibo/Browdy.md) | → Lv60 | <img src="../img/kibo/500209.png" width="96" alt=""><br>[Foundy](../kibo/Foundy.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 17 points
+- Fleece City — 15 points
+- map 901 — 1 point
+- map 933 — 1 point
+
 ## Special Skill
 
 ### Power of the Forest — Special Skill

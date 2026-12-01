@@ -1,8 +1,8 @@
-# Piad — Kibo Arena
+# Notepole — Kibo Arena
 
 JP ピアッド · id `500368` · element Wind, Lightning · tier 4 · race Unique, Molt · role Support
 
-[← Piad](../kibo/Piad.md) · [arena index](README.md)
+[← Notepole](../kibo/Notepole.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 

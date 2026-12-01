@@ -48,5 +48,5 @@ After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and part
 ## Kibo with this trait
 
 - [Heidi](../kibo/Heidi.md) — fixed trait
-- [Mokyun](../kibo/Mokyun.md) — fixed trait
+- [Mokoon](../kibo/Mokoon.md) — fixed trait
 - [Wingriff](../kibo/Wingriff.md) — fixed trait

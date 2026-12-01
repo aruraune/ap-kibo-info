@@ -13,6 +13,19 @@ JP キラミィ · id `500117` · element Light · tier 4 · race Unique, Beast 
 | <img src="../img/kibo/500117.png" width="96" alt=""><br>**Kirami** | → Lv60 | <img src="../img/kibo/500118.png" width="96" alt=""><br>[Starmy](../kibo/Starmy.md) |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 5 points
+- map 6587 — 2 points
+- TBD Lv. 5 — 1 point
+- map 6570 — 1 point
+- map 6571 — 1 point
+- map 6572 — 1 point
+- map 6573 — 1 point
+- map 6861 — 1 point
+
 ## Special Skill
 
 ### Torrent of Starlight — Special Skill

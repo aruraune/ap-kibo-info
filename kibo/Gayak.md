@@ -15,6 +15,27 @@ Variant name: Variant Gayak
 | <img src="../img/kibo/500133.png" width="96" alt=""><br>[Gadori](../kibo/Gadori.md) | → Lv20 | <img src="../img/kibo/500134.png" width="96" alt=""><br>**Gayak** |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 30 points
+- Sprout Valley - Medium — 7 points
+- Charlulu Village — 6 points
+- Fleece City — 4 points
+- Charlulu Village Mirror — 3 points
+- map 610 — 3 points
+- map 6209 — 3 points
+- Sprout Valley - Low — 3 points
+- map 924 — 2 points
+- map 6334 — 1 point
+- map 637 — 1 point
+- map 645 — 1 point
+- map 676 — 1 point
+- map 677 — 1 point
+- map 6856 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Protective Field — Special Skill

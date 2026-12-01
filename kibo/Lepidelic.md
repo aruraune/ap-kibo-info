@@ -15,6 +15,25 @@ Variant name: 2147676921538560|2147676921538561|2147676921538562
 | <img src="../img/kibo/500043.png" width="96" alt=""><br>[Halu](../kibo/Halu.md) | → Lv30 | <img src="../img/kibo/500044.png" width="96" alt=""><br>[Halcy](../kibo/Halcy.md) | → Lv45 | <img src="../img/kibo/500045.png" width="96" alt=""><br>**Lepidelic** | → Lv60, Chrysalis Mirror ×1 | <img src="../img/kibo/500185.png" width="96" alt=""><br>[Phantomfly](../kibo/Phantomfly.md) |
 |---|---|---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 12 points
+- map 901 — 2 points
+- map 933 — 2 points
+- Charlulu Village — 1 point
+- TBD Lv. 4 — 1 point
+- Bittercold Wall Lv. 3 — 1 point
+- Bittercold Wall Lv. 4 — 1 point
+- TBD 1 Lv. 5 — 1 point
+- map 6339 — 1 point
+- map 637 — 1 point
+- map 639 — 1 point
+- map 6565 — 1 point
+- map 6843 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Lepidelic's Wing Dust — Special Skill

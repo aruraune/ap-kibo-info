@@ -1,21 +1,31 @@
-# Bomark
+# Puffershark
 
-<img src="../img/kibo/500293.png" width="256" alt="Bomark">
+<img src="../img/kibo/500293.png" width="256" alt="Puffershark">
 
 JP ボマーク · id `500293` · element Water Attribute, Fire Attribute · tier 5 · race Unique, Scale · role Attack
 
-> Bomark are ill-tempered and gang up on boats for fun. If one trips or takes a hard knock, the energy inside it becomes unstable and sets off an explosion. A Bomark barely gets a scratch from the blast, but any Kibo nearby is likely to get caught in it.
+> Puffershark are ill-tempered and gang up on boats for fun. If one trips or takes a hard knock, the energy inside it becomes unstable and sets off an explosion. A Puffershark barely gets a scratch from the blast, but any Kibo nearby is likely to get caught in it.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Bomark.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Puffershark.md)
 
 ## Evolution
 
-| <img src="../img/kibo/500293.png" width="96" alt=""><br>**Bomark** | → Lv40 | <img src="../img/kibo/500294.png" width="96" alt=""><br>[Rageshark](../kibo/Rageshark.md) | → Lv60 | <img src="../img/kibo/500295.png" width="96" alt=""><br>[Maelshark](../kibo/Maelshark.md) |
+| <img src="../img/kibo/500293.png" width="96" alt=""><br>**Puffershark** | → Lv40 | <img src="../img/kibo/500294.png" width="96" alt=""><br>[Rageshark](../kibo/Rageshark.md) | → Lv60 | <img src="../img/kibo/500295.png" width="96" alt=""><br>[Maelshark](../kibo/Maelshark.md) |
 |---|---|---|---|---|
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 15 points
+- map 923 — 3 points
+- map 942 — 3 points
+- map 6579 — 1 point
+- map 6580 — 1 point
 
 ## Special Skill
 
-### Bomark's Dive — Special Skill
+### Puffershark's Dive — Special Skill
 
 id `50029301` · JP ボマークの潜行 · internal 潜行爆鲨 · element Water Attribute
 
@@ -401,7 +411,7 @@ Fires small bubbles at enemies, dealing Water DMG and reducing enemy ATK.
 
 ## Co-op Attack
 
-### Bomark's Torrent — Co-op Attack
+### Puffershark's Torrent — Co-op Attack
 
 id `50029304` · JP ボマークの激流 · internal 爆鲨激流 · element Water Attribute
 

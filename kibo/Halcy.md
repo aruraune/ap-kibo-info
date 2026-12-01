@@ -15,6 +15,28 @@ Variant name: 2147672626571264|2147672626571265|2147672626571266
 | <img src="../img/kibo/500043.png" width="96" alt=""><br>[Halu](../kibo/Halu.md) | → Lv30 | <img src="../img/kibo/500044.png" width="96" alt=""><br>**Halcy** | → Lv45 | <img src="../img/kibo/500045.png" width="96" alt=""><br>[Lepidelic](../kibo/Lepidelic.md) | → Lv60, Chrysalis Mirror ×1 | <img src="../img/kibo/500185.png" width="96" alt=""><br>[Phantomfly](../kibo/Phantomfly.md) |
 |---|---|---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 30 points
+- map 644 — 2 points
+- Fleece City — 1 point
+- Bittercold Wall Lv. 3 — 1 point
+- Bittercold Wall Lv. 4 — 1 point
+- TBD 1 Lv. 5 — 1 point
+- "Deeper in the Forest" — 1 point
+- map 630 — 1 point
+- map 639 — 1 point
+- map 6561 — 1 point
+- map 6569 — 1 point
+- map 657 — 1 point
+- map 661 — 1 point
+- map 6843 — 1 point
+- map 6903 — 1 point
+- map 924 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Halcy's Phosphorus Powder — Special Skill

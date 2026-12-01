@@ -13,6 +13,17 @@ JP メラリード · id `500215` · element Fire Attribute · tier 5 · race Un
 | <img src="../img/kibo/500214.png" width="96" alt=""><br>[Monya](../kibo/Monya.md) | → Lv40 | <img src="../img/kibo/500215.png" width="96" alt=""><br>**Melareed** | → Lv60 | <img src="../img/kibo/500216.png" width="96" alt=""><br>[Leoburn](../kibo/Leoburn.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 7 points
+- map 6319 — 1 point
+- map 6557 — 1 point
+- map 6836 — 1 point
+- map 901 — 1 point
+- map 933 — 1 point
+
 ## Special Skill
 
 ### Blazing Claws — Special Skill

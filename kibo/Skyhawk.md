@@ -10,8 +10,29 @@ JP スカイホーク · id `500065` · element Wind · tier 4 · race Unique, F
 
 ## Evolution
 
-| <img src="../img/kibo/500064.png" width="96" alt=""><br>[Hawkle](../kibo/Hawkle.md) | → Lv30 | <img src="../img/kibo/500353.png" width="96" alt=""><br>[Shurak](../kibo/Shurak.md) | → Lv60 | <img src="../img/kibo/500065.png" width="96" alt=""><br>**Skyhawk** |
+| <img src="../img/kibo/500064.png" width="96" alt=""><br>[Hawkle](../kibo/Hawkle.md) | → Lv30 | <img src="../img/kibo/500353.png" width="96" alt=""><br>[Gusthawk](../kibo/Gusthawk.md) | → Lv60 | <img src="../img/kibo/500065.png" width="96" alt=""><br>**Skyhawk** |
 |---|---|---|---|---|
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 18 points
+- map 901 — 3 points
+- map 933 — 3 points
+- Charlulu Village Mirror — 1 point
+- Skyward Ward Lv. 3 — 1 point
+- Skyward Ward Lv. 4 — 1 point
+- Skyward Ward Lv. 5 — 1 point
+- TBD 1 Lv. 3 — 1 point
+- TBD 1 Lv. 4 — 1 point
+- map 6209 — 1 point
+- map 630 — 1 point
+- map 6322 — 1 point
+- map 6334 — 1 point
+- map 6562 — 1 point
+- map 6815 — 1 point
+- map 684 — 1 point
 
 ## Special Skill
 

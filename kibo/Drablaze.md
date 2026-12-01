@@ -13,6 +13,13 @@ JP ドラグブレイズ · id `500766` · element Fire Attribute · tier 6 · r
 | <img src="../img/kibo/500764.png" width="96" alt=""><br>[Draphy](../kibo/Draphy.md) | → Lv40 | <img src="../img/kibo/500765.png" width="96" alt=""><br>[Draforg](../kibo/Draforg.md) | → Lv60 | <img src="../img/kibo/500766.png" width="96" alt=""><br>**Drablaze** |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- map 901 — 1 point
+- map 933 — 1 point
+
 ## Special Skill
 
 ### Dragonfire Descent — Special Skill

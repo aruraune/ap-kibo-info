@@ -15,6 +15,29 @@ Variant name: 2148278216960000|2148278216960001|2148278216960002
 | <img src="../img/kibo/500043.png" width="96" alt=""><br>[Halu](../kibo/Halu.md) | → Lv30 | <img src="../img/kibo/500044.png" width="96" alt=""><br>[Halcy](../kibo/Halcy.md) | → Lv45 | <img src="../img/kibo/500045.png" width="96" alt=""><br>[Lepidelic](../kibo/Lepidelic.md) | → Lv60, Chrysalis Mirror ×1 | <img src="../img/kibo/500185.png" width="96" alt=""><br>**Phantomfly** |
 |---|---|---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 8 points
+- map 996 — 2 points
+- map 610 — 1 point
+- map 62139 — 1 point
+- map 6218 — 1 point
+- map 6306 — 1 point
+- map 6320 — 1 point
+- map 6330 — 1 point
+- map 6366 — 1 point
+- map 639 — 1 point
+- map 641 — 1 point
+- map 658 — 1 point
+- map 6852 — 1 point
+- map 6869 — 1 point
+- map 6900 — 1 point
+- map 901 — 1 point
+- map 919 — 1 point
+- map 933 — 1 point
+
 ## Special Skill
 
 ### Dazzling Wind — Special Skill

@@ -1,17 +1,34 @@
-# Mephi
+# Shwoof
 
-<img src="../img/kibo/500599.png" width="256" alt="Mephi">
+<img src="../img/kibo/500599.png" width="256" alt="Shwoof">
 
 JP メーフィ · id `500599` · element Earth · tier 4 · race Unique, Beast · role Attack
 
-> Soft, long wool covers a Mephi's head and back. When it crouches down on all fours, it looks so much like a Clodime that even Clodime take it for one of their own. Mephi often hide among Clodime herds, grazing and drinking from springs beside them in the daytime. At night, they bare their sharp fangs and claws. But Mephi are so weak that when they try to leave the herd to hunt, the Clodime on watch often butt them right back in...
+> Soft, long wool covers a Shwoof's head and back. When it crouches down on all fours, it looks so much like a Clodime that even Clodime take it for one of their own. Shwoof often hide among Clodime herds, grazing and drinking from springs beside them in the daytime. At night, they bare their sharp fangs and claws. But Shwoof are so weak that when they try to leave the herd to hunt, the Clodime on watch often butt them right back in...
 
-[← index](../README.md) · [Kibo Arena version](../arena/Mephi.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Shwoof.md)
 
 ## Evolution
 
-| <img src="../img/kibo/500599.png" width="96" alt=""><br>**Mephi** | → Lv40 | <img src="../img/kibo/500600.png" width="96" alt=""><br>[Maefon](../kibo/Maefon.md) | → Lv60, Light and Shadow Stone ×1 | <img src="../img/kibo/500601.png" width="96" alt=""><br>[Maewolf](../kibo/Maewolf.md) |
+| <img src="../img/kibo/500599.png" width="96" alt=""><br>**Shwoof** | → Lv40 | <img src="../img/kibo/500600.png" width="96" alt=""><br>[Maefon](../kibo/Maefon.md) | → Lv60, Light and Shadow Stone ×1 | <img src="../img/kibo/500601.png" width="96" alt=""><br>[Maewolf](../kibo/Maewolf.md) |
 |---|---|---|---|---|
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 12 points
+- map 62008 — 1 point
+- map 62010 — 1 point
+- Tutorial - Lily SR — 1 point
+- Tutorial - Symphoria SR — 1 point
+- Tutorial - Tushan Xiaoyu SSR — 1 point
+- map 6554 — 1 point
+- map 6574 — 1 point
+- map 6575 — 1 point
+- map 6576 — 1 point
+- map 6577 — 1 point
+- map 6587 — 1 point
 
 ## Special Skill
 
@@ -430,7 +447,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 ## Co-op Attack
 
-### Mephi's Fierce Strike — Co-op Attack
+### Shwoof's Fierce Strike — Co-op Attack
 
 id `50059901` · JP メーフィの猛撃 · internal 咩嗷猛击 · element Earth
 

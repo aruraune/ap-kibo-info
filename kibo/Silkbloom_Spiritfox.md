@@ -4,13 +4,13 @@
 
 JP 綺華の霊狐 · id `500610` · element Fire Attribute, Wind · tier 6 · race Unique, Beast · role Support
 
-> As Silkbloom Spiritfox grows, it becomes more supple and graceful. A thicker coat, 3 tails, and an even brighter shade of crimson are all signs of its growing power. Around the Bluebloom Kits that look up to it, Silkbloom Spiritfox acts mature, composed, and elegant. As soon as the kits are out of sight, its mischievous side comes out. It may have shed its youthful innocence, but it hasn't entirely grown up.
+> As Silkbloom Spiritfox grows, it becomes more supple and graceful. A thicker coat, 3 tails, and an even brighter shade of crimson are all signs of its growing power. Around the Jadefoxes that look up to it, Silkbloom Spiritfox acts mature, composed, and elegant. As soon as the kits are out of sight, its mischievous side comes out. It may have shed its youthful innocence, but it hasn't entirely grown up.
 
 [← index](../README.md) · [Kibo Arena version](../arena/Silkbloom_Spiritfox.md)
 
 ## Evolution
 
-| <img src="../img/kibo/500609.png" width="96" alt=""><br>[Bluebloom Kit](../kibo/Bluebloom_Kit.md) | → Lv40 | <img src="../img/kibo/500610.png" width="96" alt=""><br>**Silkbloom Spiritfox** | → Lv60 | <img src="../img/kibo/500611.png" width="96" alt=""><br>[Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) |
+| <img src="../img/kibo/500609.png" width="96" alt=""><br>[Jadefox](../kibo/Jadefox.md) | → Lv40 | <img src="../img/kibo/500610.png" width="96" alt=""><br>**Silkbloom Spiritfox** | → Lv60 | <img src="../img/kibo/500611.png" width="96" alt=""><br>[Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) |
 |---|---|---|---|---|
 
 ## Special Skill

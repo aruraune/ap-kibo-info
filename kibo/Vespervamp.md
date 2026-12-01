@@ -15,6 +15,28 @@ Variant name: Variant Vespervamp
 | <img src="../img/kibo/500573.png" width="96" alt=""><br>[Batty](../kibo/Batty.md) | → Lv30 | <img src="../img/kibo/500574.png" width="96" alt=""><br>[Niybat](../kibo/Niybat.md) | → Lv45 | <img src="../img/kibo/500575.png" width="96" alt=""><br>[Shadiva](../kibo/Shadiva.md) | → Lv60, Crimson Moon Mistbloom ×1 | <img src="../img/kibo/500360.png" width="96" alt=""><br>**Vespervamp** |
 |---|---|---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 3 points
+- map 600 — 1 point
+- map 62139 — 1 point
+- map 6218 — 1 point
+- map 6310 — 1 point
+- map 6320 — 1 point
+- map 6323 — 1 point
+- map 6366 — 1 point
+- map 6369 — 1 point
+- map 6825 — 1 point
+- map 6835 — 1 point
+- map 6900 — 1 point
+- map 901 — 1 point
+- map 919 — 1 point
+- map 923 — 1 point
+- map 933 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Shadow Claw Strike — Special Skill

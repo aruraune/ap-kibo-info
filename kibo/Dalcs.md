@@ -8,6 +8,16 @@ JP ダルク · id `500063` · element Dark · tier 0 · race Common · role
 
 [← index](../README.md)
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 14 points
+- map 841 — 9 points
+- Fleece City — 6 points
+- map 3000 — 4 points
+- map 3010 — 1 point
+
 ## World / fixed-slot skills
 
 ### 暗-解密技能 — world skill: Attack

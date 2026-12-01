@@ -15,6 +15,16 @@ Variant name: Variant Tsumo
 | <img src="../img/kibo/500046.png" width="96" alt=""><br>**Tsumo** | → Lv30 | <img src="../img/kibo/500047.png" width="96" alt=""><br>[Tsulief](../kibo/Tsulief.md) | → Lv60 | <img src="../img/kibo/500048.png" width="96" alt=""><br>[Tsurnefi](../kibo/Tsurnefi.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 20 points
+- Sprout Valley - Medium — 7 points
+- Uncharted Woodland — 2 points
+- Sprout Valley - Low — 2 points
+- Farm — 1 point
+
 ## Special Skill
 
 ### Tsumo's Sprout — Special Skill

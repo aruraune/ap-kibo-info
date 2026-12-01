@@ -10,8 +10,28 @@ JP フログレーミ · id `500370` · element Wind, Lightning · tier 4 · rac
 
 ## Evolution
 
-| <img src="../img/kibo/500368.png" width="96" alt=""><br>[Piad](../kibo/Piad.md) | → Lv40 | <img src="../img/kibo/500369.png" width="96" alt=""><br>[Frogure](../kibo/Frogure.md) | → Lv60 | <img src="../img/kibo/500370.png" width="96" alt=""><br>**Frogremi** |
+| <img src="../img/kibo/500368.png" width="96" alt=""><br>[Notepole](../kibo/Notepole.md) | → Lv40 | <img src="../img/kibo/500369.png" width="96" alt=""><br>[Frogure](../kibo/Frogure.md) | → Lv60 | <img src="../img/kibo/500370.png" width="96" alt=""><br>**Frogremi** |
 |---|---|---|---|---|
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 7 points
+- map 901 — 3 points
+- map 933 — 3 points
+- Sprout Valley — 1 point
+- Skyward Ward Lv. 5 — 1 point
+- map 62139 — 1 point
+- map 6346 — 1 point
+- map 6373 — 1 point
+- map 6520 — 1 point
+- map 653 — 1 point
+- map 6572 — 1 point
+- map 6587 — 1 point
+- map 665 — 1 point
+- map 668 — 1 point
+- map 679 — 1 point
 
 ## Special Skill
 

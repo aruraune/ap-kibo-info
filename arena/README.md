@@ -7,6 +7,7 @@ Arena skill sets and Arena cooldowns.
 | Kibo | element |
 |---|---|
 | [Abby](Abby.md) | Water Attribute, Wood Attribute |
+| [Airay](Airay.md) | Water Attribute |
 | [Airo](Airo.md) | Earth |
 | [Almaro](Almaro.md) | Fire Attribute, Earth |
 | [Amalteia](Amalteia.md) | Water Attribute, Light |
@@ -16,16 +17,14 @@ Arena skill sets and Arena cooldowns.
 | [Azudran](Azudran.md) | Water Attribute, Wood Attribute |
 | [Ballmou](Ballmou.md) | Lightning |
 | [Batty](Batty.md) | Dark, Wind |
+| [Beaver](Beaver.md) | Water Attribute |
 | [Berserk Cabbird](Berserk_Cabbird.md) | Dark |
 | [Big Chalky & Inky](Big_Chalky__Inky.md) | Dark |
-| [Billiver](Billiver.md) | Water Attribute |
 | [Birdling](Birdling.md) | Wood Attribute |
 | [Birdling](Birdling_500297.md) | Wood Attribute |
 | [Bluda](Bluda.md) | Water Attribute |
 | [Blue Signa](Blue_Signa.md) | Water Attribute |
-| [Bluebloom Kit](Bluebloom_Kit.md) | Fire Attribute, Wind |
 | [Boaraga](Boaraga.md) | Lightning, Earth |
-| [Bomark](Bomark.md) | Water Attribute, Fire Attribute |
 | [Breios](Breios.md) | Fire Attribute |
 | [Broken-Fang King-Raga](Broken-Fang_King-Raga.md) | Lightning, Earth |
 | [Bromol](Bromol.md) | Earth |
@@ -72,6 +71,7 @@ Arena skill sets and Arena cooldowns.
 | [Flame Raga](Flame_Raga.md) | Fire Attribute, Earth |
 | [Flamme](Flamme.md) | Fire Attribute |
 | [Flammy](Flammy.md) | Fire Attribute |
+| [Flamoo](Flamoo.md) | Fire Attribute |
 | [Flattail](Flattail.md) | Wood Attribute |
 | [Flufous](Flufous.md) | Lightning |
 | [Flyly](Flyly.md) | Water Attribute |
@@ -103,6 +103,7 @@ Arena skill sets and Arena cooldowns.
 | [Grinmask](Grinmask.md) | Dark, Fire Attribute |
 | [Gurumonk](Gurumonk.md) | Lightning |
 | [Gururu](Gururu.md) | Dark |
+| [Gusthawk](Gusthawk.md) | Wind |
 | [Halcy](Halcy.md) | Wind, Light |
 | [Halu](Halu.md) | Wind, Light |
 | [Harcha](Harcha.md) | Wind |
@@ -118,6 +119,7 @@ Arena skill sets and Arena cooldowns.
 | [Ignest](Ignest.md) | Fire Attribute |
 | [Inkchalk Haunt](Inkchalk_Haunt.md) | Dark |
 | [Inky & Chalky](Inky__Chalky.md) | Dark |
+| [Jadefox](Jadefox.md) | Fire Attribute, Wind |
 | [Jadeion](Jadeion.md) | Ice |
 | [Judgment Knight](Judgment_Knight.md) | Light |
 | [Kaea](Kaea.md) | Water Attribute |
@@ -125,6 +127,7 @@ Arena skill sets and Arena cooldowns.
 | [King Raga](King_Raga.md) | Lightning, Earth |
 | [Kinoka](Kinoka.md) | Wood Attribute |
 | [Kirami](Kirami.md) | Light |
+| [Krisha](Krisha.md) | Wood Attribute, Light |
 | [Kronek](Kronek.md) | Wood Attribute |
 | [Kuku](Kuku.md) | Wind, Water Attribute |
 | [Kukul](Kukul.md) | Wind, Water Attribute |
@@ -134,7 +137,7 @@ Arena skill sets and Arena cooldowns.
 | [Larati](Larati.md) | Lightning |
 | [Lazaduna](Lazaduna.md) | Water Attribute, Wood Attribute |
 | [Lazulin](Lazulin.md) | Water Attribute, Wood Attribute |
-| [Leafo](Leafo.md) | Wood Attribute |
+| [Leafox](Leafox.md) | Wood Attribute |
 | [Leoburn](Leoburn.md) | Fire Attribute |
 | [Lepidelic](Lepidelic.md) | Wind, Light |
 | [Lindy](Lindy.md) | Wood Attribute |
@@ -147,16 +150,14 @@ Arena skill sets and Arena cooldowns.
 | [Melareed](Melareed.md) | Fire Attribute |
 | [Melomey](Melomey.md) | Light |
 | [Melppo](Melppo.md) | Fire Attribute |
-| [Mephi](Mephi.md) | Earth |
 | [Mimic](Mimic.md) | Dark |
-| [Mohunga](Mohunga.md) | Ice |
-| [Mokyun](Mokyun.md) | Wind |
+| [Mokoon](Mokoon.md) | Wind |
 | [Monya](Monya.md) | Fire Attribute |
-| [Moomo](Moomo.md) | Fire Attribute |
 | [Mustiva](Mustiva.md) | Water Attribute |
 | [Nebulion](Nebulion.md) | Dark, Lightning |
 | [Nightmit](Nightmit.md) | Dark, Earth |
 | [Niybat](Niybat.md) | Dark, Wind |
+| [Notepole](Notepole.md) | Wind, Lightning |
 | [Nyahoo](Nyahoo.md) | Dark |
 | [Owlnighter](Owlnighter.md) | Dark |
 | [Pamora](Pamora.md) | Lightning, Wind |
@@ -164,11 +165,10 @@ Arena skill sets and Arena cooldowns.
 | [Pepperbird](Pepperbird.md) | Fire Attribute |
 | [Pepperling](Pepperling.md) | Fire Attribute |
 | [Phantomfly](Phantomfly.md) | Wind, Light |
-| [Piad](Piad.md) | Wind, Lightning |
 | [Picarin](Picarin.md) | Light |
 | [Ponylo](Ponylo.md) | Earth |
 | [Popoty](Popoty.md) | Wind, Wood Attribute |
-| [Pyonru](Pyonru.md) | Water Attribute |
+| [Puffershark](Puffershark.md) | Water Attribute, Fire Attribute |
 | [Radiva](Radiva.md) | Lightning |
 | [Rafau](Rafau.md) | Lightning |
 | [Rageshark](Rageshark.md) | Water Attribute, Fire Attribute |
@@ -199,14 +199,14 @@ Arena skill sets and Arena cooldowns.
 | [Seadro](Seadro.md) | Water Attribute |
 | [Searock](Searock.md) | Water Attribute |
 | [Senzaro](Senzaro.md) | Earth |
-| [Seresha](Seresha.md) | Wood Attribute, Light |
 | [Shadiva](Shadiva.md) | Dark, Wind |
 | [Sharbit](Sharbit.md) | Ice |
-| [Shurak](Shurak.md) | Wind |
+| [Shwoof](Shwoof.md) | Earth |
 | [Silkbloom Spiritfox](Silkbloom_Spiritfox.md) | Fire Attribute, Wind |
 | [Skyhawk](Skyhawk.md) | Wind |
 | [Snowbow](Snowbow.md) | Ice |
 | [Snowmy](Snowmy.md) | Ice |
+| [Snowpup](Snowpup.md) | Ice |
 | [Speekle](Speekle.md) | Light |
 | [Star Link Mark](Star_Link_Mark.md) | Non-elemental |
 | [Star Link Mark](Star_Link_Mark_500315.md) | Non-elemental |
@@ -219,8 +219,8 @@ Arena skill sets and Arena cooldowns.
 | [Staray](Staray.md) | Water Attribute |
 | [Starmy](Starmy.md) | Light |
 | [Starmy of the Perishing Light](Starmy_of_the_Perishing_Light.md) | Dark, Fire Attribute |
-| [Sugarcheep](Sugarcheep.md) | Fire Attribute |
 | [Sweega](Sweega.md) | Wind |
+| [Tangtang](Tangtang.md) | Fire Attribute |
 | [Taurick](Taurick.md) | Fire Attribute |
 | [Teaga](Teaga.md) | Ice |
 | [Tempest](Tempest.md) | Wind |

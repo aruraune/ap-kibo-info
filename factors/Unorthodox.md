@@ -55,6 +55,7 @@ Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% c
 
 ## Kibo that list it
 
+- [Airay](../kibo/Airay.md) — shiny factor pool
 - [Airo](../kibo/Airo.md) — shiny factor pool
 - [Autamit](../kibo/Autamit.md) — shiny factor pool
 - [Azaley](../kibo/Azaley.md) — shiny factor pool
@@ -62,7 +63,6 @@ Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% c
 - [Batty](../kibo/Batty.md) — shiny factor pool
 - [Birdling](../kibo/Birdling.md) — shiny factor pool
 - [Birdling](../kibo/Birdling_500297.md) — shiny factor pool
-- [Bomark](../kibo/Bomark.md) — shiny factor pool
 - [Breios](../kibo/Breios.md) — shiny factor pool
 - [Cabbird](../kibo/Cabbird.md) — shiny factor pool
 - [Cabbird](../kibo/Cabbird_500298.md) — shiny factor pool
@@ -79,6 +79,7 @@ Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% c
 - [Flaimo](../kibo/Flaimo.md) — shiny factor pool
 - [Flamme](../kibo/Flamme.md) — shiny factor pool
 - [Flammy](../kibo/Flammy.md) — shiny factor pool
+- [Flamoo](../kibo/Flamoo.md) — shiny factor pool
 - [Flufous](../kibo/Flufous.md) — shiny factor pool
 - [Flyly](../kibo/Flyly.md) — shiny factor pool
 - [Foley](../kibo/Foley.md) — shiny factor pool
@@ -104,6 +105,7 @@ Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% c
 - [Icy](../kibo/Icy.md) — shiny factor pool
 - [Igneep](../kibo/Igneep.md) — shiny factor pool
 - [Kirami](../kibo/Kirami.md) — shiny factor pool
+- [Krisha](../kibo/Krisha.md) — shiny factor pool
 - [Kuku](../kibo/Kuku.md) — shiny factor pool
 - [Kukul](../kibo/Kukul.md) — shiny factor pool
 - [Kukulk](../kibo/Kukulk.md) — shiny factor pool
@@ -117,17 +119,14 @@ Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% c
 - [Melareed](../kibo/Melareed.md) — shiny factor pool
 - [Melomey](../kibo/Melomey.md) — shiny factor pool
 - [Melppo](../kibo/Melppo.md) — shiny factor pool
-- [Mephi](../kibo/Mephi.md) — shiny factor pool
-- [Mohunga](../kibo/Mohunga.md) — shiny factor pool
 - [Monya](../kibo/Monya.md) — shiny factor pool
-- [Moomo](../kibo/Moomo.md) — shiny factor pool
 - [Nightmit](../kibo/Nightmit.md) — shiny factor pool
 - [Niybat](../kibo/Niybat.md) — shiny factor pool
 - [Peachy](../kibo/Peachy.md) — shiny factor pool
 - [Phantomfly](../kibo/Phantomfly.md) — shiny factor pool
 - [Picarin](../kibo/Picarin.md) — shiny factor pool
 - [Popoty](../kibo/Popoty.md) — shiny factor pool
-- [Pyonru](../kibo/Pyonru.md) — shiny factor pool
+- [Puffershark](../kibo/Puffershark.md) — shiny factor pool
 - [Rageshark](../kibo/Rageshark.md) — shiny factor pool
 - [Raikaumo](../kibo/Raikaumo.md) — shiny factor pool
 - [Rainel](../kibo/Rainel.md) — shiny factor pool
@@ -138,14 +137,15 @@ Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% c
 - [Scareclaw](../kibo/Scareclaw.md) — shiny factor pool
 - [Scarleck](../kibo/Scarleck.md) — shiny factor pool
 - [Schnelf](../kibo/Schnelf.md) — shiny factor pool
-- [Seresha](../kibo/Seresha.md) — shiny factor pool
 - [Shadiva](../kibo/Shadiva.md) — shiny factor pool
+- [Shwoof](../kibo/Shwoof.md) — shiny factor pool
+- [Snowpup](../kibo/Snowpup.md) — shiny factor pool
 - [Speekle](../kibo/Speekle.md) — shiny factor pool
 - [Staray](../kibo/Staray.md) — shiny factor pool
 - [Starmy](../kibo/Starmy.md) — shiny factor pool
-- [Sugarcheep](../kibo/Sugarcheep.md) — shiny factor pool
 - [Sweega](../kibo/Sweega.md) — shiny factor pool
 - [Tana](../kibo/Tana.md) — shiny factor pool
+- [Tangtang](../kibo/Tangtang.md) — shiny factor pool
 - [Taurick](../kibo/Taurick.md) — shiny factor pool
 - [Teaga](../kibo/Teaga.md) — shiny factor pool
 - [Thundel](../kibo/Thundel.md) — shiny factor pool

@@ -35,4 +35,4 @@ Increases all allies' Healing Received by 20%. Does not stack.
 
 ## Kibo that list it
 
-- [Seresha](../kibo/Seresha.md) — innate factor pool
+- [Krisha](../kibo/Krisha.md) — innate factor pool

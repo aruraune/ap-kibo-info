@@ -52,11 +52,11 @@ After this Kibo deals DMG, increases its ATK by 0.6%, up to 12%, for 16s.
 ## Kibo that list it
 
 - [Autamit](../kibo/Autamit.md) — innate factor pool
-- [Bomark](../kibo/Bomark.md) — innate factor pool
 - [Fearclaw](../kibo/Fearclaw.md) — innate factor pool
 - [Kirami](../kibo/Kirami.md) — innate factor pool
 - [Maelshark](../kibo/Maelshark.md) — innate factor pool
 - [Nightmit](../kibo/Nightmit.md) — innate factor pool
+- [Puffershark](../kibo/Puffershark.md) — innate factor pool
 - [Rageshark](../kibo/Rageshark.md) — innate factor pool
 - [Scareclaw](../kibo/Scareclaw.md) — innate factor pool
 - [Starmy](../kibo/Starmy.md) — innate factor pool

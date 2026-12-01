@@ -13,6 +13,17 @@ JP ニャアホ · id `500354` · element Dark · tier 4 · race Unique, Feather
 | <img src="../img/kibo/500354.png" width="96" alt=""><br>**Nyahoo** | → Lv30 | <img src="../img/kibo/500355.png" width="96" alt=""><br>[Owlnighter](../kibo/Owlnighter.md) |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 19 points
+- Sprout Valley — 9 points
+- map 6557 — 2 points
+- map 6578 — 2 points
+- map 6587 — 2 points
+- map 942 — 2 points
+
 ## Special Skill
 
 ### Knockdown — Special Skill

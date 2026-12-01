@@ -13,6 +13,19 @@ JP ブローモル · id `500137` · element Earth · tier 4 · race Unique, Bea
 | <img src="../img/kibo/500135.png" width="96" alt=""><br>[Bron](../kibo/Bron.md) | → Lv60 | <img src="../img/kibo/500137.png" width="96" alt=""><br>**Bromol** |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 6 points
+- Evergreen Ward Lv. 4 — 1 point
+- Rockwall Shield Lv. 3 — 1 point
+- Rockwall Shield Lv. 4 — 1 point
+- Rockwall Shield Lv. 5 — 1 point
+- map 6340 — 1 point
+- map 901 — 1 point
+- map 933 — 1 point
+
 ## Special Skill
 
 ### Armored Charge — Special Skill

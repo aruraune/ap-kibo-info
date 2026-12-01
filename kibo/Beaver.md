@@ -1,17 +1,24 @@
-# Billiver
+# Beaver
 
-<img src="../img/kibo/500261.png" width="256" alt="Billiver">
+<img src="../img/kibo/500261.png" width="256" alt="Beaver">
 
 JP ビリバー · id `500261` · element Water Attribute · tier 5 · race Unique, Beast · role Burst
 
-> Billiver's little head is full of questions. Shy and unsure of its building skills, it always worries that a half-chewed tree will fall on it. That's why it never goes anywhere without a protective shell. Its greatest dream is to build its own dam lodge and sleep soundly in it every night.
+> Beaver's little head is full of questions. Shy and unsure of its building skills, it always worries that a half-chewed tree will fall on it. That's why it never goes anywhere without a protective shell. Its greatest dream is to build its own dam lodge and sleep soundly in it every night.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Billiver.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Beaver.md)
 
 ## Evolution
 
-| <img src="../img/kibo/500261.png" width="96" alt=""><br>**Billiver** | → Lv40 | <img src="../img/kibo/500262.png" width="96" alt=""><br>[Waver](../kibo/Waver.md) | → Lv60 | <img src="../img/kibo/500263.png" width="96" alt=""><br>[Mustiva](../kibo/Mustiva.md) |
+| <img src="../img/kibo/500261.png" width="96" alt=""><br>**Beaver** | → Lv40 | <img src="../img/kibo/500262.png" width="96" alt=""><br>[Waver](../kibo/Waver.md) | → Lv60 | <img src="../img/kibo/500263.png" width="96" alt=""><br>[Mustiva](../kibo/Mustiva.md) |
 |---|---|---|---|---|
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Charlulu Village — 4 points
+- Sprout Valley — 2 points
 
 ## Special Skill
 
@@ -351,7 +358,7 @@ Fires small bubbles at enemies, dealing Water DMG and reducing enemy ATK.
 
 ## Co-op Attack
 
-### Billiver's Water Jet — Co-op Attack
+### Beaver's Water Jet — Co-op Attack
 
 id `50026104` · JP ビリバーの水流 · internal 狸仔水流 · element Water Attribute
 

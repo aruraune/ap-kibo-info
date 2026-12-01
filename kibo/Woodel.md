@@ -13,6 +13,15 @@ JP ウッデル · id `500148` · element Wood Attribute · tier 1 · race Fanta
 | <img src="../img/kibo/500147.png" width="96" alt=""><br>[Woody](../kibo/Woody.md) | → Lv20 | <img src="../img/kibo/500148.png" width="96" alt=""><br>**Woodel** | → Lv40 | <img src="../img/kibo/500149.png" width="96" alt=""><br>[Vindest](../kibo/Vindest.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 16 points
+- map 860 — 7 points
+- Fleece City — 1 point
+- map 6806 — 1 point
+
 ## Special Skill
 
 ### Creeping Vines — Special Skill

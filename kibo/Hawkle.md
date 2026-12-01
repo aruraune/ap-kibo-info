@@ -10,8 +10,21 @@ JP ホークル · id `500064` · element Wind · tier 4 · race Unique, Feather
 
 ## Evolution
 
-| <img src="../img/kibo/500064.png" width="96" alt=""><br>**Hawkle** | → Lv30 | <img src="../img/kibo/500353.png" width="96" alt=""><br>[Shurak](../kibo/Shurak.md) | → Lv60 | <img src="../img/kibo/500065.png" width="96" alt=""><br>[Skyhawk](../kibo/Skyhawk.md) |
+| <img src="../img/kibo/500064.png" width="96" alt=""><br>**Hawkle** | → Lv30 | <img src="../img/kibo/500353.png" width="96" alt=""><br>[Gusthawk](../kibo/Gusthawk.md) | → Lv60 | <img src="../img/kibo/500065.png" width="96" alt=""><br>[Skyhawk](../kibo/Skyhawk.md) |
 |---|---|---|---|---|
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 28 points
+- Charlulu Village Mirror — 4 points
+- map 6209 — 4 points
+- Skyward Ward Lv. 3 — 1 point
+- Skyward Ward Lv. 4 — 1 point
+- Skyward Ward Lv. 5 — 1 point
+- TBD 1 Lv. 3 — 1 point
+- TBD 1 Lv. 4 — 1 point
 
 ## Special Skill
 

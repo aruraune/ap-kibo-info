@@ -10,8 +10,17 @@ JP メイルジャーク · id `500295` · element Water Attribute, Fire Attribu
 
 ## Evolution
 
-| <img src="../img/kibo/500293.png" width="96" alt=""><br>[Bomark](../kibo/Bomark.md) | → Lv40 | <img src="../img/kibo/500294.png" width="96" alt=""><br>[Rageshark](../kibo/Rageshark.md) | → Lv60 | <img src="../img/kibo/500295.png" width="96" alt=""><br>**Maelshark** |
+| <img src="../img/kibo/500293.png" width="96" alt=""><br>[Puffershark](../kibo/Puffershark.md) | → Lv40 | <img src="../img/kibo/500294.png" width="96" alt=""><br>[Rageshark](../kibo/Rageshark.md) | → Lv60 | <img src="../img/kibo/500295.png" width="96" alt=""><br>**Maelshark** |
 |---|---|---|---|---|
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 2 points
+- map 901 — 2 points
+- map 933 — 2 points
+- map 6823 — 1 point
 
 ## Special Skill
 

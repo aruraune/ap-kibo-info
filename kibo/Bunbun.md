@@ -8,6 +8,17 @@ JP ブルル · id `500091` · element Lightning, Earth · tier 5 · race Unique
 
 [← index](../README.md) · [Kibo Arena version](../arena/Bunbun.md)
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Charlulu Village — 7 points
+- Sprout Valley — 3 points
+- Charlulu Village Mirror — 2 points
+- Delivery Dash Dungeon 1-1 — 2 points
+- Delivery Dash Dungeon 2 — 2 points
+- map 6209 — 1 point
+
 ## Special Skill
 
 ### Headlong Charge — Special Skill

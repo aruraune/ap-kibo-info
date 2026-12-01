@@ -4,7 +4,7 @@
 
 ## Interwoven Bonds
 
-id `520174` · JP 繋がる縁 · internal 结缘
+id `520190` · JP 繋がる縁 · internal 缘聚
 
 Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1 stack, plus 0.2% for every 100 base EX Power the inflicter has. The bonus per 1 stack is capped at 3% and lasts 16s. At 9 stacks, grants "Interwoven Bonds", increasing Fire DMG dealt by an additional 5%.
 
@@ -56,8 +56,6 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
   element `520174002` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 9, attributeID FIRE_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 2061 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)`
-
-  Lv1: valueParam `1#1800\|2#300\|7#10000\|8#30`
 
   </details>
 
@@ -223,15 +221,12 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 
   amount: formula 5 `A`
 
-  Lv1: valueParam `1#500\|2#0\|7#10000\|8#500`
-
   </details>
 
 - **Trigger** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Bond - Bond Formed Tail Visual Trigger - Menghua Nine-Tailed Fox*
-  - condition 7 with param 520174012
-  - then applies element `520174021`
-  - then applies element `520174025`
+  *Developer note (machine-translated): Bond - Trigger (Visual) — After casting ultimate or normal skill, add trigger depending on situation*
+  - then applies element `520174005`
+  - then applies element `520174005`
 
   | Lv | duration |
   |---|---|
@@ -239,12 +234,28 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 
   <details><summary>raw data</summary>
 
-  element `520174018` (ConfigTTriggerElementParams) · combineType Cover, combineNumber -1, exitBattleClear True, elementType TriggerElement
+  element `520174013` (ConfigTTriggerElementParams) · combineType Cover, combineNumber -1, exitBattleClear True, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Bond - Bond Formed Tail Visual Trigger - Qinghua Cub Fox*
+  - condition 13 with param 520174012
+  - then applies element `520174023`
+  - then applies element `520174027`
+
+  | Lv | duration |
+  |---|---|
+  | 1 | -1 (as stored) |
+
+  <details><summary>raw data</summary>
+
+  element `520174020` (ConfigTTriggerElementParams) · combineType Cover, combineNumber -1, exitBattleClear True, elementType TriggerElement
 
   </details>
 
 - **Buff** · re-apply: stack (叠加)
-  *Developer note (machine-translated): Bond - [Bond Formed] Tail Visual - Menghua Nine-Tailed Fox*
+  *Developer note (machine-translated): Bond - [Bond Formed] Tail Visual - Qinghua Cub Fox*
 
   | Lv | duration |
   |---|---|
@@ -252,12 +263,12 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 
   <details><summary>raw data</summary>
 
-  element `520174021` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
+  element `520174023` (ConfigTBuffElementParams) · maxCount -1, combineType Overlying, combineNumber 1, elementType BuffElement
 
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Bond - Bond Formed Switch Ultimate Sub-skill - Menghua Nine-Tailed Fox — Switch to enhanced form*
+  *Developer note (machine-translated): Bond - Bond Formed Switch Ultimate Sub-skill - Qinghua Cub Fox — Switch to enhanced form*
 
   | Lv | duration |
   |---|---|
@@ -265,11 +276,10 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 
   <details><summary>raw data</summary>
 
-  element `520174025` (ConfigTSwitchSkillIndexElementParams) · combineType Cover, elementType SwitchSkillIndexElement
+  element `520174027` (ConfigTSwitchSkillIndexElementParams) · combineType Cover, elementType SwitchSkillIndexElement
 
   </details>
 
 ## Kibo with this trait
 
-- [Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) — fixed trait
-- [Tushan Xiaoyu](../kibo/Tushan_Xiaoyu.md) — fixed trait
+- [Jadefox](../kibo/Jadefox.md) — fixed trait

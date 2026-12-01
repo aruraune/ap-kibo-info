@@ -13,6 +13,28 @@ JP ファウンディ · id `500209` · element Wood Attribute · tier 4 · race
 | <img src="../img/kibo/500207.png" width="96" alt=""><br>[Kinoka](../kibo/Kinoka.md) | → Lv40 | <img src="../img/kibo/500208.png" width="96" alt=""><br>[Browdy](../kibo/Browdy.md) | → Lv60 | <img src="../img/kibo/500209.png" width="96" alt=""><br>**Foundy** |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 11 points
+- Sprout Valley — 6 points
+- map 901 — 3 points
+- map 933 — 3 points
+- Charlulu Village — 1 point
+- Evergreen Ward Lv. 3 — 1 point
+- Evergreen Ward Lv. 4 — 1 point
+- Evergreen Ward Lv. 5 — 1 point
+- Blazing Ward Lv. 4 — 1 point
+- TBD 2 Lv. 4 — 1 point
+- TBD 2 Lv. 5 — 1 point
+- map 631 — 1 point
+- map 6363 — 1 point
+- map 6587 — 1 point
+- map 660 — 1 point
+- map 6901 — 1 point
+- map 6905 — 1 point
+
 ## Special Skill
 
 ### Forest Guardian's Bind — Special Skill

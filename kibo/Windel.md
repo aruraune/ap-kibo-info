@@ -13,6 +13,13 @@ JP ウィンデル · id `500127` · element Wind · tier 1 · race Fantasy, Ele
 | <img src="../img/kibo/500126.png" width="96" alt=""><br>[Windy](../kibo/Windy.md) | → Lv20 | <img src="../img/kibo/500127.png" width="96" alt=""><br>**Windel** | → Lv40 | <img src="../img/kibo/500128.png" width="96" alt=""><br>[Tempest](../kibo/Tempest.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 19 points
+- map 924 — 1 point
+
 ## Special Skill
 
 ### Wind Spirit's Gale — Special Skill

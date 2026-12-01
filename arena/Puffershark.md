@@ -1,8 +1,8 @@
-# Bomark — Kibo Arena
+# Puffershark — Kibo Arena
 
 JP ボマーク · id `500293` · element Water Attribute, Fire Attribute · tier 5 · race Unique, Scale · role Attack
 
-[← Bomark](../kibo/Bomark.md) · [arena index](README.md)
+[← Puffershark](../kibo/Puffershark.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 
@@ -88,7 +88,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
   </details>
 
-## Bomark's Dive — Arena Special Skill
+## Puffershark's Dive — Arena Special Skill
 
 id `50029310` · JP ボマークの潜行 · internal 潜行爆鲨 · element Water Attribute
 

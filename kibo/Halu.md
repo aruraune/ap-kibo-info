@@ -15,6 +15,13 @@ Variant name: 2147668331603968|2147668331603969|2147668331603970
 | <img src="../img/kibo/500043.png" width="96" alt=""><br>**Halu** | → Lv30 | <img src="../img/kibo/500044.png" width="96" alt=""><br>[Halcy](../kibo/Halcy.md) | → Lv45 | <img src="../img/kibo/500045.png" width="96" alt=""><br>[Lepidelic](../kibo/Lepidelic.md) | → Lv60, Chrysalis Mirror ×1 | <img src="../img/kibo/500185.png" width="96" alt=""><br>[Phantomfly](../kibo/Phantomfly.md) |
 |---|---|---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 12 points
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Halu's Phosphor — Special Skill

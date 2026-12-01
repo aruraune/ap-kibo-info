@@ -38,8 +38,6 @@ Increases this Kibo's Fire DMG by 10%.
 ## Kibo that list it
 
 - [Almaro](../kibo/Almaro.md) — recommended
-- [Bluebloom Kit](../kibo/Bluebloom_Kit.md) — recommended
-- [Bomark](../kibo/Bomark.md) — recommended
 - [Breios](../kibo/Breios.md) — recommended
 - [Chofuko](../kibo/Chofuko.md) — recommended
 - [Crimzol](../kibo/Crimzol.md) — recommended
@@ -57,21 +55,23 @@ Increases this Kibo's Fire DMG by 10%.
 - [Flame Raga](../kibo/Flame_Raga.md) — recommended
 - [Flamme](../kibo/Flamme.md) — recommended
 - [Flammy](../kibo/Flammy.md) — recommended
+- [Flamoo](../kibo/Flamoo.md) — recommended
 - [Grago](../kibo/Grago.md) — recommended
 - [Grinmask](../kibo/Grinmask.md) — recommended
 - [Hellmask](../kibo/Hellmask.md) — recommended
 - [Igneep](../kibo/Igneep.md) — recommended
 - [Ignest](../kibo/Ignest.md) — recommended
+- [Jadefox](../kibo/Jadefox.md) — recommended
 - [Leoburn](../kibo/Leoburn.md) — recommended
 - [Maelshark](../kibo/Maelshark.md) — recommended
 - [Magmalos](../kibo/Magmalos.md) — recommended
 - [Melareed](../kibo/Melareed.md) — recommended
 - [Melppo](../kibo/Melppo.md) — recommended
 - [Monya](../kibo/Monya.md) — recommended
-- [Moomo](../kibo/Moomo.md) — recommended
 - [Peachy](../kibo/Peachy.md) — recommended
 - [Pepperbird](../kibo/Pepperbird.md) — recommended
 - [Pepperling](../kibo/Pepperling.md) — recommended
+- [Puffershark](../kibo/Puffershark.md) — recommended
 - [Rageshark](../kibo/Rageshark.md) — recommended
 - [Rubeetle](../kibo/Rubeetle.md) — recommended
 - [Rubitz](../kibo/Rubitz.md) — recommended
@@ -79,6 +79,6 @@ Increases this Kibo's Fire DMG by 10%.
 - [Scarleck](../kibo/Scarleck.md) — recommended
 - [Silkbloom Spiritfox](../kibo/Silkbloom_Spiritfox.md) — recommended
 - [Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md) — recommended
-- [Sugarcheep](../kibo/Sugarcheep.md) — recommended
+- [Tangtang](../kibo/Tangtang.md) — recommended
 - [Taurick](../kibo/Taurick.md) — recommended
 - [Wrathmask](../kibo/Wrathmask.md) — recommended

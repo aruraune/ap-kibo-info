@@ -10,6 +10,35 @@ Variant name: Variant Harcha
 
 [← index](../README.md) · [Kibo Arena version](../arena/Harcha.md)
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley - Low — 13 points
+- Sprout Valley — 12 points
+- map 610 — 6 points
+- map 996 — 5 points
+- Sprout Valley - Medium — 4 points
+- Fleece City — 3 points
+- map 1500 — 2 points
+- Charlulu Village — 2 points
+- map 6342 — 2 points
+- map 942 — 2 points
+- map 620 — 1 point
+- map 630 — 1 point
+- map 6334 — 1 point
+- map 6337 — 1 point
+- map 6349 — 1 point
+- map 640 — 1 point
+- map 642 — 1 point
+- map 644 — 1 point
+- map 646 — 1 point
+- map 6510 — 1 point
+- map 659 — 1 point
+- map 670 — 1 point
+- map 672 — 1 point
+- map 6902 — 1 point
+
 ## Special Skill
 
 ### Harcha's Charge — Special Skill

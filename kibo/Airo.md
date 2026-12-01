@@ -15,6 +15,20 @@ Variant name: Variant Airo
 | <img src="../img/kibo/500040.png" width="96" alt=""><br>**Airo** | → Lv40 | <img src="../img/kibo/500041.png" width="96" alt=""><br>[Trimanda](../kibo/Trimanda.md) | → Lv60, Veteran's Medal of Honor ×1 | <img src="../img/kibo/500042.png" width="96" alt=""><br>[Giganshaula](../kibo/Giganshaula.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 19 points
+- Fleece City — 10 points
+- Charlulu Village — 2 points
+- Charlulu Village Mirror — 2 points
+- map 6209 — 2 points
+- map 6805 — 1 point
+- map 6809 — 1 point
+- map 6812 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Tail Smash — Special Skill

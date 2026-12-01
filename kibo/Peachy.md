@@ -15,6 +15,17 @@ Variant name: Variant Peachy
 | <img src="../img/kibo/500156.png" width="96" alt=""><br>**Peachy** | → Lv20 | <img src="../img/kibo/500157.png" width="96" alt=""><br>[Melppo](../kibo/Melppo.md) | → Lv40 | <img src="../img/kibo/500158.png" width="96" alt=""><br>[Scarleck](../kibo/Scarleck.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 18 points
+- Sprout Valley - Low — 8 points
+- Sprout Valley - Medium — 4 points
+- map 6857 — 2 points
+- Lampblack Mine: Upper — 1 point
+- map 6354 — 1 point
+
 ## Special Skill
 
 ### Whirlwind of Sparks — Special Skill

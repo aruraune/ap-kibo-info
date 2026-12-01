@@ -13,6 +13,20 @@ JP モーニャ · id `500214` · element Fire Attribute · tier 5 · race Uniqu
 | <img src="../img/kibo/500214.png" width="96" alt=""><br>**Monya** | → Lv40 | <img src="../img/kibo/500215.png" width="96" alt=""><br>[Melareed](../kibo/Melareed.md) | → Lv60 | <img src="../img/kibo/500216.png" width="96" alt=""><br>[Leoburn](../kibo/Leoburn.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 6 points
+- Azure Thunder Boon Lv. 4 — 1 point
+- Blazing Ward Lv. 3 — 1 point
+- Blazing Ward Lv. 4 — 1 point
+- Blazing Ward Lv. 5 — 1 point
+- TBD 1 Lv. 4 — 1 point
+- TBD 1 Lv. 5 — 1 point
+- map 901 — 1 point
+- map 933 — 1 point
+
 ## Special Skill
 
 ### Monya's Claws — Special Skill

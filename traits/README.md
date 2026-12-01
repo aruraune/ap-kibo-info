@@ -19,53 +19,53 @@ Traits are fixed per Kibo (no Kibo has a random trait list in this build).
 | [Charge Crystal](Charge_Crystal.md) | `5101304` | Cobaltag, Crimzol, Rubeetle, Rubitz, Sapitz, Sapphiras |
 | [Charge Sigil](Charge_Sigil.md) | `5101502` | Kuku, Kukul, Kukulk, Pepperbird, Pepperling, Velvet |
 | [Charge-Storing Core](Charge-Storing_Core.md) | `5101516` | Larappo, Larati |
-| [Charged Burn](Charged_Burn.md) | `520168` | Bomark, Maelshark, Rageshark |
-| [Clever and Cute](Clever_and_Cute.md) | `5101514` | Foley, Lindy, Phantomfly, Sharbit, Snowbow, Snowmy, Sugarcheep, Udda |
+| [Charged Burn](Charged_Burn.md) | `520168` | Maelshark, Puffershark, Rageshark |
+| [Clever and Cute](Clever_and_Cute.md) | `5101514` | Foley, Lindy, Phantomfly, Sharbit, Snowbow, Snowmy, Tangtang, Udda |
 | [Conductive Body](Conductive_Body.md) | `5101303` | Electrily, Electrocutter |
 | [Darkflame Erosion](Darkflame_Erosion.md) | `5101609` | Grinmask, Hellmask, Wrathmask |
 | [Dragon Bloodline](Dragon_Bloodline.md) | `5101201` | Azudran, Drablaze, Draforg, Draphy, Jadeion, Lazaduna, Lazulin |
 | [Dragonfire](Dragonfire.md) | `520169` | Drablaze, Draforg, Draphy, Seaclid |
 | [Elemental Affinity](Elemental_Affinity.md) | `5101103` | Radiva, Rafau, Sharbit |
-| [Elemental Horns](Elemental_Horns.md) | `5101221` | Boaraga, Breios, Bunbun, Chonoko, Flaimo, Flamme, Igneep, King Raga, Moomo, Raikaumo, Raithump, Taurick |
+| [Elemental Horns](Elemental_Horns.md) | `5101221` | Boaraga, Breios, Bunbun, Chonoko, Flaimo, Flamme, Flamoo, Igneep, King Raga, Raikaumo, Raithump, Taurick |
 | [Energizing Dust](Energizing_Dust.md) | `5101601` | Halcy, Halu, Lepidelic, Phantomfly |
 | [Energy Body](Energy_Body.md) | `5101302` | Fifi, Firel, Frozest, Icel, Icy, Ignest, Tempest, Thundel, Thundy, Vindest, Voltest, Windel, Windy, Woodel, Woody |
 | [Expert Hunter](Expert_Hunter.md) | `5101305` | Airo, Giganshaula, Trimanda |
-| [First Strike Fang](First_Strike_Fang.md) | `5101306` | Luporime, Mohunga, Salamand, Ysgar |
+| [First Strike Fang](First_Strike_Fang.md) | `5101306` | Luporime, Salamand, Snowpup, Ysgar |
 | [Flammable Body](Flammable_Body.md) | `5101226` | Chofuko, Dreambloom Nine-Tail, Fireraga, Flame Raga, Leoburn, Melareed, Monya |
 | [Forest Blessing](Forest_Blessing.md) | `5101307` | Browdy, Foundy, Kinoka |
 | [Ghost Blade](Ghost_Blade.md) | `5101616` | Hellmask |
 | [Ghostfire](Ghostfire.md) | `5101317` | Inkchalk Haunt, Inky & Chalky |
-| [Gift for Water](Gift_for_Water.md) | `5101512` | Billiver, Mustiva, Waver |
+| [Gift for Water](Gift_for_Water.md) | `5101512` | Beaver, Mustiva, Waver |
 | [Gladiator](Gladiator.md) | `5101614` | Giganshaula |
 | [Gloom Aura](Gloom_Aura.md) | `5101312` | Big Chalky & Inky, Gururu, Lan Xiangzi, Nebulion |
-| [Golden Eternity](Golden_Eternity.md) | `520184` | Seresha |
-| [Hawk Eyes](Hawk_Eyes.md) | `5101220` | Flammy, Hawkle, Melppo, Pamora, Peachy, Scarleck, Shurak, Skyhawk |
+| [Golden Eternity](Golden_Eternity.md) | `520184` | Krisha |
+| [Hawk Eyes](Hawk_Eyes.md) | `5101220` | Flammy, Gusthawk, Hawkle, Melppo, Pamora, Peachy, Scarleck, Skyhawk |
 | [Healing Glimmer](Healing_Glimmer.md) | `5101403` | Fiar, Picarin, Speekle |
 | [Heavy Wave](Heavy_Wave.md) | `5101607` | Amalteia |
 | [Holy Punishment](Holy_Punishment.md) | `520171` | Royle |
 | [Hunter's Nose](Hunters_Nose.md) | `5101209` | Schnelf, Sweega, Ur |
 | [Inspiring Grain](Inspiring_Grain.md) | `5101405` | Graintarg, Grainy, Grenard |
-| [Interwoven Bonds](Interwoven_Bonds.md) | `520190` | Bluebloom Kit |
-| [Interwoven Bonds](Interwoven_Bonds_520174.md) | `520174` | Dreambloom Nine-Tail, Tushan Xiaoyu |
+| [Interwoven Bonds](Interwoven_Bonds.md) | `520174` | Dreambloom Nine-Tail, Tushan Xiaoyu |
+| [Interwoven Bonds](Interwoven_Bonds_520190.md) | `520190` | Jadefox |
 | [Interwoven Bonds](Interwoven_Bonds_520189.md) | `520189` | Silkbloom Spiritfox |
 | [Iron Hooves](Iron_Hooves.md) | `5101218` | Heavylo, Ponylo |
 | [Knowing Gaze](Knowing_Gaze.md) | `5101642` | Yellow Albi, Yellowda |
 | [Layered Shell](Layered_Shell.md) | `5101109` | Granzalos, Roccolo, Senzaro |
 | [Lief](Lief.md) | `5101318` | Fulief, Fumo, Furnefi, Reemo, Rulief, Rulnefi |
 | [Lord of the Skies](Lord_of_the_Skies.md) | `5101617` | Griffa, Griffon, Wingriff |
-| [Luxurious Fur](Luxurious_Fur.md) | `5101111` | Flattail, Kronek, Leafo, Reidos |
+| [Luxurious Fur](Luxurious_Fur.md) | `5101111` | Flattail, Kronek, Leafox, Reidos |
 | [Might of the Frost King](Might_of_the_Frost_King.md) | `5101643` | Jadeion |
 | [Mind's Eye](Minds_Eye.md) | `5101316` | Autamit, Azudran, Scareclaw |
 | [Overflowing Edge](Overflowing_Edge.md) | `5101208` | Fearclaw, Nightmit |
 | [Passive Skill - Energy Recovery](Passive_Skill_-_Energy_Recovery.md) | `10900260` | Vivian's Griffon |
-| [Performer](Performer.md) | `5101313` | Frogremi, Frogure, Piad |
-| [Photosynthetic Leaves](Photosynthetic_Leaves.md) | `5101401` | Seresha, Tsulief, Tsumo, Tsurnefi |
+| [Performer](Performer.md) | `5101313` | Frogremi, Frogure, Notepole |
+| [Photosynthetic Leaves](Photosynthetic_Leaves.md) | `5101401` | Krisha, Tsulief, Tsumo, Tsurnefi |
 | [Plant Toxin](Plant_Toxin.md) | `5101515` | Garlicbird, Garlicfluff |
 | [Polarizing Hide](Polarizing_Hide.md) | `5101311` | Trango |
 | [Popping Sweetness](Popping_Sweetness.md) | `520201` | Downybrinny |
 | [Pure of Heart](Pure_of_Heart.md) | `536018` | Abby |
 | [Quick Charge](Quick_Charge.md) | `5101620` | Electrocutter |
-| [Rending Claws](Rending_Claws.md) | `5101204` | Azaley, Maefon, Maewolf, Mephi, Nyahoo, Owlnighter |
+| [Rending Claws](Rending_Claws.md) | `5101204` | Azaley, Maefon, Maewolf, Nyahoo, Owlnighter, Shwoof |
 | [Reverse Conversion](Reverse_Conversion.md) | `5101314` | Mimic |
 | [Rise of the Great Wolf](Rise_of_the_Great_Wolf.md) | `5101639` | Great Wolf Ur |
 | [Rock Armor](Rock_Armor.md) | `5101107` | Fidro, Firock, Seadro, Searock |
@@ -78,7 +78,8 @@ Traits are fixed per Kibo (no Kibo has a random trait list in this build).
 | [Steel Tail](Steel_Tail.md) | `5101206` | Gurumonk, Homey, Kukulk, Waokey |
 | [Thick Fur](Thick_Fur.md) | `5101105` | Camereus, Gadori, Gayak, Kikugi |
 | [Thick-Leaf Plant](Thick-Leaf_Plant.md) | `5101219` | Birdling, Cabbird |
-| [Trait](Trait.md) | `51020042` | Airo, Giganshaula, Trimanda |
+| [Trait](Trait.md) | `51020068` | Airay, Flyly, Staray |
+| [Trait](Trait_51020042.md) | `51020042` | Airo, Giganshaula, Trimanda |
 | [Trait](Trait_51020085.md) | `51020085` | Almaro, Grago, Magmalos |
 | [Trait](Trait_51020364.md) | `51020364` | Amalteia |
 | [Trait](Trait_51020470.md) | `51020470` | Autamit, Scareclaw |
@@ -86,13 +87,11 @@ Traits are fixed per Kibo (no Kibo has a random trait list in this build).
 | [Trait](Trait_51020026.md) | `51020026` | Azudran, Lazaduna, Lazulin |
 | [Trait](Trait_5102249.md) | `5102249` | Ballmou, Flufous, Frau |
 | [Trait](Trait_51020361.md) | `51020361` | Batty, Niybat, Shadiva, Vespervamp |
+| [Trait](Trait_51020263.md) | `51020263` | Beaver, Mustiva, Waver |
 | [Trait](Trait_510200750.md) | `510200750` | Big Chalky & Inky, Inkchalk Haunt, Inky & Chalky |
-| [Trait](Trait_51020263.md) | `51020263` | Billiver, Mustiva, Waver |
 | [Trait](Trait_51020024.md) | `51020024` | Birdling, Cabbird |
 | [Trait](Trait_51020187.md) | `51020187` | Bluda, Blue Signa |
-| [Trait](Trait_51020609.md) | `51020609` | Bluebloom Kit |
 | [Trait](Trait_51020231.md) | `51020231` | Boaraga, Broken-Fang King-Raga, Bunbun, Chonoko, King Raga |
-| [Trait](Trait_510200295.md) | `510200295` | Bomark, Maelshark, Rageshark |
 | [Trait](Trait_51020039.md) | `51020039` | Breios, Flamme, Igneep |
 | [Trait](Trait_51020137.md) | `51020137` | Bromol, Bron |
 | [Trait](Trait_51020209.md) | `51020209` | Browdy, Foundy, Kinoka |
@@ -115,12 +114,11 @@ Traits are fixed per Kibo (no Kibo has a random trait list in this build).
 | [Trait](Trait_51020367.md) | `51020367` | Fiar, Picarin, Speekle |
 | [Trait](Trait_51020212.md) | `51020212` | Fidro, Firock |
 | [Trait](Trait_51020007.md) | `51020007` | Fifi, Firel, Ignest |
-| [Trait](Trait_51020246.md) | `51020246` | Flaimo, Moomo, Taurick |
+| [Trait](Trait_51020246.md) | `51020246` | Flaimo, Flamoo, Taurick |
 | [Trait](Trait_51020158.md) | `51020158` | Flammy, Melppo, Peachy, Scarleck |
-| [Trait](Trait_51020260.md) | `51020260` | Flattail, Kronek, Leafo |
-| [Trait](Trait_51020068.md) | `51020068` | Flyly, Pyonru, Staray |
+| [Trait](Trait_51020260.md) | `51020260` | Flattail, Kronek, Leafox |
 | [Trait](Trait_51020518.md) | `51020518` | Foley, Lindy, Udda |
-| [Trait](Trait_51020370.md) | `51020370` | Frogremi, Frogure, Piad |
+| [Trait](Trait_51020370.md) | `51020370` | Frogremi, Frogure, Notepole |
 | [Trait](Trait_51020116.md) | `51020116` | Frozest, Icel, Icy |
 | [Trait](Trait_51020125.md) | `51020125` | Fulief, Fumo, Furnefi |
 | [Trait](Trait_51020134.md) | `51020134` | Gadori, Gayak, Kikugi |
@@ -132,22 +130,25 @@ Traits are fixed per Kibo (no Kibo has a random trait list in this build).
 | [Trait](Trait_510200639.md) | `510200639` | Grinmask, Hellmask, Wrathmask |
 | [Trait](Trait_5102131.md) | `5102131` | Gurumonk, Homey, Waokey |
 | [Trait](Trait_510200213.md) | `510200213` | Gururu |
+| [Trait](Trait_51020065.md) | `51020065` | Gusthawk, Hawkle, Skyhawk |
 | [Trait](Trait_51020185.md) | `51020185` | Halcy, Halu, Lepidelic, Phantomfly |
 | [Trait](Trait_51020360.md) | `51020360` | Harcha |
-| [Trait](Trait_51020065.md) | `51020065` | Hawkle, Shurak, Skyhawk |
 | [Trait](Trait_510200468.md) | `510200468` | Heavylo, Ponylo |
 | [Trait](Trait_51020606.md) | `51020606` | Homiro, Tweech |
+| [Trait](Trait_51020609.md) | `51020609` | Jadefox |
 | [Trait](Trait_51020871.md) | `51020871` | Jadeion |
 | [Trait](Trait_51020752.md) | `51020752` | Kaea |
 | [Trait](Trait_51020753.md) | `51020753` | Kirami, Starmy, Starmy of the Perishing Light |
+| [Trait](Trait_51020537.md) | `51020537` | Krisha |
 | [Trait](Trait_51020306.md) | `51020306` | Kuku, Kukul, Kukulk |
 | [Trait](Trait_5102820.md) | `5102820` | Larappo, Larati |
 | [Trait](Trait_51020216.md) | `51020216` | Leoburn, Melareed, Monya |
-| [Trait](Trait_5102022.md) | `5102022` | Luporime, Mohunga, Ysgar |
-| [Trait](Trait_510200601.md) | `510200601` | Maefon, Maewolf, Mephi |
+| [Trait](Trait_5102022.md) | `5102022` | Luporime, Snowpup, Ysgar |
+| [Trait](Trait_510200601.md) | `510200601` | Maefon, Maewolf, Shwoof |
+| [Trait](Trait_510200295.md) | `510200295` | Maelshark, Puffershark, Rageshark |
 | [Trait](Trait_51020093.md) | `51020093` | Melomey |
 | [Trait](Trait_510200602.md) | `510200602` | Mimic |
-| [Trait](Trait_51020371.md) | `51020371` | Mokyun |
+| [Trait](Trait_51020371.md) | `51020371` | Mokoon |
 | [Trait](Trait_5102220.md) | `5102220` | Nebulion |
 | [Trait](Trait_510200355.md) | `510200355` | Nyahoo, Owlnighter |
 | [Trait](Trait_51020296.md) | `51020296` | Pamora |
@@ -161,10 +162,9 @@ Traits are fixed per Kibo (no Kibo has a random trait list in this build).
 | [Trait](Trait_51020058.md) | `51020058` | Salamand |
 | [Trait](Trait_51020001.md) | `51020001` | Schnelf, Sweega |
 | [Trait](Trait_51020098.md) | `51020098` | Seadro, Searock |
-| [Trait](Trait_51020537.md) | `51020537` | Seresha |
 | [Trait](Trait_51020081.md) | `51020081` | Sharbit, Snowbow, Snowmy |
 | [Trait](Trait_51020610.md) | `51020610` | Silkbloom Spiritfox |
-| [Trait](Trait_5102748.md) | `5102748` | Sugarcheep |
+| [Trait](Trait_5102748.md) | `5102748` | Tangtang |
 | [Trait](Trait_51020128.md) | `51020128` | Tempest, Windel, Windy |
 | [Trait](Trait_51020175.md) | `51020175` | Thundel, Thundy, Voltest |
 | [Trait](Trait_51020206.md) | `51020206` | Trango |
@@ -176,8 +176,8 @@ Traits are fixed per Kibo (no Kibo has a random trait list in this build).
 | [Warm and Cozy](Warm_and_Cozy.md) | `5101402` | Clodime, Homiro, Melomey, Popoty, Tweech, Whoappo |
 | [Warm Down](Warm_Down.md) | `5101213` | Ballmou, Flufous, Frau, Velvet |
 | [Water Spray](Water_Spray.md) | `5101308` | Bluda, Blue Signa, Kaea |
-| [Water-Storing Throat](Water-Storing_Throat.md) | `5101225` | Flyly, Pyonru, Staray |
+| [Water-Storing Throat](Water-Storing_Throat.md) | `5101225` | Airay, Flyly, Staray |
 | [Wild Bite](Wild_Bite.md) | `5101210` | Batty, Dur, Harcha, Niybat, Shadiva, Vespervamp |
 | [Wild Fangs](Wild_Fangs.md) | `5101211` | Chiko, Galtigar, Teaga |
-| [Wind Pressure](Wind_Pressure.md) | `5101322` | Heidi, Mokyun, Wingriff |
+| [Wind Pressure](Wind_Pressure.md) | `5101322` | Heidi, Mokoon, Wingriff |
 | [锁血](锁血.md) | `500111` | Tushan Xiaoyu |

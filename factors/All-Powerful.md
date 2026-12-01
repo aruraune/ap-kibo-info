@@ -39,18 +39,18 @@ Increases this Kibo's All Elemental DMG by 12.5% and reduces All Elemental DMG t
 
 ## Kibo that list it
 
+- [Airay](../kibo/Airay.md) — shiny factor pool
 - [Airo](../kibo/Airo.md) — shiny factor pool
 - [Autamit](../kibo/Autamit.md) — shiny factor pool
 - [Azaley](../kibo/Azaley.md) — shiny factor pool
 - [Azudran](../kibo/Azudran.md) — shiny factor pool
 - [Ballmou](../kibo/Ballmou.md) — shiny factor pool
 - [Batty](../kibo/Batty.md) — shiny factor pool
-- [Billiver](../kibo/Billiver.md) — shiny factor pool
+- [Beaver](../kibo/Beaver.md) — shiny factor pool
 - [Birdling](../kibo/Birdling.md) — shiny factor pool
 - [Birdling](../kibo/Birdling_500297.md) — shiny factor pool
 - [Bluda](../kibo/Bluda.md) — shiny factor pool
 - [Blue Signa](../kibo/Blue_Signa.md) — shiny factor pool
-- [Bomark](../kibo/Bomark.md) — shiny factor pool
 - [Breios](../kibo/Breios.md) — shiny factor pool
 - [Bromol](../kibo/Bromol.md) — shiny factor pool
 - [Bron](../kibo/Bron.md) — shiny factor pool
@@ -71,6 +71,7 @@ Increases this Kibo's All Elemental DMG by 12.5% and reduces All Elemental DMG t
 - [Flame Raga](../kibo/Flame_Raga.md) — shiny factor pool
 - [Flamme](../kibo/Flamme.md) — shiny factor pool
 - [Flammy](../kibo/Flammy.md) — shiny factor pool
+- [Flamoo](../kibo/Flamoo.md) — shiny factor pool
 - [Flufous](../kibo/Flufous.md) — shiny factor pool
 - [Flyly](../kibo/Flyly.md) — shiny factor pool
 - [Foley](../kibo/Foley.md) — shiny factor pool
@@ -86,6 +87,7 @@ Increases this Kibo's All Elemental DMG by 12.5% and reduces All Elemental DMG t
 - [Griffon](../kibo/Griffon.md) — shiny factor pool
 - [Grinmask](../kibo/Grinmask.md) — shiny factor pool
 - [Gurumonk](../kibo/Gurumonk.md) — shiny factor pool
+- [Gusthawk](../kibo/Gusthawk.md) — shiny factor pool
 - [Halcy](../kibo/Halcy.md) — shiny factor pool
 - [Halu](../kibo/Halu.md) — shiny factor pool
 - [Harcha](../kibo/Harcha.md) — shiny factor pool
@@ -111,10 +113,7 @@ Increases this Kibo's All Elemental DMG by 12.5% and reduces All Elemental DMG t
 - [Maewolf](../kibo/Maewolf.md) — shiny factor pool
 - [Melareed](../kibo/Melareed.md) — shiny factor pool
 - [Melppo](../kibo/Melppo.md) — shiny factor pool
-- [Mephi](../kibo/Mephi.md) — shiny factor pool
-- [Mohunga](../kibo/Mohunga.md) — shiny factor pool
 - [Monya](../kibo/Monya.md) — shiny factor pool
-- [Moomo](../kibo/Moomo.md) — shiny factor pool
 - [Mustiva](../kibo/Mustiva.md) — shiny factor pool
 - [Nightmit](../kibo/Nightmit.md) — shiny factor pool
 - [Niybat](../kibo/Niybat.md) — shiny factor pool
@@ -124,7 +123,7 @@ Increases this Kibo's All Elemental DMG by 12.5% and reduces All Elemental DMG t
 - [Peachy](../kibo/Peachy.md) — shiny factor pool
 - [Phantomfly](../kibo/Phantomfly.md) — shiny factor pool
 - [Ponylo](../kibo/Ponylo.md) — shiny factor pool
-- [Pyonru](../kibo/Pyonru.md) — shiny factor pool
+- [Puffershark](../kibo/Puffershark.md) — shiny factor pool
 - [Rageshark](../kibo/Rageshark.md) — shiny factor pool
 - [Raikaumo](../kibo/Raikaumo.md) — shiny factor pool
 - [Raithump](../kibo/Raithump.md) — shiny factor pool
@@ -135,15 +134,16 @@ Increases this Kibo's All Elemental DMG by 12.5% and reduces All Elemental DMG t
 - [Schnelf](../kibo/Schnelf.md) — shiny factor pool
 - [Shadiva](../kibo/Shadiva.md) — shiny factor pool
 - [Sharbit](../kibo/Sharbit.md) — shiny factor pool
-- [Shurak](../kibo/Shurak.md) — shiny factor pool
+- [Shwoof](../kibo/Shwoof.md) — shiny factor pool
 - [Skyhawk](../kibo/Skyhawk.md) — shiny factor pool
 - [Snowbow](../kibo/Snowbow.md) — shiny factor pool
 - [Snowmy](../kibo/Snowmy.md) — shiny factor pool
+- [Snowpup](../kibo/Snowpup.md) — shiny factor pool
 - [Staray](../kibo/Staray.md) — shiny factor pool
 - [Starmy](../kibo/Starmy.md) — shiny factor pool
-- [Sugarcheep](../kibo/Sugarcheep.md) — shiny factor pool
 - [Sweega](../kibo/Sweega.md) — shiny factor pool
 - [Tana](../kibo/Tana.md) — shiny factor pool
+- [Tangtang](../kibo/Tangtang.md) — shiny factor pool
 - [Taurick](../kibo/Taurick.md) — shiny factor pool
 - [Teaga](../kibo/Teaga.md) — shiny factor pool
 - [Thundel](../kibo/Thundel.md) — shiny factor pool

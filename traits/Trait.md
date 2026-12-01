@@ -4,34 +4,17 @@
 
 ## Trait
 
-id `51020042` · JP 特性 · internal 重锤
+id `51020068` · JP 特性 · internal 星鳍
 
-Deals more DMG to enemies under crowd control. Continuously restores this Kibo's Energy while off-field.
+Increases this Kibo's ATK each time it deals DMG to an enemy. Can stack.
 
-> Deals 40% more DMG to enemies under crowd control. While off-field, restores 25 own Energy per second.
+> Each time it deals DMG to an enemy, increases own ATK by 5%. Each stack lasts 3s. Max 8 stacks.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Arena] Gladiator Lizard - Suppression — Damage dealt to enemies in a controlled state increases by 38%*
-
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 4000 |
-
-  <details><summary>raw data</summary>
-
-  element `510200422` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SHOOT_DMGUP, calculateType Extra, checkType OnCalculateDamage, elementType ChangePropertyElement
-
-  amount: formula 5 `A`
-
-  Lv1: valueParam `1#4000\|2#0\|7#10000`
-
-  </details>
-
 - **Trigger** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Charge trigger*
-  - then applies element `510202468`
+  *Developer note (machine-translated): Star Ray passive - apply trigger to self*
+  - then applies element `510200681`
 
   | Lv | duration |
   |---|---|
@@ -39,71 +22,29 @@ Deals more DMG to enemies under crowd control. Continuously restores this Kibo's
 
   <details><summary>raw data</summary>
 
-  element `510202466` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+  element `510200682` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
 
   </details>
 
-- **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
+- **ATK +%** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Hitting an enemy increases attack — Attack increased by 3%*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | -1 (as stored) | 25 |
+  | 1 | 3 s | 5% |
 
   <details><summary>raw data</summary>
 
-  element `510202463` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID SPR_SEC_BACK, calculateType Extra, elementType ChangePropertyElement
+  element `510200681` (ConfigTChangePropertyElementParams) · combineType Coexist, combineNumber 8, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
 
-  amount: formula 5 `A`
+  amount: formula 3 `A/10000`
 
-  </details>
-
-- **Trigger** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Charge trigger 2*
-  - then applies element `510202463`
-
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-
-  <details><summary>raw data</summary>
-
-  element `510202467` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
-
-  </details>
-
-- **Immune** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Immune to Charge*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | 1 s |
-
-  <details><summary>raw data</summary>
-
-  element `510202468` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
-
-  duration: formula 5 `A` (ms)
-
-  </details>
-
-- **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): All-In III - Skill damage increased by 200% — Skill CD increased by 50%*
-
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 20000 |
-
-  <details><summary>raw data</summary>
-
-  element `51020021` (ConfigTChangePropertyElementParams) · combineType Cover, combineNumber -1, attributeID SHOOT_DMGUP, calculateType Extra, checkType Away, elementType ChangePropertyElement
-
-  amount: formula 5 `A`
+  Lv1: valueParam `1#500\|2#0\|7#10000`
 
   </details>
 
 ## Kibo with this trait
 
-- [Airo](../kibo/Airo.md) — Arena trait
-- [Giganshaula](../kibo/Giganshaula.md) — Arena trait
-- [Trimanda](../kibo/Trimanda.md) — Arena trait
+- [Airay](../kibo/Airay.md) — Arena trait
+- [Flyly](../kibo/Flyly.md) — Arena trait
+- [Staray](../kibo/Staray.md) — Arena trait

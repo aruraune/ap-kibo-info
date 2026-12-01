@@ -13,6 +13,14 @@ JP チーコ · id `500254` · element Ice · tier 5 · race Unique, Beast · ro
 | <img src="../img/kibo/500254.png" width="96" alt=""><br>**Chiko** | → Lv40 | <img src="../img/kibo/500255.png" width="96" alt=""><br>[Teaga](../kibo/Teaga.md) | → Lv60 | <img src="../img/kibo/500256.png" width="96" alt=""><br>[Galtigar](../kibo/Galtigar.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 6 points
+- map 6578 — 1 point
+- map 6864 — 1 point
+
 ## Special Skill
 
 ### Ice Fang Combo — Special Skill

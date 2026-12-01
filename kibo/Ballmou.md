@@ -13,6 +13,13 @@ JP ボールモウ · id `500248` · element Lightning · tier 4 · race Unique,
 | <img src="../img/kibo/500247.png" width="96" alt=""><br>[Frau](../kibo/Frau.md) | → Lv40 | <img src="../img/kibo/500248.png" width="96" alt=""><br>**Ballmou** | → Lv60 | <img src="../img/kibo/500249.png" width="96" alt=""><br>[Flufous](../kibo/Flufous.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 17 points
+- Sprout Valley — 1 point
+
 ## Special Skill
 
 ### High-Voltage Discharge — Special Skill

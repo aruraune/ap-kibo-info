@@ -13,6 +13,22 @@ JP チェシャバット · id `500181` · element Dark · tier 4 · race Fantas
 | <img src="../img/kibo/500179.png" width="96" alt=""><br>[Cheeky](../kibo/Cheeky.md) | → Lv40 | <img src="../img/kibo/500180.png" width="96" alt=""><br>[Titterbat](../kibo/Titterbat.md) | → Lv60 | <img src="../img/kibo/500181.png" width="96" alt=""><br>**Cheshabat** |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 4 points
+- Fleece City — 3 points
+- map 901 — 3 points
+- map 933 — 3 points
+- Charlulu Village — 2 points
+- TBD Lv. 2 — 1 point
+- TBD Lv. 3 — 1 point
+- map 6314 — 1 point
+- map 6557 — 1 point
+- map 6902 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Tremor Sound Wave — Special Skill

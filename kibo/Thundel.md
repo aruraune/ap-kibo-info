@@ -13,6 +13,14 @@ JP サンデル · id `500174` · element Lightning · tier 1 · race Fantasy, E
 | <img src="../img/kibo/500173.png" width="96" alt=""><br>[Thundy](../kibo/Thundy.md) | → Lv20 | <img src="../img/kibo/500174.png" width="96" alt=""><br>**Thundel** | → Lv40 | <img src="../img/kibo/500175.png" width="96" alt=""><br>[Voltest](../kibo/Voltest.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 4 points
+- map 663 — 1 point
+- map 685 — 1 point
+
 ## Special Skill
 
 ### Lightning Spirit's Ring — Special Skill

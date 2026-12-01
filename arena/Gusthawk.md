@@ -1,8 +1,8 @@
-# Shurak — Kibo Arena
+# Gusthawk — Kibo Arena
 
 JP シュラーク · id `500353` · element Wind · tier 4 · race Unique, Feather · role Burst
 
-[← Shurak](../kibo/Shurak.md) · [arena index](README.md)
+[← Gusthawk](../kibo/Gusthawk.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 

@@ -13,6 +13,15 @@ JP ララッポ · id `500820` · element Lightning · tier 3 · race Fantasy, S
 | <img src="../img/kibo/500819.png" width="96" alt=""><br>[Larati](../kibo/Larati.md) | → Lv60 | <img src="../img/kibo/500820.png" width="96" alt=""><br>**Larappo** |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 5 points
+- map 901 — 2 points
+- map 933 — 2 points
+- map 6340 — 1 point
+
 ## Special Skill
 
 ### Larappo's Seed — Special Skill

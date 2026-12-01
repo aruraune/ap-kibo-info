@@ -13,6 +13,15 @@ JP フィアーク · id `500815` · element Dark, Earth · tier 4 · race Fanta
 | <img src="../img/kibo/500815.png" width="96" alt=""><br>**Fearclaw** | → Lv60 | <img src="../img/kibo/500816.png" width="96" alt=""><br>[Nightmit](../kibo/Nightmit.md) |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 11 points
+- map 6551 — 2 points
+- map 6557 — 2 points
+- map 6587 — 1 point
+
 ## Special Skill
 
 ### Shadow Blade — Special Skill

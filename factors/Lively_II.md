@@ -69,11 +69,10 @@ At the start of battle, increases all allies' CRIT Rate by 4% for 10s.
 - [Kronek](../kibo/Kronek.md) — innate factor pool
 - [Larappo](../kibo/Larappo.md) — innate factor pool
 - [Larati](../kibo/Larati.md) — innate factor pool
-- [Leafo](../kibo/Leafo.md) — innate factor pool
+- [Leafox](../kibo/Leafox.md) — innate factor pool
 - [Maefon](../kibo/Maefon.md) — innate factor pool
 - [Maewolf](../kibo/Maewolf.md) — innate factor pool
 - [Melomey](../kibo/Melomey.md) — innate factor pool
-- [Mephi](../kibo/Mephi.md) — innate factor pool
 - [Radiva](../kibo/Radiva.md) — innate factor pool
 - [Rafau](../kibo/Rafau.md) — innate factor pool
 - [Reemo](../kibo/Reemo.md) — innate factor pool
@@ -81,4 +80,5 @@ At the start of battle, increases all allies' CRIT Rate by 4% for 10s.
 - [Rulnefi](../kibo/Rulnefi.md) — innate factor pool
 - [Sapitz](../kibo/Sapitz.md) — innate factor pool
 - [Sapphiras](../kibo/Sapphiras.md) — innate factor pool
+- [Shwoof](../kibo/Shwoof.md) — innate factor pool
 - [Teaga](../kibo/Teaga.md) — innate factor pool

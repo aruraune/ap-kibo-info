@@ -10,8 +10,15 @@ JP タウリック · id `500246` · element Fire Attribute · tier 5 · race Un
 
 ## Evolution
 
-| <img src="../img/kibo/500244.png" width="96" alt=""><br>[Moomo](../kibo/Moomo.md) | → Lv40 | <img src="../img/kibo/500245.png" width="96" alt=""><br>[Flaimo](../kibo/Flaimo.md) | → Lv60 | <img src="../img/kibo/500246.png" width="96" alt=""><br>**Taurick** |
+| <img src="../img/kibo/500244.png" width="96" alt=""><br>[Flamoo](../kibo/Flamoo.md) | → Lv40 | <img src="../img/kibo/500245.png" width="96" alt=""><br>[Flaimo](../kibo/Flaimo.md) | → Lv60 | <img src="../img/kibo/500246.png" width="96" alt=""><br>**Taurick** |
 |---|---|---|---|---|
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- map 901 — 1 point
+- map 933 — 1 point
 
 ## Special Skill
 

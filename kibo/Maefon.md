@@ -10,8 +10,26 @@ JP メーフォン · id `500600` · element Earth · tier 4 · race Unique, Bea
 
 ## Evolution
 
-| <img src="../img/kibo/500599.png" width="96" alt=""><br>[Mephi](../kibo/Mephi.md) | → Lv40 | <img src="../img/kibo/500600.png" width="96" alt=""><br>**Maefon** | → Lv60, Light and Shadow Stone ×1 | <img src="../img/kibo/500601.png" width="96" alt=""><br>[Maewolf](../kibo/Maewolf.md) |
+| <img src="../img/kibo/500599.png" width="96" alt=""><br>[Shwoof](../kibo/Shwoof.md) | → Lv40 | <img src="../img/kibo/500600.png" width="96" alt=""><br>**Maefon** | → Lv60, Light and Shadow Stone ×1 | <img src="../img/kibo/500601.png" width="96" alt=""><br>[Maewolf](../kibo/Maewolf.md) |
 |---|---|---|---|---|
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 14 points
+- map 6557 — 2 points
+- map 6830 — 2 points
+- map 6308 — 1 point
+- map 6319 — 1 point
+- map 6359 — 1 point
+- map 6554 — 1 point
+- map 6574 — 1 point
+- map 6575 — 1 point
+- map 6576 — 1 point
+- map 6577 — 1 point
+- map 6587 — 1 point
+- map 6834 — 1 point
 
 ## Special Skill
 

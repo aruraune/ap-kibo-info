@@ -15,6 +15,18 @@ Variant name: Variant Flamme
 | <img src="../img/kibo/500037.png" width="96" alt=""><br>**Flamme** | → Lv30 | <img src="../img/kibo/500038.png" width="96" alt=""><br>[Igneep](../kibo/Igneep.md) | → Lv60 | <img src="../img/kibo/500039.png" width="96" alt=""><br>[Breios](../kibo/Breios.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 16 points
+- Sprout Valley - Low — 7 points
+- Charlulu Village — 2 points
+- Charlulu Village Mirror — 2 points
+- map 6209 — 2 points
+- Farm — 1 point
+- map 924 — 1 point
+
 ## Special Skill
 
 ### Flame Stomp — Special Skill

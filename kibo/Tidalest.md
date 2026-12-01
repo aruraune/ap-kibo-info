@@ -15,6 +15,16 @@ Variant name: Variant Tidalest
 | <img src="../img/kibo/500002.png" width="96" alt=""><br>[Rainy](../kibo/Rainy.md) | → Lv20 | <img src="../img/kibo/500003.png" width="96" alt=""><br>[Rainel](../kibo/Rainel.md) | → Lv40 | <img src="../img/kibo/500004.png" width="96" alt=""><br>**Tidalest** |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 4 points
+- map 6558 — 2 points
+- Charlulu Village — 1 point
+- map 902 — 1 point
+- Sprout Valley - Low — 1 point
+
 ## Special Skill
 
 ### Tidal Ripple — Special Skill

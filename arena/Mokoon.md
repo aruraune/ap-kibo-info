@@ -1,8 +1,8 @@
-# Mokyun — Kibo Arena
+# Mokoon — Kibo Arena
 
 JP モーキュン · id `500371` · element Wind · tier 3 · race Unique, Feather · role Support
 
-[← Mokyun](../kibo/Mokyun.md) · [arena index](README.md)
+[← Mokoon](../kibo/Mokoon.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 
@@ -60,7 +60,7 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 
   </details>
 
-## Mokyun's Express Delivery — Arena Special Skill
+## Mokoon's Express Delivery — Arena Special Skill
 
 id `50037104` · JP モーキュンの速達 · internal 摩空速运 · element Wind
 

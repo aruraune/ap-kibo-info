@@ -13,6 +13,32 @@ JP グランザロス · id `500053` · element Earth · tier 4 · race Unique, 
 | <img src="../img/kibo/500051.png" width="96" alt=""><br>[Roccolo](../kibo/Roccolo.md) | → Lv40 | <img src="../img/kibo/500052.png" width="96" alt=""><br>[Senzaro](../kibo/Senzaro.md) | → Lv60, Buried Treasure ×1 | <img src="../img/kibo/500053.png" width="96" alt=""><br>**Granzalos** |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 8 points
+- Fleece City — 3 points
+- Lampblack Mine: Upper — 3 points
+- map 901 — 3 points
+- map 933 — 3 points
+- map 1101 — 1 point
+- Evergreen Ward Lv. 2 — 1 point
+- Evergreen Ward Lv. 3 — 1 point
+- Rockwall Shield Lv. 2 — 1 point
+- map 610 — 1 point
+- map 620 — 1 point
+- Tutorial - Lily SR — 1 point
+- map 6334 — 1 point
+- map 6550 — 1 point
+- map 6557 — 1 point
+- map 6567 — 1 point
+- map 6809 — 1 point
+- map 6826 — 1 point
+- map 6849 — 1 point
+- map 802 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Mountain-Piercing Strike — Special Skill

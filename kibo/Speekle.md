@@ -13,6 +13,19 @@ JP スピークル · id `500367` · element Light · tier 3 · race Fantasy, Sp
 | <img src="../img/kibo/500365.png" width="96" alt=""><br>[Picarin](../kibo/Picarin.md) | → Lv30 | <img src="../img/kibo/500366.png" width="96" alt=""><br>[Fiar](../kibo/Fiar.md) | → Lv60 | <img src="../img/kibo/500367.png" width="96" alt=""><br>**Speekle** |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 12 points
+- Sprout Valley — 2 points
+- map 901 — 2 points
+- map 933 — 2 points
+- TBD Lv. 4 — 1 point
+- TBD Lv. 5 — 1 point
+- map 6563 — 1 point
+- map 6587 — 1 point
+
 ## Special Skill
 
 ### Speekle's Dance — Special Skill

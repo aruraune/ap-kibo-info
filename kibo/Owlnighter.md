@@ -13,6 +13,23 @@ JP ニィトール · id `500355` · element Dark · tier 4 · race Unique, Feat
 | <img src="../img/kibo/500354.png" width="96" alt=""><br>[Nyahoo](../kibo/Nyahoo.md) | → Lv30 | <img src="../img/kibo/500355.png" width="96" alt=""><br>**Owlnighter** |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 4 points
+- map 901 — 3 points
+- map 933 — 3 points
+- map 6327 — 1 point
+- map 6355 — 1 point
+- map 6557 — 1 point
+- map 6560 — 1 point
+- map 6563 — 1 point
+- map 6566 — 1 point
+- map 657 — 1 point
+- map 6846 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Shadow Knockdown — Special Skill

@@ -13,6 +13,13 @@ JP グレイニー · id `500419` · element Wood Attribute, Earth · tier 5 · 
 | <img src="../img/kibo/500419.png" width="96" alt=""><br>**Grainy** | → Lv40 | <img src="../img/kibo/500420.png" width="96" alt=""><br>[Grenard](../kibo/Grenard.md) | → Lv60 | <img src="../img/kibo/500421.png" width="96" alt=""><br>[Graintarg](../kibo/Graintarg.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 8 points
+- map 6587 — 1 point
+
 ## Special Skill
 
 ### Tasty Wheat Seeds — Special Skill

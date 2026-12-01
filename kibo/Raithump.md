@@ -13,6 +13,13 @@ JP ライドン · id `500576` · element Lightning, Earth · tier 5 · race Uni
 | <img src="../img/kibo/500576.png" width="96" alt=""><br>**Raithump** | → Lv70, Thunderheart Wood ×1 | <img src="../img/kibo/500082.png" width="96" alt=""><br>[Raikaumo](../kibo/Raikaumo.md) |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 26 points
+- map 6587 — 1 point
+
 ## Special Skill
 
 ### Raithump's Thunderclap — Special Skill

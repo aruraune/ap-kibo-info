@@ -10,6 +10,16 @@ Variant name: Variant Downybrinny
 
 [← index](../README.md) · [Kibo Arena version](../arena/Downybrinny.md)
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 2 points
+- map 901 — 2 points
+- map 933 — 2 points
+- map 6358 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Fluff Bomb — Special Skill

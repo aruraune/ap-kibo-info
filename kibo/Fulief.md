@@ -13,6 +13,22 @@ JP フリィフ · id `500124` · element Wind · tier 2 · race Fantasy, Spirit
 | <img src="../img/kibo/500123.png" width="96" alt=""><br>[Fumo](../kibo/Fumo.md) | → Lv30 | <img src="../img/kibo/500124.png" width="96" alt=""><br>**Fulief** | → Lv60 | <img src="../img/kibo/500125.png" width="96" alt=""><br>[Furnefi](../kibo/Furnefi.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 7 points
+- Fleece City — 5 points
+- Skyward Ward Lv. 2 — 1 point
+- Bittercold Wall Lv. 2 — 1 point
+- TBD 1 Lv. 2 — 1 point
+- map 6300 — 1 point
+- map 6350 — 1 point
+- map 655 — 1 point
+- map 6558 — 1 point
+- map 6561 — 1 point
+- map 667 — 1 point
+
 ## Special Skill
 
 ### Fulief's Wind Field — Special Skill

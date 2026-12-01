@@ -53,4 +53,4 @@ Each time this Kibo uses a Skill, increases its Healing Bonus by 4% for 10s. Max
 ## Kibo that list it
 
 - [Clodime](../kibo/Clodime.md) — innate factor pool
-- [Mokyun](../kibo/Mokyun.md) — innate factor pool
+- [Mokoon](../kibo/Mokoon.md) — innate factor pool

@@ -13,6 +13,17 @@ JP スウィーガ · id `500092` · element Wind · tier 3 · race Unique, Beas
 | <img src="../img/kibo/500092.png" width="96" alt=""><br>**Sweega** | → Lv20 | <img src="../img/kibo/500001.png" width="96" alt=""><br>[Schnelf](../kibo/Schnelf.md) |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 6 points
+- Fleece City — 2 points
+- map 1500 — 2 points
+- Sprout Valley - Low — 2 points
+- map 6560 — 1 point
+- map 6562 — 1 point
+
 ## Special Skill
 
 ### Spiral Wind Blade — Special Skill

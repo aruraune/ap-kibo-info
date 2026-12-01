@@ -15,6 +15,21 @@ Variant name: Variant Rainel
 | <img src="../img/kibo/500002.png" width="96" alt=""><br>[Rainy](../kibo/Rainy.md) | → Lv20 | <img src="../img/kibo/500003.png" width="96" alt=""><br>**Rainel** | → Lv40 | <img src="../img/kibo/500004.png" width="96" alt=""><br>[Tidalest](../kibo/Tidalest.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 18 points
+- Sprout Valley - Medium — 8 points
+- Sprout Valley - Low — 6 points
+- Fleece City — 4 points
+- Uncharted Woodland — 2 points
+- Charlulu Village — 2 points
+- map 1104 — 1 point
+- map 6350 — 1 point
+- map 655 — 1 point
+- map 902 — 1 point
+
 ## Special Skill
 
 ### Water Spirit Ripple — Special Skill

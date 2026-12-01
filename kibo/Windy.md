@@ -13,6 +13,12 @@ JP ウィンディ · id `500126` · element Wind · tier 1 · race Fantasy, Ele
 | <img src="../img/kibo/500126.png" width="96" alt=""><br>**Windy** | → Lv20 | <img src="../img/kibo/500127.png" width="96" alt=""><br>[Windel](../kibo/Windel.md) | → Lv40 | <img src="../img/kibo/500128.png" width="96" alt=""><br>[Tempest](../kibo/Tempest.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 5 points
+
 ## Special Skill
 
 ### Wind Sprite's Gale — Special Skill

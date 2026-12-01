@@ -13,6 +13,18 @@ JP ファイエル · id `500006` · element Fire Attribute · tier 1 · race Fa
 | <img src="../img/kibo/500005.png" width="96" alt=""><br>[Fifi](../kibo/Fifi.md) | → Lv20 | <img src="../img/kibo/500006.png" width="96" alt=""><br>**Firel** | → Lv40 | <img src="../img/kibo/500007.png" width="96" alt=""><br>[Ignest](../kibo/Ignest.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 18 points
+- Fleece City — 2 points
+- Charlulu Village — 1 point
+- Charlulu Village Mirror — 1 point
+- map 6339 — 1 point
+- map 667 — 1 point
+- map 6808 — 1 point
+
 ## Special Skill
 
 ### Fire Spirit's Flame Ring — Special Skill

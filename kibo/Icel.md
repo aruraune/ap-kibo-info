@@ -13,6 +13,18 @@ JP アイシエル · id `500115` · element Ice · tier 1 · race Fantasy, Elem
 | <img src="../img/kibo/500114.png" width="96" alt=""><br>[Icy](../kibo/Icy.md) | → Lv20 | <img src="../img/kibo/500115.png" width="96" alt=""><br>**Icel** | → Lv40 | <img src="../img/kibo/500116.png" width="96" alt=""><br>[Frozest](../kibo/Frozest.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 11 points
+- Sprout Valley - Medium — 8 points
+- Sprout Valley - Low — 3 points
+- Fleece City — 1 point
+- map 675 — 1 point
+- map 6805 — 1 point
+- map 6809 — 1 point
+
 ## Special Skill
 
 ### Ice Spirit Chill — Special Skill

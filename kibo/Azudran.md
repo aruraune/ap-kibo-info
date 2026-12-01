@@ -13,6 +13,14 @@ JP アズドラーン · id `500026` · element Water Attribute, Wood Attribute 
 | <img src="../img/kibo/500110.png" width="96" alt=""><br>[Lazulin](../kibo/Lazulin.md) | → Lv50 | <img src="../img/kibo/500111.png" width="96" alt=""><br>[Lazaduna](../kibo/Lazaduna.md) | → Lv70 | <img src="../img/kibo/500026.png" width="96" alt=""><br>**Azudran** |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- "Deeper in the Forest" — 1 point
+- map 901 — 1 point
+- map 933 — 1 point
+
 ## Special Skill
 
 ### Torrent of the Azure Spirit — Special Skill

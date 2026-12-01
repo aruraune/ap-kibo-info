@@ -35,12 +35,12 @@ When an enemy becomes Broken, increases this Kibo's EX DMG by 100%.
 
 ## Kibo that list it
 
+- [Airay](../kibo/Airay.md) — innate factor pool
 - [Breios](../kibo/Breios.md) — innate factor pool
 - [Flamme](../kibo/Flamme.md) — innate factor pool
 - [Flyly](../kibo/Flyly.md) — innate factor pool
 - [Harcha](../kibo/Harcha.md) — innate factor pool
 - [Igneep](../kibo/Igneep.md) — innate factor pool
-- [Pyonru](../kibo/Pyonru.md) — innate factor pool
 - [Raithump](../kibo/Raithump.md) — innate factor pool
 - [Staray](../kibo/Staray.md) — innate factor pool
 - [Sweega](../kibo/Sweega.md) — innate factor pool

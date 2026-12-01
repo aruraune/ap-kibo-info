@@ -13,6 +13,17 @@ JP カラバード · id `500818` · element Fire Attribute · tier 3 · race Un
 | <img src="../img/kibo/500817.png" width="96" alt=""><br>[Pepperling](../kibo/Pepperling.md) | → Lv60 | <img src="../img/kibo/500818.png" width="96" alt=""><br>**Pepperbird** |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 17 points
+- map 6309 — 1 point
+- map 6557 — 1 point
+- map 6857 — 1 point
+- map 901 — 1 point
+- map 933 — 1 point
+
 ## Special Skill
 
 ### Burned Out — Special Skill

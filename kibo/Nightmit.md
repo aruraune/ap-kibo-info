@@ -13,6 +13,18 @@ JP ニートミット · id `500816` · element Dark, Earth · tier 4 · race Fa
 | <img src="../img/kibo/500815.png" width="96" alt=""><br>[Fearclaw](../kibo/Fearclaw.md) | → Lv60 | <img src="../img/kibo/500816.png" width="96" alt=""><br>**Nightmit** |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 11 points
+- map 6557 — 2 points
+- map 6359 — 1 point
+- map 6551 — 1 point
+- map 6587 — 1 point
+- map 901 — 1 point
+- map 933 — 1 point
+
 ## Special Skill
 
 ### Shadow Scythe — Special Skill

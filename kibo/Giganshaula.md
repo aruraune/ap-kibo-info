@@ -15,6 +15,31 @@ Variant name: Variant Giganshaula
 | <img src="../img/kibo/500040.png" width="96" alt=""><br>[Airo](../kibo/Airo.md) | → Lv40 | <img src="../img/kibo/500041.png" width="96" alt=""><br>[Trimanda](../kibo/Trimanda.md) | → Lv60, Veteran's Medal of Honor ×1 | <img src="../img/kibo/500042.png" width="96" alt=""><br>**Giganshaula** |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 5 points
+- map 901 — 2 points
+- map 919 — 2 points
+- map 933 — 2 points
+- map 996 — 2 points
+- Fleece City — 1 point
+- map 610 — 1 point
+- map 615 — 1 point
+- map 630 — 1 point
+- map 6304 — 1 point
+- map 6307 — 1 point
+- map 6315 — 1 point
+- map 6316 — 1 point
+- map 6356 — 1 point
+- map 6367 — 1 point
+- map 6370 — 1 point
+- map 664 — 1 point
+- map 6837 — 1 point
+- map 6866 — 1 point
+- map 903 — 1 point
+
 ## Special Skill
 
 ### Gigant Smash — Special Skill

@@ -13,6 +13,20 @@ JP フィアール · id `500366` · element Light · tier 3 · race Fantasy, Sp
 | <img src="../img/kibo/500365.png" width="96" alt=""><br>[Picarin](../kibo/Picarin.md) | → Lv30 | <img src="../img/kibo/500366.png" width="96" alt=""><br>**Fiar** | → Lv60 | <img src="../img/kibo/500367.png" width="96" alt=""><br>[Speekle](../kibo/Speekle.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 13 points
+- Sprout Valley — 12 points
+- TBD Lv. 4 — 1 point
+- TBD Lv. 5 — 1 point
+- Tutorial - Minamoto Chiyo SSR2 — 1 point
+- map 62006 — 1 point
+- map 6557 — 1 point
+- map 6559 — 1 point
+- map 6587 — 1 point
+
 ## Special Skill
 
 ### Fiar's Dance — Special Skill

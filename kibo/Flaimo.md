@@ -10,7 +10,7 @@ JP フレイモ · id `500245` · element Fire Attribute · tier 5 · race Uniqu
 
 ## Evolution
 
-| <img src="../img/kibo/500244.png" width="96" alt=""><br>[Moomo](../kibo/Moomo.md) | → Lv40 | <img src="../img/kibo/500245.png" width="96" alt=""><br>**Flaimo** | → Lv60 | <img src="../img/kibo/500246.png" width="96" alt=""><br>[Taurick](../kibo/Taurick.md) |
+| <img src="../img/kibo/500244.png" width="96" alt=""><br>[Flamoo](../kibo/Flamoo.md) | → Lv40 | <img src="../img/kibo/500245.png" width="96" alt=""><br>**Flaimo** | → Lv60 | <img src="../img/kibo/500246.png" width="96" alt=""><br>[Taurick](../kibo/Taurick.md) |
 |---|---|---|---|---|
 
 ## Special Skill

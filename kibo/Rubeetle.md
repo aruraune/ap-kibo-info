@@ -13,6 +13,23 @@ JP ルビートル · id `500139` · element Fire Attribute, Earth · tier 4 · 
 | <img src="../img/kibo/500138.png" width="96" alt=""><br>[Rubitz](../kibo/Rubitz.md) | → Lv25 | <img src="../img/kibo/500139.png" width="96" alt=""><br>**Rubeetle** | → Lv40, Exceptionally Hard Ore ×1 | <img src="../img/kibo/500140.png" width="96" alt=""><br>[Crimzol](../kibo/Crimzol.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 9 points
+- map 6587 — 3 points
+- Fleece City — 2 points
+- map 643 — 2 points
+- map 6553 — 2 points
+- map 6575 — 2 points
+- map 6576 — 2 points
+- map 612 — 1 point
+- map 6328 — 1 point
+- map 6331 — 1 point
+- map 6338 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Red Crystal Shot — Special Skill

@@ -10,6 +10,17 @@ Variant name: Variant Nebulion
 
 [← index](../README.md) · [Kibo Arena version](../arena/Nebulion.md)
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 2 points
+- map 901 — 2 points
+- map 933 — 2 points
+- map 6342 — 1 point
+- map 942 — 1 point
+- Sprout Valley - Medium — 1 point
+
 ## Special Skill
 
 ### Nebula Burst — Special Skill

@@ -83,4 +83,4 @@ When this Kibo's HP falls below 50%, heals all allies for 3.3% of their respecti
 ## Kibo that list it
 
 - [Clodime](../kibo/Clodime.md) — innate factor pool
-- [Mokyun](../kibo/Mokyun.md) — innate factor pool
+- [Mokoon](../kibo/Mokoon.md) — innate factor pool

@@ -1,17 +1,24 @@
-# Leafo
+# Leafox
 
-<img src="../img/kibo/500258.png" width="256" alt="Leafo">
+<img src="../img/kibo/500258.png" width="256" alt="Leafox">
 
 JP リーフォ · id `500258` · element Wood Attribute · tier 5 · race Unique, Beast · role Support
 
-> Leafo are lively and excellent jumpers. They can easily leap 2 or 3 times their height and bounce along nimbly even when they're just walking. All that energy often lands them in trouble. Sometimes they jump into holes they can't escape from.
+> Leafox are lively and excellent jumpers. They can easily leap 2 or 3 times their height and bounce along nimbly even when they're just walking. All that energy often lands them in trouble. Sometimes they jump into holes they can't escape from.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Leafo.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Leafox.md)
 
 ## Evolution
 
-| <img src="../img/kibo/500258.png" width="96" alt=""><br>**Leafo** | → Lv40 | <img src="../img/kibo/500259.png" width="96" alt=""><br>[Flattail](../kibo/Flattail.md) | → Lv60 | <img src="../img/kibo/500260.png" width="96" alt=""><br>[Kronek](../kibo/Kronek.md) |
+| <img src="../img/kibo/500258.png" width="96" alt=""><br>**Leafox** | → Lv40 | <img src="../img/kibo/500259.png" width="96" alt=""><br>[Flattail](../kibo/Flattail.md) | → Lv60 | <img src="../img/kibo/500260.png" width="96" alt=""><br>[Kronek](../kibo/Kronek.md) |
 |---|---|---|---|---|
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 7 points
+- map 924 — 1 point
 
 ## Special Skill
 
@@ -339,7 +346,7 @@ Fires a barrage of seeds ahead, dealing Wood DMG to enemies.
 
 ## Co-op Attack
 
-### Leafo's Tail Sweep — Co-op Attack
+### Leafox's Tail Sweep — Co-op Attack
 
 id `50025804` · JP リーフォの尻尾なぎ払い · internal 芽芽扫尾 · element Wood Attribute
 

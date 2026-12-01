@@ -13,6 +13,13 @@ JP ポポティ · id `500357` · element Wind, Wood Attribute · tier 4 · race
 | <img src="../img/kibo/500357.png" width="96" alt=""><br>**Popoty** | → Lv60 | <img src="../img/kibo/500358.png" width="96" alt=""><br>[Whoappo](../kibo/Whoappo.md) |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 64 points
+- map 6557 — 1 point
+
 ## Special Skill
 
 ### Healing Gale — Special Skill

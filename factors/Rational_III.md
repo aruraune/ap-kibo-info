@@ -81,4 +81,4 @@ When this Kibo's HP drops below 50%, restores 6.6% of each ally's Max HP to that
 ## Kibo that list it
 
 - [Clodime](../kibo/Clodime.md) — innate factor pool
-- [Mokyun](../kibo/Mokyun.md) — innate factor pool
+- [Mokoon](../kibo/Mokoon.md) — innate factor pool

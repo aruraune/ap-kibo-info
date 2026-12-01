@@ -37,8 +37,8 @@ Increases this Kibo's EX Power by 200.
 
 ## Kibo that list it
 
+- [Airay](../kibo/Airay.md) — recommended
 - [Ballmou](../kibo/Ballmou.md) — recommended
-- [Bluebloom Kit](../kibo/Bluebloom_Kit.md) — recommended
 - [Boaraga](../kibo/Boaraga.md) — recommended
 - [Breios](../kibo/Breios.md) — recommended
 - [Chonoko](../kibo/Chonoko.md) — recommended
@@ -64,11 +64,11 @@ Increases this Kibo's EX Power by 200.
 - [Harcha](../kibo/Harcha.md) — recommended
 - [Igneep](../kibo/Igneep.md) — recommended
 - [Ignest](../kibo/Ignest.md) — recommended
+- [Jadefox](../kibo/Jadefox.md) — recommended
 - [King Raga](../kibo/King_Raga.md) — recommended
 - [Kirami](../kibo/Kirami.md) — recommended
-- [Mokyun](../kibo/Mokyun.md) — recommended
+- [Mokoon](../kibo/Mokoon.md) — recommended
 - [Nightmit](../kibo/Nightmit.md) — recommended
-- [Pyonru](../kibo/Pyonru.md) — recommended
 - [Reemo](../kibo/Reemo.md) — recommended
 - [Rulief](../kibo/Rulief.md) — recommended
 - [Rulnefi](../kibo/Rulnefi.md) — recommended

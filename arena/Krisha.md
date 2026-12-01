@@ -1,8 +1,8 @@
-# Seresha — Kibo Arena
+# Krisha — Kibo Arena
 
 JP セレーシャ · id `500537` · element Wood Attribute, Light · tier 8 · race Fantasy, Spirit · role Healing
 
-[← Seresha](../kibo/Seresha.md) · [arena index](README.md)
+[← Krisha](../kibo/Krisha.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 

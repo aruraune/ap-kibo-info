@@ -15,6 +15,27 @@ Variant name: Variant Birdling
 | <img src="../img/kibo/500023.png" width="96" alt=""><br>**Birdling** | → Lv40 | <img src="../img/kibo/500024.png" width="96" alt=""><br>[Cabbird](../kibo/Cabbird.md) |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Charlulu Village — 8 points
+- Sprout Valley — 7 points
+- Charlulu Village Mirror — 7 points
+- map 6209 — 7 points
+- Sprout Valley - Medium — 6 points
+- Fleece City — 4 points
+- Sprout Valley - Low — 4 points
+- map 6587 — 3 points
+- map 6557 — 2 points
+- Uncharted Woodland — 1 point
+- map 6354 — 1 point
+- map 6550 — 1 point
+- map 6570 — 1 point
+- map 6571 — 1 point
+- map 6813 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Mash — Special Skill

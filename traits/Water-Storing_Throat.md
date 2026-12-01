@@ -31,6 +31,6 @@ Increases this Kibo's Water DMG by 14%.
 
 ## Kibo with this trait
 
+- [Airay](../kibo/Airay.md) — fixed trait
 - [Flyly](../kibo/Flyly.md) — fixed trait
-- [Pyonru](../kibo/Pyonru.md) — fixed trait
 - [Staray](../kibo/Staray.md) — fixed trait

@@ -1,8 +1,8 @@
-# Leafo — Kibo Arena
+# Leafox — Kibo Arena
 
 JP リーフォ · id `500258` · element Wood Attribute · tier 5 · race Unique, Beast · role Support
 
-[← Leafo](../kibo/Leafo.md) · [arena index](README.md)
+[← Leafox](../kibo/Leafox.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 

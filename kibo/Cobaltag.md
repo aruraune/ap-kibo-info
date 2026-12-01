@@ -13,6 +13,22 @@ JP コボルターグ · id `500715` · element Ice, Earth · tier 4 · race Uni
 | <img src="../img/kibo/500713.png" width="96" alt=""><br>[Sapitz](../kibo/Sapitz.md) | → Lv40 | <img src="../img/kibo/500714.png" width="96" alt=""><br>[Sapphiras](../kibo/Sapphiras.md) | → Lv60 | <img src="../img/kibo/500715.png" width="96" alt=""><br>**Cobaltag** |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 2 points
+- Bittercold Wall Lv. 5 — 1 point
+- map 62008 — 1 point
+- map 62010 — 1 point
+- Tutorial - Symphoria SR — 1 point
+- Tutorial - Tushan Xiaoyu SSR — 1 point
+- map 6816 — 1 point
+- map 6820 — 1 point
+- map 6858 — 1 point
+- map 901 — 1 point
+- map 933 — 1 point
+
 ## Special Skill
 
 ### Cobaltag rotation — Special Skill

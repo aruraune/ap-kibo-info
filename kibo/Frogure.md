@@ -10,8 +10,25 @@ JP フログーレ · id `500369` · element Wind, Lightning · tier 4 · race U
 
 ## Evolution
 
-| <img src="../img/kibo/500368.png" width="96" alt=""><br>[Piad](../kibo/Piad.md) | → Lv40 | <img src="../img/kibo/500369.png" width="96" alt=""><br>**Frogure** | → Lv60 | <img src="../img/kibo/500370.png" width="96" alt=""><br>[Frogremi](../kibo/Frogremi.md) |
+| <img src="../img/kibo/500368.png" width="96" alt=""><br>[Notepole](../kibo/Notepole.md) | → Lv40 | <img src="../img/kibo/500369.png" width="96" alt=""><br>**Frogure** | → Lv60 | <img src="../img/kibo/500370.png" width="96" alt=""><br>[Frogremi](../kibo/Frogremi.md) |
 |---|---|---|---|---|
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 38 points
+- Sprout Valley — 15 points
+- map 6587 — 3 points
+- Skyward Ward Lv. 5 — 1 point
+- map 648 — 1 point
+- map 6557 — 1 point
+- map 6570 — 1 point
+- map 6571 — 1 point
+- map 6572 — 1 point
+- map 6573 — 1 point
+- map 6815 — 1 point
+- map 6823 — 1 point
 
 ## Special Skill
 

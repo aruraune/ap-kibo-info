@@ -13,6 +13,21 @@ JP クリムゾル · id `500140` · element Fire Attribute, Earth · tier 4 · 
 | <img src="../img/kibo/500138.png" width="96" alt=""><br>[Rubitz](../kibo/Rubitz.md) | → Lv25 | <img src="../img/kibo/500139.png" width="96" alt=""><br>[Rubeetle](../kibo/Rubeetle.md) | → Lv40, Exceptionally Hard Ore ×1 | <img src="../img/kibo/500140.png" width="96" alt=""><br>**Crimzol** |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- map 901 — 3 points
+- map 933 — 3 points
+- map 6217 — 2 points
+- Sprout Valley — 1 point
+- Fleece City — 1 point
+- map 6345 — 1 point
+- map 6566 — 1 point
+- map 6587 — 1 point
+- map 673 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Flame Crystal Bombardment — Special Skill

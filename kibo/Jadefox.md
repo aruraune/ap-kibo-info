@@ -1,16 +1,16 @@
-# Bluebloom Kit
+# Jadefox
 
-<img src="../img/kibo/500609.png" width="256" alt="Bluebloom Kit">
+<img src="../img/kibo/500609.png" width="256" alt="Jadefox">
 
 JP 青華の幼狐 · id `500609` · element Fire Attribute, Wind · tier 6 · race Unique, Beast · role Support
 
-> Bluebloom Kit is small and soft-furred, with a flame-shaped tuft of pink fur at the tip of its tail. This is the liveliest, most mischievous stage of its life. Playful and greedy, it fixes an eager eye on everything from drifting peach petals to steaming buns in a bamboo steamer. Unless Silkbloom Spiritfox and Dreambloom Nine-Tail keep watch, the little kits will cause one uproar after another in no time.
+> Jadefox is small and soft-furred, with a flame-shaped tuft of pink fur at the tip of its tail. This is the liveliest, most mischievous stage of its life. Playful and greedy, it fixes an eager eye on everything from drifting peach petals to steaming buns in a bamboo steamer. Unless Silkbloom Spiritfox and Dreambloom Nine-Tail keep watch, the little kits will cause one uproar after another in no time.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Bluebloom_Kit.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Jadefox.md)
 
 ## Evolution
 
-| <img src="../img/kibo/500609.png" width="96" alt=""><br>**Bluebloom Kit** | → Lv40 | <img src="../img/kibo/500610.png" width="96" alt=""><br>[Silkbloom Spiritfox](../kibo/Silkbloom_Spiritfox.md) | → Lv60 | <img src="../img/kibo/500611.png" width="96" alt=""><br>[Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) |
+| <img src="../img/kibo/500609.png" width="96" alt=""><br>**Jadefox** | → Lv40 | <img src="../img/kibo/500610.png" width="96" alt=""><br>[Silkbloom Spiritfox](../kibo/Silkbloom_Spiritfox.md) | → Lv60 | <img src="../img/kibo/500611.png" width="96" alt=""><br>[Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) |
 |---|---|---|---|---|
 
 ## Special Skill
@@ -616,7 +616,7 @@ Sends 1 spiral of wind ahead, dealing Wind DMG to each enemy in its path.
 
 ## Co-op Attack
 
-### Bluebloom Kit's Strike — Co-op Attack
+### Jadefox's Strike — Co-op Attack
 
 id `50060904` · JP 青華の幼狐の打撃 · internal 幼狐击打 · element Fire Attribute
 
@@ -1063,7 +1063,7 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 
   </details>
 
-[other Kibo with this trait](../traits/Interwoven_Bonds.md)
+[other Kibo with this trait](../traits/Interwoven_Bonds_520190.md)
 
 ## Factors listed for this Kibo
 

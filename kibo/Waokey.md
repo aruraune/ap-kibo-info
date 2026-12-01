@@ -13,6 +13,22 @@ JP ワオッキー · id `500130` · element Lightning · tier 4 · race Unique,
 | <img src="../img/kibo/500129.png" width="96" alt=""><br>[Homey](../kibo/Homey.md) | → Lv40 | <img src="../img/kibo/500130.png" width="96" alt=""><br>**Waokey** | → Lv60 | <img src="../img/kibo/500131.png" width="96" alt=""><br>[Gurumonk](../kibo/Gurumonk.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 23 points
+- map 6587 — 6 points
+- map 6808 — 2 points
+- Azure Thunder Boon Lv. 5 — 1 point
+- map 6336 — 1 point
+- map 6557 — 1 point
+- map 6581 — 1 point
+- map 6582 — 1 point
+- map 6827 — 1 point
+- map 942 — 1 point
+- Sprout Valley - Medium — 1 point
+
 ## Special Skill
 
 ### Repeated Scratches — Special Skill

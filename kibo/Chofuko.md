@@ -13,6 +13,18 @@ JP チョフコ · id `500812` · element Fire Attribute, Earth · tier 5 · rac
 | <img src="../img/kibo/500812.png" width="96" alt=""><br>**Chofuko** | → Lv40 | <img src="../img/kibo/500813.png" width="96" alt=""><br>[Fireraga](../kibo/Fireraga.md) | → Lv60, Thunderous Crown ×1 | <img src="../img/kibo/500814.png" width="96" alt=""><br>[Flame Raga](../kibo/Flame_Raga.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 4 points
+- map 6572 — 2 points
+- map 6587 — 2 points
+- map 6557 — 1 point
+- map 6570 — 1 point
+- map 6571 — 1 point
+- map 6573 — 1 point
+
 ## Special Skill
 
 ### Flame Charge — Special Skill

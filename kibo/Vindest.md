@@ -13,6 +13,14 @@ JP バインデスト · id `500149` · element Wood Attribute · tier 1 · race
 | <img src="../img/kibo/500147.png" width="96" alt=""><br>[Woody](../kibo/Woody.md) | → Lv20 | <img src="../img/kibo/500148.png" width="96" alt=""><br>[Woodel](../kibo/Woodel.md) | → Lv40 | <img src="../img/kibo/500149.png" width="96" alt=""><br>**Vindest** |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 1 point
+- Fleece City — 1 point
+- map 6817 — 1 point
+
 ## Special Skill
 
 ### Overgrowing Vines — Special Skill

@@ -13,6 +13,15 @@ JP ツイーチ · id `500605` · element Wind · tier 4 · race Unique, Feather
 | <img src="../img/kibo/500605.png" width="96" alt=""><br>**Tweech** | → Lv60 | <img src="../img/kibo/500606.png" width="96" alt=""><br>[Homiro](../kibo/Homiro.md) |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 34 points
+- Tutorial - Cathbelle SR — 1 point
+- Tutorial - Morwyn SSR — 1 point
+- Tutorial - Mitty SR — 1 point
+
 ## Special Skill
 
 ### Healing Dust — Special Skill

@@ -13,6 +13,17 @@ JP ルビッツ · id `500138` · element Fire Attribute, Earth · tier 4 · rac
 | <img src="../img/kibo/500138.png" width="96" alt=""><br>**Rubitz** | → Lv25 | <img src="../img/kibo/500139.png" width="96" alt=""><br>[Rubeetle](../kibo/Rubeetle.md) | → Lv40, Exceptionally Hard Ore ×1 | <img src="../img/kibo/500140.png" width="96" alt=""><br>[Crimzol](../kibo/Crimzol.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 24 points
+- Fleece City — 3 points
+- map 6574 — 2 points
+- map 6565 — 1 point
+- map 6587 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Gem Shot — Special Skill

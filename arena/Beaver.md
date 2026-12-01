@@ -1,8 +1,8 @@
-# Billiver — Kibo Arena
+# Beaver — Kibo Arena
 
 JP ビリバー · id `500261` · element Water Attribute · tier 5 · race Unique, Beast · role Burst
 
-[← Billiver](../kibo/Billiver.md) · [arena index](README.md)
+[← Beaver](../kibo/Beaver.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 

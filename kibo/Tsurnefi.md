@@ -15,6 +15,23 @@ Variant name: Variant Tsurnefi
 | <img src="../img/kibo/500046.png" width="96" alt=""><br>[Tsumo](../kibo/Tsumo.md) | → Lv30 | <img src="../img/kibo/500047.png" width="96" alt=""><br>[Tsulief](../kibo/Tsulief.md) | → Lv60 | <img src="../img/kibo/500048.png" width="96" alt=""><br>**Tsurnefi** |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 4 points
+- Fleece City — 3 points
+- map 901 — 2 points
+- map 933 — 2 points
+- Evergreen Ward Lv. 2 — 1 point
+- Blazing Ward Lv. 1 — 1 point
+- Blazing Ward Lv. 2 — 1 point
+- Blazing Ward Lv. 3 — 1 point
+- TBD 2 Lv. 2 — 1 point
+- TBD 2 Lv. 3 — 1 point
+- map 6288 — 1 point
+- Sprout Valley - Low — 1 point
+
 ## Special Skill
 
 ### The Reverberation of Tsurnefi — Special Skill

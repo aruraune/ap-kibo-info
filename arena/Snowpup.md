@@ -1,8 +1,8 @@
-# Mohunga — Kibo Arena
+# Snowpup — Kibo Arena
 
 JP モフンガ · id `500020` · element Ice · tier 4 · race Unique, Beast · role Attack
 
-[← Mohunga](../kibo/Mohunga.md) · [arena index](README.md)
+[← Snowpup](../kibo/Snowpup.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 

@@ -13,6 +13,33 @@ JP アルマロ · id `500084` · element Fire Attribute, Earth · tier 4 · rac
 | <img src="../img/kibo/500083.png" width="96" alt=""><br>[Grago](../kibo/Grago.md) | → Lv30 | <img src="../img/kibo/500084.png" width="96" alt=""><br>**Almaro** | → Lv60, Scorching Lava ×1 | <img src="../img/kibo/500085.png" width="96" alt=""><br>[Magmalos](../kibo/Magmalos.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 8 points
+- Charlulu Village — 4 points
+- map 643 — 2 points
+- map 1109 — 1 point
+- Charlulu Village Mirror — 1 point
+- map 204 — 1 point
+- Chief's House — 1 point
+- map 631 — 1 point
+- map 6335 — 1 point
+- map 6338 — 1 point
+- map 6347 — 1 point
+- map 6358 — 1 point
+- map 6360 — 1 point
+- map 645 — 1 point
+- map 6515 — 1 point
+- map 654 — 1 point
+- map 656 — 1 point
+- map 666 — 1 point
+- map 669 — 1 point
+- map 6901 — 1 point
+- map 6905 — 1 point
+- Sprout Valley - Medium — 1 point
+
 ## Special Skill
 
 ### Blazing Leap — Special Skill

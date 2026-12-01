@@ -13,6 +13,21 @@ JP グルマンク · id `500131` · element Lightning · tier 4 · race Unique,
 | <img src="../img/kibo/500129.png" width="96" alt=""><br>[Homey](../kibo/Homey.md) | → Lv40 | <img src="../img/kibo/500130.png" width="96" alt=""><br>[Waokey](../kibo/Waokey.md) | → Lv60 | <img src="../img/kibo/500131.png" width="96" alt=""><br>**Gurumonk** |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- map 901 — 3 points
+- map 933 — 3 points
+- Fleece City — 2 points
+- Azure Thunder Boon Lv. 5 — 1 point
+- Tutorial - Peipei SSR2 — 1 point
+- Tutorial - Pengpeng SR — 1 point
+- Tutorial - Nono SR — 1 point
+- map 6587 — 1 point
+- map 6827 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Great Ape's Scratch — Special Skill

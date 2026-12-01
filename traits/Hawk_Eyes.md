@@ -49,10 +49,10 @@ Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.
 ## Kibo with this trait
 
 - [Flammy](../kibo/Flammy.md) — fixed trait
+- [Gusthawk](../kibo/Gusthawk.md) — fixed trait
 - [Hawkle](../kibo/Hawkle.md) — fixed trait
 - [Melppo](../kibo/Melppo.md) — fixed trait
 - [Pamora](../kibo/Pamora.md) — fixed trait
 - [Peachy](../kibo/Peachy.md) — fixed trait
 - [Scarleck](../kibo/Scarleck.md) — fixed trait
-- [Shurak](../kibo/Shurak.md) — fixed trait
 - [Skyhawk](../kibo/Skyhawk.md) — fixed trait

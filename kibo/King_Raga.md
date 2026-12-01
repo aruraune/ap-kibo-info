@@ -15,6 +15,31 @@ Variant name: Variant King Raga
 | <img src="../img/kibo/500057.png" width="96" alt=""><br>[Chonoko](../kibo/Chonoko.md) | → Lv40 | <img src="../img/kibo/500025.png" width="96" alt=""><br>[Boaraga](../kibo/Boaraga.md) | → Lv60, Thunderous Crown ×1 | <img src="../img/kibo/500231.png" width="96" alt=""><br>**King Raga** |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 3 points
+- Fleece City — 1 point
+- map 610 — 1 point
+- map 6317 — 1 point
+- map 6318 — 1 point
+- map 632 — 1 point
+- map 634 — 1 point
+- map 6361 — 1 point
+- map 6365 — 1 point
+- map 6371 — 1 point
+- map 6374 — 1 point
+- map 900 — 1 point
+- map 901 — 1 point
+- map 903 — 1 point
+- map 918 — 1 point
+- map 919 — 1 point
+- map 933 — 1 point
+- Sprout Valley - Low — 1 point
+- Sprout Valley - Medium — 1 point
+- map 996 — 1 point
+
 ## Special Skill
 
 ### Boar King's Rush — Special Skill

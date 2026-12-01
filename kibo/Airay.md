@@ -1,19 +1,32 @@
-# Pyonru
+# Airay
 
-<img src="../img/kibo/500066.png" width="256" alt="Pyonru">
+<img src="../img/kibo/500066.png" width="256" alt="Airay">
 
 JP ピョンルー · id `500066` · element Water Attribute · tier 4 · race Unique, Scale · role Attack
 
-Variant name: Variant Pyonru
+Variant name: Variant Airay
 
-> Pyonru has a flat, smooth body and a short, slender tail. Its little wings are still developing, and its biggest task is to practice flying and learn to balance in midair. It tires after flying for a while and curls up on the ground to rest.
+> Airay has a flat, smooth body and a short, slender tail. Its little wings are still developing, and its biggest task is to practice flying and learn to balance in midair. It tires after flying for a while and curls up on the ground to rest.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Pyonru.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Airay.md)
 
 ## Evolution
 
-| <img src="../img/kibo/500066.png" width="96" alt=""><br>**Pyonru** | → Lv30 | <img src="../img/kibo/500067.png" width="96" alt=""><br>[Flyly](../kibo/Flyly.md) | → Lv60 | <img src="../img/kibo/500068.png" width="96" alt=""><br>[Staray](../kibo/Staray.md) |
+| <img src="../img/kibo/500066.png" width="96" alt=""><br>**Airay** | → Lv30 | <img src="../img/kibo/500067.png" width="96" alt=""><br>[Flyly](../kibo/Flyly.md) | → Lv60 | <img src="../img/kibo/500068.png" width="96" alt=""><br>[Staray](../kibo/Staray.md) |
 |---|---|---|---|---|
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 9 points
+- Fleece City — 5 points
+- map 942 — 3 points
+- Sprout Valley - Low — 2 points
+- Tutorial - Metsa SSR — 1 point
+- map 6300 — 1 point
+- map 6564 — 1 point
+- Sprout Valley - Medium — 1 point
 
 ## Special Skill
 

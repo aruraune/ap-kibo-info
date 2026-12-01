@@ -13,6 +13,18 @@ JP ルリィフ · id `500165` · element Lightning · tier 2 · race Fantasy, S
 | <img src="../img/kibo/500164.png" width="96" alt=""><br>[Reemo](../kibo/Reemo.md) | → Lv20 | <img src="../img/kibo/500165.png" width="96" alt=""><br>**Rulief** | → Lv40 | <img src="../img/kibo/500166.png" width="96" alt=""><br>[Rulnefi](../kibo/Rulnefi.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 4 points
+- Azure Thunder Boon Lv. 1 — 1 point
+- Azure Thunder Boon Lv. 2 — 1 point
+- Skyward Ward Lv. 2 — 1 point
+- Skyward Ward Lv. 3 — 1 point
+- map 6339 — 1 point
+- map 667 — 1 point
+
 ## Special Skill
 
 ### Rulief's Concerto — Special Skill

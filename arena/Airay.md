@@ -1,8 +1,8 @@
-# Pyonru — Kibo Arena
+# Airay — Kibo Arena
 
 JP ピョンルー · id `500066` · element Water Attribute · tier 4 · race Unique, Scale · role Attack
 
-[← Pyonru](../kibo/Pyonru.md) · [arena index](README.md)
+[← Airay](../kibo/Airay.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 

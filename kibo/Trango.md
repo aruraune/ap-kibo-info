@@ -10,6 +10,22 @@ Variant name: Variant Trango
 
 [← index](../README.md) · [Kibo Arena version](../arena/Trango.md)
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 37 points
+- Sprout Valley — 5 points
+- "Deeper in the Forest" — 3 points
+- map 6241 — 3 points
+- Giant Tree Ruins — 1 point
+- map 6235 — 1 point
+- map 6340 — 1 point
+- map 6359 — 1 point
+- map 6364 — 1 point
+- map 649 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Earthquake Reverberation — Special Skill

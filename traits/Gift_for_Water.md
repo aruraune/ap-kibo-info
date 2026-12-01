@@ -60,6 +60,6 @@ Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% fo
 
 ## Kibo with this trait
 
-- [Billiver](../kibo/Billiver.md) — fixed trait
+- [Beaver](../kibo/Beaver.md) — fixed trait
 - [Mustiva](../kibo/Mustiva.md) — fixed trait
 - [Waver](../kibo/Waver.md) — fixed trait

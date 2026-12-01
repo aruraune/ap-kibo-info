@@ -10,6 +10,25 @@ Variant name: Variant Melomey
 
 [← index](../README.md) · [Kibo Arena version](../arena/Melomey.md)
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 22 points
+- Fleece City — 11 points
+- Sprout Valley - Low — 10 points
+- Sprout Valley - Medium — 4 points
+- Charlulu Village Mirror — 3 points
+- map 6209 — 3 points
+- Charlulu Village — 2 points
+- map 6861 — 2 points
+- map 942 — 2 points
+- TBD Lv. 4 — 1 point
+- Delivery Dash Dungeon 1-1 — 1 point
+- map 6340 — 1 point
+- map 649 — 1 point
+- Farm — 1 point
+
 ## Special Skill
 
 ### Emergency Heal — Special Skill

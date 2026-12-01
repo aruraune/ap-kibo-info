@@ -1,17 +1,32 @@
-# Mohunga
+# Snowpup
 
-<img src="../img/kibo/500020.png" width="256" alt="Mohunga">
+<img src="../img/kibo/500020.png" width="256" alt="Snowpup">
 
 JP モフンガ · id `500020` · element Ice · tier 4 · race Unique, Beast · role Attack
 
-> Mohunga are always brimming with energy. They love playing at hunting, but the young can't control their speed and often slip and fall on ice. They're well adapted to bitter cold and snow, but strong sunlight bothers them, and prolonged heat can make them ill.
+> Snowpup are always brimming with energy. They love playing at hunting, but the young can't control their speed and often slip and fall on ice. They're well adapted to bitter cold and snow, but strong sunlight bothers them, and prolonged heat can make them ill.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Mohunga.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Snowpup.md)
 
 ## Evolution
 
-| <img src="../img/kibo/500020.png" width="96" alt=""><br>**Mohunga** | → Lv30 | <img src="../img/kibo/500021.png" width="96" alt=""><br>[Ysgar](../kibo/Ysgar.md) | → Lv60 | <img src="../img/kibo/500022.png" width="96" alt=""><br>[Luporime](../kibo/Luporime.md) |
+| <img src="../img/kibo/500020.png" width="96" alt=""><br>**Snowpup** | → Lv30 | <img src="../img/kibo/500021.png" width="96" alt=""><br>[Ysgar](../kibo/Ysgar.md) | → Lv60 | <img src="../img/kibo/500022.png" width="96" alt=""><br>[Luporime](../kibo/Luporime.md) |
 |---|---|---|---|---|
+
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- map 809 — 7 points
+- Charlulu Village — 6 points
+- map 6213 — 4 points
+- Sprout Valley — 3 points
+- Fleece City — 3 points
+- Charlulu Village Mirror — 3 points
+- map 6209 — 3 points
+- map 6227 — 1 point
+- map 923 — 1 point
+- map 942 — 1 point
 
 ## Special Skill
 
@@ -272,7 +287,7 @@ Breathes icy mist at enemies, dealing Ice DMG on hit.
 
 ## Co-op Attack
 
-### Mohunga's Ice Pillar — Co-op Attack
+### Snowpup's Ice Pillar — Co-op Attack
 
 id `50002004` · JP モフンガの氷柱 · internal 雪狼冰刺 · element Ice
 

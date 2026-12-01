@@ -67,6 +67,6 @@ Increases all allies' Fire DMG by 5%, and increases their CRIT Rate and ATK by 5
 - `536020003`: no config asset
 ## Kibo that list it
 
-- [Bluebloom Kit](../kibo/Bluebloom_Kit.md) — innate factor pool
 - [Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) — innate factor pool
+- [Jadefox](../kibo/Jadefox.md) — innate factor pool
 - [Silkbloom Spiritfox](../kibo/Silkbloom_Spiritfox.md) — innate factor pool

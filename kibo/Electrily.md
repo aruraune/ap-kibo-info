@@ -13,6 +13,12 @@ JP エレキリー · id `500069` · element Lightning, Light · tier 6 · race 
 | <img src="../img/kibo/500069.png" width="96" alt=""><br>**Electrily** | → Lv60 | <img src="../img/kibo/500070.png" width="96" alt=""><br>[Electrocutter](../kibo/Electrocutter.md) |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 5 points
+
 ## Special Skill
 
 ### Playful Spin — Special Skill

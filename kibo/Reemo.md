@@ -13,6 +13,12 @@ JP リーモ · id `500164` · element Lightning · tier 2 · race Fantasy, Spir
 | <img src="../img/kibo/500164.png" width="96" alt=""><br>**Reemo** | → Lv20 | <img src="../img/kibo/500165.png" width="96" alt=""><br>[Rulief](../kibo/Rulief.md) | → Lv40 | <img src="../img/kibo/500166.png" width="96" alt=""><br>[Rulnefi](../kibo/Rulnefi.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 5 points
+
 ## Special Skill
 
 ### Reemo's Melody — Special Skill

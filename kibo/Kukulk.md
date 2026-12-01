@@ -15,6 +15,18 @@ Variant name: Variant Kukulk
 | <img src="../img/kibo/500304.png" width="96" alt=""><br>[Kuku](../kibo/Kuku.md) | → Lv40 | <img src="../img/kibo/500305.png" width="96" alt=""><br>[Kukul](../kibo/Kukul.md) | → Lv60 | <img src="../img/kibo/500306.png" width="96" alt=""><br>**Kukulk** |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 2 points
+- map 901 — 2 points
+- map 933 — 2 points
+- Tutorial - Metsa SSR — 1 point
+- Tutorial - Cathbelle SR — 1 point
+- map 6302 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Whirlwind Flurry — Special Skill

@@ -83,6 +83,6 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 4
 - [Frogure](../kibo/Frogure.md) — innate factor pool
 - [Grago](../kibo/Grago.md) — innate factor pool
 - [Magmalos](../kibo/Magmalos.md) — innate factor pool
-- [Piad](../kibo/Piad.md) — innate factor pool
+- [Notepole](../kibo/Notepole.md) — innate factor pool
 - [Reidos](../kibo/Reidos.md) — innate factor pool
 - [Titterbat](../kibo/Titterbat.md) — innate factor pool

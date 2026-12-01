@@ -1,8 +1,8 @@
-# Bluebloom Kit — Kibo Arena
+# Jadefox — Kibo Arena
 
 JP 青華の幼狐 · id `500609` · element Fire Attribute, Wind · tier 6 · race Unique, Beast · role Support
 
-[← Bluebloom Kit](../kibo/Bluebloom_Kit.md) · [arena index](README.md)
+[← Jadefox](../kibo/Jadefox.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 

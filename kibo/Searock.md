@@ -13,6 +13,20 @@ JP シーロック · id `500098` · element Water Attribute · tier 5 · race F
 | <img src="../img/kibo/500097.png" width="96" alt=""><br>[Seadro](../kibo/Seadro.md) | → Lv60 | <img src="../img/kibo/500098.png" width="96" alt=""><br>**Searock** |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 6 points
+- map 901 — 3 points
+- map 933 — 3 points
+- map 6217 — 2 points
+- map 942 — 2 points
+- Rapids Ward Lv. 5 — 1 point
+- TBD 2 Lv. 5 — 1 point
+- map 652 — 1 point
+- map 6557 — 1 point
+
 ## Special Skill
 
 ### Stream Attack — Special Skill

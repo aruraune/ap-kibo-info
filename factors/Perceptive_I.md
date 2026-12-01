@@ -45,7 +45,6 @@ Increases this Kibo's CRIT Rate by 3% and CRIT DMG by 8.3%.
 - [Batty](../kibo/Batty.md) — recommended
 - [Birdling](../kibo/Birdling.md) — recommended
 - [Birdling](../kibo/Birdling_500297.md) — recommended
-- [Bomark](../kibo/Bomark.md) — recommended
 - [Cabbird](../kibo/Cabbird.md) — recommended
 - [Cabbird](../kibo/Cabbird_500298.md) — recommended
 - [Chiko](../kibo/Chiko.md) — recommended
@@ -70,7 +69,7 @@ Increases this Kibo's CRIT Rate by 3% and CRIT DMG by 8.3%.
 - [Kukulk](../kibo/Kukulk.md) — recommended
 - [Lazaduna](../kibo/Lazaduna.md) — recommended
 - [Lazulin](../kibo/Lazulin.md) — recommended
-- [Leafo](../kibo/Leafo.md) — recommended
+- [Leafox](../kibo/Leafox.md) — recommended
 - [Leoburn](../kibo/Leoburn.md) — recommended
 - [Lepidelic](../kibo/Lepidelic.md) — recommended
 - [Lindy](../kibo/Lindy.md) — recommended
@@ -80,8 +79,6 @@ Increases this Kibo's CRIT Rate by 3% and CRIT DMG by 8.3%.
 - [Maewolf](../kibo/Maewolf.md) — recommended
 - [Melareed](../kibo/Melareed.md) — recommended
 - [Melppo](../kibo/Melppo.md) — recommended
-- [Mephi](../kibo/Mephi.md) — recommended
-- [Mohunga](../kibo/Mohunga.md) — recommended
 - [Monya](../kibo/Monya.md) — recommended
 - [Nebulion](../kibo/Nebulion.md) — recommended
 - [Niybat](../kibo/Niybat.md) — recommended
@@ -90,6 +87,7 @@ Increases this Kibo's CRIT Rate by 3% and CRIT DMG by 8.3%.
 - [Pepperbird](../kibo/Pepperbird.md) — recommended
 - [Pepperling](../kibo/Pepperling.md) — recommended
 - [Phantomfly](../kibo/Phantomfly.md) — recommended
+- [Puffershark](../kibo/Puffershark.md) — recommended
 - [Rageshark](../kibo/Rageshark.md) — recommended
 - [Raikaumo](../kibo/Raikaumo.md) — recommended
 - [Raithump](../kibo/Raithump.md) — recommended
@@ -99,9 +97,11 @@ Increases this Kibo's CRIT Rate by 3% and CRIT DMG by 8.3%.
 - [Scarleck](../kibo/Scarleck.md) — recommended
 - [Schnelf](../kibo/Schnelf.md) — recommended
 - [Shadiva](../kibo/Shadiva.md) — recommended
-- [Sugarcheep](../kibo/Sugarcheep.md) — recommended
+- [Shwoof](../kibo/Shwoof.md) — recommended
+- [Snowpup](../kibo/Snowpup.md) — recommended
 - [Sweega](../kibo/Sweega.md) — recommended
 - [Tana](../kibo/Tana.md) — recommended
+- [Tangtang](../kibo/Tangtang.md) — recommended
 - [Teaga](../kibo/Teaga.md) — recommended
 - [Thundel](../kibo/Thundel.md) — recommended
 - [Thundy](../kibo/Thundy.md) — recommended

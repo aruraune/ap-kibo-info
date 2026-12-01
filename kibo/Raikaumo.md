@@ -13,6 +13,22 @@ JP ライカウモ · id `500082` · element Lightning, Earth · tier 5 · race 
 | <img src="../img/kibo/500576.png" width="96" alt=""><br>[Raithump](../kibo/Raithump.md) | → Lv70, Thunderheart Wood ×1 | <img src="../img/kibo/500082.png" width="96" alt=""><br>**Raikaumo** |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 5 points
+- Fleece City — 5 points
+- Fleece Lord's Manor — 1 point
+- map 6317 — 1 point
+- map 6333 — 1 point
+- map 6372 — 1 point
+- map 638 — 1 point
+- map 901 — 1 point
+- map 933 — 1 point
+- map 935 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Thunder Crown's Power — Special Skill

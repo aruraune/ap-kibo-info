@@ -8,6 +8,13 @@ JP ミステルフ · id `500061` · element Dark · tier 0 · race Common · ro
 
 [← index](../README.md)
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 12 points
+- Fleece City — 3 points
+
 ## World / fixed-slot skills
 
 ### 暗-解密技能 — world skill: Attack

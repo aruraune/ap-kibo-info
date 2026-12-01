@@ -13,6 +13,25 @@ JP ホーミィ · id `500129` · element Lightning · tier 4 · race Unique, Be
 | <img src="../img/kibo/500129.png" width="96" alt=""><br>**Homey** | → Lv40 | <img src="../img/kibo/500130.png" width="96" alt=""><br>[Waokey](../kibo/Waokey.md) | → Lv60 | <img src="../img/kibo/500131.png" width="96" alt=""><br>[Gurumonk](../kibo/Gurumonk.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 10 points
+- map 942 — 2 points
+- Sprout Valley - Medium — 2 points
+- map 6309 — 1 point
+- map 6312 — 1 point
+- map 6324 — 1 point
+- map 6354 — 1 point
+- map 6364 — 1 point
+- map 6377 — 1 point
+- map 6378 — 1 point
+- map 6581 — 1 point
+- map 6582 — 1 point
+- map 6587 — 1 point
+- map 6808 — 1 point
+
 ## Special Skill
 
 ### Young Monkey's Claw Sharpening — Special Skill

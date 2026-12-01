@@ -13,6 +13,14 @@ JP ピカリン · id `500365` · element Light · tier 3 · race Fantasy, Spiri
 | <img src="../img/kibo/500365.png" width="96" alt=""><br>**Picarin** | → Lv30 | <img src="../img/kibo/500366.png" width="96" alt=""><br>[Fiar](../kibo/Fiar.md) | → Lv60 | <img src="../img/kibo/500367.png" width="96" alt=""><br>[Speekle](../kibo/Speekle.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 21 points
+- Sprout Valley — 19 points
+- "Deeper in the Forest" — 1 point
+
 ## Special Skill
 
 ### Picarin's Dance — Special Skill

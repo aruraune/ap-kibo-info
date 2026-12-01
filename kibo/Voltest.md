@@ -13,6 +13,15 @@ JP ヴォルテスト · id `500175` · element Lightning · tier 1 · race Fant
 | <img src="../img/kibo/500173.png" width="96" alt=""><br>[Thundy](../kibo/Thundy.md) | → Lv20 | <img src="../img/kibo/500174.png" width="96" alt=""><br>[Thundel](../kibo/Thundel.md) | → Lv40 | <img src="../img/kibo/500175.png" width="96" alt=""><br>**Voltest** |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 3 points
+- map 6827 — 2 points
+- map 6336 — 1 point
+- map 672 — 1 point
+
 ## Special Skill
 
 ### Sky-Shaking Ring — Special Skill

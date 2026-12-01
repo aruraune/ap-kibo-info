@@ -15,6 +15,31 @@ Variant name: Variant Melppo
 | <img src="../img/kibo/500156.png" width="96" alt=""><br>[Peachy](../kibo/Peachy.md) | → Lv20 | <img src="../img/kibo/500157.png" width="96" alt=""><br>**Melppo** | → Lv40 | <img src="../img/kibo/500158.png" width="96" alt=""><br>[Scarleck](../kibo/Scarleck.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 12 points
+- Sprout Valley - Low — 7 points
+- map 610 — 5 points
+- Sprout Valley - Medium — 4 points
+- Lampblack Mine: Upper — 2 points
+- map 6217 — 2 points
+- map 640 — 2 points
+- Fleece City — 1 point
+- Charlulu Village Mirror — 1 point
+- Azure Thunder Boon Lv. 1 — 1 point
+- Azure Thunder Boon Lv. 2 — 1 point
+- Azure Thunder Boon Lv. 3 — 1 point
+- Blazing Ward Lv. 1 — 1 point
+- Blazing Ward Lv. 2 — 1 point
+- TBD 1 Lv. 2 — 1 point
+- TBD 1 Lv. 3 — 1 point
+- map 6209 — 1 point
+- map 635 — 1 point
+- map 642 — 1 point
+- map 643 — 1 point
+
 ## Special Skill
 
 ### Blazing Whirlwind — Special Skill

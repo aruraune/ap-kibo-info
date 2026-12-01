@@ -6,6 +6,16 @@ JP タナ · id `500071` · element Ice · tier 0 · race Unique, Beast · role 
 
 [← index](../README.md)
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 9 points
+- Sea of Innocence — 2 points
+- map 809 — 2 points
+- Charlulu Village — 1 point
+- map 6227 — 1 point
+
 ## World / fixed-slot skills
 
 ### 冰-解密技能 — world skill: Attack

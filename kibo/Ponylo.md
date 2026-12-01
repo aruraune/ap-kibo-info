@@ -13,6 +13,16 @@ JP ポニーロ · id `500467` · element Earth · tier 4 · race Unique, Beast 
 | <img src="../img/kibo/500467.png" width="96" alt=""><br>**Ponylo** | → Lv60 | <img src="../img/kibo/500468.png" width="96" alt=""><br>[Heavylo](../kibo/Heavylo.md) |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 28 points
+- map 942 — 2 points
+- map 6328 — 1 point
+- map 6332 — 1 point
+- map 6853 — 1 point
+
 ## Special Skill
 
 ### Ground-Shaking Strike — Special Skill

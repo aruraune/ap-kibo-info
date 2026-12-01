@@ -13,6 +13,17 @@ JP ティーガ · id `500255` · element Ice · tier 5 · race Unique, Beast ·
 | <img src="../img/kibo/500254.png" width="96" alt=""><br>[Chiko](../kibo/Chiko.md) | → Lv40 | <img src="../img/kibo/500255.png" width="96" alt=""><br>**Teaga** | → Lv60 | <img src="../img/kibo/500256.png" width="96" alt=""><br>[Galtigar](../kibo/Galtigar.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 10 points
+- map 6355 — 1 point
+- map 6557 — 1 point
+- map 6578 — 1 point
+- map 6587 — 1 point
+- map 6868 — 1 point
+
 ## Special Skill
 
 ### Ice Fang Assault — Special Skill

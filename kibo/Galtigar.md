@@ -13,6 +13,24 @@ JP ガルティガー · id `500256` · element Ice · tier 5 · race Unique, Be
 | <img src="../img/kibo/500254.png" width="96" alt=""><br>[Chiko](../kibo/Chiko.md) | → Lv40 | <img src="../img/kibo/500255.png" width="96" alt=""><br>[Teaga](../kibo/Teaga.md) | → Lv60 | <img src="../img/kibo/500256.png" width="96" alt=""><br>**Galtigar** |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 3 points
+- map 901 — 3 points
+- map 933 — 3 points
+- Tutorial - Starborn SR — 1 point
+- Tutorial - Terara SR — 1 point
+- Tutorial - Han Youyou SR — 1 point
+- Tutorial - Faridah SSR — 1 point
+- Tutorial - Ruby SSR — 1 point
+- Tutorial - Anais SR — 1 point
+- Tutorial - Starborn SSR — 1 point
+- map 6587 — 1 point
+- map 6848 — 1 point
+- map 6868 — 1 point
+
 ## Special Skill
 
 ### Ice Fang Sweep — Special Skill

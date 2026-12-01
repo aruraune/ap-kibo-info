@@ -13,6 +13,14 @@ JP ヘヴィーロ · id `500468` · element Earth · tier 4 · race Unique, Bea
 | <img src="../img/kibo/500467.png" width="96" alt=""><br>[Ponylo](../kibo/Ponylo.md) | → Lv60 | <img src="../img/kibo/500468.png" width="96" alt=""><br>**Heavylo** |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 20 points
+- map 6328 — 1 point
+- map 942 — 1 point
+
 ## Special Skill
 
 ### Heavy Ground-Shaking Strike — Special Skill

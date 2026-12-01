@@ -13,6 +13,20 @@ JP ドロゲコ · id `500095` · element Dark · tier 3 · race Unique, Molt ·
 | <img src="../img/kibo/500095.png" width="96" alt=""><br>**Drogeco** | → Lv40, Breath of Resentment ×1 | <img src="../img/kibo/500096.png" width="96" alt=""><br>[Folrog](../kibo/Folrog.md) |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 8 points
+- Fleece City — 5 points
+- TBD Lv. 3 — 1 point
+- map 6300 — 1 point
+- map 6314 — 1 point
+- map 6324 — 1 point
+- map 6343 — 1 point
+- map 6561 — 1 point
+- map 662 — 1 point
+
 ## Special Skill
 
 ### Poison Mist Tongue — Special Skill

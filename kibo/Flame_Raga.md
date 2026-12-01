@@ -13,6 +13,20 @@ JP フレイムラーガ · id `500814` · element Fire Attribute, Earth · tier
 | <img src="../img/kibo/500812.png" width="96" alt=""><br>[Chofuko](../kibo/Chofuko.md) | → Lv40 | <img src="../img/kibo/500813.png" width="96" alt=""><br>[Fireraga](../kibo/Fireraga.md) | → Lv60, Thunderous Crown ×1 | <img src="../img/kibo/500814.png" width="96" alt=""><br>**Flame Raga** |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 1 point
+- map 6538 — 1 point
+- map 6574 — 1 point
+- map 6575 — 1 point
+- map 6576 — 1 point
+- map 6577 — 1 point
+- map 6822 — 1 point
+- map 901 — 1 point
+- map 933 — 1 point
+
 ## Special Skill
 
 ### Roiling Blaze — Special Skill

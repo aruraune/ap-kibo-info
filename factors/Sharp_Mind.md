@@ -197,11 +197,10 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - [Almaro](../kibo/Almaro.md) — shiny factor pool
 - [Amalteia](../kibo/Amalteia.md) — shiny factor pool
 - [Azudran](../kibo/Azudran.md) — shiny factor pool
+- [Beaver](../kibo/Beaver.md) — shiny factor pool
 - [Big Chalky & Inky](../kibo/Big_Chalky__Inky.md) — shiny factor pool
-- [Billiver](../kibo/Billiver.md) — shiny factor pool
 - [Bluda](../kibo/Bluda.md) — shiny factor pool
 - [Blue Signa](../kibo/Blue_Signa.md) — shiny factor pool
-- [Bluebloom Kit](../kibo/Bluebloom_Kit.md) — shiny factor pool
 - [Boaraga](../kibo/Boaraga.md) — shiny factor pool
 - [Bromol](../kibo/Bromol.md) — shiny factor pool
 - [Bron](../kibo/Bron.md) — shiny factor pool
@@ -239,6 +238,7 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - [Grago](../kibo/Grago.md) — shiny factor pool
 - [Granzalos](../kibo/Granzalos.md) — shiny factor pool
 - [Gururu](../kibo/Gururu.md) — shiny factor pool
+- [Gusthawk](../kibo/Gusthawk.md) — shiny factor pool
 - [Hawkle](../kibo/Hawkle.md) — shiny factor pool
 - [Heavylo](../kibo/Heavylo.md) — shiny factor pool
 - [Heidi](../kibo/Heidi.md) — shiny factor pool
@@ -246,6 +246,7 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - [Ignest](../kibo/Ignest.md) — shiny factor pool
 - [Inkchalk Haunt](../kibo/Inkchalk_Haunt.md) — shiny factor pool
 - [Inky & Chalky](../kibo/Inky__Chalky.md) — shiny factor pool
+- [Jadefox](../kibo/Jadefox.md) — shiny factor pool
 - [Jadeion](../kibo/Jadeion.md) — shiny factor pool
 - [Kaea](../kibo/Kaea.md) — shiny factor pool
 - [King Raga](../kibo/King_Raga.md) — shiny factor pool
@@ -255,18 +256,18 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - [Larati](../kibo/Larati.md) — shiny factor pool
 - [Lazaduna](../kibo/Lazaduna.md) — shiny factor pool
 - [Lazulin](../kibo/Lazulin.md) — shiny factor pool
-- [Leafo](../kibo/Leafo.md) — shiny factor pool
+- [Leafox](../kibo/Leafox.md) — shiny factor pool
 - [Magmalos](../kibo/Magmalos.md) — shiny factor pool
 - [Mimic](../kibo/Mimic.md) — shiny factor pool
-- [Mokyun](../kibo/Mokyun.md) — shiny factor pool
+- [Mokoon](../kibo/Mokoon.md) — shiny factor pool
 - [Mustiva](../kibo/Mustiva.md) — shiny factor pool
 - [Nebulion](../kibo/Nebulion.md) — shiny factor pool
+- [Notepole](../kibo/Notepole.md) — shiny factor pool
 - [Nyahoo](../kibo/Nyahoo.md) — shiny factor pool
 - [Owlnighter](../kibo/Owlnighter.md) — shiny factor pool
 - [Pamora](../kibo/Pamora.md) — shiny factor pool
 - [Pepperbird](../kibo/Pepperbird.md) — shiny factor pool
 - [Pepperling](../kibo/Pepperling.md) — shiny factor pool
-- [Piad](../kibo/Piad.md) — shiny factor pool
 - [Ponylo](../kibo/Ponylo.md) — shiny factor pool
 - [Radiva](../kibo/Radiva.md) — shiny factor pool
 - [Rafau](../kibo/Rafau.md) — shiny factor pool
@@ -283,7 +284,6 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - [Searock](../kibo/Searock.md) — shiny factor pool
 - [Senzaro](../kibo/Senzaro.md) — shiny factor pool
 - [Sharbit](../kibo/Sharbit.md) — shiny factor pool
-- [Shurak](../kibo/Shurak.md) — shiny factor pool
 - [Silkbloom Spiritfox](../kibo/Silkbloom_Spiritfox.md) — shiny factor pool
 - [Skyhawk](../kibo/Skyhawk.md) — shiny factor pool
 - [Snowbow](../kibo/Snowbow.md) — shiny factor pool

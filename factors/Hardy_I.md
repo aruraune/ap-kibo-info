@@ -29,8 +29,9 @@ Increases this Kibo's HP by 2.3%.
 - [Frogure](../kibo/Frogure.md) — recommended
 - [Granzalos](../kibo/Granzalos.md) — recommended
 - [Homiro](../kibo/Homiro.md) — recommended
-- [Mokyun](../kibo/Mokyun.md) — recommended
-- [Piad](../kibo/Piad.md) — recommended
+- [Krisha](../kibo/Krisha.md) — recommended
+- [Mokoon](../kibo/Mokoon.md) — recommended
+- [Notepole](../kibo/Notepole.md) — recommended
 - [Picarin](../kibo/Picarin.md) — recommended
 - [Popoty](../kibo/Popoty.md) — recommended
 - [Rainel](../kibo/Rainel.md) — recommended
@@ -39,7 +40,6 @@ Increases this Kibo's HP by 2.3%.
 - [Rubeetle](../kibo/Rubeetle.md) — recommended
 - [Rubitz](../kibo/Rubitz.md) — recommended
 - [Senzaro](../kibo/Senzaro.md) — recommended
-- [Seresha](../kibo/Seresha.md) — recommended
 - [Speekle](../kibo/Speekle.md) — recommended
 - [Tidalest](../kibo/Tidalest.md) — recommended
 - [Trango](../kibo/Trango.md) — recommended

@@ -36,32 +36,32 @@ Increases this Kibo's Kibo Special Skill CRIT Rate by 20%.
 ## Kibo that list it
 
 - [Ballmou](../kibo/Ballmou.md) — innate factor pool
-- [Billiver](../kibo/Billiver.md) — innate factor pool
+- [Beaver](../kibo/Beaver.md) — innate factor pool
 - [Birdling](../kibo/Birdling.md) — innate factor pool
 - [Birdling](../kibo/Birdling_500297.md) — innate factor pool
 - [Cabbird](../kibo/Cabbird.md) — innate factor pool
 - [Cabbird](../kibo/Cabbird_500298.md) — innate factor pool
 - [Flaimo](../kibo/Flaimo.md) — innate factor pool
+- [Flamoo](../kibo/Flamoo.md) — innate factor pool
 - [Flufous](../kibo/Flufous.md) — innate factor pool
 - [Foley](../kibo/Foley.md) — innate factor pool
 - [Frau](../kibo/Frau.md) — innate factor pool
 - [Grinmask](../kibo/Grinmask.md) — innate factor pool
 - [Gurumonk](../kibo/Gurumonk.md) — innate factor pool
+- [Gusthawk](../kibo/Gusthawk.md) — innate factor pool
 - [Hawkle](../kibo/Hawkle.md) — innate factor pool
 - [Hellmask](../kibo/Hellmask.md) — innate factor pool
 - [Homey](../kibo/Homey.md) — innate factor pool
 - [Lindy](../kibo/Lindy.md) — innate factor pool
 - [Luporime](../kibo/Luporime.md) — innate factor pool
 - [Melppo](../kibo/Melppo.md) — innate factor pool
-- [Mohunga](../kibo/Mohunga.md) — innate factor pool
-- [Moomo](../kibo/Moomo.md) — innate factor pool
 - [Mustiva](../kibo/Mustiva.md) — innate factor pool
 - [Peachy](../kibo/Peachy.md) — innate factor pool
 - [Salamand](../kibo/Salamand.md) — innate factor pool
 - [Scarleck](../kibo/Scarleck.md) — innate factor pool
 - [Schnelf](../kibo/Schnelf.md) — innate factor pool
-- [Shurak](../kibo/Shurak.md) — innate factor pool
 - [Skyhawk](../kibo/Skyhawk.md) — innate factor pool
+- [Snowpup](../kibo/Snowpup.md) — innate factor pool
 - [Taurick](../kibo/Taurick.md) — innate factor pool
 - [Tempest](../kibo/Tempest.md) — innate factor pool
 - [Udda](../kibo/Udda.md) — innate factor pool

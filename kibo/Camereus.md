@@ -10,6 +10,24 @@ Variant name: Variant Camereus
 
 [← index](../README.md) · [Kibo Arena version](../arena/Camereus.md)
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 20 points
+- map 610 — 4 points
+- Sprout Valley - Medium — 4 points
+- Delivery Dash Dungeon 1-1 — 3 points
+- Delivery Dash Dungeon 2 — 3 points
+- Charlulu Village — 2 points
+- Charlulu Village Mirror — 2 points
+- map 6209 — 2 points
+- Sprout Valley - Low — 2 points
+- map 620 — 1 point
+- map 642 — 1 point
+- map 6902 — 1 point
+- Farm — 1 point
+
 ## Special Skill
 
 ### Healing Ward — Special Skill

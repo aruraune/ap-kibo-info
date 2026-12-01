@@ -13,6 +13,43 @@ JP ブラウディ · id `500208` · element Wood Attribute · tier 4 · race Un
 | <img src="../img/kibo/500207.png" width="96" alt=""><br>[Kinoka](../kibo/Kinoka.md) | → Lv40 | <img src="../img/kibo/500208.png" width="96" alt=""><br>**Browdy** | → Lv60 | <img src="../img/kibo/500209.png" width="96" alt=""><br>[Foundy](../kibo/Foundy.md) |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 14 points
+- Sprout Valley — 12 points
+- Delivery Dash Dungeon 1-1 — 3 points
+- map 6331 — 2 points
+- map 6582 — 2 points
+- Evergreen Ward Lv. 3 — 1 point
+- Evergreen Ward Lv. 4 — 1 point
+- Evergreen Ward Lv. 5 — 1 point
+- Blazing Ward Lv. 4 — 1 point
+- TBD 2 Lv. 4 — 1 point
+- TBD 2 Lv. 5 — 1 point
+- Tutorial - Starborn SR — 1 point
+- Tutorial - Terara SR — 1 point
+- Tutorial - Han Youyou SR — 1 point
+- Tutorial - Faridah SSR — 1 point
+- Tutorial - Ruby SSR — 1 point
+- Tutorial - Anais SR — 1 point
+- Tutorial - Starborn SSR — 1 point
+- map 6335 — 1 point
+- map 6343 — 1 point
+- map 6347 — 1 point
+- map 6358 — 1 point
+- map 647 — 1 point
+- map 6515 — 1 point
+- map 654 — 1 point
+- map 656 — 1 point
+- map 6587 — 1 point
+- map 660 — 1 point
+- map 669 — 1 point
+- map 677 — 1 point
+- map 901 — 1 point
+- map 933 — 1 point
+
 ## Special Skill
 
 ### Forest Cage — Special Skill

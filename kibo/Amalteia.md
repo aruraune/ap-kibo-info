@@ -8,6 +8,17 @@ JP アマルテイア · id `500364` · element Water Attribute, Light · tier 8
 
 [← index](../README.md) · [Kibo Arena version](../arena/Amalteia.md)
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 4 points
+- map 6855 — 1 point
+- map 6867 — 1 point
+- map 6902 — 1 point
+- map 901 — 1 point
+- map 933 — 1 point
+
 ## Special Skill
 
 ### Radiant Nectar — Special Skill

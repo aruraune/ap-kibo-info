@@ -13,6 +13,21 @@ JP ルルネフィ · id `500166` · element Lightning · tier 2 · race Fantasy
 | <img src="../img/kibo/500164.png" width="96" alt=""><br>[Reemo](../kibo/Reemo.md) | → Lv20 | <img src="../img/kibo/500165.png" width="96" alt=""><br>[Rulief](../kibo/Rulief.md) | → Lv40 | <img src="../img/kibo/500166.png" width="96" alt=""><br>**Rulnefi** |
 |---|---|---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Sprout Valley — 9 points
+- Charlulu Village — 3 points
+- Luruka's House — 2 points
+- map 901 — 2 points
+- map 933 — 2 points
+- Azure Thunder Boon Lv. 1 — 1 point
+- Azure Thunder Boon Lv. 2 — 1 point
+- Skyward Ward Lv. 2 — 1 point
+- Skyward Ward Lv. 3 — 1 point
+- map 672 — 1 point
+
 ## Special Skill
 
 ### Rulnefi's Movement — Special Skill

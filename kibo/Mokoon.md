@@ -1,210 +1,44 @@
-# Piad
+# Mokoon
 
-<img src="../img/kibo/500368.png" width="256" alt="Piad">
+<img src="../img/kibo/500371.png" width="256" alt="Mokoon">
 
-JP ピアッド · id `500368` · element Wind, Lightning · tier 4 · race Unique, Molt · role Support
+JP モーキュン · id `500371` · element Wind · tier 3 · race Unique, Feather · role Support
 
-> Piad is loved for its innocence and friendliness. It drifts at a leisurely pace, going wherever it pleases. When music starts playing nearby, Piad's eyes light up and it joins in.
+> Mokoon is a balloon-shaped Kibo often seen in Fleece City as the mascot of the Ozzy Troupe. Its round, inflated body is hollow, so it floats naturally. Gentle and friendly, it has long lived alongside the sapient peoples.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Piad.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Mokoon.md)
 
-## Evolution
+## Where it spawns
 
-| <img src="../img/kibo/500368.png" width="96" alt=""><br>**Piad** | → Lv40 | <img src="../img/kibo/500369.png" width="96" alt=""><br>[Frogure](../kibo/Frogure.md) | → Lv60 | <img src="../img/kibo/500370.png" width="96" alt=""><br>[Frogremi](../kibo/Frogremi.md) |
-|---|---|---|---|---|
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 22 points
+- Fleece Lord's Manor — 2 points
 
 ## Special Skill
 
-### Musical Note Attack — Special Skill
+### Mokoon's Express Delivery — Special Skill
 
-id `50036801` · JP 音符攻撃 · internal 符之乐声 · element Wind
+id `50037101` · JP モーキュンの速達 · internal 摩空速运 · element Wind
 
-Restores HP to all allies and Energy to Wind allies. Also grants all allies 1 Wind Mark.
+Restores HP to all allies and increases their EX Power.
 
-> Plays a tune 2 times. Each 1 performance heals all allies for {0} of this Kibo's Max HP and restores {1} Energy to Wind allies. Also grants all allies 1 Wind Mark.
+> Heals all allies for {0} of this Kibo's Max HP and increases their EX Power by {1} for 16s. The bonus rises by {2} per 100 of this Kibo's base EX Power, up to {3}.
 
-| Lv | {0} | {1} |
-|---|---|---|
-| 1 | 0.9% | 0.6% |
-| 2 | 1.1% | 0.7% |
-| 3 | 1.3% | 0.8% |
-| 4 | 1.6% | 0.9% |
-| 5 | 1.8% | 1% |
+| Lv | {0} | {1} | {2} | {3} |
+|---|---|---|---|---|
+| 1 | 4.2% | 1.5% | 0.4% | 7.5% |
+| 2 | 5% | 1.5% | 0.5% | 9% |
+| 3 | 6.3% | 1.5% | 0.7% | 11.3% |
+| 4 | 7.5% | 1.5% | 0.8% | 13.5% |
+| 5 | 8.4% | 1.5% | 0.9% | 15% |
 
 **Cooldown in battle:** 24 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Exclusive-Recovery — 10%*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 0.9% of current Max HP[0] of self |
-  | 2 | none | 1.1% of current Max HP[0] of self |
-  | 3 | none | 1.3% of current Max HP[0] of self |
-  | 4 | none | 1.6% of current Max HP[0] of self |
-  | 5 | none | 1.8% of current Max HP[0] of self |
-
-  <details><summary>raw data</summary>
-
-  element `500368007` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 104 `(self.MAXHP[0]*A)/10000`
-
-  Lv1: valueParam `1#90\|2#0\|7#10000`
-
-  Lv2: valueParam `1#110\|2#0\|7#10000`
-
-  Lv3: valueParam `1#130\|2#0\|7#10000`
-
-  Lv4: valueParam `1#160\|2#0\|7#10000`
-
-  Lv5: valueParam `1#180\|2#0\|7#10000`
-
-  </details>
-
-- **Sp** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Final] Exclusive 1-Energy gain*
-
-  | Lv | duration | cooldown change (SetCoolDown) |
-  |---|---|---|
-  | 1 | none | 60% |
-  | 2 | none | 70% |
-  | 3 | none | 80% |
-  | 4 | none | 90% |
-  | 5 | none | 100% |
-
-  <details><summary>raw data</summary>
-
-  element `500368000` (ConfigTSpElementParams) · combineType Cover, combineNumber 1, elementType SpElement
-
-  cooldown change (SetCoolDown): formula 3 `A/10000`
-
-  Lv1: valueParam `1#6000\|2#0\|7#10000`
-
-  Lv2: valueParam `1#7000\|2#0\|7#10000`
-
-  Lv3: valueParam `1#8000\|2#0\|7#10000`
-
-  Lv4: valueParam `1#9000\|2#0\|7#10000`
-
-  Lv5: valueParam `1#10000\|2#0\|7#10000`
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet universal skill screen shake (weak floating cannon)*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `600017` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
-
-  </details>
-
-- **Stack** · re-apply: stack (叠加)
-  *Developer note (machine-translated): Wind attribute resonance — Self*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-
-  <details><summary>raw data</summary>
-
-  element `750` (ConfigTStackElementParams) · combineType Overlying, combineNumber 5, elementType StackElement, stackTextCount 10
-
-  duration: formula 5 `A` (ms)
-
-  </details>
-
-- **SPGETUP flat +** · re-apply: stack (叠加)
-  *Developer note (machine-translated): Wind attribute resonance — Energy recovery amplification*
-
-  | Lv | duration | amount |
-  |---|---|---|
-  | 1 | -1 (as stored) | 40 |
-  | 2 | -1 (as stored) | 40 |
-  | 3 | -1 (as stored) | 40 |
-  | 4 | -1 (as stored) | 40 |
-  | 5 | -1 (as stored) | 40 |
-
-  <details><summary>raw data</summary>
-
-  element `751` (ConfigTChangePropertyElementParams) · combineType Overlying, combineNumber 5, attributeID SPGETUP, calculateType Extra, elementType ChangePropertyElement
-
-  amount: formula 5 `A`
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Invincible during pet ultimate*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | -1 (as stored) |
-  | 2 | -1 (as stored) |
-  | 3 | -1 (as stored) |
-  | 4 | -1 (as stored) |
-  | 5 | -1 (as stored) |
-
-  <details><summary>raw data</summary>
-
-  element `600041` (ConfigTBuffElementParams) · combineType Cover, frequency 1, elementType BuffElement
-
-  </details>
-
-- **Immune** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to damage*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-
-  <details><summary>raw data</summary>
-
-  element `600042` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
-
-  duration: formula 5 `A` (ms)
-
-  </details>
-
-- **Immune** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Pet ultimate universal invincibility, immune to control and knock-up*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | -0.001 s |
-  | 2 | -0.001 s |
-  | 3 | -0.001 s |
-  | 4 | -0.001 s |
-  | 5 | -0.001 s |
-
-  <details><summary>raw data</summary>
-
-  element `600043` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
-
-  duration: formula 5 `A` (ms)
-
-  </details>
-
-- **Buff** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Controller Vibration - Pet - Ultimate Cast - Light — L1, 0.15s*
+  *Developer note (machine-translated): Battle gamepad vibration-Pet-Ultimate-Medium — L3, 0.3s*
 
   | Lv | duration |
   |---|---|
@@ -216,7 +50,82 @@ Restores HP to all allies and Energy to Wind allies. Also grants all allies 1 Wi
 
   <details><summary>raw data</summary>
 
-  element `512004` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+  element `512001` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Mokyun - luggage display element (no effect)*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | 10 s |
+  | 2 | 10 s |
+  | 3 | 10 s |
+  | 4 | 10 s |
+  | 5 | 10 s |
+
+  <details><summary>raw data</summary>
+
+  element `500371005` (ConfigTBuffElementParams) · combineType Cover, elementType BuffElement
+
+  </details>
+
+- **MASTERY +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Increase overlimit intensity*
+
+  | Lv | duration | amount |
+  |---|---|---|
+  | 1 | 16 s | min(7.5, 1.5 + 0.004 × base MASTERY[4] of source)% |
+  | 2 | 16 s | min(9, 1.5 + 0.005 × base MASTERY[4] of source)% |
+  | 3 | 16 s | min(11.3, 1.5 + 0.006533 × base MASTERY[4] of source)% |
+  | 4 | 16 s | min(13.5, 1.5 + 0.008 × base MASTERY[4] of source)% |
+  | 5 | 16 s | min(15, 1.5 + 0.009 × base MASTERY[4] of source)% |
+
+  <details><summary>raw data</summary>
+
+  element `500371014` (ConfigTChangePropertyElementParams) · combineType Cover, attributeID MASTERY, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 2071 `F_MIN(B,(source.MASTERY[4]*A)/10000+H)/10000`
+
+  Lv1: valueParam `1#4000\|2#750\|7#10000\|8#150`
+
+  Lv2: valueParam `1#5000\|2#900\|7#10000\|8#150`
+
+  Lv3: valueParam `1#6533\|2#1130\|7#10000\|8#150`
+
+  Lv4: valueParam `1#8000\|2#1350\|7#10000\|8#150`
+
+  Lv5: valueParam `1#9000\|2#1500\|7#10000\|8#150`
+
+  </details>
+
+- **Damage** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Heal*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 4.2% of current Max HP[0] of self |
+  | 2 | none | 5% of current Max HP[0] of self |
+  | 3 | none | 6.3% of current Max HP[0] of self |
+  | 4 | none | 7.5% of current Max HP[0] of self |
+  | 5 | none | 8.4% of current Max HP[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `500371015` (ConfigTDamageElementParams) · combineType Cover, elementType DamageElement
+
+  damage: formula 104 `(self.MAXHP[0]*A)/10000`
+
+  Lv1: valueParam `1#420\|2#0\|7#10000`
+
+  Lv2: valueParam `1#500\|2#0\|7#10000`
+
+  Lv3: valueParam `1#630\|2#0\|7#10000`
+
+  Lv4: valueParam `1#750\|2#0\|7#10000`
+
+  Lv5: valueParam `1#840\|2#0\|7#10000`
 
   </details>
 
@@ -460,13 +369,13 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 
 ## Co-op Attack
 
-### Piad's Attack — Co-op Attack
+### Mokoon's Strike — Co-op Attack
 
-id `50036803` · JP ピアッドの攻撃 · internal 音浮击 · element Lightning
+id `50037103` · JP モーキュンの一撃 · internal 摩空一击 · element Wind
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
-> Attacks enemies, dealing {0} of ATK as Lightning DMG and heavy damage to their Posture Gauge.
+> Attacks the enemy, dealing {0} of ATK as Wind DMG and heavy damage to its Posture Gauge.
 
 | Lv | {0} |
 |---|---|
@@ -480,8 +389,25 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
+- **Fx** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Lepidelic - Exclusive 1 - Skill screen shake*
+
+  | Lv | duration |
+  |---|---|
+  | 1 | none |
+  | 2 | none |
+  | 3 | none |
+  | 4 | none |
+  | 5 | none |
+
+  <details><summary>raw data</summary>
+
+  element `500045029` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
+
+  </details>
+
 - **Damage** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): [Final] Pet combo skill (break) damage — Single trigger, deals [type] damage to the target*
+  *Developer note (machine-translated): Pet Combo Skill Damage + Break Bar — Single trigger, deals [type] damage to the target*
 
   | Lv | duration | damage |
   |---|---|---|
@@ -493,7 +419,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
   <details><summary>raw data</summary>
 
-  element `500368004` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
+  element `500371004` (ConfigTDamageElementParams) · combineType Cover, combineNumber -1, elementType DamageElement
 
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
@@ -506,23 +432,6 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
   Lv4: valueParam `1#55250\|2#0\|7#10000`
 
   Lv5: valueParam `1#65290\|2#0\|7#10000`
-
-  </details>
-
-- **Fx** · re-apply: coexist (共存)
-  *Developer note (machine-translated): [Final] Pet Combined Attack Skill (Break) Screen Shake — Screen shake*
-
-  | Lv | duration |
-  |---|---|
-  | 1 | none |
-  | 2 | none |
-  | 3 | none |
-  | 4 | none |
-  | 5 | none |
-
-  <details><summary>raw data</summary>
-
-  element `500368005` (ConfigTFxElementParams) · combineType Coexist, combineNumber -1, elementType FxElement
 
   </details>
 
@@ -572,26 +481,6 @@ id `700303`
 
 **Cooldown in battle:** 2 s
 
-### 雷-解密技能 — slot 507
-
-id `507101` · element Lightning
-
-*No in-game name or description: the game has no player text for this skill.*
-
-Lightning Puzzle Skill
-
-> Lightning Puzzle Skill
-
-**Cooldown in battle:** 2.5 s
-
-### 关卡-沟通-雷 — slot 508
-
-id `700105`
-
-*No in-game name or description: the game has no player text for this skill.*
-
-**Cooldown in battle:** 2 s
-
 ### 宠物近战攻击通用瞬移技能 — slot 602
 
 id `500101`
@@ -606,29 +495,29 @@ id `500102`
 
 ## Helper skills
 
-### 宠物大招瞬移 — helper (blink)
+### 摩空球-宠物大招瞬移 — helper (blink)
 
-id `50036802`
+id `50037102`
 
 *No in-game name or description: the game has no player text for this skill.*
 
 ## Traits (fixed for this Kibo)
 
-### Performer — Trait
+### Wind Pressure — Trait
 
-id `5101313` · JP 演奏家 · internal 演奏家
+id `5101322` · JP 風圧 · internal 风压
 
-After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (max 2 stacks, lasts 24s).
+After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and partner by 9% for 8s.
 
-> After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (max 2 stacks, lasts 24s).
+> After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and partner by 9% for 8s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **Trigger** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Performer — After using a special skill, all units on the field gain a small attack increase and a small defense decrease for 15s.*
+  *Developer note (machine-translated): Wind Pressure — After using a skill, self and partner gain small Wind attribute damage increase.*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510131302`
-  - then applies element `510131302`
+  - then applies element `510132202`
+  - then applies element `510132202`
 
   | Lv | duration |
   |---|---|
@@ -636,29 +525,28 @@ After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (ma
 
   <details><summary>raw data</summary>
 
-  element `510131301` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
+  element `510132201` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, elementType TriggerElement
 
   </details>
 
-- **ATK +%** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Allied units gain ATK increased by 10%*
+- **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Self and partner gain minor Wind damage increase for 8s;*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 24 s | 2% |
+  | 1 | 8 s | 900 |
 
   <details><summary>raw data</summary>
 
-  element `510131302` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Coexist, combineNumber 2, attributeID ATK, calculateType Percentage, checkType Away, exitBattleClear True, elementType ChangePropertyElement
+  element `510132202` (ConfigTChangePropertyElementParams) · maxCount -1, combineType Cover, attributeID WIND_SHOOTDMGUP, calculateType Extra, elementType ChangePropertyElement
 
-  amount: formula 3 `A/10000`
+  amount: formula 5 `A`
 
-  Lv1: valueParam `1#200\|2#0`
+  Lv1: valueParam `1#900\|2#0`
 
   </details>
 
-- `510131303`: no config asset
-[other Kibo with this trait](../traits/Performer.md)
+[other Kibo with this trait](../traits/Wind_Pressure.md)
 
 ## Factors listed for this Kibo
 
@@ -669,21 +557,24 @@ After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (ma
 - Shiny factor pool: [Restless](../factors/Restless.md) (`533823`)
 - Shiny factor pool: [Lucky](../factors/Lucky.md) (`533824`)
 - Shiny factor pool: [Exceptional](../factors/Exceptional.md) (`533825`)
-- Innate factor pool: [Cheerleader I](../factors/Cheerleader_I.md) (`532083`)
-- Innate factor pool: [Cheerleader II](../factors/Cheerleader_II.md) (`532084`)
-- Innate factor pool: [Cheerleader III](../factors/Cheerleader_III.md) (`532085`)
-- Innate factor pool: [Cooperative I](../factors/Cooperative_I.md) (`532074`)
-- Innate factor pool: [Cooperative II](../factors/Cooperative_II.md) (`532075`)
-- Innate factor pool: [Cooperative III](../factors/Cooperative_III.md) (`532076`)
+- Innate factor pool: [Rational I](../factors/Rational_I.md) (`532089`)
+- Innate factor pool: [Rational II](../factors/Rational_II.md) (`532090`)
+- Innate factor pool: [Rational III](../factors/Rational_III.md) (`532091`)
+- Innate factor pool: [Patient I](../factors/Patient_I.md) (`532098`)
+- Innate factor pool: [Patient II](../factors/Patient_II.md) (`532099`)
+- Innate factor pool: [Patient III](../factors/Patient_III.md) (`532100`)
 - Recommended: [Witty I](../factors/Witty_I.md) (`533031`)
 - Recommended: [Witty II](../factors/Witty_II.md) (`533032`)
 - Recommended: [Witty III](../factors/Witty_III.md) (`533033`)
-- Recommended: [Cheerful I](../factors/Cheerful_I.md) (`533037`)
-- Recommended: [Cheerful II](../factors/Cheerful_II.md) (`533038`)
-- Recommended: [Cheerful III](../factors/Cheerful_III.md) (`533039`)
 - Recommended: [Down-to-Earth I](../factors/Down-to-Earth_I.md) (`533061`)
 - Recommended: [Down-to-Earth II](../factors/Down-to-Earth_II.md) (`533062`)
 - Recommended: [Down-to-Earth III](../factors/Down-to-Earth_III.md) (`533063`)
 - Recommended: [Hardy I](../factors/Hardy_I.md) (`533064`)
 - Recommended: [Hardy II](../factors/Hardy_II.md) (`533065`)
 - Recommended: [Hardy III](../factors/Hardy_III.md) (`533066`)
+- Recommended: [Single-Minded I](../factors/Single-Minded_I.md) (`533067`)
+- Recommended: [Single-Minded II](../factors/Single-Minded_II.md) (`533068`)
+- Recommended: [Single-Minded III](../factors/Single-Minded_III.md) (`533069`)
+- Recommended: [Insightful I](../factors/Insightful_I.md) (`533097`)
+- Recommended: [Insightful II](../factors/Insightful_II.md) (`533098`)
+- Recommended: [Insightful III](../factors/Insightful_III.md) (`533099`)

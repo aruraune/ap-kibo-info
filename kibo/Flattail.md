@@ -10,7 +10,7 @@ JP フラテール · id `500259` · element Wood Attribute · tier 5 · race Un
 
 ## Evolution
 
-| <img src="../img/kibo/500258.png" width="96" alt=""><br>[Leafo](../kibo/Leafo.md) | → Lv40 | <img src="../img/kibo/500259.png" width="96" alt=""><br>**Flattail** | → Lv60 | <img src="../img/kibo/500260.png" width="96" alt=""><br>[Kronek](../kibo/Kronek.md) |
+| <img src="../img/kibo/500258.png" width="96" alt=""><br>[Leafox](../kibo/Leafox.md) | → Lv40 | <img src="../img/kibo/500259.png" width="96" alt=""><br>**Flattail** | → Lv60 | <img src="../img/kibo/500260.png" width="96" alt=""><br>[Kronek](../kibo/Kronek.md) |
 |---|---|---|---|---|
 
 ## Special Skill

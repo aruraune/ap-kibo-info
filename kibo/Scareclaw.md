@@ -13,6 +13,16 @@ JP スキャーク · id `500469` · element Earth · tier 4 · race Fantasy, Au
 | <img src="../img/kibo/500469.png" width="96" alt=""><br>**Scareclaw** | → Lv60 | <img src="../img/kibo/500470.png" width="96" alt=""><br>[Autamit](../kibo/Autamit.md) |
 |---|---|---|
 
+## Where it spawns
+
+*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+
+- Fleece City — 17 points
+- Rockwall Shield Lv. 5 — 1 point
+- map 6557 — 1 point
+- map 6587 — 1 point
+- map 6849 — 1 point
+
 ## Special Skill
 
 ### Spinning Scythe — Special Skill
