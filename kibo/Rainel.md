@@ -53,6 +53,8 @@ Home talents: Water Element Expert I–III, Elemental Pioneer I–III, Innate El
 
 ### Water Spirit Ripple — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500004_02_6.png" width="48" alt="">
+
 id `50000302` · JP 水霊の波紋 · internal 灵偶涟漪 · element Water Attribute
 
 Restores HP to all allies. Water allies gain increased Healing Received. Grants all allies 1 Water Mark.
@@ -281,6 +283,8 @@ Restores HP to all allies. Water allies gain increased Healing Received. Grants 
 
 ### Bubble Volley — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_502162_6.png" width="48" alt="">
+
 id `502162` · JP 連発バブル · internal 连射水泡 · element Water Attribute
 
 Fires several small bubbles at enemies, dealing Water DMG and reducing ATK.
@@ -348,6 +352,8 @@ Fires several small bubbles at enemies, dealing Water DMG and reducing ATK.
   </details>
 
 ### 3x Water Shot — Skill
+
+<img src="../img/skill/tex_icon_petskill_502015_6.png" width="48" alt="">
 
 id `502151` · JP 3連水弾 · internal 水弹 · element Water Attribute
 
@@ -417,6 +423,8 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 ### Rainel's Water Orb — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
+
 id `50000303` · JP レインエルの水球 · internal 灵偶水球 · element Water Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -468,6 +476,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### Water - Puzzle Skill — world skill: Attack
 
+<img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
+
 id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
 
 Water Element Puzzle Skill
@@ -503,6 +513,8 @@ id `50004505`
 
 ### 关卡-沟通-水 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700102`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -511,6 +523,8 @@ id `700102`
 
 ### 关卡-开心-水 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700202`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -518,6 +532,8 @@ id `700202`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-水 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700302`
 
@@ -548,6 +564,8 @@ id `50000301`
 ## Traits (fixed for this Kibo)
 
 ### Self-Cleansing — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101404` · JP 自浄 · internal 自清洁
 

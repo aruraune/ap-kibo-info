@@ -40,6 +40,8 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 ### Flame Charge — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500814_01_1.png" width="48" alt="">
+
 id `50081201` · JP 火焔の突撃 · internal 火焰突击 · element Fire Attribute, Earth
 
 Charges forward, dealing Fire DMG to enemies.
@@ -179,6 +181,8 @@ Charges forward, dealing Fire DMG to enemies.
 ## Skills
 
 ### Spreading Flame Pillars — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_501023_1.png" width="48" alt="">
 
 id `501026` · JP 火柱拡散 · internal 扩散火柱 · element Fire Attribute
 
@@ -338,6 +342,8 @@ Raises 1 Flame Pillar at the target location, then spreads a few Flame Pillars a
 
 ### Rock Pillar — Skill
 
+<img src="../img/skill/tex_icon_petskill_506011_3.png" width="48" alt="">
+
 id `506031` · JP 岩柱 · internal 地刺 · element Earth
 
 Uses Rock Pillar Thrust, dealing Earth DMG to enemies in range.
@@ -405,6 +411,8 @@ Uses Rock Pillar Thrust, dealing Earth DMG to enemies in range.
 ## Co-op Attack
 
 ### Chofuko's Charge — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
 id `50081204` · JP チョフコの突進 · internal 勇力冲撞 · element Fire Attribute, Earth
 
@@ -492,6 +500,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -500,6 +510,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -507,6 +519,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -545,6 +559,8 @@ Earth Puzzle Skill
 
 ### 关卡-沟通-地 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -574,6 +590,8 @@ id `50081203`
 ## Traits (fixed for this Kibo)
 
 ### Flammable Body — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101226` · JP 引火体質 · internal 引火体质
 

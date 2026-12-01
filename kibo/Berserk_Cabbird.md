@@ -12,6 +12,8 @@ JP 狂化キャバード · id `500538` · element Dark · tier 0 · race Unique
 
 ### Leafwing Flurry — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500024_01_4.png" width="48" alt="">
+
 id `50002404` · JP 葉ばたき乱舞 · internal 鸡飞叶跳 · element Wood Attribute
 
 Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
@@ -190,6 +192,8 @@ Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 
 ### Spiritwood Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
+
 id `505001` · JP 霊木弾 · internal 灵木弹 · element Wood Attribute
 
 Fires a Spiritwood Shot at the target, dealing Wood DMG.
@@ -255,6 +259,8 @@ Fires a Spiritwood Shot at the target, dealing Wood DMG.
   </details>
 
 ### Dancing Leaves — Skill
+
+<img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
 id `505002` · JP 舞い散る葉 · internal 飘叶散射 · element Wood Attribute
 
@@ -360,6 +366,8 @@ Continuously fires leaves into a rectangular area ahead, dealing Wood DMG.
 
 ### Entangling Ground Spikes — slot 3
 
+<img src="../img/skill/tex_icon_petskill_505003_4.png" width="48" alt="">
+
 id `505003` · JP 絡みつく地棘 · internal 缠绕地刺 · element Wood Attribute
 
 Extends thorny vines forward, dealing Wood DMG to enemies at the target location.
@@ -397,6 +405,8 @@ Extends thorny vines forward, dealing Wood DMG to enemies at the target location
 
 - `50701393`: no config asset
 ### Spiritwood Cluster — slot 4
+
+<img src="../img/skill/tex_icon_petskill_505004_4.png" width="48" alt="">
 
 id `505004` · JP 霊木の連株 · internal 株连灵木 · element Wood Attribute
 
@@ -463,6 +473,8 @@ Fires multiple Spiritwood Shots in a cone ahead, dealing Wood DMG.
   </details>
 
 ### Verdant Surge — slot 5
+
+<img src="../img/skill/tex_icon_petskill_505005_4.png" width="48" alt="">
 
 id `505005` · JP 緑の波濤 · internal 林涛蔓涌 · element Wood Attribute
 
@@ -546,6 +558,8 @@ Rams forward, dealing Wood DMG to enemies in range.
   </details>
 
 ### Spiritwood Stardust — slot 6
+
+<img src="../img/skill/tex_icon_petskill_505006_4.png" width="48" alt="">
 
 id `505006` · JP 霊木の星屑 · internal 灵木繁星 · element Wood Attribute
 
@@ -668,6 +682,8 @@ Fires multiple Spiritwood Shots at the target, dealing Wood DMG.
 
 ### Withering Branches — slot 7
 
+<img src="../img/skill/tex_icon_petskill_505007_4.png" width="48" alt="">
+
 id `505007` · JP 枯れ落つ枝葉 · internal 枯落枝叶 · element Wood Attribute
 
 Uses "Withering Branches" on the target enemy, reducing Physical DEF and Magic DEF.
@@ -763,6 +779,8 @@ Uses "Withering Branches" on the target enemy, reducing Physical DEF and Magic D
 
 ### Blessed Pollen — slot 8
 
+<img src="../img/skill/tex_icon_petskill_505008_4.png" width="48" alt="">
+
 id `505008` · JP 祝福の花粉 · internal 祝福花粉 · element Wood Attribute
 
 Scatters pollen on allies on the field, increasing their ATK. Wood allies gain an additional increase. Can stack.
@@ -841,6 +859,8 @@ Scatters pollen on allies on the field, increasing their ATK. Wood allies gain a
 
 ### Wood Buildup — slot 9
 
+<img src="../img/skill/tex_icon_petskill_505009_4.png" width="48" alt="">
+
 id `505009` · JP 木の蓄積 · internal 木之蕴蓄 · element Wood Attribute
 
 Deals Wood DMG to the target enemy.
@@ -888,6 +908,8 @@ Deals Wood DMG to the target enemy.
 
 ### Life-Giving Stump — slot 10
 
+<img src="../img/skill/tex_icon_petskill_505010_4.png" width="48" alt="">
+
 id `505010` · JP 創生の霊株 · internal 造生巧株 · element Wood Attribute
 
 Uses "Life-Giving Stump" on the target enemy, dealing continuous Wood DMG. Also restores HP to all allies on the field.
@@ -909,6 +931,8 @@ Uses "Life-Giving Stump" on the target enemy, dealing continuous Wood DMG. Also 
 - `50701344`: no config asset
 - `50701345`: no config asset
 ### Forest Ward — slot 11
+
+<img src="../img/skill/tex_icon_petskill_505021_4.png" width="48" alt="">
 
 id `505011` · JP 森の守護 · internal 森之守护 · element Wood Attribute
 
@@ -958,6 +982,8 @@ Protects allies on the field by reducing their DMG Taken.
   </details>
 
 ### Shadow Barrage — slot 12
+
+<img src="../img/skill/tex_icon_PetSkillPool_509001_9.png" width="48" alt="">
 
 id `509001` · JP 暗影連射 · internal 暗影连射 · element Dark
 
@@ -1025,6 +1051,8 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
 ### Shadow Might — slot 13
 
+<img src="../img/skill/tex_icon_petskill_509002_9.png" width="48" alt="">
+
 id `509002` · JP 暗影の巨力 · internal 暗影巨力 · element Dark
 
 Fires 1 shadow orb at the enemy, dealing Dark DMG.
@@ -1090,6 +1118,8 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
   </details>
 
 ### Night Bite — slot 14
+
+<img src="../img/skill/tex_icon_petskill_509004_9.png" width="48" alt="">
 
 id `509004` · JP 闇夜の咬撃 · internal 恶夜撕咬 · element Dark
 
@@ -1174,6 +1204,8 @@ Bites ahead, dealing Dark DMG to enemies in range.
 
 ### Eye in the Mist — slot 15
 
+<img src="../img/skill/tex_icon_petskill_509007_9.png" width="48" alt="">
+
 id `509007` · JP 霧中の眼 · internal 迷雾之眼 · element Dark
 
 Summons Eye in the Mist at the enemy's location. It continuously draws in nearby enemies and deals Dark DMG. When it expires, it explodes, dealing Dark DMG over a wide area.
@@ -1214,6 +1246,8 @@ Summons Eye in the Mist at the enemy's location. It continuously draws in nearby
 - `500024025`: no config asset
 - `500900906`: no config asset
 ### Radiant Orb — slot 16
+
+<img src="../img/skill/tex_icon_petskill_508001_8.png" width="48" alt="">
 
 id `508001` · JP 輝きの光球 · internal 辉光球 · element Light
 
@@ -1281,6 +1315,8 @@ Launches a radiant orb at the target, dealing Light DMG.
 
 ### Brilliant Radiance — slot 17
 
+<img src="../img/skill/tex_icon_petskill_508002_8.png" width="48" alt="">
+
 id `508002` · JP 光輝燦然 · internal 辉光熠熠 · element Light
 
 Fires a continuous beam forward, dealing Light DMG.
@@ -1330,6 +1366,8 @@ Fires a continuous beam forward, dealing Light DMG.
 
 ### Radiant Salvo — slot 18
 
+<img src="../img/skill/tex_icon_petskill_508003_8.png" width="48" alt="">
+
 id `508003` · JP 輝光乱射 · internal 辉光四射 · element Light
 
 Fires a series of homing light orbs at the target, dealing Light DMG.
@@ -1378,6 +1416,8 @@ Fires a series of homing light orbs at the target, dealing Light DMG.
   </details>
 
 ### Rain of Light — slot 19
+
+<img src="../img/skill/tex_icon_petskill_508004_8.png" width="48" alt="">
 
 id `508004` · JP 降り注ぐ光 · internal 辉光倾至 · element Light
 
@@ -1444,6 +1484,8 @@ Charges forward, dealing Light DMG to enemies ahead.
   </details>
 
 ### Radiant Slash — slot 20
+
+<img src="../img/skill/tex_icon_petskill_508005_8.png" width="48" alt="">
 
 id `508005` · JP 輝光斬り · internal 辉光斩 · element Light
 
@@ -1513,6 +1555,8 @@ Slashes ahead, dealing Light DMG to enemies in range.
 
 ### Cabbird's Charge — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
+
 id `50002415` · JP キャバードの突撃 · internal 菜菜冲击 · element Wood Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -1580,6 +1624,8 @@ id `50004505`
 
 ### 关卡-沟通-暗 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700109`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -1588,6 +1634,8 @@ id `700109`
 
 ### 关卡-开心-暗 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700209`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -1595,6 +1643,8 @@ id `700209`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-暗 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700309`
 

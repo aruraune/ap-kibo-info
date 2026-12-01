@@ -4,6 +4,8 @@
 
 ## Steel Tail
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101206` · JP 鋼の尾 · internal 钢尾
 
 Critical hits inflict "Laceration" on enemies, dealing Non-elemental DMG equal to 2% of ATK every 1s (max 3 stacks, lasts 30s).

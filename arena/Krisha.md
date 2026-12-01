@@ -8,6 +8,8 @@ JP セレーシャ · id `500537` · element Wood Attribute, Light · tier 8 · 
 
 ## Light Orb Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_508022_8.png" width="48" alt="">
+
 id `5080012` · JP 光体連射 · internal 光体连射 · element Light
 
 Launches 3 radiant projectiles at the target, dealing Light DMG.
@@ -34,6 +36,8 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
   </details>
 
 ## Energy Shot — Skill
+
+<img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
 id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
 
@@ -89,6 +93,8 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
   </details>
 
 ## Bountiful Field — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500537_01_8.png" width="48" alt="">
 
 id `50053705` · JP 豊穣領域 · internal 丰收领域 · element Light
 
@@ -178,6 +184,8 @@ Creates a field of abundance, continuously restoring HP to allied Kibo inside an
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020537` · JP 特性 · internal 丰饶
 

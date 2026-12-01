@@ -8,6 +8,8 @@ JP 断牙キングラーガ · id `500613` · element Lightning, Earth · tier 0
 
 ## Raging Thunder Strike — Skill
 
+<img src="../img/skill/tex_icon_petskill_507002_7.png" width="48" alt="">
+
 id `507002` · JP 怒雷の閃撃 · internal 惊雷闪击 · element Lightning
 
 Charges forward, dealing Lightning DMG to enemies in the area.
@@ -73,6 +75,8 @@ Charges forward, dealing Lightning DMG to enemies in the area.
   </details>
 
 ## Lightning Strike — Skill
+
+<img src="../img/skill/tex_icon_petskill_507003_7.png" width="48" alt="">
 
 id `507003` · JP 落雷 · element Lightning
 
@@ -156,6 +160,8 @@ id `507003` · JP 落雷 · element Lightning
   </details>
 
 ## Boar King's Rush — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500025_01_7.png" width="48" alt="">
 
 id `50023101` · JP 猪王の猛進撃 · internal 霸主奔袭 · element Lightning
 
@@ -357,6 +363,8 @@ Keeps charging forward and attacking enemies, dealing Lightning DMG. Also increa
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020231` · JP 特性 · internal 静电表皮
 

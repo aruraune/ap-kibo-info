@@ -46,6 +46,8 @@ Home talents: Farming Pioneer I–III
 
 ### Speekle's Dance — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500367_01_8.png" width="48" alt="">
+
 id `50036703` · JP スピークルの舞 · internal 晶萤之舞 · element Light
 
 Shields and heals all allies, and grants them 1 Light Mark.
@@ -248,6 +250,8 @@ Shields and heals all allies, and grants them 1 Light Mark.
 
 ### Light Orb Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_508022_8.png" width="48" alt="">
+
 id `508022` · JP 光体連射 · internal 光体连射 · element Light
 
 Fires 3 bursts of light at enemies, dealing Light DMG.
@@ -296,6 +300,8 @@ Fires 3 bursts of light at enemies, dealing Light DMG.
   </details>
 
 ### Celestial Light Rain — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_508053_8.png" width="48" alt="">
 
 id `508053` · JP 天輝の光雨 · internal 天辉光雨 · element Light
 
@@ -381,6 +387,8 @@ Rains down a dense barrage of beams, dealing Light DMG.
 ## Co-op Attack
 
 ### Speekle's Attack — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_8.png" width="48" alt="">
 
 id `50036701` · JP スピークルの攻撃 · internal 晶萤击 · element Light
 
@@ -487,6 +495,8 @@ id `50004505`
 
 ### 关卡-沟通-光 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700108`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -495,6 +505,8 @@ id `700108`
 
 ### 关卡-开心-光 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700208`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -502,6 +514,8 @@ id `700208`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-光 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700308`
 
@@ -532,6 +546,8 @@ id `50036702`
 ## Traits (fixed for this Kibo)
 
 ### Healing Glimmer — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101403` · JP 癒しの微光 · internal 治愈微光
 

@@ -43,6 +43,8 @@ Home talents: Logging Pioneer I–III, Logging Intuition I–III, Reliable Light
 
 ### Gigant Smash — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500042_02_3.png" width="48" alt="">
+
 id `50004202` · JP ギガンドスマッシュ · internal 角斗重锤 · element Earth
 
 Increases this Kibo's ATK and that of its Earth partner, then slams the target area for Earth DMG to nearby enemies.
@@ -247,6 +249,8 @@ Increases this Kibo's ATK and that of its Earth partner, then slams the target a
 
 ### Stone Spike Volley — Skill
 
+<img src="../img/skill/tex_icon_petskill_506007_3.png" width="48" alt="">
+
 id `506007` · JP 岩錐の散弾 · internal 岩锥散射 · element Earth
 
 Fires several rock spikes in a cone ahead, dealing Earth DMG.
@@ -312,6 +316,8 @@ Fires several rock spikes in a cone ahead, dealing Earth DMG.
   </details>
 
 ### Rock Pillar Array — Skill
+
+<img src="../img/skill/tex_icon_petskill_506010_3.png" width="48" alt="">
 
 id `506033` · JP 岩柱陣列 · internal 地刺阵列 · element Earth
 
@@ -381,6 +387,8 @@ Spreads successive Rock Pillar Thrusts in a cone ahead, dealing Earth DMG to ene
 
 ### Giganshaula's fierce stab — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_3.png" width="48" alt="">
+
 id `50004204` · JP ギガンシャウラの猛刺 · internal 角斗猛刺 · element Earth
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -431,6 +439,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Stone-Splitting Thrust — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50004206_3.png" width="48" alt="">
 
 id `50004206` · JP 岩突石裂 · internal 岩突石裂 · element Earth
 
@@ -530,6 +540,8 @@ id `50004505`
 
 ### 关卡-沟通-地 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -538,6 +550,8 @@ id `700104`
 
 ### 关卡-开心-地 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700204`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -545,6 +559,8 @@ id `700204`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-地 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700304`
 
@@ -576,6 +592,8 @@ id `50004203`
 
 ### Expert Hunter — Trait
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101305` · JP 熟練ハンター · internal 资深猎手
 
 Increases this Kibo's ATK by 15% when attacking a Broken enemy.
@@ -604,6 +622,8 @@ Increases this Kibo's ATK by 15% when attacking a Broken enemy.
 [other Kibo with this trait](../traits/Expert_Hunter.md)
 
 ### Gladiator — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101614` · JP 剣闘士 · internal 角斗者
 

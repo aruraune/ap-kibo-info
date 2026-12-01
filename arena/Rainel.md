@@ -8,6 +8,8 @@ JP レインエル · id `500003` · element Water Attribute · tier 1 · race F
 
 ## Water Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_502015_6.png" width="48" alt="">
+
 id `5020012` · JP 水弾 · internal 水弹 · element Water Attribute
 
 Fires a Water Orb at enemies, dealing Water DMG.
@@ -35,6 +37,8 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 ## Water Bomb — Skill
 
+<img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
+
 id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
 
 Fires a large water ball at enemies, dealing Water DMG.
@@ -61,6 +65,8 @@ Fires a large water ball at enemies, dealing Water DMG.
   </details>
 
 ## Water Spirit Ripple — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500004_02_6.png" width="48" alt="">
 
 id `50000305` · JP 水霊の波紋 · internal 灵偶涟漪 · element Water Attribute
 
@@ -147,6 +153,8 @@ Restores HP to allied Kibo on the field, then changes the weather to "Rain". "Ra
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020004` · JP 特性 · internal 治愈水体
 

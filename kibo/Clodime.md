@@ -36,6 +36,8 @@ Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition
 
 ### Life-Giving Cotton — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500399_01_6.png" width="48" alt="">
+
 id `50039901` · JP 命育む綿花 · internal 绽源之云 · element Water Attribute
 
 Summons a healing field that continuously restores allies' HP and grants all allies 1 Water Mark.
@@ -197,6 +199,8 @@ Summons a healing field that continuously restores allies' HP and grants all all
 
 ### Water Shot Launch — Skill
 
+<img src="../img/skill/tex_icon_petskill_502010_6.png" width="48" alt="">
+
 id `502013` · JP 水弾発射 · internal 弹射水弹 · element Water Attribute
 
 Fires a large bouncing Water Orb at enemies. It splashes and rebounds on hitting the ground, dealing Water DMG.
@@ -275,6 +279,8 @@ Fires a large bouncing Water Orb at enemies. It splashes and rebounds on hitting
 
 ### Healing Bubble — Skill
 
+<img src="../img/skill/tex_icon_petskill_502019_6.png" width="48" alt="">
+
 id `502112` · JP 治癒バブル · internal 治愈泡泡 · element Water Attribute
 
 Fires healing bubbles at allies, restoring their HP.
@@ -326,6 +332,8 @@ Fires healing bubbles at allies, restoring their HP.
 
 ### Clodime's Ram — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
+
 id `50039903` · JP クロディーメの体当たり · internal 浮云撞击 · element Water Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -376,6 +384,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Nectar Cloud — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50039904_6.png" width="48" alt="">
 
 id `50039905` · JP 甘露の雲 · internal 浮云-宠物坐骑技能 · element Water Attribute
 
@@ -468,6 +478,8 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Every
 
 ### Water - Puzzle Skill — world skill: Attack
 
+<img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
+
 id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
 
 Water Element Puzzle Skill
@@ -503,6 +515,8 @@ id `50004505`
 
 ### 关卡-沟通-水 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700102`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -511,6 +525,8 @@ id `700102`
 
 ### 关卡-开心-水 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700202`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -518,6 +534,8 @@ id `700202`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-水 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700302`
 
@@ -548,6 +566,8 @@ id `50039902`
 ## Traits (fixed for this Kibo)
 
 ### Warm and Cozy — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101402` · JP ぽかぽか · internal 暖绒绒
 

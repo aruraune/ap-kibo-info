@@ -4,6 +4,8 @@
 
 ## Overflowing Edge
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101208` · JP 溢れる鋒芒 · internal 锋芒毕露
 
 Increases this Kibo's DEF Penetration by 12%.

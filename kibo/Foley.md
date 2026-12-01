@@ -42,6 +42,8 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 ### Thorn Field — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500518_01_4.png" width="48" alt="">
+
 id `50051801` · JP 荊棘の領域 · internal 荆棘领域 · element Wood Attribute
 
 Consumes 1 Wood Mark to gain "CRIT DMG Up (L)", increasing CRIT DMG. Also releases a large number of seeds that deal Wood DMG to enemies in the area.
@@ -276,6 +278,8 @@ Consumes 1 Wood Mark to gain "CRIT DMG Up (L)", increasing CRIT DMG. Also releas
 
 ### Seed Rain — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_505032_4.png" width="48" alt="">
+
 id `505032` · JP 種の弾雨 · internal 种子倾泻 · element Wood Attribute
 
 Rapidly fires seeds in a cone ahead, dealing Wood DMG to enemies.
@@ -358,6 +362,8 @@ Rapidly fires seeds in a cone ahead, dealing Wood DMG to enemies.
   </details>
 
 ### Seed Blast — Skill
+
+<img src="../img/skill/tex_icon_petskill_505010_4.png" width="48" alt="">
 
 id `505033` · JP 種ブラスト · internal 爆破种子 · element Wood Attribute
 
@@ -473,6 +479,8 @@ Fires 1 seed that splits and explodes on hitting an enemy, dealing Wood DMG.
 
 ### Foley's Heavy Strike — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
+
 id `50051804` · JP フォーリーの重撃 · internal 浮浮重击 · element Wood Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -561,6 +569,8 @@ id `50004505`
 
 ### 关卡-沟通-木 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700107`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -569,6 +579,8 @@ id `700107`
 
 ### 关卡-开心-木 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700207`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -576,6 +588,8 @@ id `700207`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-木 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700307`
 
@@ -606,6 +620,8 @@ id `50051803`
 ## Traits (fixed for this Kibo)
 
 ### Clever and Cute — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101514` · JP 利発でかわいい · internal 机灵可爱
 

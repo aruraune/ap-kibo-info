@@ -26,6 +26,8 @@ Home talents: Lightning Element Master I–III, Innate Element Crafter I–III, 
 
 ### Thunder Dash — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500296_01_7.png" width="48" alt="">
+
 id `50029601` · JP 雷霆の疾走 · internal 雷霆穿梭 · element Lightning
 
 Increases this Kibo's Break Efficiency and charges forward, dealing Lightning DMG to enemies.
@@ -223,6 +225,8 @@ Increases this Kibo's Break Efficiency and charges forward, dealing Lightning DM
 
 ### Raging Thunder Strike — Skill
 
+<img src="../img/skill/tex_icon_petskill_507002_7.png" width="48" alt="">
+
 id `507002` · JP 怒雷の閃撃 · internal 惊雷闪击 · element Lightning
 
 Charges forward, dealing Lightning DMG to enemies in the area.
@@ -288,6 +292,8 @@ Charges forward, dealing Lightning DMG to enemies in the area.
   </details>
 
 ### Thunderstorm — Skill
+
+<img src="../img/skill/tex_icon_petskill_507014_7.png" width="48" alt="">
 
 id `507043` · JP サンダーストーム · internal 雷电风暴 · element Lightning
 
@@ -357,6 +363,8 @@ Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enem
 
 ### Thunderclaw Strike — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_7.png" width="48" alt="">
+
 id `50029604` · JP 雷霆の鋏撃 · internal 霆剪刺 · element Lightning
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -407,6 +415,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Lightning Orb — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50029605_7.png" width="48" alt="">
 
 id `50029605` · JP 電光の雷球 · internal 电光雷球 · element Lightning
 
@@ -493,6 +503,8 @@ Fires a Lightning Orb toward the target, dealing up to {0} of ATK as Lightning D
 
 ### Air Combat - Normal Attack — slot 752
 
+<img src="../img/skill/tex_icon_GamePlay_AirCombat_500296_01_9.png" width="48" alt="">
+
 id `50029612` · JP 空中戦-通常攻撃 · internal 空战-普攻 · element Dark
 
 Normal Attack
@@ -517,6 +529,8 @@ Normal Attack
   </details>
 
 ### Air Combat - Charged Shot — slot 753
+
+<img src="../img/skill/tex_icon_GamePlay_AirCombat_500296_02_9.png" width="48" alt="">
 
 id `50029613` · JP 空中戦-チャージ射撃 · internal 空战-蓄能射击 · element Dark
 
@@ -543,6 +557,8 @@ Charged Shot
 
 ### Air Combat - Melee Ambush — slot 754
 
+<img src="../img/skill/tex_icon_petskill_500296_01_9.png" width="48" alt="">
+
 id `50029614` · JP 空中戦-近接奇襲 · internal 空战-近战突袭 · element Dark
 
 Melee Assault
@@ -550,6 +566,8 @@ Melee Assault
 **Cooldown in battle:** 5 s
 
 ### Accelerate — slot 755
+
+<img src="../img/skill/tex_icon_petskill_500296_01_9.png" width="48" alt="">
 
 id `50029615` · JP 加速 · internal 加速 · element Dark
 
@@ -576,6 +594,8 @@ Accelerate
 
 ### Roll Left — slot 756
 
+<img src="../img/skill/tex_icon_petskill_500296_01_9.png" width="48" alt="">
+
 id `50029616` · JP 左ロール · internal 左滚转 · element Dark
 
 Roll Left
@@ -583,6 +603,8 @@ Roll Left
 **Cooldown in battle:** 1 s
 
 ### Roll Right — slot 757
+
+<img src="../img/skill/tex_icon_petskill_500296_01_9.png" width="48" alt="">
 
 id `50029617` · JP 右ロール · internal 右滚转 · element Dark
 
@@ -592,6 +614,8 @@ Roll Right
 
 ### Roll Up — slot 758
 
+<img src="../img/skill/tex_icon_petskill_500296_01_9.png" width="48" alt="">
+
 id `50029618` · JP 上方ロール · internal 上滚转 · element Dark
 
 Roll Up
@@ -599,6 +623,8 @@ Roll Up
 **Cooldown in battle:** 1 s
 
 ### Roll Down — slot 759
+
+<img src="../img/skill/tex_icon_petskill_500296_01_9.png" width="48" alt="">
 
 id `50029619` · JP 下方ロール · internal 下滚转 · element Dark
 
@@ -630,6 +656,8 @@ id `50004505`
 
 ### 关卡-沟通-雷 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700105`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -638,6 +666,8 @@ id `700105`
 
 ### 关卡-开心-雷 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700205`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -645,6 +675,8 @@ id `700205`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-雷 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700305`
 
@@ -665,6 +697,8 @@ Wind Puzzle Skill
 **Cooldown in battle:** 2.5 s
 
 ### 关卡-沟通-风 — slot 508
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700103`
 
@@ -695,6 +729,8 @@ id `50029603`
 ## Traits (fixed for this Kibo)
 
 ### Hawk Eyes — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101220` · JP 鷹の眼 · internal 鹰眼
 

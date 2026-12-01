@@ -4,6 +4,8 @@
 
 ## Performer
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101313` · JP 演奏家 · internal 演奏家
 
 After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (max 2 stacks, lasts 24s).

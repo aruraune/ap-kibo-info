@@ -4,6 +4,8 @@
 
 ## Conductive Body
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101303` · JP 導電体 · internal 导电体
 
 Increases Lightning DMG dealt by Lightning allies by 14%.

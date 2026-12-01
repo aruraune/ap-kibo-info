@@ -41,6 +41,8 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 ### Flamefeather Arrow — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500058_01_1.png" width="48" alt="">
+
 id `50005801` · JP 焔羽の鋭矢 · internal 焰翎利箭 · element Fire Attribute
 
 Attacks enemies for Fire DMG. Consumes 1 Fire Mark to deal EX DMG 1 time.
@@ -270,6 +272,8 @@ Attacks enemies for Fire DMG. Consumes 1 Fire Mark to deal EX DMG 1 time.
 ## Skills
 
 ### Explosive Fireball — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_501006_1.png" width="48" alt="">
 
 id `501006` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
 
@@ -521,6 +525,8 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
 
 ### Sweeping Flames — Skill
 
+<img src="../img/skill/tex_icon_petskill_500766_02_1.png" width="48" alt="">
+
 id `501041` · JP 火炎掃射 · internal 火焰扫射 · element Fire Attribute
 
 Sweeps flames back and forth across a rectangular area ahead, dealing Fire DMG.
@@ -608,6 +614,8 @@ Sweeps flames back and forth across a rectangular area ahead, dealing Fire DMG.
 
 ### Salamand's Ram — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
+
 id `50005804` · JP サラマンドの体当たり · internal 焰翎撞击 · element Fire Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -675,6 +683,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Flame Burst — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50005805_1.png" width="48" alt="">
 
 id `50005805` · JP 爆炎 · internal 宠物坐骑技能 · element Fire Attribute
 
@@ -772,6 +782,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -780,6 +792,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -787,6 +801,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -817,6 +833,8 @@ id `50005803`
 ## Traits (fixed for this Kibo)
 
 ### First Strike Fang — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101306` · JP 先制の牙 · internal 先制之牙
 

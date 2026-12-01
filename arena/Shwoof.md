@@ -8,6 +8,8 @@ JP メーフィ · id `500599` · element Earth · tier 4 · race Unique, Beast 
 
 ## Rock Spike — Skill
 
+<img src="../img/skill/tex_icon_petskill_506001_3.png" width="48" alt="">
+
 id `5060011` · JP 岩錐 · internal 岩锥 · element Earth
 
 Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
@@ -85,6 +87,8 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
 ## Stone Throw — Skill
 
+<img src="../img/skill/tex_icon_petskill_506005_3.png" width="48" alt="">
+
 id `5060012` · JP 投石 · internal 投石 · element Earth
 
 Throws floating rocks, dealing Earth DMG to enemies hit.
@@ -111,6 +115,8 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
   </details>
 
 ## Cross Claw — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500601_01_3.png" width="48" alt="">
 
 id `50059904` · JP クロス爪撃 · internal 十字爪击 · element Earth
 
@@ -270,6 +276,8 @@ Attacks in succession, dealing Earth DMG and inflicting "Feast" for 10s. "Feast"
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `510200601` · JP 特性 · internal 利爪
 

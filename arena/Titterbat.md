@@ -8,6 +8,8 @@ JP ニャバット · id `500180` · element Dark · tier 4 · race Fantasy, Spi
 
 ## Dark Star — Skill
 
+<img src="../img/skill/tex_icon_petskill_509001_9.png" width="48" alt="">
+
 id `5090012` · JP 暗星 · internal 暗星 · element Dark
 
 Fires 3 dark stars at enemies, dealing Dark DMG.
@@ -35,6 +37,8 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 
 ## Shadow Might — Skill
 
+<img src="../img/skill/tex_icon_petskill_509002_9.png" width="48" alt="">
+
 id `5090013` · JP 暗影の巨力 · internal 暗影巨力 · element Dark
 
 Fires 1 shadow orb at the enemy, dealing Dark DMG.
@@ -61,6 +65,8 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
   </details>
 
 ## Deafening Sound Wave — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500181_01_9.png" width="48" alt="">
 
 id `50018005` · JP 喧騒の音波 · internal 喧哗音波 · element Dark
 
@@ -122,6 +128,8 @@ Releases a sound wave that deals Dark DMG to enemies and increases the Dark DMG 
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020181` · JP 特性 · internal 蝠翼
 

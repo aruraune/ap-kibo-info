@@ -46,6 +46,8 @@ Home talents: Logging Pioneer I–III, Logging Intuition I–III, Reliable Light
 
 ### Thunder Crown's Power — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500082_01_7.png" width="48" alt="">
+
 id `50008201` · JP 雷冠の力 · internal 雷冠之力 · element Lightning
 
 Attacks, dealing Lightning DMG to nearby enemies.
@@ -261,6 +263,8 @@ Attacks, dealing Lightning DMG to nearby enemies.
 
 ### Thunderstorm — Skill
 
+<img src="../img/skill/tex_icon_petskill_507014_7.png" width="48" alt="">
+
 id `507043` · JP サンダーストーム · internal 雷电风暴 · element Lightning
 
 Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enemies in the area per 1 strike.
@@ -326,6 +330,8 @@ Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enem
   </details>
 
 ### Triple Lightning Beam — Skill
+
+<img src="../img/skill/tex_icon_petskill_507012_7.png" width="48" alt="">
 
 id `507032` · JP 三重雷光 · internal 三重雷束 · element Lightning
 
@@ -395,6 +401,8 @@ Fires 3 parallel lightning beams, dealing Lightning DMG to enemies hit.
 
 ### Thunder Crown Charge — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_7.png" width="48" alt="">
+
 id `50008204` · JP 雷冠の突撃 · internal 雷冠冲击 · element Lightning
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -462,6 +470,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Thunderous Stomp — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50008206_7.png" width="48" alt="">
 
 id `50008207` · JP 雷霆の重踏 · internal 宠物坐骑技能 · element Lightning
 
@@ -585,6 +595,8 @@ id `50004505`
 
 ### 关卡-沟通-雷 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700105`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -593,6 +605,8 @@ id `700105`
 
 ### 关卡-开心-雷 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700205`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -600,6 +614,8 @@ id `700205`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-雷 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700305`
 
@@ -638,6 +654,8 @@ Earth Puzzle Skill
 
 ### 关卡-沟通-地 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -667,6 +685,8 @@ id `50008203`
 ## Traits (fixed for this Kibo)
 
 ### Elemental Horns — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101221` · JP 元素の角 · internal 元素之角
 

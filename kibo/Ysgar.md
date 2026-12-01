@@ -43,6 +43,8 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
 
 ### Ice Blade — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500021_02_5.png" width="48" alt="">
+
 id `50002102` · JP アイスブレード · internal 冰速横扫 · element Ice
 
 Attacks enemies in front, dealing Ice DMG.
@@ -200,6 +202,8 @@ Attacks enemies in front, dealing Ice DMG.
 
 ### 3x Ice Pillar — Skill
 
+<img src="../img/skill/tex_icon_petskill_503004_5.png" width="48" alt="">
+
 id `503011` · JP 3連氷柱 · internal 冰锥 · element Ice
 
 Fires multiple Ice Pillars at enemies, dealing Ice DMG on hit.
@@ -248,6 +252,8 @@ Fires multiple Ice Pillars at enemies, dealing Ice DMG on hit.
   </details>
 
 ### Ice Spear — Skill
+
+<img src="../img/skill/tex_icon_petskill_503007_5.png" width="48" alt="">
 
 id `503012` · JP 氷の槍 · internal 冰矛 · element Ice
 
@@ -316,6 +322,8 @@ Fires 1 ice spear at enemies. It explodes on landing, also dealing Ice DMG to en
 ## Co-op Attack
 
 ### Ysgar's Slash — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_5.png" width="48" alt="">
 
 id `50002104` · JP イースガルの斬撃 · internal 冰速斩击 · element Ice
 
@@ -405,6 +413,8 @@ id `50004505`
 
 ### 关卡-沟通-冰 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700106`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -430,6 +440,8 @@ id `700106`
 
 ### 关卡-开心-冰 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700206`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -437,6 +449,8 @@ id `700206`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-冰 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700306`
 
@@ -467,6 +481,8 @@ id `50002101`
 ## Traits (fixed for this Kibo)
 
 ### First Strike Fang — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101306` · JP 先制の牙 · internal 先制之牙
 

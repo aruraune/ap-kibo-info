@@ -4,6 +4,8 @@
 
 ## Forest Blessing
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101307` · JP 森の祝福 · internal 森林祝福
 
 Gaining Wood Mark increases Wood allies' EX CRIT Rate by 7% for 20s.

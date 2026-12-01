@@ -8,6 +8,8 @@ JP メテオール · id `500068` · element Water Attribute · tier 4 · race U
 
 ## Water Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_502015_6.png" width="48" alt="">
+
 id `5020012` · JP 水弾 · internal 水弹 · element Water Attribute
 
 Fires a Water Orb at enemies, dealing Water DMG.
@@ -35,6 +37,8 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 ## Water Bomb — Skill
 
+<img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
+
 id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
 
 Fires a large water ball at enemies, dealing Water DMG.
@@ -61,6 +65,8 @@ Fires a large water ball at enemies, dealing Water DMG.
   </details>
 
 ## Burst Flow — slot 3
+
+<img src="../img/skill/tex_icon_petskill_500068_01_6.png" width="48" alt="">
 
 id `50006807` · JP バーストフロー · internal 水流激涌 · element Water Attribute
 
@@ -297,6 +303,8 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 
 ## Burst Flow — Arena Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500068_01_6.png" width="48" alt="">
+
 id `50006805` · JP バーストフロー · internal 水流激涌 · element Water Attribute
 
 For a short time, changes its attack to a continuous jet of water ahead, dealing Water DMG and inflicting "Armor Break" on enemies hit. Can stack. "Armor Break": Increases the target's DMG Taken.
@@ -527,6 +535,8 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020068` · JP 特性 · internal 星鳍
 

@@ -4,6 +4,8 @@
 
 ## Rending Claws
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101204` · JP 引き裂きの爪 · internal 撕裂之爪
 
 When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-elemental DMG equal to 46% of ATK.

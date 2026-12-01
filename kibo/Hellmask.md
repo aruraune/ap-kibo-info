@@ -28,6 +28,8 @@ Home talents: Reliable Light Eater I–III, Forging Pioneer I–III, Elemental P
 
 ### Hellfire Flash — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500321_01_9.png" width="48" alt="">
+
 id `50032101` · JP 獄炎一閃 · internal 狱火一闪 · element Dark
 
 Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency against them.
@@ -364,6 +366,8 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 
 ### Ghostfire Explosion — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_509019_9.png" width="48" alt="">
+
 id `509019` · JP 幽火爆発 · internal 鬼火爆裂 · element Dark
 
 Detonates dark ghostfire around itself, dealing Dark DMG to enemies. Then fires a barrage of ghostfire orbs for Dark DMG and inflicts "Will-o'-the-Wisp". "Will-o'-the-Wisp": Deals continuous Dark DMG to the target.
@@ -552,6 +556,8 @@ Detonates dark ghostfire around itself, dealing Dark DMG to enemies. Then fires 
 
 ### Dark Bouncer — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_509096_9.png" width="48" alt="">
+
 id `509096` · JP ダークバウンサー · element Dark
 
 Charges briefly and fires 1 Dark Bouncer forward, dealing Dark DMG to enemies hit.
@@ -620,6 +626,8 @@ Charges briefly and fires 1 Dark Bouncer forward, dealing Dark DMG to enemies hi
 
 ### The Claw of the Hellmask — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_9.png" width="48" alt="">
+
 id `50032103` · JP 獄鬼面の爪 · internal 狱鬼爪 · element Dark
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -687,6 +695,8 @@ id `50004505`
 
 ### 关卡-沟通-暗 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700109`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -695,6 +705,8 @@ id `700109`
 
 ### 关卡-开心-暗 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700209`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -702,6 +714,8 @@ id `700209`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-暗 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700309`
 
@@ -738,6 +752,8 @@ Fire Puzzle Skill
 
 ### 关卡-沟通-火 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -767,6 +783,8 @@ id `50032102`
 ## Traits (fixed for this Kibo)
 
 ### Darkflame Erosion — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101609` · JP 闇炎の侵蝕 · internal 暗焰侵蚀
 
@@ -846,6 +864,8 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
 [other Kibo with this trait](../traits/Darkflame_Erosion.md)
 
 ### Ghost Blade — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101616` · JP 幽剣 · internal 幽剑
 

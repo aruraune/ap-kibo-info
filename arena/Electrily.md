@@ -8,6 +8,8 @@ JP エレキリー · id `500069` · element Lightning, Light · tier 6 · race 
 
 ## Lightning Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_507001_7.png" width="48" alt="">
+
 id `5070012` · JP 雷弾 · internal 雷弹 · element Lightning
 
 Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
@@ -35,6 +37,8 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 
 ## Explosive Lightning Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_507004_7.png" width="48" alt="">
+
 id `5070013` · JP 爆裂雷弾 · internal 爆裂雷弹 · element Lightning
 
 Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
@@ -61,6 +65,8 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
   </details>
 
 ## Playful Spin — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500070_01_7.png" width="48" alt="">
 
 id `50006904` · JP 無邪気な回旋 · internal 稚气回旋 · element Lightning
 
@@ -178,6 +184,8 @@ Increases this Kibo's CRIT Rate, then slashes ahead repeatedly, dealing Lightnin
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020070` · JP 特性 · internal 电能护盾
 

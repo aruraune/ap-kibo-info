@@ -23,6 +23,8 @@ Home talents: Ice Element Expert I–III, Elemental Pioneer I–III, Innate Elem
 
 ### Frost Blossom Flurry — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500871_01_5.png" width="48" alt="">
+
 id `50087101` · JP 氷華乱舞 · internal 冰华乱舞 · element Ice
 
 Rains ice pillars ahead, dealing Ice DMG to enemies in range and deploying an array of ice crystals. The crystals continuously fire beams of ice and explode, dealing further Ice DMG. Grants all allies 1 Ice Mark.
@@ -299,6 +301,8 @@ Rains ice pillars ahead, dealing Ice DMG to enemies in range and deploying an ar
 
 ### 3x Ice Pillar — Skill
 
+<img src="../img/skill/tex_icon_petskill_503004_5.png" width="48" alt="">
+
 id `503011` · JP 3連氷柱 · internal 冰锥 · element Ice
 
 Fires multiple Ice Pillars at enemies, dealing Ice DMG on hit.
@@ -347,6 +351,8 @@ Fires multiple Ice Pillars at enemies, dealing Ice DMG on hit.
   </details>
 
 ### Freeze Laser — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_503073_5.png" width="48" alt="">
 
 id `503073` · JP 凍結レーザー · internal 冰冻光线 · element Ice
 
@@ -415,6 +421,8 @@ Fires a continuous, long beam at enemies, dealing Ice DMG on hit.
 ## Co-op Attack
 
 ### Polar Breath — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_5.png" width="48" alt="">
 
 id `50087103` · JP 極地の吐息 · internal 极地吐息 · element Ice
 
@@ -510,6 +518,8 @@ id `50004505`
 
 ### 关卡-沟通-冰 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700106`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -535,6 +545,8 @@ id `700106`
 
 ### 关卡-开心-冰 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700206`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -542,6 +554,8 @@ id `700206`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-冰 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700306`
 
@@ -572,6 +586,8 @@ id `50087102`
 ## Traits (fixed for this Kibo)
 
 ### Might of the Frost King — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101643` · JP 極寒の王威 · internal 极寒王威
 
@@ -634,6 +650,8 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
 [other Kibo with this trait](../traits/Might_of_the_Frost_King.md)
 
 ### Dragon Bloodline — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101201` · JP 竜族の血脈 · internal 龙族血脉
 

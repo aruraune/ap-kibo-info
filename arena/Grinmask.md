@@ -8,6 +8,8 @@ JP 笑般若 · id `500319` · element Dark, Fire Attribute · tier 5 · race Fa
 
 ## Dark Star — Skill
 
+<img src="../img/skill/tex_icon_petskill_509001_9.png" width="48" alt="">
+
 id `5090012` · JP 暗星 · internal 暗星 · element Dark
 
 Fires 3 dark stars at enemies, dealing Dark DMG.
@@ -34,6 +36,8 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
   </details>
 
 ## Explosive Fireball — Skill
+
+<img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
 id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
 
@@ -89,6 +93,8 @@ Fires a large Fireball at enemies, dealing Fire DMG.
   </details>
 
 ## Will-o'-the-Wisp Breath — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500321_01_9.png" width="48" alt="">
 
 id `50031904` · JP 鬼火の息 · internal 【擂台】专属1 · element Dark
 
@@ -176,6 +182,8 @@ Releases a burst of power that deals Dark DMG to nearby enemies and increases th
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `510200639` · JP 特性 · internal 薄金鬼特性
 

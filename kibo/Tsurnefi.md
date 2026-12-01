@@ -46,6 +46,8 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 ### The Reverberation of Tsurnefi — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500048_02_4.png" width="48" alt="">
+
 id `50004805` · JP ツルネフィの残響 · internal 蔓音回响 · element Wood Attribute
 
 Creates a field of Wood energy that continuously restores HP and grants shields to allies in range.
@@ -217,6 +219,8 @@ Creates a field of Wood energy that continuously restores HP and grants shields 
 
 ### Triple Blossom Shot — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_505122_4.png" width="48" alt="">
+
 id `505122` · JP 開花の三連弾 · internal 绽放打击 · element Wood Attribute
 
 Summons 3 Flower Cannons nearby. They fire missiles at enemies in several volleys, dealing Wood DMG.
@@ -265,6 +269,8 @@ Summons 3 Flower Cannons nearby. They fire missiles at enemies in several volley
   </details>
 
 ### Floating Missile Barrage — Skill
+
+<img src="../img/skill/tex_icon_petskill_505009_4.png" width="48" alt="">
 
 id `505112` · JP 浮遊連弾 · internal 浮游连弹 · element Wood Attribute
 
@@ -363,6 +369,8 @@ Fires multiple energy missiles in succession, dealing Wood DMG to enemies. On th
 
 ### Tsurnefi's Charge — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
+
 id `50004804` · JP ツルネフィの突撃 · internal 蔓音冲击 · element Wood Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -451,6 +459,8 @@ id `50004505`
 
 ### 关卡-沟通-木 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700107`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -459,6 +469,8 @@ id `700107`
 
 ### 关卡-开心-木 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700207`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -466,6 +478,8 @@ id `700207`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-木 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700307`
 
@@ -496,6 +510,8 @@ id `50004803` · element Wood Attribute
 ## Traits (fixed for this Kibo)
 
 ### Photosynthetic Leaves — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101401` · JP 光合成の葉 · internal 光合叶片
 

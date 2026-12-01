@@ -45,6 +45,8 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 ### Croaking Concert — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500370_01_2.png" width="48" alt="">
+
 id `50036901` · JP ケロケロ演奏 · internal 呱乐演奏 · element Wind
 
 Continuously restores HP to all allies and restores Energy to Wind allies. Also grants all allies 1 Wind Mark.
@@ -252,6 +254,8 @@ Continuously restores HP to all allies and restores Energy to Wind allies. Also 
 
 ### Whirlwind — Skill
 
+<img src="../img/skill/tex_icon_petskill_504006_2.png" width="48" alt="">
+
 id `504031` · JP 旋風 · internal 旋风 · element Wind
 
 Summons 1 tornado that moves forward, dealing Wind DMG to enemies.
@@ -300,6 +304,8 @@ Summons 1 tornado that moves forward, dealing Wind DMG to enemies.
   </details>
 
 ### Summon Lightning — Skill
+
+<img src="../img/skill/tex_icon_petskill_507003_7.png" width="48" alt="">
 
 id `507041` · JP 召雷 · internal 落雷 · element Lightning
 
@@ -368,6 +374,8 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
 ## Co-op Attack
 
 ### Frogure's Leap — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_7.png" width="48" alt="">
 
 id `50036903` · JP フログーレの跳躍 · internal 乐蛙跃 · element Lightning
 
@@ -457,6 +465,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -465,6 +475,8 @@ id `700103`
 
 ### 关卡-开心-风 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700203`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -472,6 +484,8 @@ id `700203`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-风 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700303`
 
@@ -492,6 +506,8 @@ Lightning Puzzle Skill
 **Cooldown in battle:** 2.5 s
 
 ### 关卡-沟通-雷 — slot 508
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700105`
 
@@ -522,6 +538,8 @@ id `50036902`
 ## Traits (fixed for this Kibo)
 
 ### Performer — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101313` · JP 演奏家 · internal 演奏家
 

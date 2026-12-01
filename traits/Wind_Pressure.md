@@ -4,6 +4,8 @@
 
 ## Wind Pressure
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101322` · JP 風圧 · internal 风压
 
 After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and partner by 9% for 8s.

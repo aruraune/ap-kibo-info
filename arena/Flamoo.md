@@ -8,6 +8,8 @@ JP モーモ · id `500244` · element Fire Attribute · tier 5 · race Unique, 
 
 ## Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
+
 id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
 
 Launches a small homing Fireball that deals Fire DMG.
@@ -105,6 +107,8 @@ Launches a small homing Fireball that deals Fire DMG.
 
 ## Explosive Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
+
 id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
 
 Fires a large Fireball at enemies, dealing Fire DMG.
@@ -159,6 +163,8 @@ Fires a large Fireball at enemies, dealing Fire DMG.
   </details>
 
 ## Flamoo's Charge — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500246_01_1.png" width="48" alt="">
 
 id `50024405` · JP モーモの突撃 · internal 焰哞冲击 · element Fire Attribute
 
@@ -255,6 +261,8 @@ Sweeps ahead, dealing Fire DMG to enemies and inflicting "Ignite". "Ignite": Eac
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020246` · JP 特性 · internal 焰拳
 

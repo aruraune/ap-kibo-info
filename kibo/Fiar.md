@@ -47,6 +47,8 @@ Home talents: Farming Pioneer I–III
 
 ### Fiar's Dance — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500367_01_8.png" width="48" alt="">
+
 id `50036603` · JP フィアールの舞 · internal 闪萤之舞 · element Light
 
 Shields and heals all allies, and grants them 1 Light Mark.
@@ -266,6 +268,8 @@ Shields and heals all allies, and grants them 1 Light Mark.
 
 ### Charged Radiant Star — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_508029_02_8.png" width="48" alt="">
+
 id `508029` · JP チャージ耀星 · internal 蓄能耀星 · element Light
 
 Fires a homing radiant star at enemies, dealing Light DMG. After every 6 uses of this skill, the next cast turns the radiant star into a focal point that fires a beam at enemies, dealing Light DMG.
@@ -418,6 +422,8 @@ Fires a homing radiant star at enemies, dealing Light DMG. After every 6 uses of
   </details>
 
 ### Falling Light Spear — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_508123_02_8.png" width="48" alt="">
 
 id `508123` · JP 光槍の墜撃 · internal 光矛坠击 · element Light
 
@@ -583,6 +589,8 @@ Summons spears of light above enemies, dealing Light DMG.
 
 ### Fiar's Attack — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_8.png" width="48" alt="">
+
 id `50036601` · JP フィアールの攻撃 · internal 闪萤击 · element Light
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -688,6 +696,8 @@ id `50004505`
 
 ### 关卡-沟通-光 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700108`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -696,6 +706,8 @@ id `700108`
 
 ### 关卡-开心-光 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700208`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -703,6 +715,8 @@ id `700208`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-光 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700308`
 
@@ -733,6 +747,8 @@ id `50036602`
 ## Traits (fixed for this Kibo)
 
 ### Healing Glimmer — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101403` · JP 癒しの微光 · internal 治愈微光
 

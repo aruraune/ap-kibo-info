@@ -4,6 +4,8 @@
 
 ## Knowing Gaze
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101642` · JP 知恵の眼差し · internal 睿智眼神
 
 When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect", increasing the DMG of this use of the skill by 20%.

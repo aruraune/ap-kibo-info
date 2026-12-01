@@ -41,6 +41,8 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 ### Young Monkey's Claw Sharpening — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500131_01_7.png" width="48" alt="">
+
 id `50012901` · JP 子猿の爪とぎ · internal 稚猴抓 · element Lightning
 
 Deals Lightning DMG to enemies and grants all allies 1 Lightning Mark.
@@ -284,6 +286,8 @@ Deals Lightning DMG to enemies and grants all allies 1 Lightning Mark.
 
 ### Summon Lightning — Skill
 
+<img src="../img/skill/tex_icon_petskill_507003_7.png" width="48" alt="">
+
 id `507041` · JP 召雷 · internal 落雷 · element Lightning
 
 Calls down lightning, dealing Lightning DMG to enemies in range.
@@ -349,6 +353,8 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
   </details>
 
 ### Electric Shock — Skill
+
+<img src="../img/skill/tex_icon_petskill_507011_7.png" width="48" alt="">
 
 id `507021` · JP 電撃 · internal 电击 · element Lightning
 
@@ -417,6 +423,8 @@ Releases Chain Lightning, dealing Lightning DMG to 1 enemy and inflicting "Shock
 ## Co-op Attack
 
 ### Homey's Lightning Claws — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_7.png" width="48" alt="">
 
 id `50012903` · JP ホーミィの雷爪 · internal 呼姆雷爪 · element Lightning
 
@@ -489,6 +497,8 @@ id `50004505`
 
 ### 关卡-沟通-雷 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700105`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -497,6 +507,8 @@ id `700105`
 
 ### 关卡-开心-雷 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700205`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -504,6 +516,8 @@ id `700205`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-雷 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700305`
 
@@ -534,6 +548,8 @@ id `50012902`
 ## Traits (fixed for this Kibo)
 
 ### Steel Tail — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101206` · JP 鋼の尾 · internal 钢尾
 

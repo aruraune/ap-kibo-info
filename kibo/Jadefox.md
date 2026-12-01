@@ -27,6 +27,8 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 ### Peach Blossom Spiritfire — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500611_01_1.png" width="48" alt="">
+
 id `50060901` · JP 桃華の霊焔 · internal 桃华灵焰 · element Fire Attribute
 
 Gathers flames and attacks enemies for Fire DMG. Grants "Bond" to all allies. "Bond": Increases Fire DMG dealt. "Interwoven Bonds": Gained when "Bond" reaches 9 stacks. Further increases Fire DMG dealt.
@@ -411,6 +413,8 @@ Gathers flames and attacks enemies for Fire DMG. Grants "Bond" to all allies. "B
 
 ### Homing Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
+
 id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire Attribute
 
 Launches a small homing Fireball that deals Fire DMG.
@@ -560,6 +564,8 @@ Launches a small homing Fireball that deals Fire DMG.
 
 ### Wind Drill — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_504081_2.png" width="48" alt="">
+
 id `504081` · JP ウィンドドリル · internal 风钻 · element Wind
 
 Sends 1 spiral of wind ahead, dealing Wind DMG to each enemy in its path.
@@ -627,6 +633,8 @@ Sends 1 spiral of wind ahead, dealing Wind DMG to each enemy in its path.
 ## Co-op Attack
 
 ### Jadefox's Strike — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
 id `50060904` · JP 青華の幼狐の打撃 · internal 幼狐击打 · element Fire Attribute
 
@@ -731,6 +739,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -739,6 +749,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -746,6 +758,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -766,6 +780,8 @@ Wind Puzzle Skill
 **Cooldown in battle:** 2.5 s
 
 ### 关卡-沟通-风 — slot 508
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700103`
 

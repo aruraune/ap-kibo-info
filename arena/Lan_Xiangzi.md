@@ -8,6 +8,8 @@ JP 蘭香子 · id `198003` · element Dark, Ice · tier 0 · race  · role  · 
 
 ## Windblade Flurry — Trait
 
+<img src="../img/skill/tex_icon_petskill_504005_2.png" width="48" alt="">
+
 id `504005` · JP 風刃連撃 · internal 连续风刃 · element Wind
 
 Fires a series of wind blades at the target, dealing Wind DMG.
@@ -74,6 +76,8 @@ Fires a series of wind blades at the target, dealing Wind DMG.
 
 ## Shadow Might — Trait
 
+<img src="../img/skill/tex_icon_petskill_509002_9.png" width="48" alt="">
+
 id `509002` · JP 暗影の巨力 · internal 暗影巨力 · element Dark
 
 Fires 1 shadow orb at the enemy, dealing Dark DMG.
@@ -139,6 +143,8 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
   </details>
 
 ## Shadow Claw Strike — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500360_01_9.png" width="48" alt="">
 
 id `50036001` · JP 暗影の爪撃 · internal 暗影爪袭 · element Dark
 

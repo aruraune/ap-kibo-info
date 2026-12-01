@@ -8,6 +8,8 @@ JP ブロン · id `500135` · element Earth · tier 4 · race Unique, Beast · 
 
 ## Rock Spike — Skill
 
+<img src="../img/skill/tex_icon_petskill_506001_3.png" width="48" alt="">
+
 id `5060011` · JP 岩錐 · internal 岩锥 · element Earth
 
 Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
@@ -85,6 +87,8 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
 ## Stone Throw — Skill
 
+<img src="../img/skill/tex_icon_petskill_506005_3.png" width="48" alt="">
+
 id `5060012` · JP 投石 · internal 投石 · element Earth
 
 Throws floating rocks, dealing Earth DMG to enemies hit.
@@ -111,6 +115,8 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
   </details>
 
 ## Armored Rush — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500137_01_3.png" width="48" alt="">
 
 id `50013507` · JP 装甲の突進 · internal 护甲冲锋 · element Earth
 
@@ -249,6 +255,8 @@ Lets out a short roar to Taunt nearby enemies, then charges the target. Stops on
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020137` · JP 特性 · internal 威慑
 

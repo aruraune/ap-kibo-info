@@ -27,6 +27,8 @@ Home talents: Watering Pioneer I–III
 
 ### Water Strike — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500263_02_6.png" width="48" alt="">
+
 id `50026102` · JP 水の一撃 · internal 狸仔击 · element Water Attribute
 
 Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple times.
@@ -227,6 +229,8 @@ Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple t
 
 ### Rapid Water Shots — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_502032_6.png" width="48" alt="">
+
 id `502032` · JP 水弾速射 · internal 水弹速射 · element Water Attribute
 
 Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
@@ -292,6 +296,8 @@ Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
   </details>
 
 ### Bubble — Skill
+
+<img src="../img/skill/tex_icon_petskill_502017_6.png" width="48" alt="">
 
 id `502091` · JP バブル · internal 水泡 · element Water Attribute
 
@@ -363,6 +369,8 @@ Fires small bubbles at enemies, dealing Water DMG and reducing enemy ATK.
 
 ### Beaver's Water Jet — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
+
 id `50026104` · JP ビリバーの水流 · internal 狸仔水流 · element Water Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -414,6 +422,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### Water - Puzzle Skill — world skill: Attack
 
+<img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
+
 id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
 
 Water Element Puzzle Skill
@@ -449,6 +459,8 @@ id `50004505`
 
 ### 关卡-沟通-水 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700102`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -457,6 +469,8 @@ id `700102`
 
 ### 关卡-开心-水 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700202`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -464,6 +478,8 @@ id `700202`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-水 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700302`
 
@@ -494,6 +510,8 @@ id `50026103`
 ## Traits (fixed for this Kibo)
 
 ### Gift for Water — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101512` · JP 水を操る才能 · internal 驭水天赋
 

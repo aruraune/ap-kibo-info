@@ -4,6 +4,8 @@
 
 ## Water-Storing Throat
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101225` · JP 蓄水の喉 · internal 蓄水喉
 
 Increases this Kibo's Water DMG by 14%.

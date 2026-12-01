@@ -41,6 +41,8 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 ### Flame Leap — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500083_02_1.png" width="48" alt="">
+
 id `50008303` · JP 炎の躍撃 · internal 火热跃击 · element Fire Attribute
 
 Attacks enemies for Fire DMG and increases all allies' DEF.
@@ -193,6 +195,8 @@ Attacks enemies for Fire DMG and increases all allies' DEF.
 
 ### Flame Pillar Jet — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_501021_1.png" width="48" alt="">
+
 id `501021` · JP 火柱噴射 · internal 火柱喷射 · element Fire Attribute
 
 Raises 1 Flame Pillar at the target location, dealing Fire DMG.
@@ -276,6 +280,8 @@ Raises 1 Flame Pillar at the target location, dealing Fire DMG.
 
 ### Rock Pillar — Skill
 
+<img src="../img/skill/tex_icon_petskill_506011_3.png" width="48" alt="">
+
 id `506031` · JP 岩柱 · internal 地刺 · element Earth
 
 Uses Rock Pillar Thrust, dealing Earth DMG to enemies in range.
@@ -343,6 +349,8 @@ Uses Rock Pillar Thrust, dealing Earth DMG to enemies in range.
 ## Co-op Attack
 
 ### Grago's Ram — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
 id `50008304` · JP グラゴの体当たり · internal 滚地撞击 · element Fire Attribute
 
@@ -430,6 +438,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -438,6 +448,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -445,6 +457,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -483,6 +497,8 @@ Earth Puzzle Skill
 
 ### 关卡-沟通-地 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -512,6 +528,8 @@ id `50008301`
 ## Traits (fixed for this Kibo)
 
 ### Burning Shell — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101102` · JP 燃える外殻 · internal 燃火外壳
 

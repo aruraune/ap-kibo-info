@@ -27,6 +27,8 @@ Home talents: Farming Pioneer I–III
 
 ### Breath of the Deep Green — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500260_01_4.png" width="48" alt="">
+
 id `50026001` · JP 万緑の息吹 · internal 萝冠之息 · element Wood Attribute
 
 Deals Wood DMG to nearby enemies and increases all allies' CRIT Rate. Also grants all allies 1 Wood Mark.
@@ -319,6 +321,8 @@ Deals Wood DMG to nearby enemies and increases all allies' CRIT Rate. Also grant
 
 ### Blazing Sun Laser — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_505133_4.png" width="48" alt="">
+
 id `505133` · JP 烈日レーザー · internal 烈阳射线 · element Wood Attribute
 
 Builds up power and fires a strong beam forward, dealing continuous Wood DMG to enemies.
@@ -419,6 +423,8 @@ Builds up power and fires a strong beam forward, dealing continuous Wood DMG to 
 
 ### Seed Burst — Skill
 
+<img src="../img/skill/tex_icon_petskill_505004_4.png" width="48" alt="">
+
 id `505031` · JP 種バースト · internal 种子连射 · element Wood Attribute
 
 Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
@@ -487,6 +493,8 @@ Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
 ### Kronek's Tail Sweep — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
+
 id `50026004` · JP クローネックの尻尾なぎ払い · internal 萝冠扫尾 · element Wood Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -554,6 +562,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Verdant Tail Spin — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50026005_4.png" width="48" alt="">
 
 id `50026005` · JP 翠尾の回旋 · internal 萝冠灵狐-坐骑技能 · element Wood Attribute
 
@@ -655,6 +665,8 @@ id `50004505`
 
 ### 关卡-沟通-木 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700107`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -663,6 +675,8 @@ id `700107`
 
 ### 关卡-开心-木 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700207`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -670,6 +684,8 @@ id `700207`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-木 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700307`
 
@@ -700,6 +716,8 @@ id `50026003`
 ## Traits (fixed for this Kibo)
 
 ### Luxurious Fur — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101111` · JP 豪奢な毛皮 · internal 华贵皮毛
 

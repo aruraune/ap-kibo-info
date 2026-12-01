@@ -42,6 +42,8 @@ Home talents: Reliable Light Eater I–III, Forging Pioneer I–III
 
 ### Shadow Raid — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500575_01_9.png" width="48" alt="">
+
 id `50057501` · JP 暗影襲撃 · internal 暗影袭 · element Dark
 
 Deals Dark DMG to nearby enemies, restores this Kibo's HP, and inflicts "Laceration". "Laceration": Deals Non-elemental DMG to the target every 1s.
@@ -310,6 +312,8 @@ Deals Dark DMG to nearby enemies, restores this Kibo's HP, and inflicts "Lacerat
 
 ### Whirlwind — Skill
 
+<img src="../img/skill/tex_icon_petskill_504006_2.png" width="48" alt="">
+
 id `504031` · JP 旋風 · internal 旋风 · element Wind
 
 Summons 1 tornado that moves forward, dealing Wind DMG to enemies.
@@ -358,6 +362,8 @@ Summons 1 tornado that moves forward, dealing Wind DMG to enemies.
   </details>
 
 ### Shadow Might — Skill
+
+<img src="../img/skill/tex_icon_petskill_509002_9.png" width="48" alt="">
 
 id `509002` · JP 暗影の巨力 · internal 暗影巨力 · element Dark
 
@@ -427,6 +433,8 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
 ### Shadiva's jump start — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_9.png" width="48" alt="">
+
 id `50057503` · JP シェディーバの飛びかかり · internal 影蝠扑击 · element Dark
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -494,6 +502,8 @@ id `50004505`
 
 ### 关卡-沟通-暗 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700109`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -502,6 +512,8 @@ id `700109`
 
 ### 关卡-开心-暗 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700209`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -509,6 +521,8 @@ id `700209`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-暗 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700309`
 
@@ -529,6 +543,8 @@ Wind Puzzle Skill
 **Cooldown in battle:** 2.5 s
 
 ### 关卡-沟通-风 — slot 508
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700103`
 
@@ -560,6 +576,8 @@ id `50057502`
 
 ### Wild Bite — Trait
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101210` · JP 野性の咬撃 · internal 野性撕咬
 
 Grants this Kibo 7% Lifesteal.
@@ -588,6 +606,8 @@ Grants this Kibo 7% Lifesteal.
 [other Kibo with this trait](../traits/Wild_Bite.md)
 
 ### Shadow Dance — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101615` · JP 影舞 · internal 影舞
 

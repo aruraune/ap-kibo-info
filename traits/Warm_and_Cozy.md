@@ -4,6 +4,8 @@
 
 ## Warm and Cozy
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101402` · JP ぽかぽか · internal 暖绒绒
 
 Increases all allies' Healing Received by 14%.

@@ -4,6 +4,8 @@
 
 ## Warm Down
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101213` · JP 温かい綿毛 · internal 温暖绒毛
 
 Increases DMG dealt by its Kibo Skills by 80%.

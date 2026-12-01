@@ -4,6 +4,8 @@
 
 ## Energy Body
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101302` · JP エネルギー体 · internal 能量体
 
 Increases this Kibo's and partner Energy recovery rate by 12%.

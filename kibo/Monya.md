@@ -46,6 +46,8 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 ### Monya's Claws — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500216_01_1.png" width="48" alt="">
+
 id `50021401` · JP モーニャの爪 · internal 燃火爪 · element Fire Attribute
 
 Attacks enemies for Fire DMG.
@@ -203,6 +205,8 @@ Attacks enemies for Fire DMG.
 
 ### Homing Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
+
 id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire Attribute
 
 Launches a small homing Fireball that deals Fire DMG.
@@ -352,6 +356,8 @@ Launches a small homing Fireball that deals Fire DMG.
 
 ### Flame Pillar Jet — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_501021_1.png" width="48" alt="">
+
 id `501021` · JP 火柱噴射 · internal 火柱喷射 · element Fire Attribute
 
 Raises 1 Flame Pillar at the target location, dealing Fire DMG.
@@ -436,6 +442,8 @@ Raises 1 Flame Pillar at the target location, dealing Fire DMG.
 ## Co-op Attack
 
 ### Monya's Fierce Strike — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
 id `50021404` · JP モーニャの猛撃 · internal 燃喵猛击 · element Fire Attribute
 
@@ -540,6 +548,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -548,6 +558,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -555,6 +567,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -585,6 +599,8 @@ id `50021403`
 ## Traits (fixed for this Kibo)
 
 ### Flammable Body — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101226` · JP 引火体質 · internal 引火体质
 

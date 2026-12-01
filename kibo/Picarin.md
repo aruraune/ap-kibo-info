@@ -44,6 +44,8 @@ Home talents: Farming Pioneer I–III
 
 ### Picarin's Dance — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500367_01_8.png" width="48" alt="">
+
 id `50036503` · JP ピカリンの舞 · internal 萤萤之舞 · element Light
 
 Shields and heals all allies, and grants them 1 Light Mark.
@@ -263,6 +265,8 @@ Shields and heals all allies, and grants them 1 Light Mark.
 
 ### Homing Light Orb — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_508028_02_8.png" width="48" alt="">
+
 id `508028` · JP 追尾光体 · internal 光体追击 · element Light
 
 Fires a homing light orb at the enemy, dealing Light DMG.
@@ -386,6 +390,8 @@ Fires a homing light orb at the enemy, dealing Light DMG.
   </details>
 
 ### Falling Light Spear — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_508123_02_8.png" width="48" alt="">
 
 id `508123` · JP 光槍の墜撃 · internal 光矛坠击 · element Light
 
@@ -551,6 +557,8 @@ Summons spears of light above enemies, dealing Light DMG.
 
 ### Picarin's Attack — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_8.png" width="48" alt="">
+
 id `50036501` · JP ピカリンの攻撃 · internal 萤萤击 · element Light
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -656,6 +664,8 @@ id `50004505`
 
 ### 关卡-沟通-光 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700108`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -664,6 +674,8 @@ id `700108`
 
 ### 关卡-开心-光 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700208`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -671,6 +683,8 @@ id `700208`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-光 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700308`
 
@@ -701,6 +715,8 @@ id `50036502`
 ## Traits (fixed for this Kibo)
 
 ### Healing Glimmer — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101403` · JP 癒しの微光 · internal 治愈微光
 

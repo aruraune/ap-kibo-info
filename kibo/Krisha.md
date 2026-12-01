@@ -36,6 +36,8 @@ Home talents: Innate Spinner I–III, Innate Tanner I–III, Spinning Pioneer I�
 
 ### Bountiful Field — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500537_01_8.png" width="48" alt="">
+
 id `50053701` · JP 豊穣領域 · internal 丰收领域 · element Light
 
 Creates a Bountiful Field that continuously heals all allies and increases their ATK and DEF.
@@ -268,6 +270,8 @@ Creates a Bountiful Field that continuously heals all allies and increases their
 
 ### Radiant Salvo — Skill
 
+<img src="../img/skill/tex_icon_petskill_508003_8.png" width="48" alt="">
+
 id `508003` · JP 輝光乱射 · internal 辉光四射 · element Light
 
 Fires a series of homing light orbs at the target, dealing Light DMG.
@@ -316,6 +320,8 @@ Fires a series of homing light orbs at the target, dealing Light DMG.
   </details>
 
 ### Rapid Leaf Blades — Skill
+
+<img src="../img/skill/tex_icon_petskill_505006_4.png" width="48" alt="">
 
 id `505063` · JP 葉刃速射 · internal 飞叶速射 · element Wood Attribute
 
@@ -386,6 +392,8 @@ Fires multiple blades to either side. They fly toward enemies, dealing Wood DMG 
 ## Co-op Attack
 
 ### Power of Plenty — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_8.png" width="48" alt="">
 
 id `50053704` · JP 豊穣の力 · internal 丰收之力 · element Light
 
@@ -475,6 +483,8 @@ id `50004505`
 
 ### 关卡-沟通-木 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700107`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -483,6 +493,8 @@ id `700107`
 
 ### 关卡-开心-木 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700207`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -490,6 +502,8 @@ id `700207`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-木 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700307`
 
@@ -528,6 +542,8 @@ Light Puzzle Skill
 
 ### 关卡-沟通-光 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700108`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -557,6 +573,8 @@ id `50053702` · element Light
 ## Traits (fixed for this Kibo)
 
 ### Photosynthetic Leaves — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101401` · JP 光合成の葉 · internal 光合叶片
 
@@ -619,6 +637,8 @@ Increases this Kibo's ATK and DEF by 0.6% every 1s, up to 24%. This bonus ends w
 [other Kibo with this trait](../traits/Photosynthetic_Leaves.md)
 
 ### Golden Eternity — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `520184` · JP 黄金の永遠 · internal 黄金永恒
 

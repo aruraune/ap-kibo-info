@@ -4,6 +4,8 @@
 
 ## Heavy Wave
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101607` · JP 重波 · internal 层浪
 
 Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% for 5s, up to 7%.

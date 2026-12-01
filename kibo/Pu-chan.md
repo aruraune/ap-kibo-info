@@ -30,6 +30,8 @@ id `50004505`
 
 ### 关卡-沟通-雷 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700105`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -38,6 +40,8 @@ id `700105`
 
 ### 关卡-开心-雷 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700205`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -45,6 +49,8 @@ id `700205`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-雷 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700305`
 
@@ -82,6 +88,8 @@ Earth Puzzle Skill
   </details>
 
 ### 关卡-沟通-地 — slot 508
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700104`
 

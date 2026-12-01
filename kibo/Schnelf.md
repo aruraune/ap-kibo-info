@@ -46,6 +46,8 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
 
 ### Swiftwind Blade — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500001_02_2.png" width="48" alt="">
+
 id `50000102` · JP 瞬風の刃 · internal 迅风刃 · element Wind
 
 Fires 3 Wind Blades that continually attack enemies, dealing Wind DMG.
@@ -215,6 +217,8 @@ Fires 3 Wind Blades that continually attack enemies, dealing Wind DMG.
 
 ### Wind Blade — Skill
 
+<img src="../img/skill/tex_icon_petskill_504001_2.png" width="48" alt="">
+
 id `504001` · JP 風刃 · internal 风刃 · element Wind
 
 Fires a wind blade at the target, dealing Wind DMG.
@@ -280,6 +284,8 @@ Fires a wind blade at the target, dealing Wind DMG.
   </details>
 
 ### Gale Charge — Skill
+
+<img src="../img/skill/tex_icon_petskill_504004_2.png" width="48" alt="">
 
 id `504004` · JP 烈風の突撃 · internal 狂风冲击 · element Wind
 
@@ -348,6 +354,8 @@ Charges forward, dealing Wind DMG to enemies in its path.
 ## Co-op Attack
 
 ### Schnelf's Bite — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_2.png" width="48" alt="">
 
 id `50000112` · JP シュネルフの噛みつき · internal 迅狼咬 · element Wind
 
@@ -461,6 +469,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -469,6 +479,8 @@ id `700103`
 
 ### 关卡-开心-风 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700203`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -476,6 +488,8 @@ id `700203`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-风 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700303`
 
@@ -506,6 +520,8 @@ id `50000103`
 ## Traits (fixed for this Kibo)
 
 ### Hunter's Nose — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101209` · JP ハンターの嗅覚 · internal 猎手嗅觉
 

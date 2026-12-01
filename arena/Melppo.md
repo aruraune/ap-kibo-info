@@ -8,6 +8,8 @@ JP メルッポ · id `500157` · element Fire Attribute · tier 3 · race Uniqu
 
 ## Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
+
 id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
 
 Launches a small homing Fireball that deals Fire DMG.
@@ -105,6 +107,8 @@ Launches a small homing Fireball that deals Fire DMG.
 
 ## Explosive Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
+
 id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
 
 Fires a large Fireball at enemies, dealing Fire DMG.
@@ -159,6 +163,8 @@ Fires a large Fireball at enemies, dealing Fire DMG.
   </details>
 
 ## Blazing Whirlwind — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500158_02_1.png" width="48" alt="">
 
 id `50015705` · JP 烈火の旋風 · internal 焰火旋风 · element Fire Attribute
 
@@ -244,6 +250,8 @@ Attacks enemies for Fire DMG.
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020158` · JP 特性 · internal 燃喙
 

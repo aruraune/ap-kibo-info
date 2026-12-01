@@ -27,6 +27,8 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 ### Taurick's Assault — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500246_01_1.png" width="48" alt="">
+
 id `50024601` · JP タウリックの突撃 · internal 烈焰冲击 · element Fire Attribute
 
 Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
@@ -247,6 +249,8 @@ Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
 
 ### Meteor Shower — Skill
 
+<img src="../img/skill/tex_icon_petskill_501010_1.png" width="48" alt="">
+
 id `501015` · JP メテオシャワー · internal 陨石雨 · element Fire Attribute
 
 Rains multiple meteors near the target location, dealing Fire DMG.
@@ -341,6 +345,8 @@ Rains multiple meteors near the target location, dealing Fire DMG.
   </details>
 
 ### Blazing Explosion — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_501012_1.png" width="48" alt="">
 
 id `501012` · JP 烈火爆発 · internal 烈焰爆发 · element Fire Attribute
 
@@ -511,6 +517,8 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
 ### Taurick's Gore — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
+
 id `50024604` · JP タウリックの角突き · internal 烈焰顶 · element Fire Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -578,6 +586,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Crimson Flame Crash — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50024606_1.png" width="48" alt="">
 
 id `50024606` · JP 赤焰の轟撃 · internal 宠物坐骑技能 · element Fire Attribute
 
@@ -701,6 +711,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -709,6 +721,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -716,6 +730,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -746,6 +762,8 @@ id `50024603`
 ## Traits (fixed for this Kibo)
 
 ### Elemental Horns — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101221` · JP 元素の角 · internal 元素之角
 

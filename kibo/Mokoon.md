@@ -35,6 +35,8 @@ Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition
 
 ### Mokoon's Express Delivery — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500371_01_2.png" width="48" alt="">
+
 id `50037101` · JP モーキュンの速達 · internal 摩空速运 · element Wind
 
 Restores HP to all allies and increases their EX Power.
@@ -149,6 +151,8 @@ Restores HP to all allies and increases their EX Power.
 
 ### Wind Scattershot — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_504066_2.png" width="48" alt="">
+
 id `504066` · JP 風弾の散弾 · internal 风弹散射 · element Wind
 
 Fires 3 Wind Shots, dealing Wind DMG to enemies.
@@ -197,6 +201,8 @@ Fires 3 Wind Shots, dealing Wind DMG to enemies.
   </details>
 
 ### Double Spiral Wind Shot — Skill
+
+<img src="../img/skill/tex_icon_petskill_504012_2.png" width="48" alt="">
 
 id `504062` · JP ダブル螺旋風弾 · internal 双旋风弹 · element Wind
 
@@ -387,6 +393,8 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 
 ### Mokoon's Strike — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_2.png" width="48" alt="">
+
 id `50037103` · JP モーキュンの一撃 · internal 摩空一击 · element Wind
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -475,6 +483,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -483,6 +493,8 @@ id `700103`
 
 ### 关卡-开心-风 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700203`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -490,6 +502,8 @@ id `700203`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-风 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700303`
 
@@ -520,6 +534,8 @@ id `50037102`
 ## Traits (fixed for this Kibo)
 
 ### Wind Pressure — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101322` · JP 風圧 · internal 风压
 

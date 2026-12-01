@@ -45,6 +45,8 @@ Home talents: Mining Pioneer I–III, Innate Refiner I–III, Reliable Light Eat
 
 ### Red Crystal Shot — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500140_01_1.png" width="48" alt="">
+
 id `50013901` · JP 赤晶弾 · internal 赤晶飞射 · element Fire Attribute
 
 Attacks enemies, dealing Fire DMG and increasing Fire allies' EX Power. Also grants all allies 1 Fire Mark.
@@ -272,6 +274,8 @@ Attacks enemies, dealing Fire DMG and increasing Fire allies' EX Power. Also gra
 
 ### Sweeping Flames — Skill
 
+<img src="../img/skill/tex_icon_petskill_500766_02_1.png" width="48" alt="">
+
 id `501041` · JP 火炎掃射 · internal 火焰扫射 · element Fire Attribute
 
 Sweeps flames back and forth across a rectangular area ahead, dealing Fire DMG.
@@ -357,6 +361,8 @@ Sweeps flames back and forth across a rectangular area ahead, dealing Fire DMG.
 
 ### Rockfall Rain — Skill
 
+<img src="../img/skill/tex_icon_petskill_506007_3.png" width="48" alt="">
+
 id `506022` · JP 落石の雨 · internal 落石雨 · element Earth
 
 Summons 3 falling rocks above the target location, dealing Earth DMG to enemies.
@@ -424,6 +430,8 @@ Summons 3 falling rocks above the target location, dealing Earth DMG to enemies.
 ## Co-op Attack
 
 ### Rubeetle's Rush — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
 id `50013904` · JP ルビートルの猛進 · internal 赤晶猛冲 · element Fire Attribute
 
@@ -511,6 +519,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -519,6 +529,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -526,6 +538,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -564,6 +578,8 @@ Earth Puzzle Skill
 
 ### 关卡-沟通-地 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -593,6 +609,8 @@ id `50013903`
 ## Traits (fixed for this Kibo)
 
 ### Charge Crystal — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101304` · JP チャージ結晶 · internal 蓄能结晶
 

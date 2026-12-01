@@ -8,6 +8,8 @@ JP モフリーネ · id `500313` · element Light, Fire Attribute · tier 9 · 
 
 ## Light Orb Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_508022_8.png" width="48" alt="">
+
 id `5080012` · JP 光体連射 · internal 光体连射 · element Light
 
 Launches 3 radiant projectiles at the target, dealing Light DMG.
@@ -34,6 +36,8 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
   </details>
 
 ## Explosive Fireball — Skill
+
+<img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
 id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
 
@@ -89,6 +93,8 @@ Fires a large Fireball at enemies, dealing Fire DMG.
   </details>
 
 ## Fluff Bomb — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500313_01_8.png" width="48" alt="">
 
 id `50031305` · JP もふもふ爆弾 · internal 绒心炸弹 · element Light
 
@@ -161,6 +167,8 @@ Throws a flurry of bombs forward, dealing Light DMG to enemies across a wide are
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020755` · JP 特性 · internal 绒心能量
 

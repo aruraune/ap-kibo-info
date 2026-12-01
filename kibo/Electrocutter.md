@@ -41,6 +41,8 @@ Home talents: Logging Pioneer I–III, Elemental Pioneer I–III, Innate Element
 
 ### Thunderstorm Whirlwind — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500070_01_7.png" width="48" alt="">
+
 id `50007001` · JP 雷嵐の旋風 · internal 雷暴旋风 · element Lightning
 
 Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rate. Also grants all allies 1 Lightning Mark.
@@ -424,6 +426,8 @@ Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rat
 
 ### Lightning Spear — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_507051_7.png" width="48" alt="">
+
 id `507051` · JP 雷槍 · internal 雷矛 · element Lightning
 
 Throws 1 lightning spear at the enemy, dealing Lightning DMG on hit and sticking in the ground. The spear explodes, dealing Lightning DMG to enemies in the area and inflicting "Shock". "Paralysis": Triggers when "Shock" reaches 10 stacks, interrupting the target's actions.
@@ -646,6 +650,8 @@ Throws 1 lightning spear at the enemy, dealing Lightning DMG on hit and sticking
 
 ### Multiplying Lightning Shot — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_507014_7.png" width="48" alt="">
+
 id `507014` · JP 増殖雷弾 · internal 增殖雷弹 · element Lightning
 
 Fires 1 large Thunder Ball that continuously releases small Thunder Balls in flight. Both sizes deal Lightning DMG on hit, then explode after a short time, dealing Lightning DMG to enemies in range.
@@ -796,6 +802,8 @@ Fires 1 large Thunder Ball that continuously releases small Thunder Balls in fli
 
 ### Electrocutter's Impact — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_7.png" width="48" alt="">
+
 id `50007003` · JP エレキカッターの衝撃 · internal 电锯冲击 · element Lightning
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -867,6 +875,8 @@ id `50004505`
 
 ### 关卡-沟通-雷 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700105`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -875,6 +885,8 @@ id `700105`
 
 ### 关卡-开心-雷 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700205`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -882,6 +894,8 @@ id `700205`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-雷 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700305`
 
@@ -920,6 +934,8 @@ Light Puzzle Skill
 
 ### 关卡-沟通-光 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700108`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -950,6 +966,8 @@ id `50007002`
 
 ### Conductive Body — Trait
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101303` · JP 導電体 · internal 导电体
 
 Increases Lightning DMG dealt by Lightning allies by 14%.
@@ -978,6 +996,8 @@ Increases Lightning DMG dealt by Lightning allies by 14%.
 [other Kibo with this trait](../traits/Conductive_Body.md)
 
 ### Quick Charge — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101620` · JP クイックチャージ · internal 快速充电
 

@@ -26,6 +26,8 @@ Home talents: Light Element Master I–III, Innate Element Crafter I–III, Elem
 
 ### Radiant Combo — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500309_01_8.png" width="48" alt="">
+
 id `50030901` · JP 光耀連撃 · internal 光耀连袭 · element Light
 
 Attacks enemies, dealing Light DMG.
@@ -368,6 +370,8 @@ Attacks enemies, dealing Light DMG.
 
 ### Light Orb Follow-Up — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_508011_8.png" width="48" alt="">
+
 id `508011` · JP 光体追撃 · internal 光体追击 · element Light
 
 Fires a homing light orb at the enemy, dealing Light DMG.
@@ -433,6 +437,8 @@ Fires a homing light orb at the enemy, dealing Light DMG.
   </details>
 
 ### Laser Barrage — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_508054_02_8.png" width="48" alt="">
 
 id `508054` · JP レーザー連射 · internal 光线连射 · element Light
 
@@ -538,6 +544,8 @@ Continuously fires a beam at enemies, dealing Light DMG.
 
 ### Flash Strike — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_8.png" width="48" alt="">
+
 id `50030904` · JP 閃光の一撃 · internal 闪光一击 · element Light
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -605,6 +613,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Holy Light Ward — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50030907_8.png" width="48" alt="">
 
 id `50030907` · JP 聖光の護り · internal 圣光护行 · element Light
 
@@ -687,6 +697,8 @@ id `50004505`
 
 ### 关卡-沟通-光 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700108`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -695,6 +707,8 @@ id `700108`
 
 ### 关卡-开心-光 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700208`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -702,6 +716,8 @@ id `700208`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-光 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700308`
 
@@ -732,6 +748,8 @@ id `50030903`
 ## Traits (fixed for this Kibo)
 
 ### Holy Punishment — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `520171` · JP 聖なる懲戒 · internal 神圣惩戒
 

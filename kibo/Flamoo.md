@@ -27,6 +27,8 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 ### Flamoo's Charge — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500246_01_1.png" width="48" alt="">
+
 id `50024401` · JP モーモの突撃 · internal 焰哞冲击 · element Fire Attribute
 
 Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
@@ -196,6 +198,8 @@ Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
 
 ### Meteorfall — Skill
 
+<img src="../img/skill/tex_icon_petskill_501015_1.png" width="48" alt="">
+
 id `501014` · JP メテオフォール · internal 陨石坠落 · element Fire Attribute
 
 Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
@@ -307,6 +311,8 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
   </details>
 
 ### Flame Explosion — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_501011_1.png" width="48" alt="">
 
 id `501011` · JP 火炎爆発 · internal 火焰爆发 · element Fire Attribute
 
@@ -448,6 +454,8 @@ Releases 1 rapidly expanding flame shockwave around itself, dealing Fire DMG.
 
 ### Flamoo's Gore — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
+
 id `50024404` · JP モーモの角突き · internal 哞哞顶 · element Fire Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -534,6 +542,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -542,6 +552,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -549,6 +561,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -579,6 +593,8 @@ id `50024403`
 ## Traits (fixed for this Kibo)
 
 ### Elemental Horns — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101221` · JP 元素の角 · internal 元素之角
 

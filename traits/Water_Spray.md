@@ -4,6 +4,8 @@
 
 ## Water Spray
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101308` · JP 飛び散る水しぶき · internal 水花四溅
 
 After using a Kibo Special Skill, increases Water DMG dealt by all allies by 2.9%, up to 29%.

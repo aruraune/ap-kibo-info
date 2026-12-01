@@ -41,6 +41,8 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 ### Puffershark's Dive — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500295_01_6.png" width="48" alt="">
+
 id `50029301` · JP ボマークの潜行 · internal 潜行爆鲨 · element Water Attribute
 
 Attacks enemies, dealing Water DMG and granting all allies 1 Water Mark. While "High Heat" is active, deals Fire DMG instead. "Charged Burn": Own CRIT Rate increases some time after the start of battle. It rises further after gaining "High Heat".
@@ -308,6 +310,8 @@ Attacks enemies, dealing Water DMG and granting all allies 1 Water Mark. While "
 
 ### Water Bomb — Skill
 
+<img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
+
 id `502012` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
 
 Fires a large water ball at enemies, dealing Water DMG.
@@ -356,6 +360,8 @@ Fires a large water ball at enemies, dealing Water DMG.
   </details>
 
 ### Bubble — Skill
+
+<img src="../img/skill/tex_icon_petskill_502017_6.png" width="48" alt="">
 
 id `502091` · JP バブル · internal 水泡 · element Water Attribute
 
@@ -427,6 +433,8 @@ Fires small bubbles at enemies, dealing Water DMG and reducing enemy ATK.
 
 ### Puffershark's Torrent — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
+
 id `50029304` · JP ボマークの激流 · internal 爆鲨激流 · element Water Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -478,6 +486,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### Water - Puzzle Skill — world skill: Attack
 
+<img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
+
 id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
 
 Water Element Puzzle Skill
@@ -513,6 +523,8 @@ id `50004505`
 
 ### 关卡-沟通-水 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700102`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -521,6 +533,8 @@ id `700102`
 
 ### 关卡-开心-水 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700202`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -528,6 +542,8 @@ id `700202`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-水 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700302`
 
@@ -564,6 +580,8 @@ Fire Puzzle Skill
 
 ### 关卡-沟通-火 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -593,6 +611,8 @@ id `50029303`
 ## Traits (fixed for this Kibo)
 
 ### Charged Burn — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
 

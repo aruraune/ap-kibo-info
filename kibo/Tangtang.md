@@ -26,6 +26,8 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 ### Call for Allies — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500748_01_1.png" width="48" alt="">
+
 id `50074801` · JP 仲間を呼ぶ · internal 呼朋引伴 · element Fire Attribute
 
 Deals Fire DMG to enemies, increases the Fire DMG they take, and gains "Candied Hawthorn". "Candied Hawthorn": Whenever the bearer uses a Kibo Special Skill, deals Fire DMG to enemies.
@@ -291,6 +293,8 @@ Deals Fire DMG to enemies, increases the Fire DMG they take, and gains "Candied 
 ## Skills
 
 ### Fireball Barrage — Skill
+
+<img src="../img/skill/tex_icon_petskill_501014_1.png" width="48" alt="">
 
 id `50074811` · JP ファイアボール連射 · internal 呼唤同伴状态 · element Fire Attribute
 
@@ -669,6 +673,8 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
 
 ### Honey Power — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
+
 id `50074804` · JP ハチミツの力 · internal 蜜糖之力 · element Fire Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -755,6 +761,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -763,6 +771,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -770,6 +780,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -1003,6 +1015,8 @@ id `50074803`
 ## Traits (fixed for this Kibo)
 
 ### Clever and Cute — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101514` · JP 利発でかわいい · internal 机灵可爱
 

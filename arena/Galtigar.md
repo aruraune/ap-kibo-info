@@ -8,6 +8,8 @@ JP ガルティガー · id `500256` · element Ice · tier 5 · race Unique, Be
 
 ## Ice Pillar — Skill
 
+<img src="../img/skill/tex_icon_petskill_503004_5.png" width="48" alt="">
+
 id `5030012` · JP 氷柱 · internal 冰锥 · element Ice
 
 Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
@@ -35,6 +37,8 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 
 ## Ice Spear — Skill
 
+<img src="../img/skill/tex_icon_petskill_503007_5.png" width="48" alt="">
+
 id `5030013` · JP 氷の槍 · internal 冰矛 · element Ice
 
 Fires an Ice Spear at enemies, dealing Ice DMG on hit.
@@ -61,6 +65,8 @@ Fires an Ice Spear at enemies, dealing Ice DMG on hit.
   </details>
 
 ## Ice Fang Sweep — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500256_01_5.png" width="48" alt="">
 
 id `50025604` · JP 氷牙のなぎ払い · internal 冰牙横扫 · element Ice
 
@@ -182,6 +188,8 @@ Increases this Kibo's CRIT DMG and repeatedly attacks enemies, dealing Ice DMG.
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `5102256` · JP 特性 · internal 冰牙
 

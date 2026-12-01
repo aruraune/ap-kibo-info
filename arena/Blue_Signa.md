@@ -8,6 +8,8 @@ JP ブルーシィグナ · id `500187` · element Water Attribute · tier 5 · 
 
 ## Water Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_502015_6.png" width="48" alt="">
+
 id `5020012` · JP 水弾 · internal 水弹 · element Water Attribute
 
 Fires a Water Orb at enemies, dealing Water DMG.
@@ -35,6 +37,8 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 ## Water Bomb — Skill
 
+<img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
+
 id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
 
 Fires a large water ball at enemies, dealing Water DMG.
@@ -61,6 +65,8 @@ Fires a large water ball at enemies, dealing Water DMG.
   </details>
 
 ## Wing Dance Spin — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500186_02_6.png" width="48" alt="">
 
 id `50018705` · JP 羽舞の旋撃 · internal 羽舞旋击 · element Water Attribute
 
@@ -191,6 +197,8 @@ Attacks repeatedly while moving forward, dealing Water DMG to enemies in its pat
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020187` · JP 特性 · internal 水羽
 

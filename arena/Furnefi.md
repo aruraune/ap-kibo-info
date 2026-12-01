@@ -8,6 +8,8 @@ JP フルネフィ · id `500125` · element Wind · tier 2 · race Fantasy, Spi
 
 ## Wind Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_504018_2.png" width="48" alt="">
+
 id `5040012` · JP 風弾 · internal 风弹 · element Wind
 
 Fires 3 Breeze Shots, dealing Wind DMG to enemies.
@@ -35,6 +37,8 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 
 ## Wind Blade — Skill
 
+<img src="../img/skill/tex_icon_petskill_504014_2.png" width="48" alt="">
+
 id `5040013` · JP 風刃 · internal 风刃 · element Wind
 
 Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
@@ -61,6 +65,8 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
   </details>
 
 ## Furnefi's Flight Dance — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500125_01_2.png" width="48" alt="">
 
 id `50012505` · JP フルネフィの飛舞 · internal 飞绒漫舞 · element Wind
 
@@ -176,6 +182,8 @@ Continuously restores Energy to allied Kibo in range. Allies below 50% Energy re
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020125` · JP 特性 · internal 援助之风
 

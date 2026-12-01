@@ -4,6 +4,8 @@
 
 ## Darkflame Erosion
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101609` · JP 闇炎の侵蝕 · internal 暗焰侵蚀
 
 Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark and Fire DMG enemies take by 0.4% for 10s. Max 10 stacks.

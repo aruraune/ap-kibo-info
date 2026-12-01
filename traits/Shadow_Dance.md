@@ -4,6 +4,8 @@
 
 ## Shadow Dance
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101615` · JP 影舞 · internal 影舞
 
 When attacking an enemy affected by "Laceration", increases this Kibo's CRIT DMG by 22%.

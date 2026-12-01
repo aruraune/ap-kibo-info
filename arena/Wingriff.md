@@ -8,6 +8,8 @@ JP ウィングリフ · id `500056` · element Wind, Light · tier 6 · race Un
 
 ## Light Orb Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_508022_8.png" width="48" alt="">
+
 id `5080012` · JP 光体連射 · internal 光体连射 · element Light
 
 Launches 3 radiant projectiles at the target, dealing Light DMG.
@@ -35,6 +37,8 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 
 ## Wind Blade — Skill
 
+<img src="../img/skill/tex_icon_petskill_504014_2.png" width="48" alt="">
+
 id `5040013` · JP 風刃 · internal 风刃 · element Wind
 
 Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
@@ -61,6 +65,8 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
   </details>
 
 ## Gale's Sacred Feather — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500054_01_2.png" width="48" alt="">
 
 id `50005604` · JP 疾風の聖羽 · internal 疾风圣羽 · element Wind
 
@@ -180,6 +186,8 @@ Fires a barrage of feathers ahead and detonates them, dealing Wind DMG repeatedl
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020056` · JP 特性 · internal 狂风不息
 

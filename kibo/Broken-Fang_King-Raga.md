@@ -10,6 +10,8 @@ JP 断牙キングラーガ · id `500613` · element Lightning, Earth · tier 0
 
 ### Boar King's Rush — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500025_01_7.png" width="48" alt="">
+
 id `50023101` · JP 猪王の猛進撃 · internal 霸主奔袭 · element Lightning
 
 Keeps charging forward and attacking enemies, dealing Lightning DMG. Also increases Lightning DMG dealt by all allies.
@@ -213,6 +215,8 @@ Keeps charging forward and attacking enemies, dealing Lightning DMG. Also increa
 
 ### Raging Thunder Strike — Skill
 
+<img src="../img/skill/tex_icon_petskill_507002_7.png" width="48" alt="">
+
 id `507002` · JP 怒雷の閃撃 · internal 惊雷闪击 · element Lightning
 
 Charges forward, dealing Lightning DMG to enemies in the area.
@@ -278,6 +282,8 @@ Charges forward, dealing Lightning DMG to enemies in the area.
   </details>
 
 ### Lightning Strike — Skill
+
+<img src="../img/skill/tex_icon_petskill_507003_7.png" width="48" alt="">
 
 id `507003` · JP 落雷 · element Lightning
 
@@ -364,6 +370,8 @@ id `507003` · JP 落雷 · element Lightning
 
 ### Raga's Tusk — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_7.png" width="48" alt="">
+
 id `50023104` · JP ラーガの牙 · internal 铁鬃獠牙 · element Lightning
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -431,6 +439,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Sprint Crash — slot 770
+
+<img src="../img/skill/tex_icon_petskill_500025_01_3.png" width="48" alt="">
 
 id `50061301` · JP スプリントクラッシュ · internal 酷跑-撞 · element Earth
 
@@ -503,6 +513,8 @@ id `50004505`
 
 ### 关卡-沟通-雷 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700105`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -511,6 +523,8 @@ id `700105`
 
 ### 关卡-开心-雷 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700205`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -518,6 +532,8 @@ id `700205`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-雷 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700305`
 
@@ -555,6 +571,8 @@ Earth Puzzle Skill
   </details>
 
 ### 关卡-沟通-地 — slot 508
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700104`
 

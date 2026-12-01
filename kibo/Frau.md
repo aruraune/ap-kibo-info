@@ -40,6 +40,8 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 ### Discharge — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500249_01_7.png" width="48" alt="">
+
 id `50024701` · JP 放電 · internal 放电 · element Lightning
 
 Rams enemies for Lightning DMG. Consumes 1 Lightning Mark to deal EX DMG 1 time.
@@ -424,6 +426,8 @@ Rams enemies for Lightning DMG. Consumes 1 Lightning Mark to deal EX DMG 1 time.
 
 ### Lightning Swarm — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_507114_7.png" width="48" alt="">
+
 id `507114` · JP 稲妻の群れ · internal 闪电集群 · element Lightning
 
 Unleashes several bursts of Chain Lightning in succession, dealing Lightning DMG to enemies.
@@ -472,6 +476,8 @@ Unleashes several bursts of Chain Lightning in succession, dealing Lightning DMG
   </details>
 
 ### Lightning Orb Volley — Skill
+
+<img src="../img/skill/tex_icon_petskill_507001_7.png" width="48" alt="">
 
 id `507081` · JP 雷球連発 · internal 雷球连射 · element Lightning
 
@@ -540,6 +546,8 @@ Fires a series of small Thunder Balls, dealing Lightning DMG to enemies.
 ## Co-op Attack
 
 ### Frau's Current — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_7.png" width="48" alt="">
 
 id `50024704` · JP フラウの電流 · internal 茸茸电流 · element Lightning
 
@@ -612,6 +620,8 @@ id `50004505`
 
 ### 关卡-沟通-雷 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700105`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -620,6 +630,8 @@ id `700105`
 
 ### 关卡-开心-雷 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700205`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -627,6 +639,8 @@ id `700205`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-雷 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700305`
 
@@ -657,6 +671,8 @@ id `50024703` · element Lightning
 ## Traits (fixed for this Kibo)
 
 ### Warm Down — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101213` · JP 温かい綿毛 · internal 温暖绒毛
 

@@ -4,6 +4,8 @@
 
 ## Golden Eternity
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `520184` · JP 黄金の永遠 · internal 黄金永恒
 
 When its partner is downed, revives them and restores HP equal to 30% of this Kibo's base Max HP (up to 1 time per battle).

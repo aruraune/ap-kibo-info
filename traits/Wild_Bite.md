@@ -4,6 +4,8 @@
 
 ## Wild Bite
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101210` · JP 野性の咬撃 · internal 野性撕咬
 
 Grants this Kibo 7% Lifesteal.

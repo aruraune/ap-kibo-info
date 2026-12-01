@@ -4,6 +4,8 @@
 
 ## Ancient Bloodline
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101602` · JP 太古の血脈 · internal 远古血脉
 
 All allies become immune to "Laceration" and "Poison".

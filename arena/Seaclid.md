@@ -8,6 +8,8 @@ JP シークリッド · id `500359` · element Fire Attribute · tier 0 · race
 
 ## Bubble Attack — Skill
 
+<img src="../img/skill/tex_icon_petskill_502007_6.png" width="48" alt="">
+
 id `502007` · JP バブルアタック · internal 泡泡攻击 · element Water Attribute
 
 Fires a bubble at the target, dealing Water DMG.
@@ -55,6 +57,8 @@ Fires a bubble at the target, dealing Water DMG.
   </details>
 
 ## Water Shot Blast — Skill
+
+<img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
 id `502003` · JP 水弾ブラスト · internal 爆裂水球 · element Water Attribute
 
@@ -140,6 +144,8 @@ Fires a homing water orb at the target. It explodes on hit, dealing Water DMG to
   </details>
 
 ## 阿比-大招 — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500026_02_6.png" width="48" alt="">
 
 id `50026401` · element Water Attribute
 

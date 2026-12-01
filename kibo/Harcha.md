@@ -43,6 +43,8 @@ Home talents: Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intui
 
 ### Harcha's Charge — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500120_02_2.png" width="48" alt="">
+
 id `50012002` · JP ハーチャの突撃 · internal 哈加冲锋 · element Wind
 
 Rams forward, dealing Wind DMG to enemies. Consumes 1 Wind Mark to deal EX DMG 1 time.
@@ -289,6 +291,8 @@ Rams forward, dealing Wind DMG to enemies. Consumes 1 Wind Mark to deal EX DMG 1
 
 ### Gale Slash — Skill
 
+<img src="../img/skill/tex_icon_petskill_504002_2.png" width="48" alt="">
+
 id `504002` · JP 烈風斬り · internal 凛风斩 · element Wind
 
 Slashes forward, dealing Wind DMG to enemies in the area.
@@ -354,6 +358,8 @@ Slashes forward, dealing Wind DMG to enemies in the area.
   </details>
 
 ### Gale Charge — Skill
+
+<img src="../img/skill/tex_icon_petskill_504004_2.png" width="48" alt="">
 
 id `504004` · JP 烈風の突撃 · internal 狂风冲击 · element Wind
 
@@ -423,6 +429,8 @@ Charges forward, dealing Wind DMG to enemies in its path.
 
 ### Harcha's Tail Attack — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_2.png" width="48" alt="">
+
 id `50012004` · JP ハーチャの尻尾攻撃 · internal 哈加甩尾 · element Wind
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -473,6 +481,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Vigor Dash — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50012005_2.png" width="48" alt="">
 
 id `50012005` · JP 活力ダッシュ · internal 宠物坐骑技能 · element Wind
 
@@ -536,6 +546,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -544,6 +556,8 @@ id `700103`
 
 ### 关卡-开心-风 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700203`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -551,6 +565,8 @@ id `700203`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-风 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700303`
 
@@ -581,6 +597,8 @@ id `50012003`
 ## Traits (fixed for this Kibo)
 
 ### Wild Bite — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101210` · JP 野性の咬撃 · internal 野性撕咬
 

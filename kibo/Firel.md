@@ -45,6 +45,8 @@ Home talents: Innate Element Crafter I–III, Elemental Pioneer I–III, Fire El
 
 ### Fire Spirit's Flame Ring — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500007_01_1.png" width="48" alt="">
+
 id `50000602` · JP 火霊の炎環 · internal 灵偶火环 · element Fire Attribute
 
 Creates a ring of fire around self, dealing Fire DMG to enemies. Also increases Fire DMG dealt by all allies.
@@ -248,6 +250,8 @@ Creates a ring of fire around self, dealing Fire DMG to enemies. Also increases 
 
 ### Floating Fireball — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_501051_1.png" width="48" alt="">
+
 id `501051` · JP 火球浮遊 · internal 浮游火球 · element Fire Attribute
 
 Launches 2 small Fireballs into the air and sends them toward enemies, dealing Fire DMG.
@@ -313,6 +317,8 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
   </details>
 
 ### Meteor Smash — Skill
+
+<img src="../img/skill/tex_icon_petskill_501015_1.png" width="48" alt="">
 
 id `501065` · JP メテオスマッシュ · internal 陨石坠落 · element Fire Attribute
 
@@ -398,6 +404,8 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 ## Co-op Attack
 
 ### Firel's Fireball — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
 id `50000604` · JP ファイエルの火球 · internal 灵偶火球 · element Fire Attribute
 
@@ -502,6 +510,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -510,6 +520,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -517,6 +529,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -537,6 +551,8 @@ id `500102`
 *No in-game name or description: the game has no player text for this skill.*
 
 ### Trait — slot 603
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `5102046` · JP 特性 · internal 不稳定态-爆炸
 
@@ -583,6 +599,8 @@ id `50000603`
 ## Traits (fixed for this Kibo)
 
 ### Energy Body — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101302` · JP エネルギー体 · internal 能量体
 

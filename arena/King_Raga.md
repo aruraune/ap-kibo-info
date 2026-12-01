@@ -8,6 +8,8 @@ JP キングラーガ · id `500231` · element Lightning, Earth · tier 5 · ra
 
 ## Lightning Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_507001_7.png" width="48" alt="">
+
 id `5070012` · JP 雷弾 · internal 雷弹 · element Lightning
 
 Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
@@ -35,6 +37,8 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 
 ## Explosive Lightning Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_507004_7.png" width="48" alt="">
+
 id `5070013` · JP 爆裂雷弾 · internal 爆裂雷弹 · element Lightning
 
 Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
@@ -61,6 +65,8 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
   </details>
 
 ## Boar King's Rush — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500025_01_7.png" width="48" alt="">
 
 id `50023105` · JP 猪王の猛進撃 · internal 霸主奔袭 · element Lightning
 
@@ -167,6 +173,8 @@ Grants this Kibo a shield, then cloaks itself in lightning and charges forward, 
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020231` · JP 特性 · internal 静电表皮
 

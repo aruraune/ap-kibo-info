@@ -46,6 +46,8 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 ### Emergency Heal — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500093_02_8.png" width="48" alt="">
+
 id `50009305` · JP 緊急回復 · internal 紧急治疗 · element Light
 
 Continuously restores HP to all allies.
@@ -233,6 +235,8 @@ Continuously restores HP to all allies.
 
 ### Celestial Light Laser — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_508052_8.png" width="48" alt="">
+
 id `508052` · JP 天輝レーザー · internal 天辉光束 · element Light
 
 Rains down beams of light, dealing Light DMG.
@@ -316,6 +320,8 @@ Rains down beams of light, dealing Light DMG.
 
 ### Light Orb Follow-Up — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_508011_8.png" width="48" alt="">
+
 id `508011` · JP 光体追撃 · internal 光体追击 · element Light
 
 Fires a homing light orb at the enemy, dealing Light DMG.
@@ -383,6 +389,8 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 ## Co-op Attack
 
 ### Melomey's Ram — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_8.png" width="48" alt="">
 
 id `50009304` · JP メロウミーの体当たり · internal 绒兔撞击 · element Light
 
@@ -489,6 +497,8 @@ id `50004505`
 
 ### 关卡-沟通-光 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700108`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -497,6 +507,8 @@ id `700108`
 
 ### 关卡-开心-光 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700208`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -504,6 +516,8 @@ id `700208`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-光 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700308`
 
@@ -534,6 +548,8 @@ id `50009303`
 ## Traits (fixed for this Kibo)
 
 ### Warm and Cozy — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101402` · JP ぽかぽか · internal 暖绒绒
 

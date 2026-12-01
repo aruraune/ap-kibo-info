@@ -57,6 +57,8 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
 
 ### Forest Cage — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500209_01_4.png" width="48" alt="">
+
 id `50020801` · JP 森の檻 · internal 森野囚笼 · element Wood Attribute
 
 Attacks enemies for Wood DMG and inflicts "Bind". Also increases Wood allies' ATK and grants all allies 1 Wood Mark. "Bind": The target cannot move.
@@ -266,6 +268,8 @@ Attacks enemies for Wood DMG and inflicts "Bind". Also increases Wood allies' AT
 
 ### Homing Thorns — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_505082_4.png" width="48" alt="">
+
 id `505082` · JP 荊の追跡 · internal 荆棘追踪 · element Wood Attribute
 
 Fires 1 homing thorn that explodes on hit and raises spikes from the ground, dealing Wood DMG and inflicting "Laceration". "Laceration": Deals continuous Non-elemental DMG to the target.
@@ -368,6 +372,8 @@ Fires 1 homing thorn that explodes on hit and raises spikes from the ground, dea
 
 ### Energy Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
+
 id `505131` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
 
 Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
@@ -435,6 +441,8 @@ Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
 ## Co-op Attack
 
 ### Browdy's Gore — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
 id `50020804` · JP ブラウディの角突き · internal 松野顶角 · element Wood Attribute
 
@@ -524,6 +532,8 @@ id `50004505`
 
 ### 关卡-沟通-木 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700107`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -532,6 +542,8 @@ id `700107`
 
 ### 关卡-开心-木 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700207`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -539,6 +551,8 @@ id `700207`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-木 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700307`
 
@@ -569,6 +583,8 @@ id `50020803`
 ## Traits (fixed for this Kibo)
 
 ### Forest Blessing — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101307` · JP 森の祝福 · internal 森林祝福
 

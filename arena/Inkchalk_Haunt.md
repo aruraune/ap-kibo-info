@@ -8,6 +8,8 @@ JP 黒白無安 · id `500558` · element Dark · tier 4 · race Fantasy, Spirit
 
 ## Dark Star — Skill
 
+<img src="../img/skill/tex_icon_petskill_509001_9.png" width="48" alt="">
+
 id `5090012` · JP 暗星 · internal 暗星 · element Dark
 
 Fires 3 dark stars at enemies, dealing Dark DMG.
@@ -35,6 +37,8 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 
 ## Shadow Might — Skill
 
+<img src="../img/skill/tex_icon_petskill_509002_9.png" width="48" alt="">
+
 id `5090013` · JP 暗影の巨力 · internal 暗影巨力 · element Dark
 
 Fires 1 shadow orb at the enemy, dealing Dark DMG.
@@ -61,6 +65,8 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
   </details>
 
 ## Soul-Draining Barrier — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500558_01_9.png" width="48" alt="">
 
 id `50055804` · JP 吸魂結界 · internal 摄灵领域 · element Dark
 
@@ -163,6 +169,8 @@ Deals Dark DMG to nearby enemies multiple times and restores HP to allied Kibo.
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `510200750` · JP 特性 · internal 恶灵转换
 

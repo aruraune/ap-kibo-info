@@ -4,6 +4,8 @@
 
 ## Hunter's Nose
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101209` · JP ハンターの嗅覚 · internal 猎手嗅觉
 
 Deals 14% more DMG to targets taking damage over time.

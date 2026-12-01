@@ -44,6 +44,8 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 ### Fulief's Wind Field — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500125_01_2.png" width="48" alt="">
+
 id `50012402` · JP フリィフの風域 · internal 飞绒风域 · element Wind
 
 Increases Wind DMG dealt by allies in the area. Stacks.
@@ -184,6 +186,8 @@ Increases Wind DMG dealt by allies in the area. Stacks.
 
 ### Wind Scattershot — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_504066_2.png" width="48" alt="">
+
 id `504066` · JP 風弾の散弾 · internal 风弹散射 · element Wind
 
 Fires 3 Wind Shots, dealing Wind DMG to enemies.
@@ -232,6 +236,8 @@ Fires 3 Wind Shots, dealing Wind DMG to enemies.
   </details>
 
 ### Double Spiral Wind Shot — Skill
+
+<img src="../img/skill/tex_icon_petskill_504012_2.png" width="48" alt="">
 
 id `504062` · JP ダブル螺旋風弾 · internal 双旋风弹 · element Wind
 
@@ -422,6 +428,8 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 
 ### Fulief's Charge — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_2.png" width="48" alt="">
+
 id `50012404` · JP フリィフの突撃 · internal 风灵突击 · element Wind
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -493,6 +501,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -501,6 +511,8 @@ id `700103`
 
 ### 关卡-开心-风 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700203`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -508,6 +520,8 @@ id `700203`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-风 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700303`
 
@@ -538,6 +552,8 @@ id `50012401` · element Wind
 ## Traits (fixed for this Kibo)
 
 ### Lief — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101318` · JP リィフ · internal 花灵
 

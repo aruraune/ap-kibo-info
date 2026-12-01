@@ -8,6 +8,8 @@ JP 狂化キャバード · id `500538` · element Dark · tier 0 · race Unique
 
 ## Spiritwood Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
+
 id `505001` · JP 霊木弾 · internal 灵木弹 · element Wood Attribute
 
 Fires a Spiritwood Shot at the target, dealing Wood DMG.
@@ -73,6 +75,8 @@ Fires a Spiritwood Shot at the target, dealing Wood DMG.
   </details>
 
 ## Dancing Leaves — Skill
+
+<img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
 id `505002` · JP 舞い散る葉 · internal 飘叶散射 · element Wood Attribute
 
@@ -177,6 +181,8 @@ Continuously fires leaves into a rectangular area ahead, dealing Wood DMG.
   </details>
 
 ## Leafwing Flurry — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500024_01_4.png" width="48" alt="">
 
 id `50002404` · JP 葉ばたき乱舞 · internal 鸡飞叶跳 · element Wood Attribute
 

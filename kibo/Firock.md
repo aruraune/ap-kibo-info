@@ -42,6 +42,8 @@ Home talents: Innate Element Crafter I–III, Elemental Pioneer I–III, Fire El
 
 ### Explosive Rock Ward — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500212_01_1.png" width="48" alt="">
+
 id `50021201` · JP 爆岩の守護 · internal 爆岩护盾 · element Fire Attribute
 
 Slams the ground, dealing Fire DMG to enemies and creating a shield that counterattacks. Also grants all allies 1 Fire Mark.
@@ -237,6 +239,8 @@ Slams the ground, dealing Fire DMG to enemies and creating a shield that counter
 
 ### Flame Pillar Collapse — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_501023_1.png" width="48" alt="">
+
 id `501023` · JP 火柱崩壊 · internal 裂解火柱 · element Fire Attribute
 
 Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars outward, dealing Fire DMG.
@@ -394,6 +398,8 @@ Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars ou
   </details>
 
 ### Scattering Fireball — Skill
+
+<img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
 id `501005` · JP 飛散する火球 · internal 飞溅火球 · element Fire Attribute
 
@@ -630,6 +636,8 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
 ### Firock's Heavy Strike — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
+
 id `50021204` · JP フィーロックの重撃 · internal 火卫重击 · element Fire Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -697,6 +705,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Scorching Charge — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50021205_1.png" width="48" alt="">
 
 id `50021206` · JP 灼焔の突進 · internal 火岩卫-坐骑技能 · element Fire Attribute
 
@@ -850,6 +860,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -858,6 +870,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -865,6 +879,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -895,6 +911,8 @@ id `50021203`
 ## Traits (fixed for this Kibo)
 
 ### Rock Armor — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101107` · JP 岩甲 · internal 岩甲
 

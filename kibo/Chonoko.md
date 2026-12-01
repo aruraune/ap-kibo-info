@@ -52,6 +52,8 @@ Home talents: Farming Pioneer I–III
 
 ### Headlong Charge — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500025_01_7.png" width="48" alt="">
+
 id `50005701` · JP 猪突猛進 · internal 猪突猛进 · element Lightning
 
 Charges forward continuously, dealing Lightning DMG to enemies and increasing all allies' Lightning DMG.
@@ -238,6 +240,8 @@ Charges forward continuously, dealing Lightning DMG to enemies and increasing al
 
 ### Lightning Beam — Skill
 
+<img src="../img/skill/tex_icon_petskill_507022_7.png" width="48" alt="">
+
 id `507031` · JP 雷光線 · internal 雷光束 · element Lightning
 
 Fires 1 thin lightning beam, dealing Lightning DMG to enemies hit.
@@ -303,6 +307,8 @@ Fires 1 thin lightning beam, dealing Lightning DMG to enemies hit.
   </details>
 
 ### Summon Lightning — Skill
+
+<img src="../img/skill/tex_icon_petskill_507003_7.png" width="48" alt="">
 
 id `507041` · JP 召雷 · internal 落雷 · element Lightning
 
@@ -371,6 +377,8 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
 ## Co-op Attack
 
 ### Chonoko's Charge — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_7.png" width="48" alt="">
 
 id `50005704` · JP チョノコ突進 · internal 猪古力拱 · element Lightning
 
@@ -443,6 +451,8 @@ id `50004505`
 
 ### 关卡-沟通-雷 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700105`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -451,6 +461,8 @@ id `700105`
 
 ### 关卡-开心-雷 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700205`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -458,6 +470,8 @@ id `700205`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-雷 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700305`
 
@@ -496,6 +510,8 @@ Earth Puzzle Skill
 
 ### 关卡-沟通-地 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -525,6 +541,8 @@ id `50005703`
 ## Traits (fixed for this Kibo)
 
 ### Elemental Horns — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101221` · JP 元素の角 · internal 元素之角
 

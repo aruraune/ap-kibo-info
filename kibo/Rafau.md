@@ -28,6 +28,8 @@ Home talents: Mining Pioneer I–III, Lightning Element Master I–III, Elementa
 
 ### Call Lightning — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500168_01_7.png" width="48" alt="">
+
 id `50016701` · JP 雷呼び · internal 引雷 · element Lightning
 
 Attacks enemies for Lightning DMG and increases their DMG Taken.
@@ -204,6 +206,8 @@ Attacks enemies for Lightning DMG and increases their DMG Taken.
 
 ### Summon Lightning — Skill
 
+<img src="../img/skill/tex_icon_petskill_507003_7.png" width="48" alt="">
+
 id `507041` · JP 召雷 · internal 落雷 · element Lightning
 
 Calls down lightning, dealing Lightning DMG to enemies in range.
@@ -269,6 +273,8 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
   </details>
 
 ### 3x Lightning Bolt — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_507042_7.png" width="48" alt="">
 
 id `507042` · JP 3連落雷 · internal 滚滚落雷 · element Lightning
 
@@ -355,6 +361,8 @@ Calls down 3 lightning bolts in succession ahead, dealing Lightning DMG to enemi
 
 ### Rafau's Charge — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_7.png" width="48" alt="">
+
 id `50016703` · JP ラファウの突撃 · internal 雷爪冲击 · element Lightning
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -426,6 +434,8 @@ id `50004505`
 
 ### 关卡-沟通-雷 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700105`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -434,6 +444,8 @@ id `700105`
 
 ### 关卡-开心-雷 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700205`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -441,6 +453,8 @@ id `700205`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-雷 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700305`
 
@@ -471,6 +485,8 @@ id `50016702`
 ## Traits (fixed for this Kibo)
 
 ### Elemental Affinity — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101103` · JP 元素親和 · internal 元素亲和
 

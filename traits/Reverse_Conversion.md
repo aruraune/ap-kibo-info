@@ -4,6 +4,8 @@
 
 ## Reverse Conversion
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101314` · JP 逆変換 · internal 逆向转化
 
 Taking damage over time increases this Kibo's ATK by 10% for 15s.

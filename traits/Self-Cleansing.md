@@ -4,6 +4,8 @@
 
 ## Self-Cleansing
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101404` · JP 自浄 · internal 自清洁
 
 Every 20s, removes 1 damage-over-time effect each from this Kibo and partner.

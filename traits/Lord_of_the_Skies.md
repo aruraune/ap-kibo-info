@@ -4,6 +4,8 @@
 
 ## Lord of the Skies
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101617` · JP 天空の領主 · internal 天空领主
 
 When using a Kibo Special Skill, increases this Kibo's DEF Penetration by 18% for 16s.

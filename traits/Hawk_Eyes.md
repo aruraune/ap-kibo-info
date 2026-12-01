@@ -4,6 +4,8 @@
 
 ## Hawk Eyes
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101220` · JP 鷹の眼 · internal 鹰眼
 
 Increases this Kibo's CRIT Rate by 5.5% and Break Efficiency by 13%.

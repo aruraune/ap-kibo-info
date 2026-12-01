@@ -29,6 +29,8 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 ### Explosive Stomp — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500039_01_1.png" width="48" alt="">
+
 id `50003901` · JP 爆炎の踏破 · internal 爆炎踏击 · element Fire Attribute
 
 Attacks enemies and triggers an explosion, dealing Fire DMG. Consumes 1 Fire Mark to deal EX DMG and increase this Kibo's EX Power.
@@ -354,6 +356,8 @@ Attacks enemies and triggers an explosion, dealing Fire DMG. Consumes 1 Fire Mar
 
 ### Scattering Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
+
 id `501005` · JP 飛散する火球 · internal 飞溅火球 · element Fire Attribute
 
 Fires 1 large Fireball from above at the target location. On impact, it scatters 3 small Fireballs backward, dealing Fire DMG.
@@ -587,6 +591,8 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
 ### Flame Charge — Skill
 
+<img src="../img/skill/tex_icon_petskill_501010_1.png" width="48" alt="">
+
 id `501010` · JP 火炎の突撃 · internal 火焰冲撞 · element Fire Attribute
 
 Rams forward, dealing Fire DMG to enemies in the area.
@@ -655,6 +661,8 @@ Rams forward, dealing Fire DMG to enemies in the area.
 
 ### Breios's Charge — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
+
 id `50003904` · JP ブレイオスの突進 · internal 炎羊冲撞 · element Fire Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -705,6 +713,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Great Leap — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50003907_1.png" width="48" alt="">
 
 id `50003907` · JP 大跳躍 · internal 坐骑技能 · element Fire Attribute
 
@@ -781,6 +791,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -789,6 +801,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -796,6 +810,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -826,6 +842,8 @@ id `50003903`
 ## Traits (fixed for this Kibo)
 
 ### Elemental Horns — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101221` · JP 元素の角 · internal 元素之角
 

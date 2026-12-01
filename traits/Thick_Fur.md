@@ -4,6 +4,8 @@
 
 ## Thick Fur
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101105` · JP 厚い毛皮 · internal 厚实毛发
 
 This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other elements.

@@ -42,6 +42,8 @@ Home talents: Innate Element Crafter I–III, Elemental Pioneer I–III, Fire El
 
 ### Flaming Rock Ward — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500212_01_1.png" width="48" alt="">
+
 id `50021101` · JP 火岩の守護 · internal 火岩护盾 · element Fire Attribute
 
 Slams the ground, dealing Fire DMG to enemies and creating a shield that counterattacks. Also grants all allies 1 Fire Mark.
@@ -237,6 +239,8 @@ Slams the ground, dealing Fire DMG to enemies and creating a shield that counter
 
 ### Flame Pillar Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_501022_1.png" width="48" alt="">
+
 id `501022` · JP 火柱連発 · internal 火柱连发 · element Fire Attribute
 
 Raises successive Flame Pillars in a straight line ahead, dealing Fire DMG.
@@ -302,6 +306,8 @@ Raises successive Flame Pillars in a straight line ahead, dealing Fire DMG.
   </details>
 
 ### Homing Fireball — Skill
+
+<img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
 id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire Attribute
 
@@ -454,6 +460,8 @@ Launches a small homing Fireball that deals Fire DMG.
 
 ### Fidro's Iron Fist — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
+
 id `50021104` · JP フィドロの鉄拳 · internal 火灵冲拳 · element Fire Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -557,6 +565,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -565,6 +575,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -572,6 +584,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -602,6 +616,8 @@ id `50021103`
 ## Traits (fixed for this Kibo)
 
 ### Rock Armor — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101107` · JP 岩甲 · internal 岩甲
 

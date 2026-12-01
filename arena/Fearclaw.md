@@ -8,6 +8,8 @@ JP フィアーク · id `500815` · element Dark, Earth · tier 4 · race Fanta
 
 ## Dark Star — Skill
 
+<img src="../img/skill/tex_icon_petskill_509001_9.png" width="48" alt="">
+
 id `5090012` · JP 暗星 · internal 暗星 · element Dark
 
 Fires 3 dark stars at enemies, dealing Dark DMG.
@@ -35,6 +37,8 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 
 ## Stone Throw — Skill
 
+<img src="../img/skill/tex_icon_petskill_506005_3.png" width="48" alt="">
+
 id `5060012` · JP 投石 · internal 投石 · element Earth
 
 Throws floating rocks, dealing Earth DMG to enemies hit.
@@ -61,6 +65,8 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
   </details>
 
 ## Shadow Blade — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500816_01_9.png" width="48" alt="">
 
 id `50081505` · JP 暗影の刃 · internal 暗影刀刃 · element Dark, Earth
 
@@ -174,6 +180,8 @@ Hits enemies repeatedly for Dark DMG. The final hit deals additional DMG based o
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020816` · JP 特性 · internal 锐利镰刀
 

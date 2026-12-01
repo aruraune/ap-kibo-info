@@ -28,6 +28,8 @@ Home talents: Mining Pioneer I–III, Lightning Element Master I–III, Elementa
 
 ### Flash of Thunder — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500168_01_7.png" width="48" alt="">
+
 id `50016801` · JP 雷霆の閃撃 · internal 雷霆闪击 · element Lightning
 
 Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also grants all allies 1 Lightning Mark.
@@ -353,6 +355,8 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 
 ### Summon Lightning — Skill
 
+<img src="../img/skill/tex_icon_petskill_507003_7.png" width="48" alt="">
+
 id `507041` · JP 召雷 · internal 落雷 · element Lightning
 
 Calls down lightning, dealing Lightning DMG to enemies in range.
@@ -418,6 +422,8 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
   </details>
 
 ### Thunderstorm — Skill
+
+<img src="../img/skill/tex_icon_petskill_507014_7.png" width="48" alt="">
 
 id `507043` · JP サンダーストーム · internal 雷电风暴 · element Lightning
 
@@ -487,6 +493,8 @@ Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enem
 
 ### Radiva's Charge — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_7.png" width="48" alt="">
+
 id `50016803` · JP ラディーバの突撃 · internal 宠物合击技能 · element Lightning
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -537,6 +545,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Piercing Lightning — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50016804_7.png" width="48" alt="">
 
 id `50016805` · JP 雷光貫通 · internal 宠物坐骑技能 · element Lightning
 
@@ -647,6 +657,8 @@ id `50004505`
 
 ### 关卡-沟通-雷 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700105`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -655,6 +667,8 @@ id `700105`
 
 ### 关卡-开心-雷 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700205`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -662,6 +676,8 @@ id `700205`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-雷 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700305`
 
@@ -698,6 +714,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 | 1 | 0 |
 
 ### Flash of Thunder — helper (blink)
+
+<img src="../img/skill/tex_icon_petskill_500168_01_7.png" width="48" alt="">
 
 id `50016801` · JP 雷霆の閃撃 · internal 雷霆闪击 · element Lightning
 
@@ -1023,6 +1041,8 @@ Attacks enemies, dealing Lightning DMG and increasing their DMG Taken. Also gran
 ## Traits (fixed for this Kibo)
 
 ### Elemental Affinity — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101103` · JP 元素親和 · internal 元素亲和
 

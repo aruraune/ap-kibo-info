@@ -28,6 +28,8 @@ Home talents: Mining Pioneer I–III, Mining Intuition I–III, Reliable Light E
 
 ### Dragonfire Descent — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500766_01_1.png" width="48" alt="">
+
 id `50076601` · JP 竜炎降臨 · internal 龙炎降世 · element Fire Attribute
 
 Increases CRIT Rate and CRIT DMG for this Kibo and Fire partner. Then repeatedly attacks enemies, dealing Fire DMG.
@@ -645,6 +647,8 @@ Increases CRIT Rate and CRIT DMG for this Kibo and Fire partner. Then repeatedly
 
 ### Meteor Shower — Skill
 
+<img src="../img/skill/tex_icon_petskill_501010_1.png" width="48" alt="">
+
 id `501015` · JP メテオシャワー · internal 陨石雨 · element Fire Attribute
 
 Rains multiple meteors near the target location, dealing Fire DMG.
@@ -739,6 +743,8 @@ Rains multiple meteors near the target location, dealing Fire DMG.
   </details>
 
 ### Spreading Flame Pillars — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_501023_1.png" width="48" alt="">
 
 id `501026` · JP 火柱拡散 · internal 扩散火柱 · element Fire Attribute
 
@@ -900,6 +906,8 @@ Raises 1 Flame Pillar at the target location, then spreads a few Flame Pillars a
 
 ### Drablaze's Strong Wings — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
+
 id `50076604` · JP ドラグブレイズの堅翼 · internal 燎焰坚翼 · element Fire Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -984,6 +992,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Blazing Storm — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50076607_1.png" width="48" alt="">
 
 id `50076607` · JP 熾炎ストーム · internal 炽炎风暴 · element Fire Attribute
 
@@ -1111,6 +1121,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -1119,6 +1131,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -1126,6 +1140,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -1156,6 +1172,8 @@ id `50076603`
 ## Traits (fixed for this Kibo)
 
 ### Dragonfire — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `520169` · JP 竜炎 · internal 龙炎
 
@@ -1217,6 +1235,8 @@ At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus d
 [other Kibo with this trait](../traits/Dragonfire.md)
 
 ### Dragon Bloodline — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101201` · JP 竜族の血脈 · internal 龙族血脉
 

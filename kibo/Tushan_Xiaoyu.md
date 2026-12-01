@@ -12,6 +12,8 @@ JP 塗山小玉 · id `500640` · element Wind, Light · tier 0 · race Unique, 
 
 ### Silkbloom Bondfire — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500611_01_1.png" width="48" alt="">
+
 id `50061001` · JP 綺芳縁火 · internal 绮芳缘火 · element Fire Attribute
 
 Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 Fire Mark. "Bond": Increases Fire DMG dealt. "Interwoven Bonds": Gained when "Bond" reaches 9 stacks. Further increases Fire DMG dealt.
@@ -482,6 +484,8 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 
 ### Blazing Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_501003_1.png" width="48" alt="">
+
 id `501003` · JP 烈火弾 · internal 烈焰弹 · element Fire Attribute
 
 Launches a blazing Fireball at enemies, dealing Fire DMG.
@@ -582,6 +586,8 @@ Launches a blazing Fireball at enemies, dealing Fire DMG.
 
 ### Windblade Flurry — Skill
 
+<img src="../img/skill/tex_icon_petskill_504005_2.png" width="48" alt="">
+
 id `504005` · JP 風刃連撃 · internal 连续风刃 · element Wind
 
 Fires a series of wind blades at the target, dealing Wind DMG.
@@ -649,6 +655,8 @@ Fires a series of wind blades at the target, dealing Wind DMG.
 ## Co-op Attack
 
 ### Silkbloom Spiritfox's Strike — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
 id `50061004` · JP 綺華の霊狐の打撃 · internal 灵狐击打 · element Fire Attribute
 
@@ -738,6 +746,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -746,6 +756,8 @@ id `700103`
 
 ### 关卡-开心-风 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700203`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -753,6 +765,8 @@ id `700203`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-风 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700303`
 
@@ -791,6 +805,8 @@ Light Puzzle Skill
 
 ### 关卡-沟通-光 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700108`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -820,6 +836,8 @@ id `50061003`
 ## Traits (fixed for this Kibo)
 
 ### Interwoven Bonds — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `520174` · JP 繋がる縁 · internal 结缘
 

@@ -4,6 +4,8 @@
 
 ## Gift for Water
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101512` · JP 水を操る才能 · internal 驭水天赋
 
 Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% for 16s. Max 5 stacks.

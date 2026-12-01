@@ -8,6 +8,8 @@ JP スカイホーク · id `500065` · element Wind · tier 4 · race Unique, F
 
 ## Wind Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_504018_2.png" width="48" alt="">
+
 id `5040012` · JP 風弾 · internal 风弹 · element Wind
 
 Fires 3 Breeze Shots, dealing Wind DMG to enemies.
@@ -35,6 +37,8 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 
 ## Wind Blade — Skill
 
+<img src="../img/skill/tex_icon_petskill_504014_2.png" width="48" alt="">
+
 id `5040013` · JP 風刃 · internal 风刃 · element Wind
 
 Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
@@ -61,6 +65,8 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
   </details>
 
 ## Gale Wingblade — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500065_01_2.png" width="48" alt="">
 
 id `50006506` · JP 烈風の翼刃 · internal 风锐翼展 · element Wind
 
@@ -157,6 +163,8 @@ Charges forward quickly, dealing Wind DMG to enemies hit.
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020065` · JP 特性 · internal 风羽
 

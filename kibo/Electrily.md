@@ -41,6 +41,8 @@ Home talents: Logging Pioneer I–III, Elemental Pioneer I–III, Innate Element
 
 ### Playful Spin — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500070_01_7.png" width="48" alt="">
+
 id `50006901` · JP 無邪気な回旋 · internal 稚气回旋 · element Lightning
 
 Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rate.
@@ -321,6 +323,8 @@ Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rat
 
 ### Lightning Spear — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_507051_7.png" width="48" alt="">
+
 id `507051` · JP 雷槍 · internal 雷矛 · element Lightning
 
 Throws 1 lightning spear at the enemy, dealing Lightning DMG on hit and sticking in the ground. The spear explodes, dealing Lightning DMG to enemies in the area and inflicting "Shock". "Paralysis": Triggers when "Shock" reaches 10 stacks, interrupting the target's actions.
@@ -543,6 +547,8 @@ Throws 1 lightning spear at the enemy, dealing Lightning DMG on hit and sticking
 
 ### Explosive Lightning Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_507004_7.png" width="48" alt="">
+
 id `507012` · JP 爆裂雷弾 · internal 爆裂雷弹 · element Lightning
 
 Fires 1 Thunder Ball. It explodes on hitting an enemy, dealing Lightning DMG to enemies within the blast.
@@ -610,6 +616,8 @@ Fires 1 Thunder Ball. It explodes on hitting an enemy, dealing Lightning DMG to 
 ## Co-op Attack
 
 ### Electrily's Charge — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_7.png" width="48" alt="">
 
 id `50006903` · JP エレキリーの突撃 · internal 导电冲击 · element Lightning
 
@@ -682,6 +690,8 @@ id `50004505`
 
 ### 关卡-沟通-雷 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700105`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -690,6 +700,8 @@ id `700105`
 
 ### 关卡-开心-雷 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700205`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -697,6 +709,8 @@ id `700205`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-雷 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700305`
 
@@ -735,6 +749,8 @@ Light Puzzle Skill
 
 ### 关卡-沟通-光 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700108`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -764,6 +780,8 @@ id `50006902`
 ## Traits (fixed for this Kibo)
 
 ### Conductive Body — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101303` · JP 導電体 · internal 导电体
 

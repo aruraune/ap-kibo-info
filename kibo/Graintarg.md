@@ -40,6 +40,8 @@ Home talents: Farming Pioneer I–III
 
 ### Sowing Season — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500421_01_4.png" width="48" alt="">
+
 id `50042101` · JP 種まきの季節 · internal 播种季节 · element Wood Attribute
 
 Releases 5 unripe wheat seeds. When an ally picks one up, it restores Energy and HP to that ally. The seeds ripen after 5s, restoring more when picked up.
@@ -250,6 +252,8 @@ Releases 5 unripe wheat seeds. When an ally picks one up, it restores Energy and
 
 ### Seed Rain — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_505032_4.png" width="48" alt="">
+
 id `505032` · JP 種の弾雨 · internal 种子倾泻 · element Wood Attribute
 
 Rapidly fires seeds in a cone ahead, dealing Wood DMG to enemies.
@@ -333,6 +337,8 @@ Rapidly fires seeds in a cone ahead, dealing Wood DMG to enemies.
 
 ### Rockfall Rain — Skill
 
+<img src="../img/skill/tex_icon_petskill_506007_3.png" width="48" alt="">
+
 id `506022` · JP 落石の雨 · internal 落石雨 · element Earth
 
 Summons 3 falling rocks above the target location, dealing Earth DMG to enemies.
@@ -400,6 +406,8 @@ Summons 3 falling rocks above the target location, dealing Earth DMG to enemies.
 ## Co-op Attack
 
 ### Graintarg's Heavy Strike — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
 id `50042103` · JP グレイターグの重撃 · internal 大王重击 · element Wood Attribute
 
@@ -489,6 +497,8 @@ id `50004505`
 
 ### 关卡-沟通-木 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700107`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -497,6 +507,8 @@ id `700107`
 
 ### 关卡-开心-木 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700207`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -504,6 +516,8 @@ id `700207`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-木 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700307`
 
@@ -542,6 +556,8 @@ Earth Puzzle Skill
 
 ### 关卡-沟通-地 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -571,6 +587,8 @@ id `50042102`
 ## Traits (fixed for this Kibo)
 
 ### Inspiring Grain — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101405` · JP 鼓舞の穀粒 · internal 振奋谷粒
 

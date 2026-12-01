@@ -41,6 +41,8 @@ Home talents: Lightning Element Master I–III, Elemental Pioneer I–III, Innat
 
 ### Larati's Seed — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500820_01_7.png" width="48" alt="">
+
 id `50081901` · JP ララティの種 · internal 噼啪种子 · element Lightning
 
 Deals continuous Lightning DMG to enemies and increases their Lightning DMG Taken.
@@ -229,6 +231,8 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
 
 ### Lightning Orb Ring — Skill
 
+<img src="../img/skill/tex_icon_petskill_507018_7.png" width="48" alt="">
+
 id `507082` · JP 雷球輪射 · internal 雷球轮射 · element Lightning
 
 Launches small Thunder Balls in quick succession over 2 volleys, dealing Lightning DMG to enemies. After every 5 uses of this skill, the next 1 use fires 1 large Thunder Ball and several small Thunder Balls at once, dealing Lightning DMG to enemies.
@@ -372,6 +376,8 @@ Launches small Thunder Balls in quick succession over 2 volleys, dealing Lightni
 
 ### Larati's Strike — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_7.png" width="48" alt="">
+
 id `50081904` · JP ララティの打撃 · internal 噼啪打击 · element Lightning
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -443,6 +449,8 @@ id `50004505`
 
 ### 关卡-沟通-雷 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700105`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -451,6 +459,8 @@ id `700105`
 
 ### 关卡-开心-雷 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700205`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -458,6 +468,8 @@ id `700205`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-雷 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700305`
 
@@ -488,6 +500,8 @@ id `50081903`
 ## Traits (fixed for this Kibo)
 
 ### Charge-Storing Core — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101516` · JP 蓄電する芯 · internal 蓄变电芯
 

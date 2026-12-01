@@ -26,6 +26,8 @@ Home talents: Watering Pioneer I–III
 
 ### Rainbow Rain — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500752_01_6.png" width="48" alt="">
+
 id `50075201` · JP 虹の雨 · internal 彩虹之雨 · element Water Attribute
 
 Summons a field that increases DEF and Healing Received for allies inside.
@@ -223,6 +225,8 @@ Summons a field that increases DEF and Healing Received for allies inside.
 
 ### Water Shot Launch — Skill
 
+<img src="../img/skill/tex_icon_petskill_502010_6.png" width="48" alt="">
+
 id `502013` · JP 水弾発射 · internal 弹射水弹 · element Water Attribute
 
 Fires a large bouncing Water Orb at enemies. It splashes and rebounds on hitting the ground, dealing Water DMG.
@@ -301,6 +305,8 @@ Fires a large bouncing Water Orb at enemies. It splashes and rebounds on hitting
 
 ### Healing Bubble — Skill
 
+<img src="../img/skill/tex_icon_petskill_502019_6.png" width="48" alt="">
+
 id `502112` · JP 治癒バブル · internal 治愈泡泡 · element Water Attribute
 
 Fires healing bubbles at allies, restoring their HP.
@@ -351,6 +357,8 @@ Fires healing bubbles at allies, restoring their HP.
 ## Co-op Attack
 
 ### Kaea's Charge — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
 id `50075203` · JP カエアの突進 · internal 盖娅冲撞 · element Water Attribute
 
@@ -419,6 +427,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Blessing of Tidal Rain — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50075204_6.png" width="48" alt="">
 
 id `50075205` · JP 潮雨の祝福 · internal 盖娅-坐骑技能 · element Water Attribute
 
@@ -554,6 +564,8 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Incre
 
 ### Water - Puzzle Skill — world skill: Attack
 
+<img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
+
 id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
 
 Water Element Puzzle Skill
@@ -589,6 +601,8 @@ id `50004505`
 
 ### 关卡-沟通-水 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700102`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -597,6 +611,8 @@ id `700102`
 
 ### 关卡-开心-水 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700202`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -604,6 +620,8 @@ id `700202`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-水 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700302`
 
@@ -634,6 +652,8 @@ id `50075202`
 ## Traits (fixed for this Kibo)
 
 ### Water Spray — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101308` · JP 飛び散る水しぶき · internal 水花四溅
 

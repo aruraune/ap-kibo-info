@@ -8,6 +8,8 @@ JP レイジャーク · id `500294` · element Water Attribute, Fire Attribute 
 
 ## Water Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_502015_6.png" width="48" alt="">
+
 id `5020012` · JP 水弾 · internal 水弹 · element Water Attribute
 
 Fires a Water Orb at enemies, dealing Water DMG.
@@ -34,6 +36,8 @@ Fires a Water Orb at enemies, dealing Water DMG.
   </details>
 
 ## Explosive Fireball — Skill
+
+<img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
 id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
 
@@ -89,6 +93,8 @@ Fires a large Fireball at enemies, dealing Fire DMG.
   </details>
 
 ## Rageshark's Dive — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500295_01_6.png" width="48" alt="">
 
 id `50029410` · JP レイジャークの潜行 · internal 潜行烈鲨 · element Water Attribute
 
@@ -250,6 +256,8 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `510200295` · JP 特性 · internal 水火不容
 

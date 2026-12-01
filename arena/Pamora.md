@@ -8,6 +8,8 @@ JP パモーラ · id `500296` · element Lightning, Wind · tier 4 · race Uniq
 
 ## Wind Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_504018_2.png" width="48" alt="">
+
 id `5040012` · JP 風弾 · internal 风弹 · element Wind
 
 Fires 3 Breeze Shots, dealing Wind DMG to enemies.
@@ -35,6 +37,8 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 
 ## Explosive Lightning Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_507004_7.png" width="48" alt="">
+
 id `5070013` · JP 爆裂雷弾 · internal 爆裂雷弹 · element Lightning
 
 Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
@@ -61,6 +65,8 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
   </details>
 
 ## Thunder Dash — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500296_01_7.png" width="48" alt="">
 
 id `50029620` · JP 雷霆の疾走 · internal 雷霆穿梭 · element Lightning
 
@@ -148,6 +154,8 @@ Increases this Kibo's CRIT Rate and rushes forward, dealing Lightning DMG to ene
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020296` · JP 特性 · internal 雷羽
 

@@ -27,6 +27,8 @@ Home talents: Ice Element Expert I–III, Elemental Pioneer I–III, Innate Elem
 
 ### Words of Snow — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500081_01_5.png" width="48" alt="">
+
 id `50007903` · JP 雪の言葉 · internal 雪言 · element Ice
 
 Increases Ice allies' Break Efficiency, then repeatedly deals Ice DMG to enemies. Also grants all allies 1 Ice Mark.
@@ -270,6 +272,8 @@ Increases Ice allies' Break Efficiency, then repeatedly deals Ice DMG to enemies
 
 ### Ice Crystal — Skill
 
+<img src="../img/skill/tex_icon_petskill_503009_5.png" width="48" alt="">
+
 id `503121` · JP 氷晶 · internal 冰晶弹 · element Ice
 
 Rapidly fires multiple small Ice Pillars, dealing Ice DMG on hit.
@@ -335,6 +339,8 @@ Rapidly fires multiple small Ice Pillars, dealing Ice DMG on hit.
   </details>
 
 ### Ice Pillar Beam — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_503073_5.png" width="48" alt="">
 
 id `503131` · JP 氷柱光線 · internal 冰锥光束 · element Ice
 
@@ -533,6 +539,8 @@ Summons 1 small Ice Pillar nearby. It fires 1 small beam at enemies, then disapp
 
 ### Snowbow's Thrust — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_5.png" width="48" alt="">
+
 id `50007904` · JP スノボウの刺撃 · internal 雪球刺击 · element Ice
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -621,6 +629,8 @@ id `50004505`
 
 ### 关卡-沟通-冰 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700106`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -646,6 +656,8 @@ id `700106`
 
 ### 关卡-开心-冰 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700206`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -653,6 +665,8 @@ id `700206`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-冰 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700306`
 
@@ -683,6 +697,8 @@ id `50007901`
 ## Traits (fixed for this Kibo)
 
 ### Clever and Cute — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101514` · JP 利発でかわいい · internal 机灵可爱
 

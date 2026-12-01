@@ -42,6 +42,8 @@ Home talents: Reliable Light Eater I–III, Forging Pioneer I–III
 
 ### Whirlwind — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500306_02_2.png" width="48" alt="">
+
 id `50030401` · JP 旋風 · internal 风旋 · element Wind
 
 Continuously draws enemies in and deals Wind DMG.
@@ -245,6 +247,8 @@ Continuously draws enemies in and deals Wind DMG.
 
 ### Wind Scattershot — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_504066_2.png" width="48" alt="">
+
 id `504066` · JP 風弾の散弾 · internal 风弹散射 · element Wind
 
 Fires 3 Wind Shots, dealing Wind DMG to enemies.
@@ -293,6 +297,8 @@ Fires 3 Wind Shots, dealing Wind DMG to enemies.
   </details>
 
 ### Spiral Wind Shot — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_504061_2.png" width="48" alt="">
 
 id `504061` · JP 螺旋風弾 · internal 螺旋风弹 · element Wind
 
@@ -344,6 +350,8 @@ Fires 1 spiraling wind shot, dealing Wind DMG to enemies.
 ## Co-op Attack
 
 ### Little Tail Strike — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_2.png" width="48" alt="">
 
 id `50030404` · JP 幼尾撃 · internal 幼尾击 · element Wind
 
@@ -416,6 +424,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -423,6 +433,8 @@ id `700103`
 **Cooldown in battle:** 2 s
 
 ### 关卡-开心-风 — world skill: Swift Step
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700203`
 
@@ -432,6 +444,8 @@ id `700203`
 
 ### 关卡-伤心-风 — slot 506
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700303`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -439,6 +453,8 @@ id `700303`
 **Cooldown in battle:** 2 s
 
 ### Water - Puzzle Skill — slot 507
+
+<img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
 id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
 
@@ -466,6 +482,8 @@ Water Element Puzzle Skill
   </details>
 
 ### 关卡-沟通-水 — slot 508
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700102`
 
@@ -496,6 +514,8 @@ id `50030403`
 ## Traits (fixed for this Kibo)
 
 ### Charge Sigil — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101502` · JP チャージの紋様 · internal 聚能花纹
 

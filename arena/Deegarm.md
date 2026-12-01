@@ -8,6 +8,8 @@ JP ディーガルム · id `500062` · element Dark · tier 0 · race Common ·
 
 ## Shadow Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_509001_9.png" width="48" alt="">
+
 id `509001` · JP 暗影連射 · internal 暗影连射 · element Dark
 
 Fires 3 small shadow orbs at enemies, dealing Dark DMG.
@@ -73,6 +75,8 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
   </details>
 
 ## Shadow Might — Skill
+
+<img src="../img/skill/tex_icon_petskill_509002_9.png" width="48" alt="">
 
 id `509002` · JP 暗影の巨力 · internal 暗影巨力 · element Dark
 

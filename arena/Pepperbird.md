@@ -8,6 +8,8 @@ JP カラバード · id `500818` · element Fire Attribute · tier 3 · race Un
 
 ## Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
+
 id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
 
 Launches a small homing Fireball that deals Fire DMG.
@@ -105,6 +107,8 @@ Launches a small homing Fireball that deals Fire DMG.
 
 ## Explosive Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
+
 id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
 
 Fires a large Fireball at enemies, dealing Fire DMG.
@@ -160,6 +164,8 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 ## Burned Out — Arena Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500818_01_1.png" width="48" alt="">
+
 id `50081804` · JP 燃え尽きた · internal 燃尽了 · element Fire Attribute
 
 Deals Fire DMG to enemies and increases their Fire DMG Taken.
@@ -203,6 +209,8 @@ Deals Fire DMG to enemies and increases their Fire DMG Taken.
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020818` · JP 特性 · internal 燃起来
 

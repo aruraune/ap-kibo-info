@@ -8,6 +8,8 @@ JP アザレイ · id `500490` · element Lightning · tier 5 · race Unique, Be
 
 ## Lightning Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_507001_7.png" width="48" alt="">
+
 id `5070012` · JP 雷弾 · internal 雷弹 · element Lightning
 
 Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
@@ -35,6 +37,8 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 
 ## Explosive Lightning Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_507004_7.png" width="48" alt="">
+
 id `5070013` · JP 爆裂雷弾 · internal 爆裂雷弹 · element Lightning
 
 Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
@@ -61,6 +65,8 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
   </details>
 
 ## Lightning Flash — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500490_01_7.png" width="48" alt="">
 
 id `50049004` · JP 雷閃 · internal 雷闪 · element Lightning
 
@@ -163,6 +169,8 @@ Calls down lightning on the target, dealing Lightning DMG.
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `5102168` · JP 特性 · internal 霆羽
 

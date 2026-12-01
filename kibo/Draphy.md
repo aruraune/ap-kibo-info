@@ -28,6 +28,8 @@ Home talents: Mining Pioneer I–III, Mining Intuition I–III, Reliable Light E
 
 ### Blaze Barrage — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500766_01_1.png" width="48" alt="">
+
 id `50076401` · JP 烈焔掃射 · internal 烈焰扫射 · element Fire Attribute
 
 Repeatedly attacks enemies, dealing Fire DMG.
@@ -306,6 +308,8 @@ Repeatedly attacks enemies, dealing Fire DMG.
 
 ### Floating Fireball — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_501051_1.png" width="48" alt="">
+
 id `501051` · JP 火球浮遊 · internal 浮游火球 · element Fire Attribute
 
 Launches 2 small Fireballs into the air and sends them toward enemies, dealing Fire DMG.
@@ -371,6 +375,8 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
   </details>
 
 ### Meteor Smash — Skill
+
+<img src="../img/skill/tex_icon_petskill_501015_1.png" width="48" alt="">
 
 id `501065` · JP メテオスマッシュ · internal 陨石坠落 · element Fire Attribute
 
@@ -456,6 +462,8 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 ## Co-op Attack
 
 ### Draphy's Sturdy Wings — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
 id `50076404` · JP ドラフィの堅翼 · internal 炽龙坚翼 · element Fire Attribute
 
@@ -594,6 +602,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -602,6 +612,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -609,6 +621,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -639,6 +653,8 @@ id `50076403`
 ## Traits (fixed for this Kibo)
 
 ### Dragonfire — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `520169` · JP 竜炎 · internal 龙炎
 
@@ -700,6 +716,8 @@ At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus d
 [other Kibo with this trait](../traits/Dragonfire.md)
 
 ### Dragon Bloodline — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101201` · JP 竜族の血脈 · internal 龙族血脉
 

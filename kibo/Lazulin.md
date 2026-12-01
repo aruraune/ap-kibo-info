@@ -28,6 +28,8 @@ Home talents: Farming Pioneer I–III, Watering Pioneer I–III
 
 ### Spirit Dragon's Whirlpool — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500026_02_6.png" width="48" alt="">
+
 id `50011001` · JP 霊竜の渦巻き · internal 灵龙漩水 · element Water Attribute
 
 Attacks enemies, dealing Water DMG. Increases Break Efficiency while this Kibo's HP is high.
@@ -287,6 +289,8 @@ Attacks enemies, dealing Water DMG. Increases Break Efficiency while this Kibo's
 
 ### Surging Water — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_502071_6.png" width="48" alt="">
+
 id `502071` · JP 水流噴出 · internal 水流喷涌 · element Water Attribute
 
 Raises a Water Pillar at the target location 1 time, dealing Water DMG.
@@ -335,6 +339,8 @@ Raises a Water Pillar at the target location 1 time, dealing Water DMG.
   </details>
 
 ### Rapid Water Shots — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_502032_6.png" width="48" alt="">
 
 id `502032` · JP 水弾速射 · internal 水弹速射 · element Water Attribute
 
@@ -403,6 +409,8 @@ Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 ## Co-op Attack
 
 ### Lazulin's tail wagging — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
 id `50011004` · JP ラズリンの尻尾なぎ払い · internal 雏龙扫尾 · element Water Attribute
 
@@ -506,6 +514,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### Water - Puzzle Skill — world skill: Attack
 
+<img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
+
 id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
 
 Water Element Puzzle Skill
@@ -541,6 +551,8 @@ id `50004505`
 
 ### 关卡-沟通-水 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700102`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -549,6 +561,8 @@ id `700102`
 
 ### 关卡-开心-水 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700202`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -556,6 +570,8 @@ id `700202`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-水 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700302`
 
@@ -594,6 +610,8 @@ Wood Puzzle Skill
 
 ### 关卡-沟通-木 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700107`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -623,6 +641,8 @@ id `50011003`
 ## Traits (fixed for this Kibo)
 
 ### Dragon Bloodline — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101201` · JP 竜族の血脈 · internal 龙族血脉
 

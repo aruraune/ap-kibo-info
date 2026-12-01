@@ -8,6 +8,8 @@ JP カメレウス · id `500035` · element Wood Attribute · tier 2 · race Co
 
 ## Flying Blade — Skill
 
+<img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
+
 id `5050013` · JP 飛刃 · internal 飞叶 · element Wood Attribute
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
@@ -47,6 +49,8 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
   </details>
 
 ## Energy Shot — Skill
+
+<img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
 id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
 
@@ -102,6 +106,8 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
   </details>
 
 ## Stalwart Protection — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500035_01_4.png" width="48" alt="">
 
 id `500035105` · JP 厚い守護 · internal 厚实守护 · element Wood Attribute
 
@@ -206,6 +212,8 @@ Taunts nearby enemies and increases DEF of allied Kibo on the field. Also grants
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020035` · JP 特性 · internal 叶甲
 

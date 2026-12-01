@@ -4,6 +4,8 @@
 
 ## Rise of the Great Wolf
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101639` · JP 大狼降臨 · internal 狼神降临
 
 Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases ATK by 1% (max 6 stacks, lasts 40s).

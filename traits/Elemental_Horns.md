@@ -4,6 +4,8 @@
 
 ## Elemental Horns
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101221` · JP 元素の角 · internal 元素之角
 
 Increases this Kibo's All Elemental DMG dealt by 14%.

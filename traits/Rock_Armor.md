@@ -4,6 +4,8 @@
 
 ## Rock Armor
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101107` · JP 岩甲 · internal 岩甲
 
 Increases own DEF by 28%.

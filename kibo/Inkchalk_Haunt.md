@@ -42,6 +42,8 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 ### Soul-Draining Barrier — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500558_01_9.png" width="48" alt="">
+
 id `50055801` · JP 吸魂結界 · internal 摄灵领域 · element Dark
 
 Deals Dark DMG to nearby enemies multiple times and increases all allies' CRIT DMG. Also grants all allies 1 Dark Mark.
@@ -295,6 +297,8 @@ Deals Dark DMG to nearby enemies multiple times and increases all allies' CRIT D
 
 ### Shadow Blast — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_509005_9.png" width="48" alt="">
+
 id `509005` · JP 暗影爆破 · internal 暗影爆破 · element Dark
 
 Fires 1 large shadow ball at enemies, dealing Dark DMG. Then creates a shadow vortex that draws in nearby enemies and deals Dark DMG.
@@ -424,6 +428,8 @@ Fires 1 large shadow ball at enemies, dealing Dark DMG. Then creates a shadow vo
 
 ### Shadow Might — Skill
 
+<img src="../img/skill/tex_icon_petskill_509002_9.png" width="48" alt="">
+
 id `509002` · JP 暗影の巨力 · internal 暗影巨力 · element Dark
 
 Fires 1 shadow orb at the enemy, dealing Dark DMG.
@@ -492,6 +498,8 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
 ### Power of Inkchalk Haunt — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_9.png" width="48" alt="">
+
 id `50055803` · JP 黒白無安の力 · internal 无安之力 · element Dark
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -559,6 +567,8 @@ id `50004505`
 
 ### 关卡-沟通-暗 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700109`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -567,6 +577,8 @@ id `700109`
 
 ### 关卡-开心-暗 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700209`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -574,6 +586,8 @@ id `700209`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-暗 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700309`
 
@@ -604,6 +618,8 @@ id `50055802` · element Dark
 ## Traits (fixed for this Kibo)
 
 ### Ghostfire — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101317` · JP 幽火 · internal 幽火
 

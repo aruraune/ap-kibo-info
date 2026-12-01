@@ -38,6 +38,8 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 ### Fluff Bomb — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500313_01_8.png" width="48" alt="">
+
 id `50031302` · JP もふもふ爆弾 · internal 绒心炸弹 · element Light
 
 Attacks enemies for Light DMG and grants all allies 2 Light Marks.
@@ -260,6 +262,8 @@ Attacks enemies for Light DMG and grants all allies 2 Light Marks.
 
 ### Charged Radiant Star — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_508029_02_8.png" width="48" alt="">
+
 id `508029` · JP チャージ耀星 · internal 蓄能耀星 · element Light
 
 Fires a homing radiant star at enemies, dealing Light DMG. After every 6 uses of this skill, the next cast turns the radiant star into a focal point that fires a beam at enemies, dealing Light DMG.
@@ -413,6 +417,8 @@ Fires a homing radiant star at enemies, dealing Light DMG. After every 6 uses of
 
 ### Radiant Whirlwind — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_508026_02_8.png" width="48" alt="">
+
 id `508026` · JP 光耀旋風 · internal 光耀旋风 · element Light
 
 Summons spears of light above the enemy and turns them into a whirlwind of light, dealing Light DMG.
@@ -531,6 +537,8 @@ Summons spears of light above the enemy and turns them into a whirlwind of light
 
 ### Fluffy Hammer — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_8.png" width="48" alt="">
+
 id `50031304` · JP もふもふハンマー · internal 绒绒锤 · element Light
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -619,6 +627,8 @@ id `50004505`
 
 ### 关卡-沟通-光 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700108`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -627,6 +637,8 @@ id `700108`
 
 ### 关卡-开心-光 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700208`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -634,6 +646,8 @@ id `700208`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-光 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700308`
 
@@ -670,6 +684,8 @@ Fire Puzzle Skill
 
 ### 关卡-沟通-火 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -699,6 +715,8 @@ id `50031301`
 ## Traits (fixed for this Kibo)
 
 ### Popping Sweetness — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `520201` · JP 弾ける甘さ · internal 弹跳甜心
 
@@ -743,6 +761,8 @@ Each time its Kibo Special Skill deals DMG, increases this Kibo's ATK by 0.8% fo
 [other Kibo with this trait](../traits/Popping_Sweetness.md)
 
 ### Shining Eyes — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101222` · JP 輝く瞳 · internal 辉瞳
 

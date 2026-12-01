@@ -8,6 +8,8 @@ JP サラマンド · id `500058` · element Fire Attribute · tier 4 · race Un
 
 ## Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
+
 id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
 
 Launches a small homing Fireball that deals Fire DMG.
@@ -105,6 +107,8 @@ Launches a small homing Fireball that deals Fire DMG.
 
 ## Explosive Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
+
 id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
 
 Fires a large Fireball at enemies, dealing Fire DMG.
@@ -159,6 +163,8 @@ Fires a large Fireball at enemies, dealing Fire DMG.
   </details>
 
 ## Flamefeather Arrow — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500058_01_1.png" width="48" alt="">
 
 id `500058004` · JP 焔羽の鋭矢 · internal 焰翎利箭 · element Fire Attribute
 
@@ -276,6 +282,8 @@ Increases own Fire DMG dealt. Then fires a spread of flame feathers, dealing Fir
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020058` · JP 特性 · internal 焰翎
 

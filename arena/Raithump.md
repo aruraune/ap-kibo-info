@@ -8,6 +8,8 @@ JP ライドン · id `500576` · element Lightning, Earth · tier 5 · race Uni
 
 ## Lightning Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_507001_7.png" width="48" alt="">
+
 id `5070012` · JP 雷弾 · internal 雷弹 · element Lightning
 
 Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
@@ -35,6 +37,8 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 
 ## Explosive Lightning Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_507004_7.png" width="48" alt="">
+
 id `5070013` · JP 爆裂雷弾 · internal 爆裂雷弹 · element Lightning
 
 Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
@@ -61,6 +65,8 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
   </details>
 
 ## Raithump's Thunderclap — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500576_01_7.png" width="48" alt="">
 
 id `50057604` · JP ライドンの霹靂 · internal 霹雳咚咚 · element Lightning
 
@@ -150,6 +156,8 @@ Slams the ground, dealing Lightning DMG to enemies and granting this Kibo a shie
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020082` · JP 特性 · internal 雷冠
 

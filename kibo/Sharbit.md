@@ -28,6 +28,8 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 ### Rhythm of Snow — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500081_01_5.png" width="48" alt="">
+
 id `50008102` · JP 雪の律動 · internal 雪律 · element Ice
 
 Increases Ice allies' Break Efficiency, then repeatedly deals Ice DMG to enemies. Also grants all allies 1 Ice Mark.
@@ -300,6 +302,8 @@ Increases Ice allies' Break Efficiency, then repeatedly deals Ice DMG to enemies
 
 ### Giant Snowball — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_503042_5.png" width="48" alt="">
+
 id `503042` · JP 大雪玉 · internal 大雪球 · element Ice
 
 Launches 1 Giant Snowball at the enemy. It rolls straight along the ground and grows larger, dealing Ice DMG to enemies in the area on impact.
@@ -394,6 +398,8 @@ Launches 1 Giant Snowball at the enemy. It rolls straight along the ground and g
   </details>
 
 ### Bursting Ice Spear — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_503013_5.png" width="48" alt="">
 
 id `503013` · JP 爆裂氷槍 · internal 爆裂冰矛 · element Ice
 
@@ -630,6 +636,8 @@ Conjures a shower of ice spears above the target location. They explode on landi
 
 ### Sharbit's stabbing — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_5.png" width="48" alt="">
+
 id `50008104` · JP シャルビットの刺撃 · internal 碎冰刺击 · element Ice
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -754,6 +762,8 @@ id `50004505`
 
 ### 关卡-沟通-冰 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700106`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -779,6 +789,8 @@ id `700106`
 
 ### 关卡-开心-冰 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700206`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -786,6 +798,8 @@ id `700206`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-冰 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700306`
 
@@ -816,6 +830,8 @@ id `50008103`
 ## Traits (fixed for this Kibo)
 
 ### Clever and Cute — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101514` · JP 利発でかわいい · internal 机灵可爱
 
@@ -877,6 +893,8 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 [other Kibo with this trait](../traits/Clever_and_Cute.md)
 
 ### Elemental Affinity — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101103` · JP 元素親和 · internal 元素亲和
 

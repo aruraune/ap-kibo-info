@@ -4,6 +4,8 @@
 
 ## Thick-Leaf Plant
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101219` · JP 厚葉の植物 · internal 大叶植物
 
 After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increases ATK by 20% for 6s.

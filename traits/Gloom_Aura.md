@@ -4,6 +4,8 @@
 
 ## Gloom Aura
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101312` · JP 幽闇のオーラ · internal 幽暗氛围
 
 After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dealt by 14% for 15s.

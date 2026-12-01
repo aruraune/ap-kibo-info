@@ -27,6 +27,8 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 ### Devour Evil Spirits — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500750_01_9.png" width="48" alt="">
+
 id `50075001` · JP 悪霊摂取 · internal 恶灵摄取 · element Dark
 
 Deals Dark DMG to enemies multiple times and reduces their ATK.
@@ -169,6 +171,8 @@ Deals Dark DMG to enemies multiple times and reduces their ATK.
 
 ### Shadow Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_509001_9.png" width="48" alt="">
+
 id `509001` · JP 暗影連射 · internal 暗影连射 · element Dark
 
 Fires 3 small shadow orbs at enemies, dealing Dark DMG.
@@ -234,6 +238,8 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
   </details>
 
 ### Ghostfire Orb — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_509017_9.png" width="48" alt="">
 
 id `509017` · JP 幽火の玉 · internal 鬼火 · element Dark
 
@@ -396,6 +402,8 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
 
 ### Sweeping Blows — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_9.png" width="48" alt="">
+
 id `50075003` · JP 大開大合 · internal 大开大合 · element Dark
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -463,6 +471,8 @@ id `50004505`
 
 ### 关卡-沟通-暗 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700109`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -471,6 +481,8 @@ id `700109`
 
 ### 关卡-开心-暗 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700209`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -478,6 +490,8 @@ id `700209`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-暗 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700309`
 
@@ -508,6 +522,8 @@ id `50075002` · element Dark
 ## Traits (fixed for this Kibo)
 
 ### Gloom Aura — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101312` · JP 幽闇のオーラ · internal 幽暗氛围
 

@@ -8,6 +8,8 @@ JP ラディーバ · id `500168` · element Lightning · tier 5 · race Unique,
 
 ## Lightning Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_507001_7.png" width="48" alt="">
+
 id `5070012` · JP 雷弾 · internal 雷弹 · element Lightning
 
 Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
@@ -35,6 +37,8 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 
 ## Explosive Lightning Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_507004_7.png" width="48" alt="">
+
 id `5070013` · JP 爆裂雷弾 · internal 爆裂雷弹 · element Lightning
 
 Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
@@ -61,6 +65,8 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
   </details>
 
 ## Flash of Thunder — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500168_01_7.png" width="48" alt="">
 
 id `50016804` · JP 雷霆の閃撃 · internal 雷霆闪击 · element Lightning
 
@@ -178,6 +184,8 @@ Dashes forward and calls down lightning, dealing Lightning DMG.
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `5102168` · JP 特性 · internal 霆羽
 

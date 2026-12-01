@@ -4,6 +4,8 @@
 
 ## Mind's Eye
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101316` · JP 心眼 · internal 心眼
 
 Increases this Kibo's CRIT DMG by 22%.

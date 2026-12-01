@@ -42,6 +42,8 @@ Home talents: Innate Element Crafter I–III, Elemental Pioneer I–III, Innate 
 
 ### Yellowda's Dash — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500933_01_8.png" width="48" alt="">
+
 id `50093201` · JP イエローダのダッシュ · internal 耶罗冲刺 · element Light
 
 Leaps into the air, charges up, and rushes forward, dealing Light DMG to enemies in its path. Also gains "Spiritlight Flurry", increasing own and partner Light DMG and CRIT DMG for 16s.
@@ -182,6 +184,8 @@ Leaps into the air, charges up, and rushes forward, dealing Light DMG to enemies
 
 ### Light Orb Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_508022_8.png" width="48" alt="">
+
 id `508022` · JP 光体連射 · internal 光体连射 · element Light
 
 Fires 3 bursts of light at enemies, dealing Light DMG.
@@ -230,6 +234,8 @@ Fires 3 bursts of light at enemies, dealing Light DMG.
   </details>
 
 ### Light Orb Follow-Up — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_508011_8.png" width="48" alt="">
 
 id `508011` · JP 光体追撃 · internal 光体追击 · element Light
 
@@ -298,6 +304,8 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 ## Co-op Attack
 
 ### Yellowda's Heavy Strike — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_8.png" width="48" alt="">
 
 id `50093204` · JP イエローダの重撃 · internal 耶罗重击 · element Light
 
@@ -387,6 +395,8 @@ id `50004505`
 
 ### 关卡-沟通-光 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700108`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -395,6 +405,8 @@ id `700108`
 
 ### 关卡-开心-光 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700208`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -402,6 +414,8 @@ id `700208`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-光 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700308`
 
@@ -432,6 +446,8 @@ id `50093203`
 ## Traits (fixed for this Kibo)
 
 ### Knowing Gaze — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101642` · JP 知恵の眼差し · internal 睿智眼神
 

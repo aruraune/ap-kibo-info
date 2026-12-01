@@ -4,6 +4,8 @@
 
 ## Energizing Dust
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101601` · JP 活性燐粉 · internal 活性磷粉
 
 After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7% for 30s. Max 6 stacks.

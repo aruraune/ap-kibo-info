@@ -51,6 +51,8 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 ### Tornado of Crimson Blaze — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500158_02_1.png" width="48" alt="">
+
 id `50015802` · JP 紅蓮の竜巻 · internal 烈火龙卷 · element Fire Attribute
 
 Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
@@ -294,6 +296,8 @@ Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
 
 ### Homing Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
+
 id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire Attribute
 
 Launches a small homing Fireball that deals Fire DMG.
@@ -442,6 +446,8 @@ Launches a small homing Fireball that deals Fire DMG.
   </details>
 
 ### Scattering Fireball — Skill
+
+<img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
 id `501005` · JP 飛散する火球 · internal 飞溅火球 · element Fire Attribute
 
@@ -678,6 +684,8 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
 ### Scarleck's fierce shooting — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
+
 id `50015804` · JP スカーレックの激射 · internal 火烈激射 · element Fire Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -728,6 +736,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Blazing Torrent — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50015805_1.png" width="48" alt="">
 
 id `50015805` · JP 烈焔の奔流 · internal 宠物坐骑技能 · element Fire Attribute
 
@@ -896,6 +906,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -904,6 +916,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -911,6 +925,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -941,6 +957,8 @@ id `50015803`
 ## Traits (fixed for this Kibo)
 
 ### Hawk Eyes — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101220` · JP 鷹の眼 · internal 鹰眼
 

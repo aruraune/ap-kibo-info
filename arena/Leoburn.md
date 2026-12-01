@@ -8,6 +8,8 @@ JP レオバーンド · id `500216` · element Fire Attribute · tier 5 · race
 
 ## Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
+
 id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
 
 Launches a small homing Fireball that deals Fire DMG.
@@ -105,6 +107,8 @@ Launches a small homing Fireball that deals Fire DMG.
 
 ## Explosive Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
+
 id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
 
 Fires a large Fireball at enemies, dealing Fire DMG.
@@ -159,6 +163,8 @@ Fires a large Fireball at enemies, dealing Fire DMG.
   </details>
 
 ## Explosive Claws — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500216_01_1.png" width="48" alt="">
 
 id `50021605` · JP 爆破の爪 · internal 爆破爪 · element Fire Attribute
 
@@ -242,6 +248,8 @@ Attacks enemies for Fire DMG.
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020216` · JP 特性 · internal 烈焰爪
 

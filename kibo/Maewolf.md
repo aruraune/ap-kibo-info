@@ -40,6 +40,8 @@ Home talents: Farming Pioneer I–III
 
 ### Cross Assault — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500601_01_3.png" width="48" alt="">
+
 id `50060103` · JP クロスアサルト · internal 十字强袭 · element Earth
 
 Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 1 Earth Mark. "Laceration": Deals Non-elemental DMG to the target every 1s.
@@ -490,6 +492,8 @@ Attacks enemies for Earth DMG and inflicts "Laceration". Also grants all allies 
 
 ### Rock Slab Combo — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_506083_3.png" width="48" alt="">
+
 id `506083` · JP 岩板連撃 · internal 岩板连环 · element Earth
 
 Repeatedly summons slabs of rock that crush enemies from both sides, dealing Earth DMG on hit.
@@ -585,6 +589,8 @@ Repeatedly summons slabs of rock that crush enemies from both sides, dealing Ear
 
 ### Stone Throw — Skill
 
+<img src="../img/skill/tex_icon_petskill_506005_3.png" width="48" alt="">
+
 id `506051` · JP 投石 · internal 投石 · element Earth
 
 Throws floating rocks, dealing Earth DMG to enemies hit.
@@ -652,6 +658,8 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 ## Co-op Attack
 
 ### Maewolf's Fierce Strike — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_3.png" width="48" alt="">
 
 id `50060101` · JP メーウルフの猛撃 · internal 悍狼猛击 · element Earth
 
@@ -758,6 +766,8 @@ id `50004505`
 
 ### 关卡-沟通-地 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -766,6 +776,8 @@ id `700104`
 
 ### 关卡-开心-地 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700204`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -773,6 +785,8 @@ id `700204`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-地 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700304`
 
@@ -803,6 +817,8 @@ id `50060102`
 ## Traits (fixed for this Kibo)
 
 ### Rending Claws — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101204` · JP 引き裂きの爪 · internal 撕裂之爪
 

@@ -44,6 +44,8 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
 
 ### Power of the Forest — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500209_01_4.png" width="48" alt="">
+
 id `50020701` · JP 森林の力 · internal 林木之力 · element Wood Attribute
 
 Attacks enemies for Wood DMG and increases Wood allies' ATK. Also grants all allies 1 Wood Mark.
@@ -234,6 +236,8 @@ Attacks enemies for Wood DMG and increases Wood allies' ATK. Also grants all all
 
 ### Ground Thorns — Skill
 
+<img src="../img/skill/tex_icon_petskill_505003_4.png" width="48" alt="">
+
 id `505081` · JP 茨の地刺 · internal 荆棘地刺 · element Wood Attribute
 
 Raises thorny vines from the ground, dealing Wood DMG to enemies and inflicting "Laceration". "Laceration": Deals continuous Non-elemental DMG to the target.
@@ -336,6 +340,8 @@ Raises thorny vines from the ground, dealing Wood DMG to enemies and inflicting 
 
 ### Energy Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
+
 id `505131` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
 
 Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
@@ -403,6 +409,8 @@ Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
 ## Co-op Attack
 
 ### Kinoka's Gore — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
 id `50020704` · JP キノカの角突き · internal 棕木顶角 · element Wood Attribute
 
@@ -492,6 +500,8 @@ id `50004505`
 
 ### 关卡-沟通-木 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700107`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -500,6 +510,8 @@ id `700107`
 
 ### 关卡-开心-木 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700207`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -507,6 +519,8 @@ id `700207`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-木 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700307`
 
@@ -537,6 +551,8 @@ id `50020703`
 ## Traits (fixed for this Kibo)
 
 ### Forest Blessing — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101307` · JP 森の祝福 · internal 森林祝福
 

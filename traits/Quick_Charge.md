@@ -4,6 +4,8 @@
 
 ## Quick Charge
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101620` · JP クイックチャージ · internal 快速充电
 
 When gaining a Lightning Mark, increases this Kibo's CRIT Rate by 2.4% (max 3 stacks, lasts 20s).

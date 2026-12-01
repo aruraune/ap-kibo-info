@@ -44,6 +44,8 @@ Home talents: Reliable Light Eater I–III, Forging Pioneer I–III
 
 ### Whirlwind Flurry — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500306_02_2.png" width="48" alt="">
+
 id `50030601` · JP 旋風乱舞 · internal 与风共舞 · element Wind
 
 Continuously pulls in enemies, dealing Wind DMG. On hit, gains "Wind Dance". "Wind Dance": Increases ATK.
@@ -312,6 +314,8 @@ Continuously pulls in enemies, dealing Wind DMG. On hit, gains "Wind Dance". "Wi
 
 ### Whirlwind Array — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_504033_2.png" width="48" alt="">
+
 id `504033` · JP 旋風陣列 · internal 旋风阵列 · element Wind
 
 Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing Wind DMG to enemies.
@@ -390,6 +394,8 @@ Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing
 
 ### Water Shot Volley — Skill
 
+<img src="../img/skill/tex_icon_petskill_502015_6.png" width="48" alt="">
+
 id `502011` · JP 連射水弾 · internal 连射水弹 · element Water Attribute
 
 Fires a Water Orb at enemies, dealing Water DMG.
@@ -458,6 +464,8 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 ### Blazing Tail Strike — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_2.png" width="48" alt="">
+
 id `50030604` · JP 烈尾撃 · internal 烈尾击 · element Wind
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -508,6 +516,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Whirlwind Pull — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50030605_2.png" width="48" alt="">
 
 id `50030607` · JP 旋風牽引 · internal 坐骑技能 · element Wind
 
@@ -618,6 +628,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -625,6 +637,8 @@ id `700103`
 **Cooldown in battle:** 2 s
 
 ### 关卡-开心-风 — world skill: Swift Step
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700203`
 
@@ -634,6 +648,8 @@ id `700203`
 
 ### 关卡-伤心-风 — slot 506
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700303`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -641,6 +657,8 @@ id `700303`
 **Cooldown in battle:** 2 s
 
 ### Water - Puzzle Skill — slot 507
+
+<img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
 id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
 
@@ -668,6 +686,8 @@ Water Element Puzzle Skill
   </details>
 
 ### 关卡-沟通-水 — slot 508
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700102`
 
@@ -698,6 +718,8 @@ id `50030603`
 ## Traits (fixed for this Kibo)
 
 ### Charge Sigil — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101502` · JP チャージの紋様 · internal 聚能花纹
 
@@ -742,6 +764,8 @@ Gaining a Mark restores 1 Energy to this Kibo.
 [other Kibo with this trait](../traits/Charge_Sigil.md)
 
 ### Steel Tail — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101206` · JP 鋼の尾 · internal 钢尾
 

@@ -4,6 +4,8 @@
 
 ## Elemental Affinity
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101103` · JP 元素親和 · internal 元素亲和
 
 Reduces this Kibo's All Elemental DMG taken by 7% and increases this Kibo's All Elemental DMG dealt by 7%.

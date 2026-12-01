@@ -4,6 +4,8 @@
 
 ## Polarizing Hide
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101311` · JP 偏光表皮 · internal 折光表皮
 
 Increases all allies' Light EX DMG by 22%.

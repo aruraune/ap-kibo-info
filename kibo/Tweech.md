@@ -44,6 +44,8 @@ Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition
 
 ### Healing Dust — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500606_01_2.png" width="48" alt="">
+
 id `50060502` · JP 癒しの粉塵 · internal 治愈粉尘 · element Wind
 
 Continuously restores HP to nearby allies.
@@ -167,6 +169,8 @@ Continuously restores HP to nearby allies.
 
 ### Breeze Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_504012_2.png" width="48" alt="">
+
 id `504012` · JP そよ風弾 · internal 小风弹 · element Wind
 
 Fires a wind shot at the target, dealing Wind DMG.
@@ -232,6 +236,8 @@ Fires a wind shot at the target, dealing Wind DMG.
   </details>
 
 ### Wind Blade Expansion — Skill
+
+<img src="../img/skill/tex_icon_petskill_504014_2.png" width="48" alt="">
 
 id `504014` · JP 風刃の拡張 · internal 扩散风刃 · element Wind
 
@@ -300,6 +306,8 @@ Sends a growing wind blade toward the target, dealing Wind DMG.
 ## Co-op Attack
 
 ### Tweech's Ambush — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_2.png" width="48" alt="">
 
 id `50060505` · JP ツイーチの突襲 · internal 啾啾突袭 · element Wind
 
@@ -372,6 +380,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -380,6 +390,8 @@ id `700103`
 
 ### 关卡-开心-风 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700203`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -387,6 +399,8 @@ id `700203`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-风 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700303`
 
@@ -417,6 +431,8 @@ id `50060503`
 ## Traits (fixed for this Kibo)
 
 ### Warm and Cozy — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101402` · JP ぽかぽか · internal 暖绒绒
 

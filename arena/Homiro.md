@@ -8,6 +8,8 @@ JP ホーミーロウ · id `500606` · element Wind · tier 4 · race Unique, F
 
 ## Wind Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_504018_2.png" width="48" alt="">
+
 id `5040012` · JP 風弾 · internal 风弹 · element Wind
 
 Fires 3 Breeze Shots, dealing Wind DMG to enemies.
@@ -34,6 +36,8 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
   </details>
 
 ## Wind Blade — Skill
+
+<img src="../img/skill/tex_icon_petskill_504014_2.png" width="48" alt="">
 
 id `5040013` · JP 風刃 · internal 风刃 · element Wind
 
@@ -62,6 +66,8 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 
 ## Medical Pack — Arena Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500606_01_2.png" width="48" alt="">
+
 id `50060606` · JP 医療小包 · internal 医疗快递 · element Wind
 
 Continuously restores HP to nearby allied Kibo.
@@ -88,6 +94,8 @@ Continuously restores HP to nearby allied Kibo.
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020606` · JP 特性 · internal 信使
 

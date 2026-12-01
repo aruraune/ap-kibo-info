@@ -4,6 +4,8 @@
 
 ## Charge-Storing Core
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101516` · JP 蓄電する芯 · internal 蓄变电芯
 
 After using a Kibo Special Skill, increases Lightning allies' CRIT DMG by 22% for 16s.

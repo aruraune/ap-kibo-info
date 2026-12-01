@@ -44,6 +44,8 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
 
 ### Armored Rush — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500137_01_3.png" width="48" alt="">
+
 id `50013501` · JP 装甲の突進 · internal 护甲冲锋 · element Earth
 
 Increases this Kibo's Break Efficiency and attacks enemies, dealing Earth DMG.
@@ -297,6 +299,8 @@ Increases this Kibo's Break Efficiency and attacks enemies, dealing Earth DMG.
 
 ### Lock Roll — Skill
 
+<img src="../img/skill/tex_icon_petskill_506004_3.png" width="48" alt="">
+
 id `506004` · JP ロックロール · internal 岩石滚撞 · element Earth
 
 Rolls forward and rams enemies, dealing Earth DMG in the area.
@@ -364,6 +368,8 @@ Rolls forward and rams enemies, dealing Earth DMG in the area.
 ## Co-op Attack
 
 ### Bron's Ram — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_3.png" width="48" alt="">
 
 id `50013503` · JP ブロンの体当たり · internal 普隆撞击 · element Earth
 
@@ -470,6 +476,8 @@ id `50004505`
 
 ### 关卡-沟通-地 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -478,6 +486,8 @@ id `700104`
 
 ### 关卡-开心-地 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700204`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -485,6 +495,8 @@ id `700204`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-地 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700304`
 
@@ -515,6 +527,8 @@ id `50013502`
 ## Traits (fixed for this Kibo)
 
 ### Bedrock Armor — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101309` · JP 磐岩の装甲 · internal 磐岩护甲
 

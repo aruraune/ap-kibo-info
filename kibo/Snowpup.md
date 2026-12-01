@@ -40,6 +40,8 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
 
 ### Snow Blade — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500021_02_5.png" width="48" alt="">
+
 id `50002001` · JP スノーブレード · internal 雪横扫 · element Ice
 
 Sweeps the area ahead, dealing Ice DMG to enemies.
@@ -197,6 +199,8 @@ Sweeps the area ahead, dealing Ice DMG to enemies.
 
 ### 3x Ice Pillar — Skill
 
+<img src="../img/skill/tex_icon_petskill_503004_5.png" width="48" alt="">
+
 id `503011` · JP 3連氷柱 · internal 冰锥 · element Ice
 
 Fires multiple Ice Pillars at enemies, dealing Ice DMG on hit.
@@ -245,6 +249,8 @@ Fires multiple Ice Pillars at enemies, dealing Ice DMG on hit.
   </details>
 
 ### Snow Breath — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_503072_5.png" width="48" alt="">
 
 id `503072` · JP スノーブレス · internal 冰雪喷吐 · element Ice
 
@@ -296,6 +302,8 @@ Breathes icy mist at enemies, dealing Ice DMG on hit.
 ## Co-op Attack
 
 ### Snowpup's Ice Pillar — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_5.png" width="48" alt="">
 
 id `50002004` · JP モフンガの氷柱 · internal 雪狼冰刺 · element Ice
 
@@ -385,6 +393,8 @@ id `50004505`
 
 ### 关卡-沟通-冰 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700106`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -410,6 +420,8 @@ id `700106`
 
 ### 关卡-开心-冰 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700206`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -417,6 +429,8 @@ id `700206`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-冰 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700306`
 
@@ -447,6 +461,8 @@ id `50002003`
 ## Traits (fixed for this Kibo)
 
 ### First Strike Fang — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101306` · JP 先制の牙 · internal 先制之牙
 

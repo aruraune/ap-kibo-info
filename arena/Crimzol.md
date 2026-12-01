@@ -8,6 +8,8 @@ JP クリムゾル · id `500140` · element Fire Attribute, Earth · tier 4 · 
 
 ## Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
+
 id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
 
 Launches a small homing Fireball that deals Fire DMG.
@@ -105,6 +107,8 @@ Launches a small homing Fireball that deals Fire DMG.
 
 ## Stone Throw — Skill
 
+<img src="../img/skill/tex_icon_petskill_506005_3.png" width="48" alt="">
+
 id `5060012` · JP 投石 · internal 投石 · element Earth
 
 Throws floating rocks, dealing Earth DMG to enemies hit.
@@ -131,6 +135,8 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
   </details>
 
 ## Flame Crystal Bombardment — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500140_01_1.png" width="48" alt="">
 
 id `50014005` · JP 焔晶爆撃 · internal 炎晶爆袭 · element Fire Attribute
 
@@ -218,6 +224,8 @@ Fires red crystal shards ahead. They explode on landing, dealing Fire DMG. Also 
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020140` · JP 特性 · internal 宝石身躯
 

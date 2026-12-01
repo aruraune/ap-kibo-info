@@ -40,6 +40,8 @@ Home talents: Farming Pioneer I–III
 
 ### Downy Ward — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500358_01_2.png" width="48" alt="">
+
 id `50035801` · JP わた毛の守り · internal 风绒守护 · element Wind
 
 Continuously heals nearby allies and increases their Movement Speed.
@@ -216,6 +218,8 @@ Continuously heals nearby allies and increases their Movement Speed.
 
 ### Wind Pillar Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_504053_2.png" width="48" alt="">
+
 id `504053` · JP 風柱連発 · internal 多重风柱 · element Wind
 
 Conjures successive cyclones, then summons 1 Wind Pillar to deal Wind DMG to enemies.
@@ -298,6 +302,8 @@ Conjures successive cyclones, then summons 1 Wind Pillar to deal Wind DMG to ene
   </details>
 
 ### 3x Leaf Blade — Skill
+
+<img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
 id `505061` · JP 3連葉刃 · internal 多重飞叶 · element Wood Attribute
 
@@ -384,6 +390,8 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 ### Whoappo's Charge — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_2.png" width="48" alt="">
+
 id `50035804` · JP ホワッポの突撃 · internal 绒云冲击 · element Wind
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -434,6 +442,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Wind Ride — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50035805_2.png" width="48" alt="">
 
 id `50035806` · JP ウインドライド · internal 绒绒云-坐骑技能 · element Wind
 
@@ -525,6 +535,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -533,6 +545,8 @@ id `700103`
 
 ### 关卡-开心-风 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700203`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -540,6 +554,8 @@ id `700203`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-风 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700303`
 
@@ -578,6 +594,8 @@ Wood Puzzle Skill
 
 ### 关卡-沟通-木 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700107`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -607,6 +625,8 @@ id `50035803`
 ## Traits (fixed for this Kibo)
 
 ### Warm and Cozy — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101402` · JP ぽかぽか · internal 暖绒绒
 

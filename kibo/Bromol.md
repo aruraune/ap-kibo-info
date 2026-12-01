@@ -44,6 +44,8 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
 
 ### Armored Charge — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500137_01_3.png" width="48" alt="">
+
 id `50013701` · JP 装甲の突撃 · internal 护甲冲锋 · element Earth
 
 Increases this Kibo's Break Efficiency and attacks enemies, dealing Earth DMG. On hit, grants all allies 1 Earth Mark and can attack again.
@@ -544,6 +546,8 @@ Increases this Kibo's Break Efficiency and attacks enemies, dealing Earth DMG. O
 
 ### Earthsplit Spike — Skill
 
+<img src="../img/skill/tex_icon_petskill_506006_3.png" width="48" alt="">
+
 id `506006` · JP 地裂の岩突 · internal 裂地岩突 · element Earth
 
 Raises rocks from the ground, dealing Earth DMG to enemies in a rectangular area ahead.
@@ -592,6 +596,8 @@ Raises rocks from the ground, dealing Earth DMG to enemies in a rectangular area
   </details>
 
 ### Lock Roll — Skill
+
+<img src="../img/skill/tex_icon_petskill_506004_3.png" width="48" alt="">
 
 id `506004` · JP ロックロール · internal 岩石滚撞 · element Earth
 
@@ -660,6 +666,8 @@ Rolls forward and rams enemies, dealing Earth DMG in the area.
 ## Co-op Attack
 
 ### Bromol's body hit — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_3.png" width="48" alt="">
 
 id `50013703` · JP ブローモルの体当たり · internal 磐甲撞击 · element Earth
 
@@ -766,6 +774,8 @@ id `50004505`
 
 ### 关卡-沟通-地 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -774,6 +784,8 @@ id `700104`
 
 ### 关卡-开心-地 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700204`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -781,6 +793,8 @@ id `700204`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-地 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700304`
 
@@ -811,6 +825,8 @@ id `50013702`
 ## Traits (fixed for this Kibo)
 
 ### Bedrock Armor — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101309` · JP 磐岩の装甲 · internal 磐岩护甲
 

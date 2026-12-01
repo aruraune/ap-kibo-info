@@ -4,6 +4,8 @@
 
 ## Inspiring Grain
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101405` · JP 鼓舞の穀粒 · internal 振奋谷粒
 
 When using a Kibo Special Skill, heals this Kibo and partner for 15% of their Max HP and increases CRIT Rate by 4% for 5s.

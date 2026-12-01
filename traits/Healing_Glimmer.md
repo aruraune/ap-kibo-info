@@ -4,6 +4,8 @@
 
 ## Healing Glimmer
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101403` · JP 癒しの微光 · internal 治愈微光
 
 After using a Kibo Special Skill, restores HP equal to 27% of this Kibo's ATK to all allies.

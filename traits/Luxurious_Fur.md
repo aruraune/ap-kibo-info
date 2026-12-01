@@ -4,6 +4,8 @@
 
 ## Luxurious Fur
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101111` · JP 豪奢な毛皮 · internal 华贵皮毛
 
 Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all allies' CRIT DMG by 6.5% and EX CRIT Rate by 6.5% for 15s.

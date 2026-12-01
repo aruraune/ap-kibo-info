@@ -4,6 +4,8 @@
 
 ## Layered Shell
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101109` · JP 積層の角質 · internal 积层角质
 
 While above 80% HP, reduces DMG Taken by 60%.

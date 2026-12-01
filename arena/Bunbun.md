@@ -8,6 +8,8 @@ JP ブルル · id `500091` · element Lightning, Earth · tier 5 · race Unique
 
 ## Rock Spike — Skill
 
+<img src="../img/skill/tex_icon_petskill_506001_3.png" width="48" alt="">
+
 id `5060011` · JP 岩錐 · internal 岩锥 · element Earth
 
 Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
@@ -85,6 +87,8 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
 ## Explosive Lightning Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_507004_7.png" width="48" alt="">
+
 id `5070013` · JP 爆裂雷弾 · internal 爆裂雷弹 · element Lightning
 
 Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
@@ -111,6 +115,8 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
   </details>
 
 ## Headlong Charge — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500025_01_7.png" width="48" alt="">
 
 id `50009105` · JP 猪突猛進 · internal 猪突猛进 · element Lightning
 
@@ -164,6 +170,8 @@ Cloaks itself in lightning and dashes forward, dealing Lightning DMG to enemies.
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020231` · JP 特性 · internal 静电表皮
 

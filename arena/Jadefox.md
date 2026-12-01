@@ -8,6 +8,8 @@ JP 青華の幼狐 · id `500609` · element Fire Attribute, Wind · tier 6 · r
 
 ## Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
+
 id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
 
 Launches a small homing Fireball that deals Fire DMG.
@@ -105,6 +107,8 @@ Launches a small homing Fireball that deals Fire DMG.
 
 ## Wind Blade — Skill
 
+<img src="../img/skill/tex_icon_petskill_504014_2.png" width="48" alt="">
+
 id `5040013` · JP 風刃 · internal 风刃 · element Wind
 
 Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
@@ -131,6 +135,8 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
   </details>
 
 ## Peach Blossom Spiritfire — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500611_01_1.png" width="48" alt="">
 
 id `50060905` · JP 桃華の霊焔 · internal 桃华灵焰 · element Fire Attribute
 
@@ -186,6 +192,8 @@ Gathers flames and deals Fire DMG to enemies. While "Interwoven Bonds" is active
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020609` · JP 特性 · internal 结缘
 

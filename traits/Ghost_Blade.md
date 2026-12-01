@@ -4,6 +4,8 @@
 
 ## Ghost Blade
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101616` · JP 幽剣 · internal 幽剑
 
 Per 1 Mark, increases this Kibo's CRIT DMG by 2.2% (max 10 stacks).

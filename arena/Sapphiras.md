@@ -8,6 +8,8 @@ JP サピーラス · id `500714` · element Ice, Earth · tier 4 · race Unique
 
 ## Ice Pillar — Skill
 
+<img src="../img/skill/tex_icon_petskill_503004_5.png" width="48" alt="">
+
 id `5030012` · JP 氷柱 · internal 冰锥 · element Ice
 
 Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
@@ -35,6 +37,8 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 
 ## Stone Throw — Skill
 
+<img src="../img/skill/tex_icon_petskill_506005_3.png" width="48" alt="">
+
 id `5060012` · JP 投石 · internal 投石 · element Earth
 
 Throws floating rocks, dealing Earth DMG to enemies hit.
@@ -61,6 +65,8 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
   </details>
 
 ## A rotation of Sapphiras — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500715_01_5.png" width="48" alt="">
 
 id `50071404` · JP サピーラスの回旋 · internal 蓝角旋转 · element Ice
 
@@ -154,6 +160,8 @@ Attacks enemies, dealing Ice DMG and inflicting "Freeze". "Freeze": The target c
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020715` · JP 特性 · internal 冰刺护甲
 

@@ -8,6 +8,8 @@ JP ネビュリオン · id `500220` · element Dark, Lightning · tier 9 · rac
 
 ## Dark Star — Skill
 
+<img src="../img/skill/tex_icon_petskill_509001_9.png" width="48" alt="">
+
 id `5090012` · JP 暗星 · internal 暗星 · element Dark
 
 Fires 3 dark stars at enemies, dealing Dark DMG.
@@ -35,6 +37,8 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 
 ## Shadow Might — Skill
 
+<img src="../img/skill/tex_icon_petskill_509002_9.png" width="48" alt="">
+
 id `5090013` · JP 暗影の巨力 · internal 暗影巨力 · element Dark
 
 Fires 1 shadow orb at the enemy, dealing Dark DMG.
@@ -61,6 +65,8 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
   </details>
 
 ## Nebula Burst — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500220_01_9.png" width="48" alt="">
 
 id `50022006` · JP ネビュラバースト · internal 星云冲锋 · element Dark
 
@@ -223,6 +229,8 @@ Fires nebula missiles and summons a dark vortex, repeatedly dealing Dark DMG to 
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `5102220` · JP 特性 · internal 星云身躯
 

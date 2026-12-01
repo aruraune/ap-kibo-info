@@ -26,6 +26,8 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 ### Falling Light — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500753_01_9.png" width="48" alt="">
+
 id `50075301` · JP 滅びゆく光 · internal 流光烬灭 · element Dark
 
 Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incineration". "Incineration": Reduces the target's DEF.
@@ -559,6 +561,8 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
 
 ### Ghostfire Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_509006_9.png" width="48" alt="">
+
 id `509006` · JP 幽火連射 · internal 鬼火连射 · element Dark
 
 Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-Wisp". "Will-o'-the-Wisp": Deals continuous Dark DMG to the target.
@@ -745,6 +749,8 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
 ### Shadow Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_509001_9.png" width="48" alt="">
+
 id `509001` · JP 暗影連射 · internal 暗影连射 · element Dark
 
 Fires 3 small shadow orbs at enemies, dealing Dark DMG.
@@ -812,6 +818,8 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 ## Co-op Attack
 
 ### Starmy of the Perishing Light — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_9.png" width="48" alt="">
 
 id `50075303` · JP 滅びゆく光のスターミィ · internal 烬灭星喵 · element Dark
 
@@ -1225,6 +1233,8 @@ id `50004505`
 
 ### 关卡-沟通-暗 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700109`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -1233,6 +1243,8 @@ id `700109`
 
 ### 关卡-开心-暗 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700209`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -1240,6 +1252,8 @@ id `700209`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-暗 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700309`
 
@@ -1276,6 +1290,8 @@ Fire Puzzle Skill
 
 ### 关卡-沟通-火 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -1305,6 +1321,8 @@ id `50011802`
 ## Traits (fixed for this Kibo)
 
 ### Starlight — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `520181` · JP 星灯り · internal 星光
 

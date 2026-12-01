@@ -43,6 +43,8 @@ Home talents: Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intui
 
 ### Cobaltag rotation — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500715_01_5.png" width="48" alt="">
+
 id `50071501` · JP コボルターグの回旋 · internal 蓝晶旋转 · element Ice
 
 Attacks enemies for Ice DMG and inflicts "Blue Crystal". "Blue Crystal": Reduces the target's ATK.
@@ -287,6 +289,8 @@ Attacks enemies for Ice DMG and inflicts "Blue Crystal". "Blue Crystal": Reduces
 
 ### Ice Pillar Trap — Skill
 
+<img src="../img/skill/tex_icon_petskill_503003_5.png" width="48" alt="">
+
 id `503081` · JP 氷柱トラップ · internal 冰刺陷阱 · element Ice
 
 Suspends several small icicles around the enemy. They linger briefly and deal Ice DMG on hit.
@@ -335,6 +339,8 @@ Suspends several small icicles around the enemy. They linger briefly and deal Ic
   </details>
 
 ### Bouncing Snowball — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_503033_5.png" width="48" alt="">
 
 id `503033` · JP 雪玉跳飛 · internal 雪球弹射 · element Ice
 
@@ -561,6 +567,8 @@ Throws 1 Giant Snowball at the enemy. It bounces on the ground up to 3 times bef
 
 ### Cobaltag's Charge — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_5.png" width="48" alt="">
+
 id `50071503` · JP コボルターグの突撃 · internal 蓝晶突击 · element Ice
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -649,6 +657,8 @@ id `50004505`
 
 ### 关卡-沟通-冰 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700106`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -674,6 +684,8 @@ id `700106`
 
 ### 关卡-开心-冰 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700206`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -681,6 +693,8 @@ id `700206`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-冰 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700306`
 
@@ -719,6 +733,8 @@ Earth Puzzle Skill
 
 ### 关卡-沟通-地 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -748,6 +764,8 @@ id `50071502`
 ## Traits (fixed for this Kibo)
 
 ### Charge Crystal — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101304` · JP チャージ結晶 · internal 蓄能结晶
 

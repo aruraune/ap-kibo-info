@@ -4,6 +4,8 @@
 
 ## Gladiator
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101614` · JP 剣闘士 · internal 角斗者
 
 Increases this Kibo's ATK by 10% when dealing DMG to a boss.

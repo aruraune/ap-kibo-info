@@ -44,6 +44,8 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 ### Great Ape's Scratch — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500131_01_7.png" width="48" alt="">
+
 id `50013101` · JP 大猿のひっかき · internal 环影连击 · element Lightning
 
 Repeatedly attacks enemies, dealing Lightning DMG and increasing this Kibo's CRIT DMG for 16s. Also grants all allies 1 Lightning Mark.
@@ -398,6 +400,8 @@ Repeatedly attacks enemies, dealing Lightning DMG and increasing this Kibo's CRI
 
 ### Thunderstorm — Skill
 
+<img src="../img/skill/tex_icon_petskill_507014_7.png" width="48" alt="">
+
 id `507043` · JP サンダーストーム · internal 雷电风暴 · element Lightning
 
 Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enemies in the area per 1 strike.
@@ -463,6 +467,8 @@ Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enem
   </details>
 
 ### Electric Shock — Skill
+
+<img src="../img/skill/tex_icon_petskill_507011_7.png" width="48" alt="">
 
 id `507021` · JP 電撃 · internal 电击 · element Lightning
 
@@ -532,6 +538,8 @@ Releases Chain Lightning, dealing Lightning DMG to 1 enemy and inflicting "Shock
 
 ### The Thunder Claw of the Gurumonk — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_7.png" width="48" alt="">
+
 id `50013103` · JP グルマンクの雷爪 · internal 环影雷爪 · element Lightning
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -582,6 +590,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Lightning Claw Assault — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50013104_7.png" width="48" alt="">
 
 id `50013105` · JP 雷爪襲撃 · internal 雷爪扑袭 · element Lightning
 
@@ -679,6 +689,8 @@ id `50004505`
 
 ### 关卡-沟通-雷 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700105`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -687,6 +699,8 @@ id `700105`
 
 ### 关卡-开心-雷 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700205`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -694,6 +708,8 @@ id `700205`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-雷 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700305`
 
@@ -724,6 +740,8 @@ id `50013102`
 ## Traits (fixed for this Kibo)
 
 ### Steel Tail — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101206` · JP 鋼の尾 · internal 钢尾
 

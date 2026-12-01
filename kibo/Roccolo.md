@@ -44,6 +44,8 @@ Home talents: Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intui
 
 ### Rock Armor Charge — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500053_02_3.png" width="48" alt="">
+
 id `50005102` · JP 岩甲の突撃 · internal 岩甲突击 · element Earth
 
 Attacks enemies for Earth DMG and increases all allies' DEF.
@@ -230,6 +232,8 @@ Attacks enemies for Earth DMG and increases all allies' DEF.
 
 ### Ground Shake — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_506061_3.png" width="48" alt="">
+
 id `506061` · JP 地揺らし · internal 地震 · element Earth
 
 Creates a wave of stored energy, then releases a shockwave that deals Earth DMG to enemies in range.
@@ -325,6 +329,8 @@ Creates a wave of stored energy, then releases a shockwave that deals Earth DMG 
 
 ### Rock Pillar — Skill
 
+<img src="../img/skill/tex_icon_petskill_506011_3.png" width="48" alt="">
+
 id `506031` · JP 岩柱 · internal 地刺 · element Earth
 
 Uses Rock Pillar Thrust, dealing Earth DMG to enemies in range.
@@ -392,6 +398,8 @@ Uses Rock Pillar Thrust, dealing Earth DMG to enemies in range.
 ## Co-op Attack
 
 ### Roccolo's Heavy Strike — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_3.png" width="48" alt="">
 
 id `50005104` · JP ロッコロの重撃 · internal 岩甲重击 · element Earth
 
@@ -481,6 +489,8 @@ id `50004505`
 
 ### 关卡-沟通-地 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -489,6 +499,8 @@ id `700104`
 
 ### 关卡-开心-地 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700204`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -496,6 +508,8 @@ id `700204`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-地 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700304`
 
@@ -526,6 +540,8 @@ id `50005103`
 ## Traits (fixed for this Kibo)
 
 ### Layered Shell — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101109` · JP 積層の角質 · internal 积层角质
 

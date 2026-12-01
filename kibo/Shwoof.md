@@ -43,6 +43,8 @@ Home talents: Farming Pioneer I–III
 
 ### Cross Claw — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500601_01_3.png" width="48" alt="">
+
 id `50059903` · JP クロス爪撃 · internal 十字爪击 · element Earth
 
 Attacks enemies repeatedly, dealing Earth DMG and inflicting "Laceration". Also grants all allies 1 Earth Mark. "Laceration": Deals Non-elemental DMG to the target every 1s.
@@ -324,6 +326,8 @@ Attacks enemies repeatedly, dealing Earth DMG and inflicting "Laceration". Also 
 
 ### Rock Slab Slam — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_506081_3.png" width="48" alt="">
+
 id `506081` · JP 岩板叩きつけ · internal 岩板砸击 · element Earth
 
 Summons a rock slab to strike enemies, dealing Earth DMG on hit.
@@ -389,6 +393,8 @@ Summons a rock slab to strike enemies, dealing Earth DMG on hit.
   </details>
 
 ### Stone Throw — Skill
+
+<img src="../img/skill/tex_icon_petskill_506005_3.png" width="48" alt="">
 
 id `506051` · JP 投石 · internal 投石 · element Earth
 
@@ -457,6 +463,8 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 ## Co-op Attack
 
 ### Shwoof's Fierce Strike — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_3.png" width="48" alt="">
 
 id `50059901` · JP メーフィの猛撃 · internal 咩嗷猛击 · element Earth
 
@@ -563,6 +571,8 @@ id `50004505`
 
 ### 关卡-沟通-地 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -571,6 +581,8 @@ id `700104`
 
 ### 关卡-开心-地 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700204`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -578,6 +590,8 @@ id `700204`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-地 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700304`
 
@@ -608,6 +622,8 @@ id `50059902`
 ## Traits (fixed for this Kibo)
 
 ### Rending Claws — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101204` · JP 引き裂きの爪 · internal 撕裂之爪
 

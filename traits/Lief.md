@@ -4,6 +4,8 @@
 
 ## Lief
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101318` · JP リィフ · internal 花灵
 
 Reduces this Kibo's CRIT DMG by 10% and increases EX Power for this Kibo and partner by 13%.

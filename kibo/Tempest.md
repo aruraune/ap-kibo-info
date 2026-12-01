@@ -27,6 +27,8 @@ Home talents: Wind Element Expert I–III, Elemental Pioneer I–III, Innate Ele
 
 ### Tempest Gale — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500128_02_2.png" width="48" alt="">
+
 id `50012802` · JP 暴嵐の烈風 · internal 激岚烈风 · element Wind
 
 Conjures a whirlwind that pulls in nearby enemies and deals Wind DMG. Also grants all allies 1 Wind Mark.
@@ -205,6 +207,8 @@ Conjures a whirlwind that pulls in nearby enemies and deals Wind DMG. Also grant
 
 ### Breeze Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_504012_2.png" width="48" alt="">
+
 id `504012` · JP そよ風弾 · internal 小风弹 · element Wind
 
 Fires a wind shot at the target, dealing Wind DMG.
@@ -271,6 +275,8 @@ Fires a wind shot at the target, dealing Wind DMG.
 
 ### Wind Scattershot — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_504066_2.png" width="48" alt="">
+
 id `504066` · JP 風弾の散弾 · internal 风弹散射 · element Wind
 
 Fires 3 Wind Shots, dealing Wind DMG to enemies.
@@ -321,6 +327,8 @@ Fires 3 Wind Shots, dealing Wind DMG to enemies.
 ## Co-op Attack
 
 ### Tempest's Whirlwind — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_2.png" width="48" alt="">
 
 id `50012804` · JP テンペストの旋風 · internal 岚灵旋风 · element Wind
 
@@ -410,6 +418,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -418,6 +428,8 @@ id `700103`
 
 ### 关卡-开心-风 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700203`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -425,6 +437,8 @@ id `700203`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-风 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700303`
 
@@ -455,6 +469,8 @@ id `50012803`
 ## Traits (fixed for this Kibo)
 
 ### Energy Body — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101302` · JP エネルギー体 · internal 能量体
 

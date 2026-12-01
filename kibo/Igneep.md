@@ -50,6 +50,8 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 ### Blazing Stomp — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500039_01_1.png" width="48" alt="">
+
 id `50003801` · JP 火焔の踏破 · internal 火焰踏击 · element Fire Attribute
 
 Attacks enemies and triggers an explosion, dealing Fire DMG. Consumes 1 Fire Mark to deal EX DMG and increase this Kibo's EX Power.
@@ -392,6 +394,8 @@ Attacks enemies and triggers an explosion, dealing Fire DMG. Consumes 1 Fire Mar
 
 ### Blazing Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_501003_1.png" width="48" alt="">
+
 id `501003` · JP 烈火弾 · internal 烈焰弹 · element Fire Attribute
 
 Launches a blazing Fireball at enemies, dealing Fire DMG.
@@ -492,6 +496,8 @@ Launches a blazing Fireball at enemies, dealing Fire DMG.
 
 ### Flame Charge — Skill
 
+<img src="../img/skill/tex_icon_petskill_501010_1.png" width="48" alt="">
+
 id `501010` · JP 火炎の突撃 · internal 火焰冲撞 · element Fire Attribute
 
 Rams forward, dealing Fire DMG to enemies in the area.
@@ -559,6 +565,8 @@ Rams forward, dealing Fire DMG to enemies in the area.
 ## Co-op Attack
 
 ### Igneep's Charge — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
 id `50003804` · JP イグニープの突撃 · internal 火羊冲击 · element Fire Attribute
 
@@ -646,6 +654,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -654,6 +664,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -661,6 +673,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -681,6 +695,8 @@ id `500102`
 *No in-game name or description: the game has no player text for this skill.*
 
 ### Trait — slot 603
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `5102046` · JP 特性 · internal 不稳定态-爆炸
 
@@ -727,6 +743,8 @@ id `50003803`
 ## Traits (fixed for this Kibo)
 
 ### Elemental Horns — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101221` · JP 元素の角 · internal 元素之角
 

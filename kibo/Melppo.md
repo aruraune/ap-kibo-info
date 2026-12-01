@@ -56,6 +56,8 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 ### Blazing Whirlwind — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500158_02_1.png" width="48" alt="">
+
 id `50015702` · JP 烈火の旋風 · internal 焰火旋风 · element Fire Attribute
 
 Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
@@ -299,6 +301,8 @@ Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
 
 ### Scattering Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
+
 id `501005` · JP 飛散する火球 · internal 飞溅火球 · element Fire Attribute
 
 Fires 1 large Fireball from above at the target location. On impact, it scatters 3 small Fireballs backward, dealing Fire DMG.
@@ -534,6 +538,8 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
 ### Melppo's Scattershot — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
+
 id `50015704` · JP メルッポの散弾 · internal 焰火散射 · element Fire Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -637,6 +643,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -645,6 +653,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -652,6 +662,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -682,6 +694,8 @@ id `50015703`
 ## Traits (fixed for this Kibo)
 
 ### Hawk Eyes — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101220` · JP 鷹の眼 · internal 鹰眼
 

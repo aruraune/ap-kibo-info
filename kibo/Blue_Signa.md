@@ -49,6 +49,8 @@ Home talents: Watering Pioneer I–III
 
 ### Wing Dance Spin — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500186_02_6.png" width="48" alt="">
+
 id `50018702` · JP 羽舞の旋撃 · internal 羽舞旋击 · element Water Attribute
 
 Increases this Kibo's Break Efficiency and attacks the enemy, dealing Water DMG.
@@ -329,6 +331,8 @@ Increases this Kibo's Break Efficiency and attacks the enemy, dealing Water DMG.
 
 ### Thunder Bubble Array — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_502103_6.png" width="48" alt="">
+
 id `502103` · JP バブル雷陣 · internal 泡泡雷阵 · element Water Attribute
 
 Spawns several bubbles near enemies for a short time. They explode on hit, dealing Water DMG and reducing ATK.
@@ -397,6 +401,8 @@ Spawns several bubbles near enemies for a short time. They explode on hit, deali
 
 ### Water Jet Blast — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_502052_6.png" width="48" alt="">
+
 id `502051` · JP 水流激射 · internal 激射水流 · element Water Attribute
 
 Fires a powerful jet of water ahead, dealing Water DMG.
@@ -447,6 +453,8 @@ Fires a powerful jet of water ahead, dealing Water DMG.
 ## Co-op Attack
 
 ### Blue Signa's Water-Splitting Blade — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
 id `50018704` · JP ブルーシィグナの断水刃 · internal 蓝羽断水 · element Water Attribute
 
@@ -499,6 +507,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### Water - Puzzle Skill — world skill: Attack
 
+<img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
+
 id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
 
 Water Element Puzzle Skill
@@ -534,6 +544,8 @@ id `50004505`
 
 ### 关卡-沟通-水 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700102`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -542,6 +554,8 @@ id `700102`
 
 ### 关卡-开心-水 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700202`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -549,6 +563,8 @@ id `700202`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-水 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700302`
 
@@ -579,6 +595,8 @@ id `50018703`
 ## Traits (fixed for this Kibo)
 
 ### Water Spray — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101308` · JP 飛び散る水しぶき · internal 水花四溅
 

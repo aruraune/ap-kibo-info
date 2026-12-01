@@ -8,6 +8,8 @@ JP ウッデル · id `500148` · element Wood Attribute · tier 1 · race Fanta
 
 ## Flying Blade — Skill
 
+<img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
+
 id `5050013` · JP 飛刃 · internal 飞叶 · element Wood Attribute
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
@@ -47,6 +49,8 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
   </details>
 
 ## Energy Shot — Skill
+
+<img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
 id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
 
@@ -103,6 +107,8 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 ## Creeping Vines — Arena Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500149_01_4.png" width="48" alt="">
+
 id `50014805` · JP しのびよる蔓 · internal 突袭枝蔓 · element Wood Attribute
 
 Attacks enemies, dealing Wood DMG and inflicting "Bind". "Bind": The target cannot move.
@@ -146,6 +152,8 @@ Attacks enemies, dealing Wood DMG and inflicting "Bind". "Bind": The target cann
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020149` · JP 特性 · internal 能量充盈
 

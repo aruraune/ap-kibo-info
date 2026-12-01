@@ -8,6 +8,8 @@ JP ピアッド · id `500368` · element Wind, Lightning · tier 4 · race Uniq
 
 ## Wind Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_504018_2.png" width="48" alt="">
+
 id `5040012` · JP 風弾 · internal 风弹 · element Wind
 
 Fires 3 Breeze Shots, dealing Wind DMG to enemies.
@@ -35,6 +37,8 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 
 ## Explosive Lightning Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_507004_7.png" width="48" alt="">
+
 id `5070013` · JP 爆裂雷弾 · internal 爆裂雷弹 · element Lightning
 
 Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
@@ -61,6 +65,8 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
   </details>
 
 ## Musical Note Attack — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500370_01_2.png" width="48" alt="">
 
 id `50036804` · JP 音符攻撃 · internal 符之乐声 · element Wind
 
@@ -122,6 +128,8 @@ Plays a tune that restores HP and Energy to allied Kibo on the field.
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020370` · JP 特性 · internal 演奏
 

@@ -8,6 +8,8 @@ JP 蘭香子 · id `198003` · element Dark, Ice · tier 0 · race  · role  · 
 
 ### Bountiful Field — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500537_01_8.png" width="48" alt="">
+
 id `50053701` · JP 豊穣領域 · internal 丰收领域 · element Light
 
 Creates a Bountiful Field that continuously heals all allies and increases their ATK and DEF.
@@ -240,6 +242,8 @@ Creates a Bountiful Field that continuously heals all allies and increases their
 
 ### Windblade Flurry — Skill
 
+<img src="../img/skill/tex_icon_petskill_504005_2.png" width="48" alt="">
+
 id `504005` · JP 風刃連撃 · internal 连续风刃 · element Wind
 
 Fires a series of wind blades at the target, dealing Wind DMG.
@@ -305,6 +309,8 @@ Fires a series of wind blades at the target, dealing Wind DMG.
   </details>
 
 ### Shadow Might — Skill
+
+<img src="../img/skill/tex_icon_petskill_509002_9.png" width="48" alt="">
 
 id `509002` · JP 暗影の巨力 · internal 暗影巨力 · element Dark
 
@@ -374,6 +380,8 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
 ### Power of Plenty — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_8.png" width="48" alt="">
+
 id `50053704` · JP 豊穣の力 · internal 丰收之力 · element Light
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -441,6 +449,8 @@ id `50004505`
 
 ### 关卡-沟通-暗 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700109`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -449,6 +459,8 @@ id `700109`
 
 ### 关卡-开心-暗 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700209`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -456,6 +468,8 @@ id `700209`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-暗 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700309`
 
@@ -493,6 +507,8 @@ Ice Puzzle Skill
   </details>
 
 ### 关卡-沟通-冰 — slot 508
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700106`
 
@@ -540,6 +556,8 @@ id `50053702` · element Light
 ## Traits (fixed for this Kibo)
 
 ### Gloom Aura — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101312` · JP 幽闇のオーラ · internal 幽暗氛围
 

@@ -4,6 +4,8 @@
 
 ## Flammable Body
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101226` · JP 引火体質 · internal 引火体质
 
 Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG equal to 4% of ATK every 1s for 16s.

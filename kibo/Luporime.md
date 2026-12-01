@@ -43,6 +43,8 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
 
 ### Frost Blade — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500021_02_5.png" width="48" alt="">
+
 id `50002201` · JP フロストブレード · internal 霜刃横扫 · element Ice
 
 Attacks enemies in front, dealing Ice DMG.
@@ -246,6 +248,8 @@ Attacks enemies in front, dealing Ice DMG.
 
 ### Ice Blade Slash — Skill
 
+<img src="../img/skill/tex_icon_petskill_503008_5.png" width="48" alt="">
+
 id `503008` · JP 氷刃斬り · internal 冰刃斩 · element Ice
 
 Slashes ahead, dealing Ice DMG to enemies in range.
@@ -311,6 +315,8 @@ Slashes ahead, dealing Ice DMG to enemies in range.
   </details>
 
 ### Ice Pillar Rain — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_503093_5.png" width="48" alt="">
 
 id `503093` · JP 氷柱の雨 · internal 冰锥雨 · element Ice
 
@@ -409,6 +415,8 @@ Creates a field of ice centered on enemies and continuously rains down ice pilla
 
 ### Luporime's Slash — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_5.png" width="48" alt="">
+
 id `50002204` · JP フィンヴォルフの斬撃 · internal 霜刃斩击 · element Ice
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -459,6 +467,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Luporime's Roar — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50002205_5.png" width="48" alt="">
 
 id `50002209` · JP フィンヴォルフの咆哮 · internal 宠物坐骑技能 · element Ice
 
@@ -609,6 +619,8 @@ id `50004505`
 
 ### 关卡-沟通-冰 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700106`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -634,6 +646,8 @@ id `700106`
 
 ### 关卡-开心-冰 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700206`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -641,6 +655,8 @@ id `700206`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-冰 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700306`
 
@@ -671,6 +687,8 @@ id `50002203`
 ## Traits (fixed for this Kibo)
 
 ### First Strike Fang — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101306` · JP 先制の牙 · internal 先制之牙
 

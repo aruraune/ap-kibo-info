@@ -28,6 +28,8 @@ Home talents: Reliable Light Eater I–III, Forging Pioneer I–III, Elemental P
 
 ### Will-o'-the-Wisp Breath — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500321_01_9.png" width="48" alt="">
+
 id `50031901` · JP 鬼火の息 · internal 鬼火吐息 · element Dark
 
 Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency against them.
@@ -277,6 +279,8 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 
 ### Dark Star — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_509020_9.png" width="48" alt="">
+
 id `509020` · JP 暗星 · internal 暗星 · element Dark
 
 Fires 2 dark stars at the enemy, dealing Dark DMG.
@@ -345,6 +349,8 @@ Fires 2 dark stars at the enemy, dealing Dark DMG.
 
 ### Grinmask's Claws — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_9.png" width="48" alt="">
+
 id `50031903` · JP 笑般若の爪 · internal 般若爪 · element Dark
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -412,6 +418,8 @@ id `50004505`
 
 ### 关卡-沟通-暗 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700109`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -420,6 +428,8 @@ id `700109`
 
 ### 关卡-开心-暗 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700209`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -427,6 +437,8 @@ id `700209`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-暗 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700309`
 
@@ -463,6 +475,8 @@ Fire Puzzle Skill
 
 ### 关卡-沟通-火 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -492,6 +506,8 @@ id `50031902`
 ## Traits (fixed for this Kibo)
 
 ### Darkflame Erosion — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101609` · JP 闇炎の侵蝕 · internal 暗焰侵蚀
 

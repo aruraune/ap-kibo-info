@@ -42,6 +42,8 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 ### Shadow Blade — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500816_01_9.png" width="48" alt="">
+
 id `50081501` · JP 暗影の刃 · internal 暗影刀刃 · element Dark, Earth
 
 Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional DMG based on the enemy's missing HP. Can spend 1 Dark Mark to deal EX DMG 1 time.
@@ -667,6 +669,8 @@ Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional 
 
 ### Shadow Might — Skill
 
+<img src="../img/skill/tex_icon_petskill_509002_9.png" width="48" alt="">
+
 id `509002` · JP 暗影の巨力 · internal 暗影巨力 · element Dark
 
 Fires 1 shadow orb at the enemy, dealing Dark DMG.
@@ -732,6 +736,8 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
   </details>
 
 ### Shadow Slash — Skill
+
+<img src="../img/skill/tex_icon_petskill_509003_9.png" width="48" alt="">
 
 id `509003` · JP シャドウスラッシュ · internal 暗影斩 · element Dark
 
@@ -801,6 +807,8 @@ Slashes forward, dealing Dark DMG to enemies ahead.
 
 ### Fearclaw's Slashing — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_9.png" width="48" alt="">
+
 id `50081503` · JP フィアークの斬撃 · internal 幽幽斩击 · element Dark, Earth
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -868,6 +876,8 @@ id `50004505`
 
 ### 关卡-沟通-暗 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700109`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -876,6 +886,8 @@ id `700109`
 
 ### 关卡-开心-暗 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700209`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -883,6 +895,8 @@ id `700209`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-暗 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700309`
 
@@ -921,6 +935,8 @@ Earth Puzzle Skill
 
 ### 关卡-沟通-地 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -950,6 +966,8 @@ id `50081502` · element Dark, Earth
 ## Traits (fixed for this Kibo)
 
 ### Overflowing Edge — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101208` · JP 溢れる鋒芒 · internal 锋芒毕露
 

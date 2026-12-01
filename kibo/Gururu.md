@@ -43,6 +43,8 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 ### Grrrr... — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500213_01_9.png" width="48" alt="">
+
 id `50021301` · JP グルルルル · internal 菇噜噜噜 · element Dark
 
 Deals Dark DMG to nearby enemies, reducing their Movement Speed and increasing their Dark DMG Taken.
@@ -272,6 +274,8 @@ Deals Dark DMG to nearby enemies, reducing their Movement Speed and increasing t
 
 ### Shadow Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_509001_9.png" width="48" alt="">
+
 id `509001` · JP 暗影連射 · internal 暗影连射 · element Dark
 
 Fires 3 small shadow orbs at enemies, dealing Dark DMG.
@@ -340,6 +344,8 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
 ### Gururu's Headbutt — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_9.png" width="48" alt="">
+
 id `50021304` · JP グルルの頭突き · internal 菇噜头槌 · element Dark
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -407,6 +413,8 @@ id `50004505`
 
 ### 关卡-沟通-暗 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700109`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -415,6 +423,8 @@ id `700109`
 
 ### 关卡-开心-暗 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700209`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -422,6 +432,8 @@ id `700209`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-暗 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700309`
 
@@ -452,6 +464,8 @@ id `50021303`
 ## Traits (fixed for this Kibo)
 
 ### Gloom Aura — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101312` · JP 幽闇のオーラ · internal 幽暗氛围
 

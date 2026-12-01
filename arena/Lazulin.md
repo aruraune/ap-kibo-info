@@ -8,6 +8,8 @@ JP ラズリン · id `500110` · element Water Attribute, Wood Attribute · tie
 
 ## Water Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_502015_6.png" width="48" alt="">
+
 id `5020012` · JP 水弾 · internal 水弹 · element Water Attribute
 
 Fires a Water Orb at enemies, dealing Water DMG.
@@ -34,6 +36,8 @@ Fires a Water Orb at enemies, dealing Water DMG.
   </details>
 
 ## Energy Shot — Skill
+
+<img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
 id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
 
@@ -89,6 +93,8 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
   </details>
 
 ## Spirit Dragon's Whirlpool — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500026_02_6.png" width="48" alt="">
 
 id `50011005` · JP 霊竜の渦巻き · internal 灵龙漩水 · element Water Attribute
 
@@ -235,6 +241,8 @@ Attacks enemies for Water DMG and increases their Water DMG Taken. This Kibo Spe
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020026` · JP 特性 · internal 碧羽
 

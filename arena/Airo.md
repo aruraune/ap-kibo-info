@@ -8,6 +8,8 @@ JP アイロ · id `500040` · element Earth · tier 5 · race Unique, Scale · 
 
 ## Rock Spike — Skill
 
+<img src="../img/skill/tex_icon_petskill_506001_3.png" width="48" alt="">
+
 id `5060011` · JP 岩錐 · internal 岩锥 · element Earth
 
 Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
@@ -85,6 +87,8 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
 ## Stone Throw — Skill
 
+<img src="../img/skill/tex_icon_petskill_506005_3.png" width="48" alt="">
+
 id `5060012` · JP 投石 · internal 投石 · element Earth
 
 Throws floating rocks, dealing Earth DMG to enemies hit.
@@ -112,6 +116,8 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 ## Tail Smash — Arena Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500042_02_3.png" width="48" alt="">
+
 id `50004005` · JP テイルスマッシュ · internal 尾锤击 · element Earth
 
 Slams the target area, dealing Earth DMG to nearby enemies.
@@ -138,6 +144,8 @@ Slams the target area, dealing Earth DMG to nearby enemies.
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020042` · JP 特性 · internal 重锤
 

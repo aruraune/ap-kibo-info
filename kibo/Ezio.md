@@ -12,6 +12,8 @@ JP エツィオ · id `500636` · element Fire Attribute, Earth · tier 0 · rac
 
 ### 阿比-大招 — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500026_02_6.png" width="48" alt="">
+
 id `50026401` · element Water Attribute
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -384,6 +386,8 @@ id `50026401` · element Water Attribute
 
 ### Bubble Attack — Skill
 
+<img src="../img/skill/tex_icon_petskill_502007_6.png" width="48" alt="">
+
 id `502007` · JP バブルアタック · internal 泡泡攻击 · element Water Attribute
 
 Fires a bubble at the target, dealing Water DMG.
@@ -431,6 +435,8 @@ Fires a bubble at the target, dealing Water DMG.
   </details>
 
 ### Water Shot Blast — Skill
+
+<img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
 id `502003` · JP 水弾ブラスト · internal 爆裂水球 · element Water Attribute
 
@@ -518,6 +524,8 @@ Fires a homing water orb at the target. It explodes on hit, dealing Water DMG to
 ## Co-op Attack
 
 ### 阿比-合击技能 — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
 id `50026403` · element Water Attribute
 
@@ -652,6 +660,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -660,6 +670,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -667,6 +679,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -704,6 +718,8 @@ Earth Puzzle Skill
   </details>
 
 ### 关卡-沟通-地 — slot 508
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700104`
 

@@ -4,6 +4,8 @@
 
 ## Expert Hunter
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101305` · JP 熟練ハンター · internal 资深猎手
 
 Increases this Kibo's ATK by 15% when attacking a Broken enemy.

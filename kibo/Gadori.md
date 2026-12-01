@@ -43,6 +43,8 @@ Home talents: Logging Pioneer I–III, Logging Intuition I–III, Reliable Light
 
 ### Protective Power — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500134_02_3.png" width="48" alt="">
+
 id `50013302` · JP 守護の力 · internal 援护之助 · element Earth
 
 Creates a field that increases DEF for allies in range. Grants all allies 1 Earth Mark.
@@ -233,6 +235,8 @@ Creates a field that increases DEF for allies in range. Grants all allies 1 Eart
 
 ### Stone Throw — Skill
 
+<img src="../img/skill/tex_icon_petskill_506005_3.png" width="48" alt="">
+
 id `506051` · JP 投石 · internal 投石 · element Earth
 
 Throws floating rocks, dealing Earth DMG to enemies hit.
@@ -298,6 +302,8 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
   </details>
 
 ### Ground Shake — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_506061_3.png" width="48" alt="">
 
 id `506061` · JP 地揺らし · internal 地震 · element Earth
 
@@ -396,6 +402,8 @@ Creates a wave of stored energy, then releases a shockwave that deals Earth DMG 
 
 ### Gadori's Charge — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_3.png" width="48" alt="">
+
 id `50013304` · JP ガドリの突進 · internal 加多冲撞 · element Earth
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -484,6 +492,8 @@ id `50004505`
 
 ### 关卡-沟通-地 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -492,6 +502,8 @@ id `700104`
 
 ### 关卡-开心-地 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700204`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -499,6 +511,8 @@ id `700204`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-地 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700304`
 
@@ -529,6 +543,8 @@ id `50013303`
 ## Traits (fixed for this Kibo)
 
 ### Thick Fur — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101105` · JP 厚い毛皮 · internal 厚实毛发
 

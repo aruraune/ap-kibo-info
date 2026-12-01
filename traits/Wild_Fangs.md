@@ -4,6 +4,8 @@
 
 ## Wild Fangs
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101211` · JP 野生の牙 · internal 獠牙
 
 Increases CRIT DMG by 32% when dealing DMG to Broken enemies.

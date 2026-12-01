@@ -8,6 +8,8 @@ JP アマルテイア · id `500364` · element Water Attribute, Light · tier 8
 
 ## Water Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_502015_6.png" width="48" alt="">
+
 id `5020012` · JP 水弾 · internal 水弹 · element Water Attribute
 
 Fires a Water Orb at enemies, dealing Water DMG.
@@ -35,6 +37,8 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 ## Water Bomb — Skill
 
+<img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
+
 id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
 
 Fires a large water ball at enemies, dealing Water DMG.
@@ -61,6 +65,8 @@ Fires a large water ball at enemies, dealing Water DMG.
   </details>
 
 ## Radiant Nectar — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500364_01_6.png" width="48" alt="">
 
 id `50036405` · JP 輝光の甘露 · internal 辉光甘泉 · element Water Attribute
 
@@ -135,6 +141,8 @@ Restores Energy to allied Kibo and increases the Water and Light DMG of allied K
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020364` · JP 特性 · internal 灵息
 

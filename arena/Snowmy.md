@@ -8,6 +8,8 @@ JP スノウミー · id `500080` · element Ice · tier 6 · race Fantasy, Spir
 
 ## Ice Pillar — Skill
 
+<img src="../img/skill/tex_icon_petskill_503004_5.png" width="48" alt="">
+
 id `5030012` · JP 氷柱 · internal 冰锥 · element Ice
 
 Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
@@ -35,6 +37,8 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 
 ## Ice Spear — Skill
 
+<img src="../img/skill/tex_icon_petskill_503007_5.png" width="48" alt="">
+
 id `5030013` · JP 氷の槍 · internal 冰矛 · element Ice
 
 Fires an Ice Spear at enemies, dealing Ice DMG on hit.
@@ -61,6 +65,8 @@ Fires an Ice Spear at enemies, dealing Ice DMG on hit.
   </details>
 
 ## Curse of Snow — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500081_01_5.png" width="48" alt="">
 
 id `50008005` · JP 雪の呪い · internal 雪咒 · element Ice
 
@@ -114,6 +120,8 @@ Rains 4 ice spears on the target in succession, dealing Ice DMG.
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020081` · JP 特性 · internal 碎冰
 

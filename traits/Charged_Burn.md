@@ -4,6 +4,8 @@
 
 ## Charged Burn
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `520168` · JP チャージ燃焼 · internal 蓄力燃烧
 
 20s after combat starts, gains "Low Heat", increasing CRIT Rate by 5%. At 40s, gains "High Heat", raising that CRIT Rate bonus to 10%.

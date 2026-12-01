@@ -40,6 +40,8 @@ Home talents: Farming Pioneer I–III
 
 ### Selected Wheat Seeds — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500421_01_4.png" width="48" alt="">
+
 id `50042001` · JP 厳選された麦の種 · internal 精选麦种 · element Wood Attribute
 
 Fires 3 wheat seeds. Allies who pick them up recover Energy and HP.
@@ -192,6 +194,8 @@ Fires 3 wheat seeds. Allies who pick them up recover Energy and HP.
 
 ### Seed Burst — Skill
 
+<img src="../img/skill/tex_icon_petskill_505004_4.png" width="48" alt="">
+
 id `505031` · JP 種バースト · internal 种子连射 · element Wood Attribute
 
 Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
@@ -257,6 +261,8 @@ Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
   </details>
 
 ### Rockfall Rain — Skill
+
+<img src="../img/skill/tex_icon_petskill_506007_3.png" width="48" alt="">
 
 id `506022` · JP 落石の雨 · internal 落石雨 · element Earth
 
@@ -325,6 +331,8 @@ Summons 3 falling rocks above the target location, dealing Earth DMG to enemies.
 ## Co-op Attack
 
 ### Grenard's Heavy Blow — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
 id `50042003` · JP グレナードの重撃 · internal 粒粒重击 · element Wood Attribute
 
@@ -414,6 +422,8 @@ id `50004505`
 
 ### 关卡-沟通-木 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700107`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -422,6 +432,8 @@ id `700107`
 
 ### 关卡-开心-木 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700207`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -429,6 +441,8 @@ id `700207`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-木 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700307`
 
@@ -467,6 +481,8 @@ Earth Puzzle Skill
 
 ### 关卡-沟通-地 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -496,6 +512,8 @@ id `50042002`
 ## Traits (fixed for this Kibo)
 
 ### Inspiring Grain — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101405` · JP 鼓舞の穀粒 · internal 振奋谷粒
 

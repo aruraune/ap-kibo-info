@@ -41,6 +41,8 @@ Home talents: Lightning Element Master I–III, Elemental Pioneer I–III, Innat
 
 ### Larappo's Seed — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500820_01_7.png" width="48" alt="">
+
 id `50082001` · JP ララッポの種 · internal 雷云种子 · element Lightning
 
 Deals continuous Lightning DMG to enemies and increases their Lightning DMG Taken.
@@ -229,6 +231,8 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
 
 ### 3x Lightning Bolt — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_507042_7.png" width="48" alt="">
+
 id `507042` · JP 3連落雷 · internal 滚滚落雷 · element Lightning
 
 Calls down 3 lightning bolts in succession ahead, dealing Lightning DMG to enemies in range per 1 bolt.
@@ -311,6 +315,8 @@ Calls down 3 lightning bolts in succession ahead, dealing Lightning DMG to enemi
   </details>
 
 ### Electric Lightning Spear — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_507052_7.png" width="48" alt="">
 
 id `507052` · JP 射電の雷槍 · internal 射电雷矛 · element Lightning
 
@@ -426,6 +432,8 @@ Throws 1 lightning spear at enemies. It deals Lightning DMG on hit and sticks in
 
 ### Larappo's Strike — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_7.png" width="48" alt="">
+
 id `50082004` · JP ララッポの打撃 · internal 雷云打击 · element Lightning
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -476,6 +484,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Roaring Thunderbolt — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50082007_7.png" width="48" alt="">
 
 id `50082007` · JP 落雷轟撃 · internal 落雷轰击 · element Lightning
 
@@ -571,6 +581,8 @@ id `50004505`
 
 ### 关卡-沟通-雷 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700105`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -579,6 +591,8 @@ id `700105`
 
 ### 关卡-开心-雷 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700205`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -586,6 +600,8 @@ id `700205`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-雷 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700305`
 
@@ -616,6 +632,8 @@ id `50082003`
 ## Traits (fixed for this Kibo)
 
 ### Charge-Storing Core — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101516` · JP 蓄電する芯 · internal 蓄变电芯
 

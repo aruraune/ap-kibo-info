@@ -47,6 +47,8 @@ Home talents: Logging Pioneer I–III, Logging Intuition I–III, Reliable Light
 
 ### Tail Smash — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500042_02_3.png" width="48" alt="">
+
 id `50004002` · JP テイルスマッシュ · internal 尾锤击 · element Earth
 
 Slams the target area, dealing Earth DMG to nearby enemies.
@@ -187,6 +189,8 @@ Slams the target area, dealing Earth DMG to nearby enemies.
 
 ### Lock Roll — Skill
 
+<img src="../img/skill/tex_icon_petskill_506004_3.png" width="48" alt="">
+
 id `506004` · JP ロックロール · internal 岩石滚撞 · element Earth
 
 Rolls forward and rams enemies, dealing Earth DMG in the area.
@@ -252,6 +256,8 @@ Rolls forward and rams enemies, dealing Earth DMG in the area.
   </details>
 
 ### Rock Spike — Skill
+
+<img src="../img/skill/tex_icon_petskill_506001_3.png" width="48" alt="">
 
 id `506001` · JP 岩錐 · internal 岩锥 · element Earth
 
@@ -320,6 +326,8 @@ Fires a Rock Spike at the target, dealing Earth DMG.
 ## Co-op Attack
 
 ### Airo's Ram — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_3.png" width="48" alt="">
 
 id `50004004` · JP アイロの体当たり · internal 铁球冲撞 · element Earth
 
@@ -409,6 +417,8 @@ id `50004505`
 
 ### 关卡-沟通-地 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -417,6 +427,8 @@ id `700104`
 
 ### 关卡-开心-地 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700204`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -424,6 +436,8 @@ id `700204`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-地 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700304`
 
@@ -454,6 +468,8 @@ id `50004003`
 ## Traits (fixed for this Kibo)
 
 ### Expert Hunter — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101305` · JP 熟練ハンター · internal 资深猎手
 

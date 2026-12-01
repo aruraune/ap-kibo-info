@@ -38,6 +38,8 @@ Home talents: Reliable Light Eater I–III, Forging Pioneer I–III, Elemental P
 
 ### Hellfire Burst — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500321_01_9.png" width="48" alt="">
+
 id `50032001` · JP 獄炎爆発 · internal 狱火爆发 · element Dark
 
 Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency against them.
@@ -333,6 +335,8 @@ Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency ag
 
 ### Charged Dark Star — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_509021_9.png" width="48" alt="">
+
 id `509021` · JP チャージ暗星 · internal 蓄能暗星 · element Dark
 
 Fires 3 Dark Stars at enemies, dealing Dark DMG. Every 4 uses of this skill, fires 1 additional Charged Dark Star. It explodes and scatters several Dark Stars, dealing Dark DMG to enemies.
@@ -567,6 +571,8 @@ Fires 3 Dark Stars at enemies, dealing Dark DMG. Every 4 uses of this skill, fir
 
 ### Darkness Laser — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_509028_9.png" width="48" alt="">
+
 id `509026` · JP 暗黒レーザー · internal 黑暗射线 · element Dark
 
 Fires a Dark Laser ahead, dealing continuous Dark DMG.
@@ -635,6 +641,8 @@ Fires a Dark Laser ahead, dealing continuous Dark DMG.
 
 ### Wrathmask's Claws — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_9.png" width="48" alt="">
+
 id `50032003` · JP 憤怨坊の爪 · internal 嗔怨爪 · element Dark
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -702,6 +710,8 @@ id `50004505`
 
 ### 关卡-沟通-暗 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700109`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -710,6 +720,8 @@ id `700109`
 
 ### 关卡-开心-暗 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700209`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -717,6 +729,8 @@ id `700209`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-暗 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700309`
 
@@ -753,6 +767,8 @@ Fire Puzzle Skill
 
 ### 关卡-沟通-火 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -782,6 +798,8 @@ id `50032002`
 ## Traits (fixed for this Kibo)
 
 ### Darkflame Erosion — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101609` · JP 闇炎の侵蝕 · internal 暗焰侵蚀
 

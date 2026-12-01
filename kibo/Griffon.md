@@ -27,6 +27,8 @@ Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition
 
 ### Storm Feather — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500054_01_2.png" width="48" alt="">
+
 id `50005504` · JP 暴風の羽 · internal 暴风翎羽 · element Wind
 
 Attacks enemies, dealing Wind DMG and increasing CRIT Rate for this Kibo and partner.
@@ -263,6 +265,8 @@ Attacks enemies, dealing Wind DMG and increasing CRIT Rate for this Kibo and par
 
 ### Whirlwind Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_504032_2.png" width="48" alt="">
+
 id `504032` · JP 旋風連射 · internal 旋风连射 · element Wind
 
 Summons 3 tornadoes that circle around self, dealing Wind DMG to enemies.
@@ -330,6 +334,8 @@ Summons 3 tornadoes that circle around self, dealing Wind DMG to enemies.
   </details>
 
 ### Moving Wind Blade — Skill
+
+<img src="../img/skill/tex_icon_petskill_504014_2.png" width="48" alt="">
 
 id `504071` · JP 移動風刃 · internal 风刃 · element Wind
 
@@ -415,6 +421,8 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 ## Co-op Attack
 
 ### Piercing Feather — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_2.png" width="48" alt="">
 
 id `50005502` · JP 穿刺の羽 · internal 穿刺翎羽 · element Wind
 
@@ -533,6 +541,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -541,6 +551,8 @@ id `700103`
 
 ### 关卡-开心-风 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700203`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -548,6 +560,8 @@ id `700203`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-风 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700303`
 
@@ -586,6 +600,8 @@ Light Puzzle Skill
 
 ### 关卡-沟通-光 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700108`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -615,6 +631,8 @@ id `50005503`
 ## Traits (fixed for this Kibo)
 
 ### Lord of the Skies — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101617` · JP 天空の領主 · internal 天空领主
 

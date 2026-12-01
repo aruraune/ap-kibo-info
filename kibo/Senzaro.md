@@ -50,6 +50,8 @@ Home talents: Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intui
 
 ### Armor-Piercing Charge — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500053_02_3.png" width="48" alt="">
+
 id `50005202` · JP 貫甲の突撃 · internal 穿甲突击 · element Earth
 
 Attacks enemies for Earth DMG and increases all allies' DEF.
@@ -236,6 +238,8 @@ Attacks enemies for Earth DMG and increases all allies' DEF.
 
 ### Multiple Ground Shakes — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_506062_3.png" width="48" alt="">
+
 id `506062` · JP 多重地揺らし · internal 多重地震 · element Earth
 
 Generates waves to build up power, then releases a series of shockwaves that hit enemies in the area 6 times for Earth DMG.
@@ -331,6 +335,8 @@ Generates waves to build up power, then releases a series of shockwaves that hit
 
 ### Multi Rock Pillar — Skill
 
+<img src="../img/skill/tex_icon_petskill_506012_3.png" width="48" alt="">
+
 id `506032` · JP 多重岩柱 · internal 多重地刺 · element Earth
 
 Uses Rock Pillar Thrust 3 times in succession, dealing Earth DMG to enemies in range.
@@ -398,6 +404,8 @@ Uses Rock Pillar Thrust 3 times in succession, dealing Earth DMG to enemies in r
 ## Co-op Attack
 
 ### Senzaro's Charge — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_3.png" width="48" alt="">
 
 id `50005204` · JP センザロの突撃 · internal 穿甲冲击 · element Earth
 
@@ -487,6 +495,8 @@ id `50004505`
 
 ### 关卡-沟通-地 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -495,6 +505,8 @@ id `700104`
 
 ### 关卡-开心-地 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700204`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -502,6 +514,8 @@ id `700204`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-地 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700304`
 
@@ -532,6 +546,8 @@ id `50005203`
 ## Traits (fixed for this Kibo)
 
 ### Layered Shell — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101109` · JP 積層の角質 · internal 积层角质
 

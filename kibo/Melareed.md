@@ -40,6 +40,8 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 ### Blazing Claws — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500216_01_1.png" width="48" alt="">
+
 id `50021501` · JP 爆燃の爪 · internal 爆燃爪 · element Fire Attribute
 
 Attacks enemies for Fire DMG.
@@ -213,6 +215,8 @@ Attacks enemies for Fire DMG.
 ## Skills
 
 ### Scattering Fireball — Skill
+
+<img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
 id `501005` · JP 飛散する火球 · internal 飞溅火球 · element Fire Attribute
 
@@ -447,6 +451,8 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
 ### Blazing Explosion — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_501012_1.png" width="48" alt="">
+
 id `501012` · JP 烈火爆発 · internal 烈焰爆发 · element Fire Attribute
 
 Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
@@ -616,6 +622,8 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
 ### Melareed's Fierce Strike — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
+
 id `50021504` · JP メラリードの猛撃 · internal 炎豹猛击 · element Fire Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -719,6 +727,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -727,6 +737,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -734,6 +746,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -764,6 +778,8 @@ id `50021503`
 ## Traits (fixed for this Kibo)
 
 ### Flammable Body — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101226` · JP 引火体質 · internal 引火体质
 

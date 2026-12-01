@@ -8,6 +8,8 @@ JP ハイディ · id `500544` · element Wind, Light · tier 6 · race Unique, 
 
 ## Wind Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_504018_2.png" width="48" alt="">
+
 id `5040012` · JP 風弾 · internal 风弹 · element Wind
 
 Fires 3 Breeze Shots, dealing Wind DMG to enemies.
@@ -35,6 +37,8 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 
 ## Light Orb Follow-Up — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_508011_8.png" width="48" alt="">
+
 id `5080013` · JP 光体追撃 · internal 光体追击 · element Light
 
 Fires a homing light orb at the enemy, dealing Light DMG.
@@ -61,6 +65,8 @@ Fires a homing light orb at the enemy, dealing Light DMG.
   </details>
 
 ## Wing Attack — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500544_01_2.png" width="48" alt="">
 
 id `50054404` · JP 翼の攻撃 · internal 羽翼攻击 · element Wind
 
@@ -135,6 +141,8 @@ Fires feathers ahead, dealing Wind DMG and restoring this Kibo's Energy.
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020056` · JP 特性 · internal 狂风不息
 

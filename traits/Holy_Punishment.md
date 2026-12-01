@@ -4,6 +4,8 @@
 
 ## Holy Punishment
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `520171` · JP 聖なる懲戒 · internal 神圣惩戒
 
 Enemies hit by its Kibo Special Skill take 1.4% more Light DMG for 24s. Max 10 stacks.

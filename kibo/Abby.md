@@ -12,6 +12,8 @@ JP アビィ · id `500264` · element Water Attribute, Wood Attribute · tier 0
 
 ### 阿比-大招 — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500026_02_6.png" width="48" alt="">
+
 id `50026401` · element Water Attribute
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -384,6 +386,8 @@ id `50026401` · element Water Attribute
 
 ### Water Pillar Chain — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_502074_6.png" width="48" alt="">
+
 id `502074` · JP 水柱連環 · internal 连环水柱 · element Water Attribute
 
 Repeatedly raises Water Pillars near enemies for a short time, dealing Water DMG.
@@ -432,6 +436,8 @@ Repeatedly raises Water Pillars near enemies for a short time, dealing Water DMG
   </details>
 
 ### Rapid Water Shots — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_502032_6.png" width="48" alt="">
 
 id `502032` · JP 水弾速射 · internal 水弹速射 · element Water Attribute
 
@@ -500,6 +506,8 @@ Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 ## Co-op Attack
 
 ### 阿比-合击技能 — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
 id `50026403` · element Water Attribute
 
@@ -599,6 +607,8 @@ id `50026403` · element Water Attribute
 
 ### Water - Puzzle Skill — world skill: Attack
 
+<img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
+
 id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
 
 Water Element Puzzle Skill
@@ -634,6 +644,8 @@ id `50004505`
 
 ### 关卡-沟通-水 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700102`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -642,6 +654,8 @@ id `700102`
 
 ### 关卡-开心-水 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700202`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -649,6 +663,8 @@ id `700202`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-水 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700302`
 
@@ -686,6 +702,8 @@ Wood Puzzle Skill
   </details>
 
 ### 关卡-沟通-木 — slot 508
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700107`
 

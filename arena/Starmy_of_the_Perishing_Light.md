@@ -8,6 +8,8 @@ JP 滅びゆく光のスターミィ · id `500753` · element Dark, Fire Attrib
 
 ## Dark Star — Skill
 
+<img src="../img/skill/tex_icon_petskill_509001_9.png" width="48" alt="">
+
 id `5090012` · JP 暗星 · internal 暗星 · element Dark
 
 Fires 3 dark stars at enemies, dealing Dark DMG.
@@ -34,6 +36,8 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
   </details>
 
 ## Explosive Fireball — Skill
+
+<img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
 id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
 
@@ -89,6 +93,8 @@ Fires a large Fireball at enemies, dealing Fire DMG.
   </details>
 
 ## Falling Light — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500753_01_9.png" width="48" alt="">
 
 id `50075304` · JP 滅びゆく光 · internal 流光烬灭 · element Dark
 
@@ -182,6 +188,8 @@ Fires a barrage of starlight projectiles, dealing Dark DMG to enemies. Deals add
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020753` · JP 特性 · internal 星落
 

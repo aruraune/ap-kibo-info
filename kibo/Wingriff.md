@@ -27,6 +27,8 @@ Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition
 
 ### Gale's Sacred Feather — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500054_01_2.png" width="48" alt="">
+
 id `50005601` · JP 疾風の聖羽 · internal 疾风圣羽 · element Wind
 
 Attacks enemies for Wind DMG and increases this Kibo's and partner CRIT Rate. After a short time, the feathers explode, dealing additional Wind DMG.
@@ -261,6 +263,8 @@ Attacks enemies for Wind DMG and increases this Kibo's and partner CRIT Rate. Af
 
 ### Whirlwind Array — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_504033_2.png" width="48" alt="">
+
 id `504033` · JP 旋風陣列 · internal 旋风阵列 · element Wind
 
 Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing Wind DMG to enemies.
@@ -338,6 +342,8 @@ Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing
   </details>
 
 ### Moving Wind Blade — Skill
+
+<img src="../img/skill/tex_icon_petskill_504014_2.png" width="48" alt="">
 
 id `504071` · JP 移動風刃 · internal 风刃 · element Wind
 
@@ -424,6 +430,8 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 
 ### Windwing Assault — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_2.png" width="48" alt="">
+
 id `50005603` · JP 風翼の猛撃 · internal 风翼猛击 · element Wind
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -491,6 +499,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Thousand-Feather Gale — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50005604_2.png" width="48" alt="">
 
 id `50005605` · JP 千羽の風襲 · internal 千羽风袭 · element Wind
 
@@ -648,6 +658,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -656,6 +668,8 @@ id `700103`
 
 ### 关卡-开心-风 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700203`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -663,6 +677,8 @@ id `700203`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-风 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700303`
 
@@ -701,6 +717,8 @@ Light Puzzle Skill
 
 ### 关卡-沟通-光 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700108`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -731,6 +749,8 @@ id `50005602`
 
 ### Lord of the Skies — Trait
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101617` · JP 天空の領主 · internal 天空领主
 
 When using a Kibo Special Skill, increases this Kibo's DEF Penetration by 18% for 16s.
@@ -757,6 +777,8 @@ When using a Kibo Special Skill, increases this Kibo's DEF Penetration by 18% fo
 [other Kibo with this trait](../traits/Lord_of_the_Skies.md)
 
 ### Wind Pressure — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101322` · JP 風圧 · internal 风压
 

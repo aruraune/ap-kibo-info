@@ -8,6 +8,8 @@ JP フィアラーガ · id `500813` · element Fire Attribute, Earth · tier 5 
 
 ## Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
+
 id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
 
 Launches a small homing Fireball that deals Fire DMG.
@@ -105,6 +107,8 @@ Launches a small homing Fireball that deals Fire DMG.
 
 ## Stone Throw — Skill
 
+<img src="../img/skill/tex_icon_petskill_506005_3.png" width="48" alt="">
+
 id `5060012` · JP 投石 · internal 投石 · element Earth
 
 Throws floating rocks, dealing Earth DMG to enemies hit.
@@ -131,6 +135,8 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
   </details>
 
 ## Blazing Onslaught — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500814_01_1.png" width="48" alt="">
 
 id `50081305` · JP 烈火の猛進撃 · internal 烈火奔袭 · element Fire Attribute, Earth
 
@@ -229,6 +235,8 @@ Rolls into enemies, dealing Fire DMG and inflicting "Burn". "Burn": Deals Fire D
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `5102814` · JP 特性 · internal 火焰表皮
 

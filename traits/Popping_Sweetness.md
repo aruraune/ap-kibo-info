@@ -4,6 +4,8 @@
 
 ## Popping Sweetness
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `520201` · JP 弾ける甘さ · internal 弹跳甜心
 
 Each time its Kibo Special Skill deals DMG, increases this Kibo's ATK by 0.8% for 16s. Max 20 stacks.

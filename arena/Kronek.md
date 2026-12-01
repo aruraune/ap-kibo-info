@@ -8,6 +8,8 @@ JP クローネック · id `500260` · element Wood Attribute · tier 5 · race
 
 ## Flying Blade — Skill
 
+<img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
+
 id `5050013` · JP 飛刃 · internal 飞叶 · element Wood Attribute
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
@@ -47,6 +49,8 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
   </details>
 
 ## Energy Shot — Skill
+
+<img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
 id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
 
@@ -102,6 +106,8 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
   </details>
 
 ## Breath of the Deep Green — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500260_01_4.png" width="48" alt="">
 
 id `50026056` · JP 万緑の息吹 · internal 萝冠之息 · element Wood Attribute
 
@@ -265,6 +271,8 @@ Creates a beam of Wood energy at the target location, dealing Wood DMG to nearby
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020260` · JP 特性 · internal 萝冠
 

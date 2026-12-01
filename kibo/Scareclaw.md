@@ -43,6 +43,8 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 ### Spinning Scythe — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500470_01_3.png" width="48" alt="">
+
 id `50046903` · JP スピンサイス · internal 旋转镰刃 · element Earth
 
 Deals Earth DMG to nearby enemies.
@@ -258,6 +260,8 @@ Deals Earth DMG to nearby enemies.
 
 ### Multi Rock Pillar — Skill
 
+<img src="../img/skill/tex_icon_petskill_506012_3.png" width="48" alt="">
+
 id `506032` · JP 多重岩柱 · internal 多重地刺 · element Earth
 
 Uses Rock Pillar Thrust 3 times in succession, dealing Earth DMG to enemies in range.
@@ -323,6 +327,8 @@ Uses Rock Pillar Thrust 3 times in succession, dealing Earth DMG to enemies in r
   </details>
 
 ### Stone-Piercing Slash — Skill
+
+<img src="../img/skill/tex_icon_petskill_506002_3.png" width="48" alt="">
 
 id `506002` · JP 石穿の斬撃 · internal 岩韧斩 · element Earth
 
@@ -391,6 +397,8 @@ Slashes forward, dealing Earth DMG to enemies in the area.
 ## Co-op Attack
 
 ### Scareclaw's Ambush — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_3.png" width="48" alt="">
 
 id `50046907` · JP スキャークの突襲 · internal 跳跳突袭 · element Earth
 
@@ -480,6 +488,8 @@ id `50004505`
 
 ### 关卡-沟通-地 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -488,6 +498,8 @@ id `700104`
 
 ### 关卡-开心-地 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700204`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -495,6 +507,8 @@ id `700204`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-地 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700304`
 
@@ -525,6 +539,8 @@ id `50046910`
 ## Traits (fixed for this Kibo)
 
 ### Mind's Eye — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101316` · JP 心眼 · internal 心眼
 

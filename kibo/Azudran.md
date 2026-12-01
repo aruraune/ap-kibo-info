@@ -28,6 +28,8 @@ Home talents: Farming Pioneer I–III, Watering Pioneer I–III
 
 ### Torrent of the Azure Spirit — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500026_02_6.png" width="48" alt="">
+
 id `50002616` · JP 碧霊の奔流 · internal 碧灵激流 · element Water Attribute
 
 Hits enemies multiple times for Water DMG. Gains Break Efficiency while this Kibo's HP is high.
@@ -401,6 +403,8 @@ Hits enemies multiple times for Water DMG. Gains Break Efficiency while this Kib
 
 ### Water Pillar Chain — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_502074_6.png" width="48" alt="">
+
 id `502074` · JP 水柱連環 · internal 连环水柱 · element Water Attribute
 
 Repeatedly raises Water Pillars near enemies for a short time, dealing Water DMG.
@@ -449,6 +453,8 @@ Repeatedly raises Water Pillars near enemies for a short time, dealing Water DMG
   </details>
 
 ### Rapid Water Shots — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_502032_6.png" width="48" alt="">
 
 id `502032` · JP 水弾速射 · internal 水弹速射 · element Water Attribute
 
@@ -517,6 +523,8 @@ Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 ## Co-op Attack
 
 ### Azudran's Tail Sweep — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
 id `50002612` · JP アズドラーンの尻尾なぎ払い · internal 灵龙扫尾 · element Water Attribute
 
@@ -603,6 +611,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### Raging Current Volley — Mounted Skill
 
+<img src="../img/skill/tex_icon_MountSkill_50002606_6.png" width="48" alt="">
+
 id `50002606` · JP 激流連珠 · internal 激流连珠 · element Water Attribute
 
 Fires 15 water balls at the target, dealing {0} of ATK as Water DMG per 1 ball.
@@ -677,6 +687,8 @@ Fires 15 water balls at the target, dealing {0} of ATK as Water DMG per 1 ball.
 
 ### Water - Puzzle Skill — world skill: Attack
 
+<img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
+
 id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
 
 Water Element Puzzle Skill
@@ -712,6 +724,8 @@ id `50004505`
 
 ### 关卡-沟通-水 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700102`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -720,6 +734,8 @@ id `700102`
 
 ### 关卡-开心-水 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700202`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -727,6 +743,8 @@ id `700202`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-水 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700302`
 
@@ -765,6 +783,8 @@ Wood Puzzle Skill
 
 ### 关卡-沟通-木 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700107`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -800,6 +820,8 @@ id `50002603`
 ## Traits (fixed for this Kibo)
 
 ### Dragon Bloodline — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101201` · JP 竜族の血脈 · internal 龙族血脉
 
@@ -863,6 +885,8 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 [other Kibo with this trait](../traits/Dragon_Bloodline.md)
 
 ### Mind's Eye — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101316` · JP 心眼 · internal 心眼
 

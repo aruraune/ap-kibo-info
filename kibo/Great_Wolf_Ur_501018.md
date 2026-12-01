@@ -12,6 +12,8 @@ JP 大狼ウル · id `501018` · element Ice · tier 5 · race Unique, Beast ·
 
 ### Ice Pillar Storm — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500356_01_5.png" width="48" alt="">
+
 id `50035601` · JP 氷柱ストーム · internal 冰锥风暴 · element Ice
 
 Fires several Ice Pillars at the target enemy, dealing Ice DMG and inflicting "Freeze". Also increases Ice DMG dealt by this Kibo and partner.
@@ -316,6 +318,8 @@ Fires several Ice Pillars at the target enemy, dealing Ice DMG and inflicting "F
 
 ### Ice Pillar Barrage — Skill
 
+<img src="../img/skill/tex_icon_petskill_503004_5.png" width="48" alt="">
+
 id `503004` · JP 氷柱連射 · internal 冰矛连射 · element Ice
 
 Fires several ice pillars at the target, dealing Ice DMG.
@@ -364,6 +368,8 @@ Fires several ice pillars at the target, dealing Ice DMG.
   </details>
 
 ### Flash-Freeze Laser — Skill
+
+<img src="../img/skill/tex_icon_petskill_503014_5.png" width="48" alt="">
 
 id `503074` · JP 急速冷凍レーザー · internal 速冻光线 · element Ice
 
@@ -444,6 +450,8 @@ Fires a continuous, long beam at enemies while also launching ice pillars. Both 
 ## Co-op Attack
 
 ### Ice Shards — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_5.png" width="48" alt="">
 
 id `50035604` · JP 氷の破片 · internal 冰棘碎片 · element Ice
 
@@ -539,6 +547,8 @@ id `50004505`
 
 ### 关卡-沟通-冰 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700106`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -564,6 +574,8 @@ id `700106`
 
 ### 关卡-开心-冰 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700206`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -571,6 +583,8 @@ id `700206`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-冰 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700306`
 
@@ -601,6 +615,8 @@ id `50035603`
 ## Traits (fixed for this Kibo)
 
 ### Rise of the Great Wolf — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101639` · JP 大狼降臨 · internal 狼神降临
 

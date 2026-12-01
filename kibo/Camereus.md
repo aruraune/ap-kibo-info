@@ -39,6 +39,8 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
 
 ### Healing Ward — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500035_01_4.png" width="48" alt="">
+
 id `50003503` · JP 癒しの守り · internal 治愈守护 · element Wood Attribute
 
 Taunts nearby enemies. Restores this Kibo's HP each time it takes DMG.
@@ -274,6 +276,8 @@ Taunts nearby enemies. Restores this Kibo's HP each time it takes DMG.
 
 ### Energy Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
+
 id `505131` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
 
 Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
@@ -339,6 +343,8 @@ Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
   </details>
 
 ### Seed Burst — Skill
+
+<img src="../img/skill/tex_icon_petskill_505004_4.png" width="48" alt="">
 
 id `505031` · JP 種バースト · internal 种子连射 · element Wood Attribute
 
@@ -408,6 +414,8 @@ Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
 ### Camereus's Crushing Strike — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
+
 id `50003501` · JP カメレウスの砕撃 · internal 叶冠碎击 · element Wood Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -459,6 +467,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Forest Tremor — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50003504_4.png" width="48" alt="">
 
 id `50003506` · JP 森踏の震撃 · internal 宠物合击技能 · element Wood Attribute
 
@@ -573,6 +583,8 @@ id `50004505`
 
 ### 关卡-沟通-木 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700107`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -581,6 +593,8 @@ id `700107`
 
 ### 关卡-开心-木 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700207`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -588,6 +602,8 @@ id `700207`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-木 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700307`
 
@@ -621,6 +637,8 @@ id `50003502` · element Wood Attribute
 ## Traits (fixed for this Kibo)
 
 ### Thick Fur — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101105` · JP 厚い毛皮 · internal 厚实毛发
 

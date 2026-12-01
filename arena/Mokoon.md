@@ -8,6 +8,8 @@ JP モーキュン · id `500371` · element Wind · tier 3 · race Unique, Feat
 
 ## Wind Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_504018_2.png" width="48" alt="">
+
 id `5040012` · JP 風弾 · internal 风弹 · element Wind
 
 Fires 3 Breeze Shots, dealing Wind DMG to enemies.
@@ -35,6 +37,8 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 
 ## Wind Blade — Skill
 
+<img src="../img/skill/tex_icon_petskill_504014_2.png" width="48" alt="">
+
 id `5040013` · JP 風刃 · internal 风刃 · element Wind
 
 Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
@@ -61,6 +65,8 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
   </details>
 
 ## Mokoon's Express Delivery — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500371_01_2.png" width="48" alt="">
 
 id `50037104` · JP モーキュンの速達 · internal 摩空速运 · element Wind
 
@@ -131,6 +137,8 @@ Increases Energy Recovery Efficiency and Kibo Special Skill DMG for allied Kibo 
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020371` · JP 特性 · internal 援助补给
 

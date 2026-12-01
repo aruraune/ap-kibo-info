@@ -41,6 +41,8 @@ Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition
 
 ### Medical Pack — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500606_01_2.png" width="48" alt="">
+
 id `50060602` · JP 医療小包 · internal 医疗快递 · element Wind
 
 Drops a first aid kit near its partner. Touch it to recover HP continuously.
@@ -201,6 +203,8 @@ Drops a first aid kit near its partner. Touch it to recover HP continuously.
 
 ### Whirlwind — Skill
 
+<img src="../img/skill/tex_icon_petskill_504006_2.png" width="48" alt="">
+
 id `504031` · JP 旋風 · internal 旋风 · element Wind
 
 Summons 1 tornado that moves forward, dealing Wind DMG to enemies.
@@ -249,6 +253,8 @@ Summons 1 tornado that moves forward, dealing Wind DMG to enemies.
   </details>
 
 ### Wind Drill — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_504081_2.png" width="48" alt="">
 
 id `504081` · JP ウィンドドリル · internal 风钻 · element Wind
 
@@ -318,6 +324,8 @@ Sends 1 spiral of wind ahead, dealing Wind DMG to each enemy in its path.
 
 ### Homiro's Assault — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_2.png" width="48" alt="">
+
 id `50060605` · JP ホーミーロウの突襲 · internal 飞信突袭 · element Wind
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -368,6 +376,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Friend of the Wild — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50060607_2.png" width="48" alt="">
 
 id `50060607` · JP 生息の友 · internal 生息之伴 · element Wind
 
@@ -439,6 +449,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -447,6 +459,8 @@ id `700103`
 
 ### 关卡-开心-风 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700203`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -454,6 +468,8 @@ id `700203`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-风 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700303`
 
@@ -484,6 +500,8 @@ id `50060603`
 ## Traits (fixed for this Kibo)
 
 ### Warm and Cozy — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101402` · JP ぽかぽか · internal 暖绒绒
 

@@ -45,6 +45,8 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 ### Tempest Register — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500370_01_2.png" width="48" alt="">
+
 id `50037001` · JP 暴風の音域 · internal 风暴音域 · element Wind
 
 Continuously restores HP to all allies and restores Energy to Wind allies. Also grants all allies 1 Wind Mark.
@@ -281,6 +283,8 @@ Continuously restores HP to all allies and restores Energy to Wind allies. Also 
 
 ### Whirlwind Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_504032_2.png" width="48" alt="">
+
 id `504032` · JP 旋風連射 · internal 旋风连射 · element Wind
 
 Summons 3 tornadoes that circle around self, dealing Wind DMG to enemies.
@@ -348,6 +352,8 @@ Summons 3 tornadoes that circle around self, dealing Wind DMG to enemies.
   </details>
 
 ### Summon Lightning — Skill
+
+<img src="../img/skill/tex_icon_petskill_507003_7.png" width="48" alt="">
 
 id `507041` · JP 召雷 · internal 落雷 · element Lightning
 
@@ -417,6 +423,8 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
 
 ### Frogremi's Leap — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_7.png" width="48" alt="">
+
 id `50037003` · JP フログレーミの跳躍 · internal 音霸跃 · element Lightning
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -485,6 +493,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### Peaceful Companion — Mounted Skill
 
+<img src="../img/skill/tex_icon_MountSkill_50037004_2.png" width="48" alt="">
+
 id `50037005` · JP 穏やかな同行 · internal 音霸蛙-坐骑技能 · element Wind
 
 Passive: Enemies in the field do not initiate attacks against you while you are mounted.
@@ -530,6 +540,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -538,6 +550,8 @@ id `700103`
 
 ### 关卡-开心-风 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700203`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -545,6 +559,8 @@ id `700203`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-风 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700303`
 
@@ -565,6 +581,8 @@ Lightning Puzzle Skill
 **Cooldown in battle:** 2.5 s
 
 ### 关卡-沟通-雷 — slot 508
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700105`
 
@@ -595,6 +613,8 @@ id `50037002`
 ## Traits (fixed for this Kibo)
 
 ### Performer — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101313` · JP 演奏家 · internal 演奏家
 

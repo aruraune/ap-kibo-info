@@ -8,6 +8,8 @@ JP ポニーロ · id `500467` · element Earth · tier 4 · race Unique, Beast 
 
 ## Rock Spike — Skill
 
+<img src="../img/skill/tex_icon_petskill_506001_3.png" width="48" alt="">
+
 id `5060011` · JP 岩錐 · internal 岩锥 · element Earth
 
 Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
@@ -85,6 +87,8 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
 ## Stone Throw — Skill
 
+<img src="../img/skill/tex_icon_petskill_506005_3.png" width="48" alt="">
+
 id `5060012` · JP 投石 · internal 投石 · element Earth
 
 Throws floating rocks, dealing Earth DMG to enemies hit.
@@ -111,6 +115,8 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
   </details>
 
 ## Ground-Shaking Strike — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500468_01_3.png" width="48" alt="">
 
 id `50046705` · JP 地揺れの一撃 · internal 震踪踏击 · element Earth
 
@@ -151,6 +157,8 @@ Sends a shockwave at enemies, dealing Earth DMG repeatedly.
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `510200468` · JP 特性 · internal 大地能量
 

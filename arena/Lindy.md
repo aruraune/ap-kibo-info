@@ -8,6 +8,8 @@ JP リンディ · id `500517` · element Wood Attribute · tier 5 · race Fanta
 
 ## Flying Blade — Skill
 
+<img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
+
 id `5050013` · JP 飛刃 · internal 飞叶 · element Wood Attribute
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
@@ -47,6 +49,8 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
   </details>
 
 ## Energy Shot — Skill
+
+<img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
 id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
 
@@ -102,6 +106,8 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
   </details>
 
 ## Thorn Scattershot — slot 3
+
+<img src="../img/skill/tex_icon_petskill_500518_01_4.png" width="48" alt="">
 
 id `50051707` · JP 散弾の茨 · internal 散射荆棘 · element Wood Attribute
 
@@ -161,6 +167,8 @@ For a short time, attacks continuously fire seeds at enemies, dealing Wood DMG o
   </details>
 
 ## Thorn Scattershot — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500518_01_4.png" width="48" alt="">
 
 id `50051705` · JP 散弾の茨 · internal 散射荆棘 · element Wood Attribute
 
@@ -229,6 +237,8 @@ For a short time, attacks continuously fire seeds at enemies. On hit, deals Wood
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020518` · JP 特性 · internal 森浮浮特性
 

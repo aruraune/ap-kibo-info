@@ -41,6 +41,8 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 ### Burned Out — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500818_01_1.png" width="48" alt="">
+
 id `50081801` · JP 燃え尽きた · internal 燃尽了 · element Fire Attribute
 
 Deals Fire DMG to enemies and increases their Fire DMG Taken.
@@ -209,6 +211,8 @@ Deals Fire DMG to enemies and increases their Fire DMG Taken.
 ## Skills
 
 ### Explosive Fireball — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_501006_1.png" width="48" alt="">
 
 id `501006` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
 
@@ -460,6 +464,8 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
 
 ### Flame Explosion — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_501011_1.png" width="48" alt="">
+
 id `501011` · JP 火炎爆発 · internal 火焰爆发 · element Fire Attribute
 
 Releases 1 rapidly expanding flame shockwave around itself, dealing Fire DMG.
@@ -600,6 +606,8 @@ Releases 1 rapidly expanding flame shockwave around itself, dealing Fire DMG.
 
 ### Pepperbird's charge — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
+
 id `50081803` · JP カラバードの突進 · internal 辣辣冲撞 · element Fire Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -694,6 +702,8 @@ id `50002414`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -702,6 +712,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -709,6 +721,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -723,6 +737,8 @@ id `500101`
 *No in-game name or description: the game has no player text for this skill.*
 
 ### Trait — slot 603
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `5102048` · JP 特性 · internal 部署支援-技能
 
@@ -743,6 +759,8 @@ id `50081802`
 ## Traits (fixed for this Kibo)
 
 ### Charge Sigil — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101502` · JP チャージの紋様 · internal 聚能花纹
 

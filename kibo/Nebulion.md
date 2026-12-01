@@ -40,6 +40,8 @@ Home talents: Mining Pioneer I–III, Elemental Pioneer I–III, Innate Element 
 
 ### Nebula Burst — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500220_01_9.png" width="48" alt="">
+
 id `50022001` · JP ネビュラバースト · internal 星云连射 · element Dark
 
 Attacks enemies repeatedly, dealing Dark DMG. Also increases Dark allies' ATK and inflicts "Dark Nebula" on enemies. "Dark Nebula": Increases the Dark DMG the target takes.
@@ -320,6 +322,8 @@ Attacks enemies repeatedly, dealing Dark DMG. Also increases Dark allies' ATK an
 
 ### Darkness Laser — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_509028_9.png" width="48" alt="">
+
 id `509026` · JP 暗黒レーザー · internal 黑暗射线 · element Dark
 
 Fires a Dark Laser ahead, dealing continuous Dark DMG.
@@ -385,6 +389,8 @@ Fires a Dark Laser ahead, dealing continuous Dark DMG.
   </details>
 
 ### Dark Star Collapse — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_509023_9.png" width="48" alt="">
 
 id `509023` · JP 暗星の崩壊 · internal 坍缩暗星 · element Dark
 
@@ -841,6 +847,8 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 
 ### Nebulion's Crushing Claws — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_9.png" width="48" alt="">
+
 id `50022004` · JP ネビュリオンの砕爪 · internal 星云碎爪 · element Dark
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -908,6 +916,8 @@ id `50004505`
 
 ### 关卡-沟通-暗 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700109`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -916,6 +926,8 @@ id `700109`
 
 ### 关卡-开心-暗 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700209`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -923,6 +935,8 @@ id `700209`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-暗 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700309`
 
@@ -943,6 +957,8 @@ Lightning Puzzle Skill
 **Cooldown in battle:** 2.5 s
 
 ### 关卡-沟通-雷 — slot 508
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700105`
 
@@ -973,6 +989,8 @@ id `50022003`
 ## Traits (fixed for this Kibo)
 
 ### Chaos Nebula — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101604` · JP カオスネビュラ · internal 混沌星云
 
@@ -1015,6 +1033,8 @@ After using a Kibo Special Skill, has a 20% chance to inflict a random effect fr
 [other Kibo with this trait](../traits/Chaos_Nebula.md)
 
 ### Gloom Aura — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101312` · JP 幽闇のオーラ · internal 幽暗氛围
 

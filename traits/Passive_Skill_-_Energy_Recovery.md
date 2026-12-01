@@ -4,6 +4,8 @@
 
 ## Passive Skill - Energy Recovery
 
+<img src="../img/skill/tex_icon_skill_101003_00_8.png" width="48" alt="">
+
 id `10900260` · JP パッシブスキル - エネルギー回復 · internal 被动技能 - 能量回复 · element Light
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))

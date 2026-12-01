@@ -4,6 +4,8 @@
 
 ## Ghostfire
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101317` · JP 幽火 · internal 幽火
 
 Increases all allies' CRIT Rate by 9.5%.

@@ -4,6 +4,8 @@
 
 ## Chaos Nebula
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101604` · JP カオスネビュラ · internal 混沌星云
 
 After using a Kibo Special Skill, has a 20% chance to inflict a random effect from "Poison", "Laceration", "Freeze", and "Paralysis".

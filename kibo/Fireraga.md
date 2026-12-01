@@ -40,6 +40,8 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 ### Blazing Onslaught — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500814_01_1.png" width="48" alt="">
+
 id `50081301` · JP 烈火の猛進撃 · internal 烈火奔袭 · element Fire Attribute, Earth
 
 Charges at enemies for Fire DMG and increases their Break Efficiency Taken.
@@ -279,6 +281,8 @@ Charges at enemies for Fire DMG and increases their Break Efficiency Taken.
 
 ### Flame Pillar Collapse — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_501023_1.png" width="48" alt="">
+
 id `501023` · JP 火柱崩壊 · internal 裂解火柱 · element Fire Attribute
 
 Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars outward, dealing Fire DMG.
@@ -437,6 +441,8 @@ Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars ou
 
 ### Rock Pillar — Skill
 
+<img src="../img/skill/tex_icon_petskill_506011_3.png" width="48" alt="">
+
 id `506031` · JP 岩柱 · internal 地刺 · element Earth
 
 Uses Rock Pillar Thrust, dealing Earth DMG to enemies in range.
@@ -504,6 +510,8 @@ Uses Rock Pillar Thrust, dealing Earth DMG to enemies in range.
 ## Co-op Attack
 
 ### Fireraga's Charge — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
 id `50081304` · JP フィアラーガの突進 · internal 灼加冲撞 · element Fire Attribute, Earth
 
@@ -591,6 +599,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -599,6 +609,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -606,6 +618,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -644,6 +658,8 @@ Earth Puzzle Skill
 
 ### 关卡-沟通-地 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -673,6 +689,8 @@ id `50081303`
 ## Traits (fixed for this Kibo)
 
 ### Flammable Body — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101226` · JP 引火体質 · internal 引火体质
 

@@ -4,6 +4,8 @@
 
 ## First Strike Fang
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101306` · JP 先制の牙 · internal 先制之牙
 
 After entering combat, increases DEF Penetration by 40% for 16s.

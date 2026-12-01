@@ -8,6 +8,8 @@ JP ミミック · id `500602` · element Dark · tier 3 · race Fantasy, Elemen
 
 ## Dark Star — Skill
 
+<img src="../img/skill/tex_icon_petskill_509001_9.png" width="48" alt="">
+
 id `5090012` · JP 暗星 · internal 暗星 · element Dark
 
 Fires 3 dark stars at enemies, dealing Dark DMG.
@@ -35,6 +37,8 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 
 ## Shadow Might — Skill
 
+<img src="../img/skill/tex_icon_petskill_509002_9.png" width="48" alt="">
+
 id `5090013` · JP 暗影の巨力 · internal 暗影巨力 · element Dark
 
 Fires 1 shadow orb at the enemy, dealing Dark DMG.
@@ -61,6 +65,8 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
   </details>
 
 ## Gloomy Mist — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500602_01_9.png" width="48" alt="">
 
 id `50060204` · JP 仄暗い霧 · internal 幽幽雾气 · element Dark
 
@@ -333,6 +339,8 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `510200602` · JP 特性 · internal 宝藏
 

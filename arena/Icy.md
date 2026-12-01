@@ -8,6 +8,8 @@ JP アイシィ · id `500114` · element Ice · tier 1 · race Fantasy, Element
 
 ## Ice Pillar — Skill
 
+<img src="../img/skill/tex_icon_petskill_503004_5.png" width="48" alt="">
+
 id `5030012` · JP 氷柱 · internal 冰锥 · element Ice
 
 Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
@@ -35,6 +37,8 @@ Fires 3 Ice Pillars at enemies, dealing Ice DMG on hit.
 
 ## Ice Spear — Skill
 
+<img src="../img/skill/tex_icon_petskill_503007_5.png" width="48" alt="">
+
 id `5030013` · JP 氷の槍 · internal 冰矛 · element Ice
 
 Fires an Ice Spear at enemies, dealing Ice DMG on hit.
@@ -61,6 +65,8 @@ Fires an Ice Spear at enemies, dealing Ice DMG on hit.
   </details>
 
 ## Ice Sprite Chill — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500116_02_5.png" width="48" alt="">
 
 id `50011405` · JP 氷精の冷気 · internal 冰坠 · element Ice
 
@@ -120,6 +126,8 @@ Creates a field of frost, dealing Ice DMG to enemies and inflicting "Freeze". "F
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020116` · JP 特性 · internal 冰冻身躯
 

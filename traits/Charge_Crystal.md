@@ -4,6 +4,8 @@
 
 ## Charge Crystal
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101304` · JP チャージ結晶 · internal 蓄能结晶
 
 Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, lasts 30s).

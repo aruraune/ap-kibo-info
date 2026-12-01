@@ -40,6 +40,8 @@ Home talents: Ice Element Expert I–III, Innate Element Crafter I–III, Elemen
 
 ### Ice Fang Assault — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500256_01_5.png" width="48" alt="">
+
 id `50025501` · JP 氷牙の爆襲 · internal 冰牙爆袭 · element Ice
 
 Increases this Kibo's CRIT Rate and repeatedly attacks enemies, dealing Ice DMG.
@@ -274,6 +276,8 @@ Increases this Kibo's CRIT Rate and repeatedly attacks enemies, dealing Ice DMG.
 
 ### Ice Blade Slash — Skill
 
+<img src="../img/skill/tex_icon_petskill_503008_5.png" width="48" alt="">
+
 id `503008` · JP 氷刃斬り · internal 冰刃斩 · element Ice
 
 Slashes ahead, dealing Ice DMG to enemies in range.
@@ -340,6 +344,8 @@ Slashes ahead, dealing Ice DMG to enemies in range.
 
 ### Snow Breath — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_503072_5.png" width="48" alt="">
+
 id `503072` · JP スノーブレス · internal 冰雪喷吐 · element Ice
 
 Breathes icy mist at enemies, dealing Ice DMG on hit.
@@ -390,6 +396,8 @@ Breathes icy mist at enemies, dealing Ice DMG on hit.
 ## Co-op Attack
 
 ### Teaga's Bite — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_5.png" width="48" alt="">
 
 id `50025503` · JP ティーガの噛みつき · internal 尖牙击 · element Ice
 
@@ -479,6 +487,8 @@ id `50004505`
 
 ### 关卡-沟通-冰 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700106`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -504,6 +514,8 @@ id `700106`
 
 ### 关卡-开心-冰 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700206`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -511,6 +523,8 @@ id `700206`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-冰 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700306`
 
@@ -541,6 +555,8 @@ id `50025502`
 ## Traits (fixed for this Kibo)
 
 ### Wild Fangs — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101211` · JP 野生の牙 · internal 獠牙
 

@@ -8,6 +8,8 @@ JP グレイニー · id `500419` · element Wood Attribute, Earth · tier 5 · 
 
 ## Flying Blade — Skill
 
+<img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
+
 id `5050013` · JP 飛刃 · internal 飞叶 · element Wood Attribute
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
@@ -48,6 +50,8 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 ## Stone Throw — Skill
 
+<img src="../img/skill/tex_icon_petskill_506005_3.png" width="48" alt="">
+
 id `5060012` · JP 投石 · internal 投石 · element Earth
 
 Throws floating rocks, dealing Earth DMG to enemies hit.
@@ -74,6 +78,8 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
   </details>
 
 ## Tasty Wheat Seeds — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500421_01_4.png" width="48" alt="">
 
 id `50041904` · JP おいしい麦の種 · internal 美味麦种 · element Wood Attribute
 
@@ -180,6 +186,8 @@ Fires wheat seeds, restoring Energy and HP to nearby allied Kibo. Also grants on
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020421` · JP 特性 · internal 播种
 

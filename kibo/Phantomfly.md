@@ -42,6 +42,8 @@ Home talents: Reliable Light Eater I–III, Forging Pioneer I–III
 
 ### Dazzling Wind — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500185_02_2.png" width="48" alt="">
+
 id `50018502` · JP 幻惑の風 · internal 幻惑之风 · element Wind
 
 Increases its Wind partner's EX Power and grants the party 1 Wind Mark. Then attacks enemies, dealing Wind DMG.
@@ -261,6 +263,8 @@ Increases its Wind partner's EX Power and grants the party 1 Wind Mark. Then att
 
 ### Whirlwind Array — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_504033_2.png" width="48" alt="">
+
 id `504033` · JP 旋風陣列 · internal 旋风阵列 · element Wind
 
 Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing Wind DMG to enemies.
@@ -339,6 +343,8 @@ Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing
 
 ### Light Orb Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_508022_8.png" width="48" alt="">
+
 id `508022` · JP 光体連射 · internal 光体连射 · element Light
 
 Fires 3 bursts of light at enemies, dealing Light DMG.
@@ -390,6 +396,8 @@ Fires 3 bursts of light at enemies, dealing Light DMG.
 
 ### Spirit Butterfly Dance — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_2.png" width="48" alt="">
+
 id `50018504` · JP 霊蝶の舞 · internal 灵蝶舞 · element Wind
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -440,6 +448,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Running Instinct — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50018510_2.png" width="48" alt="">
 
 id `50018510` · JP 疾走本能 · internal 疾行本能 · element Wind
 
@@ -547,6 +557,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -555,6 +567,8 @@ id `700103`
 
 ### 关卡-开心-风 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700203`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -562,6 +576,8 @@ id `700203`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-风 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700303`
 
@@ -600,6 +616,8 @@ Light Puzzle Skill
 
 ### 关卡-沟通-光 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700108`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -629,6 +647,8 @@ id `50018503`
 ## Traits (fixed for this Kibo)
 
 ### Energizing Dust — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101601` · JP 活性燐粉 · internal 活性磷粉
 
@@ -674,6 +694,8 @@ After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7
 [other Kibo with this trait](../traits/Energizing_Dust.md)
 
 ### Clever and Cute — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101514` · JP 利発でかわいい · internal 机灵可爱
 

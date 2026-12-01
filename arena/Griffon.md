@@ -8,6 +8,8 @@ JP グリフォン · id `500055` · element Wind, Light · tier 6 · race Uniqu
 
 ## Light Orb Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_508022_8.png" width="48" alt="">
+
 id `5080012` · JP 光体連射 · internal 光体连射 · element Light
 
 Launches 3 radiant projectiles at the target, dealing Light DMG.
@@ -35,6 +37,8 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 
 ## Wind Blade — Skill
 
+<img src="../img/skill/tex_icon_petskill_504014_2.png" width="48" alt="">
+
 id `5040013` · JP 風刃 · internal 风刃 · element Wind
 
 Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
@@ -61,6 +65,8 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
   </details>
 
 ## Storm Feather — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500054_01_2.png" width="48" alt="">
 
 id `50005505` · JP 暴風の羽 · internal 风暴羽翼 · element Wind
 
@@ -135,6 +141,8 @@ Fires feathers ahead, dealing Wind DMG and restoring this Kibo's Energy.
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020056` · JP 特性 · internal 狂风不息
 

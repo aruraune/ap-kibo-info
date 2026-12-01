@@ -43,6 +43,8 @@ Home talents: Innate Spinner I–III, Innate Tanner I–III, Spinning Pioneer I�
 
 ### Shadow Claw Strike — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500360_01_9.png" width="48" alt="">
+
 id `50036001` · JP 暗影の爪撃 · internal 暗影爪袭 · element Dark
 
 Increases this Kibo's CRIT Rate and that of its Dark partner. Then repeatedly attacks enemies for Dark DMG and restores this Kibo's HP. Also inflicts "Laceration" on enemies. "Laceration": Deals Non-elemental DMG to the target every 1s.
@@ -564,6 +566,8 @@ Increases this Kibo's CRIT Rate and that of its Dark partner. Then repeatedly at
 
 ### Shadow Might — Skill
 
+<img src="../img/skill/tex_icon_petskill_509002_9.png" width="48" alt="">
+
 id `509002` · JP 暗影の巨力 · internal 暗影巨力 · element Dark
 
 Fires 1 shadow orb at the enemy, dealing Dark DMG.
@@ -629,6 +633,8 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
   </details>
 
 ### Wind Pillar Barrage — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_504053_2.png" width="48" alt="">
 
 id `504053` · JP 風柱連発 · internal 多重风柱 · element Wind
 
@@ -714,6 +720,8 @@ Conjures successive cyclones, then summons 1 Wind Pillar to deal Wind DMG to ene
 ## Co-op Attack
 
 ### Vespervamp Strike — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_9.png" width="48" alt="">
 
 id `50036003` · JP ナイトフォールの打撃 · internal 怯影打击 · element Dark
 
@@ -878,6 +886,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### Niybat's Raging Tide — Mounted Skill
 
+<img src="../img/skill/tex_icon_MountSkill_50036007_9.png" width="48" alt="">
+
 id `50036007` · JP ニィバットの狂潮 · internal 夜蝠狂潮 · element Dark
 
 Frenzies and summons a flock of bats to attack nearby enemies, dealing up to {0} of ATK as Dark DMG.
@@ -968,6 +978,8 @@ id `50004505`
 
 ### 关卡-沟通-暗 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700109`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -976,6 +988,8 @@ id `700109`
 
 ### 关卡-开心-暗 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700209`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -983,6 +997,8 @@ id `700209`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-暗 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700309`
 
@@ -1003,6 +1019,8 @@ Wind Puzzle Skill
 **Cooldown in battle:** 2.5 s
 
 ### 关卡-沟通-风 — slot 508
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700103`
 
@@ -1034,6 +1052,8 @@ id `50036002` · element Dark
 
 ### Wild Bite — Trait
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101210` · JP 野性の咬撃 · internal 野性撕咬
 
 Grants this Kibo 7% Lifesteal.
@@ -1062,6 +1082,8 @@ Grants this Kibo 7% Lifesteal.
 [other Kibo with this trait](../traits/Wild_Bite.md)
 
 ### Shadow Dance — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101615` · JP 影舞 · internal 影舞
 

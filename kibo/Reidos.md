@@ -26,6 +26,8 @@ Home talents: Farming Pioneer I–III
 
 ### Forest Guardian's Blessing — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500751_01_4.png" width="48" alt="">
+
 id `50075101` · JP 森の守護者の祝福 · internal 森境祝福 · element Wood Attribute
 
 Immediately removes damage-over-time effects from all allies and increases their Wood DMG. Also grants all allies 1 Wood Mark.
@@ -298,6 +300,8 @@ Immediately removes damage-over-time effects from all allies and increases their
 
 ### Ring of Thorns — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_505083_4.png" width="48" alt="">
+
 id `505083` · JP 茨の包囲 · internal 荆棘围猎 · element Wood Attribute
 
 Fires 3 homing thorns that explode on hit and raise spikes from the ground, dealing Wood DMG and inflicting "Laceration". "Laceration": Deals continuous Non-elemental DMG to the target.
@@ -400,6 +404,8 @@ Fires 3 homing thorns that explode on hit and raise spikes from the ground, deal
 
 ### Rapid-Fire Energy Shot — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_505135_4.png" width="48" alt="">
+
 id `505135` · JP 連射エネルギー弾 · internal 连射能量弹 · element Wood Attribute
 
 Fires 6 enhanced Energy Shots in succession. They slowly home in on enemies and deal Wood DMG.
@@ -467,6 +473,8 @@ Fires 6 enhanced Energy Shots in succession. They slowly home in on enemies and 
 ## Co-op Attack
 
 ### Reidos's Strike — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
 id `50075104` · JP レイドスの一撃 · internal 莱朵斯之击 · element Wood Attribute
 
@@ -556,6 +564,8 @@ id `50004505`
 
 ### 关卡-沟通-木 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700107`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -564,6 +574,8 @@ id `700107`
 
 ### 关卡-开心-木 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700207`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -571,6 +583,8 @@ id `700207`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-木 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700307`
 
@@ -601,6 +615,8 @@ id `50075103`
 ## Traits (fixed for this Kibo)
 
 ### Luxurious Fur — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101111` · JP 豪奢な毛皮 · internal 华贵皮毛
 

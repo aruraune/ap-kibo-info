@@ -8,6 +8,8 @@ JP バッティ · id `500573` · element Dark, Wind · tier 5 · race Fantasy, 
 
 ## Wind Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_504018_2.png" width="48" alt="">
+
 id `5040012` · JP 風弾 · internal 风弹 · element Wind
 
 Fires 3 Breeze Shots, dealing Wind DMG to enemies.
@@ -35,6 +37,8 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 
 ## Shadow Might — Skill
 
+<img src="../img/skill/tex_icon_petskill_509002_9.png" width="48" alt="">
+
 id `5090013` · JP 暗影の巨力 · internal 暗影巨力 · element Dark
 
 Fires 1 shadow orb at the enemy, dealing Dark DMG.
@@ -61,6 +65,8 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
   </details>
 
 ## Shadow Ambush — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500575_01_9.png" width="48" alt="">
 
 id `50057304` · JP 影襲 · internal 影袭 · element Dark
 
@@ -163,6 +169,8 @@ Deals Dark DMG to nearby enemies. Restores this Kibo's HP based on the "Corrosio
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020361` · JP 特性 · internal 暗影血翼
 

@@ -40,6 +40,8 @@ Home talents: Farming Pioneer I–III
 
 ### Shadow Knockdown — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500355_01_9.png" width="48" alt="">
+
 id `50035501` · JP 暗影の叩き落とし · internal 暗影下压 · element Dark
 
 Attacks enemies for Dark DMG and increases their Dark DMG Taken.
@@ -293,6 +295,8 @@ Attacks enemies for Dark DMG and increases their Dark DMG Taken.
 
 ### Dark Shot — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_509016_9.png" width="48" alt="">
+
 id `509016` · JP ダークショット · internal 暗能射击 · element Dark
 
 Summons an array of dark lasers above the enemy, dealing Dark DMG.
@@ -376,6 +380,8 @@ Summons an array of dark lasers above the enemy, dealing Dark DMG.
 
 ### Shadow Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_509001_9.png" width="48" alt="">
+
 id `509001` · JP 暗影連射 · internal 暗影连射 · element Dark
 
 Fires 3 small shadow orbs at enemies, dealing Dark DMG.
@@ -444,6 +450,8 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
 ### Owlnighter's Charge — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_9.png" width="48" alt="">
+
 id `50035504` · JP ニィトールの突撃 · internal 夜鸮冲击 · element Dark
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -494,6 +502,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Shadow Dive — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50035507_9.png" width="48" alt="">
 
 id `50035507` · JP シャドウダイブ · internal 影跃坠袭 · element Dark
 
@@ -641,6 +651,8 @@ id `50004505`
 
 ### 关卡-沟通-暗 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700109`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -649,6 +661,8 @@ id `700109`
 
 ### 关卡-开心-暗 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700209`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -656,6 +670,8 @@ id `700209`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-暗 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700309`
 
@@ -686,6 +702,8 @@ id `50035503`
 ## Traits (fixed for this Kibo)
 
 ### Rending Claws — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101204` · JP 引き裂きの爪 · internal 撕裂之爪
 

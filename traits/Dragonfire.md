@@ -4,6 +4,8 @@
 
 ## Dragonfire
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `520169` · JP 竜炎 · internal 龙炎
 
 At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus drops by 18% after each use of the Kibo Special Skill, up to 3 times.

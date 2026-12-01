@@ -42,6 +42,8 @@ Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition
 
 ### Glimmer of Starlight — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500118_01_8.png" width="48" alt="">
+
 id `50011801` · JP 星灯りの煌めき · internal 星光璀璨 · element Light
 
 Fires starlight shots, dealing Light DMG to enemies. Consumes 1 Light Mark to deal EX DMG.
@@ -590,6 +592,8 @@ Fires starlight shots, dealing Light DMG to enemies. Consumes 1 Light Mark to de
 
 ### Celestial Light Rain — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_508053_8.png" width="48" alt="">
+
 id `508053` · JP 天輝の光雨 · internal 天辉光雨 · element Light
 
 Rains down a dense barrage of beams, dealing Light DMG.
@@ -673,6 +677,8 @@ Rains down a dense barrage of beams, dealing Light DMG.
 
 ### Light Orb Follow-Up — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_508011_8.png" width="48" alt="">
+
 id `508011` · JP 光体追撃 · internal 光体追击 · element Light
 
 Fires a homing light orb at the enemy, dealing Light DMG.
@@ -740,6 +746,8 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 ## Co-op Attack
 
 ### Starmy's Claw Strike — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_8.png" width="48" alt="">
 
 id `50011803` · JP スターミィの爪撃 · internal 落星爪击 · element Light
 
@@ -1191,6 +1199,8 @@ id `50004505`
 
 ### 关卡-沟通-光 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700108`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -1199,6 +1209,8 @@ id `700108`
 
 ### 关卡-开心-光 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700208`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -1206,6 +1218,8 @@ id `700208`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-光 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700308`
 
@@ -1236,6 +1250,8 @@ id `50011802`
 ## Traits (fixed for this Kibo)
 
 ### Starlight — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `520173` · JP 星灯り · internal 星光
 

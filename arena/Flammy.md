@@ -8,6 +8,8 @@ JP フラミー · id `500747` · element Fire Attribute · tier 3 · race Uniqu
 
 ## Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
+
 id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
 
 Launches a small homing Fireball that deals Fire DMG.
@@ -105,6 +107,8 @@ Launches a small homing Fireball that deals Fire DMG.
 
 ## Explosive Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
+
 id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
 
 Fires a large Fireball at enemies, dealing Fire DMG.
@@ -159,6 +163,8 @@ Fires a large Fireball at enemies, dealing Fire DMG.
   </details>
 
 ## Become a Fireball — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500158_02_1.png" width="48" alt="">
 
 id `50074710` · JP 火球となりて · internal 化身火球 · element Fire Attribute
 
@@ -259,6 +265,8 @@ Fires a Fireball, then charges at the enemy to deal Fire DMG.
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020158` · JP 特性 · internal 燃喙
 

@@ -41,6 +41,8 @@ Home talents: Wood Element Master I–III, Innate Element Crafter I–III, Eleme
 
 ### Entangling Vines — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500149_01_4.png" width="48" alt="">
+
 id `50014701` · JP まきつく蔓 · internal 枝蔓 · element Wood Attribute
 
 Attacks enemies, dealing Wood DMG. Consumes 1 Wood Mark to inflict "Bind" on enemies. "Bind": The target cannot move.
@@ -217,6 +219,8 @@ Attacks enemies, dealing Wood DMG. Consumes 1 Wood Mark to inflict "Bind" on ene
 
 ### Blossom Shot — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_505121_4.png" width="48" alt="">
+
 id `505121` · JP 開花の魔弾 · internal 绽放飞弹 · element Wood Attribute
 
 Summons 1 Flower Cannon nearby. It fires missiles at enemies in several volleys, dealing Wood DMG.
@@ -265,6 +269,8 @@ Summons 1 Flower Cannon nearby. It fires missiles at enemies in several volleys,
   </details>
 
 ### Floating Missile — Skill
+
+<img src="../img/skill/tex_icon_petskill_505013_4.png" width="48" alt="">
 
 id `505111` · JP 浮遊ミサイル · internal 浮游飞弹 · element Wood Attribute
 
@@ -333,6 +339,8 @@ Fires 3 energy missiles, dealing Wood DMG to enemies.
 ## Co-op Attack
 
 ### Woody's Wooden Orb — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
 id `50014704` · JP ウッディの木球 · internal 灵仔木球 · element Wood Attribute
 
@@ -422,6 +430,8 @@ id `50004505`
 
 ### 关卡-沟通-木 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700107`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -430,6 +440,8 @@ id `700107`
 
 ### 关卡-开心-木 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700207`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -437,6 +449,8 @@ id `700207`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-木 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700307`
 
@@ -460,6 +474,8 @@ id `500102`
 
 ### 木灵仔-宠物大招瞬移 — helper (blink)
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
+
 id `50014703` · element Wood Attribute
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -469,6 +485,8 @@ id `50014703` · element Wood Attribute
 ## Traits (fixed for this Kibo)
 
 ### Energy Body — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101302` · JP エネルギー体 · internal 能量体
 

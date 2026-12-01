@@ -40,6 +40,8 @@ Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition
 
 ### Whirlwind Charge — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500065_01_2.png" width="48" alt="">
+
 id `50035301` · JP 旋風突撃 · internal 旋风突击 · element Wind
 
 Increases this Kibo's Break Efficiency and charges forward, dealing Wind DMG to enemies.
@@ -245,6 +247,8 @@ Increases this Kibo's Break Efficiency and charges forward, dealing Wind DMG to 
 
 ### Cyclone — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_504051_2.png" width="48" alt="">
+
 id `504051` · JP 気旋 · internal 气旋 · element Wind
 
 Summons 1 cyclone, dealing Wind DMG to enemies.
@@ -327,6 +331,8 @@ Summons 1 cyclone, dealing Wind DMG to enemies.
   </details>
 
 ### 3x Wind Blade — Skill
+
+<img src="../img/skill/tex_icon_petskill_504005_2.png" width="48" alt="">
 
 id `504072` · JP 3連風刃 · internal 三连风刃 · element Wind
 
@@ -454,6 +460,8 @@ Launches 3 successive wind blades forward, dealing Wind DMG to enemies.
 
 ### Whirlwind Wing Strike — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_2.png" width="48" alt="">
+
 id `50035303` · JP 旋風の羽撃 · internal 旋风羽击 · element Wind
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -525,6 +533,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -533,6 +543,8 @@ id `700103`
 
 ### 关卡-开心-风 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700203`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -540,6 +552,8 @@ id `700203`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-风 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700303`
 
@@ -570,6 +584,8 @@ id `50035302`
 ## Traits (fixed for this Kibo)
 
 ### Hawk Eyes — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101220` · JP 鷹の眼 · internal 鹰眼
 

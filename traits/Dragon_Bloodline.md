@@ -4,6 +4,8 @@
 
 ## Dragon Bloodline
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101201` · JP 竜族の血脈 · internal 龙族血脉
 
 Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.

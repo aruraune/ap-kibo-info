@@ -53,6 +53,8 @@ Home talents: Watering Pioneer I–III
 
 ### Break Flow — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500068_01_6.png" width="48" alt="">
+
 id `50006701` · JP ブレイクフロー · internal 分裂水流 · element Water Attribute
 
 Attacks in a cone, dealing Water DMG to enemies. Consumes 1 Water Mark to deal EX DMG 1 time.
@@ -328,6 +330,8 @@ Attacks in a cone, dealing Water DMG to enemies. Consumes 1 Water Mark to deal E
 
 ### Water Jet Blast — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_502052_6.png" width="48" alt="">
+
 id `502051` · JP 水流激射 · internal 激射水流 · element Water Attribute
 
 Fires a powerful jet of water ahead, dealing Water DMG.
@@ -376,6 +380,8 @@ Fires a powerful jet of water ahead, dealing Water DMG.
   </details>
 
 ### Bubble Depth Charge — Skill
+
+<img src="../img/skill/tex_icon_petskill_502007_6.png" width="48" alt="">
 
 id `502102` · JP バブル爆雷 · internal 泡泡雷 · element Water Attribute
 
@@ -446,6 +452,8 @@ Creates a bubble near the enemy. It explodes on hit, dealing Water DMG and reduc
 ## Co-op Attack
 
 ### Stun Tail — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
 id `50006704` · JP スタンテール · internal 痹尾击 · element Water Attribute
 
@@ -532,6 +540,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### Water - Puzzle Skill — world skill: Attack
 
+<img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
+
 id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
 
 Water Element Puzzle Skill
@@ -567,6 +577,8 @@ id `50004505`
 
 ### 关卡-沟通-水 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700102`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -575,6 +587,8 @@ id `700102`
 
 ### 关卡-开心-水 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700202`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -582,6 +596,8 @@ id `700202`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-水 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700302`
 
@@ -612,6 +628,8 @@ id `50006703`
 ## Traits (fixed for this Kibo)
 
 ### Water-Storing Throat — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101225` · JP 蓄水の喉 · internal 蓄水喉
 

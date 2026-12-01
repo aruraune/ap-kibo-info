@@ -4,6 +4,8 @@
 
 ## Bedrock Armor
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101309` · JP 磐岩の装甲 · internal 磐岩护甲
 
 Increases Earth allies' ATK by 30% of this Kibo's base DEF.

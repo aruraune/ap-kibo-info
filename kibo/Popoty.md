@@ -40,6 +40,8 @@ Home talents: Farming Pioneer I–III
 
 ### Healing Gale — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500358_01_2.png" width="48" alt="">
+
 id `50035701` · JP 治癒の疾風 · internal 迅愈之风 · element Wind
 
 Restores HP to nearby allies and increases their Movement Speed.
@@ -199,6 +201,8 @@ Restores HP to nearby allies and increases their Movement Speed.
 
 ### Wind Shot Salvo — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_504065_2.png" width="48" alt="">
+
 id `504065` · JP 風弾乱射 · internal 风弹乱射 · element Wind
 
 Fires a barrage of Wind Shots, dealing Wind DMG to enemies.
@@ -247,6 +251,8 @@ Fires a barrage of Wind Shots, dealing Wind DMG to enemies.
   </details>
 
 ### Spiral Wind Shot — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_504061_2.png" width="48" alt="">
 
 id `504061` · JP 螺旋風弾 · internal 螺旋风弹 · element Wind
 
@@ -298,6 +304,8 @@ Fires 1 spiraling wind shot, dealing Wind DMG to enemies.
 ## Co-op Attack
 
 ### Popoty's Charge — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_2.png" width="48" alt="">
 
 id `50035704` · JP ポポティの突撃 · internal 啵丁冲击 · element Wind
 
@@ -370,6 +378,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -378,6 +388,8 @@ id `700103`
 
 ### 关卡-开心-风 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700203`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -385,6 +397,8 @@ id `700203`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-风 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700303`
 
@@ -423,6 +437,8 @@ Wood Puzzle Skill
 
 ### 关卡-沟通-木 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700107`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -452,6 +468,8 @@ id `50035703`
 ## Traits (fixed for this Kibo)
 
 ### Warm and Cozy — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101402` · JP ぽかぽか · internal 暖绒绒
 

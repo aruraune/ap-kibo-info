@@ -8,6 +8,8 @@ JP ララティ · id `500819` · element Lightning · tier 3 · race Fantasy, S
 
 ## Lightning Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_507001_7.png" width="48" alt="">
+
 id `5070012` · JP 雷弾 · internal 雷弹 · element Lightning
 
 Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
@@ -35,6 +37,8 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 
 ## Explosive Lightning Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_507004_7.png" width="48" alt="">
+
 id `5070013` · JP 爆裂雷弾 · internal 爆裂雷弹 · element Lightning
 
 Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
@@ -61,6 +65,8 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
   </details>
 
 ## Larati's Seed — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500820_01_7.png" width="48" alt="">
 
 id `50081905` · JP ララティの種 · internal 静电种子 · element Lightning
 
@@ -188,6 +194,8 @@ Deals continuous Lightning DMG to enemies and inflicts "Shock". "Shock": Taking 
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `5102820` · JP 特性 · internal 静电
 

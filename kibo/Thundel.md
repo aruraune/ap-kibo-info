@@ -40,6 +40,8 @@ Home talents: Elemental Pioneer I–III, Innate Element Crafter I–III, Lightni
 
 ### Lightning Spirit's Ring — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500175_01_7.png" width="48" alt="">
+
 id `50017402` · JP 雷霊の鳴環 · internal 灵偶雷环 · element Lightning
 
 Attacks enemies, dealing Lightning DMG to nearby enemies. Consumes 1 Lightning Mark to inflict 10 stacks of "Shock" on enemies. "Paralysis": Triggers when "Shock" reaches 10 stacks, interrupting the target's action.
@@ -270,6 +272,8 @@ Attacks enemies, dealing Lightning DMG to nearby enemies. Consumes 1 Lightning M
 
 ### Lightning Orb Volley — Skill
 
+<img src="../img/skill/tex_icon_petskill_507001_7.png" width="48" alt="">
+
 id `507081` · JP 雷球連発 · internal 雷球连射 · element Lightning
 
 Fires a series of small Thunder Balls, dealing Lightning DMG to enemies.
@@ -337,6 +341,8 @@ Fires a series of small Thunder Balls, dealing Lightning DMG to enemies.
 ## Co-op Attack
 
 ### Thundel Thunder Strike — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_7.png" width="48" alt="">
 
 id `50017404` · JP サンデルの雷撃 · internal 灵偶雷击 · element Lightning
 
@@ -409,6 +415,8 @@ id `50004505`
 
 ### 关卡-沟通-雷 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700105`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -417,6 +425,8 @@ id `700105`
 
 ### 关卡-开心-雷 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700205`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -424,6 +434,8 @@ id `700205`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-雷 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700305`
 
@@ -454,6 +466,8 @@ id `50017403`
 ## Traits (fixed for this Kibo)
 
 ### Energy Body — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101302` · JP エネルギー体 · internal 能量体
 

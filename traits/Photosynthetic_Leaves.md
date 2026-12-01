@@ -4,6 +4,8 @@
 
 ## Photosynthetic Leaves
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101401` · JP 光合成の葉 · internal 光合叶片
 
 Increases this Kibo's ATK and DEF by 0.6% every 1s, up to 24%. This bonus ends when leaving the field.

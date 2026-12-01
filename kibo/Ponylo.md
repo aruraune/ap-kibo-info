@@ -40,6 +40,8 @@ Home talents: Farming Pioneer I–III
 
 ### Ground-Shaking Strike — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500468_01_3.png" width="48" alt="">
+
 id `50046701` · JP 地揺れの一撃 · internal 震踪踏击 · element Earth
 
 Attacks enemies, dealing Earth DMG and increasing their Break Efficiency Taken.
@@ -199,6 +201,8 @@ Attacks enemies, dealing Earth DMG and increasing their Break Efficiency Taken.
 
 ### Rockfall — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_506021_3.png" width="48" alt="">
+
 id `506021` · JP 落石 · internal 落石 · element Earth
 
 Summons falling rocks above the target location, dealing Earth DMG to enemies.
@@ -264,6 +268,8 @@ Summons falling rocks above the target location, dealing Earth DMG to enemies.
   </details>
 
 ### Rock Slab Slam — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_506081_3.png" width="48" alt="">
 
 id `506081` · JP 岩板叩きつけ · internal 岩板砸击 · element Earth
 
@@ -332,6 +338,8 @@ Summons a rock slab to strike enemies, dealing Earth DMG on hit.
 ## Co-op Attack
 
 ### Ponylo's Charge — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_3.png" width="48" alt="">
 
 id `50046704` · JP ポニーロの突撃 · internal 小岩突击 · element Earth
 
@@ -421,6 +429,8 @@ id `50004505`
 
 ### 关卡-沟通-地 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -429,6 +439,8 @@ id `700104`
 
 ### 关卡-开心-地 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700204`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -436,6 +448,8 @@ id `700204`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-地 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700304`
 
@@ -466,6 +480,8 @@ id `50046703` · element Earth
 ## Traits (fixed for this Kibo)
 
 ### Iron Hooves — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101218` · JP 鉄の蹄 · internal 铁蹄
 

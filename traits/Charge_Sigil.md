@@ -4,6 +4,8 @@
 
 ## Charge Sigil
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101502` · JP チャージの紋様 · internal 聚能花纹
 
 Gaining a Mark restores 1 Energy to this Kibo.

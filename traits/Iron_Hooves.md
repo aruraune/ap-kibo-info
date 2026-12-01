@@ -4,6 +4,8 @@
 
 ## Iron Hooves
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101218` · JP 鉄の蹄 · internal 铁蹄
 
 Scoring a critical hit increases Break Efficiency by 30% for 5s.

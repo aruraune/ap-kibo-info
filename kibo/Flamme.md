@@ -43,6 +43,8 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 ### Flame Stomp — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500039_01_1.png" width="48" alt="">
+
 id `50003701` · JP 炎の踏破 · internal 火苗踏击 · element Fire Attribute
 
 Attacks enemies for Fire DMG. Consumes 1 Fire Mark to also deal EX DMG.
@@ -273,6 +275,8 @@ Attacks enemies for Fire DMG. Consumes 1 Fire Mark to also deal EX DMG.
 
 ### Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
+
 id `501001` · JP ファイアボール · internal 火球 · element Fire Attribute
 
 Fires a Fireball at the enemy, dealing Fire DMG.
@@ -358,6 +362,8 @@ Fires a Fireball at the enemy, dealing Fire DMG.
 
 ### Flame Charge — Skill
 
+<img src="../img/skill/tex_icon_petskill_501010_1.png" width="48" alt="">
+
 id `501010` · JP 火炎の突撃 · internal 火焰冲撞 · element Fire Attribute
 
 Rams forward, dealing Fire DMG to enemies in the area.
@@ -425,6 +431,8 @@ Rams forward, dealing Fire DMG to enemies in the area.
 ## Co-op Attack
 
 ### Flamme's Ram — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
 id `50003704` · JP フラーメの体当たり · internal 羊羊撞击 · element Fire Attribute
 
@@ -512,6 +520,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -520,6 +530,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -527,6 +539,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -557,6 +571,8 @@ id `50003703`
 ## Traits (fixed for this Kibo)
 
 ### Elemental Horns — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101221` · JP 元素の角 · internal 元素之角
 

@@ -27,6 +27,8 @@ Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pio
 
 ### Crimson Duskfire — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500611_01_1.png" width="48" alt="">
+
 id `50061101` · JP 緋霞熾炎 · internal 绯霞炽炎 · element Fire Attribute
 
 Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 Fire Mark. "Bond": Increases Fire DMG dealt. "Interwoven Bonds": Gained when "Bond" reaches 9 stacks. Further increases Fire DMG dealt.
@@ -478,6 +480,8 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 
 ### Homing Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
+
 id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire Attribute
 
 Launches a small homing Fireball that deals Fire DMG.
@@ -627,6 +631,8 @@ Launches a small homing Fireball that deals Fire DMG.
 
 ### Charged Blast — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_504083_2.png" width="48" alt="">
+
 id `504083` · JP チャージ噴出 · internal 蓄能喷涌 · element Wind
 
 Fires 1 beam, dealing Wind DMG to each enemy in its path.
@@ -677,6 +683,8 @@ Fires 1 beam, dealing Wind DMG to each enemy in its path.
 ## Co-op Attack
 
 ### Dreambloom Nine-Tail's Strike — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
 id `50061104` · JP 夢華の九尾の打撃 · internal 九尾击打 · element Fire Attribute
 
@@ -781,6 +789,8 @@ id `50004505`
 
 ### 关卡-沟通-火 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700101`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -789,6 +799,8 @@ id `700101`
 
 ### 关卡-开心-火 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700201`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -796,6 +808,8 @@ id `700201`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-火 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700301`
 
@@ -816,6 +830,8 @@ Wind Puzzle Skill
 **Cooldown in battle:** 2.5 s
 
 ### 关卡-沟通-风 — slot 508
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700103`
 
@@ -846,6 +862,8 @@ id `50061103`
 ## Traits (fixed for this Kibo)
 
 ### Interwoven Bonds — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `520174` · JP 繋がる縁 · internal 结缘
 
@@ -1115,6 +1133,8 @@ Each skill use grants all allies "Bond", increasing Fire DMG dealt by 0.3% per 1
 [other Kibo with this trait](../traits/Interwoven_Bonds.md)
 
 ### Flammable Body — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101226` · JP 引火体質 · internal 引火体质
 

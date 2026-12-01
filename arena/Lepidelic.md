@@ -8,6 +8,8 @@ JP ハルシヨン · id `500045` · element Wind, Light · tier 5 · race Fanta
 
 ## Wind Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_504018_2.png" width="48" alt="">
+
 id `5040012` · JP 風弾 · internal 风弹 · element Wind
 
 Fires 3 Breeze Shots, dealing Wind DMG to enemies.
@@ -35,6 +37,8 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 
 ## Light Orb Follow-Up — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_508011_8.png" width="48" alt="">
+
 id `5080013` · JP 光体追撃 · internal 光体追击 · element Light
 
 Fires a homing light orb at the enemy, dealing Light DMG.
@@ -61,6 +65,8 @@ Fires a homing light orb at the enemy, dealing Light DMG.
   </details>
 
 ## Lepidelic's Wing Dust — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500045_01_2.png" width="48" alt="">
 
 id `500045109` · JP ハルシヨンの燐粉 · internal 幻蝶磷粉 · element Wind
 
@@ -212,6 +218,8 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020185` · JP 特性 · internal 蝶舞
 

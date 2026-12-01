@@ -49,6 +49,8 @@ Home talents: Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intui
 
 ### Mountain-Piercing Strike — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500053_02_3.png" width="48" alt="">
+
 id `50005302` · JP 山穿の猛撃 · internal 钻山猛击 · element Earth
 
 Attacks enemies for Earth DMG and Taunts them. Also increases all allies' DEF.
@@ -271,6 +273,8 @@ Attacks enemies for Earth DMG and Taunts them. Also increases all allies' DEF.
 
 ### Rock Slab Slam — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_506081_3.png" width="48" alt="">
+
 id `506081` · JP 岩板叩きつけ · internal 岩板砸击 · element Earth
 
 Summons a rock slab to strike enemies, dealing Earth DMG on hit.
@@ -336,6 +340,8 @@ Summons a rock slab to strike enemies, dealing Earth DMG on hit.
   </details>
 
 ### Rock Pillar Array — Skill
+
+<img src="../img/skill/tex_icon_petskill_506010_3.png" width="48" alt="">
 
 id `506033` · JP 岩柱陣列 · internal 地刺阵列 · element Earth
 
@@ -405,6 +411,8 @@ Spreads successive Rock Pillar Thrusts in a cone ahead, dealing Earth DMG to ene
 
 ### Granzalos's Heavy Strike — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_3.png" width="48" alt="">
+
 id `50005304` · JP グランザロスの重撃 · internal 钻山重击 · element Earth
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -455,6 +463,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Leyline Tremor — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50005305_3.png" width="48" alt="">
 
 id `50005305` · JP 地脈の震波 · internal 宠物坐骑技能 · element Earth
 
@@ -584,6 +594,8 @@ id `50004505`
 
 ### 关卡-沟通-地 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -592,6 +604,8 @@ id `700104`
 
 ### 关卡-开心-地 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700204`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -599,6 +613,8 @@ id `700204`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-地 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700304`
 
@@ -629,6 +645,8 @@ id `50005303`
 ## Traits (fixed for this Kibo)
 
 ### Layered Shell — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101109` · JP 積層の角質 · internal 积层角质
 

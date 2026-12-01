@@ -8,6 +8,8 @@ JP 塗山小玉 · id `500640` · element Wind, Light · tier 0 · race Unique, 
 
 ## 连续风刃 — Skill
 
+<img src="../img/skill/tex_icon_petskill_504012_2.png" width="48" alt="">
+
 id `5040051` · element Wind
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -116,6 +118,8 @@ id `5080051` · element Light
   </details>
 
 ## Breath of Young Leaves — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500260_01_4.png" width="48" alt="">
 
 id `50025901` · JP 若葉の息吹 · internal 蓬尾之息 · element Wood Attribute
 
@@ -321,6 +325,8 @@ Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020259` · JP 特性 · internal 萝冠Ⅱ
 

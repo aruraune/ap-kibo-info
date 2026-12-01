@@ -8,6 +8,8 @@ JP メロウミー · id `500093` · element Light · tier 3 · race Common · r
 
 ## Light Orb Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_508022_8.png" width="48" alt="">
+
 id `5080012` · JP 光体連射 · internal 光体连射 · element Light
 
 Launches 3 radiant projectiles at the target, dealing Light DMG.
@@ -34,6 +36,8 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
   </details>
 
 ## Light Orb Follow-Up — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_508011_8.png" width="48" alt="">
 
 id `5080013` · JP 光体追撃 · internal 光体追击 · element Light
 
@@ -62,6 +66,8 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 
 ## Emergency Heal — Arena Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500093_02_8.png" width="48" alt="">
+
 id `500093004` · JP 緊急回復 · internal 紧急治疗 · element Light
 
 Restores HP to allied Kibo on the field.
@@ -88,6 +94,8 @@ Restores HP to allied Kibo on the field.
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020093` · JP 特性 · internal 温暖皮毛
 

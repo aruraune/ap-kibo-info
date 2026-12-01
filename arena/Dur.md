@@ -8,6 +8,8 @@ JP ドゥル · id `500132` · element Earth · tier 1 · race Common · role At
 
 ## Rock Spike — Skill
 
+<img src="../img/skill/tex_icon_petskill_506001_3.png" width="48" alt="">
+
 id `5060011` · JP 岩錐 · internal 岩锥 · element Earth
 
 Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
@@ -85,6 +87,8 @@ Fires 3 stone spikes in succession, dealing Earth DMG to enemies.
 
 ## Stone Throw — Skill
 
+<img src="../img/skill/tex_icon_petskill_506005_3.png" width="48" alt="">
+
 id `5060012` · JP 投石 · internal 投石 · element Earth
 
 Throws floating rocks, dealing Earth DMG to enemies hit.
@@ -112,6 +116,8 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 ## Dur's Fur Everywhere — Arena Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500132_02_3.png" width="48" alt="">
+
 id `50013205` · JP ドゥルの毛まみれ · internal 一地嘟噜毛 · element Earth
 
 Rams forward, dealing Earth DMG to enemies.
@@ -138,6 +144,8 @@ Rams forward, dealing Earth DMG to enemies.
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020132` · JP 特性 · internal 轻灵身躯
 

@@ -45,6 +45,8 @@ Home talents: Innate Spinner I–III, Spinning Pioneer I–III, Elemental Pionee
 
 ### Rulief's Concerto — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500166_01_7.png" width="48" alt="">
+
 id `50016502` · JP ルリィフの協奏 · internal 雷鸣协奏 · element Lightning
 
 Plays a melody of lightning, increasing Lightning DMG dealt by other allies. Also grants all allies 1 Lightning Mark.
@@ -273,6 +275,8 @@ Plays a melody of lightning, increasing Lightning DMG dealt by other allies. Als
 
 ### Lightning Orb Volley — Skill
 
+<img src="../img/skill/tex_icon_petskill_507001_7.png" width="48" alt="">
+
 id `507081` · JP 雷球連発 · internal 雷球连射 · element Lightning
 
 Fires a series of small Thunder Balls, dealing Lightning DMG to enemies.
@@ -340,6 +344,8 @@ Fires a series of small Thunder Balls, dealing Lightning DMG to enemies.
 ## Co-op Attack
 
 ### Rulief's Charge — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_7.png" width="48" alt="">
 
 id `50016504` · JP ルリィフの突撃 · internal 雷灵突击 · element Lightning
 
@@ -412,6 +418,8 @@ id `50004505`
 
 ### 关卡-沟通-雷 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700105`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -420,6 +428,8 @@ id `700105`
 
 ### 关卡-开心-雷 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700205`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -427,6 +437,8 @@ id `700205`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-雷 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700305`
 
@@ -457,6 +469,8 @@ id `50016501` · element Lightning
 ## Traits (fixed for this Kibo)
 
 ### Lief — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101318` · JP リィフ · internal 花灵
 

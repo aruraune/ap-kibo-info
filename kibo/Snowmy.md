@@ -28,6 +28,8 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 ### Curse of Snow — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500081_01_5.png" width="48" alt="">
+
 id `50008003` · JP 雪の呪い · internal 雪咒 · element Ice
 
 Increases Ice allies' Break Efficiency, then repeatedly deals Ice DMG to enemies. Also grants all allies 1 Ice Mark.
@@ -271,6 +273,8 @@ Increases Ice allies' Break Efficiency, then repeatedly deals Ice DMG to enemies
 
 ### Snowball Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_503031_5.png" width="48" alt="">
+
 id `503031` · JP 雪玉連発 · internal 雪球连发 · element Ice
 
 Fires 3 snowballs at enemies, dealing Ice DMG on hit.
@@ -319,6 +323,8 @@ Fires 3 snowballs at enemies, dealing Ice DMG on hit.
   </details>
 
 ### Giant Snowball — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_503042_5.png" width="48" alt="">
 
 id `503042` · JP 大雪玉 · internal 大雪球 · element Ice
 
@@ -417,6 +423,8 @@ Launches 1 Giant Snowball at the enemy. It rolls straight along the ground and g
 
 ### Snowmy's Thrust — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_5.png" width="48" alt="">
+
 id `50008004` · JP スノウミーの刺撃 · internal 绒耳刺击 · element Ice
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -505,6 +513,8 @@ id `50004505`
 
 ### 关卡-沟通-冰 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700106`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -530,6 +540,8 @@ id `700106`
 
 ### 关卡-开心-冰 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700206`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -537,6 +549,8 @@ id `700206`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-冰 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700306`
 
@@ -567,6 +581,8 @@ id `50008001`
 ## Traits (fixed for this Kibo)
 
 ### Clever and Cute — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101514` · JP 利発でかわいい · internal 机灵可爱
 

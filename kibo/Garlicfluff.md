@@ -44,6 +44,8 @@ Home talents: Farming Pioneer I–III
 
 ### Garlic in Full Bloom — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500897_01_4.png" width="48" alt="">
+
 id `50089601` · JP 大蒜の香り満開 · internal 蒜绒-宠物大招 · element Wood Attribute
 
 Charges up in the air and rushes forward, dealing Wood DMG to enemies in its path. On hit, leaves acrid smoke at the point of impact. Enemies that touch it take more DMG, and allies who touch it gain Break Efficiency.
@@ -225,6 +227,8 @@ Charges up in the air and rushes forward, dealing Wood DMG to enemies in its pat
 
 ### 3x Leaf Blade — Skill
 
+<img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
+
 id `505061` · JP 3連葉刃 · internal 多重飞叶 · element Wood Attribute
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
@@ -310,6 +314,8 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 ### A Whiff of Garlic — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
+
 id `50089602` · JP 大蒜の香り漂う · internal 蒜绒-合击技能 · element Wood Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -378,6 +384,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### Mini Heli-Bird — Mounted Skill
 
+<img src="../img/skill/tex_icon_MountSkill_50029805_4.png" width="48" alt="">
+
 id `50002307` · JP 小型ヘリバード · internal 坐骑技能 · element Wood Attribute
 
 Flaps hard to rise a short distance straight up.
@@ -442,6 +450,8 @@ id `50004505`
 
 ### 关卡-沟通-木 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700107`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -450,6 +460,8 @@ id `700107`
 
 ### 关卡-开心-木 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700207`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -457,6 +469,8 @@ id `700207`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-木 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700307`
 
@@ -478,6 +492,8 @@ id `500102`
 
 ### Trait — slot 603
 
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
+
 id `5102048` · JP 特性 · internal 部署支援-技能
 
 ## Helper skills
@@ -491,6 +507,8 @@ id `50089603`
 ## Traits (fixed for this Kibo)
 
 ### Plant Toxin — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101515` · JP 植物の毒素 · internal 植物毒素
 

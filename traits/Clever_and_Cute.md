@@ -4,6 +4,8 @@
 
 ## Clever and Cute
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101514` · JP 利発でかわいい · internal 机灵可爱
 
 When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for 16s.

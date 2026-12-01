@@ -27,6 +27,8 @@ Home talents: Farming Pioneer I–III
 
 ### Breath of Young Leaves — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500260_01_4.png" width="48" alt="">
+
 id `50025901` · JP 若葉の息吹 · internal 蓬尾之息 · element Wood Attribute
 
 Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants all allies 1 Wood Mark.
@@ -234,6 +236,8 @@ Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants
 
 ### Sunlight Laser — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_505132_4.png" width="48" alt="">
+
 id `505132` · JP 陽光レーザー · internal 阳光射线 · element Wood Attribute
 
 Fires a beam forward, dealing Wood DMG to enemies.
@@ -319,6 +323,8 @@ Fires a beam forward, dealing Wood DMG to enemies.
 
 ### Seed Burst — Skill
 
+<img src="../img/skill/tex_icon_petskill_505004_4.png" width="48" alt="">
+
 id `505031` · JP 種バースト · internal 种子连射 · element Wood Attribute
 
 Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
@@ -386,6 +392,8 @@ Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 ## Co-op Attack
 
 ### Flattail's Tail Sweep — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
 id `50025904` · JP フラテールの尻尾なぎ払い · internal 蓬狐扫尾 · element Wood Attribute
 
@@ -475,6 +483,8 @@ id `50004505`
 
 ### 关卡-沟通-木 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700107`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -483,6 +493,8 @@ id `700107`
 
 ### 关卡-开心-木 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700207`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -490,6 +502,8 @@ id `700207`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-木 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700307`
 
@@ -520,6 +534,8 @@ id `50025903`
 ## Traits (fixed for this Kibo)
 
 ### Luxurious Fur — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101111` · JP 豪奢な毛皮 · internal 华贵皮毛
 

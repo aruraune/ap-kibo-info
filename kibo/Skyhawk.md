@@ -45,6 +45,8 @@ Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition
 
 ### Gale Wingblade — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500065_01_2.png" width="48" alt="">
+
 id `50006501` · JP 烈風の翼刃 · internal 风锐翼展 · element Wind
 
 Increases this Kibo's Break Efficiency and grants all allies 1 Wind Mark. Then charges forward, dealing Wind DMG to enemies.
@@ -288,6 +290,8 @@ Increases this Kibo's Break Efficiency and grants all allies 1 Wind Mark. Then c
 
 ### Cyclone — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_504051_2.png" width="48" alt="">
+
 id `504051` · JP 気旋 · internal 气旋 · element Wind
 
 Summons 1 cyclone, dealing Wind DMG to enemies.
@@ -370,6 +374,8 @@ Summons 1 cyclone, dealing Wind DMG to enemies.
   </details>
 
 ### Multiple Wind Blades — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_504073_2.png" width="48" alt="">
 
 id `504073` · JP 多重風刃 · internal 多重风刃 · element Wind
 
@@ -601,6 +607,8 @@ Continuously fires Wind Blades that travel forward and deal Wind DMG to enemies.
 
 ### Skyhawk's Thrust — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_2.png" width="48" alt="">
+
 id `50006504` · JP スカイホークの刺撃 · internal 风剪刺击 · element Wind
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -651,6 +659,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Sky-Rending Wind Blade — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50006506_2.png" width="48" alt="">
 
 id `50006507` · JP 裂空の風刃 · internal 裂空风刃 · element Wind
 
@@ -733,6 +743,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -741,6 +753,8 @@ id `700103`
 
 ### 关卡-开心-风 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700203`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -748,6 +762,8 @@ id `700203`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-风 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700303`
 
@@ -778,6 +794,8 @@ id `50006503`
 ## Traits (fixed for this Kibo)
 
 ### Hawk Eyes — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101220` · JP 鷹の眼 · internal 鹰眼
 

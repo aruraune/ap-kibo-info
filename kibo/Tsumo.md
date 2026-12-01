@@ -49,6 +49,8 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 ### Tsumo's Sprout — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500048_02_4.png" width="48" alt="">
+
 id `50004604` · JP ツーモの芽吹き · internal 木苞生长 · element Wood Attribute
 
 Creates a field of Wood energy that continuously restores HP to allies in range.
@@ -189,6 +191,8 @@ Creates a field of Wood energy that continuously restores HP to allies in range.
 
 ### Blossom Shot — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_505121_4.png" width="48" alt="">
+
 id `505121` · JP 開花の魔弾 · internal 绽放飞弹 · element Wood Attribute
 
 Summons 1 Flower Cannon nearby. It fires missiles at enemies in several volleys, dealing Wood DMG.
@@ -237,6 +241,8 @@ Summons 1 Flower Cannon nearby. It fires missiles at enemies in several volleys,
   </details>
 
 ### Floating Missile — Skill
+
+<img src="../img/skill/tex_icon_petskill_505013_4.png" width="48" alt="">
 
 id `505111` · JP 浮遊ミサイル · internal 浮游飞弹 · element Wood Attribute
 
@@ -305,6 +311,8 @@ Fires 3 energy missiles, dealing Wood DMG to enemies.
 ## Co-op Attack
 
 ### Tsumo's Charge — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
 id `50004602` · JP ツーモの突撃 · internal 木苞冲击 · element Wood Attribute
 
@@ -394,6 +402,8 @@ id `50004505`
 
 ### 关卡-沟通-木 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700107`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -402,6 +412,8 @@ id `700107`
 
 ### 关卡-开心-木 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700207`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -409,6 +421,8 @@ id `700207`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-木 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700307`
 
@@ -439,6 +453,8 @@ id `50004605` · element Wood Attribute
 ## Traits (fixed for this Kibo)
 
 ### Photosynthetic Leaves — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101401` · JP 光合成の葉 · internal 光合叶片
 

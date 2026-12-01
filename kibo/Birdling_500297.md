@@ -31,6 +31,8 @@ Home talents: Farming Pioneer I–III
 
 ### Mash — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500024_01_4.png" width="48" alt="">
+
 id `50002304` · JP マッシュ · internal 扑通变菜 · element Wood Attribute
 
 Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
@@ -209,6 +211,8 @@ Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 
 ### Floating Missile Barrage — Skill
 
+<img src="../img/skill/tex_icon_petskill_505009_4.png" width="48" alt="">
+
 id `505112` · JP 浮遊連弾 · internal 浮游连弹 · element Wood Attribute
 
 Fires multiple energy missiles in succession, dealing Wood DMG to enemies. On the 5th attack, fires 1 additional giant energy missile.
@@ -306,6 +310,8 @@ Fires multiple energy missiles in succession, dealing Wood DMG to enemies. On th
 
 ### Birdling's Charge — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
+
 id `50002305` · JP キャベッコの突撃 · internal 苗苗冲击 · element Wood Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -356,6 +362,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Mini Heli-Bird — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50029805_4.png" width="48" alt="">
 
 id `50002307` · JP 小型ヘリバード · internal 坐骑技能 · element Wood Attribute
 
@@ -421,6 +429,8 @@ id `50004505`
 
 ### 关卡-沟通-木 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700107`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -429,6 +439,8 @@ id `700107`
 
 ### 关卡-开心-木 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700207`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -436,6 +448,8 @@ id `700207`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-木 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700307`
 
@@ -457,6 +471,8 @@ id `500102`
 
 ### Trait — slot 603
 
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
+
 id `5102048` · JP 特性 · internal 部署支援-技能
 
 ## Helper skills
@@ -470,6 +486,8 @@ id `50002303`
 ## Traits (fixed for this Kibo)
 
 ### Thick-Leaf Plant — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101219` · JP 厚葉の植物 · internal 大叶植物
 

@@ -8,6 +8,8 @@ JP 蒜鳥 · id `500897` · element Wood Attribute · tier 3 · race Unique, Fea
 
 ## Flying Blade — Skill
 
+<img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
+
 id `5050013` · JP 飛刃 · internal 飞叶 · element Wood Attribute
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
@@ -47,6 +49,8 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
   </details>
 
 ## Energy Shot — Skill
+
+<img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
 id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
 
@@ -102,6 +106,8 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
   </details>
 
 ## Soaked in Flavor — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500897_01_4.png" width="48" alt="">
 
 id `50089710` · JP 味しみしみ · internal 【擂台】蒜鸟-宠物大招 · element Wood Attribute
 
@@ -178,6 +184,8 @@ Leaps and slams the ground 3 times in succession. Each hit deals Wood DMG and le
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020897` · JP 特性 · internal 蒜绒-部署支援
 

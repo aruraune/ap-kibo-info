@@ -44,6 +44,8 @@ Home talents: Farming Pioneer I–III
 
 ### Soaked in Flavor — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500897_01_4.png" width="48" alt="">
+
 id `50089701` · JP 味しみしみ · internal 蒜鸟-宠物大招 · element Wood Attribute
 
 Leaps in anger 3 times. Each landing deals Wood DMG to enemies in the area and leaves acrid smoke. Enemies that touch the smoke take more DMG, and allies gain Break Efficiency.
@@ -271,6 +273,8 @@ Leaps in anger 3 times. Each landing deals Wood DMG to enemies in the area and l
 
 ### 3x Leaf Blade — Skill
 
+<img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
+
 id `505061` · JP 3連葉刃 · internal 多重飞叶 · element Wood Attribute
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
@@ -356,6 +360,8 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 ### Garlic, Garlic — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
+
 id `50089702` · JP 大蒜、大蒜 · internal 蒜鸟-合击技能 · element Wood Attribute
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -423,6 +429,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 ## Mounted Skill
 
 ### Heli-Bird — Mounted Skill
+
+<img src="../img/skill/tex_icon_MountSkill_50002406_4.png" width="48" alt="">
 
 id `50002408` · JP ヘリバード · internal 紧急爬升 · element Wood Attribute
 
@@ -496,6 +504,8 @@ id `50002414`
 
 ### 关卡-沟通-木 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700107`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -504,6 +514,8 @@ id `700107`
 
 ### 关卡-开心-木 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700207`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -511,6 +523,8 @@ id `700207`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-木 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700307`
 
@@ -541,6 +555,8 @@ id `50089703`
 ## Traits (fixed for this Kibo)
 
 ### Plant Toxin — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101515` · JP 植物の毒素 · internal 植物毒素
 

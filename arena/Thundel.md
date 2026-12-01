@@ -8,6 +8,8 @@ JP サンデル · id `500174` · element Lightning · tier 1 · race Fantasy, E
 
 ## Lightning Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_507001_7.png" width="48" alt="">
+
 id `5070012` · JP 雷弾 · internal 雷弹 · element Lightning
 
 Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
@@ -35,6 +37,8 @@ Fires 3 small Lightning Orbs, dealing Lightning DMG to enemies.
 
 ## Explosive Lightning Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_507004_7.png" width="48" alt="">
+
 id `5070013` · JP 爆裂雷弾 · internal 爆裂雷弹 · element Lightning
 
 Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
@@ -61,6 +65,8 @@ Fires 1 Lightning Orb at enemies, dealing Lightning DMG.
   </details>
 
 ## Lightning Spirit's Ring — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500175_01_7.png" width="48" alt="">
 
 id `50017405` · JP 雷霊の鳴環 · internal 灵偶雷环 · element Lightning
 
@@ -101,6 +107,8 @@ Expands a ring of lightning, dealing Lightning DMG to nearby enemies. Then chang
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020175` · JP 特性 · internal 雷核
 

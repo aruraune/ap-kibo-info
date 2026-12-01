@@ -41,6 +41,8 @@ Home talents: Farming Pioneer I–III
 
 ### Earthquake Reverberation — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500206_01_8.png" width="48" alt="">
+
 id `50020601` · JP 地揺れの残響 · internal 震地回响 · element Light
 
 Deals Light DMG to nearby enemies and increases all allies' ATK. Also grants all allies 1 Light Mark.
@@ -306,6 +308,8 @@ Deals Light DMG to nearby enemies and increases all allies' ATK. Also grants all
 
 ### Light Orb Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_508022_8.png" width="48" alt="">
+
 id `508022` · JP 光体連射 · internal 光体连射 · element Light
 
 Fires 3 bursts of light at enemies, dealing Light DMG.
@@ -354,6 +358,8 @@ Fires 3 bursts of light at enemies, dealing Light DMG.
   </details>
 
 ### Piercing Laser — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_508051_8.png" width="48" alt="">
 
 id `508051` · JP 貫通レーザー · internal 穿透光束 · element Light
 
@@ -442,6 +448,8 @@ Fires a Piercing Laser at enemies, dealing Light DMG.
 
 ### Trango's Crushing Pressure — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_8.png" width="48" alt="">
+
 id `50020604` · JP トランゴの重圧 · internal 驮驮重压 · element Light
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -510,6 +518,8 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### Energy Saver — Mounted Skill
 
+<img src="../img/skill/tex_icon_MountSkill_50020605_8.png" width="48" alt="">
+
 id `50020606` · JP 省エネ体質 · internal 驮驮龙-坐骑技能 · element Light
 
 Passive: Moving consumes no Fullness. Dashing consumes less Fullness.
@@ -557,6 +567,8 @@ id `50004505`
 
 ### 关卡-沟通-光 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700108`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -565,6 +577,8 @@ id `700108`
 
 ### 关卡-开心-光 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700208`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -572,6 +586,8 @@ id `700208`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-光 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700308`
 
@@ -602,6 +618,8 @@ id `50020603`
 ## Traits (fixed for this Kibo)
 
 ### Polarizing Hide — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101311` · JP 偏光表皮 · internal 折光表皮
 

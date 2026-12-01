@@ -10,6 +10,8 @@ JP オータミット · id `500562` · element Earth · tier 0 · race Fantasy,
 
 ### Scythe Storm — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500470_01_3.png" width="48" alt="">
+
 id `50047001` · JP サイスストーム · internal 镰舞风暴 · element Earth
 
 Deals Earth DMG to nearby enemies and increases the Earth DMG they take.
@@ -353,6 +355,8 @@ Deals Earth DMG to nearby enemies and increases the Earth DMG they take.
 
 ### Rock Pillar Array — Skill
 
+<img src="../img/skill/tex_icon_petskill_506010_3.png" width="48" alt="">
+
 id `506033` · JP 岩柱陣列 · internal 地刺阵列 · element Earth
 
 Spreads successive Rock Pillar Thrusts in a cone ahead, dealing Earth DMG to enemies in range.
@@ -418,6 +422,8 @@ Spreads successive Rock Pillar Thrusts in a cone ahead, dealing Earth DMG to ene
   </details>
 
 ### Stone Throw — Skill
+
+<img src="../img/skill/tex_icon_petskill_506005_3.png" width="48" alt="">
 
 id `506051` · JP 投石 · internal 投石 · element Earth
 
@@ -486,6 +492,8 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 ## Co-op Attack
 
 ### Autamit's assault — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_3.png" width="48" alt="">
 
 id `50047007` · JP オータミットの突襲 · internal 秋日突袭 · element Earth
 
@@ -575,6 +583,8 @@ id `50004505`
 
 ### 关卡-沟通-地 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700104`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -583,6 +593,8 @@ id `700104`
 
 ### 关卡-开心-地 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700204`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -590,6 +602,8 @@ id `700204`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-地 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700304`
 

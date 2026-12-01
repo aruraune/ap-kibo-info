@@ -12,6 +12,8 @@ JP ディーガルム · id `500062` · element Dark · tier 0 · race Common ·
 
 ### Shadow Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_509001_9.png" width="48" alt="">
+
 id `509001` · JP 暗影連射 · internal 暗影连射 · element Dark
 
 Fires 3 small shadow orbs at enemies, dealing Dark DMG.
@@ -78,6 +80,8 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
 ### Shadow Might — Skill
 
+<img src="../img/skill/tex_icon_petskill_509002_9.png" width="48" alt="">
+
 id `509002` · JP 暗影の巨力 · internal 暗影巨力 · element Dark
 
 Fires 1 shadow orb at the enemy, dealing Dark DMG.
@@ -143,6 +147,8 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
   </details>
 
 ### Night Bite — slot 4
+
+<img src="../img/skill/tex_icon_petskill_509004_9.png" width="48" alt="">
 
 id `509004` · JP 闇夜の咬撃 · internal 恶夜撕咬 · element Dark
 
@@ -227,6 +233,8 @@ Bites ahead, dealing Dark DMG to enemies in range.
 
 ### Eye in the Mist — slot 5
 
+<img src="../img/skill/tex_icon_petskill_509007_9.png" width="48" alt="">
+
 id `509007` · JP 霧中の眼 · internal 迷雾之眼 · element Dark
 
 Summons Eye in the Mist at the enemy's location. It continuously draws in nearby enemies and deals Dark DMG. When it expires, it explodes, dealing Dark DMG over a wide area.
@@ -286,6 +294,8 @@ id `50004505`
 
 ### 关卡-沟通-暗 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700109`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -294,6 +304,8 @@ id `700109`
 
 ### 关卡-开心-暗 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700209`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -301,6 +313,8 @@ id `700209`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-暗 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700309`
 

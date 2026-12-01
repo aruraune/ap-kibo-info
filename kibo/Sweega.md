@@ -45,6 +45,8 @@ Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Int
 
 ### Spiral Wind Blade — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500001_02_2.png" width="48" alt="">
+
 id `50009203` · JP 螺旋風刃 · internal 风刃 · element Wind
 
 Attacks enemies for Wind DMG.
@@ -168,6 +170,8 @@ Attacks enemies for Wind DMG.
 
 ### Wind Fang — Skill
 
+<img src="../img/skill/tex_icon_petskill_504003_2.png" width="48" alt="">
+
 id `504003` · JP 風の牙 · internal 风牙 · element Wind
 
 Attacks enemies ahead, dealing Wind DMG.
@@ -234,6 +238,8 @@ Attacks enemies ahead, dealing Wind DMG.
 
 ### Wind Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_504018_2.png" width="48" alt="">
+
 id `504034` · JP 風弾 · internal 风弹 · element Wind
 
 Fires 3 Breeze Shots, dealing Wind DMG to enemies.
@@ -284,6 +290,8 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 ## Co-op Attack
 
 ### Sweega's Bite — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_2.png" width="48" alt="">
 
 id `50009202` · JP スウィーガの噛みつき · internal 伶牙扑咬 · element Wind
 
@@ -356,6 +364,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -364,6 +374,8 @@ id `700103`
 
 ### 关卡-开心-风 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700203`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -371,6 +383,8 @@ id `700203`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-风 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700303`
 
@@ -401,6 +415,8 @@ id `50009201`
 ## Traits (fixed for this Kibo)
 
 ### Hunter's Nose — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101209` · JP ハンターの嗅覚 · internal 猎手嗅觉
 

@@ -8,6 +8,8 @@ JP ツイーチ · id `500605` · element Wind · tier 4 · race Unique, Feather
 
 ## Wind Shot — Skill
 
+<img src="../img/skill/tex_icon_petskill_504018_2.png" width="48" alt="">
+
 id `5040012` · JP 風弾 · internal 风弹 · element Wind
 
 Fires 3 Breeze Shots, dealing Wind DMG to enemies.
@@ -34,6 +36,8 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
   </details>
 
 ## Wind Blade — Skill
+
+<img src="../img/skill/tex_icon_petskill_504014_2.png" width="48" alt="">
 
 id `5040013` · JP 風刃 · internal 风刃 · element Wind
 
@@ -62,6 +66,8 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 
 ## Restorative Dust — Arena Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500606_01_2.png" width="48" alt="">
+
 id `50060506` · JP 回復の粉塵 · internal 治疗粉尘 · element Wind
 
 Continuously restores HP to nearby allied Kibo.
@@ -88,6 +94,8 @@ Continuously restores HP to nearby allied Kibo.
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020606` · JP 特性 · internal 信使
 

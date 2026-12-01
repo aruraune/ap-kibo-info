@@ -4,6 +4,8 @@
 
 ## Shining Eyes
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101222` · JP 輝く瞳 · internal 辉瞳
 
 Deals 14% more DMG to Dark enemies.

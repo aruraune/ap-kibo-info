@@ -45,6 +45,8 @@ Home talents: Elemental Pioneer I–III, Innate Element Crafter I–III, Dark El
 
 ### Poison Mist Tongue — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500096_01_9.png" width="48" alt="">
+
 id `50009501` · JP 毒霧の舌 · internal 烟雾毒舌 · element Dark
 
 Repeatedly attacks enemies ahead, dealing Dark DMG and increasing the Dark DMG they take.
@@ -213,6 +215,8 @@ Repeatedly attacks enemies ahead, dealing Dark DMG and increasing the Dark DMG t
 ## Skills
 
 ### Ghostfire Barrage — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_509006_9.png" width="48" alt="">
 
 id `509006` · JP 幽火連射 · internal 鬼火连射 · element Dark
 
@@ -400,6 +404,8 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
 ### Shadow Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_509001_9.png" width="48" alt="">
+
 id `509001` · JP 暗影連射 · internal 暗影连射 · element Dark
 
 Fires 3 small shadow orbs at enemies, dealing Dark DMG.
@@ -468,6 +474,8 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
 ### Drogeco's Ram — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_9.png" width="48" alt="">
+
 id `50009504` · JP ドロゲコの体当たり · internal 雾蛙撞击 · element Dark
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -535,6 +543,8 @@ id `50004505`
 
 ### 关卡-沟通-暗 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700109`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -543,6 +553,8 @@ id `700109`
 
 ### 关卡-开心-暗 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700209`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -550,6 +562,8 @@ id `700209`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-暗 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700309`
 
@@ -580,6 +594,8 @@ id `50009503`
 ## Traits (fixed for this Kibo)
 
 ### Acidic Fluids — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101319` · JP 強酸の体液 · internal 强酸体液
 

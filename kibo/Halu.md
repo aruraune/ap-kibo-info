@@ -43,6 +43,8 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 ### Halu's Phosphor — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500045_01_2.png" width="48" alt="">
+
 id `50004302` · JP ハルウの燐粉 · internal 蝶磷粉 · element Wind
 
 Attacks enemies for Wind DMG.
@@ -301,6 +303,8 @@ Attacks enemies for Wind DMG.
 
 ### Wind Scattershot — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_504066_2.png" width="48" alt="">
+
 id `504066` · JP 風弾の散弾 · internal 风弹散射 · element Wind
 
 Fires 3 Wind Shots, dealing Wind DMG to enemies.
@@ -349,6 +353,8 @@ Fires 3 Wind Shots, dealing Wind DMG to enemies.
   </details>
 
 ### Spiral Wind Shot — Skill
+
+<img src="../img/skill/tex_icon_PetSkillPool_504061_2.png" width="48" alt="">
 
 id `504061` · JP 螺旋風弾 · internal 螺旋风弹 · element Wind
 
@@ -400,6 +406,8 @@ Fires 1 spiraling wind shot, dealing Wind DMG to enemies.
 ## Co-op Attack
 
 ### Halu's Dance — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_2.png" width="48" alt="">
 
 id `50004305` · JP ハルウの舞 · internal 小蝶舞 · element Wind
 
@@ -497,6 +505,8 @@ id `50004505`
 
 ### 关卡-沟通-风 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700103`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -505,6 +515,8 @@ id `700103`
 
 ### 关卡-开心-风 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700203`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -512,6 +524,8 @@ id `700203`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-风 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700303`
 
@@ -550,6 +564,8 @@ Light Puzzle Skill
 
 ### 关卡-沟通-光 — slot 508
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700108`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -579,6 +595,8 @@ id `50004304`
 ## Traits (fixed for this Kibo)
 
 ### Energizing Dust — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101601` · JP 活性燐粉 · internal 活性磷粉
 

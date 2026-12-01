@@ -8,6 +8,8 @@ JP ツルネフィ · id `500048` · element Wood Attribute · tier 2 · race Fa
 
 ## Flying Blade — Skill
 
+<img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
+
 id `5050013` · JP 飛刃 · internal 飞叶 · element Wood Attribute
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
@@ -47,6 +49,8 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
   </details>
 
 ## Energy Shot — Skill
+
+<img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
 id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
 
@@ -102,6 +106,8 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
   </details>
 
 ## The Reverberation of Tsurnefi — Arena Special Skill
+
+<img src="../img/skill/tex_icon_petskill_500048_02_4.png" width="48" alt="">
 
 id `50004806` · JP ツルネフィの残響 · internal 蔓音回响 · element Wood Attribute
 
@@ -245,6 +251,8 @@ Grants allied Kibo on the field an effect that restores their this Kibo's Energy
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020048` · JP 特性 · internal 木花苞
 

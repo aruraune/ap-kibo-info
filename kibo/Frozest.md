@@ -38,6 +38,8 @@ Home talents: Ice Element Expert I–III, Innate Element Crafter I–III, Elemen
 
 ### Frost Spirit's Domain — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500116_02_5.png" width="48" alt="">
+
 id `50011602` · JP 霜霊の寒域 · internal 霜灵寒域 · element Ice
 
 Attacks enemies for Ice DMG and increases their Ice DMG Taken. Also grants all allies 1 Ice Mark.
@@ -217,6 +219,8 @@ Attacks enemies for Ice DMG and increases their Ice DMG Taken. Also grants all a
 ## Skills
 
 ### Ice Crystal Barrage — Skill
+
+<img src="../img/skill/tex_icon_petskill_503010_5.png" width="48" alt="">
 
 id `503122` · JP 氷晶連錐 · internal 冰晶散射 · element Ice
 
@@ -729,6 +733,8 @@ Rapidly fires several small Ice Pillars. After 2 attacks, the next attack fires 
 
 ### Ice Pillar Beam Barrage — Skill
 
+<img src="../img/skill/tex_icon_petskill_503014_5.png" width="48" alt="">
+
 id `503132` · JP 氷柱連束 · internal 冰锥连束 · element Ice
 
 Summons 1 Ice Pillar nearby that fires a beam at enemies. When the beam hits, summons 3 small Ice Pillars around the enemy that attack with smaller beams. Both beam sizes deal Ice DMG on hit.
@@ -900,6 +906,8 @@ Summons 1 Ice Pillar nearby that fires a beam at enemies. When the beam hits, su
 
 ### Frozest's Ice Strike — Co-op Attack
 
+<img src="../img/skill/tex_icon_skill_petbreakatk_5.png" width="48" alt="">
+
 id `50011604` · JP フローゼストの氷撃 · internal 霜灵冰击 · element Ice
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
@@ -988,6 +996,8 @@ id `50004505`
 
 ### 关卡-沟通-冰 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700106`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -1013,6 +1023,8 @@ id `700106`
 
 ### 关卡-开心-冰 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700206`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -1020,6 +1032,8 @@ id `700206`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-冰 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700306`
 
@@ -1050,6 +1064,8 @@ id `50011603`
 ## Traits (fixed for this Kibo)
 
 ### Energy Body — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101302` · JP エネルギー体 · internal 能量体
 

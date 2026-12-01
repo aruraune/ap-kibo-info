@@ -42,6 +42,8 @@ Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–I
 
 ### Sound Wave — Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500181_01_9.png" width="48" alt="">
+
 id `50017901` · JP 音波 · internal 音波 · element Dark
 
 Releases a sound wave that deals Dark DMG to enemies and increases Dark allies' ATK. Also grants all allies 1 Dark Mark.
@@ -249,6 +251,8 @@ Releases a sound wave that deals Dark DMG to enemies and increases Dark allies' 
 
 ### Ghostfire Orb — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_509017_9.png" width="48" alt="">
+
 id `509017` · JP 幽火の玉 · internal 鬼火 · element Dark
 
 Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-the-Wisp". "Will-o'-the-Wisp": Deals continuous Dark DMG to the target.
@@ -408,6 +412,8 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
 
 ### Shadow Barrage — Skill
 
+<img src="../img/skill/tex_icon_PetSkillPool_509001_9.png" width="48" alt="">
+
 id `509001` · JP 暗影連射 · internal 暗影连射 · element Dark
 
 Fires 3 small shadow orbs at enemies, dealing Dark DMG.
@@ -475,6 +481,8 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 ## Co-op Attack
 
 ### Cheeky's Shadow — Co-op Attack
+
+<img src="../img/skill/tex_icon_skill_petbreakatk_9.png" width="48" alt="">
 
 id `50017904` · JP チーキィの影 · internal 竖耳蝠影 · element Dark
 
@@ -577,6 +585,8 @@ id `50004505`
 
 ### 关卡-沟通-暗 — world skill: Mining
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700109`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -585,6 +595,8 @@ id `700109`
 
 ### 关卡-开心-暗 — world skill: Swift Step
 
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
+
 id `700209`
 
 *No in-game name or description: the game has no player text for this skill.*
@@ -592,6 +604,8 @@ id `700209`
 **Cooldown in battle:** 2 s
 
 ### 关卡-伤心-暗 — slot 506
+
+<img src="../img/skill/tex_icon_petskill_501007_0.png" width="48" alt="">
 
 id `700309`
 
@@ -622,6 +636,8 @@ id `50017903`
 ## Traits (fixed for this Kibo)
 
 ### Acidic Fluids — Trait
+
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
 
 id `5101319` · JP 強酸の体液 · internal 强酸体液
 

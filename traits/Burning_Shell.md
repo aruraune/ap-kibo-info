@@ -4,6 +4,8 @@
 
 ## Burning Shell
 
+<img src="../img/skill/tex_icon_petskill_508001_0.png" width="48" alt="">
+
 id `5101102` · JP 燃える外殻 · internal 燃火外壳
 
 Increases this Kibo's DEF by 18%. When taking DMG, has a 10% chance to inflict "Burn" on enemies, dealing Fire DMG equal to 4% of ATK every 1s for 16s.

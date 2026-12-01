@@ -8,6 +8,8 @@ JP フィドロ · id `500211` · element Fire Attribute · tier 5 · race Fanta
 
 ## Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
+
 id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
 
 Launches a small homing Fireball that deals Fire DMG.
@@ -105,6 +107,8 @@ Launches a small homing Fireball that deals Fire DMG.
 
 ## Explosive Fireball — Skill
 
+<img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
+
 id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
 
 Fires a large Fireball at enemies, dealing Fire DMG.
@@ -160,6 +164,8 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 ## Flaming Rock Ward — Arena Special Skill
 
+<img src="../img/skill/tex_icon_petskill_500212_01_1.png" width="48" alt="">
+
 id `50021105` · JP 火岩の守護 · internal 火岩护盾 · element Fire Attribute
 
 Slams the ground, dealing Fire DMG to enemies and creating a shield that counterattacks.
@@ -188,6 +194,8 @@ Slams the ground, dealing Fire DMG to enemies and creating a shield that counter
   </details>
 
 ## Trait — Arena Trait
+
+<img src="../img/skill/tex_icon_skill_199001_04_0.png" width="48" alt="">
 
 id `51020212` · JP 特性 · internal 援护
 
