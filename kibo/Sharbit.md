@@ -15,14 +15,16 @@ JP シャルビット · id `500081` · element Ice · tier 6 · race Fantasy, S
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Element | 10–70 |
-| Handiwork | 10–70 |
+| [Element](../farm/README.md#element) | 10–70 |
+| [Handiwork](../farm/README.md#handiwork) | 10–70 |
 
-Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Elemental Pioneer I–III, Innate Element Crafter I–III, Ice Element Expert I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Milling Pioneer I–III
+Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Innate Miller](../home-talents/Innate_Miller.md) I–III, [Innate Tanner](../home-talents/Innate_Tanner.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Ice Element Expert](../home-talents/Ice_Element_Expert.md) I–III, [Spinning Pioneer](../home-talents/Spinning_Pioneer.md) I–III, [Tanning Pioneer](../home-talents/Tanning_Pioneer.md) I–III, [Milling Pioneer](../home-talents/Milling_Pioneer.md) I–III
 
 ## Special Skill
 

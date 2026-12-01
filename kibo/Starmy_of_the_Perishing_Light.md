@@ -10,13 +10,15 @@ JP 滅びゆく光のスターミィ · id `500753` · element Dark, Fire Attrib
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Kindling | 40–40 |
+| [Kindling](../farm/README.md#kindling) | 40–40 |
 
-Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III
+Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater_300303.md) I–III, [Refining Pioneer](../home-talents/Refining_Pioneer.md) I–III
 
 ## How to obtain
 

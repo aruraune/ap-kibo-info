@@ -15,14 +15,16 @@ JP ツイーチ · id `500605` · element Wind · tier 4 · race Unique, Feather
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Tending | 35–55 |
-| Farming | 35–55 |
+| [Tending](../farm/README.md#tending) | 35–55 |
+| [Farming](../farm/README.md#farming) | 35–55 |
 
-Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition I–III, Farming Pioneer I–III
+Home talents: [Hunting Pioneer](../home-talents/Hunting_Pioneer.md) I–III, [Hatching Boost](../home-talents/Hatching_Boost.md) I–III, [Hunting Intuition](../home-talents/Hunting_Intuition.md) I–III, [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
 
 ## How to obtain
 

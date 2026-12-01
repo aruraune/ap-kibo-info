@@ -15,14 +15,16 @@ JP エレキリー · id `500069` · element Lightning, Light · tier 6 · race 
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Element | 10–70 |
-| Logging | 10–70 |
+| [Element](../farm/README.md#element) | 10–70 |
+| [Logging](../farm/README.md#logging) | 10–70 |
 
-Home talents: Logging Pioneer I–III, Elemental Pioneer I–III, Innate Element Crafter I–III, Lightning Element Master I–III, Light Element Master I–III, Reliable Light Eater I–III, Logging Intuition I–III
+Home talents: [Logging Pioneer](../home-talents/Logging_Pioneer.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Lightning Element Master](../home-talents/Lightning_Element_Master.md) I–III, [Light Element Master](../home-talents/Light_Element_Master.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater.md) I–III, [Logging Intuition](../home-talents/Logging_Intuition.md) I–III
 
 ## How to obtain
 

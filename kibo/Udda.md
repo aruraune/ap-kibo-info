@@ -15,14 +15,16 @@ JP ウッダ · id `500516` · element Wood Attribute · tier 5 · race Fantasy,
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Handiwork | 45–65 |
-| Farming | 45–65 |
+| [Handiwork](../farm/README.md#handiwork) | 45–65 |
+| [Farming](../farm/README.md#farming) | 45–65 |
 
-Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Milling Pioneer I–III, Farming Pioneer I–III
+Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Innate Miller](../home-talents/Innate_Miller.md) I–III, [Innate Tanner](../home-talents/Innate_Tanner.md) I–III, [Spinning Pioneer](../home-talents/Spinning_Pioneer.md) I–III, [Tanning Pioneer](../home-talents/Tanning_Pioneer.md) I–III, [Milling Pioneer](../home-talents/Milling_Pioneer.md) I–III, [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
 
 ## How to obtain
 

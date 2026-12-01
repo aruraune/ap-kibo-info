@@ -10,14 +10,16 @@ JP クロディーメ · id `500399` · element Water Attribute · tier 5 · rac
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Tending | 35–55 |
-| Watering | 35–55 |
+| [Tending](../farm/README.md#tending) | 35–55 |
+| [Watering](../farm/README.md#watering) | 35–55 |
 
-Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition I–III, Watering Pioneer I–III
+Home talents: [Hunting Pioneer](../home-talents/Hunting_Pioneer.md) I–III, [Hatching Boost](../home-talents/Hatching_Boost.md) I–III, [Hunting Intuition](../home-talents/Hunting_Intuition.md) I–III, [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
 
 ## How to obtain
 

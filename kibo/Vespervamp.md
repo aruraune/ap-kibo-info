@@ -17,14 +17,16 @@ Variant name: Variant Vespervamp
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Handiwork | 30–45 |
-| Smithing | 30–45 |
+| [Handiwork](../farm/README.md#handiwork) | 30–45 |
+| [Smithing](../farm/README.md#smithing) | 30–45 |
 
-Home talents: Innate Spinner I–III, Innate Tanner I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Reliable Light Eater I–III, Forging Pioneer I–III
+Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Innate Tanner](../home-talents/Innate_Tanner.md) I–III, [Spinning Pioneer](../home-talents/Spinning_Pioneer.md) I–III, [Tanning Pioneer](../home-talents/Tanning_Pioneer.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater_800803.md) I–III, [Forging Pioneer](../home-talents/Forging_Pioneer.md) I–III
 
 ## How to obtain
 

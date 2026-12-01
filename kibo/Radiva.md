@@ -15,14 +15,16 @@ JP ラディーバ · id `500168` · element Lightning · tier 5 · race Unique,
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Element | 10–70 |
-| Mining | 10–70 |
+| [Element](../farm/README.md#element) | 10–70 |
+| [Mining](../farm/README.md#mining) | 10–70 |
 
-Home talents: Mining Pioneer I–III, Lightning Element Master I–III, Elemental Pioneer I–III, Innate Element Crafter I–III, Mining Intuition I–III, Reliable Light Eater I–III
+Home talents: [Mining Pioneer](../home-talents/Mining_Pioneer.md) I–III, [Lightning Element Master](../home-talents/Lightning_Element_Master.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Mining Intuition](../home-talents/Mining_Intuition.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater_200304.md) I–III
 
 ## Special Skill
 

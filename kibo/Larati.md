@@ -15,14 +15,16 @@ JP ララティ · id `500819` · element Lightning · tier 3 · race Fantasy, S
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Watering | 35–55 |
-| Element | 35–55 |
+| [Watering](../farm/README.md#watering) | 35–55 |
+| [Element](../farm/README.md#element) | 35–55 |
 
-Home talents: Lightning Element Master I–III, Elemental Pioneer I–III, Innate Element Crafter I–III, Watering Pioneer I–III
+Home talents: [Lightning Element Master](../home-talents/Lightning_Element_Master.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
 
 ## How to obtain
 

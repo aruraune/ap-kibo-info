@@ -10,13 +10,15 @@ JP パモーラ · id `500296` · element Lightning, Wind · tier 4 · race Uniq
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Element | 40–40 |
+| [Element](../farm/README.md#element) | 40–40 |
 
-Home talents: Lightning Element Master I–III, Innate Element Crafter I–III, Elemental Pioneer I–III, Wind Element Expert I–III
+Home talents: [Lightning Element Master](../home-talents/Lightning_Element_Master.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Wind Element Expert](../home-talents/Wind_Element_Expert.md) I–III
 
 ## How to obtain
 

@@ -15,14 +15,16 @@ JP ルビートル · id `500139` · element Fire Attribute, Earth · tier 4 · 
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Mining | 15–30 |
-| Kindling | 15–30 |
+| [Mining](../farm/README.md#mining) | 15–30 |
+| [Kindling](../farm/README.md#kindling) | 15–30 |
 
-Home talents: Mining Pioneer I–III, Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III, Mining Intuition I–III, Reliable Light Eater I–III
+Home talents: [Mining Pioneer](../home-talents/Mining_Pioneer.md) I–III, [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater_300303.md) I–III, [Refining Pioneer](../home-talents/Refining_Pioneer.md) I–III, [Mining Intuition](../home-talents/Mining_Intuition.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater_200304.md) I–III
 
 ## How to obtain
 

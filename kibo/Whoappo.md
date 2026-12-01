@@ -15,13 +15,15 @@ JP ホワッポ · id `500358` · element Wind, Wood Attribute · tier 4 · race
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Farming | 40–60 |
+| [Farming](../farm/README.md#farming) | 40–60 |
 
-Home talents: Farming Pioneer I–III
+Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
 
 ## How to obtain
 

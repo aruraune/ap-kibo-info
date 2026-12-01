@@ -12,13 +12,15 @@ Variant name: Variant Camereus
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Logging | 20–35 |
+| [Logging](../farm/README.md#logging) | 20–35 |
 
-Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Intuition I–III
+Home talents: [Logging Pioneer](../home-talents/Logging_Pioneer.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater.md) I–III, [Logging Intuition](../home-talents/Logging_Intuition.md) I–III
 
 ## How to obtain
 

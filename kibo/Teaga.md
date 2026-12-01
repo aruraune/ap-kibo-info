@@ -15,13 +15,15 @@ JP ティーガ · id `500255` · element Ice · tier 5 · race Unique, Beast ·
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Element | 45–65 |
+| [Element](../farm/README.md#element) | 45–65 |
 
-Home talents: Ice Element Expert I–III, Innate Element Crafter I–III, Elemental Pioneer I–III
+Home talents: [Ice Element Expert](../home-talents/Ice_Element_Expert.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III
 
 ## How to obtain
 

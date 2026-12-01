@@ -10,13 +10,15 @@ JP ロイレー · id `500309` · element Light · tier 5 · race Unique, Beast 
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Element | 40–40 |
+| [Element](../farm/README.md#element) | 40–40 |
 
-Home talents: Light Element Master I–III, Innate Element Crafter I–III, Elemental Pioneer I–III
+Home talents: [Light Element Master](../home-talents/Light_Element_Master.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III
 
 ## How to obtain
 

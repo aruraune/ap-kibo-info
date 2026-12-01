@@ -17,14 +17,16 @@ Variant name: Variant Giganshaula
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Mining | 25–40 |
-| Logging | 25–40 |
+| [Mining](../farm/README.md#mining) | 25–40 |
+| [Logging](../farm/README.md#logging) | 25–40 |
 
-Home talents: Logging Pioneer I–III, Logging Intuition I–III, Reliable Light Eater I–III, Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intuition I–III
+Home talents: [Logging Pioneer](../home-talents/Logging_Pioneer.md) I–III, [Logging Intuition](../home-talents/Logging_Intuition.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater.md) I–III, [Mining Pioneer](../home-talents/Mining_Pioneer.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater_200304.md) I–III, [Mining Intuition](../home-talents/Mining_Intuition.md) I–III
 
 ## How to obtain
 

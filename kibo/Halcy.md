@@ -17,14 +17,16 @@ Variant name: Variant Halcy
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Handiwork | 25–40 |
-| Tending | 25–40 |
+| [Handiwork](../farm/README.md#handiwork) | 25–40 |
+| [Tending](../farm/README.md#tending) | 25–40 |
 
-Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Hunting Pioneer I–III, Hatching Boost I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Milling Pioneer I–III, Hunting Intuition I–III
+Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Innate Miller](../home-talents/Innate_Miller.md) I–III, [Innate Tanner](../home-talents/Innate_Tanner.md) I–III, [Hunting Pioneer](../home-talents/Hunting_Pioneer.md) I–III, [Hatching Boost](../home-talents/Hatching_Boost.md) I–III, [Spinning Pioneer](../home-talents/Spinning_Pioneer.md) I–III, [Tanning Pioneer](../home-talents/Tanning_Pioneer.md) I–III, [Milling Pioneer](../home-talents/Milling_Pioneer.md) I–III, [Hunting Intuition](../home-talents/Hunting_Intuition.md) I–III
 
 ## How to obtain
 

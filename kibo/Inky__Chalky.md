@@ -15,14 +15,16 @@ JP 小黒小白 · id `500557` · element Dark · tier 4 · race Fantasy, Spirit
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Handiwork | 40–60 |
-| Element | 40–60 |
+| [Handiwork](../farm/README.md#handiwork) | 40–60 |
+| [Element](../farm/README.md#element) | 40–60 |
 
-Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Innate Element Crafter I–III, Elemental Pioneer I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Milling Pioneer I–III, Dark Element Master I–III
+Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Innate Miller](../home-talents/Innate_Miller.md) I–III, [Innate Tanner](../home-talents/Innate_Tanner.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Spinning Pioneer](../home-talents/Spinning_Pioneer.md) I–III, [Tanning Pioneer](../home-talents/Tanning_Pioneer.md) I–III, [Milling Pioneer](../home-talents/Milling_Pioneer.md) I–III, [Dark Element Master](../home-talents/Dark_Element_Master.md) I–III
 
 ## How to obtain
 

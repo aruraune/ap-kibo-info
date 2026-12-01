@@ -15,13 +15,15 @@ JP マスティーバ · id `500263` · element Water Attribute · tier 5 · rac
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Watering | 40–60 |
+| [Watering](../farm/README.md#watering) | 40–60 |
 
-Home talents: Watering Pioneer I–III
+Home talents: [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
 
 ## Special Skill
 

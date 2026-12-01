@@ -15,14 +15,16 @@ JP カラバード · id `500818` · element Fire Attribute · tier 3 · race Un
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Farming | 35–55 |
-| Kindling | 35–55 |
+| [Farming](../farm/README.md#farming) | 35–55 |
+| [Kindling](../farm/README.md#kindling) | 35–55 |
 
-Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III, Farming Pioneer I–III
+Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater_300303.md) I–III, [Refining Pioneer](../home-talents/Refining_Pioneer.md) I–III, [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
 
 ## How to obtain
 

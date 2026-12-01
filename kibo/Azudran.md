@@ -15,14 +15,16 @@ JP アズドラーン · id `500026` · element Water Attribute, Wood Attribute 
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Watering | 10–70 |
-| Farming | 10–70 |
+| [Watering](../farm/README.md#watering) | 10–70 |
+| [Farming](../farm/README.md#farming) | 10–70 |
 
-Home talents: Farming Pioneer I–III, Watering Pioneer I–III
+Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III, [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
 
 ## Special Skill
 

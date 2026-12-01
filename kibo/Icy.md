@@ -15,13 +15,15 @@ JP アイシィ · id `500114` · element Ice · tier 1 · race Fantasy, Element
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Element | 20–35 |
+| [Element](../farm/README.md#element) | 20–35 |
 
-Home talents: Ice Element Expert I–III, Innate Element Crafter I–III, Elemental Pioneer I–III
+Home talents: [Ice Element Expert](../home-talents/Ice_Element_Expert.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III
 
 ## How to obtain
 

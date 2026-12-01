@@ -15,14 +15,16 @@ JP リーモ · id `500164` · element Lightning · tier 2 · race Fantasy, Spir
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Handiwork | 25–40 |
-| Element | 25–40 |
+| [Handiwork](../farm/README.md#handiwork) | 25–40 |
+| [Element](../farm/README.md#element) | 25–40 |
 
-Home talents: Innate Spinner I–III, Spinning Pioneer I–III, Elemental Pioneer I–III, Innate Tanner I–III, Tanning Pioneer I–III, Innate Miller I–III, Innate Element Crafter I–III, Lightning Element Master I–III, Milling Pioneer I–III
+Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Spinning Pioneer](../home-talents/Spinning_Pioneer.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Tanner](../home-talents/Innate_Tanner.md) I–III, [Tanning Pioneer](../home-talents/Tanning_Pioneer.md) I–III, [Innate Miller](../home-talents/Innate_Miller.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Lightning Element Master](../home-talents/Lightning_Element_Master.md) I–III, [Milling Pioneer](../home-talents/Milling_Pioneer.md) I–III
 
 ## How to obtain
 

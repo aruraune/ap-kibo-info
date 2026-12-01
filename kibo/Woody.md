@@ -15,14 +15,16 @@ JP ウッディ · id `500147` · element Wood Attribute · tier 1 · race Fanta
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Element | 20–35 |
-| Farming | 20–35 |
+| [Element](../farm/README.md#element) | 20–35 |
+| [Farming](../farm/README.md#farming) | 20–35 |
 
-Home talents: Wood Element Master I–III, Innate Element Crafter I–III, Elemental Pioneer I–III, Farming Pioneer I–III
+Home talents: [Wood Element Master](../home-talents/Wood_Element_Master.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
 
 ## How to obtain
 

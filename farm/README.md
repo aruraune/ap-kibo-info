@@ -6,6 +6,8 @@ Best Kibo for each farm job, by the highest **starting** job score they can roll
 
 ## Kindling
 
+Home talents for this job: [Innate Refiner](../home-talents/Innate_Refiner.md), [Refining Pioneer](../home-talents/Refining_Pioneer.md), [Reliable Light Eater](../home-talents/Reliable_Light_Eater_300303.md)
+
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|
 | <img src="../img/kibo/500814.png" width="64" alt=""> | [Flame Raga](../kibo/Flame_Raga.md) | 50–75 |
@@ -25,6 +27,8 @@ Best Kibo for each farm job, by the highest **starting** job score they can roll
 | <img src="../img/kibo/500246.png" width="64" alt=""> | [Taurick](../kibo/Taurick.md) | 40–60 |
 
 ## Handiwork
+
+Home talents for this job: [Innate Miller](../home-talents/Innate_Miller.md), [Innate Spinner](../home-talents/Innate_Spinner.md), [Innate Tanner](../home-talents/Innate_Tanner.md), [Milling Pioneer](../home-talents/Milling_Pioneer.md), [Spinning Pioneer](../home-talents/Spinning_Pioneer.md), [Tanning Pioneer](../home-talents/Tanning_Pioneer.md)
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|
@@ -46,6 +50,8 @@ Best Kibo for each farm job, by the highest **starting** job score they can roll
 
 ## Logging
 
+Home talents for this job: [Logging Intuition](../home-talents/Logging_Intuition.md), [Logging Pioneer](../home-talents/Logging_Pioneer.md), [Reliable Light Eater](../home-talents/Reliable_Light_Eater.md)
+
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|
 | <img src="../img/kibo/500069.png" width="64" alt=""> | [Electrily](../kibo/Electrily.md) | 10–70 |
@@ -65,6 +71,8 @@ Best Kibo for each farm job, by the highest **starting** job score they can roll
 | <img src="../img/kibo/500040.png" width="64" alt=""> | [Airo](../kibo/Airo.md) | 20–35 |
 
 ## Element
+
+Home talents for this job: [Dark Element Master](../home-talents/Dark_Element_Master.md), [Earth Element Master](../home-talents/Earth_Element_Master.md), [Elemental Pioneer](../home-talents/Elemental_Pioneer.md), [Fire Element Expert](../home-talents/Fire_Element_Expert.md), [Ice Element Expert](../home-talents/Ice_Element_Expert.md), [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md), [Light Element Master](../home-talents/Light_Element_Master.md), [Lightning Element Master](../home-talents/Lightning_Element_Master.md), [Water Element Expert](../home-talents/Water_Element_Expert.md), [Wind Element Expert](../home-talents/Wind_Element_Expert.md), [Wood Element Master](../home-talents/Wood_Element_Master.md)
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|
@@ -86,6 +94,8 @@ Best Kibo for each farm job, by the highest **starting** job score they can roll
 
 ## Farming
 
+Home talents for this job: [Farming Pioneer](../home-talents/Farming_Pioneer.md)
+
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|
 | <img src="../img/kibo/500026.png" width="64" alt=""> | [Azudran](../kibo/Azudran.md) | 10–70 |
@@ -105,6 +115,8 @@ Best Kibo for each farm job, by the highest **starting** job score they can roll
 | <img src="../img/kibo/500258.png" width="64" alt=""> | [Leafox](../kibo/Leafox.md) | 40–60 |
 
 ## Watering
+
+Home talents for this job: [Watering Pioneer](../home-talents/Watering_Pioneer.md)
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|
@@ -126,6 +138,8 @@ Best Kibo for each farm job, by the highest **starting** job score they can roll
 
 ## Mining
 
+Home talents for this job: [Mining Intuition](../home-talents/Mining_Intuition.md), [Mining Pioneer](../home-talents/Mining_Pioneer.md), [Reliable Light Eater](../home-talents/Reliable_Light_Eater_200304.md)
+
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|
 | <img src="../img/kibo/500766.png" width="64" alt=""> | [Drablaze](../kibo/Drablaze.md) | 10–70 |
@@ -146,6 +160,8 @@ Best Kibo for each farm job, by the highest **starting** job score they can roll
 
 ## Tending
 
+Home talents for this job: [Hatching Boost](../home-talents/Hatching_Boost.md), [Hunting Intuition](../home-talents/Hunting_Intuition.md), [Hunting Pioneer](../home-talents/Hunting_Pioneer.md)
+
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|
 | <img src="../img/kibo/500054.png" width="64" alt=""> | [Griffa](../kibo/Griffa.md) | 50–75 |
@@ -165,6 +181,8 @@ Best Kibo for each farm job, by the highest **starting** job score they can roll
 | <img src="../img/kibo/500065.png" width="64" alt=""> | [Skyhawk](../kibo/Skyhawk.md) | 35–50 |
 
 ## Smithing
+
+Home talents for this job: [Forging Pioneer](../home-talents/Forging_Pioneer.md), [Innate Smith](../home-talents/Innate_Smith.md), [Reliable Light Eater](../home-talents/Reliable_Light_Eater_800803.md)
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|

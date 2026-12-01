@@ -15,13 +15,15 @@ JP ロッコロ · id `500051` · element Earth · tier 4 · race Unique, Scale 
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Mining | 35–50 |
+| [Mining](../farm/README.md#mining) | 35–50 |
 
-Home talents: Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intuition I–III
+Home talents: [Mining Pioneer](../home-talents/Mining_Pioneer.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater_200304.md) I–III, [Mining Intuition](../home-talents/Mining_Intuition.md) I–III
 
 ## How to obtain
 

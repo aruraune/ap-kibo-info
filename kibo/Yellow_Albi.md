@@ -15,15 +15,17 @@ JP イエローアルビ · id `500933` · element Light · tier 5 · race Uniqu
 
 ## Farm jobs
 
+[all farm jobs](../farm/README.md) · [home talents](../home-talents/README.md)
+
 *Starting job score range; each Kibo rolls a score in it, which then grows with job experience up to a per-Kibo limit set by the server (not in the game files).*
 
 | job | starting score |
 |---|---|
-| Handiwork | 20–45 |
-| Element | 20–45 |
-| Watering | 20–45 |
+| [Handiwork](../farm/README.md#handiwork) | 20–45 |
+| [Element](../farm/README.md#element) | 20–45 |
+| [Watering](../farm/README.md#watering) | 20–45 |
 
-Home talents: Innate Element Crafter I–III, Elemental Pioneer I–III, Innate Spinner I–III, Spinning Pioneer I–III, Innate Tanner I–III, Tanning Pioneer I–III, Innate Miller I–III, Milling Pioneer I–III, Watering Pioneer I–III, Light Element Master I–III
+Home talents: [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Spinning Pioneer](../home-talents/Spinning_Pioneer.md) I–III, [Innate Tanner](../home-talents/Innate_Tanner.md) I–III, [Tanning Pioneer](../home-talents/Tanning_Pioneer.md) I–III, [Innate Miller](../home-talents/Innate_Miller.md) I–III, [Milling Pioneer](../home-talents/Milling_Pioneer.md) I–III, [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III, [Light Element Master](../home-talents/Light_Element_Master.md) I–III
 
 ## How to obtain
 
