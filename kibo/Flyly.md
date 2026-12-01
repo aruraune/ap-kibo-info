@@ -10,6 +10,11 @@ Variant name: Variant Flyly
 
 [← index](../README.md) · [Kibo Arena version](../arena/Flyly.md)
 
+## Evolution
+
+| <img src="../img/kibo/500066.png" width="96" alt=""><br>[Pyonru](../kibo/Pyonru.md) | → Lv30 | <img src="../img/kibo/500067.png" width="96" alt=""><br>**Flyly** | → Lv60 | <img src="../img/kibo/500068.png" width="96" alt=""><br>[Staray](../kibo/Staray.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Break Flow — Special Skill

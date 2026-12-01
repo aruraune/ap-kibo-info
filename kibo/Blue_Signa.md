@@ -10,6 +10,11 @@ Variant name: Variant Blue Signa
 
 [← index](../README.md) · [Kibo Arena version](../arena/Blue_Signa.md)
 
+## Evolution
+
+| <img src="../img/kibo/500186.png" width="96" alt=""><br>[Bluda](../kibo/Bluda.md) | → Lv60 | <img src="../img/kibo/500187.png" width="96" alt=""><br>**Blue Signa** |
+|---|---|---|
+
 ## Special Skill
 
 ### Wing Dance Spin — Special Skill

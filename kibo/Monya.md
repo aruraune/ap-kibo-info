@@ -8,6 +8,11 @@ JP モーニャ · id `500214` · element Fire Attribute · tier 5 · race Uniqu
 
 [← index](../README.md) · [Kibo Arena version](../arena/Monya.md)
 
+## Evolution
+
+| <img src="../img/kibo/500214.png" width="96" alt=""><br>**Monya** | → Lv40 | <img src="../img/kibo/500215.png" width="96" alt=""><br>[Melareed](../kibo/Melareed.md) | → Lv60 | <img src="../img/kibo/500216.png" width="96" alt=""><br>[Leoburn](../kibo/Leoburn.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Monya's Claws — Special Skill

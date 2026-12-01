@@ -10,6 +10,11 @@ Variant name: Variant Staray
 
 [← index](../README.md) · [Kibo Arena version](../arena/Staray.md)
 
+## Evolution
+
+| <img src="../img/kibo/500066.png" width="96" alt=""><br>[Pyonru](../kibo/Pyonru.md) | → Lv30 | <img src="../img/kibo/500067.png" width="96" alt=""><br>[Flyly](../kibo/Flyly.md) | → Lv60 | <img src="../img/kibo/500068.png" width="96" alt=""><br>**Staray** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Burst Flow — Special Skill

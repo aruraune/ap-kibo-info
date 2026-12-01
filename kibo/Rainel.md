@@ -10,6 +10,11 @@ Variant name: Variant Rainel
 
 [← index](../README.md) · [Kibo Arena version](../arena/Rainel.md)
 
+## Evolution
+
+| <img src="../img/kibo/500002.png" width="96" alt=""><br>[Rainy](../kibo/Rainy.md) | → Lv20 | <img src="../img/kibo/500003.png" width="96" alt=""><br>**Rainel** | → Lv40 | <img src="../img/kibo/500004.png" width="96" alt=""><br>[Tidalest](../kibo/Tidalest.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Water Spirit Ripple — Special Skill

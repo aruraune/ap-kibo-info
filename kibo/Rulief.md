@@ -8,6 +8,11 @@ JP ルリィフ · id `500165` · element Lightning · tier 2 · race Fantasy, S
 
 [← index](../README.md) · [Kibo Arena version](../arena/Rulief.md)
 
+## Evolution
+
+| <img src="../img/kibo/500164.png" width="96" alt=""><br>[Reemo](../kibo/Reemo.md) | → Lv20 | <img src="../img/kibo/500165.png" width="96" alt=""><br>**Rulief** | → Lv40 | <img src="../img/kibo/500166.png" width="96" alt=""><br>[Rulnefi](../kibo/Rulnefi.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Rulief's Concerto — Special Skill

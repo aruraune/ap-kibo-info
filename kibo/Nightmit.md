@@ -8,6 +8,11 @@ JP ニートミット · id `500816` · element Dark, Earth · tier 4 · race Fa
 
 [← index](../README.md) · [Kibo Arena version](../arena/Nightmit.md)
 
+## Evolution
+
+| <img src="../img/kibo/500815.png" width="96" alt=""><br>[Fearclaw](../kibo/Fearclaw.md) | → Lv60 | <img src="../img/kibo/500816.png" width="96" alt=""><br>**Nightmit** |
+|---|---|---|
+
 ## Special Skill
 
 ### Shadow Scythe — Special Skill

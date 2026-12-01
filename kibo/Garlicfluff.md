@@ -8,6 +8,11 @@ JP 蒜絨 · id `500896` · element Wood Attribute · tier 3 · race Unique, Fea
 
 [← index](../README.md) · [Kibo Arena version](../arena/Garlicfluff.md)
 
+## Evolution
+
+| <img src="../img/kibo/500896.png" width="96" alt=""><br>**Garlicfluff** | → Lv60 | <img src="../img/kibo/500897.png" width="96" alt=""><br>[Garlicbird](../kibo/Garlicbird.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### Garlic in Full Bloom — Special Skill

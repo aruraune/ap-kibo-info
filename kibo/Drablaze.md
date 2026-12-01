@@ -8,6 +8,11 @@ JP ドラグブレイズ · id `500766` · element Fire Attribute · tier 6 · r
 
 [← index](../README.md) · [Kibo Arena version](../arena/Drablaze.md)
 
+## Evolution
+
+| <img src="../img/kibo/500764.png" width="96" alt=""><br>[Draphy](../kibo/Draphy.md) | → Lv40 | <img src="../img/kibo/500765.png" width="96" alt=""><br>[Draforg](../kibo/Draforg.md) | → Lv60 | <img src="../img/kibo/500766.png" width="96" alt=""><br>**Drablaze** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Dragonfire Descent — Special Skill

@@ -8,6 +8,11 @@ JP スノウミー · id `500080` · element Ice · tier 6 · race Fantasy, Spir
 
 [← index](../README.md) · [Kibo Arena version](../arena/Snowmy.md)
 
+## Evolution
+
+| <img src="../img/kibo/500079.png" width="96" alt=""><br>[Snowbow](../kibo/Snowbow.md) | → Lv40 | <img src="../img/kibo/500080.png" width="96" alt=""><br>**Snowmy** | → Lv60 | <img src="../img/kibo/500081.png" width="96" alt=""><br>[Sharbit](../kibo/Sharbit.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Curse of Snow — Special Skill

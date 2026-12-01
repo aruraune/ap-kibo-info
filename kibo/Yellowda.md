@@ -8,6 +8,11 @@ JP イエローダ · id `500932` · element Light · tier 5 · race Unique, Fea
 
 [← index](../README.md) · [Kibo Arena version](../arena/Yellowda.md)
 
+## Evolution
+
+| <img src="../img/kibo/500932.png" width="96" alt=""><br>**Yellowda** | → Lv60 | <img src="../img/kibo/500933.png" width="96" alt=""><br>[Yellow Albi](../kibo/Yellow_Albi.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### Yellowda's Dash — Special Skill

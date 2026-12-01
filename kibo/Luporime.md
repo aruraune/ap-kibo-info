@@ -8,6 +8,11 @@ JP フィンヴォルフ · id `500022` · element Ice · tier 4 · race Unique,
 
 [← index](../README.md) · [Kibo Arena version](../arena/Luporime.md)
 
+## Evolution
+
+| <img src="../img/kibo/500020.png" width="96" alt=""><br>[Mohunga](../kibo/Mohunga.md) | → Lv30 | <img src="../img/kibo/500021.png" width="96" alt=""><br>[Ysgar](../kibo/Ysgar.md) | → Lv60 | <img src="../img/kibo/500022.png" width="96" alt=""><br>**Luporime** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Frost Blade — Special Skill

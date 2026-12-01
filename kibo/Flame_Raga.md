@@ -8,6 +8,11 @@ JP フレイムラーガ · id `500814` · element Fire Attribute, Earth · tier
 
 [← index](../README.md) · [Kibo Arena version](../arena/Flame_Raga.md)
 
+## Evolution
+
+| <img src="../img/kibo/500812.png" width="96" alt=""><br>[Chofuko](../kibo/Chofuko.md) | → Lv40 | <img src="../img/kibo/500813.png" width="96" alt=""><br>[Fireraga](../kibo/Fireraga.md) | → Lv60, Thunderous Crown ×1 | <img src="../img/kibo/500814.png" width="96" alt=""><br>**Flame Raga** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Roiling Blaze — Special Skill

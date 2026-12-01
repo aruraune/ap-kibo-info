@@ -8,6 +8,11 @@ JP フィーロック · id `500212` · element Fire Attribute · tier 5 · race
 
 [← index](../README.md) · [Kibo Arena version](../arena/Firock.md)
 
+## Evolution
+
+| <img src="../img/kibo/500211.png" width="96" alt=""><br>[Fidro](../kibo/Fidro.md) | → Lv60 | <img src="../img/kibo/500212.png" width="96" alt=""><br>**Firock** |
+|---|---|---|
+
 ## Special Skill
 
 ### Explosive Rock Ward — Special Skill

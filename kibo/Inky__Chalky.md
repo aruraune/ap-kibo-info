@@ -8,6 +8,11 @@ JP 小黒小白 · id `500557` · element Dark · tier 4 · race Fantasy, Spirit
 
 [← index](../README.md) · [Kibo Arena version](../arena/Inky__Chalky.md)
 
+## Evolution
+
+| <img src="../img/kibo/500557.png" width="96" alt=""><br>**Inky & Chalky** | → Lv60 | <img src="../img/kibo/500558.png" width="96" alt=""><br>[Inkchalk Haunt](../kibo/Inkchalk_Haunt.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### Evil Spirit Absorption — Special Skill

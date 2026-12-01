@@ -8,6 +8,11 @@ JP ホワッポ · id `500358` · element Wind, Wood Attribute · tier 4 · race
 
 [← index](../README.md) · [Kibo Arena version](../arena/Whoappo.md)
 
+## Evolution
+
+| <img src="../img/kibo/500357.png" width="96" alt=""><br>[Popoty](../kibo/Popoty.md) | → Lv60 | <img src="../img/kibo/500358.png" width="96" alt=""><br>**Whoappo** |
+|---|---|---|
+
 ## Special Skill
 
 ### Downy Ward — Special Skill

@@ -8,6 +8,11 @@ JP グランザロス · id `500053` · element Earth · tier 4 · race Unique, 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Granzalos.md)
 
+## Evolution
+
+| <img src="../img/kibo/500051.png" width="96" alt=""><br>[Roccolo](../kibo/Roccolo.md) | → Lv40 | <img src="../img/kibo/500052.png" width="96" alt=""><br>[Senzaro](../kibo/Senzaro.md) | → Lv60, Buried Treasure ×1 | <img src="../img/kibo/500053.png" width="96" alt=""><br>**Granzalos** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Mountain-Piercing Strike — Special Skill

@@ -8,6 +8,11 @@ JP 青華の幼狐 · id `500609` · element Fire Attribute, Wind · tier 6 · r
 
 [← index](../README.md) · [Kibo Arena version](../arena/Bluebloom_Kit.md)
 
+## Evolution
+
+| <img src="../img/kibo/500609.png" width="96" alt=""><br>**Bluebloom Kit** | → Lv40 | <img src="../img/kibo/500610.png" width="96" alt=""><br>[Silkbloom Spiritfox](../kibo/Silkbloom_Spiritfox.md) | → Lv60 | <img src="../img/kibo/500611.png" width="96" alt=""><br>[Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Peach Blossom Spiritfire — Special Skill

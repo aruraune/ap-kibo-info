@@ -8,6 +8,11 @@ JP フリィフ · id `500124` · element Wind · tier 2 · race Fantasy, Spirit
 
 [← index](../README.md) · [Kibo Arena version](../arena/Fulief.md)
 
+## Evolution
+
+| <img src="../img/kibo/500123.png" width="96" alt=""><br>[Fumo](../kibo/Fumo.md) | → Lv30 | <img src="../img/kibo/500124.png" width="96" alt=""><br>**Fulief** | → Lv60 | <img src="../img/kibo/500125.png" width="96" alt=""><br>[Furnefi](../kibo/Furnefi.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Fulief's Wind Field — Special Skill

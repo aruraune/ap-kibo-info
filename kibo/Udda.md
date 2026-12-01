@@ -8,6 +8,11 @@ JP ウッダ · id `500516` · element Wood Attribute · tier 5 · race Fantasy,
 
 [← index](../README.md) · [Kibo Arena version](../arena/Udda.md)
 
+## Evolution
+
+| <img src="../img/kibo/500516.png" width="96" alt=""><br>**Udda** | → Lv40 | <img src="../img/kibo/500517.png" width="96" alt=""><br>[Lindy](../kibo/Lindy.md) | → Lv60 | <img src="../img/kibo/500518.png" width="96" alt=""><br>[Foley](../kibo/Foley.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Seed Volley — Special Skill

@@ -10,6 +10,11 @@ Variant name: 2147668331603968|2147668331603969|2147668331603970
 
 [← index](../README.md) · [Kibo Arena version](../arena/Halu.md)
 
+## Evolution
+
+| <img src="../img/kibo/500043.png" width="96" alt=""><br>**Halu** | → Lv30 | <img src="../img/kibo/500044.png" width="96" alt=""><br>[Halcy](../kibo/Halcy.md) | → Lv45 | <img src="../img/kibo/500045.png" width="96" alt=""><br>[Lepidelic](../kibo/Lepidelic.md) | → Lv60, Chrysalis Mirror ×1 | <img src="../img/kibo/500185.png" width="96" alt=""><br>[Phantomfly](../kibo/Phantomfly.md) |
+|---|---|---|---|---|---|---|
+
 ## Special Skill
 
 ### Halu's Phosphor — Special Skill

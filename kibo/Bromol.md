@@ -8,6 +8,11 @@ JP ブローモル · id `500137` · element Earth · tier 4 · race Unique, Bea
 
 [← index](../README.md) · [Kibo Arena version](../arena/Bromol.md)
 
+## Evolution
+
+| <img src="../img/kibo/500135.png" width="96" alt=""><br>[Bron](../kibo/Bron.md) | → Lv60 | <img src="../img/kibo/500137.png" width="96" alt=""><br>**Bromol** |
+|---|---|---|
+
 ## Special Skill
 
 ### Armored Charge — Special Skill

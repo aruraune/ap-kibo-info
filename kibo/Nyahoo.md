@@ -8,6 +8,11 @@ JP ニャアホ · id `500354` · element Dark · tier 4 · race Unique, Feather
 
 [← index](../README.md) · [Kibo Arena version](../arena/Nyahoo.md)
 
+## Evolution
+
+| <img src="../img/kibo/500354.png" width="96" alt=""><br>**Nyahoo** | → Lv30 | <img src="../img/kibo/500355.png" width="96" alt=""><br>[Owlnighter](../kibo/Owlnighter.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### Knockdown — Special Skill

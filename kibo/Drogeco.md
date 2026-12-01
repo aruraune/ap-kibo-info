@@ -8,6 +8,11 @@ JP ドロゲコ · id `500095` · element Dark · tier 3 · race Unique, Molt ·
 
 [← index](../README.md) · [Kibo Arena version](../arena/Drogeco.md)
 
+## Evolution
+
+| <img src="../img/kibo/500095.png" width="96" alt=""><br>**Drogeco** | → Lv40, Breath of Resentment ×1 | <img src="../img/kibo/500096.png" width="96" alt=""><br>[Folrog](../kibo/Folrog.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### Poison Mist Tongue — Special Skill

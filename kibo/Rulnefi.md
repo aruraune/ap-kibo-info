@@ -8,6 +8,11 @@ JP ルルネフィ · id `500166` · element Lightning · tier 2 · race Fantasy
 
 [← index](../README.md) · [Kibo Arena version](../arena/Rulnefi.md)
 
+## Evolution
+
+| <img src="../img/kibo/500164.png" width="96" alt=""><br>[Reemo](../kibo/Reemo.md) | → Lv20 | <img src="../img/kibo/500165.png" width="96" alt=""><br>[Rulief](../kibo/Rulief.md) | → Lv40 | <img src="../img/kibo/500166.png" width="96" alt=""><br>**Rulnefi** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Rulnefi's Movement — Special Skill

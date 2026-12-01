@@ -10,6 +10,11 @@ Variant name: Variant Flamme
 
 [← index](../README.md) · [Kibo Arena version](../arena/Flamme.md)
 
+## Evolution
+
+| <img src="../img/kibo/500037.png" width="96" alt=""><br>**Flamme** | → Lv30 | <img src="../img/kibo/500038.png" width="96" alt=""><br>[Igneep](../kibo/Igneep.md) | → Lv60 | <img src="../img/kibo/500039.png" width="96" alt=""><br>[Breios](../kibo/Breios.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Flame Stomp — Special Skill

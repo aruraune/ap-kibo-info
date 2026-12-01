@@ -8,6 +8,11 @@ JP ホーミーロウ · id `500606` · element Wind · tier 4 · race Unique, F
 
 [← index](../README.md) · [Kibo Arena version](../arena/Homiro.md)
 
+## Evolution
+
+| <img src="../img/kibo/500605.png" width="96" alt=""><br>[Tweech](../kibo/Tweech.md) | → Lv60 | <img src="../img/kibo/500606.png" width="96" alt=""><br>**Homiro** |
+|---|---|---|
+
 ## Special Skill
 
 ### Medical Pack — Special Skill

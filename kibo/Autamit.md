@@ -8,6 +8,11 @@ JP オータミット · id `500470` · element Earth · tier 4 · race Fantasy,
 
 [← index](../README.md) · [Kibo Arena version](../arena/Autamit.md)
 
+## Evolution
+
+| <img src="../img/kibo/500469.png" width="96" alt=""><br>[Scareclaw](../kibo/Scareclaw.md) | → Lv60 | <img src="../img/kibo/500470.png" width="96" alt=""><br>**Autamit** |
+|---|---|---|
+
 ## Special Skill
 
 ### Scythe Storm — Special Skill

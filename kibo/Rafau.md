@@ -8,6 +8,11 @@ JP ラファウ · id `500167` · element Lightning · tier 5 · race Unique, Be
 
 [← index](../README.md) · [Kibo Arena version](../arena/Rafau.md)
 
+## Evolution
+
+| <img src="../img/kibo/500167.png" width="96" alt=""><br>**Rafau** | → Lv40 | <img src="../img/kibo/500168.png" width="96" alt=""><br>[Radiva](../kibo/Radiva.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### Call Lightning — Special Skill

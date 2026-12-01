@@ -8,6 +8,11 @@ JP メラリード · id `500215` · element Fire Attribute · tier 5 · race Un
 
 [← index](../README.md) · [Kibo Arena version](../arena/Melareed.md)
 
+## Evolution
+
+| <img src="../img/kibo/500214.png" width="96" alt=""><br>[Monya](../kibo/Monya.md) | → Lv40 | <img src="../img/kibo/500215.png" width="96" alt=""><br>**Melareed** | → Lv60 | <img src="../img/kibo/500216.png" width="96" alt=""><br>[Leoburn](../kibo/Leoburn.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Blazing Claws — Special Skill

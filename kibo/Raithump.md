@@ -8,6 +8,11 @@ JP ライドン · id `500576` · element Lightning, Earth · tier 5 · race Uni
 
 [← index](../README.md) · [Kibo Arena version](../arena/Raithump.md)
 
+## Evolution
+
+| <img src="../img/kibo/500576.png" width="96" alt=""><br>**Raithump** | → Lv70, Thunderheart Wood ×1 | <img src="../img/kibo/500082.png" width="96" alt=""><br>[Raikaumo](../kibo/Raikaumo.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### Raithump's Thunderclap — Special Skill

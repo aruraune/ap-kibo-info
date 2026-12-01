@@ -8,6 +8,11 @@ JP フラウ · id `500247` · element Lightning · tier 4 · race Unique, Beast
 
 [← index](../README.md) · [Kibo Arena version](../arena/Frau.md)
 
+## Evolution
+
+| <img src="../img/kibo/500247.png" width="96" alt=""><br>**Frau** | → Lv40 | <img src="../img/kibo/500248.png" width="96" alt=""><br>[Ballmou](../kibo/Ballmou.md) | → Lv60 | <img src="../img/kibo/500249.png" width="96" alt=""><br>[Flufous](../kibo/Flufous.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Discharge — Special Skill

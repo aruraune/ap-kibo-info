@@ -8,6 +8,11 @@ JP ワオッキー · id `500130` · element Lightning · tier 4 · race Unique,
 
 [← index](../README.md) · [Kibo Arena version](../arena/Waokey.md)
 
+## Evolution
+
+| <img src="../img/kibo/500129.png" width="96" alt=""><br>[Homey](../kibo/Homey.md) | → Lv40 | <img src="../img/kibo/500130.png" width="96" alt=""><br>**Waokey** | → Lv60 | <img src="../img/kibo/500131.png" width="96" alt=""><br>[Gurumonk](../kibo/Gurumonk.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Repeated Scratches — Special Skill

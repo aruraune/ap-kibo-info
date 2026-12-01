@@ -8,6 +8,11 @@ JP スカイホーク · id `500065` · element Wind · tier 4 · race Unique, F
 
 [← index](../README.md) · [Kibo Arena version](../arena/Skyhawk.md)
 
+## Evolution
+
+| <img src="../img/kibo/500064.png" width="96" alt=""><br>[Hawkle](../kibo/Hawkle.md) | → Lv30 | <img src="../img/kibo/500353.png" width="96" alt=""><br>[Shurak](../kibo/Shurak.md) | → Lv60 | <img src="../img/kibo/500065.png" width="96" alt=""><br>**Skyhawk** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Gale Wingblade — Special Skill

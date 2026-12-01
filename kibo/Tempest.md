@@ -8,6 +8,11 @@ JP テンペスト · id `500128` · element Wind · tier 1 · race Fantasy, Ele
 
 [← index](../README.md) · [Kibo Arena version](../arena/Tempest.md)
 
+## Evolution
+
+| <img src="../img/kibo/500126.png" width="96" alt=""><br>[Windy](../kibo/Windy.md) | → Lv20 | <img src="../img/kibo/500127.png" width="96" alt=""><br>[Windel](../kibo/Windel.md) | → Lv40 | <img src="../img/kibo/500128.png" width="96" alt=""><br>**Tempest** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Tempest Gale — Special Skill

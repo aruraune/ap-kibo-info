@@ -10,6 +10,11 @@ Variant name: Variant Gadori
 
 [← index](../README.md) · [Kibo Arena version](../arena/Gadori.md)
 
+## Evolution
+
+| <img src="../img/kibo/500133.png" width="96" alt=""><br>**Gadori** | → Lv20 | <img src="../img/kibo/500134.png" width="96" alt=""><br>[Gayak](../kibo/Gayak.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### Protective Power — Special Skill

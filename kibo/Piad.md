@@ -8,6 +8,11 @@ JP ピアッド · id `500368` · element Wind, Lightning · tier 4 · race Uniq
 
 [← index](../README.md) · [Kibo Arena version](../arena/Piad.md)
 
+## Evolution
+
+| <img src="../img/kibo/500368.png" width="96" alt=""><br>**Piad** | → Lv40 | <img src="../img/kibo/500369.png" width="96" alt=""><br>[Frogure](../kibo/Frogure.md) | → Lv60 | <img src="../img/kibo/500370.png" width="96" alt=""><br>[Frogremi](../kibo/Frogremi.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Musical Note Attack — Special Skill

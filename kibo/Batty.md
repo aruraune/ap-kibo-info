@@ -10,6 +10,11 @@ Variant name: Variant Batty
 
 [← index](../README.md) · [Kibo Arena version](../arena/Batty.md)
 
+## Evolution
+
+| <img src="../img/kibo/500573.png" width="96" alt=""><br>**Batty** | → Lv30 | <img src="../img/kibo/500574.png" width="96" alt=""><br>[Niybat](../kibo/Niybat.md) | → Lv45 | <img src="../img/kibo/500575.png" width="96" alt=""><br>[Shadiva](../kibo/Shadiva.md) | → Lv60, Crimson Moon Mistbloom ×1 | <img src="../img/kibo/500360.png" width="96" alt=""><br>[Vespervamp](../kibo/Vespervamp.md) |
+|---|---|---|---|---|---|---|
+
 ## Special Skill
 
 ### Shadow Ambush — Special Skill

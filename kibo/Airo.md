@@ -10,6 +10,11 @@ Variant name: Variant Airo
 
 [← index](../README.md) · [Kibo Arena version](../arena/Airo.md)
 
+## Evolution
+
+| <img src="../img/kibo/500040.png" width="96" alt=""><br>**Airo** | → Lv40 | <img src="../img/kibo/500041.png" width="96" alt=""><br>[Trimanda](../kibo/Trimanda.md) | → Lv60, Veteran's Medal of Honor ×1 | <img src="../img/kibo/500042.png" width="96" alt=""><br>[Giganshaula](../kibo/Giganshaula.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Tail Smash — Special Skill

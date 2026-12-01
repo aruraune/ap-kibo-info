@@ -8,6 +8,11 @@ JP シーロック · id `500098` · element Water Attribute · tier 5 · race F
 
 [← index](../README.md) · [Kibo Arena version](../arena/Searock.md)
 
+## Evolution
+
+| <img src="../img/kibo/500097.png" width="96" alt=""><br>[Seadro](../kibo/Seadro.md) | → Lv60 | <img src="../img/kibo/500098.png" width="96" alt=""><br>**Searock** |
+|---|---|---|
+
 ## Special Skill
 
 ### Stream Attack — Special Skill

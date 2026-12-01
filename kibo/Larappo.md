@@ -8,6 +8,11 @@ JP ララッポ · id `500820` · element Lightning · tier 3 · race Fantasy, S
 
 [← index](../README.md) · [Kibo Arena version](../arena/Larappo.md)
 
+## Evolution
+
+| <img src="../img/kibo/500819.png" width="96" alt=""><br>[Larati](../kibo/Larati.md) | → Lv60 | <img src="../img/kibo/500820.png" width="96" alt=""><br>**Larappo** |
+|---|---|---|
+
 ## Special Skill
 
 ### Larappo's Seed — Special Skill

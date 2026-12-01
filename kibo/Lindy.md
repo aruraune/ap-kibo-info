@@ -8,6 +8,11 @@ JP リンディ · id `500517` · element Wood Attribute · tier 5 · race Fanta
 
 [← index](../README.md) · [Kibo Arena version](../arena/Lindy.md)
 
+## Evolution
+
+| <img src="../img/kibo/500516.png" width="96" alt=""><br>[Udda](../kibo/Udda.md) | → Lv40 | <img src="../img/kibo/500517.png" width="96" alt=""><br>**Lindy** | → Lv60 | <img src="../img/kibo/500518.png" width="96" alt=""><br>[Foley](../kibo/Foley.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Thorn Growth — Special Skill

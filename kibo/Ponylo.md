@@ -8,6 +8,11 @@ JP ポニーロ · id `500467` · element Earth · tier 4 · race Unique, Beast 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Ponylo.md)
 
+## Evolution
+
+| <img src="../img/kibo/500467.png" width="96" alt=""><br>**Ponylo** | → Lv60 | <img src="../img/kibo/500468.png" width="96" alt=""><br>[Heavylo](../kibo/Heavylo.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### Ground-Shaking Strike — Special Skill

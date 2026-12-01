@@ -8,6 +8,11 @@ JP リーフォ · id `500258` · element Wood Attribute · tier 5 · race Uniqu
 
 [← index](../README.md) · [Kibo Arena version](../arena/Leafo.md)
 
+## Evolution
+
+| <img src="../img/kibo/500258.png" width="96" alt=""><br>**Leafo** | → Lv40 | <img src="../img/kibo/500259.png" width="96" alt=""><br>[Flattail](../kibo/Flattail.md) | → Lv60 | <img src="../img/kibo/500260.png" width="96" alt=""><br>[Kronek](../kibo/Kronek.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Breath of New Shoots — Special Skill

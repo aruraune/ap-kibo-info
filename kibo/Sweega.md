@@ -8,6 +8,11 @@ JP スウィーガ · id `500092` · element Wind · tier 3 · race Unique, Beas
 
 [← index](../README.md) · [Kibo Arena version](../arena/Sweega.md)
 
+## Evolution
+
+| <img src="../img/kibo/500092.png" width="96" alt=""><br>**Sweega** | → Lv20 | <img src="../img/kibo/500001.png" width="96" alt=""><br>[Schnelf](../kibo/Schnelf.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### Spiral Wind Blade — Special Skill

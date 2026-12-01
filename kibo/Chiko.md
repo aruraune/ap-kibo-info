@@ -8,6 +8,11 @@ JP チーコ · id `500254` · element Ice · tier 5 · race Unique, Beast · ro
 
 [← index](../README.md) · [Kibo Arena version](../arena/Chiko.md)
 
+## Evolution
+
+| <img src="../img/kibo/500254.png" width="96" alt=""><br>**Chiko** | → Lv40 | <img src="../img/kibo/500255.png" width="96" alt=""><br>[Teaga](../kibo/Teaga.md) | → Lv60 | <img src="../img/kibo/500256.png" width="96" alt=""><br>[Galtigar](../kibo/Galtigar.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Ice Fang Combo — Special Skill

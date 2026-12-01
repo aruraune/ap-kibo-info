@@ -8,6 +8,11 @@ JP フィアール · id `500366` · element Light · tier 3 · race Fantasy, Sp
 
 [← index](../README.md) · [Kibo Arena version](../arena/Fiar.md)
 
+## Evolution
+
+| <img src="../img/kibo/500365.png" width="96" alt=""><br>[Picarin](../kibo/Picarin.md) | → Lv30 | <img src="../img/kibo/500366.png" width="96" alt=""><br>**Fiar** | → Lv60 | <img src="../img/kibo/500367.png" width="96" alt=""><br>[Speekle](../kibo/Speekle.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Fiar's Dance — Special Skill

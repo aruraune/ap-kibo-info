@@ -8,6 +8,11 @@ JP ホーミィ · id `500129` · element Lightning · tier 4 · race Unique, Be
 
 [← index](../README.md) · [Kibo Arena version](../arena/Homey.md)
 
+## Evolution
+
+| <img src="../img/kibo/500129.png" width="96" alt=""><br>**Homey** | → Lv40 | <img src="../img/kibo/500130.png" width="96" alt=""><br>[Waokey](../kibo/Waokey.md) | → Lv60 | <img src="../img/kibo/500131.png" width="96" alt=""><br>[Gurumonk](../kibo/Gurumonk.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Young Monkey's Claw Sharpening — Special Skill

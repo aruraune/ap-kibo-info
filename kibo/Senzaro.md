@@ -8,6 +8,11 @@ JP センザロ · id `500052` · element Earth · tier 4 · race Unique, Scale 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Senzaro.md)
 
+## Evolution
+
+| <img src="../img/kibo/500051.png" width="96" alt=""><br>[Roccolo](../kibo/Roccolo.md) | → Lv40 | <img src="../img/kibo/500052.png" width="96" alt=""><br>**Senzaro** | → Lv60, Buried Treasure ×1 | <img src="../img/kibo/500053.png" width="96" alt=""><br>[Granzalos](../kibo/Granzalos.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Armor-Piercing Charge — Special Skill

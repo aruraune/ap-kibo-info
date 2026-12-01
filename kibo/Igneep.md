@@ -10,6 +10,11 @@ Variant name: Variant Igneep
 
 [← index](../README.md) · [Kibo Arena version](../arena/Igneep.md)
 
+## Evolution
+
+| <img src="../img/kibo/500037.png" width="96" alt=""><br>[Flamme](../kibo/Flamme.md) | → Lv30 | <img src="../img/kibo/500038.png" width="96" alt=""><br>**Igneep** | → Lv60 | <img src="../img/kibo/500039.png" width="96" alt=""><br>[Breios](../kibo/Breios.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Blazing Stomp — Special Skill

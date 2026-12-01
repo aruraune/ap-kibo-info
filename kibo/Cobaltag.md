@@ -8,6 +8,11 @@ JP コボルターグ · id `500715` · element Ice, Earth · tier 4 · race Uni
 
 [← index](../README.md) · [Kibo Arena version](../arena/Cobaltag.md)
 
+## Evolution
+
+| <img src="../img/kibo/500713.png" width="96" alt=""><br>[Sapitz](../kibo/Sapitz.md) | → Lv40 | <img src="../img/kibo/500714.png" width="96" alt=""><br>[Sapphiras](../kibo/Sapphiras.md) | → Lv60 | <img src="../img/kibo/500715.png" width="96" alt=""><br>**Cobaltag** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Cobaltag rotation — Special Skill

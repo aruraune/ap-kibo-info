@@ -8,6 +8,11 @@ JP ホークル · id `500064` · element Wind · tier 4 · race Unique, Feather
 
 [← index](../README.md) · [Kibo Arena version](../arena/Hawkle.md)
 
+## Evolution
+
+| <img src="../img/kibo/500064.png" width="96" alt=""><br>**Hawkle** | → Lv30 | <img src="../img/kibo/500353.png" width="96" alt=""><br>[Shurak](../kibo/Shurak.md) | → Lv60 | <img src="../img/kibo/500065.png" width="96" alt=""><br>[Skyhawk](../kibo/Skyhawk.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Breeze Blade — Special Skill

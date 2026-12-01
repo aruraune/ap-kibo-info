@@ -8,6 +8,11 @@ JP アイシィ · id `500114` · element Ice · tier 1 · race Fantasy, Element
 
 [← index](../README.md) · [Kibo Arena version](../arena/Icy.md)
 
+## Evolution
+
+| <img src="../img/kibo/500114.png" width="96" alt=""><br>**Icy** | → Lv20 | <img src="../img/kibo/500115.png" width="96" alt=""><br>[Icel](../kibo/Icel.md) | → Lv40 | <img src="../img/kibo/500116.png" width="96" alt=""><br>[Frozest](../kibo/Frozest.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Ice Sprite Chill — Special Skill

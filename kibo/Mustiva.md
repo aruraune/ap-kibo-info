@@ -8,6 +8,11 @@ JP マスティーバ · id `500263` · element Water Attribute · tier 5 · rac
 
 [← index](../README.md) · [Kibo Arena version](../arena/Mustiva.md)
 
+## Evolution
+
+| <img src="../img/kibo/500261.png" width="96" alt=""><br>[Billiver](../kibo/Billiver.md) | → Lv40 | <img src="../img/kibo/500262.png" width="96" alt=""><br>[Waver](../kibo/Waver.md) | → Lv60 | <img src="../img/kibo/500263.png" width="96" alt=""><br>**Mustiva** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Surging Wave Strike — Special Skill

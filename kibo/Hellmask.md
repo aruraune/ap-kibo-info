@@ -8,6 +8,11 @@ JP 獄鬼面 · id `500321` · element Dark, Fire Attribute · tier 5 · race Fa
 
 [← index](../README.md) · [Kibo Arena version](../arena/Hellmask.md)
 
+## Evolution
+
+| <img src="../img/kibo/500319.png" width="96" alt=""><br>[Grinmask](../kibo/Grinmask.md) | → Lv40 | <img src="../img/kibo/500320.png" width="96" alt=""><br>[Wrathmask](../kibo/Wrathmask.md) | → Lv60 | <img src="../img/kibo/500321.png" width="96" alt=""><br>**Hellmask** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Hellfire Flash — Special Skill

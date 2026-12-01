@@ -8,6 +8,11 @@ JP アズドラーン · id `500026` · element Water Attribute, Wood Attribute 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Azudran.md)
 
+## Evolution
+
+| <img src="../img/kibo/500110.png" width="96" alt=""><br>[Lazulin](../kibo/Lazulin.md) | → Lv50 | <img src="../img/kibo/500111.png" width="96" alt=""><br>[Lazaduna](../kibo/Lazaduna.md) | → Lv70 | <img src="../img/kibo/500026.png" width="96" alt=""><br>**Azudran** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Torrent of the Azure Spirit — Special Skill

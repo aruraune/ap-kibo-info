@@ -8,6 +8,11 @@ JP カラベッコ · id `500817` · element Fire Attribute · tier 3 · race Un
 
 [← index](../README.md) · [Kibo Arena version](../arena/Pepperling.md)
 
+## Evolution
+
+| <img src="../img/kibo/500817.png" width="96" alt=""><br>**Pepperling** | → Lv60 | <img src="../img/kibo/500818.png" width="96" alt=""><br>[Pepperbird](../kibo/Pepperbird.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### It's Getting Hot — Special Skill

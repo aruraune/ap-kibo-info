@@ -8,6 +8,11 @@ JP グレイターグ · id `500421` · element Wood Attribute, Earth · tier 5 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Graintarg.md)
 
+## Evolution
+
+| <img src="../img/kibo/500419.png" width="96" alt=""><br>[Grainy](../kibo/Grainy.md) | → Lv40 | <img src="../img/kibo/500420.png" width="96" alt=""><br>[Grenard](../kibo/Grenard.md) | → Lv60 | <img src="../img/kibo/500421.png" width="96" alt=""><br>**Graintarg** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Sowing Season — Special Skill

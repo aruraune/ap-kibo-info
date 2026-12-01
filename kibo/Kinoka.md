@@ -8,6 +8,11 @@ JP キノカ · id `500207` · element Wood Attribute · tier 4 · race Unique, 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Kinoka.md)
 
+## Evolution
+
+| <img src="../img/kibo/500207.png" width="96" alt=""><br>**Kinoka** | → Lv40 | <img src="../img/kibo/500208.png" width="96" alt=""><br>[Browdy](../kibo/Browdy.md) | → Lv60 | <img src="../img/kibo/500209.png" width="96" alt=""><br>[Foundy](../kibo/Foundy.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Power of the Forest — Special Skill

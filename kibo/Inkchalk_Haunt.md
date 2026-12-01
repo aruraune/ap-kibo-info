@@ -8,6 +8,11 @@ JP 黒白無安 · id `500558` · element Dark · tier 4 · race Fantasy, Spirit
 
 [← index](../README.md) · [Kibo Arena version](../arena/Inkchalk_Haunt.md)
 
+## Evolution
+
+| <img src="../img/kibo/500557.png" width="96" alt=""><br>[Inky & Chalky](../kibo/Inky__Chalky.md) | → Lv60 | <img src="../img/kibo/500558.png" width="96" alt=""><br>**Inkchalk Haunt** |
+|---|---|---|
+
 ## Special Skill
 
 ### Soul-Draining Barrier — Special Skill

@@ -8,6 +8,11 @@ JP ドラフィ · id `500764` · element Fire Attribute · tier 6 · race Uniqu
 
 [← index](../README.md) · [Kibo Arena version](../arena/Draphy.md)
 
+## Evolution
+
+| <img src="../img/kibo/500764.png" width="96" alt=""><br>**Draphy** | → Lv40 | <img src="../img/kibo/500765.png" width="96" alt=""><br>[Draforg](../kibo/Draforg.md) | → Lv60 | <img src="../img/kibo/500766.png" width="96" alt=""><br>[Drablaze](../kibo/Drablaze.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Blaze Barrage — Special Skill

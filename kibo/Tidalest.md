@@ -10,6 +10,11 @@ Variant name: Variant Tidalest
 
 [← index](../README.md) · [Kibo Arena version](../arena/Tidalest.md)
 
+## Evolution
+
+| <img src="../img/kibo/500002.png" width="96" alt=""><br>[Rainy](../kibo/Rainy.md) | → Lv20 | <img src="../img/kibo/500003.png" width="96" alt=""><br>[Rainel](../kibo/Rainel.md) | → Lv40 | <img src="../img/kibo/500004.png" width="96" alt=""><br>**Tidalest** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Tidal Ripple — Special Skill

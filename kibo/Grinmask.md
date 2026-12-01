@@ -8,6 +8,11 @@ JP 笑般若 · id `500319` · element Dark, Fire Attribute · tier 5 · race Fa
 
 [← index](../README.md) · [Kibo Arena version](../arena/Grinmask.md)
 
+## Evolution
+
+| <img src="../img/kibo/500319.png" width="96" alt=""><br>**Grinmask** | → Lv40 | <img src="../img/kibo/500320.png" width="96" alt=""><br>[Wrathmask](../kibo/Wrathmask.md) | → Lv60 | <img src="../img/kibo/500321.png" width="96" alt=""><br>[Hellmask](../kibo/Hellmask.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Will-o'-the-Wisp Breath — Special Skill

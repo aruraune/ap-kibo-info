@@ -8,6 +8,11 @@ JP ラズリン · id `500110` · element Water Attribute, Wood Attribute · tie
 
 [← index](../README.md) · [Kibo Arena version](../arena/Lazulin.md)
 
+## Evolution
+
+| <img src="../img/kibo/500110.png" width="96" alt=""><br>**Lazulin** | → Lv50 | <img src="../img/kibo/500111.png" width="96" alt=""><br>[Lazaduna](../kibo/Lazaduna.md) | → Lv70 | <img src="../img/kibo/500026.png" width="96" alt=""><br>[Azudran](../kibo/Azudran.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Spirit Dragon's Whirlpool — Special Skill

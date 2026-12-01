@@ -8,6 +8,11 @@ JP ファイエル · id `500006` · element Fire Attribute · tier 1 · race Fa
 
 [← index](../README.md) · [Kibo Arena version](../arena/Firel.md)
 
+## Evolution
+
+| <img src="../img/kibo/500005.png" width="96" alt=""><br>[Fifi](../kibo/Fifi.md) | → Lv20 | <img src="../img/kibo/500006.png" width="96" alt=""><br>**Firel** | → Lv40 | <img src="../img/kibo/500007.png" width="96" alt=""><br>[Ignest](../kibo/Ignest.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Fire Spirit's Flame Ring — Special Skill

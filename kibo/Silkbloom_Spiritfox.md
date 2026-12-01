@@ -8,6 +8,11 @@ JP 綺華の霊狐 · id `500610` · element Fire Attribute, Wind · tier 6 · r
 
 [← index](../README.md) · [Kibo Arena version](../arena/Silkbloom_Spiritfox.md)
 
+## Evolution
+
+| <img src="../img/kibo/500609.png" width="96" alt=""><br>[Bluebloom Kit](../kibo/Bluebloom_Kit.md) | → Lv40 | <img src="../img/kibo/500610.png" width="96" alt=""><br>**Silkbloom Spiritfox** | → Lv60 | <img src="../img/kibo/500611.png" width="96" alt=""><br>[Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Silkbloom Bondfire — Special Skill

@@ -10,6 +10,11 @@ Variant name: Variant Rainy
 
 [← index](../README.md) · [Kibo Arena version](../arena/Rainy.md)
 
+## Evolution
+
+| <img src="../img/kibo/500002.png" width="96" alt=""><br>**Rainy** | → Lv20 | <img src="../img/kibo/500003.png" width="96" alt=""><br>[Rainel](../kibo/Rainel.md) | → Lv40 | <img src="../img/kibo/500004.png" width="96" alt=""><br>[Tidalest](../kibo/Tidalest.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Water Sprite Ripple — Special Skill

@@ -8,6 +8,11 @@ JP ウッディ · id `500147` · element Wood Attribute · tier 1 · race Fanta
 
 [← index](../README.md) · [Kibo Arena version](../arena/Woody.md)
 
+## Evolution
+
+| <img src="../img/kibo/500147.png" width="96" alt=""><br>**Woody** | → Lv20 | <img src="../img/kibo/500148.png" width="96" alt=""><br>[Woodel](../kibo/Woodel.md) | → Lv40 | <img src="../img/kibo/500149.png" width="96" alt=""><br>[Vindest](../kibo/Vindest.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Entangling Vines — Special Skill

@@ -8,6 +8,11 @@ JP フィアラーガ · id `500813` · element Fire Attribute, Earth · tier 5 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Fireraga.md)
 
+## Evolution
+
+| <img src="../img/kibo/500812.png" width="96" alt=""><br>[Chofuko](../kibo/Chofuko.md) | → Lv40 | <img src="../img/kibo/500813.png" width="96" alt=""><br>**Fireraga** | → Lv60, Thunderous Crown ×1 | <img src="../img/kibo/500814.png" width="96" alt=""><br>[Flame Raga](../kibo/Flame_Raga.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Blazing Onslaught — Special Skill

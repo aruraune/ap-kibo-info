@@ -10,6 +10,11 @@ Variant name: Variant Boaraga
 
 [← index](../README.md) · [Kibo Arena version](../arena/Boaraga.md)
 
+## Evolution
+
+| <img src="../img/kibo/500057.png" width="96" alt=""><br>[Chonoko](../kibo/Chonoko.md) | → Lv40 | <img src="../img/kibo/500025.png" width="96" alt=""><br>**Boaraga** | → Lv60, Thunderous Crown ×1 | <img src="../img/kibo/500231.png" width="96" alt=""><br>[King Raga](../kibo/King_Raga.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Raga's Charge — Special Skill

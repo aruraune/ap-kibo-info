@@ -8,6 +8,11 @@ JP グルマンク · id `500131` · element Lightning · tier 4 · race Unique,
 
 [← index](../README.md) · [Kibo Arena version](../arena/Gurumonk.md)
 
+## Evolution
+
+| <img src="../img/kibo/500129.png" width="96" alt=""><br>[Homey](../kibo/Homey.md) | → Lv40 | <img src="../img/kibo/500130.png" width="96" alt=""><br>[Waokey](../kibo/Waokey.md) | → Lv60 | <img src="../img/kibo/500131.png" width="96" alt=""><br>**Gurumonk** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Great Ape's Scratch — Special Skill

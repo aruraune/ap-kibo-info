@@ -8,6 +8,11 @@ JP アルマロ · id `500084` · element Fire Attribute, Earth · tier 4 · rac
 
 [← index](../README.md) · [Kibo Arena version](../arena/Almaro.md)
 
+## Evolution
+
+| <img src="../img/kibo/500083.png" width="96" alt=""><br>[Grago](../kibo/Grago.md) | → Lv30 | <img src="../img/kibo/500084.png" width="96" alt=""><br>**Almaro** | → Lv60, Scorching Lava ×1 | <img src="../img/kibo/500085.png" width="96" alt=""><br>[Magmalos](../kibo/Magmalos.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Blazing Leap — Special Skill

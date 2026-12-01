@@ -8,6 +8,11 @@ JP フログーレ · id `500369` · element Wind, Lightning · tier 4 · race U
 
 [← index](../README.md) · [Kibo Arena version](../arena/Frogure.md)
 
+## Evolution
+
+| <img src="../img/kibo/500368.png" width="96" alt=""><br>[Piad](../kibo/Piad.md) | → Lv40 | <img src="../img/kibo/500369.png" width="96" alt=""><br>**Frogure** | → Lv60 | <img src="../img/kibo/500370.png" width="96" alt=""><br>[Frogremi](../kibo/Frogremi.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Croaking Concert — Special Skill

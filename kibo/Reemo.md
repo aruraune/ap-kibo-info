@@ -8,6 +8,11 @@ JP リーモ · id `500164` · element Lightning · tier 2 · race Fantasy, Spir
 
 [← index](../README.md) · [Kibo Arena version](../arena/Reemo.md)
 
+## Evolution
+
+| <img src="../img/kibo/500164.png" width="96" alt=""><br>**Reemo** | → Lv20 | <img src="../img/kibo/500165.png" width="96" alt=""><br>[Rulief](../kibo/Rulief.md) | → Lv40 | <img src="../img/kibo/500166.png" width="96" alt=""><br>[Rulnefi](../kibo/Rulnefi.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Reemo's Melody — Special Skill

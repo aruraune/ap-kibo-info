@@ -8,6 +8,11 @@ JP ニャバット · id `500180` · element Dark · tier 4 · race Fantasy, Spi
 
 [← index](../README.md) · [Kibo Arena version](../arena/Titterbat.md)
 
+## Evolution
+
+| <img src="../img/kibo/500179.png" width="96" alt=""><br>[Cheeky](../kibo/Cheeky.md) | → Lv40 | <img src="../img/kibo/500180.png" width="96" alt=""><br>**Titterbat** | → Lv60 | <img src="../img/kibo/500181.png" width="96" alt=""><br>[Cheshabat](../kibo/Cheshabat.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Deafening Sound Wave — Special Skill

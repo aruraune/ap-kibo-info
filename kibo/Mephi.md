@@ -8,6 +8,11 @@ JP メーフィ · id `500599` · element Earth · tier 4 · race Unique, Beast 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Mephi.md)
 
+## Evolution
+
+| <img src="../img/kibo/500599.png" width="96" alt=""><br>**Mephi** | → Lv40 | <img src="../img/kibo/500600.png" width="96" alt=""><br>[Maefon](../kibo/Maefon.md) | → Lv60, Light and Shadow Stone ×1 | <img src="../img/kibo/500601.png" width="96" alt=""><br>[Maewolf](../kibo/Maewolf.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Cross Claw — Special Skill

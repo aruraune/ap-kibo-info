@@ -8,6 +8,11 @@ JP フォローグ · id `500096` · element Dark · tier 3 · race Unique, Molt
 
 [← index](../README.md) · [Kibo Arena version](../arena/Folrog.md)
 
+## Evolution
+
+| <img src="../img/kibo/500095.png" width="96" alt=""><br>[Drogeco](../kibo/Drogeco.md) | → Lv40, Breath of Resentment ×1 | <img src="../img/kibo/500096.png" width="96" alt=""><br>**Folrog** |
+|---|---|---|
+
 ## Special Skill
 
 ### Poison Orb Tongue — Special Skill

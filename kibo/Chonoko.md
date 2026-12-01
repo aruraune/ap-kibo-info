@@ -10,6 +10,11 @@ Variant name: Variant Chonoko
 
 [← index](../README.md) · [Kibo Arena version](../arena/Chonoko.md)
 
+## Evolution
+
+| <img src="../img/kibo/500057.png" width="96" alt=""><br>**Chonoko** | → Lv40 | <img src="../img/kibo/500025.png" width="96" alt=""><br>[Boaraga](../kibo/Boaraga.md) | → Lv60, Thunderous Crown ×1 | <img src="../img/kibo/500231.png" width="96" alt=""><br>[King Raga](../kibo/King_Raga.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Headlong Charge — Special Skill

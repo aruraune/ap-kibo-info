@@ -10,6 +10,11 @@ Variant name: Variant Kuku
 
 [← index](../README.md) · [Kibo Arena version](../arena/Kuku.md)
 
+## Evolution
+
+| <img src="../img/kibo/500304.png" width="96" alt=""><br>**Kuku** | → Lv40 | <img src="../img/kibo/500305.png" width="96" alt=""><br>[Kukul](../kibo/Kukul.md) | → Lv60 | <img src="../img/kibo/500306.png" width="96" alt=""><br>[Kukulk](../kibo/Kukulk.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Whirlwind — Special Skill

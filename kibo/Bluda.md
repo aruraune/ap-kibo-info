@@ -10,6 +10,11 @@ Variant name: Variant Bluda
 
 [← index](../README.md) · [Kibo Arena version](../arena/Bluda.md)
 
+## Evolution
+
+| <img src="../img/kibo/500186.png" width="96" alt=""><br>**Bluda** | → Lv60 | <img src="../img/kibo/500187.png" width="96" alt=""><br>[Blue Signa](../kibo/Blue_Signa.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### Raging Wave Spin — Special Skill

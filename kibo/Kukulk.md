@@ -10,6 +10,11 @@ Variant name: Variant Kukulk
 
 [← index](../README.md) · [Kibo Arena version](../arena/Kukulk.md)
 
+## Evolution
+
+| <img src="../img/kibo/500304.png" width="96" alt=""><br>[Kuku](../kibo/Kuku.md) | → Lv40 | <img src="../img/kibo/500305.png" width="96" alt=""><br>[Kukul](../kibo/Kukul.md) | → Lv60 | <img src="../img/kibo/500306.png" width="96" alt=""><br>**Kukulk** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Whirlwind Flurry — Special Skill

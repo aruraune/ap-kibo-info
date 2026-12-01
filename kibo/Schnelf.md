@@ -8,6 +8,11 @@ JP シュネルフ · id `500001` · element Wind · tier 3 · race Unique, Beas
 
 [← index](../README.md) · [Kibo Arena version](../arena/Schnelf.md)
 
+## Evolution
+
+| <img src="../img/kibo/500092.png" width="96" alt=""><br>[Sweega](../kibo/Sweega.md) | → Lv20 | <img src="../img/kibo/500001.png" width="96" alt=""><br>**Schnelf** |
+|---|---|---|
+
 ## Special Skill
 
 ### Swiftwind Blade — Special Skill

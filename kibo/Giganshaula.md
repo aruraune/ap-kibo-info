@@ -10,6 +10,11 @@ Variant name: Variant Giganshaula
 
 [← index](../README.md) · [Kibo Arena version](../arena/Giganshaula.md)
 
+## Evolution
+
+| <img src="../img/kibo/500040.png" width="96" alt=""><br>[Airo](../kibo/Airo.md) | → Lv40 | <img src="../img/kibo/500041.png" width="96" alt=""><br>[Trimanda](../kibo/Trimanda.md) | → Lv60, Veteran's Medal of Honor ×1 | <img src="../img/kibo/500042.png" width="96" alt=""><br>**Giganshaula** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Gigant Smash — Special Skill

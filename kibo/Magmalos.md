@@ -8,6 +8,11 @@ JP マグマロス · id `500085` · element Fire Attribute, Earth · tier 4 · 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Magmalos.md)
 
+## Evolution
+
+| <img src="../img/kibo/500083.png" width="96" alt=""><br>[Grago](../kibo/Grago.md) | → Lv30 | <img src="../img/kibo/500084.png" width="96" alt=""><br>[Almaro](../kibo/Almaro.md) | → Lv60, Scorching Lava ×1 | <img src="../img/kibo/500085.png" width="96" alt=""><br>**Magmalos** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Scorching Meteor — Special Skill

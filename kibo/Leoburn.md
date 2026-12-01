@@ -8,6 +8,11 @@ JP レオバーンド · id `500216` · element Fire Attribute · tier 5 · race
 
 [← index](../README.md) · [Kibo Arena version](../arena/Leoburn.md)
 
+## Evolution
+
+| <img src="../img/kibo/500214.png" width="96" alt=""><br>[Monya](../kibo/Monya.md) | → Lv40 | <img src="../img/kibo/500215.png" width="96" alt=""><br>[Melareed](../kibo/Melareed.md) | → Lv60 | <img src="../img/kibo/500216.png" width="96" alt=""><br>**Leoburn** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Explosive Claws — Special Skill

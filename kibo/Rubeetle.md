@@ -8,6 +8,11 @@ JP ルビートル · id `500139` · element Fire Attribute, Earth · tier 4 · 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Rubeetle.md)
 
+## Evolution
+
+| <img src="../img/kibo/500138.png" width="96" alt=""><br>[Rubitz](../kibo/Rubitz.md) | → Lv25 | <img src="../img/kibo/500139.png" width="96" alt=""><br>**Rubeetle** | → Lv40, Exceptionally Hard Ore ×1 | <img src="../img/kibo/500140.png" width="96" alt=""><br>[Crimzol](../kibo/Crimzol.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Red Crystal Shot — Special Skill

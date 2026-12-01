@@ -8,6 +8,11 @@ JP モフンガ · id `500020` · element Ice · tier 4 · race Unique, Beast ·
 
 [← index](../README.md) · [Kibo Arena version](../arena/Mohunga.md)
 
+## Evolution
+
+| <img src="../img/kibo/500020.png" width="96" alt=""><br>**Mohunga** | → Lv30 | <img src="../img/kibo/500021.png" width="96" alt=""><br>[Ysgar](../kibo/Ysgar.md) | → Lv60 | <img src="../img/kibo/500022.png" width="96" alt=""><br>[Luporime](../kibo/Luporime.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Snow Blade — Special Skill

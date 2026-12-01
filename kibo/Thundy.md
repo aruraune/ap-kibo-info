@@ -8,6 +8,11 @@ JP サンディ · id `500173` · element Lightning · tier 1 · race Fantasy, E
 
 [← index](../README.md) · [Kibo Arena version](../arena/Thundy.md)
 
+## Evolution
+
+| <img src="../img/kibo/500173.png" width="96" alt=""><br>**Thundy** | → Lv20 | <img src="../img/kibo/500174.png" width="96" alt=""><br>[Thundel](../kibo/Thundel.md) | → Lv40 | <img src="../img/kibo/500175.png" width="96" alt=""><br>[Voltest](../kibo/Voltest.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Lightning Sprite's Ring — Special Skill

@@ -8,6 +8,11 @@ JP ビリバー · id `500261` · element Water Attribute · tier 5 · race Uniq
 
 [← index](../README.md) · [Kibo Arena version](../arena/Billiver.md)
 
+## Evolution
+
+| <img src="../img/kibo/500261.png" width="96" alt=""><br>**Billiver** | → Lv40 | <img src="../img/kibo/500262.png" width="96" alt=""><br>[Waver](../kibo/Waver.md) | → Lv60 | <img src="../img/kibo/500263.png" width="96" alt=""><br>[Mustiva](../kibo/Mustiva.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Water Strike — Special Skill

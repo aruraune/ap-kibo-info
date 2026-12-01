@@ -8,6 +8,11 @@ JP ニィトール · id `500355` · element Dark · tier 4 · race Unique, Feat
 
 [← index](../README.md) · [Kibo Arena version](../arena/Owlnighter.md)
 
+## Evolution
+
+| <img src="../img/kibo/500354.png" width="96" alt=""><br>[Nyahoo](../kibo/Nyahoo.md) | → Lv30 | <img src="../img/kibo/500355.png" width="96" alt=""><br>**Owlnighter** |
+|---|---|---|
+
 ## Special Skill
 
 ### Shadow Knockdown — Special Skill

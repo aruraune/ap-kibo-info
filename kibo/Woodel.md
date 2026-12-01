@@ -8,6 +8,11 @@ JP ウッデル · id `500148` · element Wood Attribute · tier 1 · race Fanta
 
 [← index](../README.md) · [Kibo Arena version](../arena/Woodel.md)
 
+## Evolution
+
+| <img src="../img/kibo/500147.png" width="96" alt=""><br>[Woody](../kibo/Woody.md) | → Lv20 | <img src="../img/kibo/500148.png" width="96" alt=""><br>**Woodel** | → Lv40 | <img src="../img/kibo/500149.png" width="96" alt=""><br>[Vindest](../kibo/Vindest.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Creeping Vines — Special Skill

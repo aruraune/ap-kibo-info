@@ -10,6 +10,11 @@ Variant name: Variant Birdling
 
 [← index](../README.md) · [Kibo Arena version](../arena/Birdling.md)
 
+## Evolution
+
+| <img src="../img/kibo/500023.png" width="96" alt=""><br>**Birdling** | → Lv40 | <img src="../img/kibo/500024.png" width="96" alt=""><br>[Cabbird](../kibo/Cabbird.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### Mash — Special Skill

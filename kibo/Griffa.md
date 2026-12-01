@@ -8,6 +8,11 @@ JP グリファ · id `500054` · element Wind, Light · tier 6 · race Unique, 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Griffa.md)
 
+## Evolution
+
+| <img src="../img/kibo/500054.png" width="96" alt=""><br>**Griffa** | → Lv40 | <img src="../img/kibo/500055.png" width="96" alt=""><br>[Griffon](../kibo/Griffon.md) | → Lv60 | <img src="../img/kibo/500056.png" width="96" alt=""><br>[Wingriff](../kibo/Wingriff.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Wing Charge — Special Skill

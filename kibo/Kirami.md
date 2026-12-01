@@ -8,6 +8,11 @@ JP キラミィ · id `500117` · element Light · tier 4 · race Unique, Beast 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Kirami.md)
 
+## Evolution
+
+| <img src="../img/kibo/500117.png" width="96" alt=""><br>**Kirami** | → Lv60 | <img src="../img/kibo/500118.png" width="96" alt=""><br>[Starmy](../kibo/Starmy.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### Torrent of Starlight — Special Skill

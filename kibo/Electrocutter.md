@@ -8,6 +8,11 @@ JP エレキカッター · id `500070` · element Lightning, Light · tier 6 ·
 
 [← index](../README.md) · [Kibo Arena version](../arena/Electrocutter.md)
 
+## Evolution
+
+| <img src="../img/kibo/500069.png" width="96" alt=""><br>[Electrily](../kibo/Electrily.md) | → Lv60 | <img src="../img/kibo/500070.png" width="96" alt=""><br>**Electrocutter** |
+|---|---|---|
+
 ## Special Skill
 
 ### Thunderstorm Whirlwind — Special Skill

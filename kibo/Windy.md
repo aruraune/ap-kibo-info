@@ -8,6 +8,11 @@ JP ウィンディ · id `500126` · element Wind · tier 1 · race Fantasy, Ele
 
 [← index](../README.md) · [Kibo Arena version](../arena/Windy.md)
 
+## Evolution
+
+| <img src="../img/kibo/500126.png" width="96" alt=""><br>**Windy** | → Lv20 | <img src="../img/kibo/500127.png" width="96" alt=""><br>[Windel](../kibo/Windel.md) | → Lv40 | <img src="../img/kibo/500128.png" width="96" alt=""><br>[Tempest](../kibo/Tempest.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Wind Sprite's Gale — Special Skill

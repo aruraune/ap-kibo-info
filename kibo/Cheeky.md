@@ -8,6 +8,11 @@ JP チーキィ · id `500179` · element Dark · tier 4 · race Fantasy, Spirit
 
 [← index](../README.md) · [Kibo Arena version](../arena/Cheeky.md)
 
+## Evolution
+
+| <img src="../img/kibo/500179.png" width="96" alt=""><br>**Cheeky** | → Lv40 | <img src="../img/kibo/500180.png" width="96" alt=""><br>[Titterbat](../kibo/Titterbat.md) | → Lv60 | <img src="../img/kibo/500181.png" width="96" alt=""><br>[Cheshabat](../kibo/Cheshabat.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Sound Wave — Special Skill

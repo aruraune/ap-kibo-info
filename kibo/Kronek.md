@@ -8,6 +8,11 @@ JP クローネック · id `500260` · element Wood Attribute · tier 5 · race
 
 [← index](../README.md) · [Kibo Arena version](../arena/Kronek.md)
 
+## Evolution
+
+| <img src="../img/kibo/500258.png" width="96" alt=""><br>[Leafo](../kibo/Leafo.md) | → Lv40 | <img src="../img/kibo/500259.png" width="96" alt=""><br>[Flattail](../kibo/Flattail.md) | → Lv60 | <img src="../img/kibo/500260.png" width="96" alt=""><br>**Kronek** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Breath of the Deep Green — Special Skill

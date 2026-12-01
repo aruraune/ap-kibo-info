@@ -10,6 +10,11 @@ Variant name: Variant Tsumo
 
 [← index](../README.md) · [Kibo Arena version](../arena/Tsumo.md)
 
+## Evolution
+
+| <img src="../img/kibo/500046.png" width="96" alt=""><br>**Tsumo** | → Lv30 | <img src="../img/kibo/500047.png" width="96" alt=""><br>[Tsulief](../kibo/Tsulief.md) | → Lv60 | <img src="../img/kibo/500048.png" width="96" alt=""><br>[Tsurnefi](../kibo/Tsurnefi.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Tsumo's Sprout — Special Skill

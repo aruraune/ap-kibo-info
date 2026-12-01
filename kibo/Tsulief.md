@@ -10,6 +10,11 @@ Variant name: Variant Tsulief
 
 [← index](../README.md) · [Kibo Arena version](../arena/Tsulief.md)
 
+## Evolution
+
+| <img src="../img/kibo/500046.png" width="96" alt=""><br>[Tsumo](../kibo/Tsumo.md) | → Lv30 | <img src="../img/kibo/500047.png" width="96" alt=""><br>**Tsulief** | → Lv60 | <img src="../img/kibo/500048.png" width="96" alt=""><br>[Tsurnefi](../kibo/Tsurnefi.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Tsulief's Bloom — Special Skill

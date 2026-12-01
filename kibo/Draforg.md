@@ -8,6 +8,11 @@ JP ドラフォルグ · id `500765` · element Fire Attribute · tier 6 · race
 
 [← index](../README.md) · [Kibo Arena version](../arena/Draforg.md)
 
+## Evolution
+
+| <img src="../img/kibo/500764.png" width="96" alt=""><br>[Draphy](../kibo/Draphy.md) | → Lv40 | <img src="../img/kibo/500765.png" width="96" alt=""><br>**Draforg** | → Lv60 | <img src="../img/kibo/500766.png" width="96" alt=""><br>[Drablaze](../kibo/Drablaze.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Draforg's Blaze — Special Skill

@@ -8,6 +8,11 @@ JP ピカリン · id `500365` · element Light · tier 3 · race Fantasy, Spiri
 
 [← index](../README.md) · [Kibo Arena version](../arena/Picarin.md)
 
+## Evolution
+
+| <img src="../img/kibo/500365.png" width="96" alt=""><br>**Picarin** | → Lv30 | <img src="../img/kibo/500366.png" width="96" alt=""><br>[Fiar](../kibo/Fiar.md) | → Lv60 | <img src="../img/kibo/500367.png" width="96" alt=""><br>[Speekle](../kibo/Speekle.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Picarin's Dance — Special Skill

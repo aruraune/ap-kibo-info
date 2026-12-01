@@ -8,6 +8,11 @@ JP ルビッツ · id `500138` · element Fire Attribute, Earth · tier 4 · rac
 
 [← index](../README.md) · [Kibo Arena version](../arena/Rubitz.md)
 
+## Evolution
+
+| <img src="../img/kibo/500138.png" width="96" alt=""><br>**Rubitz** | → Lv25 | <img src="../img/kibo/500139.png" width="96" alt=""><br>[Rubeetle](../kibo/Rubeetle.md) | → Lv40, Exceptionally Hard Ore ×1 | <img src="../img/kibo/500140.png" width="96" alt=""><br>[Crimzol](../kibo/Crimzol.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Gem Shot — Special Skill

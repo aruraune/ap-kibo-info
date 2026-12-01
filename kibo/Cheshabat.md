@@ -8,6 +8,11 @@ JP チェシャバット · id `500181` · element Dark · tier 4 · race Fantas
 
 [← index](../README.md) · [Kibo Arena version](../arena/Cheshabat.md)
 
+## Evolution
+
+| <img src="../img/kibo/500179.png" width="96" alt=""><br>[Cheeky](../kibo/Cheeky.md) | → Lv40 | <img src="../img/kibo/500180.png" width="96" alt=""><br>[Titterbat](../kibo/Titterbat.md) | → Lv60 | <img src="../img/kibo/500181.png" width="96" alt=""><br>**Cheshabat** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Tremor Sound Wave — Special Skill

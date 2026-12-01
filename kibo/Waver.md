@@ -8,6 +8,11 @@ JP ウェイバー · id `500262` · element Water Attribute · tier 5 · race U
 
 [← index](../README.md) · [Kibo Arena version](../arena/Waver.md)
 
+## Evolution
+
+| <img src="../img/kibo/500261.png" width="96" alt=""><br>[Billiver](../kibo/Billiver.md) | → Lv40 | <img src="../img/kibo/500262.png" width="96" alt=""><br>**Waver** | → Lv60 | <img src="../img/kibo/500263.png" width="96" alt=""><br>[Mustiva](../kibo/Mustiva.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Wave Strike — Special Skill

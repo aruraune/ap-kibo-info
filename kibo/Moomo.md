@@ -8,6 +8,11 @@ JP モーモ · id `500244` · element Fire Attribute · tier 5 · race Unique, 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Moomo.md)
 
+## Evolution
+
+| <img src="../img/kibo/500244.png" width="96" alt=""><br>**Moomo** | → Lv40 | <img src="../img/kibo/500245.png" width="96" alt=""><br>[Flaimo](../kibo/Flaimo.md) | → Lv60 | <img src="../img/kibo/500246.png" width="96" alt=""><br>[Taurick](../kibo/Taurick.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Moomo's Charge — Special Skill

@@ -8,6 +8,11 @@ JP グレナード · id `500420` · element Wood Attribute, Earth · tier 5 · 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Grenard.md)
 
+## Evolution
+
+| <img src="../img/kibo/500419.png" width="96" alt=""><br>[Grainy](../kibo/Grainy.md) | → Lv40 | <img src="../img/kibo/500420.png" width="96" alt=""><br>**Grenard** | → Lv60 | <img src="../img/kibo/500421.png" width="96" alt=""><br>[Graintarg](../kibo/Graintarg.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Selected Wheat Seeds — Special Skill

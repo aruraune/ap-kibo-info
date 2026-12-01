@@ -8,6 +8,11 @@ JP ガルティガー · id `500256` · element Ice · tier 5 · race Unique, Be
 
 [← index](../README.md) · [Kibo Arena version](../arena/Galtigar.md)
 
+## Evolution
+
+| <img src="../img/kibo/500254.png" width="96" alt=""><br>[Chiko](../kibo/Chiko.md) | → Lv40 | <img src="../img/kibo/500255.png" width="96" alt=""><br>[Teaga](../kibo/Teaga.md) | → Lv60 | <img src="../img/kibo/500256.png" width="96" alt=""><br>**Galtigar** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Ice Fang Sweep — Special Skill

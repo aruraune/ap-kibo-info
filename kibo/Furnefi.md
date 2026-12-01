@@ -8,6 +8,11 @@ JP フルネフィ · id `500125` · element Wind · tier 2 · race Fantasy, Spi
 
 [← index](../README.md) · [Kibo Arena version](../arena/Furnefi.md)
 
+## Evolution
+
+| <img src="../img/kibo/500123.png" width="96" alt=""><br>[Fumo](../kibo/Fumo.md) | → Lv30 | <img src="../img/kibo/500124.png" width="96" alt=""><br>[Fulief](../kibo/Fulief.md) | → Lv60 | <img src="../img/kibo/500125.png" width="96" alt=""><br>**Furnefi** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Furnefi's Flight Dance — Special Skill

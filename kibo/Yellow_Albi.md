@@ -8,6 +8,11 @@ JP イエローアルビ · id `500933` · element Light · tier 5 · race Uniqu
 
 [← index](../README.md) · [Kibo Arena version](../arena/Yellow_Albi.md)
 
+## Evolution
+
+| <img src="../img/kibo/500932.png" width="96" alt=""><br>[Yellowda](../kibo/Yellowda.md) | → Lv60 | <img src="../img/kibo/500933.png" width="96" alt=""><br>**Yellow Albi** |
+|---|---|---|
+
 ## Special Skill
 
 ### Iron Fist of Wisdom — Special Skill

@@ -10,6 +10,11 @@ Variant name: Variant Tsurnefi
 
 [← index](../README.md) · [Kibo Arena version](../arena/Tsurnefi.md)
 
+## Evolution
+
+| <img src="../img/kibo/500046.png" width="96" alt=""><br>[Tsumo](../kibo/Tsumo.md) | → Lv30 | <img src="../img/kibo/500047.png" width="96" alt=""><br>[Tsulief](../kibo/Tsulief.md) | → Lv60 | <img src="../img/kibo/500048.png" width="96" alt=""><br>**Tsurnefi** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### The Reverberation of Tsurnefi — Special Skill

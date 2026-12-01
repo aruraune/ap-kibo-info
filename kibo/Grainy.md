@@ -8,6 +8,11 @@ JP グレイニー · id `500419` · element Wood Attribute, Earth · tier 5 · 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Grainy.md)
 
+## Evolution
+
+| <img src="../img/kibo/500419.png" width="96" alt=""><br>**Grainy** | → Lv40 | <img src="../img/kibo/500420.png" width="96" alt=""><br>[Grenard](../kibo/Grenard.md) | → Lv60 | <img src="../img/kibo/500421.png" width="96" alt=""><br>[Graintarg](../kibo/Graintarg.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Tasty Wheat Seeds — Special Skill

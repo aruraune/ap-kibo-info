@@ -10,6 +10,11 @@ Variant name: Variant Cabbird
 
 [← index](../README.md) · [Kibo Arena version](../arena/Cabbird.md)
 
+## Evolution
+
+| <img src="../img/kibo/500023.png" width="96" alt=""><br>[Birdling](../kibo/Birdling.md) | → Lv40 | <img src="../img/kibo/500024.png" width="96" alt=""><br>**Cabbird** |
+|---|---|---|
+
 ## Special Skill
 
 ### Leafwing Flurry — Special Skill

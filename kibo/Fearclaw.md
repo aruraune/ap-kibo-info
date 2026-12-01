@@ -8,6 +8,11 @@ JP フィアーク · id `500815` · element Dark, Earth · tier 4 · race Fanta
 
 [← index](../README.md) · [Kibo Arena version](../arena/Fearclaw.md)
 
+## Evolution
+
+| <img src="../img/kibo/500815.png" width="96" alt=""><br>**Fearclaw** | → Lv60 | <img src="../img/kibo/500816.png" width="96" alt=""><br>[Nightmit](../kibo/Nightmit.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### Shadow Blade — Special Skill

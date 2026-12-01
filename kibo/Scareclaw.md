@@ -8,6 +8,11 @@ JP スキャーク · id `500469` · element Earth · tier 4 · race Fantasy, Au
 
 [← index](../README.md) · [Kibo Arena version](../arena/Scareclaw.md)
 
+## Evolution
+
+| <img src="../img/kibo/500469.png" width="96" alt=""><br>**Scareclaw** | → Lv60 | <img src="../img/kibo/500470.png" width="96" alt=""><br>[Autamit](../kibo/Autamit.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### Spinning Scythe — Special Skill

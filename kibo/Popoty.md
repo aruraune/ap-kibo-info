@@ -8,6 +8,11 @@ JP ポポティ · id `500357` · element Wind, Wood Attribute · tier 4 · race
 
 [← index](../README.md) · [Kibo Arena version](../arena/Popoty.md)
 
+## Evolution
+
+| <img src="../img/kibo/500357.png" width="96" alt=""><br>**Popoty** | → Lv60 | <img src="../img/kibo/500358.png" width="96" alt=""><br>[Whoappo](../kibo/Whoappo.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### Healing Gale — Special Skill

@@ -10,6 +10,11 @@ Variant name: Variant Pyonru
 
 [← index](../README.md) · [Kibo Arena version](../arena/Pyonru.md)
 
+## Evolution
+
+| <img src="../img/kibo/500066.png" width="96" alt=""><br>**Pyonru** | → Lv30 | <img src="../img/kibo/500067.png" width="96" alt=""><br>[Flyly](../kibo/Flyly.md) | → Lv60 | <img src="../img/kibo/500068.png" width="96" alt=""><br>[Staray](../kibo/Staray.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Flow Shot — Special Skill

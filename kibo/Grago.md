@@ -8,6 +8,11 @@ JP グラゴ · id `500083` · element Fire Attribute, Earth · tier 4 · race U
 
 [← index](../README.md) · [Kibo Arena version](../arena/Grago.md)
 
+## Evolution
+
+| <img src="../img/kibo/500083.png" width="96" alt=""><br>**Grago** | → Lv30 | <img src="../img/kibo/500084.png" width="96" alt=""><br>[Almaro](../kibo/Almaro.md) | → Lv60, Scorching Lava ×1 | <img src="../img/kibo/500085.png" width="96" alt=""><br>[Magmalos](../kibo/Magmalos.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Flame Leap — Special Skill

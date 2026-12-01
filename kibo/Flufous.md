@@ -8,6 +8,11 @@ JP フルーフォウス · id `500249` · element Lightning · tier 4 · race U
 
 [← index](../README.md) · [Kibo Arena version](../arena/Flufous.md)
 
+## Evolution
+
+| <img src="../img/kibo/500247.png" width="96" alt=""><br>[Frau](../kibo/Frau.md) | → Lv40 | <img src="../img/kibo/500248.png" width="96" alt=""><br>[Ballmou](../kibo/Ballmou.md) | → Lv60 | <img src="../img/kibo/500249.png" width="96" alt=""><br>**Flufous** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Overload Discharge — Special Skill

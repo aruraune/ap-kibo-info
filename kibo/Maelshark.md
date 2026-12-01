@@ -8,6 +8,11 @@ JP メイルジャーク · id `500295` · element Water Attribute, Fire Attribu
 
 [← index](../README.md) · [Kibo Arena version](../arena/Maelshark.md)
 
+## Evolution
+
+| <img src="../img/kibo/500293.png" width="96" alt=""><br>[Bomark](../kibo/Bomark.md) | → Lv40 | <img src="../img/kibo/500294.png" width="96" alt=""><br>[Rageshark](../kibo/Rageshark.md) | → Lv60 | <img src="../img/kibo/500295.png" width="96" alt=""><br>**Maelshark** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Maelshark's infiltration — Special Skill

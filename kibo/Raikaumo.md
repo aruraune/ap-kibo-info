@@ -8,6 +8,11 @@ JP ライカウモ · id `500082` · element Lightning, Earth · tier 5 · race 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Raikaumo.md)
 
+## Evolution
+
+| <img src="../img/kibo/500576.png" width="96" alt=""><br>[Raithump](../kibo/Raithump.md) | → Lv70, Thunderheart Wood ×1 | <img src="../img/kibo/500082.png" width="96" alt=""><br>**Raikaumo** |
+|---|---|---|
+
 ## Special Skill
 
 ### Thunder Crown's Power — Special Skill

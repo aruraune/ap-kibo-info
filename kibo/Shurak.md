@@ -8,6 +8,11 @@ JP シュラーク · id `500353` · element Wind · tier 4 · race Unique, Feat
 
 [← index](../README.md) · [Kibo Arena version](../arena/Shurak.md)
 
+## Evolution
+
+| <img src="../img/kibo/500064.png" width="96" alt=""><br>[Hawkle](../kibo/Hawkle.md) | → Lv30 | <img src="../img/kibo/500353.png" width="96" alt=""><br>**Shurak** | → Lv60 | <img src="../img/kibo/500065.png" width="96" alt=""><br>[Skyhawk](../kibo/Skyhawk.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Whirlwind Charge — Special Skill

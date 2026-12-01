@@ -8,6 +8,11 @@ JP ファウンディ · id `500209` · element Wood Attribute · tier 4 · race
 
 [← index](../README.md) · [Kibo Arena version](../arena/Foundy.md)
 
+## Evolution
+
+| <img src="../img/kibo/500207.png" width="96" alt=""><br>[Kinoka](../kibo/Kinoka.md) | → Lv40 | <img src="../img/kibo/500208.png" width="96" alt=""><br>[Browdy](../kibo/Browdy.md) | → Lv60 | <img src="../img/kibo/500209.png" width="96" alt=""><br>**Foundy** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Forest Guardian's Bind — Special Skill

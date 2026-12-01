@@ -8,6 +8,11 @@ JP フォーリー · id `500518` · element Wood Attribute · tier 5 · race Fa
 
 [← index](../README.md) · [Kibo Arena version](../arena/Foley.md)
 
+## Evolution
+
+| <img src="../img/kibo/500516.png" width="96" alt=""><br>[Udda](../kibo/Udda.md) | → Lv40 | <img src="../img/kibo/500517.png" width="96" alt=""><br>[Lindy](../kibo/Lindy.md) | → Lv60 | <img src="../img/kibo/500518.png" width="96" alt=""><br>**Foley** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Thorn Field — Special Skill

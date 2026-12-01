@@ -8,6 +8,11 @@ JP タウリック · id `500246` · element Fire Attribute · tier 5 · race Un
 
 [← index](../README.md) · [Kibo Arena version](../arena/Taurick.md)
 
+## Evolution
+
+| <img src="../img/kibo/500244.png" width="96" alt=""><br>[Moomo](../kibo/Moomo.md) | → Lv40 | <img src="../img/kibo/500245.png" width="96" alt=""><br>[Flaimo](../kibo/Flaimo.md) | → Lv60 | <img src="../img/kibo/500246.png" width="96" alt=""><br>**Taurick** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Taurick's Assault — Special Skill

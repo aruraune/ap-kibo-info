@@ -8,6 +8,11 @@ JP キャベッコ · id `500297` · element Wood Attribute · tier 3 · race Un
 
 [← index](../README.md) · [Kibo Arena version](../arena/Birdling_500297.md)
 
+## Evolution
+
+| <img src="../img/kibo/500297.png" width="96" alt=""><br>**Birdling** | → Lv30 | <img src="../img/kibo/500298.png" width="96" alt=""><br>[Cabbird](../kibo/Cabbird_500298.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### Mash — Special Skill

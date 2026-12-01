@@ -8,6 +8,11 @@ JP ティーガ · id `500255` · element Ice · tier 5 · race Unique, Beast ·
 
 [← index](../README.md) · [Kibo Arena version](../arena/Teaga.md)
 
+## Evolution
+
+| <img src="../img/kibo/500254.png" width="96" alt=""><br>[Chiko](../kibo/Chiko.md) | → Lv40 | <img src="../img/kibo/500255.png" width="96" alt=""><br>**Teaga** | → Lv60 | <img src="../img/kibo/500256.png" width="96" alt=""><br>[Galtigar](../kibo/Galtigar.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Ice Fang Assault — Special Skill

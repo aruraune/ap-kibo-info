@@ -8,6 +8,11 @@ JP ヴォルテスト · id `500175` · element Lightning · tier 1 · race Fant
 
 [← index](../README.md) · [Kibo Arena version](../arena/Voltest.md)
 
+## Evolution
+
+| <img src="../img/kibo/500173.png" width="96" alt=""><br>[Thundy](../kibo/Thundy.md) | → Lv20 | <img src="../img/kibo/500174.png" width="96" alt=""><br>[Thundel](../kibo/Thundel.md) | → Lv40 | <img src="../img/kibo/500175.png" width="96" alt=""><br>**Voltest** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Sky-Shaking Ring — Special Skill

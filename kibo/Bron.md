@@ -8,6 +8,11 @@ JP ブロン · id `500135` · element Earth · tier 4 · race Unique, Beast · 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Bron.md)
 
+## Evolution
+
+| <img src="../img/kibo/500135.png" width="96" alt=""><br>**Bron** | → Lv60 | <img src="../img/kibo/500137.png" width="96" alt=""><br>[Bromol](../kibo/Bromol.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### Armored Rush — Special Skill

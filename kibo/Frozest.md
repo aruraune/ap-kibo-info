@@ -8,6 +8,11 @@ JP フローゼスト · id `500116` · element Ice · tier 1 · race Fantasy, E
 
 [← index](../README.md) · [Kibo Arena version](../arena/Frozest.md)
 
+## Evolution
+
+| <img src="../img/kibo/500114.png" width="96" alt=""><br>[Icy](../kibo/Icy.md) | → Lv20 | <img src="../img/kibo/500115.png" width="96" alt=""><br>[Icel](../kibo/Icel.md) | → Lv40 | <img src="../img/kibo/500116.png" width="96" alt=""><br>**Frozest** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Frost Spirit's Domain — Special Skill

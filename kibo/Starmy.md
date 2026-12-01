@@ -8,6 +8,11 @@ JP スターミィ · id `500118` · element Light · tier 4 · race Unique, Bea
 
 [← index](../README.md) · [Kibo Arena version](../arena/Starmy.md)
 
+## Evolution
+
+| <img src="../img/kibo/500117.png" width="96" alt=""><br>[Kirami](../kibo/Kirami.md) | → Lv60 | <img src="../img/kibo/500118.png" width="96" alt=""><br>**Starmy** |
+|---|---|---|
+
 ## Special Skill
 
 ### Glimmer of Starlight — Special Skill

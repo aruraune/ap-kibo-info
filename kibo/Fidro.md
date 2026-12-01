@@ -8,6 +8,11 @@ JP フィドロ · id `500211` · element Fire Attribute · tier 5 · race Fanta
 
 [← index](../README.md) · [Kibo Arena version](../arena/Fidro.md)
 
+## Evolution
+
+| <img src="../img/kibo/500211.png" width="96" alt=""><br>**Fidro** | → Lv60 | <img src="../img/kibo/500212.png" width="96" alt=""><br>[Firock](../kibo/Firock.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### Flaming Rock Ward — Special Skill

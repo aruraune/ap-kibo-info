@@ -8,6 +8,11 @@ JP カラバード · id `500818` · element Fire Attribute · tier 3 · race Un
 
 [← index](../README.md) · [Kibo Arena version](../arena/Pepperbird.md)
 
+## Evolution
+
+| <img src="../img/kibo/500817.png" width="96" alt=""><br>[Pepperling](../kibo/Pepperling.md) | → Lv60 | <img src="../img/kibo/500818.png" width="96" alt=""><br>**Pepperbird** |
+|---|---|---|
+
 ## Special Skill
 
 ### Burned Out — Special Skill

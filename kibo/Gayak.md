@@ -10,6 +10,11 @@ Variant name: Variant Gayak
 
 [← index](../README.md) · [Kibo Arena version](../arena/Gayak.md)
 
+## Evolution
+
+| <img src="../img/kibo/500133.png" width="96" alt=""><br>[Gadori](../kibo/Gadori.md) | → Lv20 | <img src="../img/kibo/500134.png" width="96" alt=""><br>**Gayak** |
+|---|---|---|
+
 ## Special Skill
 
 ### Protective Field — Special Skill

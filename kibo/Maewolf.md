@@ -8,6 +8,11 @@ JP メーウルフ · id `500601` · element Earth · tier 4 · race Unique, Bea
 
 [← index](../README.md) · [Kibo Arena version](../arena/Maewolf.md)
 
+## Evolution
+
+| <img src="../img/kibo/500599.png" width="96" alt=""><br>[Mephi](../kibo/Mephi.md) | → Lv40 | <img src="../img/kibo/500600.png" width="96" alt=""><br>[Maefon](../kibo/Maefon.md) | → Lv60, Light and Shadow Stone ×1 | <img src="../img/kibo/500601.png" width="96" alt=""><br>**Maewolf** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Cross Assault — Special Skill

@@ -8,6 +8,11 @@ JP フログレーミ · id `500370` · element Wind, Lightning · tier 4 · rac
 
 [← index](../README.md) · [Kibo Arena version](../arena/Frogremi.md)
 
+## Evolution
+
+| <img src="../img/kibo/500368.png" width="96" alt=""><br>[Piad](../kibo/Piad.md) | → Lv40 | <img src="../img/kibo/500369.png" width="96" alt=""><br>[Frogure](../kibo/Frogure.md) | → Lv60 | <img src="../img/kibo/500370.png" width="96" alt=""><br>**Frogremi** |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### Tempest Register — Special Skill

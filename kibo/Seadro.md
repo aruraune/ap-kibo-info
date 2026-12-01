@@ -8,6 +8,11 @@ JP シードロ · id `500097` · element Water Attribute · tier 5 · race Fant
 
 [← index](../README.md) · [Kibo Arena version](../arena/Seadro.md)
 
+## Evolution
+
+| <img src="../img/kibo/500097.png" width="96" alt=""><br>**Seadro** | → Lv60 | <img src="../img/kibo/500098.png" width="96" alt=""><br>[Searock](../kibo/Searock.md) |
+|---|---|---|
+
 ## Special Skill
 
 ### Wave Attack — Special Skill

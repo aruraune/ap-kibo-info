@@ -8,6 +8,11 @@ JP サピーラス · id `500714` · element Ice, Earth · tier 4 · race Unique
 
 [← index](../README.md) · [Kibo Arena version](../arena/Sapphiras.md)
 
+## Evolution
+
+| <img src="../img/kibo/500713.png" width="96" alt=""><br>[Sapitz](../kibo/Sapitz.md) | → Lv40 | <img src="../img/kibo/500714.png" width="96" alt=""><br>**Sapphiras** | → Lv60 | <img src="../img/kibo/500715.png" width="96" alt=""><br>[Cobaltag](../kibo/Cobaltag.md) |
+|---|---|---|---|---|
+
 ## Special Skill
 
 ### A rotation of Sapphiras — Special Skill
