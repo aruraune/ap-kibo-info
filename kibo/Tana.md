@@ -1,5 +1,7 @@
 # Tana
 
+<img src="../img/kibo/500071.png" width="256" alt="Tana">
+
 JP タナ · id `500071` · element Ice · tier 0 · race Unique, Beast · role Attack
 
 > Tana is Luruka's closest partner. A little hot-tempered, but very clever and more loyal than anyone. A hundred cycles ago, Tana came to Sprout Valley from the cold lands in the north. There Tana met Luruka, and the two became close companions. Ever since, Luporimes have made this land their home as well.

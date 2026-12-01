@@ -261,7 +261,7 @@ Each skill lists its **effects** as the game's battle config defines them.
 | <img src="img/kibo/500753.png" width="96" alt=""> | [Starmy of the Perishing Light](kibo/Starmy_of_the_Perishing_Light.md) | 滅びゆく光のスターミィ | `500753` | Dark, Fire Attribute | 4 | Support | [arena](arena/Starmy_of_the_Perishing_Light.md) |
 | <img src="img/kibo/500629.png" width="96" alt=""> | [Sunya Dragon Soldier](kibo/Sunya_Dragon_Soldier.md) | スーニヤ竜兵 | `500629` | Dark | 0 |  | |
 | <img src="img/kibo/500092.png" width="96" alt=""> | [Sweega](kibo/Sweega.md) | スウィーガ | `500092` | Wind | 3 | Attack | [arena](arena/Sweega.md) |
-| | [Tana](kibo/Tana.md) | タナ | `500071` | Ice | 0 | Attack | |
+| <img src="img/kibo/500071.png" width="96" alt=""> | [Tana](kibo/Tana.md) | タナ | `500071` | Ice | 0 | Attack | |
 | <img src="img/kibo/500748.png" width="96" alt=""> | [Tangtang](kibo/Tangtang.md) | 糖啾 | `500748` | Fire Attribute | 2 | Attack | [arena](arena/Tangtang.md) |
 | <img src="img/kibo/500246.png" width="96" alt=""> | [Taurick](kibo/Taurick.md) | タウリック | `500246` | Fire Attribute | 5 | Attack | [arena](arena/Taurick.md) |
 | <img src="img/kibo/500255.png" width="96" alt=""> | [Teaga](kibo/Teaga.md) | ティーガ | `500255` | Ice | 5 | Attack | [arena](arena/Teaga.md) |
