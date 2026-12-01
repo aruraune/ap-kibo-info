@@ -36,13 +36,13 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 23 points
+- **Sprout Valley** — 23 points (only after a step of *The Promised Wishing Star*: 1)
 
   <img src="../img/spawn/500047_100.jpg" width="480" alt="Sprout Valley">
 
 - **Sprout Valley - Medium** — 7 points
 - **Sprout Valley - Low** — 4 points
-- **Uncharted Woodland** — 2 points
+- **Uncharted Woodland** — 2 points (only after a step of *Trail of the First Star*: 2)
 
   <img src="../img/spawn/500047_102.jpg" width="480" alt="Uncharted Woodland">
 

@@ -37,7 +37,7 @@ Home talents: [Mining Pioneer](../home-talents/Mining_Pioneer.md) I–III, [Reli
 
   <img src="../img/spawn/500052_101.jpg" width="480" alt="Fleece City">
 
-- **Sprout Valley** — 8 points
+- **Sprout Valley** — 8 points (only after a step of *The Promised Wishing Star*: 1)
 
   <img src="../img/spawn/500052_100.jpg" width="480" alt="Sprout Valley">
 

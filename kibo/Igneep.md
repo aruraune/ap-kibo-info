@@ -35,7 +35,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 16 points
+- **Sprout Valley** — 16 points (only after a step of *The Promised Wishing Star*: 3)
 
   <img src="../img/spawn/500038_100.jpg" width="480" alt="Sprout Valley">
 

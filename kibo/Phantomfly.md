@@ -35,7 +35,7 @@ Home talents: [Reliable Light Eater](../home-talents/Reliable_Light_Eater_800803
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 6 points
+- **Sprout Valley** — 6 points (only after *Looming Shadows*: 1)
 
   <img src="../img/spawn/500185_100.jpg" width="480" alt="Sprout Valley">
 

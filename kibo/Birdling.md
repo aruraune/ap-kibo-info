@@ -46,7 +46,7 @@ Home talents: [Hunting Pioneer](../home-talents/Hunting_Pioneer.md) I–III, [Ha
 
   <img src="../img/spawn/500023_101.jpg" width="480" alt="Fleece City">
 
-- **Uncharted Woodland** — 1 point
+- **Uncharted Woodland** — 1 point (only after a step of *Trail of the First Star*: 1)
 
   <img src="../img/spawn/500023_102.jpg" width="480" alt="Uncharted Woodland">
 

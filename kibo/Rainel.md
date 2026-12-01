@@ -46,7 +46,7 @@ Home talents: [Water Element Expert](../home-talents/Water_Element_Expert.md) I�
 
   <img src="../img/spawn/500003_101.jpg" width="480" alt="Fleece City">
 
-- **Uncharted Woodland** — 2 points
+- **Uncharted Woodland** — 2 points (only after a step of *Trail of the First Star*: 2)
 
   <img src="../img/spawn/500003_102.jpg" width="480" alt="Uncharted Woodland">
 

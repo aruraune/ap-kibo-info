@@ -33,7 +33,7 @@ Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Fleece City** — 28 points
+- **Fleece City** — 28 points (only after a step of *Beneath the Dark Tempest*: 2)
 
   <img src="../img/spawn/500467_101.jpg" width="480" alt="Fleece City">
 

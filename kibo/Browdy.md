@@ -37,7 +37,7 @@ Home talents: [Logging Pioneer](../home-talents/Logging_Pioneer.md) I–III, [Re
 
   <img src="../img/spawn/500208_101.jpg" width="480" alt="Fleece City">
 
-- **Sprout Valley** — 9 points
+- **Sprout Valley** — 9 points (only after a step of *The Promised Wishing Star*: 2)
 
   <img src="../img/spawn/500208_100.jpg" width="480" alt="Sprout Valley">
 

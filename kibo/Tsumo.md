@@ -41,7 +41,7 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
   <img src="../img/spawn/500046_100.jpg" width="480" alt="Sprout Valley">
 
 - **Sprout Valley - Medium** — 7 points
-- **Uncharted Woodland** — 2 points
+- **Uncharted Woodland** — 2 points (only after a step of *Trail of the First Star*: 2)
 
   <img src="../img/spawn/500046_102.jpg" width="480" alt="Uncharted Woodland">
 

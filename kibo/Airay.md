@@ -35,7 +35,7 @@ Home talents: [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 9 points
+- **Sprout Valley** — 9 points (only after a step of *The Promised Wishing Star*: 3)
 
   <img src="../img/spawn/500066_100.jpg" width="480" alt="Sprout Valley">
 

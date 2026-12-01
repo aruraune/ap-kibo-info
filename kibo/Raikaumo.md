@@ -38,7 +38,7 @@ Home talents: [Logging Pioneer](../home-talents/Logging_Pioneer.md) I–III, [Lo
 
   <img src="../img/spawn/500082_100.jpg" width="480" alt="Sprout Valley">
 
-- **Fleece City** — 2 points
+- **Fleece City** — 2 points (only after a step of *The Eve of the Storm*: 1)
 
   <img src="../img/spawn/500082_101.jpg" width="480" alt="Fleece City">
 

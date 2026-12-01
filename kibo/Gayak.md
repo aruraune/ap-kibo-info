@@ -37,7 +37,7 @@ Home talents: [Logging Pioneer](../home-talents/Logging_Pioneer.md) I–III, [Lo
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 14 points
+- **Sprout Valley** — 14 points (only after a step of *The Promised Wishing Star*: 2)
 
   <img src="../img/spawn/500134_100.jpg" width="480" alt="Sprout Valley">
 

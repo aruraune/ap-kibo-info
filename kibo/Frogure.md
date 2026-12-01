@@ -37,7 +37,7 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 
   <img src="../img/spawn/500369_101.jpg" width="480" alt="Fleece City">
 
-- **Sprout Valley** — 15 points
+- **Sprout Valley** — 15 points (only after a step of *The Promised Wishing Star*: 1)
 
   <img src="../img/spawn/500369_100.jpg" width="480" alt="Sprout Valley">
 

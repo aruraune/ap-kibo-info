@@ -34,7 +34,7 @@ Home talents: [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 4 points
+- **Sprout Valley** — 4 points (only after a step of *The Promised Wishing Star*: 4)
 
   <img src="../img/spawn/500211_100.jpg" width="480" alt="Sprout Valley">
 

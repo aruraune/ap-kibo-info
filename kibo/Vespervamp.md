@@ -36,7 +36,7 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 3 points
+- **Sprout Valley** — 3 points (only after *The Garden of Forest and Mist*: 1)
 
   <img src="../img/spawn/500360_100.jpg" width="480" alt="Sprout Valley">
 

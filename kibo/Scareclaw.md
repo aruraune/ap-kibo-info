@@ -35,7 +35,7 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Fleece City** — 16 points
+- **Fleece City** — 16 points (only after a step of *Beneath the Dark Tempest*: 4)
 
   <img src="../img/spawn/500469_101.jpg" width="480" alt="Fleece City">
 

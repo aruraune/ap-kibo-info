@@ -34,7 +34,7 @@ Home talents: [Wood Element Master](../home-talents/Wood_Element_Master.md) I–
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 15 points
+- **Sprout Valley** — 15 points (only after a step of *The Promised Wishing Star*: 1)
 
   <img src="../img/spawn/500147_100.jpg" width="480" alt="Sprout Valley">
 
