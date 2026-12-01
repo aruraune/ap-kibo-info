@@ -37,7 +37,7 @@ Each skill lists its **effects** as the game's battle config defines them.
 
 ## Kibo
 
-| | Kibo | JP | id | element | tier | role | spawns in | evolves into | |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | JP | id | element | tier | role | spawns in | evolves into | |
 |---|---|---|---|---|---|---|---|---|---|
 | <img src="img/kibo/500264.png" width="96" alt=""> | [Abby](kibo/Abby.md) | アビィ | `500264` | Water Attribute, Wood Attribute | 0 |  |  |  | [arena](arena/Abby.md) |
 | <img src="img/kibo/500066.png" width="96" alt=""> | [Airay](kibo/Airay.md) | ピョンルー | `500066` | Water Attribute | 4 | Attack | Sprout Valley, Fleece City, … | [Flyly](kibo/Flyly.md) Lv30 | [arena](arena/Airay.md) |
