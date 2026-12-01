@@ -8,7 +8,7 @@ JP アニス · id `112002` · element Light · rarity 3 · role Buff, Healer
 
 [← characters](README.md) · [index](../README.md)
 
-Exclusive Kibo: [Kaea](../kibo/Kaea.md) · Bond Kibo: [Kaea](../kibo/Kaea.md)
+Exclusive Kibo: [Kaea](../kibo/Kaea.md)
 
 ## Skills
 

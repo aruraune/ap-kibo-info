@@ -8,7 +8,7 @@ JP メイプル · id `199008` · element Light · rarity 3 · role Buff, Normal
 
 [← characters](README.md) · [index](../README.md)
 
-Exclusive Kibo: [Velvet](../kibo/Velvet.md) · Bond Kibo: [Velvet](../kibo/Velvet.md)
+Exclusive Kibo: [Velvet](../kibo/Velvet.md)
 
 ## Skills
 

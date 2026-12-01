@@ -8,7 +8,7 @@ JP モーレン · id `109001` · element Lightning · rarity 4 · role Attacker
 
 [← characters](README.md) · [index](../README.md)
 
-Exclusive Kibo: [Azaley](../kibo/Azaley.md) · Bond Kibo: [Azaley](../kibo/Azaley.md)
+Exclusive Kibo: [Azaley](../kibo/Azaley.md)
 
 ## Skills
 

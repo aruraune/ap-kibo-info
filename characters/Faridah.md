@@ -8,7 +8,7 @@ JP ファランタ · id `111001` · element Wind · rarity 4 · role Attacker, 
 
 [← characters](README.md) · [index](../README.md)
 
-Exclusive Kibo: [Pamora](../kibo/Pamora.md) · Bond Kibo: [Pamora](../kibo/Pamora.md)
+Exclusive Kibo: [Pamora](../kibo/Pamora.md)
 
 ## Skills
 

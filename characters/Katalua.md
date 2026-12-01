@@ -8,7 +8,7 @@ JP カタル · id `108005` · element Earth · rarity 3 · role Tank, Apply Mar
 
 [← characters](README.md) · [index](../README.md)
 
-Exclusive Kibo: [Kikugi](../kibo/Kikugi.md) · Bond Kibo: [Kikugi](../kibo/Kikugi.md)
+Exclusive Kibo: [Kikugi](../kibo/Kikugi.md)
 
 ## Skills
 

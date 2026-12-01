@@ -8,7 +8,7 @@ JP リリィ · id `102001` · element Wind · rarity 3 · role Tank, Apply Mark
 
 [← characters](README.md) · [index](../README.md)
 
-Exclusive Kibo: [Heidi](../kibo/Heidi.md) · Bond Kibo: [Heidi](../kibo/Heidi.md)
+Exclusive Kibo: [Heidi](../kibo/Heidi.md)
 
 ## Skills
 

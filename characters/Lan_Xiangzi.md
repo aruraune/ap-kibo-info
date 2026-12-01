@@ -8,7 +8,7 @@ JP 蘭香子 · id `101014` · element Ice · rarity 4 · role Assassin, Consume
 
 [← characters](README.md) · [index](../README.md)
 
-Exclusive Kibo: [Big Chalky & Inky](../kibo/Big_Chalky__Inky.md) · Bond Kibo: [Big Chalky & Inky](../kibo/Big_Chalky__Inky.md)
+Exclusive Kibo: [Big Chalky & Inky](../kibo/Big_Chalky__Inky.md)
 
 ## Skills
 

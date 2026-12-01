@@ -8,7 +8,7 @@ JP ルビーナ · id `103002` · element Fire Attribute · rarity 4 · role Att
 
 [← characters](README.md) · [index](../README.md)
 
-Exclusive Kibo: [Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md) · Bond Kibo: [Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md)
+Exclusive Kibo: [Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md)
 
 ## Skills
 

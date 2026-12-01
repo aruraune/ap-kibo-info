@@ -8,7 +8,7 @@ JP ミィティ · id `108003` · element Lightning · rarity 3 · role Apply Ma
 
 [← characters](README.md) · [index](../README.md)
 
-Exclusive Kibo: [Flammy](../kibo/Flammy.md) · Bond Kibo: [Flammy](../kibo/Flammy.md)
+Exclusive Kibo: [Flammy](../kibo/Flammy.md)
 
 ## Skills
 

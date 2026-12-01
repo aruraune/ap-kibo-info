@@ -8,7 +8,7 @@ JP シャル · id `109002` · element Water Attribute · rarity 4 · role Assas
 
 [← characters](README.md) · [index](../README.md)
 
-Exclusive Kibo: [Royle](../kibo/Royle.md) · Bond Kibo: [Royle](../kibo/Royle.md)
+Exclusive Kibo: [Royle](../kibo/Royle.md)
 
 ## Skills
 

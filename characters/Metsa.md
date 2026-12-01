@@ -8,7 +8,7 @@ JP メーツァ · id `107002` · element Wood Attribute · rarity 4 · role Deb
 
 [← characters](README.md) · [index](../README.md)
 
-Exclusive Kibo: [Reidos](../kibo/Reidos.md) · Bond Kibo: [Reidos](../kibo/Reidos.md)
+Exclusive Kibo: [Reidos](../kibo/Reidos.md)
 
 ## Skills
 

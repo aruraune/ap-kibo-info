@@ -8,7 +8,7 @@ JP ポンポン · id `101007` · element Fire Attribute · rarity 3 · role Att
 
 [← characters](README.md) · [index](../README.md)
 
-Exclusive Kibo: [Tangtang](../kibo/Tangtang.md) · Bond Kibo: [Tangtang](../kibo/Tangtang.md)
+Exclusive Kibo: [Tangtang](../kibo/Tangtang.md)
 
 ## Skills
 
