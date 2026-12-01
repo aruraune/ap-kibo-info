@@ -13,6 +13,14 @@ JP フィアール · id `500366` · element Light · tier 3 · race Fantasy, Sp
 | <img src="../img/kibo/500365.png" width="96" alt=""><br>[Picarin](../kibo/Picarin.md) | → Lv30 | <img src="../img/kibo/500366.png" width="96" alt=""><br>**Fiar** | → Lv60 | <img src="../img/kibo/500367.png" width="96" alt=""><br>[Speekle](../kibo/Speekle.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Farming | 25–40 |
+
+Home talents: Farming Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

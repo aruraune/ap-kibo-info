@@ -13,6 +13,14 @@ JP ブロン · id `500135` · element Earth · tier 4 · race Unique, Beast · 
 | <img src="../img/kibo/500135.png" width="96" alt=""><br>**Bron** | → Lv60 | <img src="../img/kibo/500137.png" width="96" alt=""><br>[Bromol](../kibo/Bromol.md) |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Logging | 40–60 |
+
+Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Intuition I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

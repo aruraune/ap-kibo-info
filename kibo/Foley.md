@@ -13,6 +13,15 @@ JP フォーリー · id `500518` · element Wood Attribute · tier 5 · race Fa
 | <img src="../img/kibo/500516.png" width="96" alt=""><br>[Udda](../kibo/Udda.md) | → Lv40 | <img src="../img/kibo/500517.png" width="96" alt=""><br>[Lindy](../kibo/Lindy.md) | → Lv60 | <img src="../img/kibo/500518.png" width="96" alt=""><br>**Foley** |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Handiwork | 45–65 |
+| Farming | 45–65 |
+
+Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Milling Pioneer I–III, Farming Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

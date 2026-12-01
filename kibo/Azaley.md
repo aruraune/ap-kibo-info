@@ -8,6 +8,15 @@ JP アザレイ · id `500490` · element Lightning · tier 5 · race Unique, Be
 
 [← index](../README.md) · [Kibo Arena version](../arena/Azaley.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Element | 30–30 |
+| Mining | 30–30 |
+
+Home talents: Mining Pioneer I–III, Lightning Element Master I–III, Elemental Pioneer I–III, Innate Element Crafter I–III, Mining Intuition I–III, Reliable Light Eater I–III
+
 ## How to obtain
 
 - Bond reward from **Morwyn** — Claim at Bond Level 6 (a preset individual)

@@ -15,6 +15,14 @@ Variant name: Variant Bluda
 | <img src="../img/kibo/500186.png" width="96" alt=""><br>**Bluda** | → Lv60 | <img src="../img/kibo/500187.png" width="96" alt=""><br>[Blue Signa](../kibo/Blue_Signa.md) |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Watering | 40–60 |
+
+Home talents: Watering Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

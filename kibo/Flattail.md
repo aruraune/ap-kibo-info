@@ -13,6 +13,14 @@ JP フラテール · id `500259` · element Wood Attribute · tier 5 · race Un
 | <img src="../img/kibo/500258.png" width="96" alt=""><br>[Leafox](../kibo/Leafox.md) | → Lv40 | <img src="../img/kibo/500259.png" width="96" alt=""><br>**Flattail** | → Lv60 | <img src="../img/kibo/500260.png" width="96" alt=""><br>[Kronek](../kibo/Kronek.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Farming | 40–60 |
+
+Home talents: Farming Pioneer I–III
+
 ## Special Skill
 
 ### Breath of Young Leaves — Special Skill

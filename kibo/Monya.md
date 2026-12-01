@@ -13,6 +13,14 @@ JP モーニャ · id `500214` · element Fire Attribute · tier 5 · race Uniqu
 | <img src="../img/kibo/500214.png" width="96" alt=""><br>**Monya** | → Lv40 | <img src="../img/kibo/500215.png" width="96" alt=""><br>[Melareed](../kibo/Melareed.md) | → Lv60 | <img src="../img/kibo/500216.png" width="96" alt=""><br>[Leoburn](../kibo/Leoburn.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Kindling | 50–70 |
+
+Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

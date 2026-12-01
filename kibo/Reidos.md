@@ -8,6 +8,14 @@ JP レイドス · id `500751` · element Wood Attribute · tier 4 · race Uniqu
 
 [← index](../README.md) · [Kibo Arena version](../arena/Reidos.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Farming | 40–40 |
+
+Home talents: Farming Pioneer I–III
+
 ## How to obtain
 
 - Bond reward from **Metsa** — Claim at Bond Level 6 (a preset individual)

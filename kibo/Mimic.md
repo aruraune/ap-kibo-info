@@ -8,6 +8,14 @@ JP ミミック · id `500602` · element Dark · tier 3 · race Fantasy, Elemen
 
 [← index](../README.md) · [Kibo Arena version](../arena/Mimic.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Handiwork | 25–40 |
+
+Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Milling Pioneer I–III
+
 ## Special Skill
 
 ### Gloomy Mist — Special Skill

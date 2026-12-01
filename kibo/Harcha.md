@@ -10,6 +10,14 @@ Variant name: Variant Harcha
 
 [← index](../README.md) · [Kibo Arena version](../arena/Harcha.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Mining | 20–35 |
+
+Home talents: Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intuition I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

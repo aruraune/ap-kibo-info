@@ -13,6 +13,15 @@ JP チェシャバット · id `500181` · element Dark · tier 4 · race Fantas
 | <img src="../img/kibo/500179.png" width="96" alt=""><br>[Cheeky](../kibo/Cheeky.md) | → Lv40 | <img src="../img/kibo/500180.png" width="96" alt=""><br>[Titterbat](../kibo/Titterbat.md) | → Lv60 | <img src="../img/kibo/500181.png" width="96" alt=""><br>**Cheshabat** |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Handiwork | 50–70 |
+| Smithing | 50–70 |
+
+Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Milling Pioneer I–III, Reliable Light Eater I–III, Forging Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

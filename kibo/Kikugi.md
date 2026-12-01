@@ -8,6 +8,15 @@ JP キクギ · id `500754` · element Earth · tier 3 · race Unique, Beast · 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Kikugi.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Logging | 30–30 |
+| Mining | 30–30 |
+
+Home talents: Mining Pioneer I–III, Logging Pioneer I–III, Reliable Light Eater I–III, Logging Intuition I–III, Mining Intuition I–III, Reliable Light Eater I–III
+
 ## How to obtain
 
 - Bond reward from **Katalua** — Claim at Bond Level 6 (a preset individual)

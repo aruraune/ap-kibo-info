@@ -15,6 +15,14 @@ Variant name: Variant Melppo
 | <img src="../img/kibo/500156.png" width="96" alt=""><br>[Peachy](../kibo/Peachy.md) | → Lv20 | <img src="../img/kibo/500157.png" width="96" alt=""><br>**Melppo** | → Lv40 | <img src="../img/kibo/500158.png" width="96" alt=""><br>[Scarleck](../kibo/Scarleck.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Kindling | 20–35 |
+
+Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

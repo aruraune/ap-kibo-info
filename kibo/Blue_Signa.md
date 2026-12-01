@@ -15,6 +15,14 @@ Variant name: Variant Blue Signa
 | <img src="../img/kibo/500186.png" width="96" alt=""><br>[Bluda](../kibo/Bluda.md) | → Lv60 | <img src="../img/kibo/500187.png" width="96" alt=""><br>**Blue Signa** |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Watering | 40–60 |
+
+Home talents: Watering Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

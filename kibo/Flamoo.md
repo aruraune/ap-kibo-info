@@ -13,6 +13,14 @@ JP モーモ · id `500244` · element Fire Attribute · tier 5 · race Unique, 
 | <img src="../img/kibo/500244.png" width="96" alt=""><br>**Flamoo** | → Lv40 | <img src="../img/kibo/500245.png" width="96" alt=""><br>[Flaimo](../kibo/Flaimo.md) | → Lv60 | <img src="../img/kibo/500246.png" width="96" alt=""><br>[Taurick](../kibo/Taurick.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Kindling | 40–60 |
+
+Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III
+
 ## Special Skill
 
 ### Flamoo's Charge — Special Skill

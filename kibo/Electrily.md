@@ -13,6 +13,15 @@ JP エレキリー · id `500069` · element Lightning, Light · tier 6 · race 
 | <img src="../img/kibo/500069.png" width="96" alt=""><br>**Electrily** | → Lv60 | <img src="../img/kibo/500070.png" width="96" alt=""><br>[Electrocutter](../kibo/Electrocutter.md) |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Element | 10–70 |
+| Logging | 10–70 |
+
+Home talents: Logging Pioneer I–III, Elemental Pioneer I–III, Innate Element Crafter I–III, Lightning Element Master I–III, Light Element Master I–III, Reliable Light Eater I–III, Logging Intuition I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

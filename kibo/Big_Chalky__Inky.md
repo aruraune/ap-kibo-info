@@ -8,6 +8,15 @@ JP 大白大黒 · id `500750` · element Dark · tier 4 · race Fantasy, Spirit
 
 [← index](../README.md) · [Kibo Arena version](../arena/Big_Chalky__Inky.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Handiwork | 30–30 |
+| Element | 30–30 |
+
+Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Innate Element Crafter I–III, Elemental Pioneer I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Milling Pioneer I–III, Dark Element Master I–III
+
 ## How to obtain
 
 - Bond reward from **Lan Xiangzi** — Claim at Bond Level 6 (a preset individual)

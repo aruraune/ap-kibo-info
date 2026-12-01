@@ -13,6 +13,15 @@ JP 黒白無安 · id `500558` · element Dark · tier 4 · race Fantasy, Spirit
 | <img src="../img/kibo/500557.png" width="96" alt=""><br>[Inky & Chalky](../kibo/Inky__Chalky.md) | → Lv60 | <img src="../img/kibo/500558.png" width="96" alt=""><br>**Inkchalk Haunt** |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Handiwork | 40–60 |
+| Element | 40–60 |
+
+Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Innate Element Crafter I–III, Elemental Pioneer I–III, Tanning Pioneer I–III, Spinning Pioneer I–III, Milling Pioneer I–III, Dark Element Master I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

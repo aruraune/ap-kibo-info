@@ -13,6 +13,14 @@ JP 綺華の霊狐 · id `500610` · element Fire Attribute, Wind · tier 6 · r
 | <img src="../img/kibo/500609.png" width="96" alt=""><br>[Jadefox](../kibo/Jadefox.md) | → Lv40 | <img src="../img/kibo/500610.png" width="96" alt=""><br>**Silkbloom Spiritfox** | → Lv60 | <img src="../img/kibo/500611.png" width="96" alt=""><br>[Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Kindling | 10–70 |
+
+Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III
+
 ## Special Skill
 
 ### Silkbloom Bondfire — Special Skill

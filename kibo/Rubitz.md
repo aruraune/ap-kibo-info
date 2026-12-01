@@ -13,6 +13,15 @@ JP ルビッツ · id `500138` · element Fire Attribute, Earth · tier 4 · rac
 | <img src="../img/kibo/500138.png" width="96" alt=""><br>**Rubitz** | → Lv25 | <img src="../img/kibo/500139.png" width="96" alt=""><br>[Rubeetle](../kibo/Rubeetle.md) | → Lv40, Exceptionally Hard Ore ×1 | <img src="../img/kibo/500140.png" width="96" alt=""><br>[Crimzol](../kibo/Crimzol.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Mining | 15–30 |
+| Kindling | 15–30 |
+
+Home talents: Mining Pioneer I–III, Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III, Reliable Light Eater I–III, Mining Intuition I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

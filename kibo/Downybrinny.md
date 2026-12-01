@@ -10,6 +10,15 @@ Variant name: Variant Downybrinny
 
 [← index](../README.md) · [Kibo Arena version](../arena/Downybrinny.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Handiwork | 35–55 |
+| Smithing | 35–55 |
+
+Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Milling Pioneer I–III, Reliable Light Eater I–III, Forging Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

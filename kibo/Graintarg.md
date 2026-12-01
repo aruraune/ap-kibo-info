@@ -13,6 +13,14 @@ JP グレイターグ · id `500421` · element Wood Attribute, Earth · tier 5 
 | <img src="../img/kibo/500419.png" width="96" alt=""><br>[Grainy](../kibo/Grainy.md) | → Lv40 | <img src="../img/kibo/500420.png" width="96" alt=""><br>[Grenard](../kibo/Grenard.md) | → Lv60 | <img src="../img/kibo/500421.png" width="96" alt=""><br>**Graintarg** |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Farming | 40–60 |
+
+Home talents: Farming Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

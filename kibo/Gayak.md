@@ -15,6 +15,15 @@ Variant name: Variant Gayak
 | <img src="../img/kibo/500133.png" width="96" alt=""><br>[Gadori](../kibo/Gadori.md) | → Lv20 | <img src="../img/kibo/500134.png" width="96" alt=""><br>**Gayak** |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Logging | 15–30 |
+| Mining | 15–30 |
+
+Home talents: Logging Pioneer I–III, Logging Intuition I–III, Reliable Light Eater I–III, Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intuition I–III
+
 ## How to obtain
 
 - Quest reward: **First Steps in Sprout Valley** (a preset individual)

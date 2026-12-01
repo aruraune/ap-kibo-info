@@ -15,6 +15,15 @@ Variant name: Variant Tsulief
 | <img src="../img/kibo/500046.png" width="96" alt=""><br>[Tsumo](../kibo/Tsumo.md) | → Lv30 | <img src="../img/kibo/500047.png" width="96" alt=""><br>**Tsulief** | → Lv60 | <img src="../img/kibo/500048.png" width="96" alt=""><br>[Tsurnefi](../kibo/Tsurnefi.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Handiwork | 15–30 |
+| Farming | 15–30 |
+
+Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Milling Pioneer I–III, Farming Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

@@ -13,6 +13,14 @@ JP ホワッポ · id `500358` · element Wind, Wood Attribute · tier 4 · race
 | <img src="../img/kibo/500357.png" width="96" alt=""><br>[Popoty](../kibo/Popoty.md) | → Lv60 | <img src="../img/kibo/500358.png" width="96" alt=""><br>**Whoappo** |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Farming | 40–60 |
+
+Home talents: Farming Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

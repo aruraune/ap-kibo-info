@@ -8,6 +8,15 @@ JP ベルベット · id `500755` · element Light, Fire Attribute · tier 9 · 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Velvet.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Handiwork | 30–30 |
+| Smithing | 30–30 |
+
+Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Milling Pioneer I–III, Reliable Light Eater I–III, Forging Pioneer I–III
+
 ## How to obtain
 
 - Bond reward from **Maple** — Claim at Bond Level 6 (a preset individual)

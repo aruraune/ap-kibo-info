@@ -13,6 +13,14 @@ JP ピアッド · id `500368` · element Wind, Lightning · tier 4 · race Uniq
 | <img src="../img/kibo/500368.png" width="96" alt=""><br>**Notepole** | → Lv40 | <img src="../img/kibo/500369.png" width="96" alt=""><br>[Frogure](../kibo/Frogure.md) | → Lv60 | <img src="../img/kibo/500370.png" width="96" alt=""><br>[Frogremi](../kibo/Frogremi.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Handiwork | 25–40 |
+
+Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Milling Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

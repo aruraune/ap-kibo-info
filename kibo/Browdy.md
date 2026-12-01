@@ -13,6 +13,14 @@ JP ブラウディ · id `500208` · element Wood Attribute · tier 4 · race Un
 | <img src="../img/kibo/500207.png" width="96" alt=""><br>[Kinoka](../kibo/Kinoka.md) | → Lv40 | <img src="../img/kibo/500208.png" width="96" alt=""><br>**Browdy** | → Lv60 | <img src="../img/kibo/500209.png" width="96" alt=""><br>[Foundy](../kibo/Foundy.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Logging | 30–45 |
+
+Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Intuition I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

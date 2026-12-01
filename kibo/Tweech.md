@@ -13,6 +13,15 @@ JP ツイーチ · id `500605` · element Wind · tier 4 · race Unique, Feather
 | <img src="../img/kibo/500605.png" width="96" alt=""><br>**Tweech** | → Lv60 | <img src="../img/kibo/500606.png" width="96" alt=""><br>[Homiro](../kibo/Homiro.md) |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Tending | 35–55 |
+| Farming | 35–55 |
+
+Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition I–III, Farming Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

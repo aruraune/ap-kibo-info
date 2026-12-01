@@ -13,6 +13,14 @@ JP サピーラス · id `500714` · element Ice, Earth · tier 4 · race Unique
 | <img src="../img/kibo/500713.png" width="96" alt=""><br>[Sapitz](../kibo/Sapitz.md) | → Lv40 | <img src="../img/kibo/500714.png" width="96" alt=""><br>**Sapphiras** | → Lv60 | <img src="../img/kibo/500715.png" width="96" alt=""><br>[Cobaltag](../kibo/Cobaltag.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Mining | 45–65 |
+
+Home talents: Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intuition I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

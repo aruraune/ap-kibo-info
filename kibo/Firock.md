@@ -13,6 +13,15 @@ JP フィーロック · id `500212` · element Fire Attribute · tier 5 · race
 | <img src="../img/kibo/500211.png" width="96" alt=""><br>[Fidro](../kibo/Fidro.md) | → Lv60 | <img src="../img/kibo/500212.png" width="96" alt=""><br>**Firock** |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Kindling | 35–55 |
+| Element | 35–55 |
+
+Home talents: Innate Element Crafter I–III, Elemental Pioneer I–III, Fire Element Expert I–III, Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

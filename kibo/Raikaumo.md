@@ -13,6 +13,15 @@ JP ライカウモ · id `500082` · element Lightning, Earth · tier 5 · race 
 | <img src="../img/kibo/500576.png" width="96" alt=""><br>[Raithump](../kibo/Raithump.md) | → Lv70, Thunderheart Wood ×1 | <img src="../img/kibo/500082.png" width="96" alt=""><br>**Raikaumo** |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Mining | 45–65 |
+| Logging | 45–65 |
+
+Home talents: Logging Pioneer I–III, Logging Intuition I–III, Reliable Light Eater I–III, Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intuition I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

@@ -8,6 +8,14 @@ JP ブルル · id `500091` · element Lightning, Earth · tier 5 · race Unique
 
 [← index](../README.md) · [Kibo Arena version](../arena/Bunbun.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Farming | 40–40 |
+
+Home talents: Farming Pioneer I–III
+
 ## How to obtain
 
 - Bond reward from **Nono** — Claim at Bond Level 6 (a preset individual)

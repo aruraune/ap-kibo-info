@@ -13,6 +13,15 @@ JP カラバード · id `500818` · element Fire Attribute · tier 3 · race Un
 | <img src="../img/kibo/500817.png" width="96" alt=""><br>[Pepperling](../kibo/Pepperling.md) | → Lv60 | <img src="../img/kibo/500818.png" width="96" alt=""><br>**Pepperbird** |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Farming | 35–55 |
+| Kindling | 35–55 |
+
+Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III, Farming Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

@@ -13,6 +13,14 @@ JP ウィンデル · id `500127` · element Wind · tier 1 · race Fantasy, Ele
 | <img src="../img/kibo/500126.png" width="96" alt=""><br>[Windy](../kibo/Windy.md) | → Lv20 | <img src="../img/kibo/500127.png" width="96" alt=""><br>**Windel** | → Lv40 | <img src="../img/kibo/500128.png" width="96" alt=""><br>[Tempest](../kibo/Tempest.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Element | 25–40 |
+
+Home talents: Wind Element Expert I–III, Elemental Pioneer I–III, Innate Element Crafter I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

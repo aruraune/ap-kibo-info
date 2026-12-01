@@ -15,6 +15,15 @@ Variant name: Variant Gadori
 | <img src="../img/kibo/500133.png" width="96" alt=""><br>**Gadori** | → Lv20 | <img src="../img/kibo/500134.png" width="96" alt=""><br>[Gayak](../kibo/Gayak.md) |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Logging | 15–30 |
+| Mining | 15–30 |
+
+Home talents: Logging Pioneer I–III, Logging Intuition I–III, Reliable Light Eater I–III, Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intuition I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

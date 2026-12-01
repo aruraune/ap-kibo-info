@@ -13,6 +13,14 @@ JP ティーガ · id `500255` · element Ice · tier 5 · race Unique, Beast ·
 | <img src="../img/kibo/500254.png" width="96" alt=""><br>[Chiko](../kibo/Chiko.md) | → Lv40 | <img src="../img/kibo/500255.png" width="96" alt=""><br>**Teaga** | → Lv60 | <img src="../img/kibo/500256.png" width="96" alt=""><br>[Galtigar](../kibo/Galtigar.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Element | 45–65 |
+
+Home talents: Ice Element Expert I–III, Innate Element Crafter I–III, Elemental Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

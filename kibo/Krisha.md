@@ -8,6 +8,15 @@ JP セレーシャ · id `500537` · element Wood Attribute, Light · tier 8 · 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Krisha.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Handiwork | 40–60 |
+| Farming | 40–60 |
+
+Home talents: Innate Spinner I–III, Innate Tanner I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Farming Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

@@ -13,6 +13,14 @@ JP スウィーガ · id `500092` · element Wind · tier 3 · race Unique, Beas
 | <img src="../img/kibo/500092.png" width="96" alt=""><br>**Sweega** | → Lv20 | <img src="../img/kibo/500001.png" width="96" alt=""><br>[Schnelf](../kibo/Schnelf.md) |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Logging | 20–35 |
+
+Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Intuition I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

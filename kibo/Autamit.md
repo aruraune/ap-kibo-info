@@ -13,6 +13,16 @@ JP オータミット · id `500470` · element Earth · tier 4 · race Fantasy,
 | <img src="../img/kibo/500469.png" width="96" alt=""><br>[Scareclaw](../kibo/Scareclaw.md) | → Lv60 | <img src="../img/kibo/500470.png" width="96" alt=""><br>**Autamit** |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Handiwork | 25–45 |
+| Smithing | 25–45 |
+| Farming | 25–45 |
+
+Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Milling Pioneer I–III, Reliable Light Eater I–III, Forging Pioneer I–III, Farming Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

@@ -13,6 +13,14 @@ JP グリファ · id `500054` · element Wind, Light · tier 6 · race Unique, 
 | <img src="../img/kibo/500054.png" width="96" alt=""><br>**Griffa** | → Lv40 | <img src="../img/kibo/500055.png" width="96" alt=""><br>[Griffon](../kibo/Griffon.md) | → Lv60 | <img src="../img/kibo/500056.png" width="96" alt=""><br>[Wingriff](../kibo/Wingriff.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Tending | 50–75 |
+
+Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition I–III
+
 ## Special Skill
 
 ### Wing Charge — Special Skill

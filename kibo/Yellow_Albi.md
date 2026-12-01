@@ -13,6 +13,16 @@ JP イエローアルビ · id `500933` · element Light · tier 5 · race Uniqu
 | <img src="../img/kibo/500932.png" width="96" alt=""><br>[Yellowda](../kibo/Yellowda.md) | → Lv60 | <img src="../img/kibo/500933.png" width="96" alt=""><br>**Yellow Albi** |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Handiwork | 20–45 |
+| Element | 20–45 |
+| Watering | 20–45 |
+
+Home talents: Innate Element Crafter I–III, Elemental Pioneer I–III, Innate Spinner I–III, Spinning Pioneer I–III, Innate Tanner I–III, Tanning Pioneer I–III, Innate Miller I–III, Milling Pioneer I–III, Watering Pioneer I–III, Light Element Master I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

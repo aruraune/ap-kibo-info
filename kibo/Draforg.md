@@ -13,6 +13,15 @@ JP ドラフォルグ · id `500765` · element Fire Attribute · tier 6 · race
 | <img src="../img/kibo/500764.png" width="96" alt=""><br>[Draphy](../kibo/Draphy.md) | → Lv40 | <img src="../img/kibo/500765.png" width="96" alt=""><br>**Draforg** | → Lv60 | <img src="../img/kibo/500766.png" width="96" alt=""><br>[Drablaze](../kibo/Drablaze.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Smithing | 10–70 |
+| Mining | 10–70 |
+
+Home talents: Mining Pioneer I–III, Mining Intuition I–III, Reliable Light Eater I–III, Forging Pioneer I–III, Reliable Light Eater I–III
+
 ## Special Skill
 
 ### Draforg's Blaze — Special Skill

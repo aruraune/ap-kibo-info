@@ -8,6 +8,14 @@ JP カエア · id `500752` · element Water Attribute · tier 5 · race Unique,
 
 [← index](../README.md) · [Kibo Arena version](../arena/Kaea.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Watering | 40–40 |
+
+Home talents: Watering Pioneer I–III
+
 ## How to obtain
 
 - Bond reward from **Anais** — Claim at Bond Level 6 (a preset individual)

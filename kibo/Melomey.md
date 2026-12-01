@@ -10,6 +10,16 @@ Variant name: Variant Melomey
 
 [← index](../README.md) · [Kibo Arena version](../arena/Melomey.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Farming | 5–20 |
+| Tending | 5–20 |
+| Handiwork | 5–20 |
+
+Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Hunting Pioneer I–III, Hatching Boost I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Milling Pioneer I–III, Hunting Intuition I–III, Farming Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

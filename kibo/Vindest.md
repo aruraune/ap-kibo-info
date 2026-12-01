@@ -13,6 +13,15 @@ JP バインデスト · id `500149` · element Wood Attribute · tier 1 · race
 | <img src="../img/kibo/500147.png" width="96" alt=""><br>[Woody](../kibo/Woody.md) | → Lv20 | <img src="../img/kibo/500148.png" width="96" alt=""><br>[Woodel](../kibo/Woodel.md) | → Lv40 | <img src="../img/kibo/500149.png" width="96" alt=""><br>**Vindest** |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Element | 20–35 |
+| Farming | 20–35 |
+
+Home talents: Wood Element Master I–III, Innate Element Crafter I–III, Elemental Pioneer I–III, Farming Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

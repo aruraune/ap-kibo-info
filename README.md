@@ -1,6 +1,6 @@
 # Azur Promilia Kibo database
 
-- [Traits](traits/README.md) · [Factors](factors/README.md) · [Kibo Arena](arena/README.md)
+- [Traits](traits/README.md) · [Factors](factors/README.md) · [Kibo Arena](arena/README.md) · [Farm jobs](farm/README.md)
 
 ## How to read the effects
 

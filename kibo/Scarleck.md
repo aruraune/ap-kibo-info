@@ -15,6 +15,14 @@ Variant name: Variant Scarleck
 | <img src="../img/kibo/500156.png" width="96" alt=""><br>[Peachy](../kibo/Peachy.md) | → Lv20 | <img src="../img/kibo/500157.png" width="96" alt=""><br>[Melppo](../kibo/Melppo.md) | → Lv40 | <img src="../img/kibo/500158.png" width="96" alt=""><br>**Scarleck** |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Kindling | 35–50 |
+
+Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

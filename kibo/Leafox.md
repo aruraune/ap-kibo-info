@@ -13,6 +13,14 @@ JP リーフォ · id `500258` · element Wood Attribute · tier 5 · race Uniqu
 | <img src="../img/kibo/500258.png" width="96" alt=""><br>**Leafox** | → Lv40 | <img src="../img/kibo/500259.png" width="96" alt=""><br>[Flattail](../kibo/Flattail.md) | → Lv60 | <img src="../img/kibo/500260.png" width="96" alt=""><br>[Kronek](../kibo/Kronek.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Farming | 40–60 |
+
+Home talents: Farming Pioneer I–III
+
 ## Special Skill
 
 ### Breath of New Shoots — Special Skill

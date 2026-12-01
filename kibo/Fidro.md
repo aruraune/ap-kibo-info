@@ -13,6 +13,15 @@ JP フィドロ · id `500211` · element Fire Attribute · tier 5 · race Fanta
 | <img src="../img/kibo/500211.png" width="96" alt=""><br>**Fidro** | → Lv60 | <img src="../img/kibo/500212.png" width="96" alt=""><br>[Firock](../kibo/Firock.md) |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Kindling | 35–55 |
+| Element | 35–55 |
+
+Home talents: Innate Element Crafter I–III, Elemental Pioneer I–III, Fire Element Expert I–III, Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

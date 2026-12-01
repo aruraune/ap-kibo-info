@@ -13,6 +13,14 @@ JP ワオッキー · id `500130` · element Lightning · tier 4 · race Unique,
 | <img src="../img/kibo/500129.png" width="96" alt=""><br>[Homey](../kibo/Homey.md) | → Lv40 | <img src="../img/kibo/500130.png" width="96" alt=""><br>**Waokey** | → Lv60 | <img src="../img/kibo/500131.png" width="96" alt=""><br>[Gurumonk](../kibo/Gurumonk.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Handiwork | 50–70 |
+
+Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Milling Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

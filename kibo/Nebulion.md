@@ -10,6 +10,16 @@ Variant name: Variant Nebulion
 
 [← index](../README.md) · [Kibo Arena version](../arena/Nebulion.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Element | 20–45 |
+| Mining | 20–45 |
+| Smithing | 20–45 |
+
+Home talents: Mining Pioneer I–III, Elemental Pioneer I–III, Innate Element Crafter I–III, Lightning Element Master I–III, Reliable Light Eater I–III, Mining Intuition I–III, Reliable Light Eater I–III, Forging Pioneer I–III, Dark Element Master I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

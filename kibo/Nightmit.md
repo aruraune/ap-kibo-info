@@ -13,6 +13,16 @@ JP ニートミット · id `500816` · element Dark, Earth · tier 4 · race Fa
 | <img src="../img/kibo/500815.png" width="96" alt=""><br>[Fearclaw](../kibo/Fearclaw.md) | → Lv60 | <img src="../img/kibo/500816.png" width="96" alt=""><br>**Nightmit** |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Handiwork | 25–45 |
+| Smithing | 25–45 |
+| Element | 25–45 |
+
+Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Earth Element Master I–III, Innate Element Crafter I–III, Elemental Pioneer I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Milling Pioneer I–III, Forging Pioneer I–III, Reliable Light Eater I–III, Dark Element Master I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

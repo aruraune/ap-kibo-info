@@ -13,6 +13,14 @@ JP フレイモ · id `500245` · element Fire Attribute · tier 5 · race Uniqu
 | <img src="../img/kibo/500244.png" width="96" alt=""><br>[Flamoo](../kibo/Flamoo.md) | → Lv40 | <img src="../img/kibo/500245.png" width="96" alt=""><br>**Flaimo** | → Lv60 | <img src="../img/kibo/500246.png" width="96" alt=""><br>[Taurick](../kibo/Taurick.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Kindling | 40–60 |
+
+Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III
+
 ## Special Skill
 
 ### Flaimo's Charge — Special Skill

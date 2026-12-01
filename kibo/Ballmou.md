@@ -13,6 +13,14 @@ JP ボールモウ · id `500248` · element Lightning · tier 4 · race Unique,
 | <img src="../img/kibo/500247.png" width="96" alt=""><br>[Frau](../kibo/Frau.md) | → Lv40 | <img src="../img/kibo/500248.png" width="96" alt=""><br>**Ballmou** | → Lv60 | <img src="../img/kibo/500249.png" width="96" alt=""><br>[Flufous](../kibo/Flufous.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Handiwork | 50–70 |
+
+Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Milling Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

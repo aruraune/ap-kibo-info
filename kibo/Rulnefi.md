@@ -13,6 +13,15 @@ JP ルルネフィ · id `500166` · element Lightning · tier 2 · race Fantasy
 | <img src="../img/kibo/500164.png" width="96" alt=""><br>[Reemo](../kibo/Reemo.md) | → Lv20 | <img src="../img/kibo/500165.png" width="96" alt=""><br>[Rulief](../kibo/Rulief.md) | → Lv40 | <img src="../img/kibo/500166.png" width="96" alt=""><br>**Rulnefi** |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Handiwork | 25–40 |
+| Element | 25–40 |
+
+Home talents: Innate Spinner I–III, Spinning Pioneer I–III, Elemental Pioneer I–III, Innate Tanner I–III, Tanning Pioneer I–III, Innate Miller I–III, Innate Element Crafter I–III, Lightning Element Master I–III, Milling Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

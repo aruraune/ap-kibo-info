@@ -10,6 +10,14 @@ Variant name: Variant Dur
 
 [← index](../README.md) · [Kibo Arena version](../arena/Dur.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Tending | 20–35 |
+
+Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

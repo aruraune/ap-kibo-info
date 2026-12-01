@@ -8,6 +8,14 @@ JP サラマンド · id `500058` · element Fire Attribute · tier 4 · race Un
 
 [← index](../README.md) · [Kibo Arena version](../arena/Salamand.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Kindling | 20–35 |
+
+Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

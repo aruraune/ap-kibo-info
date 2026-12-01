@@ -8,6 +8,14 @@ JP ウル · id `500072` · element Ice · tier 4 · race Unique, Beast · role 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Ur.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Logging | 30–30 |
+
+Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Intuition I–III
+
 ## How to obtain
 
 - Quest reward: **First Steps in Sprout Valley** (a preset individual)

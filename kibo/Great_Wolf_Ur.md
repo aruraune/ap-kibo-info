@@ -8,6 +8,14 @@ JP 大狼ウル · id `500356` · element Ice · tier 5 · race Unique, Beast ·
 
 [← index](../README.md) · [Kibo Arena version](../arena/Great_Wolf_Ur.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Logging | 40–40 |
+
+Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Intuition I–III
+
 ## How to obtain
 
 - Quest reward: **The Promised Wishing Star** (a preset individual)

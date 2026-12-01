@@ -8,6 +8,14 @@ JP 糖啾 · id `500748` · element Fire Attribute · tier 2 · race Unique, Fea
 
 [← index](../README.md) · [Kibo Arena version](../arena/Tangtang.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Kindling | 30–30 |
+
+Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III
+
 ## How to obtain
 
 - Bond reward from **Pengpeng** — Claim at Bond Level 6 (a preset individual)

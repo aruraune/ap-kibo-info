@@ -15,6 +15,15 @@ Variant name: Variant Cabbird
 | <img src="../img/kibo/500023.png" width="96" alt=""><br>[Birdling](../kibo/Birdling.md) | → Lv40 | <img src="../img/kibo/500024.png" width="96" alt=""><br>**Cabbird** |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Farming | 15–30 |
+| Tending | 15–30 |
+
+Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition I–III, Farming Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

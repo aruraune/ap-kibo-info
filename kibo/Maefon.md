@@ -13,6 +13,14 @@ JP メーフォン · id `500600` · element Earth · tier 4 · race Unique, Bea
 | <img src="../img/kibo/500599.png" width="96" alt=""><br>[Shwoof](../kibo/Shwoof.md) | → Lv40 | <img src="../img/kibo/500600.png" width="96" alt=""><br>**Maefon** | → Lv60, Light and Shadow Stone ×1 | <img src="../img/kibo/500601.png" width="96" alt=""><br>[Maewolf](../kibo/Maewolf.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Farming | 40–60 |
+
+Home talents: Farming Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

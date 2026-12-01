@@ -13,6 +13,15 @@ JP ラザドゥーナ · id `500111` · element Water Attribute, Wood Attribute 
 | <img src="../img/kibo/500110.png" width="96" alt=""><br>[Lazulin](../kibo/Lazulin.md) | → Lv50 | <img src="../img/kibo/500111.png" width="96" alt=""><br>**Lazaduna** | → Lv70 | <img src="../img/kibo/500026.png" width="96" alt=""><br>[Azudran](../kibo/Azudran.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Watering | 10–70 |
+| Farming | 10–70 |
+
+Home talents: Farming Pioneer I–III, Watering Pioneer I–III
+
 ## Special Skill
 
 ### Deep Blue Torrent — Special Skill

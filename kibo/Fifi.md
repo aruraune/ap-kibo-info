@@ -13,6 +13,15 @@ JP フィフィ · id `500005` · element Fire Attribute · tier 1 · race Fanta
 | <img src="../img/kibo/500005.png" width="96" alt=""><br>**Fifi** | → Lv20 | <img src="../img/kibo/500006.png" width="96" alt=""><br>[Firel](../kibo/Firel.md) | → Lv40 | <img src="../img/kibo/500007.png" width="96" alt=""><br>[Ignest](../kibo/Ignest.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Element | 30–45 |
+| Kindling | 30–45 |
+
+Home talents: Innate Element Crafter I–III, Elemental Pioneer I–III, Fire Element Expert I–III, Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

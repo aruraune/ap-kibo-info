@@ -13,6 +13,14 @@ JP サンデル · id `500174` · element Lightning · tier 1 · race Fantasy, E
 | <img src="../img/kibo/500173.png" width="96" alt=""><br>[Thundy](../kibo/Thundy.md) | → Lv20 | <img src="../img/kibo/500174.png" width="96" alt=""><br>**Thundel** | → Lv40 | <img src="../img/kibo/500175.png" width="96" alt=""><br>[Voltest](../kibo/Voltest.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Element | 30–45 |
+
+Home talents: Elemental Pioneer I–III, Innate Element Crafter I–III, Lightning Element Master I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

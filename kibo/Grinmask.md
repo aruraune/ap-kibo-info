@@ -13,6 +13,15 @@ JP 笑般若 · id `500319` · element Dark, Fire Attribute · tier 5 · race Fa
 | <img src="../img/kibo/500319.png" width="96" alt=""><br>**Grinmask** | → Lv40 | <img src="../img/kibo/500320.png" width="96" alt=""><br>[Wrathmask](../kibo/Wrathmask.md) | → Lv60 | <img src="../img/kibo/500321.png" width="96" alt=""><br>[Hellmask](../kibo/Hellmask.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Smithing | 10–70 |
+| Element | 10–70 |
+
+Home talents: Reliable Light Eater I–III, Forging Pioneer I–III, Elemental Pioneer I–III, Innate Element Crafter I–III, Dark Element Master I–III, Fire Element Expert I–III
+
 ## Special Skill
 
 ### Will-o'-the-Wisp Breath — Special Skill

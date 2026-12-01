@@ -13,6 +13,14 @@ JP ポニーロ · id `500467` · element Earth · tier 4 · race Unique, Beast 
 | <img src="../img/kibo/500467.png" width="96" alt=""><br>**Ponylo** | → Lv60 | <img src="../img/kibo/500468.png" width="96" alt=""><br>[Heavylo](../kibo/Heavylo.md) |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Farming | 40–60 |
+
+Home talents: Farming Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

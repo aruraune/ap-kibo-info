@@ -15,6 +15,15 @@ Variant name: 2147676921538560|2147676921538561|2147676921538562
 | <img src="../img/kibo/500043.png" width="96" alt=""><br>[Halu](../kibo/Halu.md) | → Lv30 | <img src="../img/kibo/500044.png" width="96" alt=""><br>[Halcy](../kibo/Halcy.md) | → Lv45 | <img src="../img/kibo/500045.png" width="96" alt=""><br>**Lepidelic** | → Lv60, Chrysalis Mirror ×1 | <img src="../img/kibo/500185.png" width="96" alt=""><br>[Phantomfly](../kibo/Phantomfly.md) |
 |---|---|---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Handiwork | 25–40 |
+| Tending | 25–40 |
+
+Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Hunting Pioneer I–III, Hatching Boost I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Milling Pioneer I–III, Hunting Intuition I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

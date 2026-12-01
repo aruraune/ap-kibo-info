@@ -13,6 +13,14 @@ JP ヴォルテスト · id `500175` · element Lightning · tier 1 · race Fant
 | <img src="../img/kibo/500173.png" width="96" alt=""><br>[Thundy](../kibo/Thundy.md) | → Lv20 | <img src="../img/kibo/500174.png" width="96" alt=""><br>[Thundel](../kibo/Thundel.md) | → Lv40 | <img src="../img/kibo/500175.png" width="96" alt=""><br>**Voltest** |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Element | 30–45 |
+
+Home talents: Elemental Pioneer I–III, Innate Element Crafter I–III, Lightning Element Master I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

@@ -8,6 +8,14 @@ JP ロイレー · id `500309` · element Light · tier 5 · race Unique, Beast 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Royle.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Element | 40–40 |
+
+Home talents: Light Element Master I–III, Innate Element Crafter I–III, Elemental Pioneer I–III
+
 ## How to obtain
 
 - Bond reward from **Shalle** — Claim at Bond Level 6 (a preset individual)

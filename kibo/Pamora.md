@@ -8,6 +8,14 @@ JP パモーラ · id `500296` · element Lightning, Wind · tier 4 · race Uniq
 
 [← index](../README.md) · [Kibo Arena version](../arena/Pamora.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Element | 40–40 |
+
+Home talents: Lightning Element Master I–III, Innate Element Crafter I–III, Elemental Pioneer I–III, Wind Element Expert I–III
+
 ## How to obtain
 
 - Bond reward from **Faridah** — Claim at Bond Level 6 (a preset individual)

@@ -10,6 +10,14 @@ Variant name: Variant Camereus
 
 [← index](../README.md) · [Kibo Arena version](../arena/Camereus.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Logging | 20–35 |
+
+Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Intuition I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

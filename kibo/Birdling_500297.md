@@ -13,6 +13,14 @@ JP キャベッコ · id `500297` · element Wood Attribute · tier 3 · race Un
 | <img src="../img/kibo/500297.png" width="96" alt=""><br>**Birdling** | → Lv30 | <img src="../img/kibo/500298.png" width="96" alt=""><br>[Cabbird](../kibo/Cabbird_500298.md) |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Farming | 20–35 |
+
+Home talents: Farming Pioneer I–III
+
 ## How to obtain
 
 - Quest reward: **quest 100000 (no entry in the quest table)** (a preset individual)

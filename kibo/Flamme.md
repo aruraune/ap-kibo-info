@@ -15,6 +15,14 @@ Variant name: Variant Flamme
 | <img src="../img/kibo/500037.png" width="96" alt=""><br>**Flamme** | → Lv30 | <img src="../img/kibo/500038.png" width="96" alt=""><br>[Igneep](../kibo/Igneep.md) | → Lv60 | <img src="../img/kibo/500039.png" width="96" alt=""><br>[Breios](../kibo/Breios.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Kindling | 25–40 |
+
+Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

@@ -13,6 +13,15 @@ JP レイジャーク · id `500294` · element Water Attribute, Fire Attribute 
 | <img src="../img/kibo/500293.png" width="96" alt=""><br>[Puffershark](../kibo/Puffershark.md) | → Lv40 | <img src="../img/kibo/500294.png" width="96" alt=""><br>**Rageshark** | → Lv60 | <img src="../img/kibo/500295.png" width="96" alt=""><br>[Maelshark](../kibo/Maelshark.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Watering | 40–60 |
+| Kindling | 40–60 |
+
+Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III, Watering Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

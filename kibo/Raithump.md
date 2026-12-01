@@ -13,6 +13,15 @@ JP ライドン · id `500576` · element Lightning, Earth · tier 5 · race Uni
 | <img src="../img/kibo/500576.png" width="96" alt=""><br>**Raithump** | → Lv70, Thunderheart Wood ×1 | <img src="../img/kibo/500082.png" width="96" alt=""><br>[Raikaumo](../kibo/Raikaumo.md) |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Logging | 40–60 |
+| Mining | 40–60 |
+
+Home talents: Logging Pioneer I–III, Logging Intuition I–III, Reliable Light Eater I–III, Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intuition I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

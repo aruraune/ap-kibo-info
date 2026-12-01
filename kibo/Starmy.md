@@ -13,6 +13,14 @@ JP スターミィ · id `500118` · element Light · tier 4 · race Unique, Bea
 | <img src="../img/kibo/500117.png" width="96" alt=""><br>[Kirami](../kibo/Kirami.md) | → Lv60 | <img src="../img/kibo/500118.png" width="96" alt=""><br>**Starmy** |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Tending | 50–75 |
+
+Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

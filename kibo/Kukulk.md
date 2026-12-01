@@ -15,6 +15,14 @@ Variant name: Variant Kukulk
 | <img src="../img/kibo/500304.png" width="96" alt=""><br>[Kuku](../kibo/Kuku.md) | → Lv40 | <img src="../img/kibo/500305.png" width="96" alt=""><br>[Kukul](../kibo/Kukul.md) | → Lv60 | <img src="../img/kibo/500306.png" width="96" alt=""><br>**Kukulk** |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Smithing | 40–60 |
+
+Home talents: Reliable Light Eater I–III, Forging Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

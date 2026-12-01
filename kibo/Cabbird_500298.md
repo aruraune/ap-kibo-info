@@ -13,6 +13,14 @@ JP キャバード · id `500298` · element Wood Attribute · tier 3 · race Un
 | <img src="../img/kibo/500297.png" width="96" alt=""><br>[Birdling](../kibo/Birdling_500297.md) | → Lv30 | <img src="../img/kibo/500298.png" width="96" alt=""><br>**Cabbird** |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Farming | 20–35 |
+
+Home talents: Farming Pioneer I–III
+
 ## Special Skill
 
 ### Leafwing Flurry — Special Skill

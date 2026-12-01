@@ -13,6 +13,14 @@ JP メラリード · id `500215` · element Fire Attribute · tier 5 · race Un
 | <img src="../img/kibo/500214.png" width="96" alt=""><br>[Monya](../kibo/Monya.md) | → Lv40 | <img src="../img/kibo/500215.png" width="96" alt=""><br>**Melareed** | → Lv60 | <img src="../img/kibo/500216.png" width="96" alt=""><br>[Leoburn](../kibo/Leoburn.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Kindling | 50–70 |
+
+Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

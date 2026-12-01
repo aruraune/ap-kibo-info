@@ -8,6 +8,14 @@ JP ハイディ · id `500544` · element Wind, Light · tier 6 · race Unique, 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Heidi.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Tending | 30–30 |
+
+Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition I–III
+
 ## How to obtain
 
 - Bond reward from **Lily** — Claim at Bond Level 6 (a preset individual)

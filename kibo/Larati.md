@@ -13,6 +13,15 @@ JP ララティ · id `500819` · element Lightning · tier 3 · race Fantasy, S
 | <img src="../img/kibo/500819.png" width="96" alt=""><br>**Larati** | → Lv60 | <img src="../img/kibo/500820.png" width="96" alt=""><br>[Larappo](../kibo/Larappo.md) |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Watering | 35–55 |
+| Element | 35–55 |
+
+Home talents: Lightning Element Master I–III, Elemental Pioneer I–III, Innate Element Crafter I–III, Watering Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

@@ -10,6 +10,14 @@ Variant name: Variant Trango
 
 [← index](../README.md) · [Kibo Arena version](../arena/Trango.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Farming | 35–50 |
+
+Home talents: Farming Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

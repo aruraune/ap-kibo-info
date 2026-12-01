@@ -13,6 +13,14 @@ JP グリフォン · id `500055` · element Wind, Light · tier 6 · race Uniqu
 | <img src="../img/kibo/500054.png" width="96" alt=""><br>[Griffa](../kibo/Griffa.md) | → Lv40 | <img src="../img/kibo/500055.png" width="96" alt=""><br>**Griffon** | → Lv60 | <img src="../img/kibo/500056.png" width="96" alt=""><br>[Wingriff](../kibo/Wingriff.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Tending | 50–75 |
+
+Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition I–III
+
 ## Special Skill
 
 ### Storm Feather — Special Skill

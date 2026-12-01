@@ -13,6 +13,14 @@ JP サピッツ · id `500713` · element Ice, Earth · tier 4 · race Unique, B
 | <img src="../img/kibo/500713.png" width="96" alt=""><br>**Sapitz** | → Lv40 | <img src="../img/kibo/500714.png" width="96" alt=""><br>[Sapphiras](../kibo/Sapphiras.md) | → Lv60 | <img src="../img/kibo/500715.png" width="96" alt=""><br>[Cobaltag](../kibo/Cobaltag.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Mining | 45–65 |
+
+Home talents: Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intuition I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

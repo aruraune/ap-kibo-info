@@ -13,6 +13,15 @@ JP ホーミーロウ · id `500606` · element Wind · tier 4 · race Unique, F
 | <img src="../img/kibo/500605.png" width="96" alt=""><br>[Tweech](../kibo/Tweech.md) | → Lv60 | <img src="../img/kibo/500606.png" width="96" alt=""><br>**Homiro** |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Tending | 35–55 |
+| Farming | 35–55 |
+
+Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition I–III, Farming Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

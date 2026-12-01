@@ -13,6 +13,15 @@ JP ラディーバ · id `500168` · element Lightning · tier 5 · race Unique,
 | <img src="../img/kibo/500167.png" width="96" alt=""><br>[Rafau](../kibo/Rafau.md) | → Lv40 | <img src="../img/kibo/500168.png" width="96" alt=""><br>**Radiva** |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Element | 10–70 |
+| Mining | 10–70 |
+
+Home talents: Mining Pioneer I–III, Lightning Element Master I–III, Elemental Pioneer I–III, Innate Element Crafter I–III, Mining Intuition I–III, Reliable Light Eater I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

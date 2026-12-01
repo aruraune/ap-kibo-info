@@ -15,6 +15,15 @@ Variant name: Variant Vespervamp
 | <img src="../img/kibo/500573.png" width="96" alt=""><br>[Batty](../kibo/Batty.md) | → Lv30 | <img src="../img/kibo/500574.png" width="96" alt=""><br>[Niybat](../kibo/Niybat.md) | → Lv45 | <img src="../img/kibo/500575.png" width="96" alt=""><br>[Shadiva](../kibo/Shadiva.md) | → Lv60, Crimson Moon Mistbloom ×1 | <img src="../img/kibo/500360.png" width="96" alt=""><br>**Vespervamp** |
 |---|---|---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Handiwork | 30–45 |
+| Smithing | 30–45 |
+
+Home talents: Innate Spinner I–III, Innate Tanner I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Reliable Light Eater I–III, Forging Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

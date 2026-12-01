@@ -13,6 +13,15 @@ JP ラファウ · id `500167` · element Lightning · tier 5 · race Unique, Be
 | <img src="../img/kibo/500167.png" width="96" alt=""><br>**Rafau** | → Lv40 | <img src="../img/kibo/500168.png" width="96" alt=""><br>[Radiva](../kibo/Radiva.md) |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Element | 10–70 |
+| Mining | 10–70 |
+
+Home talents: Mining Pioneer I–III, Lightning Element Master I–III, Elemental Pioneer I–III, Innate Element Crafter I–III, Mining Intuition I–III, Reliable Light Eater I–III
+
 ## Special Skill
 
 ### Call Lightning — Special Skill

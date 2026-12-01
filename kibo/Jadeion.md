@@ -8,6 +8,15 @@ JP ジェイディオン · id `500871` · element Ice · tier 8 · race Unique,
 
 [← index](../README.md) · [Kibo Arena version](../arena/Jadeion.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Watering | 10–70 |
+| Element | 10–70 |
+
+Home talents: Ice Element Expert I–III, Elemental Pioneer I–III, Innate Element Crafter I–III, Watering Pioneer I–III
+
 ## Special Skill
 
 ### Frost Blossom Flurry — Special Skill

@@ -15,6 +15,15 @@ Variant name: Variant Tidalest
 | <img src="../img/kibo/500002.png" width="96" alt=""><br>[Rainy](../kibo/Rainy.md) | → Lv20 | <img src="../img/kibo/500003.png" width="96" alt=""><br>[Rainel](../kibo/Rainel.md) | → Lv40 | <img src="../img/kibo/500004.png" width="96" alt=""><br>**Tidalest** |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Element | 15–30 |
+| Watering | 15–30 |
+
+Home talents: Water Element Expert I–III, Elemental Pioneer I–III, Innate Element Crafter I–III, Watering Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

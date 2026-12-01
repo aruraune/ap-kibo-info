@@ -15,6 +15,14 @@ Variant name: 2148278216960000|2148278216960001|2148278216960002
 | <img src="../img/kibo/500043.png" width="96" alt=""><br>[Halu](../kibo/Halu.md) | → Lv30 | <img src="../img/kibo/500044.png" width="96" alt=""><br>[Halcy](../kibo/Halcy.md) | → Lv45 | <img src="../img/kibo/500045.png" width="96" alt=""><br>[Lepidelic](../kibo/Lepidelic.md) | → Lv60, Chrysalis Mirror ×1 | <img src="../img/kibo/500185.png" width="96" alt=""><br>**Phantomfly** |
 |---|---|---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Smithing | 35–50 |
+
+Home talents: Reliable Light Eater I–III, Forging Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

@@ -13,6 +13,14 @@ JP ロッコロ · id `500051` · element Earth · tier 4 · race Unique, Scale 
 | <img src="../img/kibo/500051.png" width="96" alt=""><br>**Roccolo** | → Lv40 | <img src="../img/kibo/500052.png" width="96" alt=""><br>[Senzaro](../kibo/Senzaro.md) | → Lv60, Buried Treasure ×1 | <img src="../img/kibo/500053.png" width="96" alt=""><br>[Granzalos](../kibo/Granzalos.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Mining | 35–50 |
+
+Home talents: Mining Pioneer I–III, Reliable Light Eater I–III, Mining Intuition I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

@@ -13,6 +13,14 @@ JP ブローモル · id `500137` · element Earth · tier 4 · race Unique, Bea
 | <img src="../img/kibo/500135.png" width="96" alt=""><br>[Bron](../kibo/Bron.md) | → Lv60 | <img src="../img/kibo/500137.png" width="96" alt=""><br>**Bromol** |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Logging | 40–60 |
+
+Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Intuition I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

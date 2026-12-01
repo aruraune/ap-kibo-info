@@ -8,6 +8,15 @@ JP アマルテイア · id `500364` · element Water Attribute, Light · tier 8
 
 [← index](../README.md) · [Kibo Arena version](../arena/Amalteia.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Watering | 40–60 |
+| Farming | 40–60 |
+
+Home talents: Farming Pioneer I–III, Watering Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

@@ -8,6 +8,15 @@ JP クロディーメ · id `500399` · element Water Attribute · tier 5 · rac
 
 [← index](../README.md) · [Kibo Arena version](../arena/Clodime.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Tending | 35–55 |
+| Watering | 35–55 |
+
+Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition I–III, Watering Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

@@ -8,6 +8,14 @@ JP モーキュン · id `500371` · element Wind · tier 3 · race Unique, Feat
 
 [← index](../README.md) · [Kibo Arena version](../arena/Mokoon.md)
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Tending | 50–70 |
+
+Home talents: Hunting Pioneer I–III, Hatching Boost I–III, Hunting Intuition I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

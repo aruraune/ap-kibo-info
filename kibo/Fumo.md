@@ -13,6 +13,15 @@ JP フーモ · id `500123` · element Wind · tier 2 · race Fantasy, Spirit ·
 | <img src="../img/kibo/500123.png" width="96" alt=""><br>**Fumo** | → Lv30 | <img src="../img/kibo/500124.png" width="96" alt=""><br>[Fulief](../kibo/Fulief.md) | → Lv60 | <img src="../img/kibo/500125.png" width="96" alt=""><br>[Furnefi](../kibo/Furnefi.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Handiwork | 35–55 |
+| Tending | 35–55 |
+
+Home talents: Innate Spinner I–III, Innate Miller I–III, Innate Tanner I–III, Hunting Pioneer I–III, Hatching Boost I–III, Spinning Pioneer I–III, Tanning Pioneer I–III, Milling Pioneer I–III, Hunting Intuition I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

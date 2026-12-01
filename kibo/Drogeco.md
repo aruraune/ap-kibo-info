@@ -13,6 +13,14 @@ JP ドロゲコ · id `500095` · element Dark · tier 3 · race Unique, Molt ·
 | <img src="../img/kibo/500095.png" width="96" alt=""><br>**Drogeco** | → Lv40, Breath of Resentment ×1 | <img src="../img/kibo/500096.png" width="96" alt=""><br>[Folrog](../kibo/Folrog.md) |
 |---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Element | 30–45 |
+
+Home talents: Elemental Pioneer I–III, Innate Element Crafter I–III, Dark Element Master I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

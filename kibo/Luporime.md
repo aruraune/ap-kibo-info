@@ -13,6 +13,14 @@ JP フィンヴォルフ · id `500022` · element Ice · tier 4 · race Unique,
 | <img src="../img/kibo/500020.png" width="96" alt=""><br>[Snowpup](../kibo/Snowpup.md) | → Lv30 | <img src="../img/kibo/500021.png" width="96" alt=""><br>[Ysgar](../kibo/Ysgar.md) | → Lv60 | <img src="../img/kibo/500022.png" width="96" alt=""><br>**Luporime** |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Logging | 40–60 |
+
+Home talents: Logging Pioneer I–III, Reliable Light Eater I–III, Logging Intuition I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)

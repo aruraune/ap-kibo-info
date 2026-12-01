@@ -13,6 +13,14 @@ JP チョフコ · id `500812` · element Fire Attribute, Earth · tier 5 · rac
 | <img src="../img/kibo/500812.png" width="96" alt=""><br>**Chofuko** | → Lv40 | <img src="../img/kibo/500813.png" width="96" alt=""><br>[Fireraga](../kibo/Fireraga.md) | → Lv60, Thunderous Crown ×1 | <img src="../img/kibo/500814.png" width="96" alt=""><br>[Flame Raga](../kibo/Flame_Raga.md) |
 |---|---|---|---|---|
 
+## Farm jobs
+
+| job | score range |
+|---|---|
+| Kindling | 50–70 |
+
+Home talents: Innate Refiner I–III, Reliable Light Eater I–III, Refining Pioneer I–III
+
 ## How to obtain
 
 - Wild: see [Where it spawns](#where-it-spawns)
