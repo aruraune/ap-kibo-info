@@ -157,7 +157,7 @@ Hits enemies multiple times for Water DMG. Gains Break Efficiency while this Kib
   *Developer note (machine-translated): Triggers when HP is above 80% — DMG increase*
   - chance roll: formula 208 `IF(target.CURRENT_HEALTH/target.MAXHP[0]>Z/10000,1,0)` → `IF(target.CURRENT_HEALTH/target.MAXHP[0]>8000/10000,1,0)`
   - condition 13 with param 500026037
-  - then applies element `540071`
+  - then applies element `540071`: **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): break efficiency increased by 3 — break efficiency increased by [50.0%], lasting 16s*
 
   | Lv | duration |
   |---|---|

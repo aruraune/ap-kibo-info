@@ -155,7 +155,7 @@ Using a Kibo Special Skill increases the ATK of allied Kibo on the field. Contin
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*
-  - then applies element `510202468`
+  - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
   duration: 1
 
@@ -180,7 +180,7 @@ Using a Kibo Special Skill increases the ATK of allied Kibo on the field. Contin
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger 2*
-  - then applies element `510202463`
+  - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
   duration: 1
 
@@ -206,7 +206,7 @@ Using a Kibo Special Skill increases the ATK of allied Kibo on the field. Contin
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Amalteia - Ultimate Cast Trigger — Water-attribute allies' Attack increases*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510203642`
+  - then applies element `510203642`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Amalteia - Attack increase — 22%*
 
   duration: 1
 

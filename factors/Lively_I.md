@@ -20,8 +20,8 @@ At the start of battle, increases all allies' CRIT Rate by 3% for 10s.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Support - Crit boost I — After battle starts, whole team's Crit +3% for 10s*
-  - then applies element `532071002`
-  - then applies element `532071002`
+  - then applies element `532071002`: **CRI flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Support - Crit boost I — [Class Factor] After battle starts, whole team crit increases by 3% for 10s*
+  - then applies element `532071002`: **CRI flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Support - Crit boost I — [Class Factor] After battle starts, whole team crit increases by 3% for 10s*
 
   duration: 1
 

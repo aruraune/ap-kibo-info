@@ -137,8 +137,8 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Sharpfang Tiger Trait*
-  - then applies element `50300007`
-  - then applies element `50300002`
+  - then applies element `50300007`: **Layer Control** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Final] Ice Attribute Generic - Inject 3 stacks of Freeze ailment accumulation*
+  - then applies element `50300002`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Final] Ice Attribute Generic - Trigger on detecting Freeze ailment accumulation stacks*
 
   duration: 1
 
@@ -174,7 +174,7 @@ Inflicts "Chill" when dealing DMG to an enemy. "Chill": Becomes "Freeze" at 10 s
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Trigger on detecting Freeze ailment accumulation stacks*
   - condition 7 with param 50300001
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[50300001]>9,10000,0)`
-  - then applies element `50300003`
+  - then applies element `50300003`: **Buff** · re-apply: mutually exclusive (互斥) — *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze buff - 3s - has floating text — Encapsulate buff icon, Freeze ailment cleanse, Freeze control effect*
 
   duration: 1
 

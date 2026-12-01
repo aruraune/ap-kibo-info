@@ -196,7 +196,7 @@ Drops a first aid kit near its partner. Touch it to recover HP continuously.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Medkit - heal trigger*
-  - then applies element `500606011`
+  - then applies element `500606011`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Healing — target 8%*
 
   | Lv | duration |
   |---|---|
@@ -398,7 +398,7 @@ Passive: While mounted, heals the active character for {0} of their Max HP every
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Base trigger — 10% chance to trigger after a normal attack hits*
   - chance roll: formula 211 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<10000/10000,1,0)`
-  - then applies element `500606015`
+  - then applies element `500606015`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Mount Skill] - Healing — target 8%*
 
   duration: 1
 

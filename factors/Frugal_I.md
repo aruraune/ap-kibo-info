@@ -21,7 +21,7 @@ After using a Kibo Skill, restores 0.6% of this Kibo's Max Energy.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Support - Energy Regen I — After using a Kibo skill, restore 1% of own max energy*
   - condition 11 with param 13
-  - then applies element `532068002`
+  - then applies element `532068002`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Restore 1% of max energy*
 
   duration: 1
 

@@ -532,8 +532,8 @@ After using a Kibo Special Skill, restores HP equal to 27% of this Kibo's ATK to
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Spreading Nectar — After casting a special skill, restore HP to the whole team equal to 20% of own ATK.*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510140302`
-  - then applies element `510140302`
+  - then applies element `510140302`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Restore HP to all allies equal to 20% of own Attack*
+  - then applies element `510140302`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Restore HP to all allies equal to 20% of own Attack*
 
   duration: 1
 

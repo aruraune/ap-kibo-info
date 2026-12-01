@@ -19,8 +19,8 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
   - condition 8 with param 310
   - condition 8 with param 309
   - condition 8 with param 311
-  - then applies element `520201028`
-  - then applies element `520201031`
+  - then applies element `520201028`: **ICE_DEFENSE flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Glacier Curse - Ice element resistance down — Ice resistance decreased [5% + Overlimit Intensity/100*2%], lasting 16s*
+  - then applies element `520201031`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note: 冰河诅咒-冰冻触发*
 
   duration: 1
 
@@ -55,6 +55,18 @@ When dealing DMG, inflicts 1 stack of "Frigid Pressure". Each 1 stack increases 
   element `520201029` (ConfigTControlElementParams) · combineType Cover, combineNumber 1, elementType ControlElement
 
   duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note: 冰河诅咒-冰冻触发*
+  - condition 12 with param 520201031
+
+  duration: 1
+
+  <details><summary>raw data</summary>
+
+  element `520201031` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
 
   </details>
 

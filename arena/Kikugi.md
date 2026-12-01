@@ -186,7 +186,7 @@ Grants a shield to allied Kibo in range. If no other allied Kibo are in range, g
 
 - **Trigger** · re-apply: mutually exclusive (互斥)
   *Developer note (machine-translated): [Arena] Wooden Peg - Shield trigger — Trigger once*
-  - then applies element `500754005`
+  - then applies element `500754005`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Wooden Peg - Immune to second-stage shield*
 
   duration: 1
 

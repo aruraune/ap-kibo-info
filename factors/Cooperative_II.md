@@ -21,8 +21,8 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX DMG by 3% 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Support - Limit Boost II — After using a skill, the whole team's overlimit damage increases by 1.5%, up to 4.5%*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `532075002`
-  - then applies element `532075002`
+  - then applies element `532075002`: **MASTERY +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Overlimit Damage increases by 1.5%, up to a maximum of 4.5%*
+  - then applies element `532075002`: **MASTERY +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Overlimit Damage increases by 1.5%, up to a maximum of 4.5%*
 
   duration: 1
 

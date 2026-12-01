@@ -25,7 +25,7 @@ Increases this Kibo's Fire DMG by 10% and CRIT DMG by 15%.
   *Developer note (machine-translated): Tuning Mastery — When holding 3 or more Fire Tuning Sigils, All Damage +30%*
   - condition 13 with param 150
   - chance roll: formula 110001 `IF((self.ELEMENT_LAYERS[150]+self.ELEMENT_LAYERS[250]+self.ELEMENT_LAYERS[350]+self.ELEMENT_LAYERS[450]+self.ELEMENT_LAYERS[550]+self.ELEMENT_LAYERS[650]+self.ELEMENT_LAYERS[750]+self.ELEMENT_LAYERS[850]+self.ELEMENT_LAYERS[950])>=M,1,0)` → `IF((self.ELEMENT_LAYERS[150]+self.ELEMENT_LAYERS[250]+self.ELEMENT_LAYERS[350]+self.ELEMENT_LAYERS[450]+self.ELEMENT_LAYERS[550]+self.ELEMENT_LAYERS[650]+self.ELEMENT_LAYERS[750]+self.ELEMENT_LAYERS[850]+self.ELEMENT_LAYERS[950])>=2,1,0)`
-  - then applies element `536024002`
+  - then applies element `536024002`: **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All Damage +30%*
 
   duration: 1
 

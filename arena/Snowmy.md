@@ -109,8 +109,8 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
   *Developer note (machine-translated): [Arena] Sharbit - trigger on attacking frozen target (ultimate trigger)*
   - condition 12 with param 50300012
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510200816`
-  - then applies element `510200815`
+  - then applies element `510200816`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Sharbit - trait - Ice Shatter Buff — Each stack increases ice element damage by 2% + DEF penetration by 2%*
+  - then applies element `510200815`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Sharbit - Trait - Extra damage on hitting frozen enemies — 2% Max HP*
 
   duration: 1
 
@@ -180,8 +180,8 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
   *Developer note (machine-translated): [Arena] Sharbit - trigger on attacking frozen target (skill trigger)*
   - condition 12 with param 50300012
   - condition 11 with param 13
-  - then applies element `510200816`
-  - then applies element `510200815`
+  - then applies element `510200816`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Sharbit - trait - Ice Shatter Buff — Each stack increases ice element damage by 2% + DEF penetration by 2%*
+  - then applies element `510200815`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Sharbit - Trait - Extra damage on hitting frozen enemies — 2% Max HP*
 
   duration: 1
 
@@ -195,7 +195,7 @@ When dealing DMG to an enemy affected by "Freeze", deals additional Ice DMG and 
   *Developer note (machine-translated): [Arena] Sharbit - stacks reach 50 — Visual*
   - condition 7 with param 510200816
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[510200816]>49,10000,0)`
-  - then applies element `510200810`
+  - then applies element `510200810`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Sharbit - passive full 50 stacks visual*
 
   duration: 1
 

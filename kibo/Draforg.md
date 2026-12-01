@@ -385,7 +385,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 - **Trigger** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn - Damage Trigger — Triggers every 0.5s*
-  - then applies element `51000108`
+  - then applies element `51000108`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
   | Lv | duration |
   |---|---|
@@ -673,7 +673,7 @@ At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus d
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack reduction trigger*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `520169004`
+  - then applies element `520169004`: **SHOOT_DMGUP flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): -18 Damage Bonus*
 
   duration: 1
 

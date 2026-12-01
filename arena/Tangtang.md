@@ -59,7 +59,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 - **Trigger** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn - Damage Trigger — Triggers every 0.5s*
-  - then applies element `51000108`
+  - then applies element `51000108`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
   duration: 1
 
@@ -175,7 +175,7 @@ Increases DMG dealt to enemies each time it deals DMG. Can stack.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Each attack increases own damage by 5%, stacking up to 10 times;*
-  - then applies element `510274802`
+  - then applies element `510274802`: **SHOOT_DMGUP flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Sugarcheep - damage dealt stacks +5% damage, max 10 stacks, lasts 10s;*
 
   duration: 1
 

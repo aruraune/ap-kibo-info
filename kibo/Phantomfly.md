@@ -463,8 +463,8 @@ Passive: While mounted, increases this Kibo's Movement Speed by 5% every 10s. Ma
 
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Butterfly Shadow Tracking - Trigger*
-  - then applies element `500185016`
-  - then applies element `500185023`
+  - then applies element `500185016`: **SPEED_RATIO flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): [Mount] - Attribute change - speed up*
+  - then applies element `500185023`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated):  — Effect playback only, no logic*
 
   duration: 1
 
@@ -502,7 +502,7 @@ Passive: While mounted, increases this Kibo's Movement Speed by 5% every 10s. Ma
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Mount] Effect playback trigger*
-  - then applies element `500216018`
+  - then applies element `500216018`: **SPEED_RATIO flat +** · re-apply: coexist (共存) — *Developer note (machine-translated): [Mount] - Leoburn - Effect playback*
 
   duration: 1
 
@@ -651,8 +651,8 @@ After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Active Phosphor Powder — After casting a skill, Kibo and partner character ATK increases by 2%, stacking up to 6 times, lasting 30s.*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510160102`
-  - then applies element `510160102`
+  - then applies element `510160102`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Kibo and partner character attack increased by 2%, stacks up to 6 times, lasts 30s.*
+  - then applies element `510160102`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Kibo and partner character attack increased by 2%, stacks up to 6 times, lasts 30s.*
 
   duration: 1
 
@@ -693,8 +693,8 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): On entry, ATK increased by 30% for 5s.*
-  - then applies element `510151401`
-  - then applies element `510151402`
+  - then applies element `510151401`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*
+  - then applies element `510151402`: **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Phantom — On entry, toughness break increased by 30% for 5s.*
 
   duration: 1
 

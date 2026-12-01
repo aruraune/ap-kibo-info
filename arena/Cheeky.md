@@ -129,7 +129,7 @@ While on-field, increases Energy Recovery Efficiency of allied Dark Kibo. While 
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*
-  - then applies element `510202468`
+  - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
   duration: 1
 
@@ -154,7 +154,7 @@ While on-field, increases Energy Recovery Efficiency of allied Dark Kibo. While 
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger 2*
-  - then applies element `510202463`
+  - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
   duration: 1
 
@@ -179,7 +179,7 @@ While on-field, increases Energy Recovery Efficiency of allied Dark Kibo. While 
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Cheshabat - Energy Fullness - Energy regen trigger — While on field, continuously increases energy regen efficiency for all Dark attribute allied Kibo*
-  - then applies element `510181001`
+  - then applies element `510181001`: **SPGETUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Smiling Bat - Energy Fullness - energy regen boost effect — Energy regen efficiency increased 43%*
 
   duration: 1
 

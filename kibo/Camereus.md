@@ -92,7 +92,7 @@ Taunts nearby enemies. Restores this Kibo's HP each time it takes DMG.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Leaf-Crown Camel Hit Trigger — Heal on Hit*
-  - then applies element `500035032`
+  - then applies element `500035032`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Leafcrown Camel heals on being hit*
 
   | Lv | duration |
   |---|---|

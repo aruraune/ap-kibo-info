@@ -17,7 +17,7 @@ Deals 25% more DMG to bosses.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Damage to Boss Kibo increased by 10% — Flash*
   - condition 20 with param 2
-  - then applies element `533811002`
+  - then applies element `533811002`: **SHOOT_DMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Damage increased by 10%*
 
   duration: 1
 

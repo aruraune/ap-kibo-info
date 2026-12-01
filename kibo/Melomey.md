@@ -153,7 +153,7 @@ Continuously restores HP to all allies.
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Direct heal*
-  - then applies element `500093006`
+  - then applies element `500093006`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Healing — Attack 20%*
 
   | Lv | duration |
   |---|---|

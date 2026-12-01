@@ -17,8 +17,8 @@ Gaining Wood Mark increases Wood allies' EX CRIT Rate by 7% for 20s.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Forest Blessing — When gaining a Wood attribute mark, all Wood attribute units on the team gain 3% Overlimit Crit for 20s.*
   - condition 13 with param 550
-  - then applies element `510130702`
-  - then applies element `510130702`
+  - then applies element `510130702`: **MASTERY_INC flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All Wood-attribute units in the team gain 7% overlimit crit for 20s.*
+  - then applies element `510130702`: **MASTERY_INC flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All Wood-attribute units in the team gain 7% overlimit crit for 20s.*
 
   duration: 1
 

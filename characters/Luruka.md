@@ -533,7 +533,7 @@ id `10800213` · JP 万霊の誓約 · internal 【必杀】巨狼之护
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 4 trigger removed, heavy attack replaced*
   - condition 5 with param 10800242
-  - then applies element `108002286`
+  - then applies element `108002286`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Remove Tuning 4 heavy attack water pillar replacement*
 
   | Lv | duration |
   |---|---|

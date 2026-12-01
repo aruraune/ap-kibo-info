@@ -150,8 +150,8 @@ Creates a tornado ahead. When it hits a Kibo, it explodes, dealing Wind DMG and 
 
 - **Trigger** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Corrosion base trigger — Triggers once every 1s*
-  - then applies element `500360321`
-  - then applies element `500360322`
+  - then applies element `500360321`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Corrosion damage - non-true damage — Damage of 0.32% max HP*
+  - then applies element `500360322`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Corrosion damage - true damage — True damage of 0.08% max HP*
 
   duration: 1
 
@@ -267,7 +267,7 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
   *Developer note (machine-translated): Trigger ATK boost after clearing Corrosion with damage*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - condition 12 with param 500360317
-  - then applies element `510201854`
+  - then applies element `510201854`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Forest Spirit Butterfly-Attack Stacking*
 
   duration: 1
 
@@ -294,7 +294,7 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*
-  - then applies element `510202468`
+  - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
   duration: 1
 
@@ -319,7 +319,7 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger 2*
-  - then applies element `510202463`
+  - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
   duration: 1
 
@@ -346,7 +346,7 @@ Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field,
   *Developer note (machine-translated): Trigger ATK boost after clearing Corrosion with healing*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - condition 12 with param 500360317
-  - then applies element `510201854`
+  - then applies element `510201854`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Forest Spirit Butterfly-Attack Stacking*
 
   duration: 1
 

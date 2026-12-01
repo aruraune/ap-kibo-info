@@ -16,7 +16,7 @@ Every 10s, randomly applies a debuff to enemies for 16s: DEF -480, ATK -260, or 
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mischief — Every 10s, randomly apply one debuff to the target: Defense -70; Attack -200; All-Type Damage Reduction -1.0%*
-  - then applies element `533802005`
+  - then applies element `533802005`: **Conditional Selection** · re-apply: coexist (共存) — *Developer note (machine-translated): Random trigger*
 
   duration: 1
 

@@ -59,7 +59,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 - **Trigger** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn - Damage Trigger — Triggers every 0.5s*
-  - then applies element `51000108`
+  - then applies element `51000108`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
   duration: 1
 
@@ -203,7 +203,7 @@ After using a Kibo Special Skill, restores Deployment Cost. While off-field, con
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*
-  - then applies element `510202468`
+  - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
   duration: 1
 
@@ -228,7 +228,7 @@ After using a Kibo Special Skill, restores Deployment Cost. While off-field, con
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger 2*
-  - then applies element `510202463`
+  - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
   duration: 1
 
@@ -254,7 +254,7 @@ After using a Kibo Special Skill, restores Deployment Cost. While off-field, con
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Laji - Ultimate Cast Trigger — Restore 1 Action Point*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510208182`
+  - then applies element `510208182`: **Change Ki Bo Versus Cost** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Laji - Restore Action Point — Immediately gain 1 COST*
 
   duration: 1
 

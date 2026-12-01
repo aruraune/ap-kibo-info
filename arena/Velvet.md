@@ -180,7 +180,7 @@ While off-field, continuously restores this Kibo's Energy. At the start of comba
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*
-  - then applies element `510202468`
+  - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
   duration: 1
 
@@ -205,7 +205,7 @@ While off-field, continuously restores this Kibo's Energy. At the start of comba
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger 2*
-  - then applies element `510202463`
+  - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
   duration: 1
 
@@ -230,7 +230,7 @@ While off-field, continuously restores this Kibo's Energy. At the start of comba
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Downybrinny - Attack boost on entry*
-  - then applies element `510755001`
+  - then applies element `510755001`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Fluffheart Brinny - Attack Up — Attack increased by 27%.*
 
   duration: 1
 

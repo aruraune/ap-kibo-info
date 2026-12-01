@@ -19,7 +19,7 @@ After using a Kibo Special Skill, reduces CRIT Rate by 1.7% for 8s.
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Factor trigger - ultimate - crit rate — Crimson*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `53106902`
+  - then applies element `53106902`: **CRI flat +** · re-apply: coexist (共存) — *Developer note (machine-translated): Factor effect - ultimate - crit rate - X — Crimson*
 
   duration: 1
 

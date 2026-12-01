@@ -59,7 +59,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 - **Trigger** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn - Damage Trigger — Triggers every 0.5s*
-  - then applies element `51000108`
+  - then applies element `51000108`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
   duration: 1
 
@@ -243,13 +243,13 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Dreamhua Nine-Tails Bond - trigger — After casting ultimate, stack [Bond]*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510206112`
-  - then applies element `510206112`
-  - then applies element `510206112`
-  - then applies element `510206112`
-  - then applies element `510206112`
-  - then applies element `510206112`
-  - then applies element `510206114`
+  - then applies element `510206112`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Bond - [Bond] buff*
+  - then applies element `510206112`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Bond - [Bond] buff*
+  - then applies element `510206112`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Bond - [Bond] buff*
+  - then applies element `510206112`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Bond - [Bond] buff*
+  - then applies element `510206112`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Bond - [Bond] buff*
+  - then applies element `510206112`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Bond - [Bond] buff*
+  - then applies element `510206114`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Dreamhua Nine-Tails - Bond - detect stack count trigger - 9 stacks*
 
   duration: 1
 
@@ -287,9 +287,9 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
   *Developer note (machine-translated): [Arena] Dreamhua Nine-Tails - Bond - detect stack count trigger - 9 stacks*
   - condition 7 with param 510206112
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[510206112]>8,10000,0)`
-  - then applies element `510206116`
-  - then applies element `510206115`
-  - then applies element `510206104`
+  - then applies element `510206116`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Bond - [Bond Formed] buff*
+  - then applies element `510206115`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Bond - bond formed switches ultimate sub-skill - Dreamhua Nine-Tails — Switch to enhanced form*
+  - then applies element `510206104`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond Formed] Tail Visual - Menghua Nine-Tailed Fox*
 
   duration: 1
 
@@ -362,10 +362,10 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
   *Developer note (machine-translated): Bond - Trigger — After casting ultimate or normal skill, stack 1 layer of [Bond]*
   - condition 11 with param 13
   - condition 11 with param 15
-  - then applies element `520174004`
-  - then applies element `520174004`
-  - then applies element `520174005`
-  - then applies element `520174005`
+  - then applies element `520174004`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond] buff*
+  - then applies element `520174004`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond] buff*
+  - then applies element `520174005`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - detect stack count trigger - greater than 0 stacks*
+  - then applies element `520174005`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - detect stack count trigger - greater than 0 stacks*
 
   duration: 1
 
@@ -390,8 +390,8 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
   *Developer note (machine-translated): Bond - detect stack count trigger - greater than 0 stacks*
   - condition 7 with param 520174004
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[520174004]>0,10000,0)`
-  - then applies element `520174009`
-  - then applies element `520174006`
+  - then applies element `520174009`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond] buff display (1-3 stacks)*
+  - then applies element `520174006`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - detect stack count trigger - greater than 3 stacks*
 
   duration: 1
 
@@ -416,8 +416,8 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
   *Developer note (machine-translated): Bond - detect stack count trigger - greater than 3 stacks*
   - condition 7 with param 520174004
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[520174004]>3,10000,0)`
-  - then applies element `520174010`
-  - then applies element `520174007`
+  - then applies element `520174010`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond] buff display (4-6 stacks)*
+  - then applies element `520174007`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - detect stack count trigger - greater than 6 stacks*
 
   duration: 1
 
@@ -455,8 +455,8 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
   *Developer note (machine-translated): Bond - detect stack count trigger - greater than 6 stacks*
   - condition 13 with param 520174004
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[520174004]>6,10000,0)`
-  - then applies element `520174011`
-  - then applies element `520174008`
+  - then applies element `520174011`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond] buff display (7-9 stacks)*
+  - then applies element `520174008`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - detect stack count trigger - 9 stacks*
 
   duration: 1
 
@@ -494,7 +494,7 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
   *Developer note (machine-translated): Bond - detect stack count trigger - 9 stacks*
   - condition 7 with param 520174004
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[520174004]>8,10000,0)`
-  - then applies element `520174012`
+  - then applies element `520174012`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond Formed] buff*
 
   duration: 1
 
@@ -518,8 +518,8 @@ Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond"
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Bond - Bond Formed Tail Visual Trigger - Menghua Nine-Tailed Fox*
   - condition 7 with param 520174012
-  - then applies element `520174021`
-  - then applies element `520174025`
+  - then applies element `520174021`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Bond - [Bond Formed] Tail Visual - Menghua Nine-Tailed Fox*
+  - then applies element `520174025`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Bond - Bond Formed Switch Ultimate Sub-skill - Menghua Nine-Tailed Fox — Switch to enhanced form*
 
   duration: 1
 

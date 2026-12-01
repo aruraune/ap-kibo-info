@@ -421,7 +421,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
   - condition 11 with param 2
   - condition 11 with param 9
   - condition 11 with param 10
-  - then applies element `400075806`
+  - then applies element `400075806`: **Trigger** · re-apply: stack (叠加) — *Developer note (machine-translated): [Final] Calamity Fallen special05 triggers second stage after normal attack hit — Logic portion*
 
   | Lv | duration |
   |---|---|
@@ -536,7 +536,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
   - condition 11 with param 2
   - condition 11 with param 9
   - condition 11 with param 10
-  - then applies element `400075805`
+  - then applies element `400075805`: **Trigger** · re-apply: stack (叠加) — *Developer note (machine-translated): [Final] Calamity Fallen special05 triggers first stage after normal attack hit — Logic portion*
 
   | Lv | duration |
   |---|---|

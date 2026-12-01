@@ -256,8 +256,8 @@ Rapidly fires several small Ice Pillars. After 2 attacks, the next attack fires 
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Testing] L2 version - Ice Drone - trigger*
   - condition 5 with param 503122
-  - then applies element `50312304`
-  - then applies element `50312303`
+  - then applies element `50312304`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): [Testing] Ice Drone - clear trigger*
+  - then applies element `50312303`: **Switch Skill Index** · re-apply: block (阻挡) — *Developer note (machine-translated): [Testing] Ice Drone - switch sub-skill*
 
   | Lv | duration |
   |---|---|
@@ -474,7 +474,7 @@ Rapidly fires several small Ice Pillars. After 2 attacks, the next attack fires 
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Trigger on detecting Freeze ailment accumulation stacks*
   - condition 7 with param 50300001
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[50300001]>9,10000,0)`
-  - then applies element `50300003`
+  - then applies element `50300003`: **Buff** · re-apply: mutually exclusive (互斥) — *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze buff - 3s - has floating text — Encapsulate buff icon, Freeze ailment cleanse, Freeze control effect*
 
   | Lv | duration |
   |---|---|
@@ -1028,8 +1028,8 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trigger*
-  - then applies element `510130201`
-  - then applies element `510130201`
+  - then applies element `510130201`: **SPGETUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*
+  - then applies element `510130201`: **SPGETUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*
 
   duration: 1
 

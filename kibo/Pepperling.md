@@ -517,7 +517,7 @@ Gaining a Mark restores 1 Energy to this Kibo.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Soul Burn — When obtaining a mark, own energy increases by 5*
   - condition 8 with param 41
-  - then applies element `510150202`
+  - then applies element `510150202`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Restore 5 energy*
 
   duration: 1
 

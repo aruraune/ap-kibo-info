@@ -18,15 +18,15 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Misfortune — On attack, applies All Elemental RES Down 1%.*
-  - then applies element `533817002`
-  - then applies element `533817004`
-  - then applies element `533817005`
-  - then applies element `533817006`
-  - then applies element `533817007`
-  - then applies element `533817008`
-  - then applies element `533817009`
-  - then applies element `533817010`
-  - then applies element `533817011`
+  - then applies element `533817002`: **NORMAL_DEFENSE flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
+  - then applies element `533817004`: **WIND_DEFENSE flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
+  - then applies element `533817005`: **EARTH_DEFENSE flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
+  - then applies element `533817006`: **WOOD_DEFENSE flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
+  - then applies element `533817007`: **ICE_DEFENSE flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
+  - then applies element `533817008`: **WATER_DEFENSE flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
+  - then applies element `533817009`: **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
+  - then applies element `533817010`: **LIGHT_DEFENSE flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
+  - then applies element `533817011`: **DARK_DEFENSE flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Misfortune — All elemental resistance -1%*
 
   duration: 1
 

@@ -199,7 +199,7 @@ Grants a shield to allied Kibo in range. If no other allied Kibo are in range, g
 
 - **Trigger** · re-apply: mutually exclusive (互斥)
   *Developer note (machine-translated): Gadori - Shield Trigger — Trigger once*
-  - then applies element `500133007`
+  - then applies element `500133007`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune Second-stage Shield*
 
   duration: 1
 

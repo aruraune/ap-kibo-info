@@ -17,10 +17,10 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Luxurious Fur — Unaffected by abnormal status; after casting a special skill, whole team's crit damage and overlimit crit increased by 15%, lasting 15s*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510111102`
-  - then applies element `510111103`
-  - then applies element `510111102`
-  - then applies element `510111103`
+  - then applies element `510111102`: **CRI_DMG flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Crit Damage increased by 15%*
+  - then applies element `510111103`: **MASTERY_INC flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): 🇰Overlimit crit increased by 15%*
+  - then applies element `510111102`: **CRI_DMG flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Crit Damage increased by 15%*
+  - then applies element `510111103`: **MASTERY_INC flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): 🇰Overlimit crit increased by 15%*
 
   duration: 1
 

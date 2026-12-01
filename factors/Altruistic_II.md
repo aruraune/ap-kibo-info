@@ -21,8 +21,8 @@ When this Kibo uses its Kibo Special Skill, restores 1.5% of all allies' respect
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Heal - Final Healing II — When using ultimate, restore 2% max HP to the whole team*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `532102002`
-  - then applies element `532102002`
+  - then applies element `532102002`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Restore 2% Max HP to all allies*
+  - then applies element `532102002`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Restore 2% Max HP to all allies*
 
   duration: 1
 

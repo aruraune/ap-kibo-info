@@ -280,8 +280,8 @@ Fires 3 Spiral Wind Shots, dealing Wind DMG to enemies. After every 4 uses of th
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Spiral Orb - Trigger*
   - condition 5 with param 504063
-  - then applies element `50406304`
-  - then applies element `50406303`
+  - then applies element `50406304`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Clear trigger*
+  - then applies element `50406303`: **Switch Skill Index** · re-apply: block (阻挡) — *Developer note (machine-translated): [Final] Spiral Orb - Switch Sub-skill*
 
   | Lv | duration |
   |---|---|

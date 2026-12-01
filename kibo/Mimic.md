@@ -159,7 +159,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Mist - stack trigger — 5 - stun*
   - condition 2 with param 500602011
-  - then applies element `500602019`
+  - then applies element `500602019`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - Burst Damage — 35%*
 
   | Lv | duration |
   |---|---|
@@ -207,7 +207,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Mist - stack trigger — 4-5 stacks*
   - condition 2 with param 500602010
-  - then applies element `500602011`
+  - then applies element `500602011`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - 5-stack mark*
 
   | Lv | duration |
   |---|---|
@@ -321,7 +321,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Mist - stack trigger — 3-4 stacks*
   - condition 2 with param 500602009
-  - then applies element `500602010`
+  - then applies element `500602010`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - 4-stack mark*
 
   | Lv | duration |
   |---|---|
@@ -340,7 +340,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Mist - stack trigger — 2-3 stacks*
   - condition 2 with param 500602008
-  - then applies element `500602009`
+  - then applies element `500602009`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - 3-stack mark*
 
   | Lv | duration |
   |---|---|
@@ -359,7 +359,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Mist - stack trigger — 1-2 stacks*
   - condition 2 with param 500602007
-  - then applies element `500602008`
+  - then applies element `500602008`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - 2-stack mark*
 
   | Lv | duration |
   |---|---|
@@ -378,7 +378,7 @@ Breathes mist that deals continuous Dark DMG to enemies and increases their Dark
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Mist - stack trigger — 0-1 stacks*
   - condition 2 with param 500602036
-  - then applies element `500602007`
+  - then applies element `500602007`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - 1-stack mark*
 
   | Lv | duration |
   |---|---|
@@ -514,7 +514,7 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Curse - (Pet) Multi Ghostfire - trigger — Triggers once every 1s for 6s, dealing extra damage at the end*
-  - then applies element `509002155`
+  - then applies element `509002155`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Curse - (Pet) Multi Will-o'-Wisp - Damage Per-Tick Damage — Caster's 10% ATK*
 
   | Lv | duration |
   |---|---|
@@ -845,7 +845,7 @@ Taking damage over time increases this Kibo's ATK by 10% for 15s.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mysterious Space trigger*
   - condition 8 with param 312
-  - then applies element `510131401`
+  - then applies element `510131401`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Mystic Space — When gaining a Debuff, Attack increases by 20% for 15s.*
 
   duration: 1
 

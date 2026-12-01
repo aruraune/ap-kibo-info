@@ -59,7 +59,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 - **Trigger** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn - Damage Trigger — Triggers every 0.5s*
-  - then applies element `51000108`
+  - then applies element `51000108`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
   duration: 1
 
@@ -193,7 +193,7 @@ Each time it takes DMG, reduces its subsequent DMG Taken. Can stack.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Firm Shield - Trigger — Damage taken increases damage reduction by 0.5%, stacks up to 50 times;*
-  - then applies element `510201401`
+  - then applies element `510201401`: **SUFFER_DMGDOWN flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Firm Shield — Damage taken increases damage reduction by 0.5%, stacks up to 50 times;*
 
   duration: 1
 

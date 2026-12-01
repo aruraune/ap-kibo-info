@@ -86,7 +86,7 @@ Increases this Kibo's CRIT Rate and rushes forward, dealing Lightning DMG to ene
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Electric-attribute generic - triggered when taking an Electric-attribute crit while electrified — Trigger lightning*
   - condition 8 with param 37
-  - then applies element `500175026`
+  - then applies element `500175026`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Electric-attribute generic - electrified triggers lightning damage — 3% max HP*
 
   duration: 1
 
@@ -153,7 +153,7 @@ Dealing DMG to an enemy increases the Lightning DMG that enemy takes. Continuous
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*
-  - then applies element `510202468`
+  - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
   duration: 1
 
@@ -178,7 +178,7 @@ Dealing DMG to an enemy increases the Lightning DMG that enemy takes. Continuous
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger 2*
-  - then applies element `510202463`
+  - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
   duration: 1
 
@@ -203,7 +203,7 @@ Dealing DMG to an enemy increases the Lightning DMG that enemy takes. Continuous
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Pamora - Attack Target Trigger — Apply Lightning Resistance Down to target*
-  - then applies element `510202962`
+  - then applies element `510202962`: **ELEC_DEFENSE flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Pamora - Lightning Element Resistance Down — 15%*
 
   duration: 1
 

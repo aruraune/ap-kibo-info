@@ -17,7 +17,7 @@ Each time its Kibo Special Skill deals DMG, increases this Kibo's ATK by 0.8% fo
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight Convergence - Trigger 1 — Trigger before ultimate*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `520201004`
+  - then applies element `520201004`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Starlight Convergence - effect*
 
   duration: 1
 

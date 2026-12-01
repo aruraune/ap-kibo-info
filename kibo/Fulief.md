@@ -274,8 +274,8 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Whirlwind Bomb - Trigger*
   - condition 5 with param 504062
-  - then applies element `50406201`
-  - then applies element `50406206`
+  - then applies element `50406201`: **Switch Skill Index** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Whirlwind Bullet - switch sub-skill*
+  - then applies element `50406206`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Clear trigger*
 
   | Lv | duration |
   |---|---|

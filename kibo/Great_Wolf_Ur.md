@@ -584,7 +584,7 @@ Increases this Kibo's DEF Penetration by 5%. When gaining an Ice Mark, increases
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wolf God Descent - trigger, when the team gains an ice mark*
   - condition 13 with param 350
-  - then applies element `510163902`
+  - then applies element `510163902`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Wolf God Descent - trigger effect - Attack +1%, lasts 40s, stacks up to 6*
 
   duration: 1
 

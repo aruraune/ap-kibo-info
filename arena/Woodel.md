@@ -152,7 +152,7 @@ While on-field, increases the Energy Recovery Efficiency of allied Wood Kibo on 
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*
-  - then applies element `510202468`
+  - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
   duration: 1
 
@@ -177,7 +177,7 @@ While on-field, increases the Energy Recovery Efficiency of allied Wood Kibo on 
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger 2*
-  - then applies element `510202463`
+  - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
   duration: 1
 
@@ -242,7 +242,7 @@ While on-field, increases the Energy Recovery Efficiency of allied Wood Kibo on 
 - **Trigger** · re-apply: mutually exclusive (互斥)
   *Developer note (machine-translated): Self exits field (trigger) — Triggers after casting ultimate*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `5102103`
+  - then applies element `5102103`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Self exits field — 200%*
 
   duration: 1
 

@@ -17,8 +17,8 @@ After using a Kibo Special Skill, increases Lightning allies' CRIT DMG by 22% fo
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): After casting a special skill, all Electric-attribute allies in the team gain +15% crit damage for 16s;*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510151602`
-  - then applies element `510151602`
+  - then applies element `510151602`: **CRI_DMG flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All Electric-attribute allies' Crit DMG increased by 15%*
+  - then applies element `510151602`: **CRI_DMG flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All Electric-attribute allies' Crit DMG increased by 15%*
 
   duration: 1
 

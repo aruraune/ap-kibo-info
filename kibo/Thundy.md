@@ -138,7 +138,7 @@ Attacks enemies, dealing Lightning DMG to nearby enemies. Consumes 1 Lightning M
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Lightning element - universal paralysis buff - trigger*
-  - then applies element `600071`
+  - then applies element `600071`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Final] Lightning element - universal paralysis buff - interrupt effect*
 
   | Lv | duration |
   |---|---|
@@ -496,8 +496,8 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trigger*
-  - then applies element `510130201`
-  - then applies element `510130201`
+  - then applies element `510130201`: **SPGETUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*
+  - then applies element `510130201`: **SPGETUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*
 
   duration: 1
 

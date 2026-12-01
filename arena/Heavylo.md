@@ -189,7 +189,7 @@ When taking DMG, restores Energy to allied Kibo on the field.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Heavy Rock Hoof - triggered on taking damage — All allied Kibo restore 50 energy*
-  - then applies element `510468023`
+  - then applies element `510468023`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Heavylo Hoof - Energy restored when taking damage — Immediately gain 50 energy*
 
   duration: 1
 

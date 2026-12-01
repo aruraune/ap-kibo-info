@@ -135,7 +135,7 @@ Attacks enemies, dealing Light DMG. Increases this Kibo's ATK based on the numbe
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Velvet Heart Laser - trigger stacking attack*
   - condition 5 with param 50075503
-  - then applies element `500755024`
+  - then applies element `500755024`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): [Final] Velvet Heart Laser-Attack Increase*
 
   | Lv | duration |
   |---|---|
@@ -274,8 +274,8 @@ Fires a homing radiant star at enemies, dealing Light DMG. After every 6 uses of
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Light Bullet - Trigger*
   - condition 5 with param 508029
-  - then applies element `508028002`
-  - then applies element `508028003`
+  - then applies element `508028002`: **Switch Skill Index** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Whirlwind Bullet - switch sub-skill*
+  - then applies element `508028003`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Clear trigger*
 
   | Lv | duration |
   |---|---|
@@ -708,7 +708,7 @@ Gaining a Mark restores 1 Energy to this Kibo.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Soul Burn — When obtaining a mark, own energy increases by 5*
   - condition 8 with param 41
-  - then applies element `510150202`
+  - then applies element `510150202`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Restore 5 energy*
 
   duration: 1
 

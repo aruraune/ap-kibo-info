@@ -128,7 +128,7 @@ Attacks enemies and triggers an explosion, dealing Fire DMG. Consumes 1 Fire Mar
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): After trigger, grant pet Overlimit Intensity*
-  - then applies element `540072`
+  - then applies element `540072`: **MASTERY +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Tuning Intensity (fixed value) increased by 1 — Tuning Intensity increased by [4.5%], lasts 16s*
 
   | Lv | duration |
   |---|---|
@@ -201,7 +201,7 @@ Attacks enemies and triggers an explosion, dealing Fire DMG. Consumes 1 Fire Mar
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute resonance DoT damage lasts 6s — Triggers once every 1s*
-  - then applies element `197`
+  - then applies element `197`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Fire attribute echo — 100 stacks DoT damage*
 
   | Lv | duration |
   |---|---|

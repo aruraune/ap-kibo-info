@@ -155,7 +155,7 @@ When dealing DMG to enemies, has a chance to restore Energy to allied Kibo. Whil
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*
-  - then applies element `510202468`
+  - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
   duration: 1
 
@@ -180,7 +180,7 @@ When dealing DMG to enemies, has a chance to restore Energy to allied Kibo. Whil
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger 2*
-  - then applies element `510202463`
+  - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
   duration: 1
 
@@ -207,7 +207,7 @@ When dealing DMG to enemies, has a chance to restore Energy to allied Kibo. Whil
   *Developer note (machine-translated): [Arena] - Dulu - chance on attack to grant energy to allied Kibo*
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>7000,1,0)` = **29.99%** chance
   - condition 4 with param 1
-  - then applies element `510132005`
+  - then applies element `510132005`: **Sp** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Dulu - Energy Fullness - Energy Refund on Hit — Immediately gain 232 energy*
 
   duration: 1
 

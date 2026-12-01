@@ -129,11 +129,11 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Self trigger 1 — Apply Charge 2 to self 20s after entering combat*
-  - then applies element `520181003`
-  - then applies element `520181004`
-  - then applies element `520181008`
-  - then applies element `520181009`
-  - then applies element `500753055`
+  - then applies element `520181003`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 2 — Attach trail effect*
+  - then applies element `520181004`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Clear effect — Charge 2 dispels Charge 1*
+  - then applies element `520181008`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 2 — Hang bell effect*
+  - then applies element `520181009`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 2 — Attach tail effect*
+  - then applies element `500753055`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive skill switches to tier 2 — Permanent*
 
   | Lv | duration |
   |---|---|
@@ -238,11 +238,11 @@ Fires starlight projectiles that deal Dark DMG to enemies and inflict "Incinerat
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Self trigger 2 — Apply Charge 3 to self 40s after entering combat*
-  - then applies element `520181011`
-  - then applies element `520181012`
-  - then applies element `520181013`
-  - then applies element `520181014`
-  - then applies element `500753056`
+  - then applies element `520181011`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 3 — Attach trail effect*
+  - then applies element `520181012`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Clear effect — Charge 3 dispels Charge 2*
+  - then applies element `520181013`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 3 — Hang bell effect*
+  - then applies element `520181014`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 3 — Attach tail effect*
+  - then applies element `500753056`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive skill switches to tier 3 — Permanent*
 
   | Lv | duration |
   |---|---|
@@ -613,7 +613,7 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Curse - (Pet) Multi Ghostfire - trigger — Triggers once every 1s for 6s, dealing extra damage at the end*
-  - then applies element `509002155`
+  - then applies element `509002155`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Curse - (Pet) Multi Will-o'-Wisp - Damage Per-Tick Damage — Caster's 10% ATK*
 
   | Lv | duration |
   |---|---|
@@ -912,11 +912,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Self trigger 1 — Apply Charge 2 to self 20s after entering combat*
-  - then applies element `520181003`
-  - then applies element `520181004`
-  - then applies element `520181008`
-  - then applies element `520181009`
-  - then applies element `500753055`
+  - then applies element `520181003`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 2 — Attach trail effect*
+  - then applies element `520181004`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Clear effect — Charge 2 dispels Charge 1*
+  - then applies element `520181008`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 2 — Hang bell effect*
+  - then applies element `520181009`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 2 — Attach tail effect*
+  - then applies element `500753055`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive skill switches to tier 2 — Permanent*
 
   | Lv | duration |
   |---|---|
@@ -1021,11 +1021,11 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Self trigger 2 — Apply Charge 3 to self 40s after entering combat*
-  - then applies element `520181011`
-  - then applies element `520181012`
-  - then applies element `520181013`
-  - then applies element `520181014`
-  - then applies element `500753056`
+  - then applies element `520181011`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 3 — Attach trail effect*
+  - then applies element `520181012`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Clear effect — Charge 3 dispels Charge 2*
+  - then applies element `520181013`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 3 — Hang bell effect*
+  - then applies element `520181014`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 3 — Attach tail effect*
+  - then applies element `500753056`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive skill switches to tier 3 — Permanent*
 
   | Lv | duration |
   |---|---|
@@ -1334,11 +1334,11 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Self trigger 1 — Apply Charge 2 to self 20s after entering combat*
-  - then applies element `520181003`
-  - then applies element `520181004`
-  - then applies element `520181008`
-  - then applies element `520181009`
-  - then applies element `500753055`
+  - then applies element `520181003`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 2 — Attach trail effect*
+  - then applies element `520181004`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Clear effect — Charge 2 dispels Charge 1*
+  - then applies element `520181008`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 2 — Hang bell effect*
+  - then applies element `520181009`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 2 — Attach tail effect*
+  - then applies element `500753055`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive skill switches to tier 2 — Permanent*
 
   duration: 1
 
@@ -1440,11 +1440,11 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Self trigger 2 — Apply Charge 3 to self 40s after entering combat*
-  - then applies element `520181011`
-  - then applies element `520181012`
-  - then applies element `520181013`
-  - then applies element `520181014`
-  - then applies element `500753056`
+  - then applies element `520181011`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 3 — Attach trail effect*
+  - then applies element `520181012`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Clear effect — Charge 3 dispels Charge 2*
+  - then applies element `520181013`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 3 — Hang bell effect*
+  - then applies element `520181014`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 3 — Attach tail effect*
+  - then applies element `500753056`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive skill switches to tier 3 — Permanent*
 
   duration: 1
 

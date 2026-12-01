@@ -161,8 +161,8 @@ On first deployment, increases own CRIT Rate and CRIT DMG.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Thunderfeather Beast trait trigger*
-  - then applies element `510216802`
-  - then applies element `510216803`
+  - then applies element `510216802`: **CRI flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Crit increase 15%*
+  - then applies element `510216803`: **CRI_DMG flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Crit damage increase 50%*
 
   duration: 1
 

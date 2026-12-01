@@ -120,7 +120,7 @@ Attacks repeatedly while moving forward, dealing Water DMG to enemies in its pat
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Blue Signa - add attack boost to Water characters*
   - condition 10 with param 64
-  - then applies element `500187010`
+  - then applies element `500187010`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Attack buff 2 — Attack increased by [3.20%] for 16s*
 
   duration: 1
 

@@ -553,8 +553,8 @@ Gaining Water Mark increases this Kibo's ATK by 1% and Break Efficiency by 3% fo
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): For each Water mark, ATK and break increase by 10%*
   - condition 13 with param 850
-  - then applies element `510151202`
-  - then applies element `510151203`
+  - then applies element `510151202`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): ATK up 10%*
+  - then applies element `510151203`: **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Break efficiency up 10%*
 
   duration: 1
 

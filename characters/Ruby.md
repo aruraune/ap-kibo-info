@@ -2328,7 +2328,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ruby - ultimate bullets infinite 5s*
-  - then applies element `103002048`
+  - then applies element `103002048`: **Layer Control** · re-apply: coexist (共存) — *Developer note (machine-translated): Inject multiple layers of elements at once, magazine — 12-layer magazine*
 
   | Lv | duration |
   |---|---|
@@ -2449,7 +2449,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ruby - ultimate bullets infinite 10s*
-  - then applies element `103002048`
+  - then applies element `103002048`: **Layer Control** · re-apply: coexist (共存) — *Developer note (machine-translated): Inject multiple layers of elements at once, magazine — 12-layer magazine*
 
   | Lv | duration |
   |---|---|
@@ -2546,7 +2546,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ruby - ultimate bullets infinite 7s*
-  - then applies element `103002048`
+  - then applies element `103002048`: **Layer Control** · re-apply: coexist (共存) — *Developer note (machine-translated): Inject multiple layers of elements at once, magazine — 12-layer magazine*
 
   | Lv | duration |
   |---|---|
@@ -2595,7 +2595,7 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ruby - ultimate bullets infinite 14s*
-  - then applies element `103002048`
+  - then applies element `103002048`: **Layer Control** · re-apply: coexist (共存) — *Developer note (machine-translated): Inject multiple layers of elements at once, magazine — 12-layer magazine*
 
   | Lv | duration |
   |---|---|
@@ -4267,7 +4267,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ruby - Fire Tuning 10s*
   - condition 11 with param 2
-  - then applies element `150`
+  - then applies element `150`: **Stack** · re-apply: stack (叠加) — *Developer note (machine-translated): Fire Attribute Resonance — Self*
 
   duration: 1
 
@@ -4329,7 +4329,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
   *Developer note (machine-translated): Ruby enhanced normal attack buff: remove trigger after losing element*
   - chance roll: formula 1008 `IF(self.ELEMENT_LAYERS[L]<M,G,0)` → `IF(self.ELEMENT_LAYERS[103002047]<1,10000,0)`
   - condition 13 with param 103002047
-  - then applies element `103002242`
+  - then applies element `103002242`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Remove all Strong Attack buffs*
 
   duration: 1
 
@@ -4619,7 +4619,7 @@ Each enhanced Normal Attack grants 1 stack of "Red Hot" and increases own CRIT R
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ruby enhanced normal attack buff: remove trigger*
   - condition 13 with param 103002283
-  - then applies element `103002242`
+  - then applies element `103002242`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Remove all Strong Attack buffs*
 
   duration: 1
 

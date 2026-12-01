@@ -230,7 +230,7 @@ Attacks enemies for Fire DMG. Consumes 1 Fire Mark to deal EX DMG 1 time.
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute resonance DoT damage lasts 6s — Triggers once every 1s*
-  - then applies element `197`
+  - then applies element `197`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Fire attribute echo — 100 stacks DoT damage*
 
   | Lv | duration |
   |---|---|
@@ -734,7 +734,7 @@ After entering combat, increases DEF Penetration by 40% for 16s.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Add trigger to monster*
-  - then applies element `510130601`
+  - then applies element `510130601`: **PERPIERCING flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Priority Fang — Against targets with HP above 70%, defense penetration increased by 30%*
 
   duration: 1
 

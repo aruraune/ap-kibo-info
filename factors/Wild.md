@@ -17,7 +17,7 @@ Increases this Kibo's Kibo Special Skill DMG by 37.5%. Using a Kibo Special Skil
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Skill damage increased by 15%; casting a skill consumes 4% of current HP*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `533812002`
+  - then applies element `533812002`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Consume 4% current HP*
 
   duration: 1
 

@@ -193,7 +193,7 @@ id `50026401` · element Water Attribute
   *Developer note (machine-translated): Triggers when HP is above 80% — Attack up 50%*
   - chance roll: formula 208 `IF(target.CURRENT_HEALTH/target.MAXHP[0]>Z/10000,1,0)` → `IF(target.CURRENT_HEALTH/target.MAXHP[0]>8000/10000,1,0)`
   - condition 13 with param 500026037
-  - then applies element `500264011`
+  - then applies element `500264011`: **ATK +%** · re-apply: coexist (共存) — *Developer note (machine-translated): Attack up 50%*
 
   duration: 1
 

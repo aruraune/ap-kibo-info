@@ -596,8 +596,8 @@ Increases this Kibo's ATK and DEF by 0.6% every 1s, up to 24%. This bonus ends w
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Photosynthesis — Increases ATK and DEF by 0.25% per second, up to 100%, removed when leaving the field.*
   - condition 8 with param 2
-  - then applies element `510140101`
-  - then applies element `510140103`
+  - then applies element `510140101`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Photosynthesis — Increase ATK by 0.25% per second, up to 100%*
+  - then applies element `510140103`: **DEF +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Photosynthesis — Increase DEF by 0.25% per second, up to 100%*
 
   duration: 1
 
@@ -653,7 +653,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Exclusive trait - Golden Abundant Grain - main buff*
-  - then applies element `520184002`
+  - then applies element `520184002`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive trait - Golden Abundant Grain - main control character BUFF*
 
   duration: 1
 
@@ -678,8 +678,8 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
   *Developer note (machine-translated): Passive - Golden Abundant Grain - main control character damage taken trigger*
   - chance roll: formula 274 `IF(self.CURRENT_HEALTH<Z,1,0)` → `IF(self.CURRENT_HEALTH<11,1,0)`
   - condition 8 with param 22
-  - then applies element `520184005`
-  - then applies element `520184011`
+  - then applies element `520184005`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive trait - Golden Abundant Grain - recovery BUFF*
+  - then applies element `520184011`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Passive - Golden Abundant Grain - remove main control character total BUFF*
 
   duration: 1
 
@@ -702,7 +702,7 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive - Golden Abundant Grain - continuous heal trigger*
-  - then applies element `520184008`
+  - then applies element `520184008`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Passive - Golden Abundant Grain - Healing effect*
 
   duration: 1
 
@@ -777,9 +777,9 @@ When its partner is downed, revives them and restores HP equal to 30% of this Ki
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive - Golden Abundant Grain - main control character damage taken trigger*
   - chance roll: formula 211 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<25/10000,1,0)`
-  - then applies element `510162505`
-  - then applies element `510162504`
-  - then applies element `510162507`
+  - then applies element `510162505`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive trait - Golden Abundant Grain - recovery BUFF*
+  - then applies element `510162504`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Passive - Golden Abundant Grain - add again after main control character cooldown ends*
+  - then applies element `510162507`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Passive - Golden Abundant Grain - remove main control character total BUFF*
 
   duration: 1
 

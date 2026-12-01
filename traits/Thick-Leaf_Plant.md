@@ -17,8 +17,8 @@ After using a Kibo Special Skill, recovers 14% of this Kibo's Max HP and increas
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Large-leaf plant — When dealing damage, ignore 50% of the opponent's Wood resistance;*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510121902`
-  - then applies element `510121903`
+  - then applies element `510121902`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): ATK increased 20% for 6s;*
+  - then applies element `510121903`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Restore 20% max HP*
 
   duration: 1
 

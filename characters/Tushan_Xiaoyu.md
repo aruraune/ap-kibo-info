@@ -1330,7 +1330,7 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): 4th string: per-second trigger — new*
-  - then applies element `101010217`
+  - then applies element `101010217`: **Sp** · re-apply: coexist (共存) — *Developer note (machine-translated): 4th string: trigger restores energy — new*
 
   | Lv | duration |
   |---|---|

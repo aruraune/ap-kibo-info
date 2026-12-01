@@ -433,8 +433,8 @@ When using a Kibo Special Skill, has a 20% chance to gain "Remarkable Intellect"
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trigger*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510164207`
-  - then applies element `510164205`
+  - then applies element `510164207`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Super Luck adds triggers to self and partner — Add integration buff at start*
+  - then applies element `510164205`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Super Luck - Super Wisdom — Super Wisdom tells me to use Super Power*
 
   duration: 1
 

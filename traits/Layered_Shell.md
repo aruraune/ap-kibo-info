@@ -44,7 +44,7 @@ While above 80% HP, reduces DMG Taken by 60%.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Buff Repeat Add Tool — When HP is above 80%, Damage Reduction increased by 200%.*
   - chance roll: formula 222 `IF(self.CURRENT_HEALTH/self.MAXHP[0]>Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]>8000/10000,1,0)`
-  - then applies element `510110901`
+  - then applies element `510110901`: **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Layered Keratin — When HP is above 80%, Damage Reduction increased by 200%.*
 
   duration: 1
 
@@ -57,7 +57,7 @@ While above 80% HP, reduces DMG Taken by 60%.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Buff Remove Tool — When HP is above 80%, Damage Reduction increased by 200%.*
   - chance roll: formula 211 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<8000/10000,1,0)`
-  - then applies element `510110904`
+  - then applies element `510110904`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): When HP is above 80%, damage reduction increased by 200%.*
 
   duration: 1
 

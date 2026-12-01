@@ -118,7 +118,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*
-  - then applies element `510202468`
+  - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
   duration: 1
 
@@ -143,7 +143,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger 2*
-  - then applies element `510202463`
+  - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
   duration: 1
 
@@ -168,7 +168,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Jingjingying - Add trigger on entry*
-  - then applies element `510203676`
+  - then applies element `510203676`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Jingjingying - HP recovery trigger*
 
   duration: 1
 
@@ -181,7 +181,7 @@ After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuousl
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Jingjingying - HP recovery trigger*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510203675`
+  - then applies element `510203675`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Sparklefly - Passive HP Regen*
 
   duration: 1
 

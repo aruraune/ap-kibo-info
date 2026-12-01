@@ -18,7 +18,7 @@ Each time this Kibo deals DMG, increases its Break Efficiency by an additional 3
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ice Shatter — Each time damage is dealt, stack 10% break; stacks up to 5 times;*
-  - then applies element `536027002`
+  - then applies element `536027002`: **WDM_TAG_HEAVYATTACK flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Each time damage is dealt, stack 3% break; max 5 stacks;*
 
   duration: 1
 

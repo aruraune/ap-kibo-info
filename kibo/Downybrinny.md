@@ -270,8 +270,8 @@ Fires a homing radiant star at enemies, dealing Light DMG. After every 6 uses of
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Light Bullet - Trigger*
   - condition 5 with param 508029
-  - then applies element `508028002`
-  - then applies element `508028003`
+  - then applies element `508028002`: **Switch Skill Index** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Whirlwind Bullet - switch sub-skill*
+  - then applies element `508028003`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Clear trigger*
 
   | Lv | duration |
   |---|---|
@@ -710,7 +710,7 @@ Each time its Kibo Special Skill deals DMG, increases this Kibo's ATK by 0.8% fo
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight Convergence - Trigger 1 — Trigger before ultimate*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `520201004`
+  - then applies element `520201004`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Starlight Convergence - effect*
 
   duration: 1
 

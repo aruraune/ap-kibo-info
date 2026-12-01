@@ -480,8 +480,8 @@ After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dea
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dark Matter — After using a special skill, self and partner gain minor Dark damage boost.*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510131202`
-  - then applies element `510131202`
+  - then applies element `510131202`: **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Self and partner gain 10% Dark damage boost for 15s.*
+  - then applies element `510131202`: **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Self and partner gain 10% Dark damage boost for 15s.*
 
   duration: 1
 

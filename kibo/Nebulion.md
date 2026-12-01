@@ -387,7 +387,7 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Gathering Stars - What Trigger on Hit*
   - condition 2 with param 509002304
-  - then applies element `509002303`
+  - then applies element `509002303`: **Trigger** · re-apply: block (阻挡) — *Developer note (machine-translated): [Final] Gathering Stars - Trigger - Shadow Gate*
 
   | Lv | duration |
   |---|---|
@@ -406,8 +406,8 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Gathering Stars - Trigger - Shadow Gate*
   - condition 5 with param 509023
-  - then applies element `509002302`
-  - then applies element `509002301`
+  - then applies element `509002302`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Gathering Stars - Clear Trigger - Shadow Gate*
+  - then applies element `509002301`: **Switch Skill Index** · re-apply: block (阻挡) — *Developer note (machine-translated): [Final] Gathering Stars - Switch Sub-skill - Shadow Gate*
 
   | Lv | duration |
   |---|---|
@@ -508,8 +508,8 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Gathering Stars - Trigger - Charging Dark Star*
   - condition 5 with param 509023
-  - then applies element `509002305`
-  - then applies element `509002306`
+  - then applies element `509002305`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Gathering Stars - Clear Trigger - Charging Dark Star*
+  - then applies element `509002306`: **Switch Skill Index** · re-apply: block (阻挡) — *Developer note (machine-translated): [Final] Gathering Stars - Switch Sub-skill - Charging Dark Star*
 
   | Lv | duration |
   |---|---|
@@ -949,7 +949,7 @@ After using a Kibo Special Skill, has a 20% chance to inflict a random effect fr
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Chaos Nebula — After casting a special skill, there is a 20% chance to randomly apply 1 of the following effects: Poison, Burn, Bleed, Freeze, Paralysis.*
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>8000,1,0)` = **19.99%** chance
-  - then applies element `510160402`
+  - then applies element `510160402`: **Conditional Selection** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Select Element*
 
   duration: 1
 
@@ -989,8 +989,8 @@ After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dea
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Dark Matter — After using a special skill, self and partner gain minor Dark damage boost.*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510131202`
-  - then applies element `510131202`
+  - then applies element `510131202`: **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Self and partner gain 10% Dark damage boost for 15s.*
+  - then applies element `510131202`: **DARK_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Self and partner gain 10% Dark damage boost for 15s.*
 
   duration: 1
 

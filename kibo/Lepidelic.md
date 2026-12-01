@@ -187,7 +187,7 @@ Increases its Wind partner's EX Power and deals Wind DMG to enemies.
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Lepidelic-healing trigger — Periodically restore ally HP*
-  - then applies element `500045037`
+  - then applies element `500045037`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated):  — 5% max HP*
 
   | Lv | duration |
   |---|---|
@@ -291,8 +291,8 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Whirlwind Bomb - Trigger*
   - condition 5 with param 504062
-  - then applies element `50406201`
-  - then applies element `50406206`
+  - then applies element `50406201`: **Switch Skill Index** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Whirlwind Bullet - switch sub-skill*
+  - then applies element `50406206`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Clear trigger*
 
   | Lv | duration |
   |---|---|
@@ -612,8 +612,8 @@ After using a Kibo Special Skill, increases ATK for this Kibo and partner by 1.7
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Active Phosphor Powder — After casting a skill, Kibo and partner character ATK increases by 2%, stacking up to 6 times, lasting 30s.*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510160102`
-  - then applies element `510160102`
+  - then applies element `510160102`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Kibo and partner character attack increased by 2%, stacks up to 6 times, lasts 30s.*
+  - then applies element `510160102`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Kibo and partner character attack increased by 2%, stacks up to 6 times, lasts 30s.*
 
   duration: 1
 

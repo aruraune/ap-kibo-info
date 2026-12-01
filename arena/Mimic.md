@@ -146,8 +146,8 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mist - stack trigger — 5 - stun*
   - condition 2 with param 500602025
-  - then applies element `500602023`
-  - then applies element `500213016`
+  - then applies element `500602023`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Mist - Burst Damage — 143%*
+  - then applies element `500213016`: **Control** · re-apply: coexist (共存) — *Developer note (machine-translated): Gururu - stun - 5s*
 
   duration: 1
 
@@ -173,7 +173,7 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mist - stack trigger — 4-5 stacks*
   - condition 2 with param 500602026
-  - then applies element `500602025`
+  - then applies element `500602025`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - 5-stack mark*
 
   duration: 1
 
@@ -251,7 +251,7 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mist - stack trigger — 3-4 stacks*
   - condition 2 with param 500602027
-  - then applies element `500602026`
+  - then applies element `500602026`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - 4-stack mark*
 
   duration: 1
 
@@ -264,7 +264,7 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mist - stack trigger — 2-3 stacks*
   - condition 2 with param 500602028
-  - then applies element `500602027`
+  - then applies element `500602027`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - 3-stack mark*
 
   duration: 1
 
@@ -277,7 +277,7 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mist - stack trigger — 1-2 stacks*
   - condition 2 with param 500602029
-  - then applies element `500602028`
+  - then applies element `500602028`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - 2-stack mark*
 
   duration: 1
 
@@ -290,7 +290,7 @@ Breathes mist ahead. Enemies inside take continuous Dark DMG and increased Dark 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mist - stack trigger — 0-1 stacks*
   - condition 2 with param 500602020
-  - then applies element `500602029`
+  - then applies element `500602029`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Mist - 1-stack mark*
 
   duration: 1
 
@@ -314,8 +314,8 @@ While on-field, increases the DEF of allied Kibo on the field. When near death, 
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Mimic - death trigger — All allied Kibo recover 200 energy*
-  - then applies element `510602014`
-  - then applies element `510602014`
+  - then applies element `510602014`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Mimic - Energy on Death — Immediately gain 200 energy*
+  - then applies element `510602014`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Mimic - Energy on Death — Immediately gain 200 energy*
 
   duration: 1
 

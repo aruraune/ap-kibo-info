@@ -138,7 +138,7 @@ Attacks enemies, dealing Lightning DMG to nearby enemies. Consumes 1 Lightning M
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Lightning element - universal paralysis buff - trigger*
-  - then applies element `600071`
+  - then applies element `600071`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Final] Lightning element - universal paralysis buff - interrupt effect*
 
   | Lv | duration |
   |---|---|
@@ -325,8 +325,8 @@ Launches small Thunder Balls in quick succession over 2 volleys, dealing Lightni
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Count Trigger*
   - condition 5 with param 507082
-  - then applies element `50708202`
-  - then applies element `50708203`
+  - then applies element `50708202`: **Switch Skill Index** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Switch Sub-skill*
+  - then applies element `50708203`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Floating Cannon - Electric Rapid Fire - Clear Trigger*
 
   | Lv | duration |
   |---|---|
@@ -588,8 +588,8 @@ Increases this Kibo's and partner Energy recovery rate by 12%.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trigger*
-  - then applies element `510130201`
-  - then applies element `510130201`
+  - then applies element `510130201`: **SPGETUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*
+  - then applies element `510130201`: **SPGETUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Energy recovery boost of self and partner character increased by 12%.*
 
   duration: 1
 

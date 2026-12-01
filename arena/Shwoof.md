@@ -130,7 +130,7 @@ Attacks in succession, dealing Earth DMG and inflicting "Feast" for 10s. "Feast"
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Maefon adds a trigger to the enemy for healing*
-  - then applies element `500599014`
+  - then applies element `500599014`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Heal on death*
 
   duration: 1
 
@@ -229,7 +229,7 @@ Reduces this Kibo's DEF and increases this Kibo's ATK. Continuously restores thi
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*
-  - then applies element `510202468`
+  - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
   duration: 1
 
@@ -254,7 +254,7 @@ Reduces this Kibo's DEF and increases this Kibo's ATK. Continuously restores thi
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger 2*
-  - then applies element `510202463`
+  - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
   duration: 1
 

@@ -19,7 +19,7 @@ When this Kibo heals with its Kibo Special Skill, increases its Healing Bonus by
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Heal - Overflow III — When a skill heals, additionally heal for 1.2x% of the healing effect*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `532088001`
+  - then applies element `532088001`: **SHOOT_HEALUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Heal - Overflow III — [Class Factor] When a skill heals, additionally apply 1.2x% healing effect;*
 
   duration: 1
 

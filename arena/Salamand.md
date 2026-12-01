@@ -59,7 +59,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 - **Trigger** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn - Damage Trigger — Triggers every 0.5s*
-  - then applies element `51000108`
+  - then applies element `51000108`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
   duration: 1
 
@@ -279,7 +279,7 @@ Reduces this Kibo's DEF and increases DMG dealt by its Kibo Special Skill.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Max passive stacks display trigger*
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[500058011]>2,10000,0)`
-  - then applies element `510200585`
+  - then applies element `510200585`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Flame Plume Dragon - max passive stacks display*
 
   duration: 1
 

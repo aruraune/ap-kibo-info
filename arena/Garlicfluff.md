@@ -152,7 +152,7 @@ While on-field, periodically restores Deployment Cost.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Garlic Ball - While on field, recover Action Points every 12s*
-  - then applies element `510208973`
+  - then applies element `510208973`: **Change Ki Bo Versus Cost** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Garlic Ball - Recover Action Points — Immediately gain 1 COST*
 
   duration: 1
 

@@ -375,7 +375,7 @@ Fires 2 Ghostfire Orbs at the enemy, dealing Dark DMG and inflicting "Will-o'-th
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Curse - (Pet) Will-o'-Wisp - trigger — Triggers once every 1s for 6s, dealing extra damage at the end*
-  - then applies element `509002151`
+  - then applies element `509002151`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Curse - (pet) Will-o'-Wisp - damage per-tick damage — Caster's 10% ATK*
 
   | Lv | duration |
   |---|---|
@@ -656,7 +656,7 @@ Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Strong acid body fluid — When dealing damage, 30% chance to apply Corrosion to the target, reducing the target's toughness by 100% of your own toughness-break value per second, lasting 10s, stackable up to 5 layers.*
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>7000,1,0)` = **29.99%** chance
-  - then applies element `14004`
+  - then applies element `14004`: **Dot Damage** · re-apply: block (阻挡) — *Developer note (machine-translated): Dot damage generic curse*
 
   duration: 1
 

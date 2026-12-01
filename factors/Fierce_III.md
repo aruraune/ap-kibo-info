@@ -19,7 +19,7 @@ When this Kibo uses its Kibo Special Skill, increases its ATK by 20% for 8s.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK - Chain Rend III — When casting a skill, ATK increases by 25% for 8s*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `532052002`
+  - then applies element `532052002`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): ATK increased by 25% for 8s*
 
   duration: 1
 

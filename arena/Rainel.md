@@ -74,7 +74,7 @@ Restores HP to allied Kibo on the field, then changes the weather to "Rain". "Ra
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] triggers once every 2s — Restore HP*
-  - then applies element `500003012`
+  - then applies element `500003012`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Rising Spring Surge - Regen — 2% Max HP*
 
   duration: 1
 
@@ -163,7 +163,7 @@ While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*
-  - then applies element `510202468`
+  - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
   duration: 1
 
@@ -188,7 +188,7 @@ While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger 2*
-  - then applies element `510202463`
+  - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
   duration: 1
 

@@ -155,9 +155,9 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Ironmane Overlord - Wild Burst - triggers when HP below 50% — Gain a shield, extra crit rate increase, and damage reduction increase*
   - chance roll: formula 211 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<5000/10000,1,0)`
-  - then applies element `510202313`
-  - then applies element `510202314`
-  - then applies element `510202315`
+  - then applies element `510202313`: **Shield** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Ironmane Overlord-Triggers shield when HP below 50% — 10% shield*
+  - then applies element `510202314`: **CRI flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Ironmane Overlord-Extra crit when HP below 50% — 5%*
+  - then applies element `510202315`: **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Ironmane Overlord-Extra damage reduction when HP below 50% — 5%*
 
   duration: 1
 
@@ -231,7 +231,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*
-  - then applies element `510202468`
+  - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
   duration: 1
 
@@ -256,7 +256,7 @@ Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shie
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger 2*
-  - then applies element `510202463`
+  - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
   duration: 1
 

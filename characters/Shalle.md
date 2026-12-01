@@ -888,7 +888,7 @@ id `10900213` · JP 永世の槍 · internal 夏儿 - 大招
   *Developer note (machine-translated): Trigger - ultimate consumes 3 stacks of Resonance — Refund 1 stack of Light*
   - condition 8 with param 46
   - condition 11 with param 4
-  - then applies element `950`
+  - then applies element `950`: **Stack** · re-apply: stack (叠加) — *Developer note (machine-translated): Light Attribute Resonance — Self*
 
   | Lv | duration |
   |---|---|

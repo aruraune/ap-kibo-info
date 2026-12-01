@@ -455,7 +455,7 @@ Conjures a shower of ice spears above the target location. They explode on landi
   *Developer note (machine-translated): [Final] Ice Attribute Generic - Trigger on detecting Freeze ailment accumulation stacks*
   - condition 7 with param 50300001
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[50300001]>9,10000,0)`
-  - then applies element `50300003`
+  - then applies element `50300003`: **Buff** · re-apply: mutually exclusive (互斥) — *Developer note (machine-translated): [Final] Ice Attribute Generic - Freeze buff - 3s - has floating text — Encapsulate buff icon, Freeze ailment cleanse, Freeze control effect*
 
   | Lv | duration |
   |---|---|
@@ -774,8 +774,8 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): On entry, ATK increased by 30% for 5s.*
-  - then applies element `510151401`
-  - then applies element `510151402`
+  - then applies element `510151401`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*
+  - then applies element `510151402`: **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Phantom — On entry, toughness break increased by 30% for 5s.*
 
   duration: 1
 

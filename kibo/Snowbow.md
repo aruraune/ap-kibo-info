@@ -652,8 +652,8 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): On entry, ATK increased by 30% for 5s.*
-  - then applies element `510151401`
-  - then applies element `510151402`
+  - then applies element `510151401`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*
+  - then applies element `510151402`: **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Phantom — On entry, toughness break increased by 30% for 5s.*
 
   duration: 1
 

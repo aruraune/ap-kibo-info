@@ -181,7 +181,7 @@ Continuously pulls in enemies, dealing Wind DMG. On hit, gains "Wind Dance". "Wi
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trigger*
   - condition 13 with param 500306001
-  - then applies element `500306010`
+  - then applies element `500306010`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Hit grants attack boost*
 
   | Lv | duration |
   |---|---|
@@ -672,7 +672,7 @@ Gaining a Mark restores 1 Energy to this Kibo.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Soul Burn — When obtaining a mark, own energy increases by 5*
   - condition 8 with param 41
-  - then applies element `510150202`
+  - then applies element `510150202`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Restore 5 energy*
 
   duration: 1
 
@@ -713,7 +713,7 @@ Critical hits inflict "Laceration" on enemies, dealing Non-elemental DMG equal t
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Blade Tail — On crit, apply Bleed to the target, dealing 20% of ATK as non-elemental true damage, lasting 15s, stacking up to 3 times;*
-  - then applies element `14003`
+  - then applies element `14003`: **Dot Damage** · re-apply: stack (叠加) — *Developer note (machine-translated): Dot Damage Universal Bleed*
 
   duration: 1
 

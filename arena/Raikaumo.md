@@ -208,7 +208,7 @@ Increases this Kibo's Max HP. Increases this Kibo's CRIT Rate each time it takes
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Raikaumo - on hit trigger — Each stack adds 2% crit*
-  - then applies element `510200823`
+  - then applies element `510200823`: **CRI flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Thunder Crown - Crit rate increased 2%*
 
   duration: 1
 

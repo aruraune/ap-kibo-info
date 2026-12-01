@@ -17,7 +17,7 @@ Per 1 Mark, increases this Kibo's CRIT DMG by 2.2% (max 10 stacks).
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Spectral Sword — For each mark, own crit damage increases by 10%*
   - condition 8 with param 2
-  - then applies element `510161602`
+  - then applies element `510161602`: **CRI_DMG flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Spectral Sword — For each mark, own crit damage increases by 10%*
 
   duration: 1
 

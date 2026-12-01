@@ -20,7 +20,7 @@ This Kibo gains 6 Energy every 20s.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Support - Energy Focus II — Every 20s, gain 7 energy*
-  - then applies element `532078002`
+  - then applies element `532078002`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Gain 7 energy*
 
   duration: 1
 

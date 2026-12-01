@@ -154,7 +154,7 @@ Attacks enemies for Fire DMG and increases Fire allies' EX Power.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Fire Attribute allies gain buff*
   - condition 10 with param 2
-  - then applies element `500138008`
+  - then applies element `500138008`: **MASTERY +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Final] Increases ultra-limit strength (percentage of HP)*
 
   | Lv | duration |
   |---|---|
@@ -562,8 +562,8 @@ Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, 
   *Developer note (machine-translated): Charging Crystal — Each time a Kibo skill is used, increase Overlimit Intensity by 2.5%, up to a maximum of 25%.*
   - condition 11 with param 13
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510130402`
-  - then applies element `510130402`
+  - then applies element `510130402`: **MASTERY +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Increases ultra-limit crit strength by 2.5%, up to a maximum of 25%*
+  - then applies element `510130402`: **MASTERY +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Increases ultra-limit crit strength by 2.5%, up to a maximum of 25%*
 
   duration: 1
 

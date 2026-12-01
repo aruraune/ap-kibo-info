@@ -93,7 +93,7 @@ Grants allied Kibo on the field effects that continuously restore HP and Energy.
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Popoty Guard Buff - Heal Trigger*
-  - then applies element `500357005`
+  - then applies element `500357005`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Popoty Guard buff - recovery*
 
   duration: 1
 
@@ -120,7 +120,7 @@ Grants allied Kibo on the field effects that continuously restore HP and Energy.
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Popoty Guard Buff - Energy Restore Trigger*
-  - then applies element `500357008`
+  - then applies element `500357008`: **Sp** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Popoty Guard buff - energy regen*
 
   duration: 1
 

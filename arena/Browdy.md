@@ -141,7 +141,7 @@ Using a Special Skill shields and heals allied Kibo on the field and grants them
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*
-  - then applies element `510202468`
+  - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
   duration: 1
 
@@ -166,7 +166,7 @@ Using a Special Skill shields and heals allied Kibo on the field and grants them
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger 2*
-  - then applies element `510202463`
+  - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
   duration: 1
 
@@ -192,9 +192,9 @@ Using a Special Skill shields and heals allied Kibo on the field and grants them
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Forest Deer - Ultimate Cast Trigger — Shield + Continuous Healing*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510202095`
-  - then applies element `510202093`
-  - then applies element `510202094`
+  - then applies element `510202095`: **SPR_SEC_BACK flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Forest Deer - Increase backline energy regen*
+  - then applies element `510202093`: **Shield** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Forest Deer - Trait - Ultimate triggers shield — 5% max HP*
+  - then applies element `510202094`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Forest Deer - Continuous Healing Trigger — 1% max HP per second*
 
   duration: 1
 
@@ -238,7 +238,7 @@ Using a Special Skill shields and heals allied Kibo on the field and grants them
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Forest Deer - Continuous Healing Trigger — 1% max HP per second*
-  - then applies element `510202092`
+  - then applies element `510202092`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Forest Deer - Recovery — Restore 1% max HP*
 
   duration: 1
 

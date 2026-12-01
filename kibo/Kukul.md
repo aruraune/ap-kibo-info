@@ -179,7 +179,7 @@ Continuously pulls in enemies, dealing Wind DMG. On hit, gains "Wind Dance". "Wi
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trigger*
   - condition 13 with param 500305001
-  - then applies element `500305010`
+  - then applies element `500305010`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Hit grants attack boost*
 
   | Lv | duration |
   |---|---|
@@ -373,8 +373,8 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Whirlwind Bomb - Trigger*
   - condition 5 with param 504062
-  - then applies element `50406201`
-  - then applies element `50406206`
+  - then applies element `50406201`: **Switch Skill Index** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Whirlwind Bullet - switch sub-skill*
+  - then applies element `50406206`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Clear trigger*
 
   | Lv | duration |
   |---|---|
@@ -688,7 +688,7 @@ Gaining a Mark restores 1 Energy to this Kibo.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Soul Burn — When obtaining a mark, own energy increases by 5*
   - condition 8 with param 41
-  - then applies element `510150202`
+  - then applies element `510150202`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Restore 5 energy*
 
   duration: 1
 

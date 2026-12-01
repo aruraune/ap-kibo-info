@@ -16,7 +16,7 @@ Critical hits inflict "Laceration" on enemies, dealing Non-elemental DMG equal t
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Blade Tail — On crit, apply Bleed to the target, dealing 20% of ATK as non-elemental true damage, lasting 15s, stacking up to 3 times;*
-  - then applies element `14003`
+  - then applies element `14003`: **Dot Damage** · re-apply: stack (叠加) — *Developer note (machine-translated): Dot Damage Universal Bleed*
 
   duration: 1
 

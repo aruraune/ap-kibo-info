@@ -18,8 +18,8 @@ Increases the Wind DMG of this Kibo and its partner by 20%.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Increases the Wind attribute and movement speed of self and partner*
-  - then applies element `536017001`
-  - then applies element `536017001`
+  - then applies element `536017001`: **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Wind Spirit Haste — Wind damage of self and partner +10%*
+  - then applies element `536017001`: **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Wind Spirit Haste — Wind damage of self and partner +10%*
 
   duration: 1
 

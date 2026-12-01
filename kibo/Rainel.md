@@ -566,8 +566,8 @@ Every 20s, removes 1 damage-over-time effect each from this Kibo and partner.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fluid creature — Every 20s, remove 1 negative effect from self and partner.*
-  - then applies element `510140402`
-  - then applies element `510140402`
+  - then applies element `510140402`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Dispel — Dispel all current Debuffs on self*
+  - then applies element `510140402`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Dispel — Dispel all current Debuffs on self*
 
   duration: 1
 

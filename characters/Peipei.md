@@ -341,7 +341,7 @@ id `10100812` · JP 陰陽巡気 · internal 佩佩_炎舞
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): E Skill Buff trigger action removed — Action*
   - condition 7 with param 101008038
-  - then applies element `101008193`
+  - then applies element `101008193`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Clear Skill Switch Buff*
 
   | Lv | duration |
   |---|---|
@@ -394,7 +394,7 @@ id `10100812` · JP 陰陽巡気 · internal 佩佩_炎舞
   *Developer note (machine-translated): E Skill Buff trigger state removed — Time*
   - condition 13 with param 101008038
   - condition 18 with param 0
-  - then applies element `101008193`
+  - then applies element `101008193`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Clear Skill Switch Buff*
 
   | Lv | duration |
   |---|---|
@@ -886,7 +886,7 @@ id `10100813` · JP ペイペイ大気弾 · internal 佩佩_天登
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): E Skill Buff trigger action removed — Action*
   - condition 7 with param 101008038
-  - then applies element `101008193`
+  - then applies element `101008193`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Clear Skill Switch Buff*
 
   | Lv | duration |
   |---|---|
@@ -939,7 +939,7 @@ id `10100813` · JP ペイペイ大気弾 · internal 佩佩_天登
   *Developer note (machine-translated): E Skill Buff trigger state removed — Time*
   - condition 13 with param 101008038
   - condition 18 with param 0
-  - then applies element `101008193`
+  - then applies element `101008193`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Clear Skill Switch Buff*
 
   | Lv | duration |
   |---|---|
@@ -1831,7 +1831,7 @@ id `10100821` · JP 侠佩掌 · internal 佩佩_猛攻
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): E Skill Buff trigger action removed — Action*
   - condition 7 with param 101008038
-  - then applies element `101008193`
+  - then applies element `101008193`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Clear Skill Switch Buff*
 
   | Lv | duration |
   |---|---|
@@ -1884,7 +1884,7 @@ id `10100821` · JP 侠佩掌 · internal 佩佩_猛攻
   *Developer note (machine-translated): E Skill Buff trigger state removed — Time*
   - condition 13 with param 101008038
   - condition 18 with param 0
-  - then applies element `101008193`
+  - then applies element `101008193`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Clear Skill Switch Buff*
 
   | Lv | duration |
   |---|---|

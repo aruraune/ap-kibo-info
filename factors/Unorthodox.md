@@ -24,7 +24,7 @@ Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% c
   *Developer note (machine-translated): After casting a special skill, 3% chance to immediately reset the Kibo skill cooldown*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>0,1,0)` = **99.99%** chance
-  - then applies element `533810002`
+  - then applies element `533810002`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Factor effect - character ultimate - remaining cooldown % - X — Flash*
 
   duration: 1
 

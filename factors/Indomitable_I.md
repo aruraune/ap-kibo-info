@@ -21,7 +21,7 @@ While this Kibo is below 50% HP, increases its Healing Bonus by 20%.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Heal - Critical Healing I — When own HP is below 50%, healing effect increases by 10%*
   - chance roll: formula 211 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<5000/10000,1,0)`
-  - then applies element `532095002`
+  - then applies element `532095002`: **SHOOT_HEALUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): When own HP is below 50%, healing effect increases by 10%*
 
   duration: 1
 

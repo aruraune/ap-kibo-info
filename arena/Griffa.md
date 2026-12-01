@@ -138,9 +138,9 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Windwing Griffin - Relentless Gale - buff trigger*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510200561`
-  - then applies element `510200570`
-  - then applies element `510200562`
+  - then applies element `510200561`: **SHOOT_DMGUP flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Wingriff - Relentless Gale - skill damage increase*
+  - then applies element `510200570`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Windwing Griffon - Ceaseless Gale - Skill energy regen (actual increase)*
+  - then applies element `510200562`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Wingriff - Relentless Gale - skill energy recovery increase (stacks only)*
 
   duration: 1
 
@@ -211,7 +211,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
   *Developer note (machine-translated): [Arena] Windwing Griffin - Relentless Gale - buff max-stack trigger*
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[510200562]>19,10000,0)`
   - condition 13 with param 510200562
-  - then applies element `510200560`
+  - then applies element `510200560`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Windwing Griffin - Relentless Gale - buff max-stack effect*
 
   duration: 1
 
@@ -248,7 +248,7 @@ Gains 1 stack of "Stored Wind" each time a Kibo Special Skill is used. Can stack
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Windwing Griffin - Relentless Gale - 20-stack defense penetration trigger*
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[510200562]>14,10000,0)`
-  - then applies element `510200567`
+  - then applies element `510200567`: **PERPIERCING flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Wingriff - Relentless Gale - defense penetration*
 
   duration: 1
 

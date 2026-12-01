@@ -18,8 +18,8 @@ At the start of battle, increases all allies' CRIT Rate by 5% for 10s.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Support - Crit Boost III — After battle starts, whole team's Crit +5% for 10s*
-  - then applies element `532073002`
-  - then applies element `532073002`
+  - then applies element `532073002`: **CRI flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Whole team crit increases by 5% for 10s*
+  - then applies element `532073002`: **CRI flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Whole team crit increases by 5% for 10s*
 
   duration: 1
 

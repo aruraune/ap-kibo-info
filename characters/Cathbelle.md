@@ -516,7 +516,7 @@ id `11200113` · JP メイドのお見送り · internal 姬瑟贝露_Skill1 必
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): When knocking an enemy into break state (trigger)*
-  - then applies element `112001272`
+  - then applies element `112001272`: **ATK +%** · re-apply: coexist (共存) — *Developer note (machine-translated): ATK boost*
 
   | Lv | duration |
   |---|---|

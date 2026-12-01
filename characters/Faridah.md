@@ -651,7 +651,7 @@ id `11100112` · JP 裂空の刃 · internal 法兰塔_星鸣技
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): (New break) Skill trigger attached to enemy*
   - condition 13 with param 40
-  - then applies element `111001512`
+  - then applies element `111001512`: **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): (New break) Skill - damage taken increased after enemy enters break state*
 
   | Lv | duration |
   |---|---|
@@ -1191,7 +1191,7 @@ id `11100113` · JP 再臨する嵐 · internal 法兰塔_星决技
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Falanta Ultimate - Break Efficiency increases based on the amount of Tuning consumed — Trigger*
   - condition 8 with param 43
-  - then applies element `111001577`
+  - then applies element `111001577`: **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Falanta Ultimate - Break Efficiency increased by 20% — Effect*
 
   | Lv | duration |
   |---|---|
@@ -1585,7 +1585,7 @@ id `11100113` · JP 再臨する嵐 · internal 法兰塔_星决技
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Recover energy when the wind field hits an enemy — Item hits inject element into the character*
   - chance roll: formula 1010 `IF(self.CONFIG_ID=E,1,0)` → `IF(self.CONFIG_ID=480118,1,0)`
-  - then applies element `108002023`
+  - then applies element `108002023`: **Sp** · re-apply: coexist (共存) — *Developer note (machine-translated): Owl recovers 0.8 sp per hit — Recover 0.8*
 
   | Lv | duration |
   |---|---|
@@ -2120,7 +2120,7 @@ When using a follow-up attack, increases the active character's CRIT DMG by 8% (
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Faranta passive effect (trigger)*
   - condition 5 with param 11100105
-  - then applies element `111001054`
+  - then applies element `111001054`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Increase crit damage by 8%*
 
   duration: 1
 
@@ -2157,8 +2157,8 @@ When using a follow-up attack, increases the active character's CRIT DMG by 8% (
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Activates a specific track group based on whether the pursuit buff is present (trigger)*
   - condition 5 with param 11100105
-  - then applies element `111001554`
-  - then applies element `111001557`
+  - then applies element `111001554`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Tuning 1 - reduce pursuit count buff by 1 stack*
+  - then applies element `111001557`: **Conditional Selection** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Activates a specific track group based on whether the pursuit buff is present (branch selection)*
 
   duration: 1
 

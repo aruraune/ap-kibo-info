@@ -30,7 +30,7 @@ At 100% HP, reduces this Kibo's DEF by 75 and increases All Elemental DMG by 40%
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Glass Cannon — Full HP Defense -30, All Element Damage +21.1%*
   - chance roll: formula 225 `IF(self.CURRENT_HEALTH/self.MAXHP[0]=Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]=10000/10000,1,0)`
-  - then applies element `533801002`
+  - then applies element `533801002`: **DEF flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Full HP Defense -30*
 
   duration: 1
 

@@ -32,8 +32,8 @@ Increases all allies' Healing Received by 3.2%.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Heal-Revive III — When HP is below 30%, on-field units gain 1 buff of continuous healing, lasts 5s, restore 3% max HP per second*
   - chance roll: formula 226 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Y/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<3000/10000,1,0)`
-  - then applies element `532094002`
-  - then applies element `532094004`
+  - then applies element `532094002`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note: 宠物触发器*
+  - then applies element `532094004`: **Trigger** · re-apply: overwrite (覆盖) — *Developer note: 角色触发器*
 
   duration: 1
 

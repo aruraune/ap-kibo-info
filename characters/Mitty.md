@@ -362,7 +362,7 @@ id `10800312` · JP 迅風の矢 · internal 滑翔
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive: automatically recovers energy every second*
-  - then applies element `108003164`
+  - then applies element `108003164`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Energy*
 
   | Lv | duration |
   |---|---|

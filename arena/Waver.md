@@ -153,7 +153,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" and creates 1 ring 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Master Waver - trigger — After dealing damage to units with Wet buff, trigger a water ring*
   - condition 7 with param 500004036
-  - then applies element `510200984`
+  - then applies element `510200984`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Water Rock Guard - consume Wet state*
 
   duration: 1
 

@@ -1021,7 +1021,7 @@ When gaining a shield from own Charged Attack, Perfect Guard, or Star Apex Ultim
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Passive skill - When gaining a shield, reduce all-team skill CD by 1s*
   - condition 7 with param 108005428
-  - then applies element `108005180`
+  - then applies element `108005180`: **Sp** · re-apply: coexist (共存) — *Developer note (machine-translated): Reduce skill CD by 1s*
 
   duration: 1
 
@@ -1049,7 +1049,7 @@ When gaining a shield from own Charged Attack, Perfect Guard, or Star Apex Ultim
   - chance roll: formula 107215 `IF(source.HERO_GRADE<L,1,0)` → `IF(source.HERO_GRADE<6,1,0)`
   - condition 11 with param 8
   - chance roll: formula 107216 `IF(sourceplayer.ELEMENT_LAYERS[M]+sourceplayer.ELEMENT_LAYERS[N]+sourceplayer.ELEMENT_LAYERS[O]+sourceplayer.ELEMENT_LAYERS[P]>=1,1,0)` → `IF(sourceplayer.ELEMENT_LAYERS[108005151]+sourceplayer.ELEMENT_LAYERS[108005401]+sourceplayer.ELEMENT_LAYERS[108005160]+sourceplayer.ELEMENT_LAYERS[108005402]>=1,1,0)`
-  - then applies element `108005440`
+  - then applies element `108005440`: **Track Group Select** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Track group selection*
 
   duration: 1
 
@@ -1075,7 +1075,7 @@ When gaining a shield from own Charged Attack, Perfect Guard, or Star Apex Ultim
   - chance roll: formula 107214 `IF(source.HERO_GRADE>=L,1,0)` → `IF(source.HERO_GRADE>=6,1,0)`
   - condition 11 with param 8
   - chance roll: formula 107216 `IF(sourceplayer.ELEMENT_LAYERS[M]+sourceplayer.ELEMENT_LAYERS[N]+sourceplayer.ELEMENT_LAYERS[O]+sourceplayer.ELEMENT_LAYERS[P]>=1,1,0)` → `IF(sourceplayer.ELEMENT_LAYERS[108005151]+sourceplayer.ELEMENT_LAYERS[108005401]+sourceplayer.ELEMENT_LAYERS[108005160]+sourceplayer.ELEMENT_LAYERS[108005402]>=1,1,0)`
-  - then applies element `108005442`
+  - then applies element `108005442`: **Track Group Select** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Track group selection*
 
   duration: 1
 

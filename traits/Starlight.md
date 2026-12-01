@@ -38,9 +38,9 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Self trigger 1 — Apply Charge 2 to self 20s after entering combat*
-  - then applies element `520180003`
-  - then applies element `520180006`
-  - then applies element `500117007`
+  - then applies element `520180003`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 2 — Hang bell effect*
+  - then applies element `520180006`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Clear effect — Charge 2 dispels Charge 1*
+  - then applies element `500117007`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive skill switches to tier 2 — Permanent*
 
   duration: 1
 
@@ -87,9 +87,9 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Starlight - Self trigger 2 — Apply Charge 3 to self 40s after entering combat*
-  - then applies element `520180004`
-  - then applies element `520180007`
-  - then applies element `500117008`
+  - then applies element `520180004`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Charge 3 — Hang bell effect*
+  - then applies element `520180007`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Starlight - Clear effect — Charge 3 dispels Charge 2*
+  - then applies element `500117008`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive skill switches to tier 3 — Permanent*
 
   duration: 1
 

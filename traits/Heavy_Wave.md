@@ -16,10 +16,10 @@ Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% fo
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Rippling Waves — Each time damage is dealt, increases the whole team's Water and Ice DMG by 0.25%, up to 25%.*
-  - then applies element `510160702`
-  - then applies element `510160702`
-  - then applies element `510160703`
-  - then applies element `510160703`
+  - then applies element `510160702`: **SHOOT_DMGUP flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Water-attribute allies' damage increased — 0.7%, max 7%*
+  - then applies element `510160702`: **SHOOT_DMGUP flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Water-attribute allies' damage increased — 0.7%, max 7%*
+  - then applies element `510160703`: **SHOOT_DMGUP flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Light-attribute allies' damage increased — 0.7%, max 7%*
+  - then applies element `510160703`: **SHOOT_DMGUP flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Light-attribute allies' damage increased — 0.7%, max 7%*
 
   duration: 1
 

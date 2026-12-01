@@ -161,7 +161,7 @@ Attacks enemies for Fire DMG. Consumes 1 Fire Mark to also deal EX DMG.
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Fire attribute resonance DoT damage lasts 6s — Triggers once every 1s*
-  - then applies element `197`
+  - then applies element `197`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Fire attribute echo — 100 stacks DoT damage*
 
   | Lv | duration |
   |---|---|

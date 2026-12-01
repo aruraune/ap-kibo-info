@@ -17,7 +17,7 @@ Taking damage over time increases this Kibo's ATK by 10% for 15s.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Mysterious Space trigger*
   - condition 8 with param 312
-  - then applies element `510131401`
+  - then applies element `510131401`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Mystic Space — When gaining a Debuff, Attack increases by 20% for 15s.*
 
   duration: 1
 

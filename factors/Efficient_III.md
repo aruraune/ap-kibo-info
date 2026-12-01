@@ -18,8 +18,8 @@ At the start of battle, increases this Kibo's ATK and DEF by 10% each for 15s.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Break-Rend III — [Class Factor] Within 15s of battle start, toughness-break efficiency +10%*
-  - then applies element `532058003`
-  - then applies element `532058004`
+  - then applies element `532058003`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Within 15s of battle start, ATK increases by 10%*
+  - then applies element `532058004`: **DEF +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Within 15s of battle start, DEF increases by 10%*
 
   duration: 1
 

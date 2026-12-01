@@ -238,8 +238,8 @@ Fires 2 spiraling wind shots, dealing Wind DMG to enemies. After every 4 uses, t
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Whirlwind Bomb - Trigger*
   - condition 5 with param 504062
-  - then applies element `50406201`
-  - then applies element `50406206`
+  - then applies element `50406201`: **Switch Skill Index** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Whirlwind Bullet - switch sub-skill*
+  - then applies element `50406206`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Clear trigger*
 
   | Lv | duration |
   |---|---|
@@ -522,8 +522,8 @@ After using a Kibo Special Skill, increases Wind DMG dealt by this Kibo and part
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wind Pressure — After using a skill, self and partner gain small Wind attribute damage increase.*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510132202`
-  - then applies element `510132202`
+  - then applies element `510132202`: **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Self and partner gain minor Wind damage increase for 8s;*
+  - then applies element `510132202`: **WIND_SHOOTDMGUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Self and partner gain minor Wind damage increase for 8s;*
 
   duration: 1
 

@@ -100,7 +100,7 @@ Plays a melody of lightning, increasing Lightning DMG dealt by other allies. Als
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack buff persistent effect loop playback*
-  - then applies element `500166007`
+  - then applies element `500166007`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Attack buff persistent display buff*
 
   | Lv | duration |
   |---|---|

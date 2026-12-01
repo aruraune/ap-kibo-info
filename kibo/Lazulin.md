@@ -123,7 +123,7 @@ Attacks enemies, dealing Water DMG. Increases Break Efficiency while this Kibo's
   *Developer note (machine-translated): Triggers when HP is above 80% — DMG increase*
   - chance roll: formula 208 `IF(target.CURRENT_HEALTH/target.MAXHP[0]>Z/10000,1,0)` → `IF(target.CURRENT_HEALTH/target.MAXHP[0]>8000/10000,1,0)`
   - condition 13 with param 500110015
-  - then applies element `540070`
+  - then applies element `540070`: **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Break efficiency up 1 — Break efficiency up by [25.0%] for 16s*
 
   | Lv | duration |
   |---|---|

@@ -549,7 +549,7 @@ At the start of battle, increases its Kibo Special Skill DMG by 54%. The bonus d
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Attack reduction trigger*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `520169004`
+  - then applies element `520169004`: **SHOOT_DMGUP flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): -18 Damage Bonus*
 
   duration: 1
 

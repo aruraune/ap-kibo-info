@@ -159,7 +159,7 @@ Each time it deals DMG to an enemy, increases the Lightning DMG that enemy takes
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Lightning resistance reduction — When dealing damage, reduce the target's {}% Electro RES, stackable up to 10 times, lasting 10s;*
-  - then applies element `510213102`
+  - then applies element `510213102`: **ELEC_DEFENSE flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Lightning resistance decreased by 1%*
 
   duration: 1
 

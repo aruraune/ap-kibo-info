@@ -17,7 +17,7 @@ Increases Break Efficiency against bosses by 52%.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Toughness break efficiency against bosses +5%*
   - condition 2 with param 2
-  - then applies element `533804002`
+  - then applies element `533804002`: **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Toughness break efficiency against bosses +5%*
 
   duration: 1
 

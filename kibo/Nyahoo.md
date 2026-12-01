@@ -313,7 +313,7 @@ Fires 6 Ghostfire Orbs at enemies, dealing Dark DMG and inflicting "Will-o'-the-
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Curse - (Pet) Multi Ghostfire - trigger — Triggers once every 1s for 6s, dealing extra damage at the end*
-  - then applies element `509002155`
+  - then applies element `509002155`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Curse - (Pet) Multi Will-o'-Wisp - Damage Per-Tick Damage — Caster's 10% ATK*
 
   | Lv | duration |
   |---|---|
@@ -644,7 +644,7 @@ When this Kibo's attack hits an enemy, has a 20% chance to deal additional Non-e
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Rending Claw — 20% chance on hit to deal additional 10% ATK non-elemental damage*
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>8000,1,0)` = **19.99%** chance
-  - then applies element `510120402`
+  - then applies element `510120402`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): 20% chance to deal additional 10% ATK non-elemental damage*
 
   duration: 1
 

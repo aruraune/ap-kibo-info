@@ -17,7 +17,7 @@ When gaining a Lightning Mark, increases this Kibo's CRIT Rate by 2.4% (max 3 st
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fast Charge - main buff*
   - condition 13 with param 250
-  - then applies element `510162002`
+  - then applies element `510162002`: **CRI flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Crit rate increased by 10%, lasts 20s, stacks up to 3 times.*
 
   duration: 1
 

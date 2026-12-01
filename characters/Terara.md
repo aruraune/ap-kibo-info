@@ -1281,8 +1281,8 @@ When gaining "Burn", restores 3 own Star Apex Charge and gains "The Strongest Hu
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trigger - Passive - on gaining Blaze buff — Restore 3 SP + increase DEF*
   - condition 13 with param 108001191
-  - then applies element `108001216`
-  - then applies element `108001212`
+  - then applies element `108001216`: **Sp** · re-apply: coexist (共存) — *Developer note (machine-translated): Passive 1 SP recovery — On gaining heavy attack derivative buff*
+  - then applies element `108001212`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Passive 1 DEF increase — Passive skill 1*
 
   duration: 1
 
@@ -1333,7 +1333,7 @@ When gaining "Burn", restores 3 own Star Apex Charge and gains "The Strongest Hu
   *Developer note (machine-translated): Trigger - Passive - normal attack 5 hit — Gain Blaze buff*
   - condition 5 with param 10800105
   - condition 5 with param 10800105
-  - then applies element `108001191`
+  - then applies element `108001191`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): buff marker \| derived heavy attack jumps to sub-skill — For jumping to sub-skill*
 
   duration: 1
 

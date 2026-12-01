@@ -650,8 +650,8 @@ After using a Kibo Special Skill, increases Water DMG dealt by all allies by 2.9
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Wet weather — After using a special skill, the whole team's Water-type damage increases by 2%, up to a maximum of 20%.*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510130802`
-  - then applies element `510130802`
+  - then applies element `510130802`: **WATER_SHOOTDMGUP flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): All-team water attribute damage increased by 2%, up to a maximum of 20%*
+  - then applies element `510130802`: **WATER_SHOOTDMGUP flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): All-team water attribute damage increased by 2%, up to a maximum of 20%*
 
   duration: 1
 

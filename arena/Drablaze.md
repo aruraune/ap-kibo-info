@@ -59,7 +59,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 - **Trigger** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn - Damage Trigger — Triggers every 0.5s*
-  - then applies element `51000108`
+  - then applies element `51000108`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
   duration: 1
 
@@ -328,7 +328,7 @@ Accumulates "Smoldering Ragefire" whenever it takes DMG. Using a Kibo Special Sk
 
 - **Trigger** · re-apply: mutually exclusive (互斥)
   *Developer note (machine-translated): [Arena] Drablaze - Trigger on hit — Add Dragon Rage status*
-  - then applies element `510207662`
+  - then applies element `510207662`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Drablaze - Dragon Rage*
 
   duration: 1
 
@@ -353,8 +353,8 @@ Accumulates "Smoldering Ragefire" whenever it takes DMG. Using a Kibo Special Sk
   *Developer note (machine-translated): [Arena] Drablaze - Stacks reach 120 — Modify ultimate to Enhancement Level 2*
   - condition 7 with param 510207669
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[510207669]>119,10000,0)`
-  - then applies element `510207659`
-  - then applies element `510207657`
+  - then applies element `510207659`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Blaze Inferno Dragon - Switch Ultimate 2 — Switch to Enhancement Level 2 form*
+  - then applies element `510207657`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Blaze Inferno Dragon - Fully stacked 60 passive display*
 
   duration: 1
 
@@ -390,8 +390,8 @@ Accumulates "Smoldering Ragefire" whenever it takes DMG. Using a Kibo Special Sk
   *Developer note (machine-translated): [Arena] Blaze Inferno Dragon - Stacks reach 180 — Modify ultimate to Enhancement Level 3*
   - condition 7 with param 510207669
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[510207669]>179,10000,0)`
-  - then applies element `510207656`
-  - then applies element `510207658`
+  - then applies element `510207656`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Blaze Inferno Dragon - Switch Ultimate 3 — Switch to Enhancement Level 3 form*
+  - then applies element `510207658`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Blaze Inferno Dragon - Fully stacked 120 passive display*
 
   duration: 1
 
@@ -427,7 +427,7 @@ Accumulates "Smoldering Ragefire" whenever it takes DMG. Using a Kibo Special Sk
   *Developer note (machine-translated): [Arena] Blaze Inferno Dragon - Stacks reach 60 — Modify ultimate to Enhancement Level 1*
   - condition 7 with param 510207669
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[510207669]>59,10000,0)`
-  - then applies element `510207652`
+  - then applies element `510207652`: **Switch Skill Index** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Blaze Inferno Dragon - Switch Ultimate Enhancement Level 1 form — Switch to Enhancement Level 1 form*
 
   duration: 1
 

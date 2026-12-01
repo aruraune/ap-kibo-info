@@ -640,7 +640,7 @@ Enemies hit by its Kibo Special Skill take 1.4% more Light DMG for 24s. Max 10 s
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Divine Retribution — Reduce Light resistance of enemies hit by Exclusive Skill by 4.3%, stacks up to 10 times, lasts 5s*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `520171002`
+  - then applies element `520171002`: **LIGHT_DEFENSE flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Reduce light resistance of enemies hit by exclusive skill by 4.3%, stacks up to 10 times, lasts 5s,*
 
   duration: 1
 

@@ -571,10 +571,10 @@ When using a Kibo Special Skill, heals this Kibo and partner for 15% of their Ma
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Invigorating Fruit — When casting a special skill, partner and self recover 25% max HP and gain the "Small" Crit Boost effect.*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510140503`
-  - then applies element `510140502`
-  - then applies element `510140503`
-  - then applies element `510140502`
+  - then applies element `510140503`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Partner and self restore 25% Max HP*
+  - then applies element `510140502`: **CRI flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): and gain +10% Crit Rate for 5s;*
+  - then applies element `510140503`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Partner and self restore 25% Max HP*
+  - then applies element `510140502`: **CRI flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): and gain +10% Crit Rate for 5s;*
 
   duration: 1
 

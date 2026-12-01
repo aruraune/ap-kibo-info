@@ -158,7 +158,7 @@ After an allied Kibo uses a Kibo Special Skill, this Kibo's next Kibo Special Sk
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Arena] Swift Wolf - Wolf Pack - trigger after ally casts skill*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510200012`
+  - then applies element `510200012`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Swift Wolf - Wolf Pack - next ultimate fires extra wind blades*
 
   duration: 1
 
@@ -182,7 +182,7 @@ After an allied Kibo uses a Kibo Special Skill, this Kibo's next Kibo Special Sk
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Swift Wolf - Wolf Pack - clear Wolf Pack buff trigger*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510200019`
+  - then applies element `510200019`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Swift Wolf - Wolf Pack - clear Wolf Pack buff*
 
   duration: 1
 
@@ -210,7 +210,7 @@ After an allied Kibo uses a Kibo Special Skill, this Kibo's next Kibo Special Sk
   - condition 7 with param 510200012
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - chance roll: formula 101000 `IF(target.ELEMENT_LAYERS[M]=I,T,F)` → `IF(target.ELEMENT_LAYERS[510200012]=1,1,0)`
-  - then applies element `510200012`
+  - then applies element `510200012`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Swift Wolf - Wolf Pack - next ultimate fires extra wind blades*
 
   duration: 1
 
@@ -225,7 +225,7 @@ After an allied Kibo uses a Kibo Special Skill, this Kibo's next Kibo Special Sk
   - condition 7 with param 510200012
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - chance roll: formula 101000 `IF(target.ELEMENT_LAYERS[M]=I,T,F)` → `IF(target.ELEMENT_LAYERS[510200012]=2,1,0)`
-  - then applies element `510200012`
+  - then applies element `510200012`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Swift Wolf - Wolf Pack - next ultimate fires extra wind blades*
 
   duration: 1
 
@@ -240,7 +240,7 @@ After an allied Kibo uses a Kibo Special Skill, this Kibo's next Kibo Special Sk
   - condition 7 with param 510200012
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - chance roll: formula 101000 `IF(target.ELEMENT_LAYERS[M]=I,T,F)` → `IF(target.ELEMENT_LAYERS[510200012]=3,1,0)`
-  - then applies element `510200012`
+  - then applies element `510200012`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Swift Wolf - Wolf Pack - next ultimate fires extra wind blades*
 
   duration: 1
 

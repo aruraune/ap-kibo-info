@@ -59,7 +59,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 - **Trigger** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Final] Flame Scatter - Burn - Damage Trigger — Triggers every 0.5s*
-  - then applies element `51000108`
+  - then applies element `51000108`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Flame Scatter - Burn Damage — 10% - Fire element*
 
   duration: 1
 
@@ -171,7 +171,7 @@ Increases DEF each time it takes DMG. Can stack.
 
 - **Trigger** · re-apply: mutually exclusive (互斥)
   *Developer note (machine-translated): [Arena] Lava Armadillo - Tenacity — Triggers when attacked*
-  - then applies element `510200852`
+  - then applies element `510200852`: **DEF +%** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Lava Armadillo - Tenacity - Defense Up — 7%, max 3 stacks*
 
   duration: 1
 
@@ -198,7 +198,7 @@ Increases DEF each time it takes DMG. Can stack.
 
 - **Trigger** · re-apply: mutually exclusive (互斥)
   *Developer note (machine-translated): Instant Shield — Triggers every 1s*
-  - then applies element `51020053`
+  - then applies element `51020053`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Instant Shield — Reduce 1 stack of Fortification Surge*
 
   duration: 1
 
@@ -249,7 +249,7 @@ Increases DEF each time it takes DMG. Can stack.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Surprise Attack - Restores energy per second while in hand — 30 points*
-  - then applies element `51020217`
+  - then applies element `51020217`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Flame Spirit Doll - Auto energy recovery while in hand*
 
   duration: 1
 

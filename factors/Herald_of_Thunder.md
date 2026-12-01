@@ -19,7 +19,7 @@ When gaining a Lightning Mark, increases this Kibo's ATK by 13.5% for 16s.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Electromagnetic Storm — Lightning damage over-crit +20%*
   - condition 13 with param 250
-  - then applies element `536016001`
+  - then applies element `536016001`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Electromagnetic Storm — Overlimit CRIT of Lightning elemental damage +20%*
 
   duration: 1
 

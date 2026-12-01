@@ -175,7 +175,7 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
   *Developer note (machine-translated): [Arena] - Falling Star Cat - chance to apply Corrosion on attack — On attack hit, 30% chance to inject Corrosion into the target*
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>7000,1,0)` = **29.99%** chance
   - condition 4 with param 1
-  - then applies element `500360317`
+  - then applies element `500360317`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Arena] Corrosion — Within 10s, deals 0.4% max HP damage per second, 20% of which is true damage*
 
   duration: 1
 
@@ -198,8 +198,8 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
 
 - **Trigger** · re-apply: stack (叠加)
   *Developer note (machine-translated): [Arena] Corrosion base trigger — Triggers once every 1s*
-  - then applies element `500360321`
-  - then applies element `500360322`
+  - then applies element `500360321`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Corrosion damage - non-true damage — Damage of 0.32% max HP*
+  - then applies element `500360322`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Corrosion damage - true damage — True damage of 0.08% max HP*
 
   duration: 1
 
@@ -237,7 +237,7 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*
-  - then applies element `510202468`
+  - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
   duration: 1
 
@@ -262,7 +262,7 @@ Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restor
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger 2*
-  - then applies element `510202463`
+  - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
   duration: 1
 

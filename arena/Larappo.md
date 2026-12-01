@@ -74,7 +74,7 @@ Deals continuous Lightning DMG to enemies and inflicts "Shock". "Shock": Taking 
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Exclusive - trigger element*
-  - then applies element `500820004`
+  - then applies element `500820004`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Exclusive - Intermittent Lightning Strike damage — 15%*
 
   duration: 1
 
@@ -113,7 +113,7 @@ Deals continuous Lightning DMG to enemies and inflicts "Shock". "Shock": Taking 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Electric-attribute generic - triggered when taking an Electric-attribute crit while electrified — Trigger lightning*
   - condition 8 with param 37
-  - then applies element `500175026`
+  - then applies element `500175026`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Electric-attribute generic - electrified triggers lightning damage — 3% max HP*
 
   duration: 1
 

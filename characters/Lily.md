@@ -374,9 +374,9 @@ id `10200112` · JP 不屈の心 · internal 莉莉 - 技能
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Base trigger — 10% chance to trigger after a normal attack hits*
-  - then applies element `102001089`
-  - then applies element `199001234`
-  - then applies element `199001259`
+  - then applies element `102001089`: **InterruptionLevel flat +** · re-apply: coexist (共存) — *Developer note (machine-translated): Base stat change — Attribute change base*
+  - then applies element `199001234`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Immune to damage*
+  - then applies element `199001259`: **Immune** · re-apply: coexist (共存) — *Developer note (machine-translated): Immune to monster freeze frames*
 
   | Lv | duration |
   |---|---|

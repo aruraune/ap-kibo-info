@@ -21,7 +21,7 @@ Each time this Kibo uses a Skill, increases its Healing Bonus by 4% for 10s. Max
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Heal - Accumulated Healing II — Each time a skill is used, healing effect +7%, stacks 5 times, lasts 10s;*
   - condition 11 with param 13
-  - then applies element `532099002`
+  - then applies element `532099002`: **SHOOT_HEALUP flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Each time a skill is used, healing effect +7%, stacks 5 times, lasts 10s;*
 
   duration: 1
 

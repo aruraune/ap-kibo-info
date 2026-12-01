@@ -76,8 +76,8 @@ Deals continuous Lightning DMG to enemies and increases their Lightning DMG Take
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Exclusive - trigger element*
-  - then applies element `500820001`
-  - then applies element `600014`
+  - then applies element `500820001`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Final] Exclusive - Intermittent Lightning Strike damage — 15%*
+  - then applies element `600014`: **Fx** · re-apply: coexist (共存) — *Developer note (machine-translated): [Final] Pet generic skill screen shake (weak)*
 
   | Lv | duration |
   |---|---|
@@ -585,8 +585,8 @@ After using a Kibo Special Skill, increases Lightning allies' CRIT DMG by 22% fo
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): After casting a special skill, all Electric-attribute allies in the team gain +15% crit damage for 16s;*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510151602`
-  - then applies element `510151602`
+  - then applies element `510151602`: **CRI_DMG flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All Electric-attribute allies' Crit DMG increased by 15%*
+  - then applies element `510151602`: **CRI_DMG flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All Electric-attribute allies' Crit DMG increased by 15%*
 
   duration: 1
 

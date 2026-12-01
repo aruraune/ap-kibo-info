@@ -116,7 +116,7 @@ Deals Fire DMG to enemies, increases the Fire DMG they take, and gains "Candied 
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Exclusive ver2 - Trigger switch to four-bird phase*
-  - then applies element `500748003`
+  - then applies element `500748003`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Exclusive ver2 four sugar bird buff*
 
   | Lv | duration |
   |---|---|
@@ -998,8 +998,8 @@ When taking the field, increases this Kibo's ATK and Break Efficiency by 14% for
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): On entry, ATK increased by 30% for 5s.*
-  - then applies element `510151401`
-  - then applies element `510151402`
+  - then applies element `510151401`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Phantom — On entry, ATK increased by 30% for 5s.*
+  - then applies element `510151402`: **WDM_TAG_HEAVYATTACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Phantom — On entry, toughness break increased by 30% for 5s.*
 
   duration: 1
 

@@ -602,7 +602,7 @@ Rushes forward, increasing this Kibo's Movement Speed by 15% for 5s.
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Mount] Effect playback trigger*
-  - then applies element `500216018`
+  - then applies element `500216018`: **SPEED_RATIO flat +** · re-apply: coexist (共存) — *Developer note (machine-translated): [Mount] - Leoburn - Effect playback*
 
   duration: 1
 
@@ -753,7 +753,7 @@ Dealing DMG has a 10% chance to also inflict "Burn" on enemies. Deals Fire DMG e
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ignite — Special skill damage has a 30% chance to apply Burn.*
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>9000,1,0)` = **9.99%** chance
-  - then applies element `14002`
+  - then applies element `14002`: **Dot Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Dot damage generic burn*
 
   duration: 1
 

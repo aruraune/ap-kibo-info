@@ -19,7 +19,7 @@ While this Kibo is below 50% HP, increases its ATK by 28.5%.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Fighter's Will — When HP is below 50%, ATK increases by 30%*
   - chance roll: formula 226 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Y/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<5000/10000,1,0)`
-  - then applies element `536028002`
+  - then applies element `536028002`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): When HP is below 50%, Attack increases by 28.5%*
 
   duration: 1
 

@@ -16,9 +16,9 @@ Each time it deals DMG, increases this Kibo's ATK by 0.5% and increases the Dark
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Darkflame Erosion — Attacks gradually increase own attack and reduce enemy dark/fire resistance*
-  - then applies element `510160902`
-  - then applies element `510160903`
-  - then applies element `510160904`
+  - then applies element `510160902`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Attack increased by 1%, stacks 10 times*
+  - then applies element `510160903`: **DARK_DEFENSE flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Dark resistance reduced by 1%, stacks 10 times*
+  - then applies element `510160904`: **FIRE_DEFENSE flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Fire resistance reduced by 1%, stacks 10 times*
 
   duration: 1
 

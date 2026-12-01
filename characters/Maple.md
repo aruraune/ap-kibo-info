@@ -764,7 +764,7 @@ id `19900813` · JP 肉球インパクト · internal 枫糖_必杀技
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Maple Sugar exclusive buff effect — For each hit of own damage, additionally deal 1 instance of True Damage*
-  - then applies element `199008302`
+  - then applies element `199008302`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Maple Sugar exclusive buff effect True Damage effect*
 
   | Lv | duration |
   |---|---|
@@ -840,7 +840,7 @@ id `19900813` · JP 肉球インパクト · internal 枫糖_必杀技
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 2 - exclusive buff trigger*
   - chance roll: formula 102200 `IF(self.ELEMENT_LAYERS[M]<I,T,F)` → `IF(self.ELEMENT_LAYERS[199008414]<1,1,0)`
-  - then applies element `199008414`
+  - then applies element `199008414`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Tuning 2 - exclusive buff trigger CD*
 
   | Lv | duration |
   |---|---|
@@ -1193,8 +1193,8 @@ When using a Star Echo Skill or Star Apex Ultimate while "Meow Rush" is active, 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Maple Syrup passive skill trigger*
   - condition 5 with param 19900812
-  - then applies element `199008314`
-  - then applies element `199008315`
+  - then applies element `199008314`: **LIGHT_SHOOTDMGUP flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Passive - Light element Damage Amplification*
+  - then applies element `199008315`: **WOOD_SHOOTDMGUP flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Passive - Wood element Damage Amplification*
 
   duration: 1
 

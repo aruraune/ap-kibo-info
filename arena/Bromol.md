@@ -133,7 +133,7 @@ Lets out a short roar, shielding nearby allied Kibo and Taunting nearby enemies.
 - **Trigger** · re-apply: mutually exclusive (互斥)
   *Developer note (machine-translated): [Arena] Shield VFX Trigger*
   - condition 13 with param 500137019
-  - then applies element `500137021`
+  - then applies element `500137021`: **Buff** · re-apply: block (阻挡) — *Developer note (machine-translated): [Arena] Shield Dissipation Effect*
 
   duration: 1
 
@@ -329,7 +329,7 @@ After using a Kibo Special Skill, reduces this Kibo's DMG Taken.
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Boulder-Armor Beast - Intimidate - Trigger*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510201374`
+  - then applies element `510201374`: **SUFFER_DMGDOWN flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Boulderbeast - Intimidate - damage reduction*
 
   duration: 1
 

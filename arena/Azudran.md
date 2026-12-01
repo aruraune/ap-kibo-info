@@ -125,7 +125,7 @@ Attacks enemies for Water DMG and increases their Water DMG Taken. This Kibo Spe
   *Developer note (machine-translated): [Arena] Triggers when HP is above 75% — DMG increase*
   - chance roll: formula 208 `IF(target.CURRENT_HEALTH/target.MAXHP[0]>Z/10000,1,0)` → `IF(target.CURRENT_HEALTH/target.MAXHP[0]>7500/10000,1,0)`
   - condition 13 with param 500026037
-  - then applies element `500026064`
+  - then applies element `500026064`: **SHOOT_DMGUP flat +** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] When HP is above 75%, damage is increased by 57%*
 
   duration: 1
 
@@ -210,7 +210,7 @@ When dealing DMG while "Soaked" is active, consumes "Soaked" to create 1 water t
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Jade Feather Spirit Dragon - trigger — After dealing damage to units with Wet buff, generate a water tornado*
   - condition 7 with param 500004036
-  - then applies element `510200984`
+  - then applies element `510200984`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Water Rock Guard - consume Wet state*
 
   duration: 1
 

@@ -109,8 +109,8 @@ Swims forward and rams enemies, dealing Water DMG. For a short time afterward, d
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Arena] Bomark - triggers extra damage against [Wet]*
   - condition 12 with param 500004036
-  - then applies element `500293408`
-  - then applies element `500293407`
+  - then applies element `500293408`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): [Arena] Boom Shark - Extra Damage to [Wet] — 70%*
+  - then applies element `500293407`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Bomark - clears target's [Wet]*
 
   duration: 1
 
@@ -205,7 +205,7 @@ Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger*
-  - then applies element `510202468`
+  - then applies element `510202468`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Immune to Charge*
 
   duration: 1
 
@@ -230,7 +230,7 @@ Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Charge trigger 2*
-  - then applies element `510202463`
+  - then applies element `510202463`: **SPR_SEC_BACK flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Arena] Charge - (All field) Restore energy per second while in hand — 25 points per second*
 
   duration: 1
 
@@ -256,7 +256,7 @@ Each use of a Kibo Special Skill increases this Kibo's ATK. Stacks. Continuously
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Huntburn Frenzy Shark ultimate trigger*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `510200297`
+  - then applies element `510200297`: **ATK +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Huntburn Shark Attack Boost*
 
   duration: 1
 

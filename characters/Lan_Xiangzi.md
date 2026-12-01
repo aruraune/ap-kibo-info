@@ -251,7 +251,7 @@ id `10101412` · JP 幽寒柩 · internal 兰香子_Skill3技能
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Lanxiangzi Lv3: 2 rounds of attacks, add 1 ice mark*
   - condition 13 with param 480141032
-  - then applies element `350`
+  - then applies element `350`: **Stack** · re-apply: stack (叠加) — *Developer note (machine-translated): Ice attribute resonance — Self*
 
   | Lv | duration |
   |---|---|
@@ -739,7 +739,7 @@ id `10101413` · JP 深窟の幽蘭 · internal 兰香子_Skill1 必杀技
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Lanxiangzi Lv3: 2 rounds of attacks, add 1 ice mark*
   - condition 13 with param 480141032
-  - then applies element `350`
+  - then applies element `350`: **Stack** · re-apply: stack (叠加) — *Developer note (machine-translated): Ice attribute resonance — Self*
 
   | Lv | duration |
   |---|---|
@@ -1090,7 +1090,7 @@ id `10101422` · JP 護影の札 · internal 兰香子_Skill4留场
   *Developer note (machine-translated): Tuning 6: big ghost defense break trigger heavy attack*
   - condition 13 with param 101014084
   - condition 13 with param 101014097
-  - then applies element `480141022`
+  - then applies element `480141022`: **DEF +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Physical defense reduced 4% — Lasts 24s*
 
   | Lv | duration |
   |---|---|
@@ -1161,7 +1161,7 @@ Each time the Wooden Coffin is summoned or upgraded, increases the party's All E
   *Developer note (machine-translated): Tuning 6: big ghost defense break trigger heavy attack*
   - condition 13 with param 101014084
   - condition 13 with param 101014097
-  - then applies element `480141022`
+  - then applies element `480141022`: **DEF +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Physical defense reduced 4% — Lasts 24s*
 
   duration: 1
 
@@ -1198,7 +1198,7 @@ Each time the Wooden Coffin is summoned or upgraded, increases the party's All E
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Tuning 6: big ghost defense break trigger*
   - condition 13 with param 480141015
-  - then applies element `480141022`
+  - then applies element `480141022`: **DEF +%** · re-apply: stack (叠加) — *Developer note (machine-translated): Physical defense reduced 4% — Lasts 24s*
 
   duration: 1
 
@@ -1211,7 +1211,7 @@ Each time the Wooden Coffin is summoned or upgraded, increases the party's All E
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Lanxiangzi Lv3: 2 rounds of attacks, add 1 ice mark*
   - condition 13 with param 480141032
-  - then applies element `350`
+  - then applies element `350`: **Stack** · re-apply: stack (叠加) — *Developer note (machine-translated): Ice attribute resonance — Self*
 
   duration: 1
 

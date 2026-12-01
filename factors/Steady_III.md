@@ -18,8 +18,8 @@ Every 10s, increases this Kibo's ATK and DEF by 10% each for 5s.
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Break - Charge III — [Class Factor] Every 3 times damage is dealt, the next damage's break efficiency increases by 25%*
-  - then applies element `532064002`
-  - then applies element `532064003`
+  - then applies element `532064002`: **ATK +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Attack increases by 10%, lasts 5s*
+  - then applies element `532064003`: **DEF +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Increase Defense by 10%, lasts 5s*
 
   duration: 1
 

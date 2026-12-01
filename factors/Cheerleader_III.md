@@ -19,8 +19,8 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 5
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Support - Transcend III — After using a skill, whole team's Overlimit Intensity +5%, Overlimit Crit +6%, lasts 10s, does not stack.*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `532085002`
-  - then applies element `532085003`
+  - then applies element `532085002`: **MASTERY +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All-team overlimit intensity increased by 5%, lasting 10s, non-stackable.*
+  - then applies element `532085003`: **MASTERY_INC flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): All-team overlimit crit increased by 6%, lasting 10s, non-stackable.*
 
   duration: 1
 

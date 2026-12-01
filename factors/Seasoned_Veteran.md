@@ -18,7 +18,7 @@ When this Kibo uses a Skill, increases its partner's CRIT DMG by 10% for 10s. Ma
   *Developer note (machine-translated): Using a skill grants the character Crit DMG +1.2% for 10s, stacking up to 5 times — Flash*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - condition 11 with param 13
-  - then applies element `533820002`
+  - then applies element `533820002`: **CRI_DMG flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): Character crit damage +1.2%, lasts 10s, stacks up to 5 times — Flash*
 
   duration: 1
 

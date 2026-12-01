@@ -466,7 +466,7 @@ id `11200213` · JP 治療の時間 · internal 艾妮丝_Skill1 必杀技
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trigger - energy recovery trigger — Triggers once every 2s*
-  - then applies element `112002001`
+  - then applies element `112002001`: **Sp** · re-apply: coexist (共存) — *Developer note (machine-translated): Anise ultimate energy recovery — sp+3*
 
   | Lv | duration |
   |---|---|
@@ -517,7 +517,7 @@ id `11200213` · JP 治療の時間 · internal 艾妮丝_Skill1 必杀技
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Trigger - heal trigger — Triggers once every 2s*
-  - then applies element `112002126`
+  - then applies element `112002126`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Anise minor skill heal — Heal*
 
   | Lv | duration |
   |---|---|
@@ -969,7 +969,7 @@ Can receive healing when the party's HP is below 50%, with a 30% increase to Hea
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Healing bonus trigger*
   - chance roll: formula 211 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<5000/10000,1,0)`
-  - then applies element `112002128`
+  - then applies element `112002128`: **SUFFER_HEALUP set to** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): When all characters' HP is below 50%, healing effect +30%*
 
   duration: 1
 
@@ -995,7 +995,7 @@ Can receive healing when the party's HP is below 50%, with a 30% increase to Hea
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Healing bonus removal*
   - chance roll: formula 222 `IF(self.CURRENT_HEALTH/self.MAXHP[0]>Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]>5000/10000,1,0)`
-  - then applies element `112002131`
+  - then applies element `112002131`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Remove healing bonus*
 
   duration: 1
 
@@ -1021,7 +1021,7 @@ Can receive healing when the party's HP is below 50%, with a 30% increase to Hea
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Before Anise casts a skill, select a different track group based on Tuning level (trigger)*
   - condition 11 with param 3
-  - then applies element `112002415`
+  - then applies element `112002415`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Before Anise casts a skill or ultimate, select a different track group based on Tuning level (effect)*
 
   duration: 1
 

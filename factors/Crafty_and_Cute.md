@@ -19,7 +19,7 @@ When this Kibo uses its Kibo Special Skill, increases its CRIT Rate by 3.8% for 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Sweetheart Crit — When casting a Kibo skill, Crit increases by 1%, stacking up to 15 times;*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
-  - then applies element `536005002`
+  - then applies element `536005002`: **CRI flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): When casting a Kibo skill, Crit increases by 1%, stacking up to 15 times;*
 
   duration: 1
 

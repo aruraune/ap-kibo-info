@@ -19,7 +19,7 @@ After gaining a Mark, increases this Kibo's EX DMG by 31.2% for 15s. Does not st
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): ATK - Harmonic Burst III — After gaining a mark, Overlimit DMG Bonus increases by 60% for 15s, cannot stack*
   - condition 8 with param 41
-  - then applies element `532055002`
+  - then applies element `532055002`: **MASTERY +%** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Overlimit damage bonus increased by 60% for 15s*
 
   duration: 1
 

@@ -207,7 +207,7 @@ Deals Lightning DMG to enemies and increases its Lightning partner's EX CRIT Rat
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Increase Lightning-attribute character overlimit crit rate - trigger*
   - condition 10 with param 128
-  - then applies element `500069012`
+  - then applies element `500069012`: **MASTERY_INC flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Final] Increase Lightning-attribute characters' Overlimit Crit Rate - Attribute Change*
 
   | Lv | duration |
   |---|---|
@@ -373,7 +373,7 @@ Throws 1 lightning spear at the enemy, dealing Lightning DMG on hit and sticking
   *Developer note (machine-translated): [Final] Lightning element - universal paralysis - stack count listener*
   - condition 7 with param 600073
   - chance roll: formula 1007 `IF(self.ELEMENT_LAYERS[J]>K,G,0)` → `IF(self.ELEMENT_LAYERS[600073]>9,10000,0)`
-  - then applies element `600075`
+  - then applies element `600075`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Final] Lightning element - universal paralysis buff*
 
   | Lv | duration |
   |---|---|
@@ -408,7 +408,7 @@ Throws 1 lightning spear at the enemy, dealing Lightning DMG on hit and sticking
 
 - **Trigger** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Lightning element - universal paralysis buff - trigger*
-  - then applies element `600071`
+  - then applies element `600071`: **Damage** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): [Final] Lightning element - universal paralysis buff - interrupt effect*
 
   | Lv | duration |
   |---|---|
