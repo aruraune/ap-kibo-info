@@ -8,6 +8,10 @@ JP レイドス · id `500751` · element Wood Attribute · tier 4 · race Uniqu
 
 [← index](../README.md) · [Kibo Arena version](../arena/Reidos.md)
 
+## How to obtain
+
+- Bond reward from **Metsa** — Claim at Bond Level 6 (a preset individual)
+
 ## Special Skill
 
 ### Forest Guardian's Blessing — Special Skill

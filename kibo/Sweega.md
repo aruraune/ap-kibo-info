@@ -13,6 +13,10 @@ JP スウィーガ · id `500092` · element Wind · tier 3 · race Unique, Beas
 | <img src="../img/kibo/500092.png" width="96" alt=""><br>**Sweega** | → Lv20 | <img src="../img/kibo/500001.png" width="96" alt=""><br>[Schnelf](../kibo/Schnelf.md) |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

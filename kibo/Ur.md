@@ -8,6 +8,10 @@ JP ウル · id `500072` · element Ice · tier 4 · race Unique, Beast · role 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Ur.md)
 
+## How to obtain
+
+- Quest step reward: **First Steps in Sprout Valley**
+
 ## Special Skill
 
 ### Frost Dash — Special Skill

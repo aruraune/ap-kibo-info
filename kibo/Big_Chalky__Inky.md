@@ -8,6 +8,10 @@ JP 大白大黒 · id `500750` · element Dark · tier 4 · race Fantasy, Spirit
 
 [← index](../README.md) · [Kibo Arena version](../arena/Big_Chalky__Inky.md)
 
+## How to obtain
+
+- Bond reward from **Lan Xiangzi** — Claim at Bond Level 6 (a preset individual)
+
 ## Special Skill
 
 ### Devour Evil Spirits — Special Skill

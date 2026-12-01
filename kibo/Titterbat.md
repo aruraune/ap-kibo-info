@@ -13,6 +13,10 @@ JP ニャバット · id `500180` · element Dark · tier 4 · race Fantasy, Spi
 | <img src="../img/kibo/500179.png" width="96" alt=""><br>[Cheeky](../kibo/Cheeky.md) | → Lv40 | <img src="../img/kibo/500180.png" width="96" alt=""><br>**Titterbat** | → Lv60 | <img src="../img/kibo/500181.png" width="96" alt=""><br>[Cheshabat](../kibo/Cheshabat.md) |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

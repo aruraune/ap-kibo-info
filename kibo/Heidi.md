@@ -8,6 +8,10 @@ JP ハイディ · id `500544` · element Wind, Light · tier 6 · race Unique, 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Heidi.md)
 
+## How to obtain
+
+- Bond reward from **Lily** — Claim at Bond Level 6 (a preset individual)
+
 ## Special Skill
 
 ### Wing Attack — Special Skill

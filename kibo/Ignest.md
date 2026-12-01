@@ -13,6 +13,10 @@ JP イグネスト · id `500007` · element Fire Attribute · tier 1 · race Fa
 | <img src="../img/kibo/500005.png" width="96" alt=""><br>[Fifi](../kibo/Fifi.md) | → Lv20 | <img src="../img/kibo/500006.png" width="96" alt=""><br>[Firel](../kibo/Firel.md) | → Lv40 | <img src="../img/kibo/500007.png" width="96" alt=""><br>**Ignest** |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

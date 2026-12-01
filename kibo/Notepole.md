@@ -13,6 +13,10 @@ JP ピアッド · id `500368` · element Wind, Lightning · tier 4 · race Uniq
 | <img src="../img/kibo/500368.png" width="96" alt=""><br>**Notepole** | → Lv40 | <img src="../img/kibo/500369.png" width="96" alt=""><br>[Frogure](../kibo/Frogure.md) | → Lv60 | <img src="../img/kibo/500370.png" width="96" alt=""><br>[Frogremi](../kibo/Frogremi.md) |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

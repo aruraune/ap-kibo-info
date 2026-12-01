@@ -13,6 +13,10 @@ JP ライドン · id `500576` · element Lightning, Earth · tier 5 · race Uni
 | <img src="../img/kibo/500576.png" width="96" alt=""><br>**Raithump** | → Lv70, Thunderheart Wood ×1 | <img src="../img/kibo/500082.png" width="96" alt=""><br>[Raikaumo](../kibo/Raikaumo.md) |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

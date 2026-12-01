@@ -13,6 +13,10 @@ JP フログレーミ · id `500370` · element Wind, Lightning · tier 4 · rac
 | <img src="../img/kibo/500368.png" width="96" alt=""><br>[Notepole](../kibo/Notepole.md) | → Lv40 | <img src="../img/kibo/500369.png" width="96" alt=""><br>[Frogure](../kibo/Frogure.md) | → Lv60 | <img src="../img/kibo/500370.png" width="96" alt=""><br>**Frogremi** |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

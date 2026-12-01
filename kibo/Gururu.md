@@ -10,6 +10,10 @@ Variant name: Variant Gururu
 
 [← index](../README.md) · [Kibo Arena version](../arena/Gururu.md)
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

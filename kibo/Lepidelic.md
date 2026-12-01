@@ -15,6 +15,10 @@ Variant name: 2147676921538560|2147676921538561|2147676921538562
 | <img src="../img/kibo/500043.png" width="96" alt=""><br>[Halu](../kibo/Halu.md) | → Lv30 | <img src="../img/kibo/500044.png" width="96" alt=""><br>[Halcy](../kibo/Halcy.md) | → Lv45 | <img src="../img/kibo/500045.png" width="96" alt=""><br>**Lepidelic** | → Lv60, Chrysalis Mirror ×1 | <img src="../img/kibo/500185.png" width="96" alt=""><br>[Phantomfly](../kibo/Phantomfly.md) |
 |---|---|---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

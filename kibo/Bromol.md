@@ -13,6 +13,10 @@ JP ブローモル · id `500137` · element Earth · tier 4 · race Unique, Bea
 | <img src="../img/kibo/500135.png" width="96" alt=""><br>[Bron](../kibo/Bron.md) | → Lv60 | <img src="../img/kibo/500137.png" width="96" alt=""><br>**Bromol** |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

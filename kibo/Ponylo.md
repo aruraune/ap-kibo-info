@@ -13,6 +13,10 @@ JP ポニーロ · id `500467` · element Earth · tier 4 · race Unique, Beast 
 | <img src="../img/kibo/500467.png" width="96" alt=""><br>**Ponylo** | → Lv60 | <img src="../img/kibo/500468.png" width="96" alt=""><br>[Heavylo](../kibo/Heavylo.md) |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

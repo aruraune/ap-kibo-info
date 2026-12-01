@@ -13,6 +13,10 @@ JP センザロ · id `500052` · element Earth · tier 4 · race Unique, Scale 
 | <img src="../img/kibo/500051.png" width="96" alt=""><br>[Roccolo](../kibo/Roccolo.md) | → Lv40 | <img src="../img/kibo/500052.png" width="96" alt=""><br>**Senzaro** | → Lv60, Buried Treasure ×1 | <img src="../img/kibo/500053.png" width="96" alt=""><br>[Granzalos](../kibo/Granzalos.md) |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

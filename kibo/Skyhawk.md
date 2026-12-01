@@ -13,6 +13,10 @@ JP スカイホーク · id `500065` · element Wind · tier 4 · race Unique, F
 | <img src="../img/kibo/500064.png" width="96" alt=""><br>[Hawkle](../kibo/Hawkle.md) | → Lv30 | <img src="../img/kibo/500353.png" width="96" alt=""><br>[Gusthawk](../kibo/Gusthawk.md) | → Lv60 | <img src="../img/kibo/500065.png" width="96" alt=""><br>**Skyhawk** |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

@@ -13,6 +13,10 @@ JP スキャーク · id `500469` · element Earth · tier 4 · race Fantasy, Au
 | <img src="../img/kibo/500469.png" width="96" alt=""><br>**Scareclaw** | → Lv60 | <img src="../img/kibo/500470.png" width="96" alt=""><br>[Autamit](../kibo/Autamit.md) |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

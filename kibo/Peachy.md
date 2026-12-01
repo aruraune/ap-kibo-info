@@ -15,6 +15,10 @@ Variant name: Variant Peachy
 | <img src="../img/kibo/500156.png" width="96" alt=""><br>**Peachy** | → Lv20 | <img src="../img/kibo/500157.png" width="96" alt=""><br>[Melppo](../kibo/Melppo.md) | → Lv40 | <img src="../img/kibo/500158.png" width="96" alt=""><br>[Scarleck](../kibo/Scarleck.md) |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

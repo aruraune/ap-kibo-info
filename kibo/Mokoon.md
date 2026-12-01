@@ -8,6 +8,10 @@ JP モーキュン · id `500371` · element Wind · tier 3 · race Unique, Feat
 
 [← index](../README.md) · [Kibo Arena version](../arena/Mokoon.md)
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

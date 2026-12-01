@@ -13,6 +13,10 @@ JP ヘヴィーロ · id `500468` · element Earth · tier 4 · race Unique, Bea
 | <img src="../img/kibo/500467.png" width="96" alt=""><br>[Ponylo](../kibo/Ponylo.md) | → Lv60 | <img src="../img/kibo/500468.png" width="96" alt=""><br>**Heavylo** |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

@@ -13,6 +13,10 @@ JP 夢華の九尾 · id `500611` · element Fire Attribute, Wind · tier 6 · r
 | <img src="../img/kibo/500609.png" width="96" alt=""><br>[Jadefox](../kibo/Jadefox.md) | → Lv40 | <img src="../img/kibo/500610.png" width="96" alt=""><br>[Silkbloom Spiritfox](../kibo/Silkbloom_Spiritfox.md) | → Lv60 | <img src="../img/kibo/500611.png" width="96" alt=""><br>**Dreambloom Nine-Tail** |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

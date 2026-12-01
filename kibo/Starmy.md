@@ -13,6 +13,10 @@ JP スターミィ · id `500118` · element Light · tier 4 · race Unique, Bea
 | <img src="../img/kibo/500117.png" width="96" alt=""><br>[Kirami](../kibo/Kirami.md) | → Lv60 | <img src="../img/kibo/500118.png" width="96" alt=""><br>**Starmy** |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

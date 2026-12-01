@@ -13,6 +13,10 @@ JP フィーロック · id `500212` · element Fire Attribute · tier 5 · race
 | <img src="../img/kibo/500211.png" width="96" alt=""><br>[Fidro](../kibo/Fidro.md) | → Lv60 | <img src="../img/kibo/500212.png" width="96" alt=""><br>**Firock** |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

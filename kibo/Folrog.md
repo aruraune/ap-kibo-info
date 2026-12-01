@@ -13,6 +13,10 @@ JP フォローグ · id `500096` · element Dark · tier 3 · race Unique, Molt
 | <img src="../img/kibo/500095.png" width="96" alt=""><br>[Drogeco](../kibo/Drogeco.md) | → Lv40, Breath of Resentment ×1 | <img src="../img/kibo/500096.png" width="96" alt=""><br>**Folrog** |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

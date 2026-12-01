@@ -13,6 +13,10 @@ JP フォーリー · id `500518` · element Wood Attribute · tier 5 · race Fa
 | <img src="../img/kibo/500516.png" width="96" alt=""><br>[Udda](../kibo/Udda.md) | → Lv40 | <img src="../img/kibo/500517.png" width="96" alt=""><br>[Lindy](../kibo/Lindy.md) | → Lv60 | <img src="../img/kibo/500518.png" width="96" alt=""><br>**Foley** |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

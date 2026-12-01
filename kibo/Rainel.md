@@ -15,6 +15,10 @@ Variant name: Variant Rainel
 | <img src="../img/kibo/500002.png" width="96" alt=""><br>[Rainy](../kibo/Rainy.md) | → Lv20 | <img src="../img/kibo/500003.png" width="96" alt=""><br>**Rainel** | → Lv40 | <img src="../img/kibo/500004.png" width="96" alt=""><br>[Tidalest](../kibo/Tidalest.md) |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

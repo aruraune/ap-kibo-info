@@ -13,6 +13,10 @@ JP ニートミット · id `500816` · element Dark, Earth · tier 4 · race Fa
 | <img src="../img/kibo/500815.png" width="96" alt=""><br>[Fearclaw](../kibo/Fearclaw.md) | → Lv60 | <img src="../img/kibo/500816.png" width="96" alt=""><br>**Nightmit** |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

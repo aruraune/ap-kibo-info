@@ -13,6 +13,10 @@ JP キラミィ · id `500117` · element Light · tier 4 · race Unique, Beast 
 | <img src="../img/kibo/500117.png" width="96" alt=""><br>**Kirami** | → Lv60 | <img src="../img/kibo/500118.png" width="96" alt=""><br>[Starmy](../kibo/Starmy.md) |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

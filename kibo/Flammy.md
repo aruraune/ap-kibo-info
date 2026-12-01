@@ -8,6 +8,10 @@ JP フラミー · id `500747` · element Fire Attribute · tier 3 · race Uniqu
 
 [← index](../README.md) · [Kibo Arena version](../arena/Flammy.md)
 
+## How to obtain
+
+- Bond reward from **Mitty** — Claim at Bond Level 6 (a preset individual)
+
 ## Special Skill
 
 ### Cheeping Fireball — Special Skill

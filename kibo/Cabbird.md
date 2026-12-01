@@ -15,6 +15,10 @@ Variant name: Variant Cabbird
 | <img src="../img/kibo/500023.png" width="96" alt=""><br>[Birdling](../kibo/Birdling.md) | → Lv40 | <img src="../img/kibo/500024.png" width="96" alt=""><br>**Cabbird** |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

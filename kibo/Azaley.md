@@ -8,6 +8,10 @@ JP アザレイ · id `500490` · element Lightning · tier 5 · race Unique, Be
 
 [← index](../README.md) · [Kibo Arena version](../arena/Azaley.md)
 
+## How to obtain
+
+- Bond reward from **"Sword Soul Virtuoso" Morwyn Halkon** — Claim at Bond Level 6 (a preset individual)
+
 ## Special Skill
 
 ### Lightning Flash — Special Skill

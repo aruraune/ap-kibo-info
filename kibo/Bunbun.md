@@ -8,6 +8,10 @@ JP ブルル · id `500091` · element Lightning, Earth · tier 5 · race Unique
 
 [← index](../README.md) · [Kibo Arena version](../arena/Bunbun.md)
 
+## How to obtain
+
+- Bond reward from **Nono** — Claim at Bond Level 6 (a preset individual)
+
 ## Special Skill
 
 ### Headlong Charge — Special Skill

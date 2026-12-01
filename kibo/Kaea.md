@@ -8,6 +8,10 @@ JP カエア · id `500752` · element Water Attribute · tier 5 · race Unique,
 
 [← index](../README.md) · [Kibo Arena version](../arena/Kaea.md)
 
+## How to obtain
+
+- Bond reward from **Anais** — Claim at Bond Level 6 (a preset individual)
+
 ## Special Skill
 
 ### Rainbow Rain — Special Skill

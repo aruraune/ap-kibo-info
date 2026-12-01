@@ -13,6 +13,10 @@ JP グラゴ · id `500083` · element Fire Attribute, Earth · tier 4 · race U
 | <img src="../img/kibo/500083.png" width="96" alt=""><br>**Grago** | → Lv30 | <img src="../img/kibo/500084.png" width="96" alt=""><br>[Almaro](../kibo/Almaro.md) | → Lv60, Scorching Lava ×1 | <img src="../img/kibo/500085.png" width="96" alt=""><br>[Magmalos](../kibo/Magmalos.md) |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

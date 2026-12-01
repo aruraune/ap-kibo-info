@@ -8,6 +8,10 @@ JP クロディーメ · id `500399` · element Water Attribute · tier 5 · rac
 
 [← index](../README.md) · [Kibo Arena version](../arena/Clodime.md)
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

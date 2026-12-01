@@ -8,6 +8,10 @@ JP アマルテイア · id `500364` · element Water Attribute, Light · tier 8
 
 [← index](../README.md) · [Kibo Arena version](../arena/Amalteia.md)
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

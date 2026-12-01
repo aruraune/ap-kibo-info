@@ -15,6 +15,10 @@ Variant name: Variant Flamme
 | <img src="../img/kibo/500037.png" width="96" alt=""><br>**Flamme** | → Lv30 | <img src="../img/kibo/500038.png" width="96" alt=""><br>[Igneep](../kibo/Igneep.md) | → Lv60 | <img src="../img/kibo/500039.png" width="96" alt=""><br>[Breios](../kibo/Breios.md) |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

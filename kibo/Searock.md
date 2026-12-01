@@ -13,6 +13,10 @@ JP シーロック · id `500098` · element Water Attribute · tier 5 · race F
 | <img src="../img/kibo/500097.png" width="96" alt=""><br>[Seadro](../kibo/Seadro.md) | → Lv60 | <img src="../img/kibo/500098.png" width="96" alt=""><br>**Searock** |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

@@ -13,6 +13,10 @@ JP ブラウディ · id `500208` · element Wood Attribute · tier 4 · race Un
 | <img src="../img/kibo/500207.png" width="96" alt=""><br>[Kinoka](../kibo/Kinoka.md) | → Lv40 | <img src="../img/kibo/500208.png" width="96" alt=""><br>**Browdy** | → Lv60 | <img src="../img/kibo/500209.png" width="96" alt=""><br>[Foundy](../kibo/Foundy.md) |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

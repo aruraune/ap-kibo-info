@@ -13,6 +13,10 @@ JP メイルジャーク · id `500295` · element Water Attribute, Fire Attribu
 | <img src="../img/kibo/500293.png" width="96" alt=""><br>[Puffershark](../kibo/Puffershark.md) | → Lv40 | <img src="../img/kibo/500294.png" width="96" alt=""><br>[Rageshark](../kibo/Rageshark.md) | → Lv60 | <img src="../img/kibo/500295.png" width="96" alt=""><br>**Maelshark** |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

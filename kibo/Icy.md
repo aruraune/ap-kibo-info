@@ -13,6 +13,10 @@ JP アイシィ · id `500114` · element Ice · tier 1 · race Fantasy, Element
 | <img src="../img/kibo/500114.png" width="96" alt=""><br>**Icy** | → Lv20 | <img src="../img/kibo/500115.png" width="96" alt=""><br>[Icel](../kibo/Icel.md) | → Lv40 | <img src="../img/kibo/500116.png" width="96" alt=""><br>[Frozest](../kibo/Frozest.md) |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

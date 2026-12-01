@@ -13,6 +13,10 @@ JP エレキリー · id `500069` · element Lightning, Light · tier 6 · race 
 | <img src="../img/kibo/500069.png" width="96" alt=""><br>**Electrily** | → Lv60 | <img src="../img/kibo/500070.png" width="96" alt=""><br>[Electrocutter](../kibo/Electrocutter.md) |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

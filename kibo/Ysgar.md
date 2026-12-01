@@ -13,6 +13,10 @@ JP イースガル · id `500021` · element Ice · tier 4 · race Unique, Beast
 | <img src="../img/kibo/500020.png" width="96" alt=""><br>[Snowpup](../kibo/Snowpup.md) | → Lv30 | <img src="../img/kibo/500021.png" width="96" alt=""><br>**Ysgar** | → Lv60 | <img src="../img/kibo/500022.png" width="96" alt=""><br>[Luporime](../kibo/Luporime.md) |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

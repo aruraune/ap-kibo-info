@@ -13,6 +13,10 @@ JP スピークル · id `500367` · element Light · tier 3 · race Fantasy, Sp
 | <img src="../img/kibo/500365.png" width="96" alt=""><br>[Picarin](../kibo/Picarin.md) | → Lv30 | <img src="../img/kibo/500366.png" width="96" alt=""><br>[Fiar](../kibo/Fiar.md) | → Lv60 | <img src="../img/kibo/500367.png" width="96" alt=""><br>**Speekle** |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

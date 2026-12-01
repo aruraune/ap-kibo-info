@@ -13,6 +13,10 @@ JP 蒜鳥 · id `500897` · element Wood Attribute · tier 3 · race Unique, Fea
 | <img src="../img/kibo/500896.png" width="96" alt=""><br>[Garlicfluff](../kibo/Garlicfluff.md) | → Lv60 | <img src="../img/kibo/500897.png" width="96" alt=""><br>**Garlicbird** |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

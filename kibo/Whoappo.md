@@ -13,6 +13,10 @@ JP ホワッポ · id `500358` · element Wind, Wood Attribute · tier 4 · race
 | <img src="../img/kibo/500357.png" width="96" alt=""><br>[Popoty](../kibo/Popoty.md) | → Lv60 | <img src="../img/kibo/500358.png" width="96" alt=""><br>**Whoappo** |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

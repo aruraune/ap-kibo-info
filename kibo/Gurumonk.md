@@ -13,6 +13,10 @@ JP グルマンク · id `500131` · element Lightning · tier 4 · race Unique,
 | <img src="../img/kibo/500129.png" width="96" alt=""><br>[Homey](../kibo/Homey.md) | → Lv40 | <img src="../img/kibo/500130.png" width="96" alt=""><br>[Waokey](../kibo/Waokey.md) | → Lv60 | <img src="../img/kibo/500131.png" width="96" alt=""><br>**Gurumonk** |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

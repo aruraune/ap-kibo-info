@@ -13,6 +13,10 @@ JP ララティ · id `500819` · element Lightning · tier 3 · race Fantasy, S
 | <img src="../img/kibo/500819.png" width="96" alt=""><br>**Larati** | → Lv60 | <img src="../img/kibo/500820.png" width="96" alt=""><br>[Larappo](../kibo/Larappo.md) |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

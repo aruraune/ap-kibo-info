@@ -13,6 +13,10 @@ JP エレキカッター · id `500070` · element Lightning, Light · tier 6 ·
 | <img src="../img/kibo/500069.png" width="96" alt=""><br>[Electrily](../kibo/Electrily.md) | → Lv60 | <img src="../img/kibo/500070.png" width="96" alt=""><br>**Electrocutter** |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

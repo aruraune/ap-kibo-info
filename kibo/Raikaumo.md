@@ -13,6 +13,10 @@ JP ライカウモ · id `500082` · element Lightning, Earth · tier 5 · race 
 | <img src="../img/kibo/500576.png" width="96" alt=""><br>[Raithump](../kibo/Raithump.md) | → Lv70, Thunderheart Wood ×1 | <img src="../img/kibo/500082.png" width="96" alt=""><br>**Raikaumo** |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

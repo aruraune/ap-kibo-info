@@ -15,6 +15,10 @@ Variant name: Variant Vespervamp
 | <img src="../img/kibo/500573.png" width="96" alt=""><br>[Batty](../kibo/Batty.md) | → Lv30 | <img src="../img/kibo/500574.png" width="96" alt=""><br>[Niybat](../kibo/Niybat.md) | → Lv45 | <img src="../img/kibo/500575.png" width="96" alt=""><br>[Shadiva](../kibo/Shadiva.md) | → Lv60, Crimson Moon Mistbloom ×1 | <img src="../img/kibo/500360.png" width="96" alt=""><br>**Vespervamp** |
 |---|---|---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

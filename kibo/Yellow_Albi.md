@@ -13,6 +13,10 @@ JP イエローアルビ · id `500933` · element Light · tier 5 · race Uniqu
 | <img src="../img/kibo/500932.png" width="96" alt=""><br>[Yellowda](../kibo/Yellowda.md) | → Lv60 | <img src="../img/kibo/500933.png" width="96" alt=""><br>**Yellow Albi** |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

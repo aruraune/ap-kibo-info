@@ -13,6 +13,10 @@ JP コボルターグ · id `500715` · element Ice, Earth · tier 4 · race Uni
 | <img src="../img/kibo/500713.png" width="96" alt=""><br>[Sapitz](../kibo/Sapitz.md) | → Lv40 | <img src="../img/kibo/500714.png" width="96" alt=""><br>[Sapphiras](../kibo/Sapphiras.md) | → Lv60 | <img src="../img/kibo/500715.png" width="96" alt=""><br>**Cobaltag** |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

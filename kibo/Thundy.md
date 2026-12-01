@@ -13,6 +13,10 @@ JP サンディ · id `500173` · element Lightning · tier 1 · race Fantasy, E
 | <img src="../img/kibo/500173.png" width="96" alt=""><br>**Thundy** | → Lv20 | <img src="../img/kibo/500174.png" width="96" alt=""><br>[Thundel](../kibo/Thundel.md) | → Lv40 | <img src="../img/kibo/500175.png" width="96" alt=""><br>[Voltest](../kibo/Voltest.md) |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

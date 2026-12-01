@@ -15,6 +15,10 @@ Variant name: Variant Gadori
 | <img src="../img/kibo/500133.png" width="96" alt=""><br>**Gadori** | → Lv20 | <img src="../img/kibo/500134.png" width="96" alt=""><br>[Gayak](../kibo/Gayak.md) |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

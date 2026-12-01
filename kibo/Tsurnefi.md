@@ -15,6 +15,10 @@ Variant name: Variant Tsurnefi
 | <img src="../img/kibo/500046.png" width="96" alt=""><br>[Tsumo](../kibo/Tsumo.md) | → Lv30 | <img src="../img/kibo/500047.png" width="96" alt=""><br>[Tsulief](../kibo/Tsulief.md) | → Lv60 | <img src="../img/kibo/500048.png" width="96" alt=""><br>**Tsurnefi** |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

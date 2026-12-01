@@ -8,6 +8,10 @@ JP 滅びゆく光のスターミィ · id `500753` · element Dark, Fire Attrib
 
 [← index](../README.md) · [Kibo Arena version](../arena/Starmy_of_the_Perishing_Light.md)
 
+## How to obtain
+
+- Bond reward from **Ruby** — Claim at Bond Level 6 (a preset individual)
+
 ## Special Skill
 
 ### Falling Light — Special Skill

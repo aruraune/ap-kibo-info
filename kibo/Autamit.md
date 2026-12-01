@@ -13,6 +13,10 @@ JP オータミット · id `500470` · element Earth · tier 4 · race Fantasy,
 | <img src="../img/kibo/500469.png" width="96" alt=""><br>[Scareclaw](../kibo/Scareclaw.md) | → Lv60 | <img src="../img/kibo/500470.png" width="96" alt=""><br>**Autamit** |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

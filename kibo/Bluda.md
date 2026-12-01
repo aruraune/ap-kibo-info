@@ -15,6 +15,10 @@ Variant name: Variant Bluda
 | <img src="../img/kibo/500186.png" width="96" alt=""><br>**Bluda** | → Lv60 | <img src="../img/kibo/500187.png" width="96" alt=""><br>[Blue Signa](../kibo/Blue_Signa.md) |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

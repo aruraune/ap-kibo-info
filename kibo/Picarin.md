@@ -13,6 +13,10 @@ JP ピカリン · id `500365` · element Light · tier 3 · race Fantasy, Spiri
 | <img src="../img/kibo/500365.png" width="96" alt=""><br>**Picarin** | → Lv30 | <img src="../img/kibo/500366.png" width="96" alt=""><br>[Fiar](../kibo/Fiar.md) | → Lv60 | <img src="../img/kibo/500367.png" width="96" alt=""><br>[Speekle](../kibo/Speekle.md) |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

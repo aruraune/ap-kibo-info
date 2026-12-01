@@ -8,6 +8,10 @@ JP ロイレー · id `500309` · element Light · tier 5 · race Unique, Beast 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Royle.md)
 
+## How to obtain
+
+- Bond reward from **"Twin Feather" Shalle Ensys** — Claim at Bond Level 6 (a preset individual)
+
 ## Special Skill
 
 ### Radiant Combo — Special Skill

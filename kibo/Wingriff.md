@@ -13,6 +13,10 @@ JP ウィングリフ · id `500056` · element Wind, Light · tier 6 · race Un
 | <img src="../img/kibo/500054.png" width="96" alt=""><br>[Griffa](../kibo/Griffa.md) | → Lv40 | <img src="../img/kibo/500055.png" width="96" alt=""><br>[Griffon](../kibo/Griffon.md) | → Lv60 | <img src="../img/kibo/500056.png" width="96" alt=""><br>**Wingriff** |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

@@ -13,6 +13,10 @@ JP カラベッコ · id `500817` · element Fire Attribute · tier 3 · race Un
 | <img src="../img/kibo/500817.png" width="96" alt=""><br>**Pepperling** | → Lv60 | <img src="../img/kibo/500818.png" width="96" alt=""><br>[Pepperbird](../kibo/Pepperbird.md) |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

@@ -8,6 +8,10 @@ JP ベルベット · id `500755` · element Light, Fire Attribute · tier 9 · 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Velvet.md)
 
+## How to obtain
+
+- Bond reward from **Maple** — Claim at Bond Level 6 (a preset individual)
+
 ## Special Skill
 
 ### Fluff Beam — Special Skill

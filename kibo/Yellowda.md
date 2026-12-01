@@ -13,6 +13,10 @@ JP イエローダ · id `500932` · element Light · tier 5 · race Unique, Fea
 | <img src="../img/kibo/500932.png" width="96" alt=""><br>**Yellowda** | → Lv60 | <img src="../img/kibo/500933.png" width="96" alt=""><br>[Yellow Albi](../kibo/Yellow_Albi.md) |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

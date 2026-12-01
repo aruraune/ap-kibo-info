@@ -13,6 +13,10 @@ JP フルネフィ · id `500125` · element Wind · tier 2 · race Fantasy, Spi
 | <img src="../img/kibo/500123.png" width="96" alt=""><br>[Fumo](../kibo/Fumo.md) | → Lv30 | <img src="../img/kibo/500124.png" width="96" alt=""><br>[Fulief](../kibo/Fulief.md) | → Lv60 | <img src="../img/kibo/500125.png" width="96" alt=""><br>**Furnefi** |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

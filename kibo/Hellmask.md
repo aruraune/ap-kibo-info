@@ -13,6 +13,10 @@ JP 獄鬼面 · id `500321` · element Dark, Fire Attribute · tier 5 · race Fa
 | <img src="../img/kibo/500319.png" width="96" alt=""><br>[Grinmask](../kibo/Grinmask.md) | → Lv40 | <img src="../img/kibo/500320.png" width="96" alt=""><br>[Wrathmask](../kibo/Wrathmask.md) | → Lv60 | <img src="../img/kibo/500321.png" width="96" alt=""><br>**Hellmask** |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

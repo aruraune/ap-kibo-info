@@ -13,6 +13,10 @@ JP メーフォン · id `500600` · element Earth · tier 4 · race Unique, Bea
 | <img src="../img/kibo/500599.png" width="96" alt=""><br>[Shwoof](../kibo/Shwoof.md) | → Lv40 | <img src="../img/kibo/500600.png" width="96" alt=""><br>**Maefon** | → Lv60, Light and Shadow Stone ×1 | <img src="../img/kibo/500601.png" width="96" alt=""><br>[Maewolf](../kibo/Maewolf.md) |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

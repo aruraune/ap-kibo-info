@@ -13,6 +13,10 @@ JP 黒白無安 · id `500558` · element Dark · tier 4 · race Fantasy, Spirit
 | <img src="../img/kibo/500557.png" width="96" alt=""><br>[Inky & Chalky](../kibo/Inky__Chalky.md) | → Lv60 | <img src="../img/kibo/500558.png" width="96" alt=""><br>**Inkchalk Haunt** |
 |---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

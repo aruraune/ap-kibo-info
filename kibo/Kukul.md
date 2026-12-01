@@ -15,6 +15,10 @@ Variant name: Variant Kukul
 | <img src="../img/kibo/500304.png" width="96" alt=""><br>[Kuku](../kibo/Kuku.md) | → Lv40 | <img src="../img/kibo/500305.png" width="96" alt=""><br>**Kukul** | → Lv60 | <img src="../img/kibo/500306.png" width="96" alt=""><br>[Kukulk](../kibo/Kukulk.md) |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

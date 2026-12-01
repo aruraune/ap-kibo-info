@@ -13,6 +13,10 @@ JP マスティーバ · id `500263` · element Water Attribute · tier 5 · rac
 | <img src="../img/kibo/500261.png" width="96" alt=""><br>[Beaver](../kibo/Beaver.md) | → Lv40 | <img src="../img/kibo/500262.png" width="96" alt=""><br>[Waver](../kibo/Waver.md) | → Lv60 | <img src="../img/kibo/500263.png" width="96" alt=""><br>**Mustiva** |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

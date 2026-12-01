@@ -15,6 +15,10 @@ Variant name: Variant Chonoko
 | <img src="../img/kibo/500057.png" width="96" alt=""><br>**Chonoko** | → Lv40 | <img src="../img/kibo/500025.png" width="96" alt=""><br>[Boaraga](../kibo/Boaraga.md) | → Lv60, Thunderous Crown ×1 | <img src="../img/kibo/500231.png" width="96" alt=""><br>[King Raga](../kibo/King_Raga.md) |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

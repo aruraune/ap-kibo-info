@@ -13,6 +13,10 @@ JP スノウミー · id `500080` · element Ice · tier 6 · race Fantasy, Spir
 | <img src="../img/kibo/500079.png" width="96" alt=""><br>[Snowbow](../kibo/Snowbow.md) | → Lv40 | <img src="../img/kibo/500080.png" width="96" alt=""><br>**Snowmy** | → Lv60 | <img src="../img/kibo/500081.png" width="96" alt=""><br>[Sharbit](../kibo/Sharbit.md) |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

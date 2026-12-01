@@ -13,6 +13,10 @@ JP チーコ · id `500254` · element Ice · tier 5 · race Unique, Beast · ro
 | <img src="../img/kibo/500254.png" width="96" alt=""><br>**Chiko** | → Lv40 | <img src="../img/kibo/500255.png" width="96" alt=""><br>[Teaga](../kibo/Teaga.md) | → Lv60 | <img src="../img/kibo/500256.png" width="96" alt=""><br>[Galtigar](../kibo/Galtigar.md) |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*

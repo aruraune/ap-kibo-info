@@ -8,6 +8,10 @@ JP パモーラ · id `500296` · element Lightning, Wind · tier 4 · race Uniq
 
 [← index](../README.md) · [Kibo Arena version](../arena/Pamora.md)
 
+## How to obtain
+
+- Bond reward from **Faridah** — Claim at Bond Level 6 (a preset individual)
+
 ## Special Skill
 
 ### Thunder Dash — Special Skill

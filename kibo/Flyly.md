@@ -15,6 +15,10 @@ Variant name: Variant Flyly
 | <img src="../img/kibo/500066.png" width="96" alt=""><br>[Airay](../kibo/Airay.md) | → Lv30 | <img src="../img/kibo/500067.png" width="96" alt=""><br>**Flyly** | → Lv60 | <img src="../img/kibo/500068.png" width="96" alt=""><br>[Staray](../kibo/Staray.md) |
 |---|---|---|---|---|
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
 ## Where it spawns
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
