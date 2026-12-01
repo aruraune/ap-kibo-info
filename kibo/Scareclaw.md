@@ -15,9 +15,9 @@ JP スキャーク · id `500469` · element Earth · tier 4 · race Fantasy, Au
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Fleece City** — 17 points
+- **Fleece City** — 16 points
 
   <img src="../img/spawn/500469_101.jpg" width="480" alt="Fleece City">
 

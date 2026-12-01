@@ -15,15 +15,11 @@ JP フーモ · id `500123` · element Wind · tier 2 · race Fantasy, Spirit ·
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **Sprout Valley** — 4 points
 
   <img src="../img/spawn/500123_100.jpg" width="480" alt="Sprout Valley">
-
-- **Fleece City** — 3 points
-
-  <img src="../img/spawn/500123_101.jpg" width="480" alt="Fleece City">
 
 
 ## Special Skill

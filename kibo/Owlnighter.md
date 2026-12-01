@@ -15,14 +15,14 @@ JP ニィトール · id `500355` · element Dark · tier 4 · race Unique, Feat
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **Fleece City** — 4 points
-
-  <img src="../img/spawn/500355_101.jpg" width="480" alt="Fleece City">
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **map 901** — 3 points
 - **map 933** — 3 points
+- **Fleece City** — 2 points
+
+  <img src="../img/spawn/500355_101.jpg" width="480" alt="Fleece City">
+
 - **map 6327** — 1 point
 - **map 6355** — 1 point
 - **map 6557** — 1 point

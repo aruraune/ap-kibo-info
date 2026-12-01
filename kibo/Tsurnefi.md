@@ -17,15 +17,7 @@ Variant name: Variant Tsurnefi
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **Sprout Valley** — 4 points
-
-  <img src="../img/spawn/500048_100.jpg" width="480" alt="Sprout Valley">
-
-- **Fleece City** — 3 points
-
-  <img src="../img/spawn/500048_101.jpg" width="480" alt="Fleece City">
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **map 901** — 2 points
 - **map 933** — 2 points

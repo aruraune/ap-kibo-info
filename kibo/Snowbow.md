@@ -15,7 +15,7 @@ JP スノボウ · id `500079` · element Ice · tier 6 · race Fantasy, Spirit 
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **map 6832** — 2 points
 - **map 942** — 1 point

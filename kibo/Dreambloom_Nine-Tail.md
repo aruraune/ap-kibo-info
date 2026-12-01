@@ -15,7 +15,7 @@ JP 夢華の九尾 · id `500611` · element Fire Attribute, Wind · tier 6 · r
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **map 901** — 1 point
 - **map 933** — 1 point

@@ -15,9 +15,9 @@ JP ヘヴィーロ · id `500468` · element Earth · tier 4 · race Unique, Bea
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Fleece City** — 20 points
+- **Fleece City** — 17 points
 
   <img src="../img/spawn/500468_101.jpg" width="480" alt="Fleece City">
 

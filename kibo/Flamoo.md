@@ -13,19 +13,6 @@ JP モーモ · id `500244` · element Fire Attribute · tier 5 · race Unique, 
 | <img src="../img/kibo/500244.png" width="96" alt=""><br>**Flamoo** | → Lv40 | <img src="../img/kibo/500245.png" width="96" alt=""><br>[Flaimo](../kibo/Flaimo.md) | → Lv60 | <img src="../img/kibo/500246.png" width="96" alt=""><br>[Taurick](../kibo/Taurick.md) |
 |---|---|---|---|---|
 
-## Where it spawns
-
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **Sprout Valley** — 5 points
-
-  <img src="../img/spawn/500244_100.jpg" width="480" alt="Sprout Valley">
-
-- **Charlulu Village** — 4 points
-
-  <img src="../img/spawn/500244_200.jpg" width="480" alt="Charlulu Village">
-
-
 ## Special Skill
 
 ### Flamoo's Charge — Special Skill

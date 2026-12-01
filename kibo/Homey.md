@@ -15,9 +15,9 @@ JP ホーミィ · id `500129` · element Lightning · tier 4 · race Unique, Be
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Fleece City** — 10 points
+- **Fleece City** — 7 points
 
   <img src="../img/spawn/500129_101.jpg" width="480" alt="Fleece City">
 

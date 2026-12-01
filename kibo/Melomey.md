@@ -12,37 +12,23 @@ Variant name: Variant Melomey
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 22 points
+- **Sprout Valley** — 16 points
 
   <img src="../img/spawn/500093_100.jpg" width="480" alt="Sprout Valley">
 
-- **Fleece City** — 11 points
-
-  <img src="../img/spawn/500093_101.jpg" width="480" alt="Fleece City">
-
 - **Sprout Valley - Low** — 10 points
 - **Sprout Valley - Medium** — 4 points
-- **Charlulu Village Mirror** — 3 points
+- **Fleece City** — 2 points
 
-  <img src="../img/spawn/500093_201.jpg" width="480" alt="Charlulu Village Mirror">
-
-- **map 6209** — 3 points
-- **Charlulu Village** — 2 points
-
-  <img src="../img/spawn/500093_200.jpg" width="480" alt="Charlulu Village">
+  <img src="../img/spawn/500093_101.jpg" width="480" alt="Fleece City">
 
 - **map 6861** — 2 points
 - **map 942** — 2 points
 - **TBD Lv. 4** — 1 point
-- **Delivery Dash Dungeon 1-1** — 1 point
 - **map 6340** — 1 point
 - **map 649** — 1 point
-- **Farm** — 1 point
-
-  <img src="../img/spawn/500093_701.jpg" width="480" alt="Farm">
-
 
 ## Special Skill
 

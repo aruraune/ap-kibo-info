@@ -12,15 +12,15 @@ Variant name: Variant Gururu
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Fleece City** — 19 points
-
-  <img src="../img/spawn/500213_101.jpg" width="480" alt="Fleece City">
-
-- **Sprout Valley** — 12 points
+- **Sprout Valley** — 9 points
 
   <img src="../img/spawn/500213_100.jpg" width="480" alt="Sprout Valley">
+
+- **Fleece City** — 2 points
+
+  <img src="../img/spawn/500213_101.jpg" width="480" alt="Fleece City">
 
 - **Sprout Valley - Low** — 2 points
 - **map 61010** — 1 point

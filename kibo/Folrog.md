@@ -15,19 +15,19 @@ JP フォローグ · id `500096` · element Dark · tier 3 · race Unique, Molt
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 6 points
+- **Sprout Valley** — 5 points
 
   <img src="../img/spawn/500096_100.jpg" width="480" alt="Sprout Valley">
 
-- **Lampblack Mine: Upper** — 2 points
 - **map 901** — 2 points
 - **map 933** — 2 points
 - **Fleece City** — 1 point
 
   <img src="../img/spawn/500096_101.jpg" width="480" alt="Fleece City">
 
+- **Lampblack Mine: Upper** — 1 point
 - **TBD Lv. 3** — 1 point
 - **map 6327** — 1 point
 - **map 6343** — 1 point

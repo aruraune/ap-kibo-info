@@ -17,30 +17,20 @@ Variant name: Variant Cabbird
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 31 points
+- **Sprout Valley** — 17 points
 
   <img src="../img/spawn/500024_100.jpg" width="480" alt="Sprout Valley">
 
-- **Fleece City** — 20 points
+- **Fleece City** — 16 points
 
   <img src="../img/spawn/500024_101.jpg" width="480" alt="Fleece City">
-
-- **Charlulu Village** — 12 points
-
-  <img src="../img/spawn/500024_200.jpg" width="480" alt="Charlulu Village">
 
 - **Sprout Valley - Medium** — 8 points
 - **map 6557** — 7 points
 - **Sprout Valley - Low** — 7 points
-- **map 6219** — 6 points
 - **map 610** — 5 points
-- **Charlulu Village Mirror** — 4 points
-
-  <img src="../img/spawn/500024_201.jpg" width="480" alt="Charlulu Village Mirror">
-
-- **map 6209** — 4 points
 - **map 6587** — 3 points
 - **map 6550** — 2 points
 - **map 6811** — 2 points
@@ -53,7 +43,6 @@ Variant name: Variant Cabbird
   <img src="../img/spawn/500024_102.jpg" width="480" alt="Uncharted Woodland">
 
 - **map 1114** — 1 point
-- **"Deeper in the Forest"** — 1 point
 - **map 6335** — 1 point
 - **map 6347** — 1 point
 - **map 647** — 1 point

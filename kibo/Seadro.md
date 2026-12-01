@@ -15,9 +15,9 @@ JP シードロ · id `500097` · element Water Attribute · tier 5 · race Fant
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Fleece City** — 8 points
+- **Fleece City** — 6 points
 
   <img src="../img/spawn/500097_101.jpg" width="480" alt="Fleece City">
 

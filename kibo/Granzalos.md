@@ -15,9 +15,9 @@ JP グランザロス · id `500053` · element Earth · tier 4 · race Unique, 
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 8 points
+- **Sprout Valley** — 3 points
 
   <img src="../img/spawn/500053_100.jpg" width="480" alt="Sprout Valley">
 
@@ -25,7 +25,6 @@ JP グランザロス · id `500053` · element Earth · tier 4 · race Unique, 
 
   <img src="../img/spawn/500053_101.jpg" width="480" alt="Fleece City">
 
-- **Lampblack Mine: Upper** — 3 points
 - **map 901** — 3 points
 - **map 933** — 3 points
 - **map 1101** — 1 point
@@ -34,6 +33,7 @@ JP グランザロス · id `500053` · element Earth · tier 4 · race Unique, 
 - **Rockwall Shield Lv. 2** — 1 point
 - **map 610** — 1 point
 - **map 620** — 1 point
+- **Lampblack Mine: Upper** — 1 point
 - **Tutorial - Lily SR** — 1 point
 - **map 6334** — 1 point
 - **map 6550** — 1 point
@@ -42,7 +42,6 @@ JP グランザロス · id `500053` · element Earth · tier 4 · race Unique, 
 - **map 6809** — 1 point
 - **map 6826** — 1 point
 - **map 6849** — 1 point
-- **map 802** — 1 point
 - **map 942** — 1 point
 
 ## Special Skill

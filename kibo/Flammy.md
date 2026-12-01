@@ -8,25 +8,6 @@ JP フラミー · id `500747` · element Fire Attribute · tier 3 · race Uniqu
 
 [← index](../README.md) · [Kibo Arena version](../arena/Flammy.md)
 
-## Where it spawns
-
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **Sprout Valley** — 9 points
-
-  <img src="../img/spawn/500747_100.jpg" width="480" alt="Sprout Valley">
-
-- **Fleece City** — 5 points
-
-  <img src="../img/spawn/500747_101.jpg" width="480" alt="Fleece City">
-
-- **Charlulu Village Mirror** — 1 point
-
-  <img src="../img/spawn/500747_201.jpg" width="480" alt="Charlulu Village Mirror">
-
-- **map 6209** — 1 point
-- **map 6225** — 1 point
-
 ## Special Skill
 
 ### Cheeping Fireball — Special Skill

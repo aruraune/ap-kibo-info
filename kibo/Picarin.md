@@ -15,17 +15,16 @@ JP ピカリン · id `500365` · element Light · tier 3 · race Fantasy, Spiri
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Fleece City** — 21 points
-
-  <img src="../img/spawn/500365_101.jpg" width="480" alt="Fleece City">
-
-- **Sprout Valley** — 19 points
+- **Sprout Valley** — 16 points
 
   <img src="../img/spawn/500365_100.jpg" width="480" alt="Sprout Valley">
 
-- **"Deeper in the Forest"** — 1 point
+- **Fleece City** — 12 points
+
+  <img src="../img/spawn/500365_101.jpg" width="480" alt="Fleece City">
+
 
 ## Special Skill
 

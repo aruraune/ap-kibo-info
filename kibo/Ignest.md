@@ -15,7 +15,7 @@ JP イグネスト · id `500007` · element Fire Attribute · tier 1 · race Fa
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **map 6836** — 3 points
 - **Sprout Valley** — 2 points

@@ -15,14 +15,12 @@ JP ボマーク · id `500293` · element Water Attribute, Fire Attribute · tie
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Fleece City** — 15 points
+- **Fleece City** — 8 points
 
   <img src="../img/spawn/500293_101.jpg" width="480" alt="Fleece City">
 
-- **map 923** — 3 points
-- **map 942** — 3 points
 - **map 6579** — 1 point
 - **map 6580** — 1 point
 

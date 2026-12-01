@@ -17,23 +17,19 @@ Variant name: Variant Flyly
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 18 points
+- **Sprout Valley** — 14 points
 
   <img src="../img/spawn/500067_100.jpg" width="480" alt="Sprout Valley">
-
-- **Charlulu Village** — 5 points
-
-  <img src="../img/spawn/500067_200.jpg" width="480" alt="Charlulu Village">
-
-- **Fleece City** — 3 points
-
-  <img src="../img/spawn/500067_101.jpg" width="480" alt="Fleece City">
 
 - **map 6847** — 2 points
 - **Sprout Valley - Low** — 2 points
 - **Sprout Valley - Medium** — 2 points
+- **Charlulu Village** — 1 point
+
+  <img src="../img/spawn/500067_200.jpg" width="480" alt="Charlulu Village">
+
 - **Rockwall Shield Lv. 2** — 1 point
 - **Rockwall Shield Lv. 3** — 1 point
 - **Rapids Ward Lv. 2** — 1 point

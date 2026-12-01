@@ -15,7 +15,7 @@ JP センザロ · id `500052` · element Earth · tier 4 · race Unique, Scale 
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **Fleece City** — 9 points
 
@@ -25,8 +25,6 @@ JP センザロ · id `500052` · element Earth · tier 4 · race Unique, Scale 
 
   <img src="../img/spawn/500052_100.jpg" width="480" alt="Sprout Valley">
 
-- **map 802** — 8 points
-- **Lampblack Mine: Upper** — 5 points
 - **map 6557** — 5 points
 - **map 610** — 4 points
 - **map 6587** — 4 points
@@ -35,6 +33,7 @@ JP センザロ · id `500052` · element Earth · tier 4 · race Unique, Scale 
 - **map 6550** — 2 points
 - **map 6580** — 2 points
 - **map 676** — 2 points
+- **map 802** — 2 points
 - **map 1101** — 1 point
 - **map 1109** — 1 point
 - **Evergreen Ward Lv. 2** — 1 point
@@ -42,6 +41,7 @@ JP センザロ · id `500052` · element Earth · tier 4 · race Unique, Scale 
 - **Rockwall Shield Lv. 2** — 1 point
 - **map 62003** — 1 point
 - **map 62004** — 1 point
+- **Lampblack Mine: Upper** — 1 point
 - **Tutorial - Abby SSR** — 1 point
 - **Tutorial - Luruka SSR** — 1 point
 - **map 630** — 1 point

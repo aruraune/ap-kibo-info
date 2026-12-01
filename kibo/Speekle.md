@@ -15,9 +15,9 @@ JP スピークル · id `500367` · element Light · tier 3 · race Fantasy, Sp
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Fleece City** — 12 points
+- **Fleece City** — 11 points
 
   <img src="../img/spawn/500367_101.jpg" width="480" alt="Fleece City">
 

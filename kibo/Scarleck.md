@@ -17,9 +17,9 @@ Variant name: Variant Scarleck
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 6 points
+- **Sprout Valley** — 5 points
 
   <img src="../img/spawn/500158_100.jpg" width="480" alt="Sprout Valley">
 

@@ -17,17 +17,13 @@ Variant name: Variant Tidalest
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 4 points
+- **Sprout Valley** — 2 points
 
   <img src="../img/spawn/500004_100.jpg" width="480" alt="Sprout Valley">
 
 - **map 6558** — 2 points
-- **Charlulu Village** — 1 point
-
-  <img src="../img/spawn/500004_200.jpg" width="480" alt="Charlulu Village">
-
 - **map 902** — 1 point
 - **Sprout Valley - Low** — 1 point
 

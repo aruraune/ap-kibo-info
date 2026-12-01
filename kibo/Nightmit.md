@@ -15,7 +15,7 @@ JP ニートミット · id `500816` · element Dark, Earth · tier 4 · race Fa
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **Fleece City** — 11 points
 

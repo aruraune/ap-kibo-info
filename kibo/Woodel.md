@@ -15,16 +15,11 @@ JP ウッデル · id `500148` · element Wood Attribute · tier 1 · race Fanta
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 16 points
+- **Sprout Valley** — 13 points
 
   <img src="../img/spawn/500148_100.jpg" width="480" alt="Sprout Valley">
-
-- **map 860** — 7 points
-- **Fleece City** — 1 point
-
-  <img src="../img/spawn/500148_101.jpg" width="480" alt="Fleece City">
 
 - **map 6806** — 1 point
 

@@ -15,9 +15,9 @@ JP メーフィ · id `500599` · element Earth · tier 4 · race Unique, Beast 
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Fleece City** — 12 points
+- **Fleece City** — 9 points
 
   <img src="../img/spawn/500599_101.jpg" width="480" alt="Fleece City">
 

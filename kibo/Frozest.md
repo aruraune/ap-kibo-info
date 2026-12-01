@@ -15,7 +15,7 @@ JP フローゼスト · id `500116` · element Ice · tier 1 · race Fantasy, E
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **Sprout Valley - Medium** — 6 points
 - **map 6812** — 2 points

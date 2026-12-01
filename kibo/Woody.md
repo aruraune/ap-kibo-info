@@ -15,7 +15,7 @@ JP ウッディ · id `500147` · element Wood Attribute · tier 1 · race Fanta
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **Sprout Valley** — 15 points
 

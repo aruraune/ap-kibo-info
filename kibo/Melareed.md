@@ -15,9 +15,9 @@ JP メラリード · id `500215` · element Fire Attribute · tier 5 · race Un
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Fleece City** — 7 points
+- **Fleece City** — 6 points
 
   <img src="../img/spawn/500215_101.jpg" width="480" alt="Fleece City">
 

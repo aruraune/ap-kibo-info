@@ -12,10 +12,10 @@ Variant name: Variant Harcha
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **Sprout Valley - Low** — 13 points
-- **Sprout Valley** — 12 points
+- **Sprout Valley** — 7 points
 
   <img src="../img/spawn/500120_100.jpg" width="480" alt="Sprout Valley">
 
@@ -27,10 +27,6 @@ Variant name: Variant Harcha
   <img src="../img/spawn/500120_101.jpg" width="480" alt="Fleece City">
 
 - **map 1500** — 2 points
-- **Charlulu Village** — 2 points
-
-  <img src="../img/spawn/500120_200.jpg" width="480" alt="Charlulu Village">
-
 - **map 6342** — 2 points
 - **map 942** — 2 points
 - **map 620** — 1 point

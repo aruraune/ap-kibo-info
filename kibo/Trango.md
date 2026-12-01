@@ -12,20 +12,17 @@ Variant name: Variant Trango
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **Fleece City** — 37 points
-
-  <img src="../img/spawn/500206_101.jpg" width="480" alt="Fleece City">
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **Sprout Valley** — 5 points
 
   <img src="../img/spawn/500206_100.jpg" width="480" alt="Sprout Valley">
 
-- **"Deeper in the Forest"** — 3 points
+- **Fleece City** — 4 points
+
+  <img src="../img/spawn/500206_101.jpg" width="480" alt="Fleece City">
+
 - **map 6241** — 3 points
-- **Giant Tree Ruins** — 1 point
-- **map 6235** — 1 point
 - **map 6340** — 1 point
 - **map 6359** — 1 point
 - **map 6364** — 1 point

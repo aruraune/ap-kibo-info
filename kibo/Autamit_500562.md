@@ -6,15 +6,6 @@ JP オータミット · id `500562` · element Earth · tier 0 · race Fantasy,
 
 [← index](../README.md) · [Kibo Arena version](../arena/Autamit_500562.md)
 
-## Where it spawns
-
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **Fleece City** — 1 point
-
-  <img src="../img/spawn/500562_101.jpg" width="480" alt="Fleece City">
-
-
 ## Special Skill
 
 ### Scythe Storm — Special Skill

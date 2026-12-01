@@ -15,7 +15,7 @@ JP フラウ · id `500247` · element Lightning · tier 4 · race Unique, Beast
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **Fleece City** — 8 points
 

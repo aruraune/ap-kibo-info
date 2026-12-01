@@ -15,7 +15,7 @@ JP チーコ · id `500254` · element Ice · tier 5 · race Unique, Beast · ro
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **Fleece City** — 6 points
 

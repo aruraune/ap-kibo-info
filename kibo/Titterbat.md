@@ -15,19 +15,18 @@ JP ニャバット · id `500180` · element Dark · tier 4 · race Fantasy, Spi
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **Fleece City** — 7 points
 
   <img src="../img/spawn/500180_101.jpg" width="480" alt="Fleece City">
 
-- **Lampblack Mine: Upper** — 7 points
+- **Lampblack Mine: Upper** — 3 points
 - **map 6557** — 3 points
-- **Sprout Valley** — 2 points
+- **Sprout Valley** — 1 point
 
   <img src="../img/spawn/500180_100.jpg" width="480" alt="Sprout Valley">
 
-- **Hall of Plenty** — 1 point
 - **TBD Lv. 2** — 1 point
 - **TBD Lv. 3** — 1 point
 - **map 652** — 1 point

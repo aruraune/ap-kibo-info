@@ -15,7 +15,7 @@ JP ロッコロ · id `500051` · element Earth · tier 4 · race Unique, Scale 
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **Sprout Valley** — 13 points
 

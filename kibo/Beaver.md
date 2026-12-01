@@ -13,19 +13,6 @@ JP ビリバー · id `500261` · element Water Attribute · tier 5 · race Uniq
 | <img src="../img/kibo/500261.png" width="96" alt=""><br>**Beaver** | → Lv40 | <img src="../img/kibo/500262.png" width="96" alt=""><br>[Waver](../kibo/Waver.md) | → Lv60 | <img src="../img/kibo/500263.png" width="96" alt=""><br>[Mustiva](../kibo/Mustiva.md) |
 |---|---|---|---|---|
 
-## Where it spawns
-
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **Charlulu Village** — 4 points
-
-  <img src="../img/spawn/500261_200.jpg" width="480" alt="Charlulu Village">
-
-- **Sprout Valley** — 2 points
-
-  <img src="../img/spawn/500261_100.jpg" width="480" alt="Sprout Valley">
-
-
 ## Special Skill
 
 ### Water Strike — Special Skill

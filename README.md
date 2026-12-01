@@ -30,8 +30,8 @@ Each skill lists its **effects** as the game's battle config defines them.
   cast by a Kibo, *source* is that Kibo (Trango's buff reads its own base Max HP through *source*).
 - **Developer note (machine-translated)**: the developers' internal Chinese note, machine-translated. It
   can be out of date; the numbers in the tables come from the config, not from the note.
-- **Where it spawns / spawns in**: maps (the game's `world_city` names) with spawn or encounter points
-  for the Kibo in the map data, most first. Some only appear during story steps or events. Kibo without spawn
+- **Where it spawns**: maps (the game's `world_city` names) with wild encounter points that can produce
+  the Kibo, most first (NPC Kibo placed in towns are not counted). Some only appear during story steps or events. Kibo without spawn
   points (egg-only, event, boss variants) have no list.
 - **raw data** (collapsed): the original formula, `valueParam` and internal fields, as stored.
 

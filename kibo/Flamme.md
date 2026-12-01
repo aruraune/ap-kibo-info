@@ -17,26 +17,13 @@ Variant name: Variant Flamme
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 16 points
+- **Sprout Valley** — 13 points
 
   <img src="../img/spawn/500037_100.jpg" width="480" alt="Sprout Valley">
 
 - **Sprout Valley - Low** — 7 points
-- **Charlulu Village** — 2 points
-
-  <img src="../img/spawn/500037_200.jpg" width="480" alt="Charlulu Village">
-
-- **Charlulu Village Mirror** — 2 points
-
-  <img src="../img/spawn/500037_201.jpg" width="480" alt="Charlulu Village Mirror">
-
-- **map 6209** — 2 points
-- **Farm** — 1 point
-
-  <img src="../img/spawn/500037_701.jpg" width="480" alt="Farm">
-
 - **map 924** — 1 point
 
 ## Special Skill

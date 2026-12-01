@@ -10,13 +10,13 @@ JP サラマンド · id `500058` · element Fire Attribute · tier 4 · race Un
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 11 points
+- **Sprout Valley** — 6 points
 
   <img src="../img/spawn/500058_100.jpg" width="480" alt="Sprout Valley">
 
-- **Fleece City** — 10 points
+- **Fleece City** — 6 points
 
   <img src="../img/spawn/500058_101.jpg" width="480" alt="Fleece City">
 

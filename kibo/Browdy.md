@@ -15,17 +15,16 @@ JP ブラウディ · id `500208` · element Wood Attribute · tier 4 · race Un
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Fleece City** — 14 points
+- **Fleece City** — 10 points
 
   <img src="../img/spawn/500208_101.jpg" width="480" alt="Fleece City">
 
-- **Sprout Valley** — 12 points
+- **Sprout Valley** — 9 points
 
   <img src="../img/spawn/500208_100.jpg" width="480" alt="Sprout Valley">
 
-- **Delivery Dash Dungeon 1-1** — 3 points
 - **map 6331** — 2 points
 - **map 6582** — 2 points
 - **Evergreen Ward Lv. 3** — 1 point

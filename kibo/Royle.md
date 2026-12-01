@@ -8,15 +8,6 @@ JP ロイレー · id `500309` · element Light · tier 5 · race Unique, Beast 
 
 [← index](../README.md) · [Kibo Arena version](../arena/Royle.md)
 
-## Where it spawns
-
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **Fleece City** — 4 points
-
-  <img src="../img/spawn/500309_101.jpg" width="480" alt="Fleece City">
-
-
 ## Special Skill
 
 ### Radiant Combo — Special Skill

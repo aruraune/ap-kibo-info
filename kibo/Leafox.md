@@ -13,16 +13,6 @@ JP リーフォ · id `500258` · element Wood Attribute · tier 5 · race Uniqu
 | <img src="../img/kibo/500258.png" width="96" alt=""><br>**Leafox** | → Lv40 | <img src="../img/kibo/500259.png" width="96" alt=""><br>[Flattail](../kibo/Flattail.md) | → Lv60 | <img src="../img/kibo/500260.png" width="96" alt=""><br>[Kronek](../kibo/Kronek.md) |
 |---|---|---|---|---|
 
-## Where it spawns
-
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **Sprout Valley** — 7 points
-
-  <img src="../img/spawn/500258_100.jpg" width="480" alt="Sprout Valley">
-
-- **map 924** — 1 point
-
 ## Special Skill
 
 ### Breath of New Shoots — Special Skill

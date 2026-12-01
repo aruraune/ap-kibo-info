@@ -15,13 +15,13 @@ JP シュネルフ · id `500001` · element Wind · tier 3 · race Unique, Beas
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 58 points
+- **Sprout Valley** — 22 points
 
   <img src="../img/spawn/500001_100.jpg" width="480" alt="Sprout Valley">
 
-- **Fleece City** — 19 points
+- **Fleece City** — 10 points
 
   <img src="../img/spawn/500001_101.jpg" width="480" alt="Fleece City">
 
@@ -33,7 +33,6 @@ JP シュネルフ · id `500001` · element Wind · tier 3 · race Unique, Beas
 - **map 6843** — 2 points
 - **Sprout Valley - Low** — 2 points
 - **map 62139** — 1 point
-- **map 6237** — 1 point
 - **map 6337** — 1 point
 - **map 6342** — 1 point
 - **map 6349** — 1 point

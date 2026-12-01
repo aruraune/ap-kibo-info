@@ -15,7 +15,7 @@ JP マスティーバ · id `500263` · element Water Attribute · tier 5 · rac
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **map 901** — 1 point
 - **map 933** — 1 point

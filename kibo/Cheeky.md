@@ -15,7 +15,7 @@ JP チーキィ · id `500179` · element Dark · tier 4 · race Fantasy, Spirit
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **map 942** — 2 points
 - **Fleece City** — 1 point

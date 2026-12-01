@@ -17,9 +17,9 @@ Variant name: Variant Rainel
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 18 points
+- **Sprout Valley** — 12 points
 
   <img src="../img/spawn/500003_100.jpg" width="480" alt="Sprout Valley">
 
@@ -33,11 +33,6 @@ Variant name: Variant Rainel
 
   <img src="../img/spawn/500003_102.jpg" width="480" alt="Uncharted Woodland">
 
-- **Charlulu Village** — 2 points
-
-  <img src="../img/spawn/500003_200.jpg" width="480" alt="Charlulu Village">
-
-- **map 1104** — 1 point
 - **map 6350** — 1 point
 - **map 655** — 1 point
 - **map 902** — 1 point

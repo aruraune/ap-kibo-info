@@ -15,24 +15,19 @@ JP スカイホーク · id `500065` · element Wind · tier 4 · race Unique, F
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 18 points
+- **Sprout Valley** — 7 points
 
   <img src="../img/spawn/500065_100.jpg" width="480" alt="Sprout Valley">
 
 - **map 901** — 3 points
 - **map 933** — 3 points
-- **Charlulu Village Mirror** — 1 point
-
-  <img src="../img/spawn/500065_201.jpg" width="480" alt="Charlulu Village Mirror">
-
 - **Skyward Ward Lv. 3** — 1 point
 - **Skyward Ward Lv. 4** — 1 point
 - **Skyward Ward Lv. 5** — 1 point
 - **TBD 1 Lv. 3** — 1 point
 - **TBD 1 Lv. 4** — 1 point
-- **map 6209** — 1 point
 - **map 630** — 1 point
 - **map 6322** — 1 point
 - **map 6334** — 1 point

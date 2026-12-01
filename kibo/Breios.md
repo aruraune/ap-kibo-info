@@ -17,11 +17,7 @@ Variant name: Variant Breios
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **Sprout Valley** — 2 points
-
-  <img src="../img/spawn/500039_100.jpg" width="480" alt="Sprout Valley">
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **map 901** — 2 points
 - **map 933** — 2 points

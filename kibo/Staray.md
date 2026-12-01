@@ -17,14 +17,14 @@ Variant name: Variant Staray
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **Sprout Valley** — 7 points
-
-  <img src="../img/spawn/500068_100.jpg" width="480" alt="Sprout Valley">
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **map 901** — 4 points
 - **map 933** — 4 points
+- **Sprout Valley** — 3 points
+
+  <img src="../img/spawn/500068_100.jpg" width="480" alt="Sprout Valley">
+
 - **Rockwall Shield Lv. 2** — 1 point
 - **Rockwall Shield Lv. 3** — 1 point
 - **Rapids Ward Lv. 2** — 1 point

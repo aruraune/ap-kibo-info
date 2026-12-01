@@ -15,13 +15,13 @@ JP ピアッド · id `500368` · element Wind, Lightning · tier 4 · race Uniq
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 22 points
+- **Sprout Valley** — 14 points
 
   <img src="../img/spawn/500368_100.jpg" width="480" alt="Sprout Valley">
 
-- **Fleece City** — 18 points
+- **Fleece City** — 11 points
 
   <img src="../img/spawn/500368_101.jpg" width="480" alt="Fleece City">
 

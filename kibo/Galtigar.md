@@ -15,14 +15,14 @@ JP ガルティガー · id `500256` · element Ice · tier 5 · race Unique, Be
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **Fleece City** — 3 points
-
-  <img src="../img/spawn/500256_101.jpg" width="480" alt="Fleece City">
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **map 901** — 3 points
 - **map 933** — 3 points
+- **Fleece City** — 2 points
+
+  <img src="../img/spawn/500256_101.jpg" width="480" alt="Fleece City">
+
 - **Tutorial - Starborn SR** — 1 point
 - **Tutorial - Terara SR** — 1 point
 - **Tutorial - Han Youyou SR** — 1 point

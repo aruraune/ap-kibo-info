@@ -8,15 +8,6 @@ JP 進化教団宣教師 · id `500555` · element Dark · tier 0 · race Specia
 
 [← index](../README.md) · [Kibo Arena version](../arena/Evolutionary_Order_Missionary.md)
 
-## Where it spawns
-
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
-
-- **Sprout Valley** — 2 points
-
-  <img src="../img/spawn/500555_100.jpg" width="480" alt="Sprout Valley">
-
-
 ## Special Skill
 
 ### 阿比-大招 — Special Skill

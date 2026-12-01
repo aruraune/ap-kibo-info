@@ -17,9 +17,9 @@ Variant name: Variant Bluda
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Fleece City** — 48 points
+- **Fleece City** — 32 points
 
   <img src="../img/spawn/500186_101.jpg" width="480" alt="Fleece City">
 

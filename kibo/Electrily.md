@@ -15,9 +15,9 @@ JP エレキリー · id `500069` · element Lightning, Light · tier 6 · race 
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Fleece City** — 5 points
+- **Fleece City** — 1 point
 
   <img src="../img/spawn/500069_101.jpg" width="480" alt="Fleece City">
 

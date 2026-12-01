@@ -15,23 +15,15 @@ JP ファイエル · id `500006` · element Fire Attribute · tier 1 · race Fa
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 18 points
+- **Sprout Valley** — 6 points
 
   <img src="../img/spawn/500006_100.jpg" width="480" alt="Sprout Valley">
 
 - **Fleece City** — 2 points
 
   <img src="../img/spawn/500006_101.jpg" width="480" alt="Fleece City">
-
-- **Charlulu Village** — 1 point
-
-  <img src="../img/spawn/500006_200.jpg" width="480" alt="Charlulu Village">
-
-- **Charlulu Village Mirror** — 1 point
-
-  <img src="../img/spawn/500006_201.jpg" width="480" alt="Charlulu Village Mirror">
 
 - **map 6339** — 1 point
 - **map 667** — 1 point

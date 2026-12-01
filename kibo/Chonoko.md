@@ -17,15 +17,11 @@ Variant name: Variant Chonoko
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 11 points
+- **Sprout Valley** — 9 points
 
   <img src="../img/spawn/500057_100.jpg" width="480" alt="Sprout Valley">
-
-- **Charlulu Village** — 4 points
-
-  <img src="../img/spawn/500057_200.jpg" width="480" alt="Charlulu Village">
 
 - **Sprout Valley - Medium** — 3 points
 - **map 6346** — 2 points
@@ -36,6 +32,10 @@ Variant name: Variant Chonoko
 - **map 679** — 2 points
 - **map 6819** — 2 points
 - **Sprout Valley - Low** — 2 points
+- **Charlulu Village** — 1 point
+
+  <img src="../img/spawn/500057_200.jpg" width="480" alt="Charlulu Village">
+
 - **Azure Thunder Boon Lv. 3** — 1 point
 - **Azure Thunder Boon Lv. 4** — 1 point
 - **Azure Thunder Boon Lv. 5** — 1 point

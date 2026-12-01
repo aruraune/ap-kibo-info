@@ -15,9 +15,9 @@ JP ポポティ · id `500357` · element Wind, Wood Attribute · tier 4 · race
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Fleece City** — 64 points
+- **Fleece City** — 59 points
 
   <img src="../img/spawn/500357_101.jpg" width="480" alt="Fleece City">
 

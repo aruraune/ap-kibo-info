@@ -10,14 +10,12 @@ JP クロディーメ · id `500399` · element Water Attribute · tier 5 · rac
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Fleece City** — 64 points
+- **Fleece City** — 38 points
 
   <img src="../img/spawn/500399_101.jpg" width="480" alt="Fleece City">
 
-- **map 940** — 6 points
-- **map 6223** — 4 points
 - **map 6554** — 2 points
 - **map 6557** — 1 point
 - **map 6587** — 1 point

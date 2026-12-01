@@ -15,7 +15,7 @@ JP ウィンディ · id `500126` · element Wind · tier 1 · race Fantasy, Ele
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **Sprout Valley** — 5 points
 

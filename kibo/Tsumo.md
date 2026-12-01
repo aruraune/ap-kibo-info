@@ -17,9 +17,9 @@ Variant name: Variant Tsumo
 
 ## Where it spawns
 
-*Spawn and encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Sprout Valley** — 20 points
+- **Sprout Valley** — 12 points
 
   <img src="../img/spawn/500046_100.jpg" width="480" alt="Sprout Valley">
 
@@ -29,10 +29,6 @@ Variant name: Variant Tsumo
   <img src="../img/spawn/500046_102.jpg" width="480" alt="Uncharted Woodland">
 
 - **Sprout Valley - Low** — 2 points
-- **Farm** — 1 point
-
-  <img src="../img/spawn/500046_701.jpg" width="480" alt="Farm">
-
 
 ## Special Skill
 
