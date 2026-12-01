@@ -64,5 +64,5 @@ Dealing DMG has a 30% chance to inflict "Curse" on an enemy. Deals Non-elemental
 - [Cheeky](../kibo/Cheeky.md) — fixed trait
 - [Cheshabat](../kibo/Cheshabat.md) — fixed trait
 - [Drogeco](../kibo/Drogeco.md) — fixed trait
-- [Followg](../kibo/Followg.md) — fixed trait
+- [Folrog](../kibo/Folrog.md) — fixed trait
 - [Titterbat](../kibo/Titterbat.md) — fixed trait

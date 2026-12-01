@@ -1,5 +1,7 @@
 # Mohunga
 
+<img src="../img/kibo/500020.png" width="128" alt="Mohunga">
+
 JP モフンガ · id `500020` · element Ice · tier 4 · race Unique, Beast · role Attack
 
 > Mohunga are always brimming with energy. They love playing at hunting, but the young can't control their speed and often slip and fall on ice. They're well adapted to bitter cold and snow, but strong sunlight bothers them, and prolonged heat can make them ill.

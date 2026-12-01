@@ -1,6 +1,6 @@
 # Nyahoo — Kibo Arena
 
-JP ニャアホ · id `500354` · element Dark · tier 4 · race Unique, Feather · role One Hit
+JP ニャアホ · id `500354` · element Dark · tier 4 · race Unique, Feather · role Burst
 
 [← Nyahoo](../kibo/Nyahoo.md) · [arena index](README.md)
 

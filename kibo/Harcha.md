@@ -1,5 +1,7 @@
 # Harcha
 
+<img src="../img/kibo/500120.png" width="128" alt="Harcha">
+
 JP ハーチャ · id `500120` · element Wind · tier 2 · race Common · role Attack
 
 Variant name: Variant Harcha

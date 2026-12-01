@@ -1,5 +1,7 @@
 # Seresha
 
+<img src="../img/kibo/500537.png" width="128" alt="Seresha">
+
 JP セレーシャ · id `500537` · element Wood Attribute, Light · tier 8 · race Fantasy, Spirit · role Healing
 
 > A mysterious Kibo that symbolizes "gold" and "abundance." Some say it embodies the will of the elements and nature itself. Seresha governs the Star Vessel energy of "maturation" and "transmutation," turning intangible wishes into full ears of wheat or gleaming gold. It's said to appear only in the "Golden Land of Plenty" and never set foot outside it. The truth is the other way around: wherever Seresha goes becomes a Golden Land of Plenty.

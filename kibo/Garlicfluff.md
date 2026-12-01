@@ -1,6 +1,8 @@
 # Garlicfluff
 
-JP 蒜絨 · id `500896` · element Wood Attribute · tier 3 · race Unique, Feather · role One Hit
+<img src="../img/kibo/500896.png" width="128" alt="Garlicfluff">
+
+JP 蒜絨 · id `500896` · element Wood Attribute · tier 3 · race Unique, Feather · role Burst
 
 > The dust Garlicfluff sheds from its feathers gives off a pungent odor. A collision sends a cloud of dust into the air, making the smell even stronger. Garlicfluff uses this to drive off its enemies. Carefree by nature, it spends most of its time buried in the soil asleep. When it runs up against a problem it can't easily solve, it gives up at once. There's a saying in the Chen Dynasty comparing people who would rather avoid trouble to Garlicfluff.
 

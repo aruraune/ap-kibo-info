@@ -1,5 +1,7 @@
 # Raithump
 
+<img src="../img/kibo/500576.png" width="128" alt="Raithump">
+
 JP ライドン · id `500576` · element Lightning, Earth · tier 5 · race Unique, Beast · role Attack
 
 > Raithump's forehead features a pair of sharp ox horns, and its four hooves are covered in thick fur, always full of vitality. The name comes from the sturdy hooves stepping on the rocks and making a cheerful, lively sound when running through mountainous rocky terrain. Perhaps because she was still young, she ventured around fearlessly, and even when she met a far bigger Kibo than herself, she wouldn't be a little afraid.

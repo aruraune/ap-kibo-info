@@ -80,7 +80,7 @@ Increases this Kibo's HP by 3%, CRIT Rate by 8%, and EX Power by 300.
 - [Flufous](../kibo/Flufous.md) — shiny factor pool
 - [Flyly](../kibo/Flyly.md) — shiny factor pool
 - [Foley](../kibo/Foley.md) — shiny factor pool
-- [Followg](../kibo/Followg.md) — shiny factor pool
+- [Folrog](../kibo/Folrog.md) — shiny factor pool
 - [Foundy](../kibo/Foundy.md) — shiny factor pool
 - [Frau](../kibo/Frau.md) — shiny factor pool
 - [Frogremi](../kibo/Frogremi.md) — shiny factor pool

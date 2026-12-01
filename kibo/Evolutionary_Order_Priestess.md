@@ -1,5 +1,7 @@
 # Evolutionary Order Priestess
 
+<img src="../img/kibo/500553.png" width="128" alt="Evolutionary Order Priestess">
+
 JP 進化教団女祭司 · id `500553` · element Dark · tier 0 · race Special Lifeforms · role 
 
 > An ordinary follower of the Evolutionary Order who takes part in combat. The priestess wears a leopard-woman mask and the Order's standard light combat uniform for women. When the priestess invokes her power, rings of Karma magic appear around both wrists.

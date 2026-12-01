@@ -1,5 +1,7 @@
 # Cobaltag
 
+<img src="../img/kibo/500715.png" width="128" alt="Cobaltag">
+
 JP コボルターグ · id `500715` · element Ice, Earth · tier 4 · race Unique, Beast · role Support
 
 > The Cobaltag has a calm personality and no longer bumps into various places like in his youth, staying in specific veins for long. Like an experienced 'field supervisor,' he commands the group of sapits and sapirus to divide tasks. Signals are conveyed through low rumbling sounds and the high, clear sound of thorns rubbing together. Furthermore, his spinning rock skills are mastered, capable of forging small tunnels almost entirely with his own power.

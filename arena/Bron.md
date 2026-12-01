@@ -1,6 +1,6 @@
 # Bron — Kibo Arena
 
-JP ブロン · id `500135` · element Earth · tier 4 · race Unique, Beast · role One Hit
+JP ブロン · id `500135` · element Earth · tier 4 · race Unique, Beast · role Burst
 
 [← Bron](../kibo/Bron.md) · [arena index](README.md)
 

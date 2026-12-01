@@ -1,5 +1,7 @@
 # Leafo
 
+<img src="../img/kibo/500258.png" width="128" alt="Leafo">
+
 JP リーフォ · id `500258` · element Wood Attribute · tier 5 · race Unique, Beast · role Support
 
 > Leafo are lively and excellent jumpers. They can easily leap 2 or 3 times their height and bounce along nimbly even when they're just walking. All that energy often lands them in trouble. Sometimes they jump into holes they can't escape from.

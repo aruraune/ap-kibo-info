@@ -1,6 +1,6 @@
 # Garlicbird — Kibo Arena
 
-JP 蒜鳥 · id `500897` · element Wood Attribute · tier 3 · race Unique, Feather · role One Hit
+JP 蒜鳥 · id `500897` · element Wood Attribute · tier 3 · race Unique, Feather · role Burst
 
 [← Garlicbird](../kibo/Garlicbird.md) · [arena index](README.md)
 

@@ -1,6 +1,8 @@
 # Snowbow
 
-JP スノボウ · id `500079` · element Ice · tier 6 · race Fantasy, Spirit · role One Hit
+<img src="../img/kibo/500079.png" width="128" alt="Snowbow">
+
+JP スノボウ · id `500079` · element Ice · tier 6 · race Fantasy, Spirit · role Burst
 
 > Snowbow is an excellent jumper and very sensitive to sound. Ever wary, it bolts at any noise that spells danger. Its fur matches its surroundings, making it adept at camouflage.
 

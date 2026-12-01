@@ -1,5 +1,7 @@
 # Griffa
 
+<img src="../img/kibo/500054.png" width="128" alt="Griffa">
+
 JP グリファ · id `500054` · element Wind, Light · tier 6 · race Unique, Beast · role Attack
 
 > Griffa has small, soft wings, hasn't yet grown its hard horns, and feels wonderfully fluffy to the touch. Most Griffa are sunny-tempered. Spend time with one patiently and you'll eventually earn its friendship.

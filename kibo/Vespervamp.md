@@ -1,5 +1,7 @@
 # Vespervamp
 
+<img src="../img/kibo/500360.png" width="128" alt="Vespervamp">
+
 JP ナイトフォール · id `500360` · element Dark, Wind · tier 6 · race Fantasy, Spirit · role Attack
 
 Variant name: Variant Vespervamp

@@ -1,5 +1,7 @@
 # Judgment Knight
 
+<img src="../img/kibo/500648.png" width="128" alt="Judgment Knight">
+
 JP 審問の聖裁騎士 · id `500648` · element Light · tier 0 · race Special Lifeforms · role 
 
 > Church knights devoted to their faith and doctrine. Their chief duty is to investigate, try, and pass judgment on those the Church of the Highest Light deems wicked heretics. They also imprison or execute dissenters. They all swear allegiance to the Holy Church of Radiance and hold the Rosia Empire's crown in contempt, making them a formidable means for the Church to intimidate the imperial nobility.

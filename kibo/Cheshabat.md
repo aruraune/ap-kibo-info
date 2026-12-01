@@ -1,5 +1,7 @@
 # Cheshabat
 
+<img src="../img/kibo/500181.png" width="128" alt="Cheshabat">
+
 JP チェシャバット · id `500181` · element Dark · tier 4 · race Fantasy, Spirit · role Support
 
 > A Kibo that lives in dimly lit places. Cheshabat can stay aloft for a long time and move without a sound. When one notices another Kibo approaching, it first tries to scare it away. If that fails, it gets angry. The smile vanishes from its face, and it resorts to rougher measures, including attacking outright.

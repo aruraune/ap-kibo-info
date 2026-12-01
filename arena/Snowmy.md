@@ -1,6 +1,6 @@
 # Snowmy — Kibo Arena
 
-JP スノウミー · id `500080` · element Ice · tier 6 · race Fantasy, Spirit · role One Hit
+JP スノウミー · id `500080` · element Ice · tier 6 · race Fantasy, Spirit · role Burst
 
 [← Snowmy](../kibo/Snowmy.md) · [arena index](README.md)
 

@@ -1,5 +1,7 @@
 # Foley
 
+<img src="../img/kibo/500518.png" width="128" alt="Foley">
+
 JP フォーリー · id `500518` · element Wood Attribute · tier 5 · race Fantasy, Spirit · role Attack
 
 > By the time a Foley reaches maturity, the sapling it guards has grown into a towering tree. It builds a simple wooden hut at the top and spends most of its time there. From there it watches over the surrounding forest. Foley are gentle and like quiet places, but anyone who deliberately harms the environment earns their wrath. They hang the culprit from a branch with thorny vines and refuse to let them down until they admit what they did wrong.

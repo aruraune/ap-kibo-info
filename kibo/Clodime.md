@@ -1,5 +1,7 @@
 # Clodime
 
+<img src="../img/kibo/500399.png" width="128" alt="Clodime">
+
 JP クロディーメ · id `500399` · element Water Attribute · tier 5 · race Unique, Beast · role Healing
 
 > Clodime are docile, easy to read, and usually quite relaxed. If they're in danger or something is worrying them, their change in mood is plain to see.

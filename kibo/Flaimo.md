@@ -1,5 +1,7 @@
 # Flaimo
 
+<img src="../img/kibo/500245.png" width="128" alt="Flaimo">
+
 JP フレイモ · id `500245` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
 
 > Flaimo, now more powerful, has gained the courage to be helped. He takes joy in being needed and happily lends his strength even with a little praise. But when he learns he's been deceived, he shows anger and mercilessly pushes away the person he's deceived with sharp horns.

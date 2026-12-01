@@ -1,5 +1,7 @@
 # DARC Knight
 
+<img src="../img/kibo/500550.png" width="128" alt="DARC Knight">
+
 JP ダルクナイト · id `500550` · element Dark · tier 0 · race Special Lifeforms · role 
 
 > The backbone of the fiendbeast hordes. They retain their advantage in numbers while bringing far greater strength to the fight. DARC Knights have no hearts or feelings, but their swift, keen strikes betray a hint of "frenzy" untouched by any fear of death. They seek the utter destruction of everything, themselves included.

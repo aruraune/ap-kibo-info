@@ -1,5 +1,7 @@
 # Larappo
 
+<img src="../img/kibo/500820.png" width="128" alt="Larappo">
+
 JP ララッポ · id `500820` · element Lightning · tier 3 · race Fantasy, Spirit · role Support
 
 > Larappo is Larati's mature form. Soft down charged with Lightning covers its whole body, giving a faint tingle when touched. It looks like a tiny thundercloud drifting through the air. Larappo can change its size by absorbing moisture and lightning from the air. Moisture makes it swell into a ball, slowing its flight but making it steadier. When it discharges electricity, it shrinks slightly and speeds up, darting across the night sky like a flash of lightning.

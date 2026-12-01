@@ -1,5 +1,7 @@
 # Bunbun
 
+<img src="../img/kibo/500091.png" width="128" alt="Bunbun">
+
 JP ブルル · id `500091` · element Lightning, Earth · tier 5 · race Unique, Beast · role Support
 
 > Aside from eating and sleeping, there's nothing this Kibo likes better than digging up the ground. That's why Nono named it "Bunbun." Tough and thick-skinned, it does well in dense forests or rocky mountains. Even with a load on its back it can beat a quick retreat, making it an excellent exploring companion. For some reason, it shows no sign of growing up. Other Chonoko gradually grow into Boaraga, but Bunbun is as round and cute as ever. Perhaps it's because Bunbun is always young at heart...

@@ -1,5 +1,7 @@
 # Teaga
 
+<img src="../img/kibo/500255.png" width="128" alt="Teaga">
+
 JP ティーガ · id `500255` · element Ice · tier 5 · race Unique, Beast · role Attack
 
 > Teaga grow sharp fangs, and faint magic concentrates at the tail to form a pointed icicle. Gray-blue markings fleck their white fur, and their bodies grow slimmer and more supple. Their claws and other parts are still developing, but they already show great agility and hunting skill.

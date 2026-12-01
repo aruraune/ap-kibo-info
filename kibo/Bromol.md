@@ -1,6 +1,8 @@
 # Bromol
 
-JP ブローモル · id `500137` · element Earth · tier 4 · race Unique, Beast · role One Hit
+<img src="../img/kibo/500137.png" width="128" alt="Bromol">
+
+JP ブローモル · id `500137` · element Earth · tier 4 · race Unique, Beast · role Burst
 
 > Bromol's movements are relatively quick among the same-sized Kibo. Once in combat mode, he fires rapid charges repeatedly in quick succession to break down defenses and closes before the opponent regains their position. It also has excellent loading capacity, reducing the burden on companions by taking on luggage. However, in unexpected situations, it prioritizes protecting companions over carrying luggage.
 

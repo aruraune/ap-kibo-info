@@ -1,6 +1,8 @@
 # Ponylo
 
-JP ポニーロ · id `500467` · element Earth · tier 4 · race Unique, Beast · role One Hit
+<img src="../img/kibo/500467.png" width="128" alt="Ponylo">
+
+JP ポニーロ · id `500467` · element Earth · tier 4 · race Unique, Beast · role Burst
 
 > A gentle, friendly Kibo that rarely gets angry. Calm and dependable, it won't kick back even if you touch its hind legs. Stroke its head or shoulders and it neighs happily. When delighted, it prances on its toes in a nimble little dance called the "Ponylo Step." Other Kibo often imitate the charming movement.
 

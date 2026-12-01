@@ -1,5 +1,7 @@
 # Picarin
 
+<img src="../img/kibo/500365.png" width="128" alt="Picarin">
+
 JP ピカリン · id `500365` · element Light · tier 3 · race Fantasy, Spirit · role Healing
 
 > Picarin is born in dense forests and can absorb and emit light with its tail. That glow is its most striking feature. Timid and shy, it startles at the slightest noise. It often hides among leaves or blades of grass to enjoy a little peace undisturbed.

@@ -1,6 +1,8 @@
 # Shurak
 
-JP シュラーク · id `500353` · element Wind · tier 4 · race Unique, Feather · role One Hit
+<img src="../img/kibo/500353.png" width="128" alt="Shurak">
+
+JP シュラーク · id `500353` · element Wind · tier 4 · race Unique, Feather · role Burst
 
 > Shurak craves excitement and cares deeply about winning. It competes against others on every measure: speed, endurance, difficulty of maneuvers, and obstacles in the surroundings. A win perks it up and a loss leaves it dejected, but only until word of the next contest arrives.
 

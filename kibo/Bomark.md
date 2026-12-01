@@ -1,5 +1,7 @@
 # Bomark
 
+<img src="../img/kibo/500293.png" width="128" alt="Bomark">
+
 JP ボマーク · id `500293` · element Water Attribute, Fire Attribute · tier 5 · race Unique, Scale · role Attack
 
 > Bomark are ill-tempered and gang up on boats for fun. If one trips or takes a hard knock, the energy inside it becomes unstable and sets off an explosion. A Bomark barely gets a scratch from the blast, but any Kibo nearby is likely to get caught in it.

@@ -1,5 +1,7 @@
 # Bulwark Knight
 
+<img src="../img/kibo/500649.png" width="128" alt="Bulwark Knight">
+
 JP 審問の堅壁騎士 · id `500649` · element Light · tier 0 · race Special Lifeforms · role 
 
 > A devout church knight. The knight's chief duties are to investigate, try, and pass judgment on those the Church of the Highest Light deems wicked heretics. These knights also imprison or execute dissenters. They all swear allegiance to the Holy Church of Radiance, but hold the sovereignty of the Rosia Empire in contempt. The church relies on them to intimidate the imperial nobility.

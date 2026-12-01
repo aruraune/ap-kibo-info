@@ -1,5 +1,7 @@
 # Roccolo
 
+<img src="../img/kibo/500051.png" width="128" alt="Roccolo">
+
 JP ロッコロ · id `500051` · element Earth · tier 4 · race Unique, Scale · role Support
 
 > Roccolo have extremely hard hides, shield-shaped armor on their heads, and spines all over their bodies. They're nocturnal and curl into a tight ball when attacked, leaving their opponents no opening. Cornered, a Roccolo rams its enemy with its armored body.

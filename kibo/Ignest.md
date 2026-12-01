@@ -1,5 +1,7 @@
 # Ignest
 
+<img src="../img/kibo/500007.png" width="128" alt="Ignest">
+
 JP イグネスト · id `500007` · element Fire Attribute · tier 1 · race Fantasy, Elemental · role Support
 
 > Ignest could be called the embodiment of the will of fire. Its flames never go out. Its temperament has grown fiercer and more relentless. If you cross one, be ready to fight to the bitter end.

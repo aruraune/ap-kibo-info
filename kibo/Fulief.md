@@ -1,5 +1,7 @@
 # Fulief
 
+<img src="../img/kibo/500124.png" width="128" alt="Fulief">
+
 JP フリィフ · id `500124` · element Wind · tier 2 · race Fantasy, Spirit · role Support
 
 > The graceful Fulief is Fumo's grown form, with a flower like a wind chime sprouting from its head. Its seven-string zither is made of condensed Wind energy from the Star Vessel. Play it and it answers with a sound as gentle as the whisper of a breeze.

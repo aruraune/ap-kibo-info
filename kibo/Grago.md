@@ -1,5 +1,7 @@
 # Grago
 
+<img src="../img/kibo/500083.png" width="128" alt="Grago">
+
 JP グラゴ · id `500083` · element Fire Attribute, Earth · tier 4 · race Unique, Beast · role Support
 
 > This Kibo's skin is covered by a suit of armor. Its vacant gaze makes it easy to underestimate. Yet its unassuming nature and solid shell, along with the occasional burst of flame between its bony plates to scare off enemies, have earned it a secure place in its ecosystem.

@@ -1,6 +1,8 @@
 # Billiver
 
-JP ビリバー · id `500261` · element Water Attribute · tier 5 · race Unique, Beast · role One Hit
+<img src="../img/kibo/500261.png" width="128" alt="Billiver">
+
+JP ビリバー · id `500261` · element Water Attribute · tier 5 · race Unique, Beast · role Burst
 
 > Billiver's little head is full of questions. Shy and unsure of its building skills, it always worries that a half-chewed tree will fall on it. That's why it never goes anywhere without a protective shell. Its greatest dream is to build its own dam lodge and sleep soundly in it every night.
 

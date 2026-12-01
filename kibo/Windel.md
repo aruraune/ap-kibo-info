@@ -1,5 +1,7 @@
 # Windel
 
+<img src="../img/kibo/500127.png" width="128" alt="Windel">
+
 JP ウィンデル · id `500127` · element Wind · tier 1 · race Fantasy, Elemental · role Support
 
 > Windel control the wind and are as easygoing as a breeze. Every gesture is graceful, and anyone watching them move so lightly can't help but catch their breath.

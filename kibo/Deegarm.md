@@ -1,5 +1,7 @@
 # Deegarm
 
+<img src="../img/kibo/500062.png" width="128" alt="Deegarm">
+
 JP ディーガルム · id `500062` · element Dark · tier 0 · race Common · role 
 
 > Once the leader of a pack, DeeGarm still leads Mistelf on frenzied hunts after becoming a fiendbeast. It often sends a lone Mistelf ahead to scout and lure the enemy in, then hides out of sight and waits for the right moment to ambush.

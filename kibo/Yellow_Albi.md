@@ -1,5 +1,7 @@
 # Yellow Albi
 
+<img src="../img/kibo/500933.png" width="128" alt="Yellow Albi">
+
 JP イエローアルビ · id `500933` · element Light · tier 5 · race Unique, Feather · role Support
 
 > Unlike Bluda and Blue Signa, there isn't much difference between Yellowda and Yellow Albi beyond size. Of course, Yellow Albi is smarter and stronger, too. Trying to put it on a diet or get it in shape just because Blue Signa looks elegant is a waste of time. Yellow Albi is solidly built and thinks anyone who tries to put it on a diet is a tedious fool.

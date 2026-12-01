@@ -1,5 +1,7 @@
 # Maze Keeper
 
+<img src="../img/kibo/500234.png" width="128" alt="Maze Keeper">
+
 JP メイズキーパー · id `500234` · element Non-elemental · tier 0 · race Fantasy, Automaton · role 
 
 > While exploring ruins from the Dragon King's era, you might be targeted by this construct without even realizing it. It has keen senses and moves quickly. When at a disadvantage, a Maze Keeper may feign retreat and quietly call other constructs to surround you.

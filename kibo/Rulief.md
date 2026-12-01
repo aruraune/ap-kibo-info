@@ -1,5 +1,7 @@
 # Rulief
 
+<img src="../img/kibo/500165.png" width="128" alt="Rulief">
+
 JP ルリィフ · id `500165` · element Lightning · tier 2 · race Fantasy, Spirit · role Support
 
 > Rulief is solitary and proud, and his seven-stringed koto tone is clear and passionate. With a tone reminiscent of 'Hebimetal,' he can stir the atmosphere around him.

@@ -1,5 +1,7 @@
 # Trango
 
+<img src="../img/kibo/500206.png" width="128" alt="Trango">
+
 JP トランゴ · id `500206` · element Light · tier 3 · race Unique, Scale · role Support
 
 Variant name: Variant Trango

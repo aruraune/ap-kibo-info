@@ -1,5 +1,7 @@
 # Boaraga
 
+<img src="../img/kibo/500025.png" width="128" alt="Boaraga">
+
 JP ボアラーガ · id `500025` · element Lightning, Earth · tier 5 · race Unique, Beast · role Support
 
 Variant name: Variant Boaraga

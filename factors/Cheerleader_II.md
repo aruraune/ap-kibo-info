@@ -77,7 +77,7 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 4
 - [Drogeco](../kibo/Drogeco.md) — innate factor pool
 - [Fidro](../kibo/Fidro.md) — innate factor pool
 - [Firock](../kibo/Firock.md) — innate factor pool
-- [Followg](../kibo/Followg.md) — innate factor pool
+- [Folrog](../kibo/Folrog.md) — innate factor pool
 - [Foundy](../kibo/Foundy.md) — innate factor pool
 - [Frogremi](../kibo/Frogremi.md) — innate factor pool
 - [Frogure](../kibo/Frogure.md) — innate factor pool

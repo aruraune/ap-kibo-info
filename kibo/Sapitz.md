@@ -1,5 +1,7 @@
 # Sapitz
 
+<img src="../img/kibo/500713.png" width="128" alt="Sapitz">
+
 JP サピッツ · id `500713` · element Ice, Earth · tier 4 · race Unique, Beast · role Support
 
 > Sapitz is petite, active, and mischievous, and prefers ores. He always digs up the ground with his small claws, searching for fragments. His mining skills are still immature and covered in mud, but even finding tiny mineral grains can excite him greatly. Sometimes he even digs small holes around the ore to sleep, trying to blend into the environment like an ore.

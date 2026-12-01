@@ -1,5 +1,7 @@
 # Jadeion
 
+<img src="../img/kibo/500871.png" width="128" alt="Jadeion">
+
 JP ジェイディオン · id `500871` · element Ice · tier 8 · race Unique, Scale · role Support
 
 > Jadeion lives in the deepest waters of icy seas and excels at ranged attacks and spellwork. It loves to explore the unknown and takes an interest in artifacts that have sunk into the deep. Wild Jadeion rarely come ashore.

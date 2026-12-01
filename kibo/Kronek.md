@@ -1,5 +1,7 @@
 # Kronek
 
+<img src="../img/kibo/500260.png" width="128" alt="Kronek">
+
 JP クローネック · id `500260` · element Wood Attribute · tier 5 · race Unique, Beast · role Support
 
 > Kronek are graceful and regal. Their glossy horns are a sign of full maturity. They take great pride in them and walk tall, the envy of other Kibo. Kronek form a spiritual connection with plants and can sense when one is about to wither. They use their own power to heal it, just like a kindly forest spirit.

@@ -1,6 +1,8 @@
 # Garlicbird
 
-JP 蒜鳥 · id `500897` · element Wood Attribute · tier 3 · race Unique, Feather · role One Hit
+<img src="../img/kibo/500897.png" width="128" alt="Garlicbird">
+
+JP 蒜鳥 · id `500897` · element Wood Attribute · tier 3 · race Unique, Feather · role Burst
 
 > Garlicbird's body is springy, and its feathers are soft and fluffy. Even a light touch makes it shed plenty of pungent feather dust, so it's good at driving enemies away. Garlicbird is quite short-tempered and bounces around in anger at the smallest slight. It's forgetful, though, and soon has no idea what upset it. Then something else catches its interest.
 

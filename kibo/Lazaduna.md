@@ -1,6 +1,8 @@
 # Lazaduna
 
-JP ラザドゥーナ · id `500111` · element Water Attribute, Wood Attribute · tier 6 · race Special Lifeforms · role One Hit
+<img src="../img/kibo/500111.png" width="128" alt="Lazaduna">
+
+JP ラザドゥーナ · id `500111` · element Water Attribute, Wood Attribute · tier 6 · race Special Lifeforms · role Burst
 
 > Lazaduna is full of curiosity about the world beyond and hungers for adventure. It gets better at flying and defending itself, and gradually takes on a dragon's imposing presence, inspiring instinctive fear in other Kibo.
 

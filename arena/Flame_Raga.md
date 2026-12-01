@@ -1,6 +1,6 @@
 # Flame Raga — Kibo Arena
 
-JP フレイムラーガ · id `500814` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role One Hit
+JP フレイムラーガ · id `500814` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role Burst
 
 [← Flame Raga](../kibo/Flame_Raga.md) · [arena index](README.md)
 

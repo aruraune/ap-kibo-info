@@ -1,8 +1,10 @@
 # Flame Raga
 
-JP フレイムラーガ · id `500814` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role One Hit
+<img src="../img/kibo/500814.png" width="128" alt="Flame Raga">
 
-> It's as intense as a raging fire, as violent as a raging fire, and as dazzling as a raging fire! His entire body was covered in a black-red mane flowing like lava, his fangs sharp like a blazing blade, and in his eyes, the eternal fighting spirit burned eternally—this is Flame Raga. He is the supreme king who governs all Fialaga.
+JP フレイムラーガ · id `500814` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role Burst
+
+> It's as intense as a raging fire, as violent as a raging fire, and as dazzling as a raging fire! His entire body was covered in a black-red mane flowing like lava, his fangs sharp like a blazing blade, and in his eyes, the eternal fighting spirit burned eternally—this is Flame Raga. He is the supreme king who governs all Fireraga.
 
 [← index](../README.md) · [Kibo Arena version](../arena/Flame_Raga.md)
 

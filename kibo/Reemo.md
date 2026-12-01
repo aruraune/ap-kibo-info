@@ -1,5 +1,7 @@
 # Reemo
 
+<img src="../img/kibo/500164.png" width="128" alt="Reemo">
+
 JP リーモ · id `500164` · element Lightning · tier 2 · race Fantasy, Spirit · role Support
 
 > Reemo have incredibly fluffy down. They scatter sparks and can call down lightning. They're temperamental, going from drowsy or cheerful to aggressive in the blink of an eye.

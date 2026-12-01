@@ -1,5 +1,7 @@
 # Mephi
 
+<img src="../img/kibo/500599.png" width="128" alt="Mephi">
+
 JP メーフィ · id `500599` · element Earth · tier 4 · race Unique, Beast · role Attack
 
 > Soft, long wool covers a Mephi's head and back. When it crouches down on all fours, it looks so much like a Clodime that even Clodime take it for one of their own. Mephi often hide among Clodime herds, grazing and drinking from springs beside them in the daytime. At night, they bare their sharp fangs and claws. But Mephi are so weak that when they try to leave the herd to hunt, the Clodime on watch often butt them right back in...

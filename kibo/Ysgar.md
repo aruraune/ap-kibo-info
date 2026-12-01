@@ -1,5 +1,7 @@
 # Ysgar
 
+<img src="../img/kibo/500021.png" width="128" alt="Ysgar">
+
 JP イースガル · id `500021` · element Ice · tier 4 · race Unique, Beast · role Attack
 
 > Ysgar have a keen sense of smell, move nimbly, and bear several sharp, icicle-like growths. Wild Ysgar always travel in packs, helping each other and following the lead wolf's orders with discipline. Tame Ysgar make loyal, agile companions that follow instructions calmly and swiftly.

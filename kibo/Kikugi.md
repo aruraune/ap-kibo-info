@@ -1,5 +1,7 @@
 # Kikugi
 
+<img src="../img/kibo/500754.png" width="128" alt="Kikugi">
+
 JP キクギ · id `500754` · element Earth · tier 3 · race Unique, Beast · role Healing
 
 > Kikugi is gentle and easygoing, always taking things slow. But in an emergency, or when its Star Link partner Katalua is in danger, it turns fierce as if it were a different creature and moves startlingly fast.

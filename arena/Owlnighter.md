@@ -1,6 +1,6 @@
 # Owlnighter — Kibo Arena
 
-JP ニィトール · id `500355` · element Dark · tier 4 · race Unique, Feather · role One Hit
+JP ニィトール · id `500355` · element Dark · tier 4 · race Unique, Feather · role Burst
 
 [← Owlnighter](../kibo/Owlnighter.md) · [arena index](README.md)
 

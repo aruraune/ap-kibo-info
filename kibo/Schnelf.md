@@ -1,5 +1,7 @@
 # Schnelf
 
+<img src="../img/kibo/500001.png" width="128" alt="Schnelf">
+
 JP シュネルフ · id `500001` · element Wind · tier 3 · race Unique, Beast · role Attack
 
 > Schnelf are Kibo that move in packs. They have sturdy builds and are adept at concealing their presence. Only those who become the "head of the family" earn the right to lead other Schnelf.

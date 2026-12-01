@@ -1,5 +1,7 @@
 # Cabbird
 
+<img src="../img/kibo/500298.png" width="128" alt="Cabbird">
+
 JP キャバード · id `500298` · element Wood Attribute · tier 3 · race Unique, Feather · role Attack
 
 > This Kibo has a crest that looks like leafy greens. It can fall off if the Kibo is startled, but it grows back quickly. The crest is also a vital means of escape: by spinning it at high speed, the Kibo can take flight.

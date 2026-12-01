@@ -1,5 +1,7 @@
 # Udda
 
+<img src="../img/kibo/500516.png" width="128" alt="Udda">
+
 JP ウッダ · id `500516` · element Wood Attribute · tier 5 · race Fantasy, Spirit · role Attack
 
 > Lively Udda loves playing in the forest, but always returns to its chosen guardian sapling when it's time to rest. Nothing matters more to Udda than that sapling's growth. It carefully dusts the leaves with its own bushy tail. Udda has a special bond with the forest it calls home. Perhaps that's why anyone who mistreats one is said to meet with bad luck in the woods.

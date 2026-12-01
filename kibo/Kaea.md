@@ -1,5 +1,7 @@
 # Kaea
 
+<img src="../img/kibo/500752.png" width="128" alt="Kaea">
+
 JP カエア · id `500752` · element Water Attribute · tier 5 · race Unique, Beast · role Support
 
 > Kaea was born on a farm outside Fleece. While still little, Kaea was taken in by the former director of Carnon Sanatorium, who placed the young Kibo in Anais's care. Over time, Kaea grew into a dependable Star Link companion, helping Anais treat patients and ease their families' worries. Anais made the medical bag Kaea carries, and whenever Anais needs help, Kaea is the first to rush to her side. Sometimes Anais feels that Kaea protects her just as much as she protects Kaea.

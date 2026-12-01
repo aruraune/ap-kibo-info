@@ -1,5 +1,7 @@
 # Peachy
 
+<img src="../img/kibo/500156.png" width="128" alt="Peachy">
+
 JP ピーチィ · id `500156` · element Fire Attribute · tier 3 · race Unique, Feather · role Attack
 
 Variant name: Variant Peachy

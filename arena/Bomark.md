@@ -92,7 +92,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 id `50029310` · JP ボマークの潜行 · internal 潜行爆鲨 · element Water Attribute
 
-Swims forward and rams enemies, dealing Water DMG. For a short time afterward, dealing DMG to an enemy affected by "Damp" removes the effect and deals additional Water DMG. "Damp": A shared Water effect. Some Kibo can use it to trigger other powerful effects.
+Swims forward and rams enemies, dealing Water DMG. For a short time afterward, dealing DMG to an enemy affected by "Soaked" removes the effect and deals additional Water DMG. "Soaked": A shared Water effect. Some Kibo can use it to trigger other powerful effects.
 
 > Swims forward just above the ground, then leaps out and slams into enemies, dealing up to 204% of ATK as Water DMG. For a short time afterward, dealing DMG to an enemy afflicted with "Soaked" removes "Soaked" and deals additional Water DMG equal to 70% of ATK. "Soaked": A common Water effect. Some Kibo can use it to trigger more powerful effects.
 

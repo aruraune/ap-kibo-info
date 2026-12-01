@@ -1,5 +1,7 @@
 # Kukul
 
+<img src="../img/kibo/500305.png" width="128" alt="Kukul">
+
 JP クックル · id `500305` · element Wind, Water Attribute · tier 6 · race Unique, Feather · role Attack
 
 Variant name: Variant Kukul

@@ -1,5 +1,7 @@
 # Foundy
 
+<img src="../img/kibo/500209.png" width="128" alt="Foundy">
+
 JP ファウンディ · id `500209` · element Wood Attribute · tier 4 · race Unique, Beast · role Support
 
 > Foundy have beautiful blue-green coats and move through the forest with light, graceful steps. Most are said to understand the language of Elves and will stand shoulder to shoulder with them against an enemy if need be.

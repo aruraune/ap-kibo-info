@@ -1,5 +1,7 @@
 # Homiro
 
+<img src="../img/kibo/500606.png" width="128" alt="Homiro">
+
 JP ホーミーロウ · id `500606` · element Wind · tier 4 · race Unique, Feather · role Healing
 
 > Homiro are large, with fluffy feathers that fan out along their cheeks and showier tail feathers. Fat reserves help them withstand grueling long-distance flights. They're good at remembering routes, so many intelligent folk rely on them to deliver letters and parcels. On a delivery, a Homiro homes in on its destination in a state of absolute concentration, undistracted by anything around it. Some think it's simply daydreaming.

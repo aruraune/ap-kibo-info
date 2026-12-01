@@ -1,5 +1,7 @@
 # Starmy
 
+<img src="../img/kibo/500118.png" width="128" alt="Starmy">
+
 JP スターミィ · id `500118` · element Light · tier 4 · race Unique, Beast · role Attack
 
 > Starmy are much larger than Kirami, with more prominent gems on their chests. They can store more starlight and begin to glow when they've taken in all they can hold. Starmy are graceful, with long, bushy tails that shine faintly like a galaxy. Sitting primly, they have the poise of a lady. But in truth...

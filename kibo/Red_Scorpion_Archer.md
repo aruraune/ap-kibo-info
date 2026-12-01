@@ -1,5 +1,7 @@
 # Red Scorpion Archer
 
+<img src="../img/kibo/500486.png" width="128" alt="Red Scorpion Archer">
+
 JP 赤蠍針の射手 · id `500486` · element Non-elemental · tier 0 · race Special Lifeforms · role 
 
 > A quiet ranged archer of the Red Scorpion whose appearances are hard to predict. Usually works alone. Some Red Scorpion Archers coat their arrowheads in poison. It lowers the sale price of their prey, though, and the potions cost enough that a miss is a complete loss. That's why they save the trick for rare occasions.

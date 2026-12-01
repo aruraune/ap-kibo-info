@@ -43,7 +43,7 @@ Increases this Kibo's Dark DMG by 15%.
 - [Cheshabat](../kibo/Cheshabat.md) — recommended
 - [Drogeco](../kibo/Drogeco.md) — recommended
 - [Fearclaw](../kibo/Fearclaw.md) — recommended
-- [Followg](../kibo/Followg.md) — recommended
+- [Folrog](../kibo/Folrog.md) — recommended
 - [Grinmask](../kibo/Grinmask.md) — recommended
 - [Gururu](../kibo/Gururu.md) — recommended
 - [Hellmask](../kibo/Hellmask.md) — recommended

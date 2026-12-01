@@ -1,10 +1,12 @@
-# Followg
+# Folrog
+
+<img src="../img/kibo/500096.png" width="128" alt="Folrog">
 
 JP フォローグ · id `500096` · element Dark · tier 3 · race Unique, Molt · role Support
 
 > This Kibo likes to sit still in cool, dim places, shrouded in dark purple mist. It looks a little slow, but its poison leaves enemies so downcast they lose the will to fight.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Followg.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Folrog.md)
 
 ## Special Skill
 

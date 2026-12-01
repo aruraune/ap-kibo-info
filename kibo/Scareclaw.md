@@ -1,5 +1,7 @@
 # Scareclaw
 
+<img src="../img/kibo/500469.png" width="128" alt="Scareclaw">
+
 JP スキャーク · id `500469` · element Earth · tier 4 · race Fantasy, Automaton · role Attack
 
 > Scareclaw have hands made of twigs and little control over their bodies when young. As they flit through wheat fields, they look like scarecrows hopping about. From a distance, some people mistake them for the real thing. Get close and you'll see their faces: crooked brows and eyes that look stitched on, and a smile that never changes.

@@ -1,5 +1,7 @@
 # Grenard
 
+<img src="../img/kibo/500420.png" width="128" alt="Grenard">
+
 JP グレナード · id `500420` · element Wood Attribute, Earth · tier 5 · race Unique, Scale · role Healing
 
 > Grenard is slender and nimble. It can hold its own in a fight and no longer needs to hide all the time. Its tail secretes a sticky fluid that helps it collect and carry wheat. In a pinch, it can detach the tail and leave the wheat behind to escape. It can stand and fight, retreat and disguise itself as an ear of wheat, or flee swiftly when outmatched.

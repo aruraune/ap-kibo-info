@@ -1,5 +1,7 @@
 # Halcy
 
+<img src="../img/kibo/500044.png" width="128" alt="Halcy">
+
 JP ハルシィ · id `500044` · element Wind, Light · tier 5 · race Fantasy, Spirit · role Attack
 
 Variant name: 2147672626571264|2147672626571265|2147672626571266

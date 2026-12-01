@@ -1,6 +1,8 @@
 # Heavylo
 
-JP ヘヴィーロ · id `500468` · element Earth · tier 4 · race Unique, Beast · role One Hit
+<img src="../img/kibo/500468.png" width="128" alt="Heavylo">
+
+JP ヘヴィーロ · id `500468` · element Earth · tier 4 · race Unique, Beast · role Burst
 
 > An imposing Kibo with powerful muscles, exceptional strength and stamina, and a staggering weight. Its memory is remarkable, too. It can still recall the taste of the grass it ate most often when it was young.
 

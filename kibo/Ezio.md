@@ -1,5 +1,7 @@
 # Ezio
 
+<img src="../img/kibo/500636.png" width="128" alt="Ezio">
+
 JP エツィオ · id `500636` · element Fire Attribute, Earth · tier 0 · race Special Lifeforms · role 
 
 > The captain of a Red Scorpion squad, known to its members as "Boss." Ezio robs wealthy merchants and uses the stolen money and valuables to help the poorest people, especially children. Ezio wields an explosive pile bunker. A single shot hits one target for heavy damage, but it can't sustain that power. It must be reloaded with powder and given time to cool before it can fire again.

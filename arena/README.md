@@ -76,7 +76,7 @@ Arena skill sets and Arena cooldowns.
 | [Flufous](Flufous.md) | Lightning |
 | [Flyly](Flyly.md) | Water Attribute |
 | [Foley](Foley.md) | Wood Attribute |
-| [Followg](Followg.md) | Dark |
+| [Folrog](Folrog.md) | Dark |
 | [Foundy](Foundy.md) | Wood Attribute |
 | [Frau](Frau.md) | Lightning |
 | [Frogremi](Frogremi.md) | Wind, Lightning |

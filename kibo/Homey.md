@@ -1,5 +1,7 @@
 # Homey
 
+<img src="../img/kibo/500129.png" width="128" alt="Homey">
+
 JP ホーミィ · id `500129` · element Lightning · tier 4 · race Unique, Beast · role Attack
 
 > This Kibo loves to sleep and sleeps so soundly that a little noise won't wake it. It was named "Homey" for the "Homey, Homey" sound it makes awake or asleep. At night its tail lights up, so its companions can find it even when it's fast asleep.

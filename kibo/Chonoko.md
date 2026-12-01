@@ -1,5 +1,7 @@
 # Chonoko
 
+<img src="../img/kibo/500057.png" width="128" alt="Chonoko">
+
 JP チョノコ · id `500057` · element Lightning, Earth · tier 5 · race Unique, Beast · role Support
 
 Variant name: Variant Chonoko

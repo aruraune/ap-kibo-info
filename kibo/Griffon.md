@@ -1,5 +1,7 @@
 # Griffon
 
+<img src="../img/kibo/500055.png" width="128" alt="Griffon">
+
 JP グリフォン · id `500055` · element Wind, Light · tier 6 · race Unique, Beast · role Attack
 
 > Griffon has sharp talons on its forelegs, powerful limbs, a supple tail, and an affinity for the wind that lets it sense changes in the air. It is usually docile and only seems to puff out its chest after a victory.

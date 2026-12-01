@@ -1,5 +1,7 @@
 # Drogeco
 
+<img src="../img/kibo/500095.png" width="128" alt="Drogeco">
+
 JP ドロゲコ · id `500095` · element Dark · tier 3 · race Unique, Molt · role Support
 
 > A Kibo often found in dim places. Thick smoke envelops its jiggly body. It may look dazed, but it's poisonous all over, and one hit from it can leave you feeling miserable.

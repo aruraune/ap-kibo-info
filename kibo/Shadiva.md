@@ -1,5 +1,7 @@
 # Shadiva
 
+<img src="../img/kibo/500575.png" width="128" alt="Shadiva">
+
 JP シェディーバ · id `500575` · element Dark, Wind · tier 5 · race Fantasy, Spirit · role Attack
 
 Variant name: Variant Shadiva

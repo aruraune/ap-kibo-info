@@ -1,5 +1,7 @@
 # Frozest
 
+<img src="../img/kibo/500116.png" width="128" alt="Frozest">
+
 JP フローゼスト · id `500116` · element Ice · tier 1 · race Fantasy, Elemental · role Attack
 
 > In a sense, Frozest embodies the will of ice. A symbol of stillness and cold, its body cannot be melted by any heat. It is considered the most perfect and most merciless of elemental incarnations.

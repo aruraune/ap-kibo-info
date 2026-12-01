@@ -1,6 +1,6 @@
 # Heavylo — Kibo Arena
 
-JP ヘヴィーロ · id `500468` · element Earth · tier 4 · race Unique, Beast · role One Hit
+JP ヘヴィーロ · id `500468` · element Earth · tier 4 · race Unique, Beast · role Burst
 
 [← Heavylo](../kibo/Heavylo.md) · [arena index](README.md)
 

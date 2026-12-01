@@ -1,5 +1,7 @@
 # Draforg
 
+<img src="../img/kibo/500765.png" width="128" alt="Draforg">
+
 JP ドラフォルグ · id `500765` · element Fire Attribute · tier 6 · race Unique, Scale · role Attack
 
 > As Draforg matures, its ambition grows along with its size and strength. By this stage it already has an established territory, with heaps of treasures gathered from far and wide in the depths of its cave: ores, gems, broken weapons, and objects made by sapient peoples whose purpose it doesn't understand but which "look impressive somehow." Unlike its reckless younger self, Draforg is beginning to learn strategy and leadership.

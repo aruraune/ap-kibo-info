@@ -1,5 +1,7 @@
 # Camereus
 
+<img src="../img/kibo/500035.png" width="128" alt="Camereus">
+
 JP カメレウス · id `500035` · element Wood Attribute · tier 2 · race Common · role Support
 
 Variant name: Variant Camereus

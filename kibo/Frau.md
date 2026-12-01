@@ -1,5 +1,7 @@
 # Frau
 
+<img src="../img/kibo/500247.png" width="128" alt="Frau">
+
 JP フラウ · id `500247` · element Lightning · tier 4 · race Unique, Beast · role Attack
 
 > Frau are small and oval, with bodies covered in fluffy fur. At rest, they curl up as if to hide inside it. Seen from a distance, they look like little flying balls of fluff.

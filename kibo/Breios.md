@@ -1,5 +1,7 @@
 # Breios
 
+<img src="../img/kibo/500039.png" width="128" alt="Breios">
+
 JP ブレイオス · id `500039` · element Fire Attribute · tier 4 · race Unique, Beast · role Attack
 
 Variant name: Variant Breios

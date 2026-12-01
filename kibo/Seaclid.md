@@ -1,5 +1,7 @@
 # Seaclid
 
+<img src="../img/kibo/500359.png" width="128" alt="Seaclid">
+
 JP シークリッド · id `500359` · element Fire Attribute · tier 0 · race Special Lifeforms · role 
 
 > A Kibo shrouded in mystery. No information is available yet.

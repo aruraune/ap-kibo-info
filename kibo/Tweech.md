@@ -1,5 +1,7 @@
 # Tweech
 
+<img src="../img/kibo/500605.png" width="128" alt="Tweech">
+
 JP ツイーチ · id `500605` · element Wind · tier 4 · race Unique, Feather · role Healing
 
 > Round little birds that often sit together in rows, Tweech are famous chatterboxes. Their quick, short calls never seem to stop, and their faces are wonderfully expressive. They chatter to socialize or to get the attention of other Kibo and intelligent folk. Perhaps only food and sleep can keep them quiet.

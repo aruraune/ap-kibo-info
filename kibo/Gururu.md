@@ -1,5 +1,7 @@
 # Gururu
 
+<img src="../img/kibo/500213.png" width="128" alt="Gururu">
+
 JP グルル · id `500213` · element Dark · tier 1 · race Fantasy, Sylvan · role Support
 
 Variant name: Variant Gururu

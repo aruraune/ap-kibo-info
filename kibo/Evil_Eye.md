@@ -1,5 +1,7 @@
 # Evil Eye
 
+<img src="../img/kibo/500552.png" width="128" alt="Evil Eye">
+
 JP イビルアイ · id `500552` · element Dark · tier 0 · race Special Lifeforms · role 
 
 > The scouts and sentries of the fiendbeast hordes. They follow every trace of prey without sleep or rest. These irregular spheres float in the air. They swarm weakened or unwary enemies and destroy them with concentrated beams. If the enemy is too strong, they quietly call in the horde to swallow it in the fiendbeast tide.

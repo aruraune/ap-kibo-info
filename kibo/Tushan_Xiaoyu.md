@@ -1,5 +1,7 @@
 # Tushan Xiaoyu
 
+<img src="../img/kibo/500640.png" width="128" alt="Tushan Xiaoyu">
+
 JP 塗山小玉 · id `500640` · element Wind, Light · tier 0 · race Unique, Beast · role Support
 
 > A Kibo shrouded in mystery. No information is available yet.

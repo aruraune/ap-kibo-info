@@ -1,6 +1,8 @@
 # Mustiva
 
-JP マスティーバ · id `500263` · element Water Attribute · tier 5 · race Unique, Beast · role One Hit
+<img src="../img/kibo/500263.png" width="128" alt="Mustiva">
+
+JP マスティーバ · id `500263` · element Water Attribute · tier 5 · race Unique, Beast · role Burst
 
 > Mustiva don't claim their title themselves. It's an honor "bestowed" by the local Kibo after winning them over with their creations. They have grown more stately and composed, but remain gentle and humble. When a Mustiva finds a Kibo without a suitable burrow, it builds a beautiful, intricately crafted home to suit it.
 

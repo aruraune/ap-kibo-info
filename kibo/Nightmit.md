@@ -1,5 +1,7 @@
 # Nightmit
 
+<img src="../img/kibo/500816.png" width="128" alt="Nightmit">
+
 JP ニートミット · id `500816` · element Dark, Earth · tier 4 · race Fantasy, Automaton · role Attack
 
 > Nightmit searches for a territory it deems worthy and stakes its claim by driving a giant, sharp scythe into the ground. As a youngster it could only "guard in fear." Now it "stands watch, unshaken." Nightmit lets small Dark creatures make their homes on its body. It is always gentle and quiet with them. Perhaps it has never truly left its lonely youth behind.

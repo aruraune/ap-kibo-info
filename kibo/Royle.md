@@ -1,5 +1,7 @@
 # Royle
 
+<img src="../img/kibo/500309.png" width="128" alt="Royle">
+
 JP ロイレー · id `500309` · element Light · tier 5 · race Unique, Beast · role Attack
 
 > Royle is the most hot-tempered young pegasus in the Averian Pegasus Knights. Proud of its pure lineage, it is elegant in bearing and graceful in motion. Since joining Shalle, Royle has learned to use that strength to protect others. Royle is reserved around others but gentle with Shalle, and never betrays someone it has accepted as a partner. Anyone who questions Shalle's honor will earn an angry neigh on the spot.

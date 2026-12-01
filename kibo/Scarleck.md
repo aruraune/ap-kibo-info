@@ -1,5 +1,7 @@
 # Scarleck
 
+<img src="../img/kibo/500158.png" width="128" alt="Scarleck">
+
 JP スカーレック · id `500158` · element Fire Attribute · tier 3 · race Unique, Feather · role Attack
 
 Variant name: Variant Scarleck

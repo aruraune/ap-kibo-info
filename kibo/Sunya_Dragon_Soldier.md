@@ -1,5 +1,7 @@
 # Sunya Dragon Soldier
 
+<img src="../img/kibo/500629.png" width="128" alt="Sunya Dragon Soldier">
+
 JP スーニヤ竜兵 · id `500629` · element Dark · tier 0 · race Common · role 
 
 > Once the most loyal and courageous soldiers in the service of "Rudalis," they are now the fiendbeast's most vicious and brutal enforcers. Still at the side of "Rudalis," they follow their master and wreak havoc. They no longer fight for duty or loyalty, but solely for the sake of destruction and slaughter.

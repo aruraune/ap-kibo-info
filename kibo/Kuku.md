@@ -1,5 +1,7 @@
 # Kuku
 
+<img src="../img/kibo/500304.png" width="128" alt="Kuku">
+
 JP クック · id `500304` · element Wind, Water Attribute · tier 6 · race Unique, Feather · role Attack
 
 Variant name: Variant Kuku

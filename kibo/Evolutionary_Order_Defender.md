@@ -1,5 +1,7 @@
 # Evolutionary Order Defender
 
+<img src="../img/kibo/500554.png" width="128" alt="Evolutionary Order Defender">
+
 JP 進化教団護教家 · id `500554` · element Dark · tier 0 · race Special Lifeforms · role 
 
 > An ordinary follower of the Evolutionary Order who takes part in combat. Defenders wear bear masks and the Order's close-combat uniform. Their sturdy builds and heavy hammer blows form the Order's lowest tier of fighting strength.

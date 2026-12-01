@@ -1,5 +1,7 @@
 # Maelshark
 
+<img src="../img/kibo/500295.png" width="128" alt="Maelshark">
+
 JP メイルジャーク · id `500295` · element Water Attribute, Fire Attribute · tier 5 · race Unique, Scale · role Attack
 
 > Maelsharks, renowned for their aggressive habits, swim at speeds beyond their massive size and possess top-tier swimming abilities among underwater warts. As a fierce hunter, his instincts are sharp, and his incredible sense of smell accurately distinguishes the direction and distance of the source. Once he locks on the target and attacks, fierce flames erupt in his powerful arms, unleashing an instant blow to take down the enemy!

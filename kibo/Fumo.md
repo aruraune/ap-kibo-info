@@ -1,5 +1,7 @@
 # Fumo
 
+<img src="../img/kibo/500123.png" width="128" alt="Fumo">
+
 JP フーモ · id `500123` · element Wind · tier 2 · race Fantasy, Spirit · role Support
 
 > Fumo are so light that they usually float wherever the wind takes them. Apparently, they sometimes bump gently into passing Kibo.

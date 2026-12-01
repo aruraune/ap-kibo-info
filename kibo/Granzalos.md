@@ -1,5 +1,7 @@
 # Granzalos
 
+<img src="../img/kibo/500053.png" width="128" alt="Granzalos">
+
 JP グランザロス · id `500053` · element Earth · tier 4 · race Unique, Scale · role Support
 
 > Granzalos is an exceptionally gifted treasure hunter, able to dig precious metals and valuable gems out of the ground. Tame one and earn its friendship, and you may come into unexpected wealth. Just remember that what it considers treasure can be nothing more than junk that caught its eye.

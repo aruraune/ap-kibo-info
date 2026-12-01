@@ -1,6 +1,6 @@
 # Skyhawk — Kibo Arena
 
-JP スカイホーク · id `500065` · element Wind · tier 4 · race Unique, Feather · role One Hit
+JP スカイホーク · id `500065` · element Wind · tier 4 · race Unique, Feather · role Burst
 
 [← Skyhawk](../kibo/Skyhawk.md) · [arena index](README.md)
 

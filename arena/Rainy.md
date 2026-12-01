@@ -64,7 +64,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 
 id `50000205` · JP 水精の波紋 · internal 水灵涟漪 · element Water Attribute
 
-Restores HP to allied Kibo on the field, then changes the weather to "Rain". "Rain": Increases Water DMG dealt by all Water Kibo on the field and continuously applies "Damp" to all Kibo. "Damp": A common Water effect. Some Kibo can use it to trigger other powerful effects.
+Restores HP to allied Kibo on the field, then changes the weather to "Rain". "Rain": Increases Water DMG dealt by all Water Kibo on the field and continuously applies "Soaked" to all Kibo. "Soaked": A common Water effect. Some Kibo can use it to trigger other powerful effects.
 
 > Sends out 1 ripple, restoring HP to allied Kibo on the field equal to 36% of this Kibo's ATK. Also restores 1% of its own Max HP every 2s for 10s. Then resonates with a Star Vessel to change the weather to "Overcast Rain" for 30s. "Overcast Rain": Increases Water DMG dealt by all Water Kibo on the field by 30%, and all Kibo on the field gain "Soaked" every second. "Soaked": A common Water effect. Some Kibo can use it to trigger more powerful effects.
 

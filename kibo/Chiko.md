@@ -1,5 +1,7 @@
 # Chiko
 
+<img src="../img/kibo/500254.png" width="128" alt="Chiko">
+
 JP チーコ · id `500254` · element Ice · tier 5 · race Unique, Beast · role Attack
 
 > Chiko are small and as adorable as snow-white rice dumplings. A faint magic emanates from the rounded ice crystal at the tip of their tails. Wary and timid, they spend most of their time in caves and are rarely seen out in the open.

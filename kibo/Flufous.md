@@ -1,5 +1,7 @@
 # Flufous
 
+<img src="../img/kibo/500249.png" width="128" alt="Flufous">
+
 JP フルーフォウス · id `500249` · element Lightning · tier 4 · race Unique, Beast · role Attack
 
 > Beneath the fur around its neck, Flufous has a special layer of hair that quickly puffs into a ring when enough air passes through it. The ring is soft and fluffy, like a donut. Its long, slender tail, covered in spines, is its secret weapon.

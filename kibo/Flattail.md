@@ -1,5 +1,7 @@
 # Flattail
 
+<img src="../img/kibo/500259.png" width="128" alt="Flattail">
+
 JP フラテール · id `500259` · element Wood Attribute · tier 5 · race Unique, Beast · role Support
 
 > Flattail jump high and have even fluffier coats. Small, leaflike wings grow on their backs. They can't spread them fully, but they can use them to glide after a jump and land with remarkable grace.

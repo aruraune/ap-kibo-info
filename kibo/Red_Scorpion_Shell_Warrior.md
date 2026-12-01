@@ -1,5 +1,7 @@
 # Red Scorpion Shell Warrior
 
+<img src="../img/kibo/500488.png" width="128" alt="Red Scorpion Shell Warrior">
+
 JP 赤蠍甲の闘士 · id `500488` · element Non-elemental · tier 0 · race Special Lifeforms · role 
 
 > A Red Scorpion member who specializes in close combat. Already exceptionally tough, the fighter grows even less afraid of blades after putting on a protective metal shell. Few in the group can match this fighter's strength, but even fellow members steer clear of someone so fond of violence. As a result, these fighters are usually assigned to guard duty.

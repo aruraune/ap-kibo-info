@@ -1,5 +1,7 @@
 # Great Wolf Ur
 
+<img src="../img/kibo/501018.png" width="128" alt="Great Wolf Ur">
+
 JP 大狼ウル · id `501018` · element Ice · tier 5 · race Unique, Beast · role Attack
 
 > The will of the wolf pack came down upon Ur, bringing about a great transformation. Ur grew much larger, with a richer, more magnificent coat. A howl can summon phantoms of fellow wolves to join the fight. When the pack's resonance peaks, their power over ice and snow is strong enough to change the weather. Now Ur runs across the land the ancestors once knew. One heartbeat joins the pack's, and a will carried across the ages has at last taken shape here.

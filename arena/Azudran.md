@@ -1,6 +1,6 @@
 # Azudran — Kibo Arena
 
-JP アズドラーン · id `500026` · element Water Attribute, Wood Attribute · tier 6 · race Special Lifeforms · role One Hit
+JP アズドラーン · id `500026` · element Water Attribute, Wood Attribute · tier 6 · race Special Lifeforms · role Burst
 
 [← Azudran](../kibo/Azudran.md) · [arena index](README.md)
 

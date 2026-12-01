@@ -1,5 +1,7 @@
 # Cheeky
 
+<img src="../img/kibo/500179.png" width="128" alt="Cheeky">
+
 JP チーキィ · id `500179` · element Dark · tier 4 · race Fantasy, Spirit · role Support
 
 > A small, ill-tempered Kibo that favors dark and quiet places. Cheeky have little stamina and don't move very quickly. They rely entirely on magic to fly, using the little wings on their backs only to fight and keep their balance.

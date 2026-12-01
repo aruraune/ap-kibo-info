@@ -1,6 +1,6 @@
 # Blue Signa — Kibo Arena
 
-JP ブルーシィグナ · id `500187` · element Water Attribute · tier 5 · race Unique, Feather · role One Hit
+JP ブルーシィグナ · id `500187` · element Water Attribute · tier 5 · race Unique, Feather · role Burst
 
 [← Blue Signa](../kibo/Blue_Signa.md) · [arena index](README.md)
 

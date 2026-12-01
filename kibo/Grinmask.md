@@ -1,5 +1,7 @@
 # Grinmask
 
+<img src="../img/kibo/500319.png" width="128" alt="Grinmask">
+
 JP 笑般若 · id `500319` · element Dark, Fire Attribute · tier 5 · race Fantasy, Spirit · role Attack
 
 > Grinmask is a capricious Kibo that likes lurking in dim places, breathing fire as it laughs or playing pranks on children. Playful by nature, it delights in startling people. Ignore it, though, and it starts sulking before flying into a rage!

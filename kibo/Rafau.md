@@ -1,5 +1,7 @@
 # Rafau
 
+<img src="../img/kibo/500167.png" width="128" alt="Rafau">
+
 JP ラファウ · id `500167` · element Lightning · tier 5 · race Unique, Beast · role Support
 
 > Small and with few ways to attack or defend themselves, Rafau must either rely on adults of their kind for protection or keep out of danger on their own. They are extremely wary in unfamiliar surroundings and may turn aggressive. They charge their bodies with electricity for protection and intimidation, though they rarely strike first.

@@ -1,5 +1,7 @@
 # Evolutionary Order Missionary
 
+<img src="../img/kibo/500555.png" width="128" alt="Evolutionary Order Missionary">
+
 JP 進化教団宣教師 · id `500555` · element Dark · tier 0 · race Special Lifeforms · role 
 
 > Elite troops of the Evolutionary Order. They wield greatswords corrupted by Sunya, wear wolf masks, and carry Sunya cores set into their chests. They evolved through the Order's efforts to discover how humans could wield Sunya. At times they lose control of their bodies, but their strength has grown far beyond what it once was.

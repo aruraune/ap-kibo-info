@@ -1,5 +1,7 @@
 # Radiva
 
+<img src="../img/kibo/500168.png" width="128" alt="Radiva">
+
 JP ラディーバ · id `500168` · element Lightning · tier 5 · race Unique, Beast · role Support
 
 > Radiva are calm and carry themselves with maturity. It may be natural pride that keeps them independent even after befriending intelligent beings, but at heart they're deeply loyal and dependable. Their command of lightning is all but perfect. Powerful attacks and lightning-quick movement let them deal tremendous damage, making them an intimidating presence on the battlefield.

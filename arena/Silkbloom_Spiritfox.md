@@ -136,7 +136,7 @@ id `50061005` · JP 綺芳縁火 · internal 绮芳缘火 · element Fire Attrib
 
 Gathers flames and deals Fire DMG to enemies. While "Interwoven Bonds" is active, also fires spiritfox flames for Fire DMG. "Interwoven Bonds": Further increases Fire DMG dealt.
 
-> Gathers 3 spirit fox flames to attack enemies, dealing up to 180% of ATK as Fire DMG. While "Gathered Bonds" is active, fires 2 additional spirit fox flames and 1 enhanced spirit fox flame, dealing up to 211% of ATK as Fire DMG. "Gathered Bonds": The bearer deals an additional 20% Fire DMG.
+> Gathers 3 spirit fox flames to attack enemies, dealing up to 180% of ATK as Fire DMG. While "Interwoven Bonds" is active, fires 2 additional spirit fox flames and 1 enhanced spirit fox flame, dealing up to 211% of ATK as Fire DMG. "Interwoven Bonds": The bearer deals an additional 20% Fire DMG.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

@@ -11,7 +11,7 @@ Traits are fixed per Kibo (no Kibo has a random trait list in this build).
 | [520062](520062.md) | `520062` | Autamit |
 | [520078](520078.md) | `520078` | Broken-Fang King-Raga |
 | [520080](520080.md) | `520080` | Autamit |
-| [Acidic Fluids](Acidic_Fluids.md) | `5101319` | Cheeky, Cheshabat, Drogeco, Followg, Titterbat |
+| [Acidic Fluids](Acidic_Fluids.md) | `5101319` | Cheeky, Cheshabat, Drogeco, Folrog, Titterbat |
 | [Ancient Bloodline](Ancient_Bloodline.md) | `5101602` | Amalteia |
 | [Bedrock Armor](Bedrock_Armor.md) | `5101309` | Bromol, Bron |
 | [Burning Shell](Burning_Shell.md) | `5101102` | Almaro, Grago, Magmalos |
@@ -108,7 +108,7 @@ Traits are fixed per Kibo (no Kibo has a random trait list in this build).
 | [Trait](Trait_51020765.md) | `51020765` | Draforg |
 | [Trait](Trait_51020764.md) | `51020764` | Draphy |
 | [Trait](Trait_51020611.md) | `51020611` | Dreambloom Nine-Tail |
-| [Trait](Trait_51020096.md) | `51020096` | Drogeco, Followg |
+| [Trait](Trait_51020096.md) | `51020096` | Drogeco, Folrog |
 | [Trait](Trait_51020132.md) | `51020132` | Dur |
 | [Trait](Trait_51020070.md) | `51020070` | Electrily, Electrocutter |
 | [Trait](Trait_51020816.md) | `51020816` | Fearclaw, Nightmit |

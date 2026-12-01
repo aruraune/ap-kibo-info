@@ -1,6 +1,8 @@
 # Owlnighter
 
-JP ニィトール · id `500355` · element Dark · tier 4 · race Unique, Feather · role One Hit
+<img src="../img/kibo/500355.png" width="128" alt="Owlnighter">
+
+JP ニィトール · id `500355` · element Dark · tier 4 · race Unique, Feather · role Burst
 
 > Owlnighter teaches young Nyahoo all kinds of skills and takes a share of their catch in return. Now and then, a Kibo of another species joins the class.
 

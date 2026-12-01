@@ -1,6 +1,6 @@
 # Sharbit — Kibo Arena
 
-JP シャルビット · id `500081` · element Ice · tier 6 · race Fantasy, Spirit · role One Hit
+JP シャルビット · id `500081` · element Ice · tier 6 · race Fantasy, Spirit · role Burst
 
 [← Sharbit](../kibo/Sharbit.md) · [arena index](README.md)
 

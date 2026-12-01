@@ -1,5 +1,7 @@
 # Crimzol
 
+<img src="../img/kibo/500140.png" width="128" alt="Crimzol">
+
 JP クリムゾル · id `500140` · element Fire Attribute, Earth · tier 4 · race Unique, Molt · role Support
 
 > This Kibo is most active underground and in dark places. It has lost nearly all its sight, but its ears have grown remarkably sensitive. It can pick out distant sounds from tiny vibrations traveling through nearby objects.

@@ -1,5 +1,7 @@
 # Electrocutter
 
+<img src="../img/kibo/500070.png" width="128" alt="Electrocutter">
+
 JP エレキカッター · id `500070` · element Lightning, Light · tier 6 · race Unique, Molt · role Attack
 
 > Electrocutter is encased in rigid, cold exoskeletal armor. Its forelegs have evolved into plasma-wielding chainsaws, an intimidating sight at a glance. Someone once asked, "When Electrocutter catches a Bio Cicada, does it notice the Mecha Siskin stalking it from behind?" In fact, organic food holds little interest for Electrocutter. Aside from self-defense, its formidable electrified forelegs are mainly for cutting energy-rich minerals out of rock.

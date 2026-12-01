@@ -1,5 +1,7 @@
 # Maze Gazer
 
+<img src="../img/kibo/500426.png" width="128" alt="Maze Gazer">
+
 JP メイズゲイザー · id `500426` · element Non-elemental · tier 0 · race Fantasy, Automaton · role 
 
 > While exploring ruins from the Dragon King's era, you might turn a corner and come face-to-face with this construct. Some have tried to decipher its old name from ancient script and control it with modern magic, but every attempt failed. The instructions it was built to follow proved as firm and unyielding as the stone that forms its body.

@@ -1,5 +1,7 @@
 # Melomey
 
+<img src="../img/kibo/500093.png" width="128" alt="Melomey">
+
 JP メロウミー · id `500093` · element Light · tier 3 · race Common · role Healing
 
 Variant name: Variant Melomey

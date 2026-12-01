@@ -1,5 +1,7 @@
 # Thundy
 
+<img src="../img/kibo/500173.png" width="128" alt="Thundy">
+
 JP サンディ · id `500173` · element Lightning · tier 1 · race Fantasy, Elemental · role Attack
 
 > Thundy's head has two small beads floating on it. These are the main organs for discharging and move in sync with the movement.

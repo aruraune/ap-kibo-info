@@ -1,6 +1,8 @@
 # Fireraga
 
-JP フィアラーガ · id `500813` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role One Hit
+<img src="../img/kibo/500813.png" width="128" alt="Fireraga">
+
+JP フィアラーガ · id `500813` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role Burst
 
 > Fireraga excels at charging, and its blazing mane can inflict severe burns. Wherever it charges, a trail of fire lingers for a short time. Out of combat, Fireraga often gather near rocks, letting their fading body heat mingle with warmth from the ground. It's a tranquil sight you'd hardly imagine after seeing them rampage in battle.
 

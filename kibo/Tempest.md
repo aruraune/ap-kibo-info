@@ -1,5 +1,7 @@
 # Tempest
 
+<img src="../img/kibo/500128.png" width="128" alt="Tempest">
+
 JP テンペスト · id `500128` · element Wind · tier 1 · race Fantasy, Elemental · role Support
 
 > Tempest could be called the embodiment of the wind's will. Its whims make it difficult for others to pin down. Brave enough to explore the unknown, this elemental adventurer constantly changes course in search of a new adventure.

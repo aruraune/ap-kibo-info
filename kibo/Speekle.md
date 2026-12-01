@@ -1,5 +1,7 @@
 # Speekle
 
+<img src="../img/kibo/500367.png" width="128" alt="Speekle">
+
 JP スピークル · id `500367` · element Light · tier 3 · race Fantasy, Spirit · role Healing
 
 > Most Speekle live deep in dense forests. They are often thought to be a kind of fairy that lives in harmony with the trees. It is said that anyone accepted by a Speekle has a pure heart and may join the forest fairies and dance with them.

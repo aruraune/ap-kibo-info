@@ -1,8 +1,10 @@
 # Pepperbird
 
+<img src="../img/kibo/500818.png" width="128" alt="Pepperbird">
+
 JP カラバード · id `500818` · element Fire Attribute · tier 3 · race Unique, Feather · role Support
 
-> Pepperbird's temperament is much rougher than Karabeck's and holds considerable explosive power. By shaking violently, it releases the 'spiciness' from its body all at once and repels enemies. If you encounter an opponent you absolutely can't win, you can drop the leaf's edge to distract them, allowing you to escape safely.
+> Pepperbird's temperament is much rougher than Pepperling's and holds considerable explosive power. By shaking violently, it releases the 'spiciness' from its body all at once and repels enemies. If you encounter an opponent you absolutely can't win, you can drop the leaf's edge to distract them, allowing you to escape safely.
 
 [← index](../README.md) · [Kibo Arena version](../arena/Pepperbird.md)
 

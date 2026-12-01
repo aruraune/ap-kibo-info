@@ -1,5 +1,7 @@
 # Red Scorpion Raider
 
+<img src="../img/kibo/500489.png" width="128" alt="Red Scorpion Raider">
+
 JP 赤蠍爪の略奪者 · id `500489` · element Non-elemental · tier 0 · race Special Lifeforms · role 
 
 > A swift Red Scorpion Member. The raider's 2 curved blades serve equally well as weapons, lock picks, digging tools, or implements for tearing down houses. Sharp blades or no, these raiders dislike fighting head-on. They prefer ambushes or overwhelming their opponents with superior numbers.

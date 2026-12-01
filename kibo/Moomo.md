@@ -1,5 +1,7 @@
 # Moomo
 
+<img src="../img/kibo/500244.png" width="128" alt="Moomo">
+
 JP モーモ · id `500244` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
 
 > Straightforward and just, Moomo is small but never hesitates to rush over and put its own strength to use when another Kibo is in trouble.

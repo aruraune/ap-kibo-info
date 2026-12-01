@@ -1,5 +1,7 @@
 # Fearclaw
 
+<img src="../img/kibo/500815.png" width="128" alt="Fearclaw">
+
 JP フィアーク · id `500815` · element Dark, Earth · tier 4 · race Fantasy, Automaton · role Attack
 
 > Fearing light, Fearclaw typically appears in farmland, near mountains of dead grass, or on desolate paths. Fearing light, he only quietly appears after dusk. He hugs a small wooden sword tightly, cherishing it as if it's his only support. Though timid, he follows his innate instincts to protect the quiet night. If someone enters his territory, Fearclaw, he somehow lifts and wields the wooden sword—with little power as an attack, yet desperately trying to distance himself from danger.

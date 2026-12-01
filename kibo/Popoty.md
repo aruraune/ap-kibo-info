@@ -1,5 +1,7 @@
 # Popoty
 
+<img src="../img/kibo/500357.png" width="128" alt="Popoty">
+
 JP ポポティ · id `500357` · element Wind, Wood Attribute · tier 4 · race Fantasy, Spirit · role Healing
 
 > This Kibo is so light that a puff of wind can lift it away. Rumor has it that some Popoty circled the continent when they were little, then let the sea breeze carry them out over the waves to the very edge of the world.

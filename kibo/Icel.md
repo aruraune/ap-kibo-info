@@ -1,5 +1,7 @@
 # Icel
 
+<img src="../img/kibo/500115.png" width="128" alt="Icel">
+
 JP アイシエル · id `500115` · element Ice · tier 1 · race Fantasy, Elemental · role Attack
 
 > Icel excels at controlling ice and is a reliable source of cold. To benefit from it, though, you first have to earn Icel's acceptance, which is widely considered quite difficult.

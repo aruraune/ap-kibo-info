@@ -136,7 +136,7 @@ id `50060905` · JP 桃華の霊焔 · internal 桃华灵焰 · element Fire Att
 
 Gathers flames and deals Fire DMG to enemies. While "Interwoven Bonds" is active, also fires spiritfox flames for Fire DMG. "Interwoven Bonds": Further increases Fire DMG dealt.
 
-> Condenses 1 spiritfox flame to attack enemies, dealing up to 60% of ATK as Fire DMG. While "Gathered Bonds" is active, fires 2 additional spiritfox flames for up to 120% of ATK as Fire DMG. "Gathered Bonds": Further increases Fire DMG dealt by 20%.
+> Condenses 1 spiritfox flame to attack enemies, dealing up to 60% of ATK as Fire DMG. While "Interwoven Bonds" is active, fires 2 additional spiritfox flames for up to 120% of ATK as Fire DMG. "Interwoven Bonds": Further increases Fire DMG dealt by 20%.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

@@ -136,7 +136,7 @@ id `50061105` · JP 緋霞熾炎 · internal 绯霞炽炎 · element Fire Attrib
 
 Gathers flames and deals Fire DMG to enemies. While "Interwoven Bonds" is active, also fires spiritfox flames for Fire DMG. "Interwoven Bonds": Further increases Fire DMG dealt.
 
-> Gathers 9 spirit fox flames to attack enemies, dealing up to 540% of ATK as Fire DMG. While "Gathered Bonds" is active, fires 3 additional enhanced spirit fox flames, dealing up to 273% of ATK as Fire DMG. "Gathered Bonds": The bearer deals an additional 20% Fire DMG.
+> Gathers 9 spirit fox flames to attack enemies, dealing up to 540% of ATK as Fire DMG. While "Interwoven Bonds" is active, fires 3 additional enhanced spirit fox flames, dealing up to 273% of ATK as Fire DMG. "Interwoven Bonds": The bearer deals an additional 20% Fire DMG.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
@@ -236,7 +236,7 @@ id `51020611` · JP 特性 · internal 结缘
 
 Each use of a Kibo Special Skill grants "Bond" to allied Kibo. Can stack. "Bond": Increases Fire DMG dealt. At 9 stacks, grants "Interwoven Bonds". "Interwoven Bonds": Further increases Fire DMG dealt.
 
-> Each use of a Kibo Special Skill grants allied Kibo 3 stacks of "Bond". "Bond": Increases the bearer's Fire DMG by 3% per 1 stack. Lasts 16s, max 9 stacks. At 9 stacks, also gains "Gathered Bonds" for 16s. "Gathered Bonds": The bearer deals an additional 20% Fire DMG.
+> Each use of a Kibo Special Skill grants allied Kibo 3 stacks of "Bond". "Bond": Increases the bearer's Fire DMG by 3% per 1 stack. Lasts 16s, max 9 stacks. At 9 stacks, also gains "Interwoven Bonds" for 16s. "Interwoven Bonds": The bearer deals an additional 20% Fire DMG.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

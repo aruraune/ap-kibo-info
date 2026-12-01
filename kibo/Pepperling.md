@@ -1,5 +1,7 @@
 # Pepperling
 
+<img src="../img/kibo/500817.png" width="128" alt="Pepperling">
+
 JP カラベッコ · id `500817` · element Fire Attribute · tier 3 · race Unique, Feather · role Support
 
 > Pepperling is the young form of Pepperbird. It loves burrowing in the soil and is fairly mild-mannered. If angered, it sometimes rams others, but it can't do any serious harm. The vegetable growing on its head is edible and said to be popular for its moderate kick. For that reason, Pepperling has its leaves plucked much more often than Pepperbird.

@@ -1,5 +1,7 @@
 # Senzaro
 
+<img src="../img/kibo/500052.png" width="128" alt="Senzaro">
+
 JP センザロ · id `500052` · element Earth · tier 4 · race Unique, Scale · role Support
 
 > Senzaro have even harder horns and shells, which can withstand ordinary physical attacks and even some magic. This lets them survive in a range of harsh climates. True to their name, their sharp horns and hard claws pierce an enemy's defenses with ease.

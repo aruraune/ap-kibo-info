@@ -1,5 +1,7 @@
 # Lindy
 
+<img src="../img/kibo/500517.png" width="128" alt="Lindy">
+
 JP リンディ · id `500517` · element Wood Attribute · tier 5 · race Fantasy, Spirit · role Attack
 
 > A grown Lindy has far greater control over Wood energy. The sprout it had on its head when young has grown into something resembling a hat. It's part of Lindy's body, and only those it trusts are allowed to touch it. Its "wooden staff" was grown from a young branch of the tree it protects, and Lindy treasures it above all else.

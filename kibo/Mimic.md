@@ -1,5 +1,7 @@
 # Mimic
 
+<img src="../img/kibo/500602.png" width="128" alt="Mimic">
+
 JP ミミック · id `500602` · element Dark · tier 3 · race Fantasy, Elemental · role Support
 
 > Mimic is a cunning but timid Kibo that lives by possessing treasure chests. It prowls around places where chests appear, diligently scavenging whatever explorers drop along the way. What people dismiss as worthless "Junk" is all part of a treasured collection to Mimic. From time to time, it takes out a piece to admire or play with and lets out a satisfied, eerie laugh.

@@ -1,5 +1,7 @@
 # Red Scorpion Mage
 
+<img src="../img/kibo/500637.png" width="128" alt="Red Scorpion Mage">
+
 JP 赤蠍眼の術士 · id `500637` · element Non-elemental · tier 0 · race Special Lifeforms · role 
 
 > A Red Scorpion Member gifted in magic. The mage can conjure mid- and long-range weapons and attack with ease, but usually favors a long enchanted whip. The other members target people, while the Red Scorpion Mage goes after Kibo. Whoever the target, the mage shows no mercy, cracking the whip and making off with every scrap of treasure.

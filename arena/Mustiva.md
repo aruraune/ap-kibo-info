@@ -1,6 +1,6 @@
 # Mustiva — Kibo Arena
 
-JP マスティーバ · id `500263` · element Water Attribute · tier 5 · race Unique, Beast · role One Hit
+JP マスティーバ · id `500263` · element Water Attribute · tier 5 · race Unique, Beast · role Burst
 
 [← Mustiva](../kibo/Mustiva.md) · [arena index](README.md)
 

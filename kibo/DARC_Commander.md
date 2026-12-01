@@ -1,5 +1,7 @@
 # DARC Commander
 
+<img src="../img/kibo/500551.png" width="128" alt="DARC Commander">
+
 JP ダルクコマンド · id `500551` · element Dark · tier 0 · race Special Lifeforms · role 
 
 > The strongest fighters among ordinary fiendbeasts. DARC Commanders are powerful and savage, with overwhelming physical strength. When they enter the fray, they think nothing of catching the DARC vanguard in their attacks. They may even absorb weaker DARC to replenish their own energy. Ruthless, uncompromising governors indeed.

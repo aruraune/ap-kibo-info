@@ -1,6 +1,8 @@
 # Waver
 
-JP ウェイバー · id `500262` · element Water Attribute · tier 5 · race Unique, Beast · role One Hit
+<img src="../img/kibo/500262.png" width="128" alt="Waver">
+
+JP ウェイバー · id `500262` · element Water Attribute · tier 5 · race Unique, Beast · role Burst
 
 > Waver travels the world in search of materials worthy of its masterpiece. It has firm ideas about architecture and builds different burrows and dams to suit its surroundings. As its skill grows, so do its confidence and pride, and it no longer gives ground easily.
 

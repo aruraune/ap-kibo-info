@@ -1,5 +1,7 @@
 # Searock
 
+<img src="../img/kibo/500098.png" width="128" alt="Searock">
+
 JP シーロック · id `500098` · element Water Attribute · tier 5 · race Fantasy, Elemental · role Support
 
 > It gathers stone and other materials to build itself a new body and intimidate other creatures. It won't strike first, but meet it with hostility and it can lash out with a current powerful enough to smash a rock wall.

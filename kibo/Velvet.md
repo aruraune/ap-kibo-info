@@ -1,5 +1,7 @@
 # Velvet
 
+<img src="../img/kibo/500755.png" width="128" alt="Velvet">
+
 JP ベルベット · id `500755` · element Light, Fire Attribute · tier 9 · race Unique, Beast · role Attack
 
 > Lively Velvet brings encouragement and good luck to everyone nearby. The ribbon on Velvet's head and the bell around Velvet's neck are matching accessories from Maple. Velvet sees them as a sign of Maple's special affection and treasures them dearly.

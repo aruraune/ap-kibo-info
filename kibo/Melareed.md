@@ -1,5 +1,7 @@
 # Melareed
 
+<img src="../img/kibo/500215.png" width="128" alt="Melareed">
+
 JP メラリード · id `500215` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
 
 > Melareed are quick off the mark and adept at cornering prey. Flames burn on their brows and at the tips of their tails, letting them hurt enemies in a fight. Their biting and scratching have also grown more practiced. They're more cautious than they were as cubs, but still just as curious about the unknown. They show their playful side only when they know they're safe.

@@ -1,5 +1,7 @@
 # Kirami
 
+<img src="../img/kibo/500117.png" width="128" alt="Kirami">
+
 JP キラミィ · id `500117` · element Light · tier 4 · race Unique, Beast · role Attack
 
 > Kirami draws most of its magic from starlight. At night it gathers as much as it can and stores it in the jewel on its chest. Starlight is vital to Kirami's growth. The more it basks in the light, the smoother its coat becomes, and the tip of its tail begins to shine.

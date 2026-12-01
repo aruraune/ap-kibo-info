@@ -1,5 +1,7 @@
 # Dalcs
 
+<img src="../img/kibo/500063.png" width="128" alt="Dalcs">
+
 JP ダルク · id `500063` · element Dark · tier 0 · race Common · role 
 
 > Weak on their own, these fiendbeasts make up for it in numbers. They roam in packs, showing no signs of intelligence and acting as if they exist solely to wear their enemies down. Few people seem to have given much thought to why such weak foes have never died out, despite being wiped out in countless numbers.

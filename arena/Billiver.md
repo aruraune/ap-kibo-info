@@ -1,6 +1,6 @@
 # Billiver — Kibo Arena
 
-JP ビリバー · id `500261` · element Water Attribute · tier 5 · race Unique, Beast · role One Hit
+JP ビリバー · id `500261` · element Water Attribute · tier 5 · race Unique, Beast · role Burst
 
 [← Billiver](../kibo/Billiver.md) · [arena index](README.md)
 

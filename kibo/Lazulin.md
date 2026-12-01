@@ -1,6 +1,8 @@
 # Lazulin
 
-JP ラズリン · id `500110` · element Water Attribute, Wood Attribute · tier 6 · race Special Lifeforms · role One Hit
+<img src="../img/kibo/500110.png" width="128" alt="Lazulin">
+
+JP ラズリン · id `500110` · element Water Attribute, Wood Attribute · tier 6 · race Special Lifeforms · role Burst
 
 > Still getting to know the world, Lazulin is quick to make friends with all sorts of Kibo. Despite its youth, it's an agile flier and plays by performing all sorts of acrobatics.
 

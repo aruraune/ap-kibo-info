@@ -1,5 +1,7 @@
 # Azaley
 
+<img src="../img/kibo/500490.png" width="128" alt="Azaley">
+
 JP アザレイ · id `500490` · element Lightning · tier 5 · race Unique, Beast · role Attack
 
 > From an early age, Azaley showed gifts that set this Kibo apart from other Rafau. While other Rafau rely on adults for protection and retreat at the first sign of danger, Azaley has always had a fierce pride and an instinct to rule over a territory. Morwyn named this Kibo "Azaley", meaning "the king of lightning in the sky."

@@ -1,5 +1,7 @@
 # Tidalest
 
+<img src="../img/kibo/500004.png" width="128" alt="Tidalest">
+
 JP タイダレスト · id `500004` · element Water Attribute · tier 1 · race Fantasy, Elemental · role Healing
 
 Variant name: Variant Tidalest

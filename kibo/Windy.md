@@ -1,5 +1,7 @@
 # Windy
 
+<img src="../img/kibo/500126.png" width="128" alt="Windy">
+
 JP ウィンディ · id `500126` · element Wind · tier 1 · race Fantasy, Elemental · role Support
 
 > Windy like to wander on a whim with the wind and no destination in mind. Wherever the wind is going is exactly where Windy want to be.

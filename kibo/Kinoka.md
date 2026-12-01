@@ -1,5 +1,7 @@
 # Kinoka
 
+<img src="../img/kibo/500207.png" width="128" alt="Kinoka">
+
 JP キノカ · id `500207` · element Wood Attribute · tier 4 · race Unique, Beast · role Support
 
 > For all their calm grace, Kinoka are remarkably lively. Strong and nimble, they race freely through the forest and are often found wandering along woodland streams.

@@ -1,5 +1,7 @@
 # Thundel
 
+<img src="../img/kibo/500174.png" width="128" alt="Thundel">
+
 JP サンデル · id `500174` · element Lightning · tier 1 · race Fantasy, Elemental · role Attack
 
 > Thundel draw in lightning and bend it to their will. They dislike tranquil, unchanging surroundings and do their best to break the stillness with noise or brilliant flashes.

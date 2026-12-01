@@ -1,5 +1,7 @@
 # Electrily
 
+<img src="../img/kibo/500069.png" width="128" alt="Electrily">
+
 JP エレキリー · id `500069` · element Lightning, Light · tier 6 · race Unique, Molt · role Attack
 
 > An unusual Kibo resembling a praying mantis, though its body is built more like a machine. So little was known about it that it was once thought to be a relic of the Dragonkin civilization. Later research showed that it simply uses inorganic metal in place of the structures other Kibo use for mimicry. Why it evolved this way remains a mystery.

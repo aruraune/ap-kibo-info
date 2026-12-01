@@ -1,5 +1,7 @@
 # Seadro
 
+<img src="../img/kibo/500097.png" width="128" alt="Seadro">
+
 JP シードロ · id `500097` · element Water Attribute · tier 5 · race Fantasy, Elemental · role Support
 
 > It isn't particularly aggressive, but it's contrary by nature and prefers cool, dim places. It won't go out of its way to attack other creatures, but if you make the first move, you might get soaked.

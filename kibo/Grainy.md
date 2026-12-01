@@ -1,5 +1,7 @@
 # Grainy
 
+<img src="../img/kibo/500419.png" width="128" alt="Grainy">
+
 JP グレイニー · id `500419` · element Wood Attribute, Earth · tier 5 · race Unique, Scale · role Healing
 
 > The first thing a newborn Grainy does is cover its tracks and look for Graintarg territory. Too weak to defend itself, it must hide wherever it can to avoid predators. Once it reaches Graintarg territory, it gains some protection. From then on, though, it loses its freedom and spends all day rushing about gathering grain and doing other work for Graintarg.

@@ -1,5 +1,7 @@
 # Wrathmask
 
+<img src="../img/kibo/500320.png" width="128" alt="Wrathmask">
+
 JP 憤怨坊 · id `500320` · element Dark, Fire Attribute · tier 5 · race Fantasy, Spirit · role Attack
 
 > Will-o'-the-Wisps are always drifting around Wrathmask. It does as it pleases on a whim and loudly berates anyone who crosses it. Its voice is a din, as though many sounds were clamoring at once. Just hearing it is enough to know it's there, even from far away.

@@ -59,7 +59,7 @@ Increases this Kibo's ATK by 110 and HP by 300.
 - [Flufous](../kibo/Flufous.md) — recommended
 - [Flyly](../kibo/Flyly.md) — recommended
 - [Foley](../kibo/Foley.md) — recommended
-- [Followg](../kibo/Followg.md) — recommended
+- [Folrog](../kibo/Folrog.md) — recommended
 - [Foundy](../kibo/Foundy.md) — recommended
 - [Frau](../kibo/Frau.md) — recommended
 - [Frozest](../kibo/Frozest.md) — recommended

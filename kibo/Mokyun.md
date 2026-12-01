@@ -1,5 +1,7 @@
 # Mokyun
 
+<img src="../img/kibo/500371.png" width="128" alt="Mokyun">
+
 JP モーキュン · id `500371` · element Wind · tier 3 · race Unique, Feather · role Support
 
 > Mokyun is a balloon-shaped Kibo often seen in Fleece City as the mascot of the Ozzy Troupe. Its round, inflated body is hollow, so it floats naturally. Gentle and friendly, it has long lived alongside the sapient peoples.

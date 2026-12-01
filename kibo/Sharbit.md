@@ -1,6 +1,8 @@
 # Sharbit
 
-JP シャルビット · id `500081` · element Ice · tier 6 · race Fantasy, Spirit · role One Hit
+<img src="../img/kibo/500081.png" width="128" alt="Sharbit">
+
+JP シャルビット · id `500081` · element Ice · tier 6 · race Fantasy, Spirit · role Burst
 
 > Sharbit is agile and possesses the power to control ice and snow. In cold environments, his combat abilities improve further, allowing him to fight powerful enemies even before him.
 

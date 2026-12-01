@@ -1,5 +1,7 @@
 # Fidro
 
+<img src="../img/kibo/500211.png" width="128" alt="Fidro">
+
 JP フィドロ · id `500211` · element Fire Attribute · tier 5 · race Fantasy, Elemental · role Support
 
 > Fidro look like braziers. Docile Fidro are prized by travelers as a natural source of light... though a curious one may wander close without warning, so mind the burns.

@@ -1,5 +1,7 @@
 # Taurick
 
+<img src="../img/kibo/500246.png" width="128" alt="Taurick">
+
 JP タウリック · id `500246` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
 
 > Taurick have enormous bodies and strength to match. Steady as a mountain, they think before acting instead of charging in as they did when young. Yet their hearts burn as hot as ever. When they see someone being treated unfairly, they can't help stepping in. Then they slip away quickly to avoid frightening smaller Kibo with their size.

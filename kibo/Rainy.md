@@ -1,5 +1,7 @@
 # Rainy
 
+<img src="../img/kibo/500002.png" width="128" alt="Rainy">
+
 JP レイニィ · id `500002` · element Water Attribute · tier 1 · race Fantasy, Elemental · role Healing
 
 Variant name: Variant Rainy

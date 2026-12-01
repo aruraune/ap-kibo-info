@@ -1,6 +1,6 @@
 # Waver — Kibo Arena
 
-JP ウェイバー · id `500262` · element Water Attribute · tier 5 · race Unique, Beast · role One Hit
+JP ウェイバー · id `500262` · element Water Attribute · tier 5 · race Unique, Beast · role Burst
 
 [← Waver](../kibo/Waver.md) · [arena index](README.md)
 

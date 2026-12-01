@@ -1,6 +1,8 @@
 # Nyahoo
 
-JP ニャアホ · id `500354` · element Dark · tier 4 · race Unique, Feather · role One Hit
+<img src="../img/kibo/500354.png" width="128" alt="Nyahoo">
+
+JP ニャアホ · id `500354` · element Dark · tier 4 · race Unique, Feather · role Burst
 
 > A sharp-witted nocturnal Kibo. It may look utterly defenseless, but its wits let it hold its own against many powerful predators. Sometimes it even steals their prey.
 

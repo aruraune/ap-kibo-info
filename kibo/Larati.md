@@ -1,5 +1,7 @@
 # Larati
 
+<img src="../img/kibo/500819.png" width="128" alt="Larati">
+
 JP ララティ · id `500819` · element Lightning · tier 3 · race Fantasy, Spirit · role Support
 
 > Larati usually gather in groups at night and keep track of one another by the light their bodies give off. When startled, they release a weak electric shock that makes enemies flinch. They're drawn to shiny things, from light reflected off water or raindrops to travelers' metal tools. Curiosity drives them close enough to touch. Usually the "kickback from the shock" sends them flying, leaving them flustered and crackling in quick bursts.

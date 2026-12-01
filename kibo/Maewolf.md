@@ -1,5 +1,7 @@
 # Maewolf
 
+<img src="../img/kibo/500601.png" width="128" alt="Maewolf">
+
 JP メーウルフ · id `500601` · element Earth · tier 4 · race Unique, Beast · role Attack
 
 > Maewolf has fur long enough to cover its eyes and claws. It gives off such a dangerous aura that most Kibo are too afraid to approach. At night it reveals its true form: its long, silky fur stands on end, exposing a vicious glare and sharp claws. Its claw strikes are so devastating that anything it sets its sights on has little chance of survival. Curiously, for all its ferocity, Maewolf never attacks the Clodime that live nearby.

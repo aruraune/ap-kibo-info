@@ -1,5 +1,7 @@
 # Fifi
 
+<img src="../img/kibo/500005.png" width="128" alt="Fifi">
+
 JP フィフィ · id `500005` · element Fire Attribute · tier 1 · race Fantasy, Elemental · role Support
 
 > Active and curious, Fifi enjoy lively surroundings. They look angry, but their temper is milder than it appears.

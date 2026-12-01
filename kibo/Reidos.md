@@ -1,5 +1,7 @@
 # Reidos
 
+<img src="../img/kibo/500751.png" width="128" alt="Reidos">
+
 JP レイドス · id `500751` · element Wood Attribute · tier 4 · race Unique, Beast · role Support
 
 > "Reidos" is exceptionally rare among the deer. Plants sprout and flowers bloom wherever it steps. The deer often follow in its tracks, as if it were the guardian spirit of the forest. Reidos was the first visitor to Metsa's Garden of Evergreen. Curious about the Forest Elf who had come to the woods, it brought her branches in its mouth while she wondered how to care for the plants scattered across the land... Metsa never set out to tame Reidos. Even so, it always chooses to walk beside her, more like a guardian bestowed by the land and its wilds than an ordinary companion.

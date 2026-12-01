@@ -1,8 +1,8 @@
-# Followg — Kibo Arena
+# Folrog — Kibo Arena
 
 JP フォローグ · id `500096` · element Dark · tier 3 · race Unique, Molt · role Support
 
-[← Followg](../kibo/Followg.md) · [arena index](README.md)
+[← Folrog](../kibo/Folrog.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 

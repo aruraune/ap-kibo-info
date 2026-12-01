@@ -1,6 +1,6 @@
 # Chofuko — Kibo Arena
 
-JP チョフコ · id `500812` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role One Hit
+JP チョフコ · id `500812` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role Burst
 
 [← Chofuko](../kibo/Chofuko.md) · [arena index](README.md)
 
@@ -136,7 +136,7 @@ id `50081205` · JP 火焔の突撃 · internal 火焰突击 · element Fire Att
 
 Charges at enemies, dealing Fire DMG and inflicting "Burn". "Burn": Deals Fire DMG every 1s.
 
-> Charges at enemies, dealing up to 316% of ATK as Fire DMG and inflicting "Scorch" for 16s. "Scorch": Deals Fire DMG equal to 4% of the source's ATK every 1s.
+> Charges at enemies, dealing up to 316% of ATK as Fire DMG and inflicting "Burn" for 16s. "Burn": Deals Fire DMG equal to 4% of the source's ATK every 1s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

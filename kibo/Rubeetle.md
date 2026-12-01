@@ -1,5 +1,7 @@
 # Rubeetle
 
+<img src="../img/kibo/500139.png" width="128" alt="Rubeetle">
+
 JP ルビートル · id `500139` · element Fire Attribute, Earth · tier 4 · race Unique, Molt · role Support
 
 > Rubeetle store Fire Star Vessel energy in gemstones, giving them a warm, prickly feel to the touch. They are highly sensitive to gemstones in ore veins. If you mine a vein and find holes in it, a Rubeetle almost certainly made them.

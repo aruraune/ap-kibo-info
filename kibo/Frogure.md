@@ -1,5 +1,7 @@
 # Frogure
 
+<img src="../img/kibo/500369.png" width="128" alt="Frogure">
+
 JP フログーレ · id `500369` · element Wind, Lightning · tier 4 · race Unique, Molt · role Support
 
 > Cheerful and optimistic, Frogure is friendly toward any creature that loves music. Whenever someone feels down or it senses troubled feelings, Frogure plays music to try to cheer them up.

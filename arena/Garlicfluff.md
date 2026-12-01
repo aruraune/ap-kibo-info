@@ -1,6 +1,6 @@
 # Garlicfluff — Kibo Arena
 
-JP 蒜絨 · id `500896` · element Wood Attribute · tier 3 · race Unique, Feather · role One Hit
+JP 蒜絨 · id `500896` · element Wood Attribute · tier 3 · race Unique, Feather · role Burst
 
 [← Garlicfluff](../kibo/Garlicfluff.md) · [arena index](README.md)
 

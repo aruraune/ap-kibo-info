@@ -1,5 +1,7 @@
 # Rainel
 
+<img src="../img/kibo/500003.png" width="128" alt="Rainel">
+
 JP レインエル · id `500003` · element Water Attribute · tier 1 · race Fantasy, Elemental · role Healing
 
 Variant name: Variant Rainel

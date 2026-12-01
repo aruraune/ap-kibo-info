@@ -1,5 +1,7 @@
 # Whoappo
 
+<img src="../img/kibo/500358.png" width="128" alt="Whoappo">
+
 JP ホワッポ · id `500358` · element Wind, Wood Attribute · tier 4 · race Fantasy, Spirit · role Healing
 
 > A Kibo covered from head to toe in soft down. Whoappo can drift with the wind like Popoty, but it can also float on its own and steer itself through the air.

@@ -1,5 +1,7 @@
 # Luporime
 
+<img src="../img/kibo/500022.png" width="128" alt="Luporime">
+
 JP フィンヴォルフ · id `500022` · element Ice · tier 4 · race Unique, Beast · role Attack
 
 > A Luporime's most striking feature is the winglike growth of icicles on its back. Unfussy by nature, it is well suited to life in a pack. By helping one another, Luporimes withstand harsh conditions, forming ranks to block the bitter wind and keep warm through winter.

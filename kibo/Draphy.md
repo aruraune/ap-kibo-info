@@ -1,5 +1,7 @@
 # Draphy
 
+<img src="../img/kibo/500764.png" width="128" alt="Draphy">
+
 JP ドラフィ · id `500764` · element Fire Attribute · tier 6 · race Unique, Scale · role Attack
 
 > Draphy is born from flame, and its dragon eggs often appear in places almost impossible to reach, such as the middle of lava pools or sheer volcanic cliffs. Born with a strong affinity for Fire, it can sense the flow of that element the moment it hatches and instinctively learns to control flame. Draphy loves collecting glowing ores, heated minerals, and treasures. It piles them in its little nest and guards them jealously.

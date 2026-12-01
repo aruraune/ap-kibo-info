@@ -1,5 +1,7 @@
 # Waokey
 
+<img src="../img/kibo/500130.png" width="128" alt="Waokey">
+
 JP ワオッキー · id `500130` · element Lightning · tier 4 · race Unique, Beast · role Attack
 
 > As it grows, its fluffy fur gradually falls out and its body and tail grow long and slender. Lively and a prodigious jumper, it sometimes sneaks into inhabited territory, steals a snack, and makes a quick getaway. Catching something that nimble is no easy task.

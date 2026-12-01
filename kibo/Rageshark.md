@@ -1,5 +1,7 @@
 # Rageshark
 
+<img src="../img/kibo/500294.png" width="128" alt="Rageshark">
+
 JP レイジャーク · id `500294` · element Water Attribute, Fire Attribute · tier 5 · race Unique, Scale · role Attack
 
 > Powerful and imposing, Rageshark have sharp sharklike arms, sturdy hind legs, and tremendous swimming speed. They love tearing through the water, but get so carried away that they often ram boats and punch holes right through the hull with their hard heads. They're no longer doing it for fun as they did when young, but they still cause enormous trouble for anyone traveling by water.

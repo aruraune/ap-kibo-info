@@ -1,5 +1,7 @@
 # Gurumonk
 
+<img src="../img/kibo/500131.png" width="128" alt="Gurumonk">
+
 JP グルマンク · id `500131` · element Lightning · tier 4 · race Unique, Beast · role Attack
 
 > Gurumonk cuts an imposing figure with its slender body and nimble limbs. Its long, arcing tail is marked with black and white rings. Often tasked with protecting its troop, it uses its size and its cry to intimidate hostile intruders and drive them off.

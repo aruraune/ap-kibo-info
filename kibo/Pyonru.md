@@ -1,5 +1,7 @@
 # Pyonru
 
+<img src="../img/kibo/500066.png" width="128" alt="Pyonru">
+
 JP ピョンルー · id `500066` · element Water Attribute · tier 4 · race Unique, Scale · role Attack
 
 Variant name: Variant Pyonru

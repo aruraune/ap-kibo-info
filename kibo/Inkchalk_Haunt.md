@@ -1,5 +1,7 @@
 # Inkchalk Haunt
 
+<img src="../img/kibo/500558.png" width="128" alt="Inkchalk Haunt">
+
 JP 黒白無安 · id `500558` · element Dark · tier 4 · race Fantasy, Spirit · role Support
 
 > Just as when they were young, the two halves of an Inkchalk Haunt can't stray far from each other. They favor the Dark element, so they often linger in dim places, hunting for "malice" to feed on. Perhaps that's why their faces have grown gloomy over time. They still can't figure out why intelligent folk are growing more afraid of them. Sometimes they try to put on a friendly face, only to make the other person cry even harder...

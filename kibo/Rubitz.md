@@ -1,5 +1,7 @@
 # Rubitz
 
+<img src="../img/kibo/500138.png" width="128" alt="Rubitz">
+
 JP ルビッツ · id `500138` · element Fire Attribute, Earth · tier 4 · race Unique, Molt · role Support
 
 > A very shy Kibo. Slow to react, Rubitz rarely attack. When they sense danger, they curl up inside their hard shell. Their habit of eating gemstones has long been a headache for miners.

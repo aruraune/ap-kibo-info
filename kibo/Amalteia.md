@@ -1,5 +1,7 @@
 # Amalteia
 
+<img src="../img/kibo/500364.png" width="128" alt="Amalteia">
+
 JP アマルテイア · id `500364` · element Water Attribute, Light · tier 8 · race Unique, Beast · role Support
 
 > A mysterious Kibo said to have brought the Spring of Blessings to Fleece. Once the city-state had grown strong enough to weather its own storms, Amalteia quietly disappeared. The residents still believe that somewhere, kindhearted Amalteia watches over Fleece.

@@ -1,5 +1,7 @@
 # Yellowda
 
+<img src="../img/kibo/500932.png" width="128" alt="Yellowda">
+
 JP イエローダ · id `500932` · element Light · tier 5 · race Unique, Feather · role Support
 
 > Yellowda loves to think. One question leads to the next until it's lost in its own world. At times like these it looks dazed and moves awkwardly. Anyone who takes that as a reason to underestimate it will regret it. Yellowda may get lost in thought, but it never frets. It has a remarkably detached outlook.

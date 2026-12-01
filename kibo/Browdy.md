@@ -1,5 +1,7 @@
 # Browdy
 
+<img src="../img/kibo/500208.png" width="128" alt="Browdy">
+
 JP ブラウディ · id `500208` · element Wood Attribute · tier 4 · race Unique, Beast · role Support
 
 > Browdy have a pair of enormous, beautiful horns, both sharp and sturdy. Their bodies are made up of layers of plant tissue with brightly colored patterns. Those layers form a protective shield as the Kibo moves.

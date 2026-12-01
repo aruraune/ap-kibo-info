@@ -1,5 +1,7 @@
 # Galtigar
 
+<img src="../img/kibo/500256.png" width="128" alt="Galtigar">
+
 JP ガルティガー · id `500256` · element Ice · tier 5 · race Unique, Beast · role Attack
 
 > Galtigar take their name from their long, swordlike fangs. Their razor-sharp claws are retractable, and sturdy bone armor around their forelegs and necks lets them attack and defend at once. Fierce and territorial, they attack enemies without hesitation.

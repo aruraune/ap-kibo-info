@@ -1,5 +1,7 @@
 # Berserk Cabbird
 
+<img src="../img/kibo/500538.png" width="128" alt="Berserk Cabbird">
+
 JP 狂化キャバード · id `500538` · element Dark · tier 0 · race Unique, Feather · role 
 
 > Cabbird, completely eroded by Sunya. Its appearance retains some pre-erosion traits, including some past habits, personalities, and memories, but its nature has completely transformed. It exhibits nearly identical characteristics to native beasts in every aspect.

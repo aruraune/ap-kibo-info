@@ -1,5 +1,7 @@
 # Sweega
 
+<img src="../img/kibo/500092.png" width="128" alt="Sweega">
+
 JP スウィーガ · id `500092` · element Wind · tier 3 · race Unique, Beast · role Attack
 
 > Sweega is supple and quick, and a common sight in the wilderness. A young Sweega doesn't stand out on its own, but these Kibo travel and hunt in packs, making them formidable predators.

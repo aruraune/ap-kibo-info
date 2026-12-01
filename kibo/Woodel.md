@@ -1,5 +1,7 @@
 # Woodel
 
+<img src="../img/kibo/500148.png" width="128" alt="Woodel">
+
 JP ウッデル · id `500148` · element Wood Attribute · tier 1 · race Fantasy, Elemental · role Attack
 
 > Woodel are adept at manipulating plants and move with a light step. The pair of clover leaves on their heads bob whenever they move and droop when they're feeling low. They look much softer than ordinary leaves.

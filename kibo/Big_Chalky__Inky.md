@@ -1,5 +1,7 @@
 # Big Chalky & Inky
 
+<img src="../img/kibo/500750.png" width="128" alt="Big Chalky & Inky">
+
 JP 大白大黒 · id `500750` · element Dark · tier 4 · race Fantasy, Spirit · role Support
 
 > Big Chalky & Inky are unusually strong for Inky & Chalky, much larger and more powerful than most. Their faces aren't especially frightening, though, so even a sudden appearance rarely startles anyone. Big Chalky & Inky don't take kindly to being mistaken for someone else. It's especially upsetting when Lan Xiangzi does it, and then they refuse to return to the coffin for a long while.

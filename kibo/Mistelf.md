@@ -1,5 +1,7 @@
 # Mistelf
 
+<img src="../img/kibo/500061.png" width="128" alt="Mistelf">
+
 JP ミステルフ · id `500061` · element Dark · tier 0 · race Common · role 
 
 > A Schnelf irrevocably corrupted into a fiendbeast. Some faint instincts remain, so it sometimes falls back into old habits. But the very nature of its life has changed so completely that it can no longer be treated as an ordinary creature.

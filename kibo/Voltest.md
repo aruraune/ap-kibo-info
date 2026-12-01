@@ -1,5 +1,7 @@
 # Voltest
 
+<img src="../img/kibo/500175.png" width="128" alt="Voltest">
+
 JP ヴォルテスト · id `500175` · element Lightning · tier 1 · race Fantasy, Elemental · role Attack
 
 > In a sense, Voltest embody the will of lightning. Solemn in nature, they wield Lightning that reflects the danger of a storm. Their thunderous power and wild ferocity inspire awe at the forces of nature.

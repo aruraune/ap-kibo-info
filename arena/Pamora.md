@@ -1,6 +1,6 @@
 # Pamora — Kibo Arena
 
-JP パモーラ · id `500296` · element Lightning, Wind · tier 4 · race Unique, Feather · role One Hit
+JP パモーラ · id `500296` · element Lightning, Wind · tier 4 · race Unique, Feather · role Burst
 
 [← Pamora](../kibo/Pamora.md) · [arena index](README.md)
 

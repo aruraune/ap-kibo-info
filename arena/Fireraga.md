@@ -1,6 +1,6 @@
 # Fireraga — Kibo Arena
 
-JP フィアラーガ · id `500813` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role One Hit
+JP フィアラーガ · id `500813` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role Burst
 
 [← Fireraga](../kibo/Fireraga.md) · [arena index](README.md)
 
@@ -136,7 +136,7 @@ id `50081305` · JP 烈火の猛進撃 · internal 烈火奔袭 · element Fire 
 
 Rolls into enemies, dealing Fire DMG and inflicting "Burn". "Burn": Deals Fire DMG to the target every 1s.
 
-> Rolls into enemies, dealing up to 316% of ATK as Fire DMG. Finishes with a body slam, dealing up to 336% of ATK as Fire DMG and inflicting "Scorch" for 16s. "Scorch": Deals Fire DMG equal to 4% of the source's ATK every 1s.
+> Rolls into enemies, dealing up to 316% of ATK as Fire DMG. Finishes with a body slam, dealing up to 336% of ATK as Fire DMG and inflicting "Burn" for 16s. "Burn": Deals Fire DMG equal to 4% of the source's ATK every 1s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

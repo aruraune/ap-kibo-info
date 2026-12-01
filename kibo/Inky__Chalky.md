@@ -1,5 +1,7 @@
 # Inky & Chalky
 
+<img src="../img/kibo/500557.png" width="128" alt="Inky & Chalky">
+
 JP 小黒小白 · id `500557` · element Dark · tier 4 · race Fantasy, Spirit · role Support
 
 > Inky & Chalky are a special pair of Kibo born in the shadows of Jinghua Cape. They can't move too far apart, but they can play together for more than half a day without ever getting bored. They're quick learners and endlessly curious about passersby. People tend to flee in fright when they notice they're being watched, which at least has taught the pair a wide range of expressions. For a long time, they thought "It's a ghost!" was their name, because that's what people shouted as they ran away.

@@ -1,5 +1,7 @@
 # Giganshaula
 
+<img src="../img/kibo/500042.png" width="128" alt="Giganshaula">
+
 JP ギガンシャウラ · id `500042` · element Earth · tier 6 · race Unique, Scale · role Attack
 
 Variant name: Variant Giganshaula

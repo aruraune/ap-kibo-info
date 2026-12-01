@@ -1,5 +1,7 @@
 # Red Scorpion Thug
 
+<img src="../img/kibo/500487.png" width="128" alt="Red Scorpion Thug">
+
 JP 赤蠍螯の暴徒 · id `500487` · element Non-elemental · tier 0 · race Special Lifeforms · role 
 
 > The most lawless members of the Red Scorpion are quick to pick a fight and gifted at scheming. When it comes to doing the job, though, they never hold back, and every outing brings in a mountain of loot. Keeping those unruly thugs in line is a true test of a leader's ability.

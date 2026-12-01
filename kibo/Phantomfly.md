@@ -1,5 +1,7 @@
 # Phantomfly
 
+<img src="../img/kibo/500185.png" width="128" alt="Phantomfly">
+
 JP モルフォーレ · id `500185` · element Wind, Light · tier 6 · race Fantasy, Spirit · role Attack
 
 Variant name: 2148278216960000|2148278216960001|2148278216960002

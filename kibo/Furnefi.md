@@ -1,5 +1,7 @@
 # Furnefi
 
+<img src="../img/kibo/500125.png" width="128" alt="Furnefi">
+
 JP フルネフィ · id `500125` · element Wind · tier 2 · race Fantasy, Spirit · role Support
 
 > Furnefi is lovely enough to be called a wind spirit. It rarely shows itself, and when it does, you hear its voice before you see it. After Furnefi passes by on the breeze, it leaves a fresh scent said to restore the body and refresh the mind.

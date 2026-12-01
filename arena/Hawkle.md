@@ -1,6 +1,6 @@
 # Hawkle — Kibo Arena
 
-JP ホークル · id `500064` · element Wind · tier 4 · race Unique, Feather · role One Hit
+JP ホークル · id `500064` · element Wind · tier 4 · race Unique, Feather · role Burst
 
 [← Hawkle](../kibo/Hawkle.md) · [arena index](README.md)
 

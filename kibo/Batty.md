@@ -1,10 +1,12 @@
 # Batty
 
+<img src="../img/kibo/500573.png" width="128" alt="Batty">
+
 JP バッティ · id `500573` · element Dark, Wind · tier 5 · race Fantasy, Spirit · role Attack
 
 Variant name: Variant Batty
 
-> Batti is a juvenile Shadiva. This time of year is very sleepy, and even at night when Shadiva is active, Batti is always absentminded and never wakes up completely. When sleeping, Batti hangs upside down in the cave like the other Shadivas. However, they are not yet mature and are not used to this sleeping style, often having their claws loosen and fall to the ground, each time having to climb up and hang over on their own.
+> Batty is a juvenile Shadiva. This time of year is very sleepy, and even at night when Shadiva is active, Batty is always absentminded and never wakes up completely. When sleeping, Batty hangs upside down in the cave like the other Shadivas. However, they are not yet mature and are not used to this sleeping style, often having their claws loosen and fall to the ground, each time having to climb up and hang over on their own.
 
 [← index](../README.md) · [Kibo Arena version](../arena/Batty.md)
 

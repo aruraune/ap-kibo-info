@@ -1,6 +1,6 @@
 # Snowbow — Kibo Arena
 
-JP スノボウ · id `500079` · element Ice · tier 6 · race Fantasy, Spirit · role One Hit
+JP スノボウ · id `500079` · element Ice · tier 6 · race Fantasy, Spirit · role Burst
 
 [← Snowbow](../kibo/Snowbow.md) · [arena index](README.md)
 

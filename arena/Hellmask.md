@@ -1,6 +1,6 @@
 # Hellmask — Kibo Arena
 
-JP 獄鬼面 · id `500321` · element Dark, Fire Attribute · tier 5 · race Fantasy, Spirit · role One Hit
+JP 獄鬼面 · id `500321` · element Dark, Fire Attribute · tier 5 · race Fantasy, Spirit · role Burst
 
 [← Hellmask](../kibo/Hellmask.md) · [arena index](README.md)
 

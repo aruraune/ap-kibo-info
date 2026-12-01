@@ -1,5 +1,7 @@
 # Birdling
 
+<img src="../img/kibo/500297.png" width="128" alt="Birdling">
+
 JP キャベッコ · id `500297` · element Wood Attribute · tier 3 · race Unique, Feather · role Attack
 
 > A Kibo that looks just like a leafy vegetable. Mild-mannered, it prefers to spend its time underground. It may ram you if angered, but it can't do any serious harm. The leafy part of a Birdling can't be separated from its body. They say that if you forcibly pull it off, the Birdling will never wake again.

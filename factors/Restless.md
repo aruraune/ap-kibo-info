@@ -64,7 +64,7 @@ Increases Skill Cooldown Efficiency by 21%.
 - [Firock](../kibo/Firock.md) — shiny factor pool
 - [Flame Raga](../kibo/Flame_Raga.md) — shiny factor pool
 - [Flattail](../kibo/Flattail.md) — shiny factor pool
-- [Followg](../kibo/Followg.md) — shiny factor pool
+- [Folrog](../kibo/Folrog.md) — shiny factor pool
 - [Foundy](../kibo/Foundy.md) — shiny factor pool
 - [Frogremi](../kibo/Frogremi.md) — shiny factor pool
 - [Frogure](../kibo/Frogure.md) — shiny factor pool

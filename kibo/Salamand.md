@@ -1,5 +1,7 @@
 # Salamand
 
+<img src="../img/kibo/500058.png" width="128" alt="Salamand">
+
 JP サラマンド · id `500058` · element Fire Attribute · tier 4 · race Unique, Feather · role Attack
 
 > A member of the ancient "Winged Dragon" Kibo lineage. Clever and perceptive, it favors dry places and tries to drive Water Kibo out of its territory.

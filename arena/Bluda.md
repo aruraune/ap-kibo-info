@@ -1,6 +1,6 @@
 # Bluda — Kibo Arena
 
-JP ブルーダ · id `500186` · element Water Attribute · tier 5 · race Unique, Feather · role One Hit
+JP ブルーダ · id `500186` · element Water Attribute · tier 5 · race Unique, Feather · role Burst
 
 [← Bluda](../kibo/Bluda.md) · [arena index](README.md)
 

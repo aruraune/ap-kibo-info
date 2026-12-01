@@ -1,5 +1,7 @@
 # Magatsumaru
 
+<img src="../img/kibo/500858.png" width="128" alt="Magatsumaru">
+
 JP 禍津丸 · id `500858` · element Dark, Fire Attribute · tier 0 · race Special Lifeforms · role 
 
 > The cursed blade "Magatsumaru" draws power by devouring its host's mind and soul, and can keep fighting even after losing its host. It releases all the "Sunya" within its blade and gathers a host of spirits to form a body. It then drags its opponent inside a barrier of its own making, where it delights in an endless fight to the death.

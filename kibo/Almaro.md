@@ -1,5 +1,7 @@
 # Almaro
 
+<img src="../img/kibo/500084.png" width="128" alt="Almaro">
+
 JP アルマロ · id `500084` · element Fire Attribute, Earth · tier 4 · race Unique, Beast · role Support
 
 > Almaro's defenses keep most predators away, leaving it plenty of time to itself. To other Kibo, digging holes or lounging around might not seem like much of a life. But just as its bony plates turn aside attacks, Almaro is sure enough of itself to shrug off whatever anyone says.

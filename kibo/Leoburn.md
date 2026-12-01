@@ -1,5 +1,7 @@
 # Leoburn
 
+<img src="../img/kibo/500216.png" width="128" alt="Leoburn">
+
 JP レオバーンド · id `500216` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
 
 > Leoburn are agile and exceptionally fast runners. They hide their presence and ambush prey, sometimes bringing it down with a single strike of their sharp claws and fangs. Fiercely independent, they are wary of every Kibo that comes near and treat their roaming grounds as their territory.

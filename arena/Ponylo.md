@@ -1,6 +1,6 @@
 # Ponylo — Kibo Arena
 
-JP ポニーロ · id `500467` · element Earth · tier 4 · race Unique, Beast · role One Hit
+JP ポニーロ · id `500467` · element Earth · tier 4 · race Unique, Beast · role Burst
 
 [← Ponylo](../kibo/Ponylo.md) · [arena index](README.md)
 

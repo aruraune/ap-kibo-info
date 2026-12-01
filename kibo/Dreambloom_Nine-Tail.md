@@ -1,5 +1,7 @@
 # Dreambloom Nine-Tail
 
+<img src="../img/kibo/500611.png" width="128" alt="Dreambloom Nine-Tail">
+
 JP 夢華の九尾 · id `500611` · element Fire Attribute, Wind · tier 6 · race Unique, Beast · role Support
 
 > Very few Silkbloom Spiritfox evolve into Dreambloom Nine-Tail. It takes years of training, but it also takes a mysterious "Bond." Every tie, feeling, and event in the world is a Chance Encounter that can further the Nine-Tail clan's training. Even after becoming a Dreambloom Nine-Tail and mastering transformation, it never stops forging bonds as part of that training.

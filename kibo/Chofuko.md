@@ -1,6 +1,8 @@
 # Chofuko
 
-JP チョフコ · id `500812` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role One Hit
+<img src="../img/kibo/500812.png" width="128" alt="Chofuko">
+
+JP チョフコ · id `500812` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role Burst
 
 > Chofuko is bold, curious about the world beyond, and fond of ramming into things. When provoked, it gives off searing flames, setting patches of fur on its head and body alight to intimidate its foes.
 

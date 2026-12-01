@@ -1,5 +1,7 @@
 # Piad
 
+<img src="../img/kibo/500368.png" width="128" alt="Piad">
+
 JP ピアッド · id `500368` · element Wind, Lightning · tier 4 · race Unique, Molt · role Support
 
 > Piad is loved for its innocence and friendliness. It drifts at a leisurely pace, going wherever it pleases. When music starts playing nearby, Piad's eyes light up and it joins in.

@@ -1,6 +1,8 @@
 # Azudran
 
-JP アズドラーン · id `500026` · element Water Attribute, Wood Attribute · tier 6 · race Special Lifeforms · role One Hit
+<img src="../img/kibo/500026.png" width="128" alt="Azudran">
+
+JP アズドラーン · id `500026` · element Water Attribute, Wood Attribute · tier 6 · race Special Lifeforms · role Burst
 
 > Azudran is an ethereal, graceful dragon with close ties to the Forest Elf people. Its dragon blood inspires instinctive awe in Kibo and even in some of the sapient peoples who encounter it.
 

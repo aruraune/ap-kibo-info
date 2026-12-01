@@ -1,5 +1,7 @@
 # Titterbat
 
+<img src="../img/kibo/500180.png" width="128" alt="Titterbat">
+
 JP ニャバット · id `500180` · element Dark · tier 4 · race Fantasy, Spirit · role Support
 
 > A short-tempered Kibo, highly sensitive to light and sound. Titterbat can hover for long periods. When one notices another Kibo approaching, it slips behind it and waits for its guard to drop before startling it with an eerie "smile."

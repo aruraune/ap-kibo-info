@@ -55,7 +55,7 @@ After this Kibo uses its Kibo Special Skill, increases all allies' EX DMG by 4%,
 - [Cheeky](../kibo/Cheeky.md) — innate factor pool
 - [Cheshabat](../kibo/Cheshabat.md) — innate factor pool
 - [Drogeco](../kibo/Drogeco.md) — innate factor pool
-- [Followg](../kibo/Followg.md) — innate factor pool
+- [Folrog](../kibo/Folrog.md) — innate factor pool
 - [Frogremi](../kibo/Frogremi.md) — innate factor pool
 - [Frogure](../kibo/Frogure.md) — innate factor pool
 - [Grago](../kibo/Grago.md) — innate factor pool

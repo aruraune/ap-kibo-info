@@ -1,5 +1,7 @@
 # Ballmou
 
+<img src="../img/kibo/500248.png" width="128" alt="Ballmou">
+
 JP ボールモウ · id `500248` · element Lightning · tier 4 · race Unique, Beast · role Attack
 
 > Lively and mischievous, Ballmou love to play tricks. Their developed ears give them sharp hearing, letting them pinpoint the number and position of enemies even in the dark. They get ahead of their prey, lie in ambush or take cover, and wait for the right moment to strike. They're natural hunters.

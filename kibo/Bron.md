@@ -1,6 +1,8 @@
 # Bron
 
-JP ブロン · id `500135` · element Earth · tier 4 · race Unique, Beast · role One Hit
+<img src="../img/kibo/500135.png" width="128" alt="Bron">
+
+JP ブロン · id `500135` · element Earth · tier 4 · race Unique, Beast · role Burst
 
 > A large, hard shell covers the Bron's brown fur. It curves around the back, providing excellent protection for the still-soft bones of a young Bron. Bron are gentle and sometimes make a rumbling noise like falling rocks: "Bron, bron." The sound resonates in their chest and is the source of their name.
 

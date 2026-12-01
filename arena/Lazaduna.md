@@ -1,6 +1,6 @@
 # Lazaduna — Kibo Arena
 
-JP ラザドゥーナ · id `500111` · element Water Attribute, Wood Attribute · tier 6 · race Special Lifeforms · role One Hit
+JP ラザドゥーナ · id `500111` · element Water Attribute, Wood Attribute · tier 6 · race Special Lifeforms · role Burst
 
 [← Lazaduna](../kibo/Lazaduna.md) · [arena index](README.md)
 

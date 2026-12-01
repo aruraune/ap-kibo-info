@@ -1,5 +1,7 @@
 # Frogremi
 
+<img src="../img/kibo/500370.png" width="128" alt="Frogremi">
+
 JP フログレーミ · id `500370` · element Wind, Lightning · tier 4 · race Unique, Molt · role Support
 
 > Frogremi are brimming with confidence. They control the sound waves around them to create a powerful zone where no other sound can drown them out. That's how they make sure everyone knows they've arrived!

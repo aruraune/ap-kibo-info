@@ -1,5 +1,7 @@
 # Maefon
 
+<img src="../img/kibo/500600.png" width="128" alt="Maefon">
+
 JP メーフォン · id `500600` · element Earth · tier 4 · race Unique, Beast · role Attack
 
 > By day, Maefon stay close to Clodime herds. When small Kibo see one grazing contentedly, they often drop their guard and come over to play. At night, the Maefon's savage nature comes out. Anyone who lets their guard down around one can become prey in the blink of an eye. Some inexperienced Maefon, however, have apparently dulled their fangs by eating too much grass during the day...

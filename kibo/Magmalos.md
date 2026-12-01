@@ -1,5 +1,7 @@
 # Magmalos
 
+<img src="../img/kibo/500085.png" width="128" alt="Magmalos">
+
 JP マグマロス · id `500085` · element Fire Attribute, Earth · tier 4 · race Unique, Beast · role Support
 
 > Magmalos can't see very well, so it often bumps its head on rocks. It's always the rock that cracks. If a person or a Kibo throws a stone to tease it, the stone will bounce off the shell and hit them in the face. That's how hard the shell is.

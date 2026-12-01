@@ -1,6 +1,6 @@
 # Lazulin — Kibo Arena
 
-JP ラズリン · id `500110` · element Water Attribute, Wood Attribute · tier 6 · race Special Lifeforms · role One Hit
+JP ラズリン · id `500110` · element Water Attribute, Wood Attribute · tier 6 · race Special Lifeforms · role Burst
 
 [← Lazulin](../kibo/Lazulin.md) · [arena index](README.md)
 

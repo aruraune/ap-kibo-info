@@ -1,6 +1,6 @@
 # Didi
 
-JP ディディ · id `500182` · element Earth · tier 0 · race Fantasy, Elemental · role One Hit
+JP ディディ · id `500182` · element Earth · tier 0 · race Fantasy, Elemental · role Burst
 
 > Didi always maintain a contemplative attitude, thinking about the changes in soil particles and nature's cycles. Though he's not always thinking; sometimes he just doesn't want to move.
 

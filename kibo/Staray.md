@@ -1,5 +1,7 @@
 # Staray
 
+<img src="../img/kibo/500068.png" width="128" alt="Staray">
+
 JP メテオール · id `500068` · element Water Attribute · tier 4 · race Unique, Scale · role Attack
 
 Variant name: Variant Staray

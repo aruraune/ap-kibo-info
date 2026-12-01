@@ -1,5 +1,7 @@
 # Autamit
 
+<img src="../img/kibo/500470.png" width="128" alt="Autamit">
+
 JP オータミット · id `500470` · element Earth · tier 4 · race Fantasy, Automaton · role Attack
 
 > Autamit's eyebrows and eyes always droop, giving it a sad face. The expression never changes, whatever it's actually feeling. It expresses itself through body language and attacks anything that might threaten farmland with relentless persistence.

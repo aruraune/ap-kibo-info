@@ -1,6 +1,8 @@
 # Skyhawk
 
-JP スカイホーク · id `500065` · element Wind · tier 4 · race Unique, Feather · role One Hit
+<img src="../img/kibo/500065.png" width="128" alt="Skyhawk">
+
+JP スカイホーク · id `500065` · element Wind · tier 4 · race Unique, Feather · role Burst
 
 > However foul the weather, Skyhawk loves to fly to its heart's content through wildly shifting currents. When it sleeps, it only pauses briefly among the clouds.
 

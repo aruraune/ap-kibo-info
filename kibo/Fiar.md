@@ -1,5 +1,7 @@
 # Fiar
 
+<img src="../img/kibo/500366.png" width="128" alt="Fiar">
+
 JP フィアール · id `500366` · element Light · tier 3 · race Fantasy, Spirit · role Healing
 
 > Fiar is Picarin's grown form. After a youth spent exploring the forest, it has become more outgoing and no longer hides its curiosity. When it spots a visitor, it approaches in a friendly manner and circles them with interest. It watches them closely, using its little light and its dance to show that it means well.

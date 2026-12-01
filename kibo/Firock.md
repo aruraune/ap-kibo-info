@@ -1,5 +1,7 @@
 # Firock
 
+<img src="../img/kibo/500212.png" width="128" alt="Firock">
+
 JP フィーロック · id `500212` · element Fire Attribute · tier 5 · race Fantasy, Elemental · role Support
 
 > Firock retain the calm disposition they had as Fidro and rarely start a fight. Anger one, though, and it quickly turns dangerous, hurling countless rocks wreathed in searing flames at its enemy.

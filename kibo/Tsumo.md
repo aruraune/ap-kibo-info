@@ -1,5 +1,7 @@
 # Tsumo
 
+<img src="../img/kibo/500046.png" width="128" alt="Tsumo">
+
 JP ツーモ · id `500046` · element Wood Attribute · tier 2 · race Fantasy, Spirit · role Healing
 
 Variant name: Variant Tsumo

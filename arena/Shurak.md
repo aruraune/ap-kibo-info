@@ -1,6 +1,6 @@
 # Shurak — Kibo Arena
 
-JP シュラーク · id `500353` · element Wind · tier 4 · race Unique, Feather · role One Hit
+JP シュラーク · id `500353` · element Wind · tier 4 · race Unique, Feather · role Burst
 
 [← Shurak](../kibo/Shurak.md) · [arena index](README.md)
 

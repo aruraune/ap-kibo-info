@@ -1,5 +1,7 @@
 # Flammy
 
+<img src="../img/kibo/500747.png" width="128" alt="Flammy">
+
 JP フラミー · id `500747` · element Fire Attribute · tier 3 · race Unique, Feather · role Attack
 
 > Flammy grew up with Mitty and is keenly attuned to her feelings. Whenever Mitty is in distress, Flammy beats its wings furiously and scatters sparks, trying to dispel the clouds over her heart. Few are more determined to protect Mitty than Flammy. If someone approaches when she's down or weak, Flammy bristles, spreads its wings, and sends out a shower of sparks to warn them off.

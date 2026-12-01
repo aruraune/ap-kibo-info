@@ -1,6 +1,6 @@
 # Bromol — Kibo Arena
 
-JP ブローモル · id `500137` · element Earth · tier 4 · race Unique, Beast · role One Hit
+JP ブローモル · id `500137` · element Earth · tier 4 · race Unique, Beast · role Burst
 
 [← Bromol](../kibo/Bromol.md) · [arena index](README.md)
 

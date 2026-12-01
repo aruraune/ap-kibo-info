@@ -1,5 +1,7 @@
 # Woody
 
+<img src="../img/kibo/500147.png" width="128" alt="Woody">
+
 JP ウッディ · id `500147` · element Wood Attribute · tier 1 · race Fantasy, Elemental · role Attack
 
 > Energetic and gentle, Woody have bodies made of green leaves and give off a fresh, fruity, floral scent. Just being near one is soothing.

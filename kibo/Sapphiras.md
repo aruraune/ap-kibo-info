@@ -1,5 +1,7 @@
 # Sapphiras
 
+<img src="../img/kibo/500714.png" width="128" alt="Sapphiras">
+
 JP サピーラス · id `500714` · element Ice, Earth · tier 4 · race Unique, Beast · role Support
 
 > Sapphiras prefers to dig ore. With his front paw paw paws, he can detect underground minerals through rock layers and explores new veins on his own. He possesses an incredible intuition to spot fragile rock structures and often finds veins more quickly than human miners. He has already mastered basic rotational mining techniques. He rounds his body into a spherical shape, spins at high speed, crushes ore across the rock wall, and obtains fragments from it.

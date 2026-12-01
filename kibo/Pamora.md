@@ -1,6 +1,8 @@
 # Pamora
 
-JP パモーラ · id `500296` · element Lightning, Wind · tier 4 · race Unique, Feather · role One Hit
+<img src="../img/kibo/500296.png" width="128" alt="Pamora">
+
+JP パモーラ · id `500296` · element Lightning, Wind · tier 4 · race Unique, Feather · role Burst
 
 > Among the Skyhawk that love to soar and long for freedom, the one named "Pamora" is special. Wingfolk legend says it is the keen eye of the Hawk God, watching everything from heights beyond ordinary reach. That's why the Wingfolk of Windbreak Weir named this Skyhawk "Pamora," meaning "Spirit of Thunder."
 

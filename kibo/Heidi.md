@@ -1,5 +1,7 @@
 # Heidi
 
+<img src="../img/kibo/500544.png" width="128" alt="Heidi">
+
 JP ハイディ · id `500544` · element Wind, Light · tier 6 · race Unique, Beast · role Support
 
 > When Lily was in a difficult spot, Heidi drifted down to her without warning, like a soft snowflake. At the sight of anything new, Heidi tilts that little head in curiosity. When things get tough, Heidi never stays down for long. Still young, Heidi already has a protective streak and stays alert even while sleeping, waking Lily at the first sound. "White as snow, warm as down, and beautiful as a flower." That's why Lily chose the name Heidi.

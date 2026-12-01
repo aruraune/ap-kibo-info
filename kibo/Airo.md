@@ -1,5 +1,7 @@
 # Airo
 
+<img src="../img/kibo/500040.png" width="128" alt="Airo">
+
 JP アイロ · id `500040` · element Earth · tier 5 · race Unique, Scale · role Attack
 
 Variant name: Variant Airo

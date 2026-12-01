@@ -1,6 +1,8 @@
 # Hawkle
 
-JP ホークル · id `500064` · element Wind · tier 4 · race Unique, Feather · role One Hit
+<img src="../img/kibo/500064.png" width="128" alt="Hawkle">
+
+JP ホークル · id `500064` · element Wind · tier 4 · race Unique, Feather · role Burst
 
 > Hawkle's feathers are wonderfully fluffy. Its forked tail and crest are particularly sensitive to changes in air currents. As it beats its wings to take off, these "sensors" tell it which way the wind is blowing and help it keep its balance.
 

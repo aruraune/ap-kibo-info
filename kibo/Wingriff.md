@@ -1,5 +1,7 @@
 # Wingriff
 
+<img src="../img/kibo/500056.png" width="128" alt="Wingriff">
+
 JP ウィングリフ · id `500056` · element Wind, Light · tier 6 · race Unique, Beast · role Attack
 
 > Wingriffs have rich, beautiful wings, and can fly high for long periods and long distances with their powerful wings. Their personality is gentle, faithful, and elegant. As a fellow Kibo companion, Wingriff is highly popular among knights.
