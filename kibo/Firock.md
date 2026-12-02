@@ -49,7 +49,7 @@ Home talents: [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md
 
   <img src="../img/spawn/500212_100.jpg" width="480" alt="Sprout Valley">
 
-- **Blazing Ward Lv. 5** — 1 point
+- **Blazing Blessing Lv. 5** — 1 point
 
 ## Special Skill
 

@@ -49,9 +49,9 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
   <img src="../img/spawn/500214_101.jpg" width="480" alt="Fleece City">
 
 - **Azure Thunder Boon Lv. 4** — 1 point
-- **Blazing Ward Lv. 3** — 1 point
-- **Blazing Ward Lv. 4** — 1 point
-- **Blazing Ward Lv. 5** — 1 point
+- **Blazing Blessing Lv. 3** — 1 point
+- **Blazing Blessing Lv. 4** — 1 point
+- **Blazing Blessing Lv. 5** — 1 point
 - **TBD 1 Lv. 4** — 1 point
 - **TBD 1 Lv. 5** — 1 point
 

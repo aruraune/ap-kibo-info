@@ -49,7 +49,7 @@ Home talents: [Mining Pioneer](../home-talents/Mining_Pioneer.md) I–III, [Reli
   <img src="../img/spawn/500714_101.jpg" width="480" alt="Fleece City">
 
 - **Lampblack Mine: Upper** — 2 points
-- **Bittercold Wall Lv. 5** — 1 point
+- **Bittercold Bulwark Lv. 5** — 1 point
 
 ## Special Skill
 

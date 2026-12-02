@@ -50,7 +50,7 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
   <img src="../img/spawn/500517_101.jpg" width="480" alt="Fleece City">
 
 - **Evergreen Ward Lv. 5** — 1 point
-- **Rapids Ward Lv. 5** — 1 point
+- **Rapids Guardian Lv. 5** — 1 point
 - **TBD 2 Lv. 5** — 1 point
 
 ## Special Skill

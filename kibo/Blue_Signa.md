@@ -52,9 +52,9 @@ Home talents: [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
   <img src="../img/spawn/500187_101.jpg" width="480" alt="Fleece City">
 
 - **Rockwall Shield Lv. 4** — 1 point
-- **Rapids Ward Lv. 3** — 1 point
-- **Rapids Ward Lv. 4** — 1 point
-- **Rapids Ward Lv. 5** — 1 point
+- **Rapids Guardian Lv. 3** — 1 point
+- **Rapids Guardian Lv. 4** — 1 point
+- **Rapids Guardian Lv. 5** — 1 point
 - **TBD 2 Lv. 4** — 1 point
 - **Tutorial - Morwyn SSR** — 1 point
 - **Tutorial - Mitty SR** — 1 point

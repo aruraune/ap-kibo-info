@@ -56,7 +56,7 @@ Home talents: [Logging Pioneer](../home-talents/Logging_Pioneer.md) I–III, [Re
 - **Evergreen Ward Lv. 3** — 1 point
 - **Evergreen Ward Lv. 4** — 1 point
 - **Evergreen Ward Lv. 5** — 1 point
-- **Blazing Ward Lv. 4** — 1 point
+- **Blazing Blessing Lv. 4** — 1 point
 - **TBD 2 Lv. 4** — 1 point
 - **TBD 2 Lv. 5** — 1 point
 - **Tutorial - Starborn SR** — 1 point

@@ -53,8 +53,8 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 - **Azure Thunder Boon Lv. 1** — 1 point
 - **Azure Thunder Boon Lv. 2** — 1 point
 - **Azure Thunder Boon Lv. 3** — 1 point
-- **Blazing Ward Lv. 1** — 1 point
-- **Blazing Ward Lv. 2** — 1 point
+- **Blazing Blessing Lv. 1** — 1 point
+- **Blazing Blessing Lv. 2** — 1 point
 - **TBD 1 Lv. 2** — 1 point
 - **TBD 1 Lv. 3** — 1 point
 - **Tutorial - Katalua SR** — 1 point

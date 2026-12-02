@@ -49,9 +49,9 @@ Home talents: [Hunting Pioneer](../home-talents/Hunting_Pioneer.md) I–III, [Ha
 
   <img src="../img/spawn/500064_100.jpg" width="480" alt="Sprout Valley">
 
-- **Skyward Ward Lv. 3** — 1 point
-- **Skyward Ward Lv. 4** — 1 point
-- **Skyward Ward Lv. 5** — 1 point
+- **Skyward Embrace Lv. 3** — 1 point
+- **Skyward Embrace Lv. 4** — 1 point
+- **Skyward Embrace Lv. 5** — 1 point
 - **TBD 1 Lv. 3** — 1 point
 - **TBD 1 Lv. 4** — 1 point
 

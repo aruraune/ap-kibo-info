@@ -49,9 +49,9 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
 - **Evergreen Ward Lv. 2** — 1 point
-- **Blazing Ward Lv. 1** — 1 point
-- **Blazing Ward Lv. 2** — 1 point
-- **Blazing Ward Lv. 3** — 1 point
+- **Blazing Blessing Lv. 1** — 1 point
+- **Blazing Blessing Lv. 2** — 1 point
+- **Blazing Blessing Lv. 3** — 1 point
 - **TBD 2 Lv. 2** — 1 point
 - **TBD 2 Lv. 3** — 1 point
 - **Sprout Valley - Low** — 1 point

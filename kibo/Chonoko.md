@@ -59,7 +59,7 @@ Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
 - **Azure Thunder Boon Lv. 3** — 1 point
 - **Azure Thunder Boon Lv. 4** — 1 point
 - **Azure Thunder Boon Lv. 5** — 1 point
-- **Skyward Ward Lv. 4** — 1 point
+- **Skyward Embrace Lv. 4** — 1 point
 
 ## Special Skill
 

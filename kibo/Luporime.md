@@ -44,13 +44,13 @@ Home talents: [Logging Pioneer](../home-talents/Logging_Pioneer.md) I–III, [Re
 
 *Wild encounter points in the map data, per map (some appear only during story steps or events).*
 
-- **Rapids Ward Lv. 2** — 1 point
-- **Rapids Ward Lv. 3** — 1 point
-- **Rapids Ward Lv. 4** — 1 point
-- **Bittercold Wall Lv. 2** — 1 point
-- **Bittercold Wall Lv. 3** — 1 point
-- **Bittercold Wall Lv. 4** — 1 point
-- **Bittercold Wall Lv. 5** — 1 point
+- **Rapids Guardian Lv. 2** — 1 point
+- **Rapids Guardian Lv. 3** — 1 point
+- **Rapids Guardian Lv. 4** — 1 point
+- **Bittercold Bulwark Lv. 2** — 1 point
+- **Bittercold Bulwark Lv. 3** — 1 point
+- **Bittercold Bulwark Lv. 4** — 1 point
+- **Bittercold Bulwark Lv. 5** — 1 point
 
 ## Special Skill
 

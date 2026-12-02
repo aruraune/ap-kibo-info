@@ -49,7 +49,7 @@ Home talents: [Water Element Expert](../home-talents/Water_Element_Expert.md) I�
 
   <img src="../img/spawn/500098_101.jpg" width="480" alt="Fleece City">
 
-- **Rapids Ward Lv. 5** — 1 point
+- **Rapids Guardian Lv. 5** — 1 point
 - **TBD 2 Lv. 5** — 1 point
 
 ## Special Skill

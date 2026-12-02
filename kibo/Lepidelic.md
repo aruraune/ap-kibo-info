@@ -53,8 +53,8 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
   <img src="../img/spawn/500045_100.jpg" width="480" alt="Sprout Valley">
 
 - **TBD Lv. 4** — 1 point
-- **Bittercold Wall Lv. 3** — 1 point
-- **Bittercold Wall Lv. 4** — 1 point
+- **Bittercold Bulwark Lv. 3** — 1 point
+- **Bittercold Bulwark Lv. 4** — 1 point
 - **TBD 1 Lv. 5** — 1 point
 
 ## Special Skill
@@ -181,7 +181,7 @@ Increases its Wind partner's EX Power and deals Wind DMG to enemies.
 
 - **Trigger** · re-apply: coexist (共存)
   *Developer note (machine-translated): Lepidelic-healing trigger — Periodically restore ally HP*
-  - then applies element `500045037`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated):  — 5% max HP*
+  - then applies element `500045037`: **Damage** · re-apply: coexist (共存) — *Developer note (machine-translated): Lepidelic - Heal - Special Effect Version — 5% max HP*
 
   duration: 10 s (all levels)
 

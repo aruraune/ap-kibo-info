@@ -50,8 +50,8 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 
   <img src="../img/spawn/500124_100.jpg" width="480" alt="Sprout Valley">
 
-- **Skyward Ward Lv. 2** — 1 point
-- **Bittercold Wall Lv. 2** — 1 point
+- **Skyward Embrace Lv. 2** — 1 point
+- **Bittercold Bulwark Lv. 2** — 1 point
 - **TBD 1 Lv. 2** — 1 point
 
 ## Special Skill

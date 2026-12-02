@@ -56,8 +56,8 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 
   <img src="../img/spawn/500044_101.jpg" width="480" alt="Fleece City">
 
-- **Bittercold Wall Lv. 3** — 1 point
-- **Bittercold Wall Lv. 4** — 1 point
+- **Bittercold Bulwark Lv. 3** — 1 point
+- **Bittercold Bulwark Lv. 4** — 1 point
 - **TBD 1 Lv. 5** — 1 point
 
 ## Special Skill

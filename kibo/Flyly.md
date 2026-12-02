@@ -58,7 +58,7 @@ Home talents: [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
 
 - **Rockwall Shield Lv. 2** — 1 point
 - **Rockwall Shield Lv. 3** — 1 point
-- **Rapids Ward Lv. 2** — 1 point
+- **Rapids Guardian Lv. 2** — 1 point
 - **TBD 2 Lv. 2** — 1 point
 - **TBD 2 Lv. 3** — 1 point
 

@@ -987,7 +987,7 @@ id `10900161` · JP ハクオンの栄光 · internal 星赐
 
 Increases own final EX DMG by 20%. While "Glimmer" is active, increases own Stagger RES by 1 level.
 
-*Push past your limits! This sword will cut through every restraint!*
+*Beyond my limits! With this sword, I will cut through every chain!*
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

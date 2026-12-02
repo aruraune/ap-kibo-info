@@ -59,9 +59,9 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
   <img src="../img/spawn/500047_102.jpg" width="480" alt="Uncharted Woodland">
 
 - **Evergreen Ward Lv. 2** — 1 point
-- **Blazing Ward Lv. 1** — 1 point
-- **Blazing Ward Lv. 2** — 1 point
-- **Blazing Ward Lv. 3** — 1 point
+- **Blazing Blessing Lv. 1** — 1 point
+- **Blazing Blessing Lv. 2** — 1 point
+- **Blazing Blessing Lv. 3** — 1 point
 - **TBD 2 Lv. 2** — 1 point
 - **TBD 2 Lv. 3** — 1 point
 

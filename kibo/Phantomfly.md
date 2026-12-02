@@ -428,7 +428,7 @@ Passive: While mounted, increases this Kibo's Movement Speed by 5% every 10s. Ma
 - **Trigger** · re-apply: block (阻挡)
   *Developer note (machine-translated): [Final] Butterfly Shadow Tracking - Trigger*
   - then applies element `500185016`: **SPEED_RATIO flat +** · re-apply: stack (叠加) — *Developer note (machine-translated): [Mount] - Attribute change - speed up*
-  - then applies element `500185023`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated):  — Effect playback only, no logic*
+  - then applies element `500185023`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): [Mount] Phantomfly - Speed Up Buff Display — Effect playback only, no logic*
 
   duration: -1 (as stored)
 

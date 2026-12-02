@@ -48,7 +48,7 @@ Home talents: [Mining Pioneer](../home-talents/Mining_Pioneer.md) I–III, [Reli
 
   <img src="../img/spawn/500715_101.jpg" width="480" alt="Fleece City">
 
-- **Bittercold Wall Lv. 5** — 1 point
+- **Bittercold Bulwark Lv. 5** — 1 point
 - **Tutorial - Symphoria SR** — 1 point
 - **Tutorial - Tushan Xiaoyu SSR** — 1 point
 

@@ -52,8 +52,8 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Spin
 
 - **Azure Thunder Boon Lv. 1** — 1 point
 - **Azure Thunder Boon Lv. 2** — 1 point
-- **Skyward Ward Lv. 2** — 1 point
-- **Skyward Ward Lv. 3** — 1 point
+- **Skyward Embrace Lv. 2** — 1 point
+- **Skyward Embrace Lv. 3** — 1 point
 
 ## Special Skill
 
