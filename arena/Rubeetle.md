@@ -1,6 +1,6 @@
 # Rubeetle — Kibo Arena
 
-JP ルビートル · id `500139` · element Fire Attribute, Earth · tier 4 · race Unique, Molt · role Support
+JP ルビートル · id `500139` · element Fire, Earth · tier 4 · race Unique, Molt · role Support
 
 [← Rubeetle](../kibo/Rubeetle.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP ルビートル · id `500139` · element Fire Attribute, Earth · tier 4 · 
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -119,7 +119,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 <img src="../img/skill/tex_icon_petskill_500140_01_1.png" width="48" alt="">
 
-id `50013905` · JP 赤晶弾 · internal 赤晶飞射 · element Fire Attribute
+id `50013905` · JP 赤晶弾 · internal 赤晶飞射 · element Fire
 
 Fires red crystal shards ahead, dealing Fire DMG. Also reduces this Kibo's DMG Taken for a short time.
 

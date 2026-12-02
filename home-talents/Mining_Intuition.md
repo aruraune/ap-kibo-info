@@ -25,10 +25,9 @@ JP 採鉱の直感 · group `200302` · job [Mining](../farm/README.md#mining)
 - [Granzalos](../kibo/Granzalos.md#farm-jobs) — I–III
 - [Harcha](../kibo/Harcha.md#farm-jobs) — I–III
 - [Kikugi](../kibo/Kikugi.md#farm-jobs) — I–III
-- [Nebulion](../kibo/Nebulion.md#farm-jobs) — I–III
+- [Nebula Eon](../kibo/Nebula_Eon.md#farm-jobs) — I–III
 - [Radiva](../kibo/Radiva.md#farm-jobs) — I–III
 - [Rafau](../kibo/Rafau.md#farm-jobs) — I–III
-- [Raikaumo](../kibo/Raikaumo.md#farm-jobs) — I–III
 - [Raithump](../kibo/Raithump.md#farm-jobs) — I–III
 - [Roccolo](../kibo/Roccolo.md#farm-jobs) — I–III
 - [Rubeetle](../kibo/Rubeetle.md#farm-jobs) — I–III
@@ -36,4 +35,5 @@ JP 採鉱の直感 · group `200302` · job [Mining](../farm/README.md#mining)
 - [Sapitz](../kibo/Sapitz.md#farm-jobs) — I–III
 - [Sapphiras](../kibo/Sapphiras.md#farm-jobs) — I–III
 - [Senzaro](../kibo/Senzaro.md#farm-jobs) — I–III
+- [Striyak](../kibo/Striyak.md#farm-jobs) — I–III
 - [Trimanda](../kibo/Trimanda.md#farm-jobs) — I–III

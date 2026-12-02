@@ -10,7 +10,7 @@ JP フログレーミ · id `500370` · element Wind, Lightning · tier 4 · rac
 
 ## Evolution
 
-| <img src="../img/kibo/500368.png" width="96" alt=""><br>[Notepole](../kibo/Notepole.md) | → Lv40 | <img src="../img/kibo/500369.png" width="96" alt=""><br>[Frogure](../kibo/Frogure.md) | → Lv60 | <img src="../img/kibo/500370.png" width="96" alt=""><br>**Frogremi** |
+| <img src="../img/kibo/500368.png" width="96" alt=""><br>[Notepole](../kibo/Notepole.md) | → Lv40 | <img src="../img/kibo/500369.png" width="96" alt=""><br>[Froglee](../kibo/Froglee.md) | → Lv60 | <img src="../img/kibo/500370.png" width="96" alt=""><br>**Frogremi** |
 |---|---|---|---|---|
 
 ## Farm jobs

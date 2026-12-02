@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500293.png" width="256" alt="Puffershark">
 
-JP ボマーク · id `500293` · element Water Attribute, Fire Attribute · tier 5 · race Unique, Scale · role Attack
+JP ボマーク · id `500293` · element Water, Fire · tier 5 · race Unique, Scale · role Attack
 
 > Puffershark are ill-tempered and gang up on boats for fun. If one trips or takes a hard knock, the energy inside it becomes unstable and sets off an explosion. A Puffershark barely gets a scratch from the blast, but any Kibo nearby is likely to get caught in it.
 
@@ -56,7 +56,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500295_01_6.png" width="48" alt="">
 
-id `50029301` · JP ボマークの潜行 · internal 潜行爆鲨 · element Water Attribute
+id `50029301` · JP ボマークの潜行 · internal 潜行爆鲨 · element Water
 
 Attacks enemies, dealing Water DMG and granting all allies 1 Water Mark. While "High Heat" is active, deals Fire DMG instead. "Charged Burn": Own CRIT Rate increases some time after the start of battle. It rises further after gaining "High Heat".
 
@@ -226,7 +226,7 @@ Attacks enemies, dealing Water DMG and granting all allies 1 Water Mark. While "
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502012` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
+id `502012` · JP 水爆弾 · internal 水爆弹 · element Water
 
 Fires a large water ball at enemies, dealing Water DMG.
 
@@ -277,7 +277,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_502017_6.png" width="48" alt="">
 
-id `502091` · JP バブル · internal 水泡 · element Water Attribute
+id `502091` · JP バブル · internal 水泡 · element Water
 
 Fires small bubbles at enemies, dealing Water DMG and reducing enemy ATK.
 
@@ -343,7 +343,7 @@ Fires small bubbles at enemies, dealing Water DMG and reducing enemy ATK.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50029304` · JP ボマークの激流 · internal 爆鲨激流 · element Water Attribute
+id `50029304` · JP ボマークの激流 · internal 爆鲨激流 · element Water
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -396,7 +396,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water
 
 Water Element Puzzle Skill
 
@@ -459,7 +459,7 @@ id `700302`
 
 ### 火-解密技能 — slot 507
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

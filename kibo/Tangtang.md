@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500748.png" width="256" alt="Tangtang">
 
-JP 糖啾 · id `500748` · element Fire Attribute · tier 2 · race Unique, Feather · role Attack
+JP 糖啾 · id `500748` · element Fire · tier 2 · race Unique, Feather · role Attack
 
 > Sugarbirds usually travel in flocks, but Tangtang has such a poor sense of direction that it can't keep up and often gets left behind. This doesn't seem to bother it at all. It sips flower nectar at its leisure, then flops down in the grass for a sound sleep once it's full. It's remarkably unflappable. Curiosity about other species outweighs its caution. And, very fortunately, it has never come across real danger or a natural predator.
 
@@ -41,7 +41,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500748_01_1.png" width="48" alt="">
 
-id `50074801` · JP 仲間を呼ぶ · internal 呼朋引伴 · element Fire Attribute
+id `50074801` · JP 仲間を呼ぶ · internal 呼朋引伴 · element Fire
 
 Deals Fire DMG to enemies, increases the Fire DMG they take, and gains "Candied Hawthorn". "Candied Hawthorn": Whenever the bearer uses a Kibo Special Skill, deals Fire DMG to enemies.
 
@@ -243,7 +243,7 @@ Deals Fire DMG to enemies, increases the Fire DMG they take, and gains "Candied 
 
 <img src="../img/skill/tex_icon_petskill_501014_1.png" width="48" alt="">
 
-id `50074811` · JP ファイアボール連射 · internal 呼唤同伴状态 · element Fire Attribute
+id `50074811` · JP ファイアボール連射 · internal 呼唤同伴状态 · element Fire
 
 Launches 2 small Fireballs into the air and sends them toward enemies, dealing Fire DMG.
 
@@ -515,7 +515,7 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50074804` · JP ハチミツの力 · internal 蜜糖之力 · element Fire Attribute
+id `50074804` · JP ハチミツの力 · internal 蜜糖之力 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -566,7 +566,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

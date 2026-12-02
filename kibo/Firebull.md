@@ -1,16 +1,16 @@
-# Flaimo
+# Firebull
 
-<img src="../img/kibo/500245.png" width="256" alt="Flaimo">
+<img src="../img/kibo/500245.png" width="256" alt="Firebull">
 
-JP フレイモ · id `500245` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
+JP フレイモ · id `500245` · element Fire · tier 5 · race Unique, Beast · role Attack
 
-> Flaimo, now more powerful, has gained the courage to be helped. He takes joy in being needed and happily lends his strength even with a little praise. But when he learns he's been deceived, he shows anger and mercilessly pushes away the person he's deceived with sharp horns.
+> Firebull, now more powerful, has gained the courage to be helped. He takes joy in being needed and happily lends his strength even with a little praise. But when he learns he's been deceived, he shows anger and mercilessly pushes away the person he's deceived with sharp horns.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Flaimo.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Firebull.md)
 
 ## Evolution
 
-| <img src="../img/kibo/500244.png" width="96" alt=""><br>[Flamoo](../kibo/Flamoo.md) | → Lv40 | <img src="../img/kibo/500245.png" width="96" alt=""><br>**Flaimo** | → Lv60 | <img src="../img/kibo/500246.png" width="96" alt=""><br>[Taurick](../kibo/Taurick.md) |
+| <img src="../img/kibo/500244.png" width="96" alt=""><br>[Flamoo](../kibo/Flamoo.md) | → Lv40 | <img src="../img/kibo/500245.png" width="96" alt=""><br>**Firebull** | → Lv60 | <img src="../img/kibo/500246.png" width="96" alt=""><br>[Taurick](../kibo/Taurick.md) |
 |---|---|---|---|---|
 
 ## Farm jobs
@@ -38,11 +38,11 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 ## Special Skill
 
-### Flaimo's Charge — Special Skill
+### Firebull's Charge — Special Skill
 
 <img src="../img/skill/tex_icon_petskill_500246_01_1.png" width="48" alt="">
 
-id `50024501` · JP フレイモの突撃 · internal 焰牛冲击 · element Fire Attribute
+id `50024501` · JP フレイモの突撃 · internal 焰牛冲击 · element Fire
 
 Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
 
@@ -218,7 +218,7 @@ Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
 
 <img src="../img/skill/tex_icon_petskill_501015_1.png" width="48" alt="">
 
-id `501014` · JP メテオフォール · internal 陨石坠落 · element Fire Attribute
+id `501014` · JP メテオフォール · internal 陨石坠落 · element Fire
 
 Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
@@ -304,7 +304,7 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_PetSkillPool_501012_1.png" width="48" alt="">
 
-id `501012` · JP 烈火爆発 · internal 烈焰爆发 · element Fire Attribute
+id `501012` · JP 烈火爆発 · internal 烈焰爆发 · element Fire
 
 Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
@@ -414,11 +414,11 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
 ## Co-op Attack
 
-### Flaimo's horn thrusting — Co-op Attack
+### Firebull's horn thrusting — Co-op Attack
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50024504` · JP フレイモの角突き · internal 焰牛顶 · element Fire Attribute
+id `50024504` · JP フレイモの角突き · internal 焰牛顶 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -469,7 +469,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

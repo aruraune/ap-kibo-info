@@ -1,6 +1,6 @@
 # Leafox — Kibo Arena
 
-JP リーフォ · id `500258` · element Wood Attribute · tier 5 · race Unique, Beast · role Support
+JP リーフォ · id `500258` · element Wood · tier 5 · race Unique, Beast · role Support
 
 [← Leafox](../kibo/Leafox.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP リーフォ · id `500258` · element Wood Attribute · tier 5 · race Uniqu
 
 <img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
-id `5050013` · JP 飛刃 · internal 飞叶 · element Wood Attribute
+id `5050013` · JP 飛刃 · internal 飞叶 · element Wood
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
@@ -43,7 +43,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
+id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood
 
 Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
@@ -89,7 +89,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 <img src="../img/skill/tex_icon_petskill_500260_01_4.png" width="48" alt="">
 
-id `50025805` · JP 新芽の息吹 · internal 芽之息 · element Wood Attribute
+id `50025805` · JP 新芽の息吹 · internal 芽之息 · element Wood
 
 Creates a beam of Wood energy at the target location, dealing Wood DMG to nearby enemies. After the first use of a Kibo Special Skill, this skill deals more DMG, covers a wider area, and hits more times.
 

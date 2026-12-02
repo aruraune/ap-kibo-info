@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500258.png" width="256" alt="Leafox">
 
-JP リーフォ · id `500258` · element Wood Attribute · tier 5 · race Unique, Beast · role Support
+JP リーフォ · id `500258` · element Wood · tier 5 · race Unique, Beast · role Support
 
 > Leafox are lively and excellent jumpers. They can easily leap 2 or 3 times their height and bounce along nimbly even when they're just walking. All that energy often lands them in trouble. Sometimes they jump into holes they can't escape from.
 
@@ -10,7 +10,7 @@ JP リーフォ · id `500258` · element Wood Attribute · tier 5 · race Uniqu
 
 ## Evolution
 
-| <img src="../img/kibo/500258.png" width="96" alt=""><br>**Leafox** | → Lv40 | <img src="../img/kibo/500259.png" width="96" alt=""><br>[Flattail](../kibo/Flattail.md) | → Lv60 | <img src="../img/kibo/500260.png" width="96" alt=""><br>[Kronek](../kibo/Kronek.md) |
+| <img src="../img/kibo/500258.png" width="96" alt=""><br>**Leafox** | → Lv40 | <img src="../img/kibo/500259.png" width="96" alt=""><br>[Floratail](../kibo/Floratail.md) | → Lv60 | <img src="../img/kibo/500260.png" width="96" alt=""><br>[Corovulpe](../kibo/Corovulpe.md) |
 |---|---|---|---|---|
 
 ## Farm jobs
@@ -42,7 +42,7 @@ Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
 
 <img src="../img/skill/tex_icon_petskill_500260_01_4.png" width="48" alt="">
 
-id `50025801` · JP 新芽の息吹 · internal 芽之息 · element Wood Attribute
+id `50025801` · JP 新芽の息吹 · internal 芽之息 · element Wood
 
 Summons a beam of Wood energy, dealing Wood DMG to enemies in the target area. Also grants all allies 1 Wood Mark.
 
@@ -209,7 +209,7 @@ Summons a beam of Wood energy, dealing Wood DMG to enemies in the target area. A
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `505131` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
+id `505131` · JP エネルギー弾 · internal 能量弹 · element Wood
 
 Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
 
@@ -266,7 +266,7 @@ Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
 
 <img src="../img/skill/tex_icon_petskill_505004_4.png" width="48" alt="">
 
-id `505030` · JP 種ショット · internal 种子射击 · element Wood Attribute
+id `505030` · JP 種ショット · internal 种子射击 · element Wood
 
 Fires a barrage of seeds ahead, dealing Wood DMG to enemies.
 
@@ -319,7 +319,7 @@ Fires a barrage of seeds ahead, dealing Wood DMG to enemies.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50025804` · JP リーフォの尻尾なぎ払い · internal 芽芽扫尾 · element Wood Attribute
+id `50025804` · JP リーフォの尻尾なぎ払い · internal 芽芽扫尾 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -370,7 +370,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

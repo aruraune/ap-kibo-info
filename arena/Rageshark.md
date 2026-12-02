@@ -1,6 +1,6 @@
 # Rageshark — Kibo Arena
 
-JP レイジャーク · id `500294` · element Water Attribute, Fire Attribute · tier 5 · race Unique, Scale · role Attack
+JP レイジャーク · id `500294` · element Water, Fire · tier 5 · race Unique, Scale · role Attack
 
 [← Rageshark](../kibo/Rageshark.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP レイジャーク · id `500294` · element Water Attribute, Fire Attribute 
 
 <img src="../img/skill/tex_icon_petskill_502015_6.png" width="48" alt="">
 
-id `5020012` · JP 水弾 · internal 水弹 · element Water Attribute
+id `5020012` · JP 水弾 · internal 水弹 · element Water
 
 Fires a Water Orb at enemies, dealing Water DMG.
 
@@ -37,7 +37,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
-id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
+id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire
 
 Fires a large Fireball at enemies, dealing Fire DMG.
 
@@ -83,7 +83,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_500295_01_6.png" width="48" alt="">
 
-id `50029410` · JP レイジャークの潜行 · internal 潜行烈鲨 · element Water Attribute
+id `50029410` · JP レイジャークの潜行 · internal 潜行烈鲨 · element Water
 
 Swims forward and rams enemies, dealing Water DMG. For a short time afterward, dealing DMG to an enemy affected by "Soaked" removes the effect and deals additional Water DMG. "Soaked": A shared Water effect. Some Kibo can use it to trigger other powerful effects.
 

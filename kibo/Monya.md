@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500214.png" width="256" alt="Monya">
 
-JP モーニャ · id `500214` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
+JP モーニャ · id `500214` · element Fire · tier 5 · race Unique, Beast · role Attack
 
 > Monya has a somewhat mischievous personality and prefers to play when he's free. He's cautious and low-aggressive, but his movements are very light and can detect and avoid most dangers using his sensitive ears. While he excels at hiding and fleeing, his fighting power isn't particularly high. The small flame above his head only serves as a light or spark, but his lethality is low, and in combat, he mainly relies on fangs and claws.
 
@@ -61,7 +61,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500216_01_1.png" width="48" alt="">
 
-id `50021401` · JP モーニャの爪 · internal 燃火爪 · element Fire Attribute
+id `50021401` · JP モーニャの爪 · internal 燃火爪 · element Fire
 
 Attacks enemies for Fire DMG.
 
@@ -168,7 +168,7 @@ Attacks enemies for Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire Attribute
+id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -290,7 +290,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 <img src="../img/skill/tex_icon_PetSkillPool_501021_1.png" width="48" alt="">
 
-id `501021` · JP 火柱噴射 · internal 火柱喷射 · element Fire Attribute
+id `501021` · JP 火柱噴射 · internal 火柱喷射 · element Fire
 
 Raises 1 Flame Pillar at the target location, dealing Fire DMG.
 
@@ -349,7 +349,7 @@ Raises 1 Flame Pillar at the target location, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50021404` · JP モーニャの猛撃 · internal 燃喵猛击 · element Fire Attribute
+id `50021404` · JP モーニャの猛撃 · internal 燃喵猛击 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -406,7 +406,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

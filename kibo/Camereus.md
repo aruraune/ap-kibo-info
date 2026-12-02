@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500035.png" width="256" alt="Camereus">
 
-JP カメレウス · id `500035` · element Wood Attribute · tier 2 · race Common · role Support
+JP カメレウス · id `500035` · element Wood · tier 2 · race Common · role Support
 
 Variant name: Variant Camereus
 
@@ -55,7 +55,7 @@ Home talents: [Logging Pioneer](../home-talents/Logging_Pioneer.md) I–III, [Re
 
 <img src="../img/skill/tex_icon_petskill_500035_01_4.png" width="48" alt="">
 
-id `50003503` · JP 癒しの守り · internal 治愈守护 · element Wood Attribute
+id `50003503` · JP 癒しの守り · internal 治愈守护 · element Wood
 
 Taunts nearby enemies. Restores this Kibo's HP each time it takes DMG.
 
@@ -239,7 +239,7 @@ Taunts nearby enemies. Restores this Kibo's HP each time it takes DMG.
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `505131` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
+id `505131` · JP エネルギー弾 · internal 能量弹 · element Wood
 
 Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
 
@@ -296,7 +296,7 @@ Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
 
 <img src="../img/skill/tex_icon_petskill_505004_4.png" width="48" alt="">
 
-id `505031` · JP 種バースト · internal 种子连射 · element Wood Attribute
+id `505031` · JP 種バースト · internal 种子连射 · element Wood
 
 Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
@@ -355,7 +355,7 @@ Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50003501` · JP カメレウスの砕撃 · internal 叶冠碎击 · element Wood Attribute
+id `50003501` · JP カメレウスの砕撃 · internal 叶冠碎击 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -409,7 +409,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50003504_4.png" width="48" alt="">
 
-id `50003506` · JP 森踏の震撃 · internal 宠物合击技能 · element Wood Attribute
+id `50003506` · JP 森踏の震撃 · internal 宠物合击技能 · element Wood
 
 Stomps the ground, dealing {0} of ATK as Wood DMG to nearby enemies. Deals 1200 DMG to minerals.
 
@@ -472,7 +472,7 @@ Stomps the ground, dealing {0} of ATK as Wood DMG to nearby enemies. Deals 1200 
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 
@@ -551,7 +551,7 @@ id `500102`
 
 ### 叶冠驼-宠物大招瞬移 — helper (blink)
 
-id `50003502` · element Wood Attribute
+id `50003502` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

@@ -57,10 +57,10 @@ This Kibo gains 4 Energy every 20s.
 - [Inkchalk Haunt](../kibo/Inkchalk_Haunt.md) — innate factor pool
 - [Inky & Chalky](../kibo/Inky__Chalky.md) — innate factor pool
 - [Mimic](../kibo/Mimic.md) — innate factor pool
-- [Raikaumo](../kibo/Raikaumo.md) — innate factor pool
 - [Roccolo](../kibo/Roccolo.md) — innate factor pool
 - [Rubeetle](../kibo/Rubeetle.md) — innate factor pool
 - [Rubitz](../kibo/Rubitz.md) — innate factor pool
 - [Seadro](../kibo/Seadro.md) — innate factor pool
 - [Searock](../kibo/Searock.md) — innate factor pool
 - [Senzaro](../kibo/Senzaro.md) — innate factor pool
+- [Striyak](../kibo/Striyak.md) — innate factor pool

@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500518.png" width="256" alt="Foley">
 
-JP フォーリー · id `500518` · element Wood Attribute · tier 5 · race Fantasy, Spirit · role Attack
+JP フォーリー · id `500518` · element Wood · tier 5 · race Fantasy, Spirit · role Attack
 
 > By the time a Foley reaches maturity, the sapling it guards has grown into a towering tree. It builds a simple wooden hut at the top and spends most of its time there. From there it watches over the surrounding forest. Foley are gentle and like quiet places, but anyone who deliberately harms the environment earns their wrath. They hang the culprit from a branch with thorny vines and refuse to let them down until they admit what they did wrong.
 
@@ -57,7 +57,7 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 
 <img src="../img/skill/tex_icon_petskill_500518_01_4.png" width="48" alt="">
 
-id `50051801` · JP 荊棘の領域 · internal 荆棘领域 · element Wood Attribute
+id `50051801` · JP 荊棘の領域 · internal 荆棘领域 · element Wood
 
 Consumes 1 Wood Mark to gain "CRIT DMG Up (L)", increasing CRIT DMG. Also releases a large number of seeds that deal Wood DMG to enemies in the area.
 
@@ -246,7 +246,7 @@ Consumes 1 Wood Mark to gain "CRIT DMG Up (L)", increasing CRIT DMG. Also releas
 
 <img src="../img/skill/tex_icon_PetSkillPool_505032_4.png" width="48" alt="">
 
-id `505032` · JP 種の弾雨 · internal 种子倾泻 · element Wood Attribute
+id `505032` · JP 種の弾雨 · internal 种子倾泻 · element Wood
 
 Rapidly fires seeds in a cone ahead, dealing Wood DMG to enemies.
 
@@ -303,7 +303,7 @@ Rapidly fires seeds in a cone ahead, dealing Wood DMG to enemies.
 
 <img src="../img/skill/tex_icon_petskill_505010_4.png" width="48" alt="">
 
-id `505033` · JP 種ブラスト · internal 爆破种子 · element Wood Attribute
+id `505033` · JP 種ブラスト · internal 爆破种子 · element Wood
 
 Fires 1 seed that splits and explodes on hitting an enemy, dealing Wood DMG.
 
@@ -391,7 +391,7 @@ Fires 1 seed that splits and explodes on hitting an enemy, dealing Wood DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50051804` · JP フォーリーの重撃 · internal 浮浮重击 · element Wood Attribute
+id `50051804` · JP フォーリーの重撃 · internal 浮浮重击 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -442,7 +442,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

@@ -652,7 +652,7 @@ id `11200261` · JP 怖くな～い
 
 Can receive healing when the party's HP is below 50%, with a 30% increase to Healing Bonus.
 
-*If I can save someone... if I can still reach them!*
+*If I can save someone... if I can still reach them...!*
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

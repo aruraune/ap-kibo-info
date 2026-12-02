@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500148.png" width="256" alt="Woodel">
 
-JP ウッデル · id `500148` · element Wood Attribute · tier 1 · race Fantasy, Elemental · role Attack
+JP ウッデル · id `500148` · element Wood · tier 1 · race Fantasy, Elemental · role Attack
 
 > Woodel are adept at manipulating plants and move with a light step. The pair of clover leaves on their heads bob whenever they move and droop when they're feeling low. They look much softer than ordinary leaves.
 
@@ -56,7 +56,7 @@ Home talents: [Wood Element Master](../home-talents/Wood_Element_Master.md) I–
 
 <img src="../img/skill/tex_icon_petskill_500149_01_4.png" width="48" alt="">
 
-id `50014801` · JP しのびよる蔓 · internal 突袭枝蔓 · element Wood Attribute
+id `50014801` · JP しのびよる蔓 · internal 突袭枝蔓 · element Wood
 
 Attacks enemies, dealing Wood DMG. Consumes 1 Wood Mark to inflict "Bind" on enemies. "Bind": The target cannot move.
 
@@ -187,7 +187,7 @@ Attacks enemies, dealing Wood DMG. Consumes 1 Wood Mark to inflict "Bind" on ene
 
 <img src="../img/skill/tex_icon_PetSkillPool_505121_4.png" width="48" alt="">
 
-id `505121` · JP 開花の魔弾 · internal 绽放飞弹 · element Wood Attribute
+id `505121` · JP 開花の魔弾 · internal 绽放飞弹 · element Wood
 
 Summons 1 Flower Cannon nearby. It fires missiles at enemies in several volleys, dealing Wood DMG.
 
@@ -238,7 +238,7 @@ Summons 1 Flower Cannon nearby. It fires missiles at enemies in several volleys,
 
 <img src="../img/skill/tex_icon_petskill_505009_4.png" width="48" alt="">
 
-id `505112` · JP 浮遊連弾 · internal 浮游连弹 · element Wood Attribute
+id `505112` · JP 浮遊連弾 · internal 浮游连弹 · element Wood
 
 Fires multiple energy missiles in succession, dealing Wood DMG to enemies. On the 5th attack, fires 1 additional giant energy missile.
 
@@ -326,7 +326,7 @@ Fires multiple energy missiles in succession, dealing Wood DMG to enemies. On th
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50014804` · JP ウッデルの木球 · internal 灵偶木球 · element Wood Attribute
+id `50014804` · JP ウッデルの木球 · internal 灵偶木球 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -377,7 +377,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 
@@ -458,7 +458,7 @@ id `500102`
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50014803` · element Wood Attribute
+id `50014803` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

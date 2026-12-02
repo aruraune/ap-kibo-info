@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500364.png" width="256" alt="Amalteia">
 
-JP アマルテイア · id `500364` · element Water Attribute, Light · tier 8 · race Unique, Beast · role Support
+JP アマルテイア · id `500364` · element Water, Light · tier 8 · race Unique, Beast · role Support
 
 > A mysterious Kibo said to have brought the Spring of Blessings to Fleece. Once the city-state had grown strong enough to weather its own storms, Amalteia quietly disappeared. The residents still believe that somewhere, kindhearted Amalteia watches over Fleece.
 
@@ -51,7 +51,7 @@ Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III, [Wa
 
 <img src="../img/skill/tex_icon_petskill_500364_01_6.png" width="48" alt="">
 
-id `50036401` · JP 輝光の甘露 · internal 辉光甘泉 · element Water Attribute
+id `50036401` · JP 輝光の甘露 · internal 辉光甘泉 · element Water
 
 Increases Water and Light DMG dealt by all allies and restores their HP.
 
@@ -221,7 +221,7 @@ Increases Water and Light DMG dealt by all allies and restores their HP.
 
 <img src="../img/skill/tex_icon_PetSkillPool_502052_6.png" width="48" alt="">
 
-id `502051` · JP 水流激射 · internal 激射水流 · element Water Attribute
+id `502051` · JP 水流激射 · internal 激射水流 · element Water
 
 Fires a powerful jet of water ahead, dealing Water DMG.
 
@@ -272,7 +272,7 @@ Fires a powerful jet of water ahead, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_PetSkillPool_502074_6.png" width="48" alt="">
 
-id `502074` · JP 水柱連環 · internal 连环水柱 · element Water Attribute
+id `502074` · JP 水柱連環 · internal 连环水柱 · element Water
 
 Repeatedly raises Water Pillars near enemies for a short time, dealing Water DMG.
 
@@ -325,7 +325,7 @@ Repeatedly raises Water Pillars near enemies for a short time, dealing Water DMG
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50036404` · JP 輝光の奔流 · internal 辉光急流 · element Water Attribute
+id `50036404` · JP 輝光の奔流 · internal 辉光急流 · element Water
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -378,7 +378,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water
 
 Water Element Puzzle Skill
 

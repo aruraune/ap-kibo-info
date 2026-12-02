@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500319.png" width="256" alt="Grinmask">
 
-JP 笑般若 · id `500319` · element Dark, Fire Attribute · tier 5 · race Fantasy, Spirit · role Attack
+JP 笑般若 · id `500319` · element Dark, Fire · tier 5 · race Fantasy, Spirit · role Attack
 
 > Grinmask is a capricious Kibo that likes lurking in dim places, breathing fire as it laughs or playing pranks on children. Playful by nature, it delights in startling people. Ignore it, though, and it starts sulking before flying into a rage!
 
@@ -24,7 +24,7 @@ JP 笑般若 · id `500319` · element Dark, Fire Attribute · tier 5 · race Fa
 | [Smithing](../farm/README.md#smithing) | 10–70 |
 | [Element](../farm/README.md#element) | 10–70 |
 
-Home talents: [Reliable Light Eater](../home-talents/Reliable_Light_Eater_800803.md) I–III, [Forging Pioneer](../home-talents/Forging_Pioneer.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Dark Element Master](../home-talents/Dark_Element_Master.md) I–III, [Fire Element Expert](../home-talents/Fire_Element_Expert.md) I–III
+Home talents: [Reliable Light Eater](../home-talents/Reliable_Light_Eater_800803.md) I–III, [Forging Pioneer](../home-talents/Forging_Pioneer.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Dark Element Master](../home-talents/Dark_Element_Master.md) I–III, [Fire Element Master](../home-talents/Fire_Element_Master.md) I–III
 
 ### Ranch materials
 
@@ -369,7 +369,7 @@ id `700309`
 
 ### 火-解密技能 — slot 507
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

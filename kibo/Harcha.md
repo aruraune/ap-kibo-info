@@ -389,7 +389,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ## Mounted Skill
 
-### Vigor Dash — Mounted Skill
+### Vitality Dash — Mounted Skill
 
 <img src="../img/skill/tex_icon_MountSkill_50012005_2.png" width="48" alt="">
 

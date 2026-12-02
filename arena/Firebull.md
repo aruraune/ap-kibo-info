@@ -1,8 +1,8 @@
-# Flaimo — Kibo Arena
+# Firebull — Kibo Arena
 
-JP フレイモ · id `500245` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
+JP フレイモ · id `500245` · element Fire · tier 5 · race Unique, Beast · role Attack
 
-[← Flaimo](../kibo/Flaimo.md) · [arena index](README.md)
+[← Firebull](../kibo/Firebull.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 
@@ -10,7 +10,7 @@ JP フレイモ · id `500245` · element Fire Attribute · tier 5 · race Uniqu
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -92,7 +92,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
-id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
+id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire
 
 Fires a large Fireball at enemies, dealing Fire DMG.
 
@@ -134,11 +134,11 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 </details>
 
-## Flaimo's Charge — Arena Special Skill
+## Firebull's Charge — Arena Special Skill
 
 <img src="../img/skill/tex_icon_petskill_500246_01_1.png" width="48" alt="">
 
-id `50024505` · JP フレイモの突撃 · internal 焰牛冲击 · element Fire Attribute
+id `50024505` · JP フレイモの突撃 · internal 焰牛冲击 · element Fire
 
 Sweeps ahead, dealing Fire DMG to enemies and inflicting "Ignite". "Ignite": Each time the target takes Fire DMG, deals additional Fire DMG 1 time.
 

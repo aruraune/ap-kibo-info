@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500244.png" width="256" alt="Flamoo">
 
-JP モーモ · id `500244` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
+JP モーモ · id `500244` · element Fire · tier 5 · race Unique, Beast · role Attack
 
 > Straightforward and just, Flamoo is small but never hesitates to rush over and put its own strength to use when another Kibo is in trouble.
 
@@ -10,7 +10,7 @@ JP モーモ · id `500244` · element Fire Attribute · tier 5 · race Unique, 
 
 ## Evolution
 
-| <img src="../img/kibo/500244.png" width="96" alt=""><br>**Flamoo** | → Lv40 | <img src="../img/kibo/500245.png" width="96" alt=""><br>[Flaimo](../kibo/Flaimo.md) | → Lv60 | <img src="../img/kibo/500246.png" width="96" alt=""><br>[Taurick](../kibo/Taurick.md) |
+| <img src="../img/kibo/500244.png" width="96" alt=""><br>**Flamoo** | → Lv40 | <img src="../img/kibo/500245.png" width="96" alt=""><br>[Firebull](../kibo/Firebull.md) | → Lv60 | <img src="../img/kibo/500246.png" width="96" alt=""><br>[Taurick](../kibo/Taurick.md) |
 |---|---|---|---|---|
 
 ## Farm jobs
@@ -42,7 +42,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500246_01_1.png" width="48" alt="">
 
-id `50024401` · JP モーモの突撃 · internal 焰哞冲击 · element Fire Attribute
+id `50024401` · JP モーモの突撃 · internal 焰哞冲击 · element Fire
 
 Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
 
@@ -183,7 +183,7 @@ Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
 
 <img src="../img/skill/tex_icon_petskill_501015_1.png" width="48" alt="">
 
-id `501014` · JP メテオフォール · internal 陨石坠落 · element Fire Attribute
+id `501014` · JP メテオフォール · internal 陨石坠落 · element Fire
 
 Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
@@ -269,7 +269,7 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_PetSkillPool_501011_1.png" width="48" alt="">
 
-id `501011` · JP 火炎爆発 · internal 火焰爆发 · element Fire Attribute
+id `501011` · JP 火炎爆発 · internal 火焰爆发 · element Fire
 
 Releases 1 rapidly expanding flame shockwave around itself, dealing Fire DMG.
 
@@ -354,7 +354,7 @@ Releases 1 rapidly expanding flame shockwave around itself, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50024404` · JP モーモの角突き · internal 哞哞顶 · element Fire Attribute
+id `50024404` · JP モーモの角突き · internal 哞哞顶 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -405,7 +405,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

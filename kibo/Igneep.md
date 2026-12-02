@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500038.png" width="256" alt="Igneep">
 
-JP イグニープ · id `500038` · element Fire Attribute · tier 4 · race Unique, Beast · role Attack
+JP イグニープ · id `500038` · element Fire · tier 4 · race Unique, Beast · role Attack
 
 Variant name: Variant Igneep
 
@@ -66,7 +66,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500039_01_1.png" width="48" alt="">
 
-id `50003801` · JP 火焔の踏破 · internal 火焰踏击 · element Fire Attribute
+id `50003801` · JP 火焔の踏破 · internal 火焰踏击 · element Fire
 
 Attacks enemies and triggers an explosion, dealing Fire DMG. Consumes 1 Fire Mark to deal EX DMG and increase this Kibo's EX Power.
 
@@ -316,7 +316,7 @@ Attacks enemies and triggers an explosion, dealing Fire DMG. Consumes 1 Fire Mar
 
 <img src="../img/skill/tex_icon_petskill_501003_1.png" width="48" alt="">
 
-id `501003` · JP 烈火弾 · internal 烈焰弹 · element Fire Attribute
+id `501003` · JP 烈火弾 · internal 烈焰弹 · element Fire
 
 Launches a blazing Fireball at enemies, dealing Fire DMG.
 
@@ -373,7 +373,7 @@ Launches a blazing Fireball at enemies, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_501010_1.png" width="48" alt="">
 
-id `501010` · JP 火炎の突撃 · internal 火焰冲撞 · element Fire Attribute
+id `501010` · JP 火炎の突撃 · internal 火焰冲撞 · element Fire
 
 Rams forward, dealing Fire DMG to enemies in the area.
 
@@ -432,7 +432,7 @@ Rams forward, dealing Fire DMG to enemies in the area.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50003804` · JP イグニープの突撃 · internal 火羊冲击 · element Fire Attribute
+id `50003804` · JP イグニープの突撃 · internal 火羊冲击 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -483,7 +483,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

@@ -38,6 +38,7 @@ Increases this Kibo's Water DMG by 10%.
 - [Airay](../kibo/Airay.md) — recommended
 - [Amalteia](../kibo/Amalteia.md) — recommended
 - [Azudran](../kibo/Azudran.md) — recommended
+- [Beaflow](../kibo/Beaflow.md) — recommended
 - [Beaver](../kibo/Beaver.md) — recommended
 - [Bluda](../kibo/Bluda.md) — recommended
 - [Blue Signa](../kibo/Blue_Signa.md) — recommended
@@ -50,7 +51,7 @@ Increases this Kibo's Water DMG by 10%.
 - [Lazaduna](../kibo/Lazaduna.md) — recommended
 - [Lazulin](../kibo/Lazulin.md) — recommended
 - [Maelshark](../kibo/Maelshark.md) — recommended
-- [Mustiva](../kibo/Mustiva.md) — recommended
+- [Master Beaver](../kibo/Master_Beaver.md) — recommended
 - [Puffershark](../kibo/Puffershark.md) — recommended
 - [Rageshark](../kibo/Rageshark.md) — recommended
 - [Rainel](../kibo/Rainel.md) — recommended
@@ -59,6 +60,5 @@ Increases this Kibo's Water DMG by 10%.
 - [Searock](../kibo/Searock.md) — recommended
 - [Staray](../kibo/Staray.md) — recommended
 - [Tidalest](../kibo/Tidalest.md) — recommended
-- [Waver](../kibo/Waver.md) — recommended
 - [Yellow Albi](../kibo/Yellow_Albi.md) — recommended
 - [Yellowda](../kibo/Yellowda.md) — recommended

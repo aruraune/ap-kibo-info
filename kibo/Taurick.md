@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500246.png" width="256" alt="Taurick">
 
-JP タウリック · id `500246` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
+JP タウリック · id `500246` · element Fire · tier 5 · race Unique, Beast · role Attack
 
 > Taurick have enormous bodies and strength to match. Steady as a mountain, they think before acting instead of charging in as they did when young. Yet their hearts burn as hot as ever. When they see someone being treated unfairly, they can't help stepping in. Then they slip away quickly to avoid frightening smaller Kibo with their size.
 
@@ -10,7 +10,7 @@ JP タウリック · id `500246` · element Fire Attribute · tier 5 · race Un
 
 ## Evolution
 
-| <img src="../img/kibo/500244.png" width="96" alt=""><br>[Flamoo](../kibo/Flamoo.md) | → Lv40 | <img src="../img/kibo/500245.png" width="96" alt=""><br>[Flaimo](../kibo/Flaimo.md) | → Lv60 | <img src="../img/kibo/500246.png" width="96" alt=""><br>**Taurick** |
+| <img src="../img/kibo/500244.png" width="96" alt=""><br>[Flamoo](../kibo/Flamoo.md) | → Lv40 | <img src="../img/kibo/500245.png" width="96" alt=""><br>[Firebull](../kibo/Firebull.md) | → Lv60 | <img src="../img/kibo/500246.png" width="96" alt=""><br>**Taurick** |
 |---|---|---|---|---|
 
 ## Farm jobs
@@ -38,11 +38,11 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 ## Special Skill
 
-### Taurick's Assault — Special Skill
+### Taurick's Charge — Special Skill
 
 <img src="../img/skill/tex_icon_petskill_500246_01_1.png" width="48" alt="">
 
-id `50024601` · JP タウリックの突撃 · internal 烈焰冲击 · element Fire Attribute
+id `50024601` · JP タウリックの突撃 · internal 烈焰冲击 · element Fire
 
 Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
 
@@ -189,7 +189,7 @@ Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
 
 <img src="../img/skill/tex_icon_petskill_501010_1.png" width="48" alt="">
 
-id `501015` · JP メテオシャワー · internal 陨石雨 · element Fire Attribute
+id `501015` · JP メテオシャワー · internal 陨石雨 · element Fire
 
 Rains multiple meteors near the target location, dealing Fire DMG.
 
@@ -275,7 +275,7 @@ Rains multiple meteors near the target location, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_PetSkillPool_501012_1.png" width="48" alt="">
 
-id `501012` · JP 烈火爆発 · internal 烈焰爆发 · element Fire Attribute
+id `501012` · JP 烈火爆発 · internal 烈焰爆发 · element Fire
 
 Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
@@ -389,7 +389,7 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50024604` · JP タウリックの角突き · internal 烈焰顶 · element Fire Attribute
+id `50024604` · JP タウリックの角突き · internal 烈焰顶 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -448,7 +448,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50024606_1.png" width="48" alt="">
 
-id `50024606` · JP 赤焰の轟撃 · internal 宠物坐骑技能 · element Fire Attribute
+id `50024606` · JP 赤焰の轟撃 · internal 宠物坐骑技能 · element Fire
 
 Unleashes a heavy strike ahead, dealing up to {0} of ATK as Fire DMG to enemies.
 
@@ -498,7 +498,7 @@ Unleashes a heavy strike ahead, dealing up to {0} of ATK as Fire DMG to enemies.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

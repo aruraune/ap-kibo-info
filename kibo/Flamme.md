@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500037.png" width="256" alt="Flamme">
 
-JP フラーメ · id `500037` · element Fire Attribute · tier 4 · race Unique, Beast · role Attack
+JP フラーメ · id `500037` · element Fire · tier 4 · race Unique, Beast · role Attack
 
 Variant name: Variant Flamme
 
@@ -59,7 +59,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500039_01_1.png" width="48" alt="">
 
-id `50003701` · JP 炎の踏破 · internal 火苗踏击 · element Fire Attribute
+id `50003701` · JP 炎の踏破 · internal 火苗踏击 · element Fire
 
 Attacks enemies for Fire DMG. Consumes 1 Fire Mark to also deal EX DMG.
 
@@ -226,7 +226,7 @@ Attacks enemies for Fire DMG. Consumes 1 Fire Mark to also deal EX DMG.
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `501001` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `501001` · JP ファイアボール · internal 火球 · element Fire
 
 Fires a Fireball at the enemy, dealing Fire DMG.
 
@@ -296,7 +296,7 @@ Fires a Fireball at the enemy, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_501010_1.png" width="48" alt="">
 
-id `501010` · JP 火炎の突撃 · internal 火焰冲撞 · element Fire Attribute
+id `501010` · JP 火炎の突撃 · internal 火焰冲撞 · element Fire
 
 Rams forward, dealing Fire DMG to enemies in the area.
 
@@ -355,7 +355,7 @@ Rams forward, dealing Fire DMG to enemies in the area.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50003704` · JP フラーメの体当たり · internal 羊羊撞击 · element Fire Attribute
+id `50003704` · JP フラーメの体当たり · internal 羊羊撞击 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -406,7 +406,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

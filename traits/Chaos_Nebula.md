@@ -42,4 +42,4 @@ After using a Kibo Special Skill, has a 20% chance to inflict a random effect fr
 
 ## Kibo with this trait
 
-- [Nebulion](../kibo/Nebulion.md) — fixed trait
+- [Nebula Eon](../kibo/Nebula_Eon.md) — fixed trait

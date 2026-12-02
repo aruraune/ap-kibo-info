@@ -20,6 +20,6 @@ JP 闇元素の達人 · group `200501` · job [Element](../farm/README.md#eleme
 - [Hellmask](../kibo/Hellmask.md#farm-jobs) — I–III
 - [Inkchalk Haunt](../kibo/Inkchalk_Haunt.md#farm-jobs) — I–III
 - [Inky & Chalky](../kibo/Inky__Chalky.md#farm-jobs) — I–III
-- [Nebulion](../kibo/Nebulion.md#farm-jobs) — I–III
+- [Nebula Eon](../kibo/Nebula_Eon.md#farm-jobs) — I–III
 - [Nightmit](../kibo/Nightmit.md#farm-jobs) — I–III
 - [Wrathmask](../kibo/Wrathmask.md#farm-jobs) — I–III

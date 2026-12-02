@@ -1,6 +1,6 @@
 # Blue Signa — Kibo Arena
 
-JP ブルーシィグナ · id `500187` · element Water Attribute · tier 5 · race Unique, Feather · role Burst
+JP ブルーシィグナ · id `500187` · element Water · tier 5 · race Unique, Feather · role Burst
 
 [← Blue Signa](../kibo/Blue_Signa.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP ブルーシィグナ · id `500187` · element Water Attribute · tier 5 · 
 
 <img src="../img/skill/tex_icon_petskill_502015_6.png" width="48" alt="">
 
-id `5020012` · JP 水弾 · internal 水弹 · element Water Attribute
+id `5020012` · JP 水弾 · internal 水弹 · element Water
 
 Fires a Water Orb at enemies, dealing Water DMG.
 
@@ -37,7 +37,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
+id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water
 
 Fires a large water ball at enemies, dealing Water DMG.
 
@@ -64,7 +64,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_500186_02_6.png" width="48" alt="">
 
-id `50018705` · JP 羽舞の旋撃 · internal 羽舞旋击 · element Water Attribute
+id `50018705` · JP 羽舞の旋撃 · internal 羽舞旋击 · element Water
 
 Attacks repeatedly while moving forward, dealing Water DMG to enemies in its path.
 

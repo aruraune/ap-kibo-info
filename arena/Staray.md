@@ -1,6 +1,6 @@
 # Staray — Kibo Arena
 
-JP メテオール · id `500068` · element Water Attribute · tier 4 · race Unique, Scale · role Attack
+JP メテオール · id `500068` · element Water · tier 4 · race Unique, Scale · role Attack
 
 [← Staray](../kibo/Staray.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP メテオール · id `500068` · element Water Attribute · tier 4 · race U
 
 <img src="../img/skill/tex_icon_petskill_502015_6.png" width="48" alt="">
 
-id `5020012` · JP 水弾 · internal 水弹 · element Water Attribute
+id `5020012` · JP 水弾 · internal 水弹 · element Water
 
 Fires a Water Orb at enemies, dealing Water DMG.
 
@@ -37,7 +37,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
+id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water
 
 Fires a large water ball at enemies, dealing Water DMG.
 
@@ -64,7 +64,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_500068_01_6.png" width="48" alt="">
 
-id `50006807` · JP バーストフロー · internal 水流激涌 · element Water Attribute
+id `50006807` · JP バーストフロー · internal 水流激涌 · element Water
 
 For a short time, changes its attack to a continuous jet of water ahead, dealing Water DMG to enemies hit.
 
@@ -233,7 +233,7 @@ For a short time, changes its attack to a continuous jet of water ahead, dealing
 
 <img src="../img/skill/tex_icon_petskill_500068_01_6.png" width="48" alt="">
 
-id `50006805` · JP バーストフロー · internal 水流激涌 · element Water Attribute
+id `50006805` · JP バーストフロー · internal 水流激涌 · element Water
 
 For a short time, changes its attack to a continuous jet of water ahead, dealing Water DMG and inflicting "Armor Break" on enemies hit. Can stack. "Armor Break": Increases the target's DMG Taken.
 

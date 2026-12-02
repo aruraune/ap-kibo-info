@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500812.png" width="256" alt="Chofuko">
 
-JP チョフコ · id `500812` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role Burst
+JP チョフコ · id `500812` · element Fire, Earth · tier 5 · race Unique, Beast · role Burst
 
 > Chofuko is bold, curious about the world beyond, and fond of ramming into things. When provoked, it gives off searing flames, setting patches of fur on its head and body alight to intimidate its foes.
 
@@ -55,7 +55,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500814_01_1.png" width="48" alt="">
 
-id `50081201` · JP 火焔の突撃 · internal 火焰突击 · element Fire Attribute, Earth
+id `50081201` · JP 火焔の突撃 · internal 火焰突击 · element Fire, Earth
 
 Charges forward, dealing Fire DMG to enemies.
 
@@ -162,7 +162,7 @@ Charges forward, dealing Fire DMG to enemies.
 
 <img src="../img/skill/tex_icon_PetSkillPool_501023_1.png" width="48" alt="">
 
-id `501026` · JP 火柱拡散 · internal 扩散火柱 · element Fire Attribute
+id `501026` · JP 火柱拡散 · internal 扩散火柱 · element Fire
 
 Raises 1 Flame Pillar at the target location, then spreads a few Flame Pillars around it, dealing Fire DMG.
 
@@ -336,7 +336,7 @@ Uses Rock Pillar Thrust, dealing Earth DMG to enemies in range.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50081204` · JP チョフコの突進 · internal 勇力冲撞 · element Fire Attribute, Earth
+id `50081204` · JP チョフコの突進 · internal 勇力冲撞 · element Fire, Earth
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -387,7 +387,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

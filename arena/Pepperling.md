@@ -1,6 +1,6 @@
 # Pepperling — Kibo Arena
 
-JP カラベッコ · id `500817` · element Fire Attribute · tier 3 · race Unique, Feather · role Support
+JP カラベッコ · id `500817` · element Fire · tier 3 · race Unique, Feather · role Support
 
 [← Pepperling](../kibo/Pepperling.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP カラベッコ · id `500817` · element Fire Attribute · tier 3 · race Un
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -92,7 +92,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
-id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
+id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire
 
 Fires a large Fireball at enemies, dealing Fire DMG.
 
@@ -138,7 +138,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_500818_01_1.png" width="48" alt="">
 
-id `50081704` · JP 熱くなってきた · internal 太燃了 · element Fire Attribute
+id `50081704` · JP 熱くなってきた · internal 太燃了 · element Fire
 
 Deals Fire DMG to enemies and increases their Fire DMG Taken.
 

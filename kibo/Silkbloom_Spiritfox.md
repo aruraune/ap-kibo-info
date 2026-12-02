@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500610.png" width="256" alt="Silkbloom Spiritfox">
 
-JP 綺華の霊狐 · id `500610` · element Fire Attribute, Wind · tier 6 · race Unique, Beast · role Support
+JP 綺華の霊狐 · id `500610` · element Fire, Wind · tier 6 · race Unique, Beast · role Support
 
 > As Silkbloom Spiritfox grows, it becomes more supple and graceful. A thicker coat, 3 tails, and an even brighter shade of crimson are all signs of its growing power. Around the Jadefoxes that look up to it, Silkbloom Spiritfox acts mature, composed, and elegant. As soon as the kits are out of sight, its mischievous side comes out. It may have shed its youthful innocence, but it hasn't entirely grown up.
 
@@ -42,7 +42,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500611_01_1.png" width="48" alt="">
 
-id `50061001` · JP 綺芳縁火 · internal 绮芳缘火 · element Fire Attribute
+id `50061001` · JP 綺芳縁火 · internal 绮芳缘火 · element Fire
 
 Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 Fire Mark. "Bond": Increases Fire DMG dealt. "Interwoven Bonds": Gained when "Bond" reaches 9 stacks. Further increases Fire DMG dealt.
 
@@ -383,7 +383,7 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire Attribute
+id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -564,7 +564,7 @@ Fires 1 shot from a Spiral Wind Cannon, dealing Wind DMG to each enemy in its pa
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50061004` · JP 綺華の霊狐の打撃 · internal 灵狐击打 · element Fire Attribute
+id `50061004` · JP 綺華の霊狐の打撃 · internal 灵狐击打 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -621,7 +621,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

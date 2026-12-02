@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500211.png" width="256" alt="Fidro">
 
-JP フィドロ · id `500211` · element Fire Attribute · tier 5 · race Fantasy, Elemental · role Support
+JP フィドロ · id `500211` · element Fire · tier 5 · race Fantasy, Elemental · role Support
 
 > Fidro look like braziers. Docile Fidro are prized by travelers as a natural source of light... though a curious one may wander close without warning, so mind the burns.
 
@@ -24,7 +24,7 @@ JP フィドロ · id `500211` · element Fire Attribute · tier 5 · race Fanta
 | [Kindling](../farm/README.md#kindling) | 35–55 |
 | [Element](../farm/README.md#element) | 35–55 |
 
-Home talents: [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Fire Element Expert](../home-talents/Fire_Element_Expert.md) I–III, [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater_300303.md) I–III, [Refining Pioneer](../home-talents/Refining_Pioneer.md) I–III
+Home talents: [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Fire Element Master](../home-talents/Fire_Element_Master.md) I–III, [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater_300303.md) I–III, [Refining Pioneer](../home-talents/Refining_Pioneer.md) I–III
 
 ### Ranch materials
 
@@ -57,7 +57,7 @@ Home talents: [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md
 
 <img src="../img/skill/tex_icon_petskill_500212_01_1.png" width="48" alt="">
 
-id `50021101` · JP 火岩の守護 · internal 火岩护盾 · element Fire Attribute
+id `50021101` · JP 火岩の守護 · internal 火岩护盾 · element Fire
 
 Slams the ground, dealing Fire DMG to enemies and creating a shield that counterattacks. Also grants all allies 1 Fire Mark.
 
@@ -190,7 +190,7 @@ Slams the ground, dealing Fire DMG to enemies and creating a shield that counter
 
 <img src="../img/skill/tex_icon_PetSkillPool_501022_1.png" width="48" alt="">
 
-id `501022` · JP 火柱連発 · internal 火柱连发 · element Fire Attribute
+id `501022` · JP 火柱連発 · internal 火柱连发 · element Fire
 
 Raises successive Flame Pillars in a straight line ahead, dealing Fire DMG.
 
@@ -247,7 +247,7 @@ Raises successive Flame Pillars in a straight line ahead, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire Attribute
+id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -371,7 +371,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50021104` · JP フィドロの鉄拳 · internal 火灵冲拳 · element Fire Attribute
+id `50021104` · JP フィドロの鉄拳 · internal 火灵冲拳 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -428,7 +428,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

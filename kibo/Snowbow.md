@@ -23,7 +23,7 @@ JP スノボウ · id `500079` · element Ice · tier 6 · race Fantasy, Spirit 
 |---|---|
 | [Element](../farm/README.md#element) | 10–70 |
 
-Home talents: [Ice Element Expert](../home-talents/Ice_Element_Expert.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III
+Home talents: [Ice Element Master](../home-talents/Ice_Element_Master.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III
 
 ### Ranch materials
 

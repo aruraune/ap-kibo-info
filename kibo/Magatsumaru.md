@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500858.png" width="256" alt="Magatsumaru">
 
-JP 禍津丸 · id `500858` · element Dark, Fire Attribute · tier 0 · race Special Lifeforms · role 
+JP 禍津丸 · id `500858` · element Dark, Fire · tier 0 · race Special Lifeforms · role 
 
 > The cursed blade "Magatsumaru" draws power by devouring its host's mind and soul, and can keep fighting even after losing its host. It releases all the "Sunya" within its blade and gathers a host of spirits to form a body. It then drags its opponent inside a barrier of its own making, where it delights in an endless fight to the death.
 
@@ -14,7 +14,7 @@ JP 禍津丸 · id `500858` · element Dark, Fire Attribute · tier 0 · race Sp
 
 <img src="../img/skill/tex_icon_petskill_500026_02_6.png" width="48" alt="">
 
-id `50026401` · element Water Attribute
+id `50026401` · element Water
 
 *No in-game name or description: the game has no player text for this skill.*
 
@@ -256,7 +256,7 @@ id `50026401` · element Water Attribute
 
 <img src="../img/skill/tex_icon_petskill_502007_6.png" width="48" alt="">
 
-id `502007` · JP バブルアタック · internal 泡泡攻击 · element Water Attribute
+id `502007` · JP バブルアタック · internal 泡泡攻击 · element Water
 
 Fires a bubble at the target, dealing Water DMG.
 
@@ -297,7 +297,7 @@ Fires a bubble at the target, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502003` · JP 水弾ブラスト · internal 爆裂水球 · element Water Attribute
+id `502003` · JP 水弾ブラスト · internal 爆裂水球 · element Water
 
 Fires a homing water orb at the target. It explodes on hit, dealing Water DMG to enemies in range.
 
@@ -363,7 +363,7 @@ Fires a homing water orb at the target. It explodes on hit, dealing Water DMG to
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50026403` · element Water Attribute
+id `50026403` · element Water
 
 *No in-game name or description: the game has no player text for this skill.*
 
@@ -468,7 +468,7 @@ id `700309`
 
 ### 火-解密技能 — slot 507
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

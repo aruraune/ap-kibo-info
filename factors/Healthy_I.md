@@ -42,7 +42,8 @@ Increases this Kibo's Wood DMG by 10%.
 - [Cabbird](../kibo/Cabbird.md) — recommended
 - [Cabbird](../kibo/Cabbird_500298.md) — recommended
 - [Camereus](../kibo/Camereus.md) — recommended
-- [Flattail](../kibo/Flattail.md) — recommended
+- [Corovulpe](../kibo/Corovulpe.md) — recommended
+- [Floratail](../kibo/Floratail.md) — recommended
 - [Foley](../kibo/Foley.md) — recommended
 - [Foundy](../kibo/Foundy.md) — recommended
 - [Garlicbird](../kibo/Garlicbird.md) — recommended
@@ -52,7 +53,6 @@ Increases this Kibo's Wood DMG by 10%.
 - [Grenard](../kibo/Grenard.md) — recommended
 - [Kinoka](../kibo/Kinoka.md) — recommended
 - [Krisha](../kibo/Krisha.md) — recommended
-- [Kronek](../kibo/Kronek.md) — recommended
 - [Lazaduna](../kibo/Lazaduna.md) — recommended
 - [Lazulin](../kibo/Lazulin.md) — recommended
 - [Leafox](../kibo/Leafox.md) — recommended

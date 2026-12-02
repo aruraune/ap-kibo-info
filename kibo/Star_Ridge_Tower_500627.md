@@ -10,7 +10,7 @@ JP 星稜の塔 · id `500627` · element Non-elemental · tier 0 · race Specia
 
 ### 敌方守护之印 — Skill
 
-id `50062701` · element Fire Attribute
+id `50062701` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

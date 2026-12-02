@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500147.png" width="256" alt="Woody">
 
-JP ウッディ · id `500147` · element Wood Attribute · tier 1 · race Fantasy, Elemental · role Attack
+JP ウッディ · id `500147` · element Wood · tier 1 · race Fantasy, Elemental · role Attack
 
 > Energetic and gentle, Woody have bodies made of green leaves and give off a fresh, fruity, floral scent. Just being near one is soothing.
 
@@ -56,7 +56,7 @@ Home talents: [Wood Element Master](../home-talents/Wood_Element_Master.md) I–
 
 <img src="../img/skill/tex_icon_petskill_500149_01_4.png" width="48" alt="">
 
-id `50014701` · JP まきつく蔓 · internal 枝蔓 · element Wood Attribute
+id `50014701` · JP まきつく蔓 · internal 枝蔓 · element Wood
 
 Attacks enemies, dealing Wood DMG. Consumes 1 Wood Mark to inflict "Bind" on enemies. "Bind": The target cannot move.
 
@@ -187,7 +187,7 @@ Attacks enemies, dealing Wood DMG. Consumes 1 Wood Mark to inflict "Bind" on ene
 
 <img src="../img/skill/tex_icon_PetSkillPool_505121_4.png" width="48" alt="">
 
-id `505121` · JP 開花の魔弾 · internal 绽放飞弹 · element Wood Attribute
+id `505121` · JP 開花の魔弾 · internal 绽放飞弹 · element Wood
 
 Summons 1 Flower Cannon nearby. It fires missiles at enemies in several volleys, dealing Wood DMG.
 
@@ -238,7 +238,7 @@ Summons 1 Flower Cannon nearby. It fires missiles at enemies in several volleys,
 
 <img src="../img/skill/tex_icon_petskill_505013_4.png" width="48" alt="">
 
-id `505111` · JP 浮遊ミサイル · internal 浮游飞弹 · element Wood Attribute
+id `505111` · JP 浮遊ミサイル · internal 浮游飞弹 · element Wood
 
 Fires 3 energy missiles, dealing Wood DMG to enemies.
 
@@ -297,7 +297,7 @@ Fires 3 energy missiles, dealing Wood DMG to enemies.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50014704` · JP ウッディの木球 · internal 灵仔木球 · element Wood Attribute
+id `50014704` · JP ウッディの木球 · internal 灵仔木球 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -348,7 +348,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 
@@ -429,7 +429,7 @@ id `500102`
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50014703` · element Wood Attribute
+id `50014703` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

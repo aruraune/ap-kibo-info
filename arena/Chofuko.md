@@ -1,6 +1,6 @@
 # Chofuko — Kibo Arena
 
-JP チョフコ · id `500812` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role Burst
+JP チョフコ · id `500812` · element Fire, Earth · tier 5 · race Unique, Beast · role Burst
 
 [← Chofuko](../kibo/Chofuko.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP チョフコ · id `500812` · element Fire Attribute, Earth · tier 5 · rac
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -119,7 +119,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 <img src="../img/skill/tex_icon_petskill_500814_01_1.png" width="48" alt="">
 
-id `50081205` · JP 火焔の突撃 · internal 火焰突击 · element Fire Attribute, Earth
+id `50081205` · JP 火焔の突撃 · internal 火焰突击 · element Fire, Earth
 
 Charges at enemies, dealing Fire DMG and inflicting "Burn". "Burn": Deals Fire DMG every 1s.
 

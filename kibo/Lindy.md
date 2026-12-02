@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500517.png" width="256" alt="Lindy">
 
-JP リンディ · id `500517` · element Wood Attribute · tier 5 · race Fantasy, Spirit · role Attack
+JP リンディ · id `500517` · element Wood · tier 5 · race Fantasy, Spirit · role Attack
 
 > A grown Lindy has far greater control over Wood energy. The sprout it had on its head when young has grown into something resembling a hat. It's part of Lindy's body, and only those it trusts are allowed to touch it. Its "wooden staff" was grown from a young branch of the tree it protects, and Lindy treasures it above all else.
 
@@ -59,7 +59,7 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 
 <img src="../img/skill/tex_icon_petskill_500518_01_4.png" width="48" alt="">
 
-id `50051701` · JP 荊棘の生長 · internal 荆棘生长 · element Wood Attribute
+id `50051701` · JP 荊棘の生長 · internal 荆棘生长 · element Wood
 
 Consumes 1 Wood Mark to gain "CRIT DMG Up (L)", increasing CRIT DMG. Also releases a large number of seeds that deal Wood DMG to enemies in the area.
 
@@ -248,7 +248,7 @@ Consumes 1 Wood Mark to gain "CRIT DMG Up (L)", increasing CRIT DMG. Also releas
 
 <img src="../img/skill/tex_icon_petskill_505004_4.png" width="48" alt="">
 
-id `505031` · JP 種バースト · internal 种子连射 · element Wood Attribute
+id `505031` · JP 種バースト · internal 种子连射 · element Wood
 
 Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
@@ -305,7 +305,7 @@ Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
 <img src="../img/skill/tex_icon_petskill_505010_4.png" width="48" alt="">
 
-id `505033` · JP 種ブラスト · internal 爆破种子 · element Wood Attribute
+id `505033` · JP 種ブラスト · internal 爆破种子 · element Wood
 
 Fires 1 seed that splits and explodes on hitting an enemy, dealing Wood DMG.
 
@@ -393,7 +393,7 @@ Fires 1 seed that splits and explodes on hitting an enemy, dealing Wood DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50051704` · JP リンディの重撃 · internal 蓬蓬重击 · element Wood Attribute
+id `50051704` · JP リンディの重撃 · internal 蓬蓬重击 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -444,7 +444,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

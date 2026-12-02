@@ -2,7 +2,7 @@
 
 <img src="../img/char/101007.png" width="256" alt="Pengpeng">
 
-JP ポンポン · id `101007` · element Fire Attribute · rarity 3 · role Attacker, Normal Attack
+JP ポンポン · id `101007` · element Fire · rarity 3 · role Attacker, Normal Attack
 
 > Hmm? You're new to kung fu, aren't you?! Hmm, hmm... You've got potential. Train with Pengpeng and you'll get even stronger!
 

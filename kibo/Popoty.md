@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500357.png" width="256" alt="Popoty">
 
-JP ポポティ · id `500357` · element Wind, Wood Attribute · tier 4 · race Fantasy, Spirit · role Healing
+JP ポポティ · id `500357` · element Wind, Wood · tier 4 · race Fantasy, Spirit · role Healing
 
 > This Kibo is so light that a puff of wind can lift it away. Rumor has it that some Popoty circled the continent when they were little, then let the sea breeze carry them out over the waves to the very edge of the world.
 
@@ -380,7 +380,7 @@ id `700303`
 
 ### 木-解密技能 — slot 507
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

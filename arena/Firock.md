@@ -1,6 +1,6 @@
 # Firock — Kibo Arena
 
-JP フィーロック · id `500212` · element Fire Attribute · tier 5 · race Fantasy, Elemental · role Support
+JP フィーロック · id `500212` · element Fire · tier 5 · race Fantasy, Elemental · role Support
 
 [← Firock](../kibo/Firock.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP フィーロック · id `500212` · element Fire Attribute · tier 5 · race
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -92,7 +92,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
-id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
+id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire
 
 Fires a large Fireball at enemies, dealing Fire DMG.
 
@@ -138,7 +138,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_500212_01_1.png" width="48" alt="">
 
-id `50021205` · JP 爆岩の守護 · internal 爆岩护盾 · element Fire Attribute
+id `50021205` · JP 爆岩の守護 · internal 爆岩护盾 · element Fire
 
 Slams the ground, dealing Fire DMG to enemies and creating a shield that counterattacks.
 

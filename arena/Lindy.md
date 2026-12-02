@@ -1,6 +1,6 @@
 # Lindy — Kibo Arena
 
-JP リンディ · id `500517` · element Wood Attribute · tier 5 · race Fantasy, Spirit · role Attack
+JP リンディ · id `500517` · element Wood · tier 5 · race Fantasy, Spirit · role Attack
 
 [← Lindy](../kibo/Lindy.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP リンディ · id `500517` · element Wood Attribute · tier 5 · race Fanta
 
 <img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
-id `5050013` · JP 飛刃 · internal 飞叶 · element Wood Attribute
+id `5050013` · JP 飛刃 · internal 飞叶 · element Wood
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
@@ -43,7 +43,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
+id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood
 
 Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
@@ -89,7 +89,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 <img src="../img/skill/tex_icon_petskill_500518_01_4.png" width="48" alt="">
 
-id `50051707` · JP 散弾の茨 · internal 散射荆棘 · element Wood Attribute
+id `50051707` · JP 散弾の茨 · internal 散射荆棘 · element Wood
 
 For a short time, attacks continuously fire seeds at enemies, dealing Wood DMG on hit.
 
@@ -139,7 +139,7 @@ For a short time, attacks continuously fire seeds at enemies, dealing Wood DMG o
 
 <img src="../img/skill/tex_icon_petskill_500518_01_4.png" width="48" alt="">
 
-id `50051705` · JP 散弾の茨 · internal 散射荆棘 · element Wood Attribute
+id `50051705` · JP 散弾の茨 · internal 散射荆棘 · element Wood
 
 For a short time, attacks continuously fire seeds at enemies. On hit, deals Wood DMG and inflicts "Armor Break". Stacks. "Armor Break": The target takes more DMG.
 

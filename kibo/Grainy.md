@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500419.png" width="256" alt="Grainy">
 
-JP グレイニー · id `500419` · element Wood Attribute, Earth · tier 5 · race Unique, Scale · role Healing
+JP グレイニー · id `500419` · element Wood, Earth · tier 5 · race Unique, Scale · role Healing
 
 > The first thing a newborn Grainy does is cover its tracks and look for Graintarg territory. Too weak to defend itself, it must hide wherever it can to avoid predators. Once it reaches Graintarg territory, it gains some protection. From then on, though, it loses its freedom and spends all day rushing about gathering grain and doing other work for Graintarg.
 
@@ -55,7 +55,7 @@ Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
 
 <img src="../img/skill/tex_icon_petskill_500421_01_4.png" width="48" alt="">
 
-id `50041901` · JP おいしい麦の種 · internal 美味麦种 · element Wood Attribute
+id `50041901` · JP おいしい麦の種 · internal 美味麦种 · element Wood
 
 Fires 1 wheat seed. The ally who picks it up recovers Energy and HP.
 
@@ -185,7 +185,7 @@ Fires 1 wheat seed. The ally who picks it up recovers Energy and HP.
 
 <img src="../img/skill/tex_icon_petskill_505004_4.png" width="48" alt="">
 
-id `505031` · JP 種バースト · internal 种子连射 · element Wood Attribute
+id `505031` · JP 種バースト · internal 种子连射 · element Wood
 
 Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
@@ -301,7 +301,7 @@ Summons falling rocks above the target location, dealing Earth DMG to enemies.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50041903` · JP グレイニーの突撃 · internal 粒粒冲击 · element Wood Attribute
+id `50041903` · JP グレイニーの突撃 · internal 粒粒冲击 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -352,7 +352,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

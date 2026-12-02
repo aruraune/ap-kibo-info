@@ -1,6 +1,6 @@
 # Kukul — Kibo Arena
 
-JP クックル · id `500305` · element Wind, Water Attribute · tier 6 · race Unique, Feather · role Attack
+JP クックル · id `500305` · element Wind, Water · tier 6 · race Unique, Feather · role Attack
 
 [← Kukul](../kibo/Kukul.md) · [arena index](README.md)
 

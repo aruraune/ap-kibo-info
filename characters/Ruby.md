@@ -2,13 +2,13 @@
 
 <img src="../img/char/103002.png" width="256" alt="Ruby">
 
-JP ルビーナ · id `103002` · element Fire Attribute · rarity 4 · role Attacker, Mark EX, Normal Attack
+JP ルビーナ · id `103002` · element Fire · rarity 4 · role Attacker, Mark EX, Normal Attack
 
 > "O searing flame that burns away all sin! Let a crimson cry of victory bring this battle to an end. Cleave the darkness: Das Feuer des Ehrgeizes!" ...Well? What do you think? I came up with that line for when I draw my gun♪ Pretty cool, right?
 
 [← characters](README.md) · [index](../README.md)
 
-Exclusive Kibo: [Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md)
+Exclusive Kibo: [Starmy of the Falling Light](../kibo/Starmy_of_the_Falling_Light.md)
 
 ## Skills
 

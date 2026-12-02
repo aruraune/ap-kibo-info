@@ -1,6 +1,6 @@
 # Draforg — Kibo Arena
 
-JP ドラフォルグ · id `500765` · element Fire Attribute · tier 6 · race Unique, Scale · role Attack
+JP ドラフォルグ · id `500765` · element Fire · tier 6 · race Unique, Scale · role Attack
 
 [← Draforg](../kibo/Draforg.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP ドラフォルグ · id `500765` · element Fire Attribute · tier 6 · race
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -92,7 +92,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
-id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
+id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire
 
 Fires a large Fireball at enemies, dealing Fire DMG.
 
@@ -138,7 +138,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_500766_01_1.png" width="48" alt="">
 
-id `50076510` · JP ドラフォルグの烈火 · internal 炽焰煌煌 · element Fire Attribute
+id `50076510` · JP ドラフォルグの烈火 · internal 炽焰煌煌 · element Fire
 
 Hits enemies repeatedly, dealing Fire DMG. Enhances this skill once "Ragefire" reaches the required amount. "Ragefire": Increases the target's Max HP.
 

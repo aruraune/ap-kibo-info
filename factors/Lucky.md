@@ -85,6 +85,7 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
 - [Chiko](../kibo/Chiko.md) — shiny factor pool
 - [Chonoko](../kibo/Chonoko.md) — shiny factor pool
 - [Cobaltag](../kibo/Cobaltag.md) — shiny factor pool
+- [Corovulpe](../kibo/Corovulpe.md) — shiny factor pool
 - [Crimzol](../kibo/Crimzol.md) — shiny factor pool
 - [Downybrinny](../kibo/Downybrinny.md) — shiny factor pool
 - [Drablaze](../kibo/Drablaze.md) — shiny factor pool
@@ -98,21 +99,21 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
 - [Fearclaw](../kibo/Fearclaw.md) — shiny factor pool
 - [Fidro](../kibo/Fidro.md) — shiny factor pool
 - [Fifi](../kibo/Fifi.md) — shiny factor pool
+- [Firebull](../kibo/Firebull.md) — shiny factor pool
 - [Firel](../kibo/Firel.md) — shiny factor pool
 - [Firock](../kibo/Firock.md) — shiny factor pool
-- [Flaimo](../kibo/Flaimo.md) — shiny factor pool
 - [Flamme](../kibo/Flamme.md) — shiny factor pool
 - [Flammy](../kibo/Flammy.md) — shiny factor pool
 - [Flamoo](../kibo/Flamoo.md) — shiny factor pool
-- [Flattail](../kibo/Flattail.md) — shiny factor pool
+- [Floratail](../kibo/Floratail.md) — shiny factor pool
 - [Flufous](../kibo/Flufous.md) — shiny factor pool
 - [Flyly](../kibo/Flyly.md) — shiny factor pool
 - [Foley](../kibo/Foley.md) — shiny factor pool
 - [Folrog](../kibo/Folrog.md) — shiny factor pool
 - [Foundy](../kibo/Foundy.md) — shiny factor pool
 - [Frau](../kibo/Frau.md) — shiny factor pool
+- [Froglee](../kibo/Froglee.md) — shiny factor pool
 - [Frogremi](../kibo/Frogremi.md) — shiny factor pool
-- [Frogure](../kibo/Frogure.md) — shiny factor pool
 - [Frozest](../kibo/Frozest.md) — shiny factor pool
 - [Fulief](../kibo/Fulief.md) — shiny factor pool
 - [Fumo](../kibo/Fumo.md) — shiny factor pool
@@ -147,7 +148,6 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
 - [King Raga](../kibo/King_Raga.md) — shiny factor pool
 - [Kinoka](../kibo/Kinoka.md) — shiny factor pool
 - [Kirami](../kibo/Kirami.md) — shiny factor pool
-- [Kronek](../kibo/Kronek.md) — shiny factor pool
 - [Kuku](../kibo/Kuku.md) — shiny factor pool
 - [Kukul](../kibo/Kukul.md) — shiny factor pool
 - [Kukulk](../kibo/Kukulk.md) — shiny factor pool
@@ -167,7 +167,7 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
 - [Mimic](../kibo/Mimic.md) — shiny factor pool
 - [Mokoon](../kibo/Mokoon.md) — shiny factor pool
 - [Monya](../kibo/Monya.md) — shiny factor pool
-- [Nebulion](../kibo/Nebulion.md) — shiny factor pool
+- [Nebula Eon](../kibo/Nebula_Eon.md) — shiny factor pool
 - [Nightmit](../kibo/Nightmit.md) — shiny factor pool
 - [Niybat](../kibo/Niybat.md) — shiny factor pool
 - [Notepole](../kibo/Notepole.md) — shiny factor pool
@@ -179,7 +179,6 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
 - [Radiva](../kibo/Radiva.md) — shiny factor pool
 - [Rafau](../kibo/Rafau.md) — shiny factor pool
 - [Rageshark](../kibo/Rageshark.md) — shiny factor pool
-- [Raikaumo](../kibo/Raikaumo.md) — shiny factor pool
 - [Raithump](../kibo/Raithump.md) — shiny factor pool
 - [Reemo](../kibo/Reemo.md) — shiny factor pool
 - [Reidos](../kibo/Reidos.md) — shiny factor pool
@@ -204,7 +203,8 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
 - [Snowpup](../kibo/Snowpup.md) — shiny factor pool
 - [Staray](../kibo/Staray.md) — shiny factor pool
 - [Starmy](../kibo/Starmy.md) — shiny factor pool
-- [Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md) — shiny factor pool
+- [Starmy of the Falling Light](../kibo/Starmy_of_the_Falling_Light.md) — shiny factor pool
+- [Striyak](../kibo/Striyak.md) — shiny factor pool
 - [Sweega](../kibo/Sweega.md) — shiny factor pool
 - [Tana](../kibo/Tana.md) — shiny factor pool
 - [Tangtang](../kibo/Tangtang.md) — shiny factor pool

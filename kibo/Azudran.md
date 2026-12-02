@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500026.png" width="256" alt="Azudran">
 
-JP アズドラーン · id `500026` · element Water Attribute, Wood Attribute · tier 6 · race Special Lifeforms · role Burst
+JP アズドラーン · id `500026` · element Water, Wood · tier 6 · race Special Lifeforms · role Burst
 
 > Azudran is an ethereal, graceful dragon with close ties to the Forest Elf people. Its dragon blood inspires instinctive awe in Kibo and even in some of the sapient peoples who encounter it.
 
@@ -43,7 +43,7 @@ Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III, [Wa
 
 <img src="../img/skill/tex_icon_petskill_500026_02_6.png" width="48" alt="">
 
-id `50002616` · JP 碧霊の奔流 · internal 碧灵激流 · element Water Attribute
+id `50002616` · JP 碧霊の奔流 · internal 碧灵激流 · element Water
 
 Hits enemies multiple times for Water DMG. Gains Break Efficiency while this Kibo's HP is high.
 
@@ -268,7 +268,7 @@ Hits enemies multiple times for Water DMG. Gains Break Efficiency while this Kib
 
 <img src="../img/skill/tex_icon_PetSkillPool_502074_6.png" width="48" alt="">
 
-id `502074` · JP 水柱連環 · internal 连环水柱 · element Water Attribute
+id `502074` · JP 水柱連環 · internal 连环水柱 · element Water
 
 Repeatedly raises Water Pillars near enemies for a short time, dealing Water DMG.
 
@@ -319,7 +319,7 @@ Repeatedly raises Water Pillars near enemies for a short time, dealing Water DMG
 
 <img src="../img/skill/tex_icon_PetSkillPool_502032_6.png" width="48" alt="">
 
-id `502032` · JP 水弾速射 · internal 水弹速射 · element Water Attribute
+id `502032` · JP 水弾速射 · internal 水弹速射 · element Water
 
 Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 
@@ -378,7 +378,7 @@ Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50002612` · JP アズドラーンの尻尾なぎ払い · internal 灵龙扫尾 · element Water Attribute
+id `50002612` · JP アズドラーンの尻尾なぎ払い · internal 灵龙扫尾 · element Water
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -437,7 +437,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50002606_6.png" width="48" alt="">
 
-id `50002606` · JP 激流連珠 · internal 激流连珠 · element Water Attribute
+id `50002606` · JP 激流連珠 · internal 激流连珠 · element Water
 
 Fires 15 water balls at the target, dealing {0} of ATK as Water DMG per 1 ball.
 
@@ -500,7 +500,7 @@ Fires 15 water balls at the target, dealing {0} of ATK as Water DMG per 1 ball.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water
 
 Water Element Puzzle Skill
 
@@ -563,7 +563,7 @@ id `700302`
 
 ### 木-解密技能 — slot 507
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

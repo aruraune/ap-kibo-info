@@ -1,16 +1,16 @@
-# Frogure
+# Froglee
 
-<img src="../img/kibo/500369.png" width="256" alt="Frogure">
+<img src="../img/kibo/500369.png" width="256" alt="Froglee">
 
 JP フログーレ · id `500369` · element Wind, Lightning · tier 4 · race Unique, Molt · role Support
 
-> Cheerful and optimistic, Frogure is friendly toward any creature that loves music. Whenever someone feels down or it senses troubled feelings, Frogure plays music to try to cheer them up.
+> Cheerful and optimistic, Froglee is friendly toward any creature that loves music. Whenever someone feels down or it senses troubled feelings, Froglee plays music to try to cheer them up.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Frogure.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Froglee.md)
 
 ## Evolution
 
-| <img src="../img/kibo/500368.png" width="96" alt=""><br>[Notepole](../kibo/Notepole.md) | → Lv40 | <img src="../img/kibo/500369.png" width="96" alt=""><br>**Frogure** | → Lv60 | <img src="../img/kibo/500370.png" width="96" alt=""><br>[Frogremi](../kibo/Frogremi.md) |
+| <img src="../img/kibo/500368.png" width="96" alt=""><br>[Notepole](../kibo/Notepole.md) | → Lv40 | <img src="../img/kibo/500369.png" width="96" alt=""><br>**Froglee** | → Lv60 | <img src="../img/kibo/500370.png" width="96" alt=""><br>[Frogremi](../kibo/Frogremi.md) |
 |---|---|---|---|---|
 
 ## Farm jobs
@@ -328,7 +328,7 @@ Calls down lightning, dealing Lightning DMG to enemies in range.
 
 ## Co-op Attack
 
-### Frogure's Leap — Co-op Attack
+### Froglee's Leap — Co-op Attack
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_7.png" width="48" alt="">
 

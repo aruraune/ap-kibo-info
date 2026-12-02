@@ -63,14 +63,14 @@ Increases all allies' ATK by 2%, CRIT Rate by 2%, and CRIT DMG by 3%.
 
 ## Kibo that list it
 
-- [Flattail](../kibo/Flattail.md) — innate factor pool
+- [Corovulpe](../kibo/Corovulpe.md) — innate factor pool
+- [Floratail](../kibo/Floratail.md) — innate factor pool
 - [Fulief](../kibo/Fulief.md) — innate factor pool
 - [Fumo](../kibo/Fumo.md) — innate factor pool
 - [Furnefi](../kibo/Furnefi.md) — innate factor pool
 - [Gadori](../kibo/Gadori.md) — innate factor pool
 - [Gayak](../kibo/Gayak.md) — innate factor pool
 - [Kinoka](../kibo/Kinoka.md) — innate factor pool
-- [Kronek](../kibo/Kronek.md) — innate factor pool
 - [Larappo](../kibo/Larappo.md) — innate factor pool
 - [Larati](../kibo/Larati.md) — innate factor pool
 - [Leafox](../kibo/Leafox.md) — innate factor pool

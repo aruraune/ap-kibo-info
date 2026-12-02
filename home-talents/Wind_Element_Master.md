@@ -1,4 +1,4 @@
-# Wind Element Expert
+# Wind Element Master
 
 [← home talents](README.md) · [farm jobs](../farm/README.md)
 

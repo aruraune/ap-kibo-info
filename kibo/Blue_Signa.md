@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500187.png" width="256" alt="Blue Signa">
 
-JP ブルーシィグナ · id `500187` · element Water Attribute · tier 5 · race Unique, Feather · role Burst
+JP ブルーシィグナ · id `500187` · element Water · tier 5 · race Unique, Feather · role Burst
 
 Variant name: Variant Blue Signa
 
@@ -65,7 +65,7 @@ Home talents: [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
 
 <img src="../img/skill/tex_icon_petskill_500186_02_6.png" width="48" alt="">
 
-id `50018702` · JP 羽舞の旋撃 · internal 羽舞旋击 · element Water Attribute
+id `50018702` · JP 羽舞の旋撃 · internal 羽舞旋击 · element Water
 
 Increases this Kibo's Break Efficiency and attacks the enemy, dealing Water DMG.
 
@@ -272,7 +272,7 @@ Increases this Kibo's Break Efficiency and attacks the enemy, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_PetSkillPool_502103_6.png" width="48" alt="">
 
-id `502103` · JP バブル雷陣 · internal 泡泡雷阵 · element Water Attribute
+id `502103` · JP バブル雷陣 · internal 泡泡雷阵 · element Water
 
 Spawns several bubbles near enemies for a short time. They explode on hit, dealing Water DMG and reducing ATK.
 
@@ -336,7 +336,7 @@ Spawns several bubbles near enemies for a short time. They explode on hit, deali
 
 <img src="../img/skill/tex_icon_PetSkillPool_502052_6.png" width="48" alt="">
 
-id `502051` · JP 水流激射 · internal 激射水流 · element Water Attribute
+id `502051` · JP 水流激射 · internal 激射水流 · element Water
 
 Fires a powerful jet of water ahead, dealing Water DMG.
 
@@ -389,7 +389,7 @@ Fires a powerful jet of water ahead, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50018704` · JP ブルーシィグナの断水刃 · internal 蓝羽断水 · element Water Attribute
+id `50018704` · JP ブルーシィグナの断水刃 · internal 蓝羽断水 · element Water
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -442,7 +442,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water
 
 Water Element Puzzle Skill
 

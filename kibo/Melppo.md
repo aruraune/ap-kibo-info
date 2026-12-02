@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500157.png" width="256" alt="Melppo">
 
-JP メルッポ · id `500157` · element Fire Attribute · tier 3 · race Unique, Feather · role Attack
+JP メルッポ · id `500157` · element Fire · tier 3 · race Unique, Feather · role Attack
 
 Variant name: Variant Melppo
 
@@ -71,7 +71,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500158_02_1.png" width="48" alt="">
 
-id `50015702` · JP 烈火の旋風 · internal 焰火旋风 · element Fire Attribute
+id `50015702` · JP 烈火の旋風 · internal 焰火旋风 · element Fire
 
 Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
 
@@ -246,7 +246,7 @@ Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
 
 <img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
-id `501005` · JP 飛散する火球 · internal 飞溅火球 · element Fire Attribute
+id `501005` · JP 飛散する火球 · internal 飞溅火球 · element Fire
 
 Fires 1 large Fireball from above at the target location. On impact, it scatters 3 small Fireballs backward, dealing Fire DMG.
 
@@ -421,7 +421,7 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50015704` · JP メルッポの散弾 · internal 焰火散射 · element Fire Attribute
+id `50015704` · JP メルッポの散弾 · internal 焰火散射 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -478,7 +478,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

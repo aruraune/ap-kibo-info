@@ -64,7 +64,6 @@ Increases this Kibo's Earth DMG by 15%.
 - [Magmalos](../kibo/Magmalos.md) — recommended
 - [Nightmit](../kibo/Nightmit.md) — recommended
 - [Ponylo](../kibo/Ponylo.md) — recommended
-- [Raikaumo](../kibo/Raikaumo.md) — recommended
 - [Raithump](../kibo/Raithump.md) — recommended
 - [Roccolo](../kibo/Roccolo.md) — recommended
 - [Rubeetle](../kibo/Rubeetle.md) — recommended
@@ -74,4 +73,5 @@ Increases this Kibo's Earth DMG by 15%.
 - [Scareclaw](../kibo/Scareclaw.md) — recommended
 - [Senzaro](../kibo/Senzaro.md) — recommended
 - [Shwoof](../kibo/Shwoof.md) — recommended
+- [Striyak](../kibo/Striyak.md) — recommended
 - [Trimanda](../kibo/Trimanda.md) — recommended

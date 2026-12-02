@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500083.png" width="256" alt="Grago">
 
-JP グラゴ · id `500083` · element Fire Attribute, Earth · tier 4 · race Unique, Beast · role Support
+JP グラゴ · id `500083` · element Fire, Earth · tier 4 · race Unique, Beast · role Support
 
 > This Kibo's skin is covered by a suit of armor. Its vacant gaze makes it easy to underestimate. Yet its unassuming nature and solid shell, along with the occasional burst of flame between its bony plates to scare off enemies, have earned it a secure place in its ecosystem.
 
@@ -56,7 +56,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500083_02_1.png" width="48" alt="">
 
-id `50008303` · JP 炎の躍撃 · internal 火热跃击 · element Fire Attribute
+id `50008303` · JP 炎の躍撃 · internal 火热跃击 · element Fire
 
 Attacks enemies for Fire DMG and increases all allies' DEF.
 
@@ -186,7 +186,7 @@ Attacks enemies for Fire DMG and increases all allies' DEF.
 
 <img src="../img/skill/tex_icon_PetSkillPool_501021_1.png" width="48" alt="">
 
-id `501021` · JP 火柱噴射 · internal 火柱喷射 · element Fire Attribute
+id `501021` · JP 火柱噴射 · internal 火柱喷射 · element Fire
 
 Raises 1 Flame Pillar at the target location, dealing Fire DMG.
 
@@ -302,7 +302,7 @@ Uses Rock Pillar Thrust, dealing Earth DMG to enemies in range.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50008304` · JP グラゴの体当たり · internal 滚地撞击 · element Fire Attribute
+id `50008304` · JP グラゴの体当たり · internal 滚地撞击 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -353,7 +353,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

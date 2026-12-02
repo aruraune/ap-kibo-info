@@ -1,6 +1,6 @@
 # Tsurnefi — Kibo Arena
 
-JP ツルネフィ · id `500048` · element Wood Attribute · tier 2 · race Fantasy, Spirit · role Healing
+JP ツルネフィ · id `500048` · element Wood · tier 2 · race Fantasy, Spirit · role Healing
 
 [← Tsurnefi](../kibo/Tsurnefi.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP ツルネフィ · id `500048` · element Wood Attribute · tier 2 · race Fa
 
 <img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
-id `5050013` · JP 飛刃 · internal 飞叶 · element Wood Attribute
+id `5050013` · JP 飛刃 · internal 飞叶 · element Wood
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
@@ -43,7 +43,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
+id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood
 
 Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
@@ -89,7 +89,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 <img src="../img/skill/tex_icon_petskill_500048_02_4.png" width="48" alt="">
 
-id `50004806` · JP ツルネフィの残響 · internal 蔓音回响 · element Wood Attribute
+id `50004806` · JP ツルネフィの残響 · internal 蔓音回响 · element Wood
 
 Grants allied Kibo on the field an effect that restores their this Kibo's Energy every 1s while waiting to be deployed. Stacks. Then changes the weather to "Breath of the Forest". "Breath of the Forest": Increases Wood DMG dealt by all Kibo and continuously restores their HP.
 

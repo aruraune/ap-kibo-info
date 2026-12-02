@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500313.png" width="256" alt="Downybrinny">
 
-JP モフリーネ · id `500313` · element Light, Fire Attribute · tier 9 · race Unique, Beast · role Support
+JP モフリーネ · id `500313` · element Light, Fire · tier 9 · race Unique, Beast · role Support
 
 Variant name: Variant Downybrinny
 
@@ -568,7 +568,7 @@ id `700308`
 
 ### 火-解密技能 — slot 507
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

@@ -1,6 +1,6 @@
 # Kuku — Kibo Arena
 
-JP クック · id `500304` · element Wind, Water Attribute · tier 6 · race Unique, Feather · role Attack
+JP クック · id `500304` · element Wind, Water · tier 6 · race Unique, Feather · role Attack
 
 [← Kuku](../kibo/Kuku.md) · [arena index](README.md)
 

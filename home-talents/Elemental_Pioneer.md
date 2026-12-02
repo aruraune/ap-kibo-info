@@ -36,7 +36,7 @@ JP 元素パイオニア · group `300501` · job [Element](../farm/README.md#el
 - [Jadeion](../kibo/Jadeion.md#farm-jobs) — I–III
 - [Larappo](../kibo/Larappo.md#farm-jobs) — I–III
 - [Larati](../kibo/Larati.md#farm-jobs) — I–III
-- [Nebulion](../kibo/Nebulion.md#farm-jobs) — I–III
+- [Nebula Eon](../kibo/Nebula_Eon.md#farm-jobs) — I–III
 - [Nightmit](../kibo/Nightmit.md#farm-jobs) — I–III
 - [Pamora](../kibo/Pamora.md#farm-jobs) — I–III
 - [Radiva](../kibo/Radiva.md#farm-jobs) — I–III

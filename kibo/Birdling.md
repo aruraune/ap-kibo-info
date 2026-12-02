@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500023.png" width="256" alt="Birdling">
 
-JP キャベッコ · id `500023` · element Wood Attribute · tier 3 · race Unique, Feather · role Attack
+JP キャベッコ · id `500023` · element Wood · tier 3 · race Unique, Feather · role Attack
 
 Variant name: Variant Birdling
 
@@ -69,7 +69,7 @@ Home talents: [Hunting Pioneer](../home-talents/Hunting_Pioneer.md) I–III, [Ha
 
 <img src="../img/skill/tex_icon_petskill_500024_01_4.png" width="48" alt="">
 
-id `50002304` · JP マッシュ · internal 扑通变菜 · element Wood Attribute
+id `50002304` · JP マッシュ · internal 扑通变菜 · element Wood
 
 Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 
@@ -202,7 +202,7 @@ Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 
 <img src="../img/skill/tex_icon_petskill_505009_4.png" width="48" alt="">
 
-id `505112` · JP 浮遊連弾 · internal 浮游连弹 · element Wood Attribute
+id `505112` · JP 浮遊連弾 · internal 浮游连弹 · element Wood
 
 Fires multiple energy missiles in succession, dealing Wood DMG to enemies. On the 5th attack, fires 1 additional giant energy missile.
 
@@ -290,7 +290,7 @@ Fires multiple energy missiles in succession, dealing Wood DMG to enemies. On th
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50002305` · JP キャベッコの突撃 · internal 苗苗冲击 · element Wood Attribute
+id `50002305` · JP キャベッコの突撃 · internal 苗苗冲击 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -343,7 +343,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50029805_4.png" width="48" alt="">
 
-id `50002307` · JP 小型ヘリバード · internal 坐骑技能 · element Wood Attribute
+id `50002307` · JP 小型ヘリバード · internal 坐骑技能 · element Wood
 
 Flaps hard to rise a short distance straight up.
 
@@ -368,7 +368,7 @@ Flaps hard to rise a short distance straight up.
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

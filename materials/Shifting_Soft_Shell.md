@@ -17,8 +17,8 @@ JP 転変の軟殻 · item `302015`
 | <img src="../img/kibo/500140.png" width="64" alt=""> | [Crimzol](../kibo/Crimzol.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500070.png" width="64" alt=""> | [Electrocutter](../kibo/Electrocutter.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500096.png" width="64" alt=""> | [Folrog](../kibo/Folrog.md#ranch-materials) | 1 | 12 min | 5 |
+| <img src="../img/kibo/500369.png" width="64" alt=""> | [Froglee](../kibo/Froglee.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500370.png" width="64" alt=""> | [Frogremi](../kibo/Frogremi.md#ranch-materials) | 1 | 12 min | 5 |
-| <img src="../img/kibo/500369.png" width="64" alt=""> | [Frogure](../kibo/Frogure.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500139.png" width="64" alt=""> | [Rubeetle](../kibo/Rubeetle.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500095.png" width="64" alt=""> | [Drogeco](../kibo/Drogeco.md#ranch-materials) | 1 | 18 min | 3.33 |
 | <img src="../img/kibo/500069.png" width="64" alt=""> | [Electrily](../kibo/Electrily.md#ranch-materials) | 1 | 18 min | 3.33 |

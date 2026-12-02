@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500139.png" width="256" alt="Rubeetle">
 
-JP ルビートル · id `500139` · element Fire Attribute, Earth · tier 4 · race Unique, Molt · role Support
+JP ルビートル · id `500139` · element Fire, Earth · tier 4 · race Unique, Molt · role Support
 
 > Rubeetle store Fire Star Vessel energy in gemstones, giving them a warm, prickly feel to the touch. They are highly sensitive to gemstones in ore veins. If you mine a vein and find holes in it, a Rubeetle almost certainly made them.
 
@@ -61,7 +61,7 @@ Home talents: [Mining Pioneer](../home-talents/Mining_Pioneer.md) I–III, [Inna
 
 <img src="../img/skill/tex_icon_petskill_500140_01_1.png" width="48" alt="">
 
-id `50013901` · JP 赤晶弾 · internal 赤晶飞射 · element Fire Attribute
+id `50013901` · JP 赤晶弾 · internal 赤晶飞射 · element Fire
 
 Attacks enemies, dealing Fire DMG and increasing Fire allies' EX Power. Also grants all allies 1 Fire Mark.
 
@@ -237,7 +237,7 @@ Attacks enemies, dealing Fire DMG and increasing Fire allies' EX Power. Also gra
 
 <img src="../img/skill/tex_icon_petskill_500766_02_1.png" width="48" alt="">
 
-id `501041` · JP 火炎掃射 · internal 火焰扫射 · element Fire Attribute
+id `501041` · JP 火炎掃射 · internal 火焰扫射 · element Fire
 
 Sweeps flames back and forth across a rectangular area ahead, dealing Fire DMG.
 
@@ -366,7 +366,7 @@ Summons 3 falling rocks above the target location, dealing Earth DMG to enemies.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50013904` · JP ルビートルの猛進 · internal 赤晶猛冲 · element Fire Attribute
+id `50013904` · JP ルビートルの猛進 · internal 赤晶猛冲 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -417,7 +417,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

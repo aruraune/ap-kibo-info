@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500304.png" width="256" alt="Kuku">
 
-JP クック · id `500304` · element Wind, Water Attribute · tier 6 · race Unique, Feather · role Attack
+JP クック · id `500304` · element Wind, Water · tier 6 · race Unique, Feather · role Attack
 
 Variant name: Variant Kuku
 
@@ -411,7 +411,7 @@ id `700303`
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water
 
 Water Element Puzzle Skill
 

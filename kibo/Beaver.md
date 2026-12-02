@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500261.png" width="256" alt="Beaver">
 
-JP ビリバー · id `500261` · element Water Attribute · tier 5 · race Unique, Beast · role Burst
+JP ビリバー · id `500261` · element Water · tier 5 · race Unique, Beast · role Burst
 
 > Beaver's little head is full of questions. Shy and unsure of its building skills, it always worries that a half-chewed tree will fall on it. That's why it never goes anywhere without a protective shell. Its greatest dream is to build its own dam lodge and sleep soundly in it every night.
 
@@ -10,7 +10,7 @@ JP ビリバー · id `500261` · element Water Attribute · tier 5 · race Uniq
 
 ## Evolution
 
-| <img src="../img/kibo/500261.png" width="96" alt=""><br>**Beaver** | → Lv40 | <img src="../img/kibo/500262.png" width="96" alt=""><br>[Waver](../kibo/Waver.md) | → Lv60 | <img src="../img/kibo/500263.png" width="96" alt=""><br>[Mustiva](../kibo/Mustiva.md) |
+| <img src="../img/kibo/500261.png" width="96" alt=""><br>**Beaver** | → Lv40 | <img src="../img/kibo/500262.png" width="96" alt=""><br>[Beaflow](../kibo/Beaflow.md) | → Lv60 | <img src="../img/kibo/500263.png" width="96" alt=""><br>[Master Beaver](../kibo/Master_Beaver.md) |
 |---|---|---|---|---|
 
 ## Farm jobs
@@ -42,7 +42,7 @@ Home talents: [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
 
 <img src="../img/skill/tex_icon_petskill_500263_02_6.png" width="48" alt="">
 
-id `50026102` · JP 水の一撃 · internal 狸仔击 · element Water Attribute
+id `50026102` · JP 水の一撃 · internal 狸仔击 · element Water
 
 Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple times.
 
@@ -214,7 +214,7 @@ Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple t
 
 <img src="../img/skill/tex_icon_PetSkillPool_502032_6.png" width="48" alt="">
 
-id `502032` · JP 水弾速射 · internal 水弹速射 · element Water Attribute
+id `502032` · JP 水弾速射 · internal 水弹速射 · element Water
 
 Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 
@@ -271,7 +271,7 @@ Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_502017_6.png" width="48" alt="">
 
-id `502091` · JP バブル · internal 水泡 · element Water Attribute
+id `502091` · JP バブル · internal 水泡 · element Water
 
 Fires small bubbles at enemies, dealing Water DMG and reducing enemy ATK.
 
@@ -337,7 +337,7 @@ Fires small bubbles at enemies, dealing Water DMG and reducing enemy ATK.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50026104` · JP ビリバーの水流 · internal 狸仔水流 · element Water Attribute
+id `50026104` · JP ビリバーの水流 · internal 狸仔水流 · element Water
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -390,7 +390,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water
 
 Water Element Puzzle Skill
 

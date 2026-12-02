@@ -170,11 +170,11 @@ Increases this Kibo's All Elemental DMG dealt by 14%.
 - [Breios](../kibo/Breios.md) — fixed trait
 - [Bunbun](../kibo/Bunbun.md) — fixed trait
 - [Chonoko](../kibo/Chonoko.md) — fixed trait
-- [Flaimo](../kibo/Flaimo.md) — fixed trait
+- [Firebull](../kibo/Firebull.md) — fixed trait
 - [Flamme](../kibo/Flamme.md) — fixed trait
 - [Flamoo](../kibo/Flamoo.md) — fixed trait
 - [Igneep](../kibo/Igneep.md) — fixed trait
 - [King Raga](../kibo/King_Raga.md) — fixed trait
-- [Raikaumo](../kibo/Raikaumo.md) — fixed trait
 - [Raithump](../kibo/Raithump.md) — fixed trait
+- [Striyak](../kibo/Striyak.md) — fixed trait
 - [Taurick](../kibo/Taurick.md) — fixed trait

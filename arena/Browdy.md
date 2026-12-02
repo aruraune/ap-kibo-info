@@ -1,6 +1,6 @@
 # Browdy — Kibo Arena
 
-JP ブラウディ · id `500208` · element Wood Attribute · tier 4 · race Unique, Beast · role Support
+JP ブラウディ · id `500208` · element Wood · tier 4 · race Unique, Beast · role Support
 
 [← Browdy](../kibo/Browdy.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP ブラウディ · id `500208` · element Wood Attribute · tier 4 · race Un
 
 <img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
-id `5050013` · JP 飛刃 · internal 飞叶 · element Wood Attribute
+id `5050013` · JP 飛刃 · internal 飞叶 · element Wood
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
@@ -43,7 +43,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
+id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood
 
 Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
@@ -89,7 +89,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 <img src="../img/skill/tex_icon_petskill_500209_01_4.png" width="48" alt="">
 
-id `50020805` · JP 森の檻 · internal 森野囚笼 · element Wood Attribute
+id `50020805` · JP 森の檻 · internal 森野囚笼 · element Wood
 
 Attacks enemies, dealing Wood DMG and inflicting "Bind". "Bind": The target cannot move.
 

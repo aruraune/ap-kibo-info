@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500611.png" width="256" alt="Dreambloom Nine-Tail">
 
-JP 夢華の九尾 · id `500611` · element Fire Attribute, Wind · tier 6 · race Unique, Beast · role Support
+JP 夢華の九尾 · id `500611` · element Fire, Wind · tier 6 · race Unique, Beast · role Support
 
 > Very few Silkbloom Spiritfox evolve into Dreambloom Nine-Tail. It takes years of training, but it also takes a mysterious "Bond." Every tie, feeling, and event in the world is a Chance Encounter that can further the Nine-Tail clan's training. Even after becoming a Dreambloom Nine-Tail and mastering transformation, it never stops forging bonds as part of that training.
 
@@ -42,7 +42,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500611_01_1.png" width="48" alt="">
 
-id `50061101` · JP 緋霞熾炎 · internal 绯霞炽炎 · element Fire Attribute
+id `50061101` · JP 緋霞熾炎 · internal 绯霞炽炎 · element Fire
 
 Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 Fire Mark. "Bond": Increases Fire DMG dealt. "Interwoven Bonds": Gained when "Bond" reaches 9 stacks. Further increases Fire DMG dealt.
 
@@ -370,7 +370,7 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire Attribute
+id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -545,7 +545,7 @@ Fires 1 beam, dealing Wind DMG to each enemy in its path.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50061104` · JP 夢華の九尾の打撃 · internal 九尾击打 · element Fire Attribute
+id `50061104` · JP 夢華の九尾の打撃 · internal 九尾击打 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -602,7 +602,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

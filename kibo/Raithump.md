@@ -10,7 +10,7 @@ JP ライドン · id `500576` · element Lightning, Earth · tier 5 · race Uni
 
 ## Evolution
 
-| <img src="../img/kibo/500576.png" width="96" alt=""><br>**Raithump** | → Lv70, Thunderheart Wood ×1 | <img src="../img/kibo/500082.png" width="96" alt=""><br>[Raikaumo](../kibo/Raikaumo.md) |
+| <img src="../img/kibo/500576.png" width="96" alt=""><br>**Raithump** | → Lv70, Thunderheart Wood ×1 | <img src="../img/kibo/500082.png" width="96" alt=""><br>[Striyak](../kibo/Striyak.md) |
 |---|---|---|
 
 ## Farm jobs

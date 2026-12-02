@@ -45,10 +45,11 @@ Increases this Kibo's CRIT Rate by 13.4%.
 - [Cabbird](../kibo/Cabbird.md) — recommended
 - [Cabbird](../kibo/Cabbird_500298.md) — recommended
 - [Chiko](../kibo/Chiko.md) — recommended
+- [Corovulpe](../kibo/Corovulpe.md) — recommended
 - [Downybrinny](../kibo/Downybrinny.md) — recommended
 - [Dur](../kibo/Dur.md) — recommended
 - [Flammy](../kibo/Flammy.md) — recommended
-- [Flattail](../kibo/Flattail.md) — recommended
+- [Floratail](../kibo/Floratail.md) — recommended
 - [Foley](../kibo/Foley.md) — recommended
 - [Galtigar](../kibo/Galtigar.md) — recommended
 - [Garlicbird](../kibo/Garlicbird.md) — recommended
@@ -60,7 +61,6 @@ Increases this Kibo's CRIT Rate by 13.4%.
 - [Homey](../kibo/Homey.md) — recommended
 - [Inkchalk Haunt](../kibo/Inkchalk_Haunt.md) — recommended
 - [Inky & Chalky](../kibo/Inky__Chalky.md) — recommended
-- [Kronek](../kibo/Kronek.md) — recommended
 - [Kuku](../kibo/Kuku.md) — recommended
 - [Kukul](../kibo/Kukul.md) — recommended
 - [Kukulk](../kibo/Kukulk.md) — recommended
@@ -77,7 +77,7 @@ Increases this Kibo's CRIT Rate by 13.4%.
 - [Melareed](../kibo/Melareed.md) — recommended
 - [Melppo](../kibo/Melppo.md) — recommended
 - [Monya](../kibo/Monya.md) — recommended
-- [Nebulion](../kibo/Nebulion.md) — recommended
+- [Nebula Eon](../kibo/Nebula_Eon.md) — recommended
 - [Niybat](../kibo/Niybat.md) — recommended
 - [Pamora](../kibo/Pamora.md) — recommended
 - [Peachy](../kibo/Peachy.md) — recommended
@@ -86,7 +86,6 @@ Increases this Kibo's CRIT Rate by 13.4%.
 - [Phantomfly](../kibo/Phantomfly.md) — recommended
 - [Puffershark](../kibo/Puffershark.md) — recommended
 - [Rageshark](../kibo/Rageshark.md) — recommended
-- [Raikaumo](../kibo/Raikaumo.md) — recommended
 - [Raithump](../kibo/Raithump.md) — recommended
 - [Reidos](../kibo/Reidos.md) — recommended
 - [Royle](../kibo/Royle.md) — recommended
@@ -96,6 +95,7 @@ Increases this Kibo's CRIT Rate by 13.4%.
 - [Shadiva](../kibo/Shadiva.md) — recommended
 - [Shwoof](../kibo/Shwoof.md) — recommended
 - [Snowpup](../kibo/Snowpup.md) — recommended
+- [Striyak](../kibo/Striyak.md) — recommended
 - [Sweega](../kibo/Sweega.md) — recommended
 - [Tana](../kibo/Tana.md) — recommended
 - [Tangtang](../kibo/Tangtang.md) — recommended

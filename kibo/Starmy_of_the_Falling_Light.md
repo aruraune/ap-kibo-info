@@ -1,12 +1,12 @@
-# Starmy of the Perishing Light
+# Starmy of the Falling Light
 
-<img src="../img/kibo/500753.png" width="256" alt="Starmy of the Perishing Light">
+<img src="../img/kibo/500753.png" width="256" alt="Starmy of the Falling Light">
 
-JP 滅びゆく光のスターミィ · id `500753` · element Dark, Fire Attribute · tier 4 · race Unique, Beast · role Support
+JP 滅びゆく光のスターミィ · id `500753` · element Dark, Fire · tier 4 · race Unique, Beast · role Support
 
 > Starmy of the Falling Light grew up alongside Ruby. Ruby took the name from the countless light novels she read. Ruby's Starmy absorbs starlight far more efficiently than an ordinary Starmy, keeping its magic reserves full. It often shines a light on her hands as she works, just as effectively as an ordinary lamp. Ruby and Starmy both enjoy that little exchange: one offering light, the other receiving it.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Starmy_of_the_Perishing_Light.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Starmy_of_the_Falling_Light.md)
 
 ## Farm jobs
 
@@ -640,7 +640,7 @@ Fires 3 small shadow orbs at enemies, dealing Dark DMG.
 
 ## Co-op Attack
 
-### Starmy of the Perishing Light — Co-op Attack
+### Starmy of the Falling Light — Co-op Attack
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_9.png" width="48" alt="">
 
@@ -972,7 +972,7 @@ id `700309`
 
 ### 火-解密技能 — slot 507
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

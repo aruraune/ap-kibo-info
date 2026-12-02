@@ -22,8 +22,8 @@ JP 紡績パイオニア · group `300702` · job [Handiwork](../farm/README.md#
 - [Flufous](../kibo/Flufous.md#farm-jobs) — I–III
 - [Foley](../kibo/Foley.md#farm-jobs) — I–III
 - [Frau](../kibo/Frau.md#farm-jobs) — I–III
+- [Froglee](../kibo/Froglee.md#farm-jobs) — I–III
 - [Frogremi](../kibo/Frogremi.md#farm-jobs) — I–III
-- [Frogure](../kibo/Frogure.md#farm-jobs) — I–III
 - [Fulief](../kibo/Fulief.md#farm-jobs) — I–III
 - [Fumo](../kibo/Fumo.md#farm-jobs) — I–III
 - [Furnefi](../kibo/Furnefi.md#farm-jobs) — I–III

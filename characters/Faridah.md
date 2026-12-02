@@ -1424,7 +1424,7 @@ id `11100161` · JP 飛翔 · internal 星赐
 
 When using a follow-up attack, increases the active character's CRIT DMG by 8% (max 6 stacks, lasts 24s).
 
-*A good hunter never loses sight of their prey.*
+*A good hunter never loses sight of her prey.*
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

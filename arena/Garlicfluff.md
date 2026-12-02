@@ -1,6 +1,6 @@
 # Garlicfluff — Kibo Arena
 
-JP 蒜絨 · id `500896` · element Wood Attribute · tier 3 · race Unique, Feather · role Burst
+JP 蒜絨 · id `500896` · element Wood · tier 3 · race Unique, Feather · role Burst
 
 [← Garlicfluff](../kibo/Garlicfluff.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP 蒜絨 · id `500896` · element Wood Attribute · tier 3 · race Unique, Fea
 
 <img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
-id `5050013` · JP 飛刃 · internal 飞叶 · element Wood Attribute
+id `5050013` · JP 飛刃 · internal 飞叶 · element Wood
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
@@ -43,7 +43,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
+id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood
 
 Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
@@ -89,7 +89,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 <img src="../img/skill/tex_icon_petskill_500897_01_4.png" width="48" alt="">
 
-id `50089610` · JP 大蒜の香り満開 · internal 【擂台】蒜绒-宠物大招 · element Wood Attribute
+id `50089610` · JP 大蒜の香り満開 · internal 【擂台】蒜绒-宠物大招 · element Wood
 
 Charges in the air, then rushes forward, dealing Wood DMG to enemies hit. On hit, leaves acrid smoke that increases the Wood DMG taken by enemies who touch it.
 

@@ -19,10 +19,10 @@ JP 精錬の天性 · group `300302` · job [Kindling](../farm/README.md#kindlin
 - [Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md#farm-jobs) — I–III
 - [Fidro](../kibo/Fidro.md#farm-jobs) — I–III
 - [Fifi](../kibo/Fifi.md#farm-jobs) — I–III
+- [Firebull](../kibo/Firebull.md#farm-jobs) — I–III
 - [Firel](../kibo/Firel.md#farm-jobs) — I–III
 - [Fireraga](../kibo/Fireraga.md#farm-jobs) — I–III
 - [Firock](../kibo/Firock.md#farm-jobs) — I–III
-- [Flaimo](../kibo/Flaimo.md#farm-jobs) — I–III
 - [Flame Raga](../kibo/Flame_Raga.md#farm-jobs) — I–III
 - [Flamme](../kibo/Flamme.md#farm-jobs) — I–III
 - [Flammy](../kibo/Flammy.md#farm-jobs) — I–III
@@ -47,6 +47,6 @@ JP 精錬の天性 · group `300302` · job [Kindling](../farm/README.md#kindlin
 - [Salamand](../kibo/Salamand.md#farm-jobs) — I–III
 - [Scarleck](../kibo/Scarleck.md#farm-jobs) — I–III
 - [Silkbloom Spiritfox](../kibo/Silkbloom_Spiritfox.md#farm-jobs) — I–III
-- [Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md#farm-jobs) — I–III
+- [Starmy of the Falling Light](../kibo/Starmy_of_the_Falling_Light.md#farm-jobs) — I–III
 - [Tangtang](../kibo/Tangtang.md#farm-jobs) — I–III
 - [Taurick](../kibo/Taurick.md#farm-jobs) — I–III

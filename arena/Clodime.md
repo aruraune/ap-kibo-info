@@ -1,6 +1,6 @@
 # Clodime — Kibo Arena
 
-JP クロディーメ · id `500399` · element Water Attribute · tier 5 · race Unique, Beast · role Healing
+JP クロディーメ · id `500399` · element Water · tier 5 · race Unique, Beast · role Healing
 
 [← Clodime](../kibo/Clodime.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP クロディーメ · id `500399` · element Water Attribute · tier 5 · rac
 
 <img src="../img/skill/tex_icon_petskill_502015_6.png" width="48" alt="">
 
-id `5020012` · JP 水弾 · internal 水弹 · element Water Attribute
+id `5020012` · JP 水弾 · internal 水弹 · element Water
 
 Fires a Water Orb at enemies, dealing Water DMG.
 
@@ -37,7 +37,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
+id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water
 
 Fires a large water ball at enemies, dealing Water DMG.
 
@@ -64,7 +64,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_500399_01_6.png" width="48" alt="">
 
-id `50039904` · JP 命育む綿花 · internal 绽源之云 · element Water Attribute
+id `50039904` · JP 命育む綿花 · internal 绽源之云 · element Water
 
 Continuously heals allied Kibo in the area and increases their Healing Received.
 

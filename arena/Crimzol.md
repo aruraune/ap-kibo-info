@@ -1,6 +1,6 @@
 # Crimzol — Kibo Arena
 
-JP クリムゾル · id `500140` · element Fire Attribute, Earth · tier 4 · race Unique, Molt · role Support
+JP クリムゾル · id `500140` · element Fire, Earth · tier 4 · race Unique, Molt · role Support
 
 [← Crimzol](../kibo/Crimzol.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP クリムゾル · id `500140` · element Fire Attribute, Earth · tier 4 · 
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -119,7 +119,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 <img src="../img/skill/tex_icon_petskill_500140_01_1.png" width="48" alt="">
 
-id `50014005` · JP 焔晶爆撃 · internal 炎晶爆袭 · element Fire Attribute
+id `50014005` · JP 焔晶爆撃 · internal 炎晶爆袭 · element Fire
 
 Fires red crystal shards ahead. They explode on landing, dealing Fire DMG. Also reduces own DMG Taken for a short time.
 

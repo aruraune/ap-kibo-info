@@ -47,6 +47,7 @@ Increases this Kibo's Skill Cooldown Efficiency by 10% and Energy Recovery Effic
 - [Almaro](../kibo/Almaro.md) — shiny factor pool
 - [Amalteia](../kibo/Amalteia.md) — shiny factor pool
 - [Azudran](../kibo/Azudran.md) — shiny factor pool
+- [Beaflow](../kibo/Beaflow.md) — shiny factor pool
 - [Beaver](../kibo/Beaver.md) — shiny factor pool
 - [Big Chalky & Inky](../kibo/Big_Chalky__Inky.md) — shiny factor pool
 - [Bluda](../kibo/Bluda.md) — shiny factor pool
@@ -63,6 +64,7 @@ Increases this Kibo's Skill Cooldown Efficiency by 10% and Energy Recovery Effic
 - [Chonoko](../kibo/Chonoko.md) — shiny factor pool
 - [Clodime](../kibo/Clodime.md) — shiny factor pool
 - [Cobaltag](../kibo/Cobaltag.md) — shiny factor pool
+- [Corovulpe](../kibo/Corovulpe.md) — shiny factor pool
 - [Crimzol](../kibo/Crimzol.md) — shiny factor pool
 - [Didi](../kibo/Didi.md) — shiny factor pool
 - [Downybrinny](../kibo/Downybrinny.md) — shiny factor pool
@@ -75,11 +77,11 @@ Increases this Kibo's Skill Cooldown Efficiency by 10% and Energy Recovery Effic
 - [Fireraga](../kibo/Fireraga.md) — shiny factor pool
 - [Firock](../kibo/Firock.md) — shiny factor pool
 - [Flame Raga](../kibo/Flame_Raga.md) — shiny factor pool
-- [Flattail](../kibo/Flattail.md) — shiny factor pool
+- [Floratail](../kibo/Floratail.md) — shiny factor pool
 - [Folrog](../kibo/Folrog.md) — shiny factor pool
 - [Foundy](../kibo/Foundy.md) — shiny factor pool
+- [Froglee](../kibo/Froglee.md) — shiny factor pool
 - [Frogremi](../kibo/Frogremi.md) — shiny factor pool
-- [Frogure](../kibo/Frogure.md) — shiny factor pool
 - [Fulief](../kibo/Fulief.md) — shiny factor pool
 - [Fumo](../kibo/Fumo.md) — shiny factor pool
 - [Furnefi](../kibo/Furnefi.md) — shiny factor pool
@@ -108,18 +110,17 @@ Increases this Kibo's Skill Cooldown Efficiency by 10% and Energy Recovery Effic
 - [King Raga](../kibo/King_Raga.md) — shiny factor pool
 - [Kinoka](../kibo/Kinoka.md) — shiny factor pool
 - [Krisha](../kibo/Krisha.md) — shiny factor pool
-- [Kronek](../kibo/Kronek.md) — shiny factor pool
 - [Larappo](../kibo/Larappo.md) — shiny factor pool
 - [Larati](../kibo/Larati.md) — shiny factor pool
 - [Lazaduna](../kibo/Lazaduna.md) — shiny factor pool
 - [Lazulin](../kibo/Lazulin.md) — shiny factor pool
 - [Leafox](../kibo/Leafox.md) — shiny factor pool
 - [Magmalos](../kibo/Magmalos.md) — shiny factor pool
+- [Master Beaver](../kibo/Master_Beaver.md) — shiny factor pool
 - [Melomey](../kibo/Melomey.md) — shiny factor pool
 - [Mimic](../kibo/Mimic.md) — shiny factor pool
 - [Mokoon](../kibo/Mokoon.md) — shiny factor pool
-- [Mustiva](../kibo/Mustiva.md) — shiny factor pool
-- [Nebulion](../kibo/Nebulion.md) — shiny factor pool
+- [Nebula Eon](../kibo/Nebula_Eon.md) — shiny factor pool
 - [Notepole](../kibo/Notepole.md) — shiny factor pool
 - [Nyahoo](../kibo/Nyahoo.md) — shiny factor pool
 - [Owlnighter](../kibo/Owlnighter.md) — shiny factor pool
@@ -151,7 +152,7 @@ Increases this Kibo's Skill Cooldown Efficiency by 10% and Energy Recovery Effic
 - [Snowbow](../kibo/Snowbow.md) — shiny factor pool
 - [Snowmy](../kibo/Snowmy.md) — shiny factor pool
 - [Speekle](../kibo/Speekle.md) — shiny factor pool
-- [Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md) — shiny factor pool
+- [Starmy of the Falling Light](../kibo/Starmy_of_the_Falling_Light.md) — shiny factor pool
 - [Tempest](../kibo/Tempest.md) — shiny factor pool
 - [Tidalest](../kibo/Tidalest.md) — shiny factor pool
 - [Titterbat](../kibo/Titterbat.md) — shiny factor pool
@@ -160,7 +161,6 @@ Increases this Kibo's Skill Cooldown Efficiency by 10% and Energy Recovery Effic
 - [Tsumo](../kibo/Tsumo.md) — shiny factor pool
 - [Tsurnefi](../kibo/Tsurnefi.md) — shiny factor pool
 - [Tweech](../kibo/Tweech.md) — shiny factor pool
-- [Waver](../kibo/Waver.md) — shiny factor pool
 - [Whoappo](../kibo/Whoappo.md) — shiny factor pool
 - [Windel](../kibo/Windel.md) — shiny factor pool
 - [Windy](../kibo/Windy.md) — shiny factor pool

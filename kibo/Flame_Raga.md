@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500814.png" width="256" alt="Flame Raga">
 
-JP フレイムラーガ · id `500814` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role Burst
+JP フレイムラーガ · id `500814` · element Fire, Earth · tier 5 · race Unique, Beast · role Burst
 
 > It's as intense as a raging fire, as violent as a raging fire, and as dazzling as a raging fire! His entire body was covered in a black-red mane flowing like lava, his fangs sharp like a blazing blade, and in his eyes, the eternal fighting spirit burned eternally—this is Flame Raga. He is the supreme king who governs all Fireraga.
 
@@ -55,7 +55,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500814_01_1.png" width="48" alt="">
 
-id `50081401` · JP 烈焔滾々 · internal 烈焰滚滚 · element Fire Attribute, Earth
+id `50081401` · JP 烈焔滾々 · internal 烈焰滚滚 · element Fire, Earth
 
 Rolls into the enemy, dealing Fire DMG and increasing Break Efficiency against the enemy.
 
@@ -204,7 +204,7 @@ Rolls into the enemy, dealing Fire DMG and increasing Break Efficiency against t
 
 <img src="../img/skill/tex_icon_PetSkillPool_501064_1.png" width="48" alt="">
 
-id `501016` · JP メテオバースト · internal 陨石爆破 · element Fire Attribute
+id `501016` · JP メテオバースト · internal 陨石爆破 · element Fire
 
 Rains meteors near enemies in succession. On landing, they roll forward, then explode, dealing Fire DMG and inflicting "Burn". "Burn": Deals Fire DMG to the target.
 
@@ -391,7 +391,7 @@ Rains meteors near enemies in succession. On landing, they roll forward, then ex
 
 <img src="../img/skill/tex_icon_PetSkillPool_501021_1.png" width="48" alt="">
 
-id `501021` · JP 火柱噴射 · internal 火柱喷射 · element Fire Attribute
+id `501021` · JP 火柱噴射 · internal 火柱喷射 · element Fire
 
 Raises 1 Flame Pillar at the target location, dealing Fire DMG.
 
@@ -450,7 +450,7 @@ Raises 1 Flame Pillar at the target location, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50081403` · JP フレイムラーガの突進 · internal 炎鬃冲撞 · element Fire Attribute, Earth
+id `50081403` · JP フレイムラーガの突進 · internal 炎鬃冲撞 · element Fire, Earth
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -501,7 +501,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

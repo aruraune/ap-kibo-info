@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500058.png" width="256" alt="Salamand">
 
-JP サラマンド · id `500058` · element Fire Attribute · tier 4 · race Unique, Feather · role Attack
+JP サラマンド · id `500058` · element Fire · tier 4 · race Unique, Feather · role Attack
 
 > A member of the ancient "Winged Dragon" Kibo lineage. Clever and perceptive, it favors dry places and tries to drive Water Kibo out of its territory.
 
@@ -56,7 +56,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500058_01_1.png" width="48" alt="">
 
-id `50005801` · JP 焔羽の鋭矢 · internal 焰翎利箭 · element Fire Attribute
+id `50005801` · JP 焔羽の鋭矢 · internal 焰翎利箭 · element Fire
 
 Attacks enemies for Fire DMG. Consumes 1 Fire Mark to deal EX DMG 1 time.
 
@@ -223,7 +223,7 @@ Attacks enemies for Fire DMG. Consumes 1 Fire Mark to deal EX DMG 1 time.
 
 <img src="../img/skill/tex_icon_PetSkillPool_501006_1.png" width="48" alt="">
 
-id `501006` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
+id `501006` · JP 爆裂火球 · internal 爆裂火球 · element Fire
 
 Fires 1 large Fireball from above at the target location. It splits into embers that scatter around the area. They explode after a delay or when an enemy approaches, dealing Fire DMG.
 
@@ -396,7 +396,7 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
 
 <img src="../img/skill/tex_icon_petskill_500766_02_1.png" width="48" alt="">
 
-id `501041` · JP 火炎掃射 · internal 火焰扫射 · element Fire Attribute
+id `501041` · JP 火炎掃射 · internal 火焰扫射 · element Fire
 
 Sweeps flames back and forth across a rectangular area ahead, dealing Fire DMG.
 
@@ -468,7 +468,7 @@ Sweeps flames back and forth across a rectangular area ahead, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50005804` · JP サラマンドの体当たり · internal 焰翎撞击 · element Fire Attribute
+id `50005804` · JP サラマンドの体当たり · internal 焰翎撞击 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -527,7 +527,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50005805_1.png" width="48" alt="">
 
-id `50005805` · JP 爆炎 · internal 宠物坐骑技能 · element Fire Attribute
+id `50005805` · JP 爆炎 · internal 宠物坐骑技能 · element Fire
 
 Fires a large Fireball forward, dealing {0} of ATK as Fire DMG to enemies.
 
@@ -577,7 +577,7 @@ Fires a large Fireball forward, dealing {0} of ATK as Fire DMG to enemies.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500636.png" width="256" alt="Ezio">
 
-JP エツィオ · id `500636` · element Fire Attribute, Earth · tier 0 · race Special Lifeforms · role 
+JP エツィオ · id `500636` · element Fire, Earth · tier 0 · race Special Lifeforms · role 
 
 > The captain of a Red Scorpion squad, known to its members as "Boss." Ezio robs wealthy merchants and uses the stolen money and valuables to help the poorest people, especially children. Ezio wields an explosive pile bunker. A single shot hits one target for heavy damage, but it can't sustain that power. It must be reloaded with powder and given time to cool before it can fire again.
 
@@ -14,7 +14,7 @@ JP エツィオ · id `500636` · element Fire Attribute, Earth · tier 0 · rac
 
 <img src="../img/skill/tex_icon_petskill_500026_02_6.png" width="48" alt="">
 
-id `50026401` · element Water Attribute
+id `50026401` · element Water
 
 *No in-game name or description: the game has no player text for this skill.*
 
@@ -256,7 +256,7 @@ id `50026401` · element Water Attribute
 
 <img src="../img/skill/tex_icon_petskill_502007_6.png" width="48" alt="">
 
-id `502007` · JP バブルアタック · internal 泡泡攻击 · element Water Attribute
+id `502007` · JP バブルアタック · internal 泡泡攻击 · element Water
 
 Fires a bubble at the target, dealing Water DMG.
 
@@ -297,7 +297,7 @@ Fires a bubble at the target, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502003` · JP 水弾ブラスト · internal 爆裂水球 · element Water Attribute
+id `502003` · JP 水弾ブラスト · internal 爆裂水球 · element Water
 
 Fires a homing water orb at the target. It explodes on hit, dealing Water DMG to enemies in range.
 
@@ -363,7 +363,7 @@ Fires a homing water orb at the target. It explodes on hit, dealing Water DMG to
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50026403` · element Water Attribute
+id `50026403` · element Water
 
 *No in-game name or description: the game has no player text for this skill.*
 
@@ -422,7 +422,7 @@ id `50026403` · element Water Attribute
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

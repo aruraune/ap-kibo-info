@@ -1,6 +1,6 @@
 # Vindest — Kibo Arena
 
-JP バインデスト · id `500149` · element Wood Attribute · tier 1 · race Fantasy, Elemental · role Attack
+JP バインデスト · id `500149` · element Wood · tier 1 · race Fantasy, Elemental · role Attack
 
 [← Vindest](../kibo/Vindest.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP バインデスト · id `500149` · element Wood Attribute · tier 1 · race
 
 <img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
-id `5050013` · JP 飛刃 · internal 飞叶 · element Wood Attribute
+id `5050013` · JP 飛刃 · internal 飞叶 · element Wood
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
@@ -43,7 +43,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
+id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood
 
 Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
@@ -89,7 +89,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 <img src="../img/skill/tex_icon_petskill_500149_01_4.png" width="48" alt="">
 
-id `50014905` · JP 繁茂する蔓 · internal 繁生枝蔓 · element Wood Attribute
+id `50014905` · JP 繁茂する蔓 · internal 繁生枝蔓 · element Wood
 
 Attacks enemies, dealing Wood DMG and inflicting "Bind". "Bind": The target cannot move.
 

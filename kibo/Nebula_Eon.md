@@ -1,14 +1,14 @@
-# Nebulion
+# Nebula Eon
 
-<img src="../img/kibo/500220.png" width="256" alt="Nebulion">
+<img src="../img/kibo/500220.png" width="256" alt="Nebula Eon">
 
 JP ネビュリオン · id `500220` · element Dark, Lightning · tier 9 · race Unique, Beast · role Support
 
-Variant name: Variant Nebulion
+Variant name: Variant Nebula Eon
 
 > A rare Kibo whose movements are as mysterious as a ghost's. Its body bears intricate, beautiful patterns that never change. It is said to have a peculiar eye for beauty, preferring curves as smooth and edges as regular as possible.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Nebulion.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Nebula_Eon.md)
 
 ## Farm jobs
 
@@ -269,7 +269,7 @@ Attacks enemies repeatedly, dealing Dark DMG. Also increases Dark allies' ATK an
 
 ## Skills
 
-### Darkness Laser — Skill
+### Dark Laser — Skill
 
 <img src="../img/skill/tex_icon_PetSkillPool_509028_9.png" width="48" alt="">
 
@@ -701,7 +701,7 @@ Fires 4 dark stars at enemies, dealing Dark DMG. Every 3 uses of this skill, sum
 
 ## Co-op Attack
 
-### Nebulion's Crushing Claws — Co-op Attack
+### Nebula Eon's Crushing Claws — Co-op Attack
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_9.png" width="48" alt="">
 

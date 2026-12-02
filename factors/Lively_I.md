@@ -51,9 +51,10 @@ At the start of battle, increases all allies' CRIT Rate by 3% for 10s.
 - [Browdy](../kibo/Browdy.md) — innate factor pool
 - [Chiko](../kibo/Chiko.md) — innate factor pool
 - [Cobaltag](../kibo/Cobaltag.md) — innate factor pool
+- [Corovulpe](../kibo/Corovulpe.md) — innate factor pool
 - [Fidro](../kibo/Fidro.md) — innate factor pool
 - [Firock](../kibo/Firock.md) — innate factor pool
-- [Flattail](../kibo/Flattail.md) — innate factor pool
+- [Floratail](../kibo/Floratail.md) — innate factor pool
 - [Foundy](../kibo/Foundy.md) — innate factor pool
 - [Fulief](../kibo/Fulief.md) — innate factor pool
 - [Fumo](../kibo/Fumo.md) — innate factor pool
@@ -62,7 +63,6 @@ At the start of battle, increases all allies' CRIT Rate by 3% for 10s.
 - [Galtigar](../kibo/Galtigar.md) — innate factor pool
 - [Gayak](../kibo/Gayak.md) — innate factor pool
 - [Kinoka](../kibo/Kinoka.md) — innate factor pool
-- [Kronek](../kibo/Kronek.md) — innate factor pool
 - [Larappo](../kibo/Larappo.md) — innate factor pool
 - [Larati](../kibo/Larati.md) — innate factor pool
 - [Leafox](../kibo/Leafox.md) — innate factor pool

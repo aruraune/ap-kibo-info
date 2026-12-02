@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500004.png" width="256" alt="Tidalest">
 
-JP タイダレスト · id `500004` · element Water Attribute · tier 1 · race Fantasy, Elemental · role Healing
+JP タイダレスト · id `500004` · element Water · tier 1 · race Fantasy, Elemental · role Healing
 
 Variant name: Variant Tidalest
 
@@ -26,7 +26,7 @@ Variant name: Variant Tidalest
 | [Element](../farm/README.md#element) | 15–30 |
 | [Watering](../farm/README.md#watering) | 15–30 |
 
-Home talents: [Water Element Expert](../home-talents/Water_Element_Expert.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
+Home talents: [Water Element Master](../home-talents/Water_Element_Master.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
 
 ### Ranch materials
 
@@ -59,7 +59,7 @@ Home talents: [Water Element Expert](../home-talents/Water_Element_Expert.md) I�
 
 <img src="../img/skill/tex_icon_petskill_500004_02_6.png" width="48" alt="">
 
-id `50000404` · JP 潮汐の波紋 · internal 潮汐涟漪 · element Water Attribute
+id `50000404` · JP 潮汐の波紋 · internal 潮汐涟漪 · element Water
 
 Restores HP to all allies. Water allies gain increased Healing Received. Grants all allies 1 Water Mark.
 
@@ -277,7 +277,7 @@ Restores HP to all allies. Water allies gain increased Healing Received. Grants 
 
 <img src="../img/skill/tex_icon_PetSkillPool_502162_6.png" width="48" alt="">
 
-id `502162` · JP 連発バブル · internal 连射水泡 · element Water Attribute
+id `502162` · JP 連発バブル · internal 连射水泡 · element Water
 
 Fires several small bubbles at enemies, dealing Water DMG and reducing ATK.
 
@@ -341,7 +341,7 @@ Fires several small bubbles at enemies, dealing Water DMG and reducing ATK.
 
 <img src="../img/skill/tex_icon_PetSkillPool_502152_6.png" width="48" alt="">
 
-id `502152` · JP 水弾噴射 · internal 水弹速射 · element Water Attribute
+id `502152` · JP 水弾噴射 · internal 水弹速射 · element Water
 
 Rapidly fires Water Orbs at enemies, dealing Water DMG.
 
@@ -400,7 +400,7 @@ Rapidly fires Water Orbs at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50000417` · JP タイダレストの水球 · internal 汐灵水球 · element Water Attribute
+id `50000417` · JP タイダレストの水球 · internal 汐灵水球 · element Water
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -453,7 +453,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water
 
 Water Element Puzzle Skill
 

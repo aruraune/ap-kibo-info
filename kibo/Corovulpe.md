@@ -1,16 +1,16 @@
-# Kronek
+# Corovulpe
 
-<img src="../img/kibo/500260.png" width="256" alt="Kronek">
+<img src="../img/kibo/500260.png" width="256" alt="Corovulpe">
 
-JP クローネック · id `500260` · element Wood Attribute · tier 5 · race Unique, Beast · role Support
+JP クローネック · id `500260` · element Wood · tier 5 · race Unique, Beast · role Support
 
-> Kronek are graceful and regal. Their glossy horns are a sign of full maturity. They take great pride in them and walk tall, the envy of other Kibo. Kronek form a spiritual connection with plants and can sense when one is about to wither. They use their own power to heal it, just like a kindly forest spirit.
+> Corovulpe are graceful and regal. Their glossy horns are a sign of full maturity. They take great pride in them and walk tall, the envy of other Kibo. Corovulpe form a spiritual connection with plants and can sense when one is about to wither. They use their own power to heal it, just like a kindly forest spirit.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Kronek.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Corovulpe.md)
 
 ## Evolution
 
-| <img src="../img/kibo/500258.png" width="96" alt=""><br>[Leafox](../kibo/Leafox.md) | → Lv40 | <img src="../img/kibo/500259.png" width="96" alt=""><br>[Flattail](../kibo/Flattail.md) | → Lv60 | <img src="../img/kibo/500260.png" width="96" alt=""><br>**Kronek** |
+| <img src="../img/kibo/500258.png" width="96" alt=""><br>[Leafox](../kibo/Leafox.md) | → Lv40 | <img src="../img/kibo/500259.png" width="96" alt=""><br>[Floratail](../kibo/Floratail.md) | → Lv60 | <img src="../img/kibo/500260.png" width="96" alt=""><br>**Corovulpe** |
 |---|---|---|---|---|
 
 ## Farm jobs
@@ -42,7 +42,7 @@ Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
 
 <img src="../img/skill/tex_icon_petskill_500260_01_4.png" width="48" alt="">
 
-id `50026001` · JP 万緑の息吹 · internal 萝冠之息 · element Wood Attribute
+id `50026001` · JP 万緑の息吹 · internal 萝冠之息 · element Wood
 
 Deals Wood DMG to nearby enemies and increases all allies' CRIT Rate. Also grants all allies 1 Wood Mark.
 
@@ -226,7 +226,7 @@ Deals Wood DMG to nearby enemies and increases all allies' CRIT Rate. Also grant
 
 <img src="../img/skill/tex_icon_PetSkillPool_505133_4.png" width="48" alt="">
 
-id `505133` · JP 烈日レーザー · internal 烈阳射线 · element Wood Attribute
+id `505133` · JP 烈日レーザー · internal 烈阳射线 · element Wood
 
 Builds up power and fires a strong beam forward, dealing continuous Wood DMG to enemies.
 
@@ -283,7 +283,7 @@ Builds up power and fires a strong beam forward, dealing continuous Wood DMG to 
 
 <img src="../img/skill/tex_icon_petskill_505004_4.png" width="48" alt="">
 
-id `505031` · JP 種バースト · internal 种子连射 · element Wood Attribute
+id `505031` · JP 種バースト · internal 种子连射 · element Wood
 
 Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
@@ -338,11 +338,11 @@ Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
 ## Co-op Attack
 
-### Kronek's Tail Sweep — Co-op Attack
+### Corovulpe's Tail Sweep — Co-op Attack
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50026004` · JP クローネックの尻尾なぎ払い · internal 萝冠扫尾 · element Wood Attribute
+id `50026004` · JP クローネックの尻尾なぎ払い · internal 萝冠扫尾 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -401,7 +401,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50026005_4.png" width="48" alt="">
 
-id `50026005` · JP 翠尾の回旋 · internal 萝冠灵狐-坐骑技能 · element Wood Attribute
+id `50026005` · JP 翠尾の回旋 · internal 萝冠灵狐-坐骑技能 · element Wood
 
 Swings its tail in place, dealing {0} of ATK as Wood DMG to enemies. Deals 3600 DMG to trees.
 
@@ -458,7 +458,7 @@ Swings its tail in place, dealing {0} of ATK as Wood DMG to enemies. Deals 3600 
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

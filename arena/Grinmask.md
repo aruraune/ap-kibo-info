@@ -1,6 +1,6 @@
 # Grinmask — Kibo Arena
 
-JP 笑般若 · id `500319` · element Dark, Fire Attribute · tier 5 · race Fantasy, Spirit · role Attack
+JP 笑般若 · id `500319` · element Dark, Fire · tier 5 · race Fantasy, Spirit · role Attack
 
 [← Grinmask](../kibo/Grinmask.md) · [arena index](README.md)
 
@@ -37,7 +37,7 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 
 <img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
-id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
+id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire
 
 Fires a large Fireball at enemies, dealing Fire DMG.
 

@@ -19,7 +19,7 @@ JP ジェイディオン · id `500871` · element Ice · tier 8 · race Unique,
 | [Watering](../farm/README.md#watering) | 10–70 |
 | [Element](../farm/README.md#element) | 10–70 |
 
-Home talents: [Ice Element Expert](../home-talents/Ice_Element_Expert.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
+Home talents: [Ice Element Master](../home-talents/Ice_Element_Master.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
 
 ### Ranch materials
 

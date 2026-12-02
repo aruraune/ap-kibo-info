@@ -1,6 +1,6 @@
 # Downybrinny — Kibo Arena
 
-JP モフリーネ · id `500313` · element Light, Fire Attribute · tier 9 · race Unique, Beast · role Support
+JP モフリーネ · id `500313` · element Light, Fire · tier 9 · race Unique, Beast · role Support
 
 [← Downybrinny](../kibo/Downybrinny.md) · [arena index](README.md)
 
@@ -37,7 +37,7 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 
 <img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
-id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
+id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire
 
 Fires a large Fireball at enemies, dealing Fire DMG.
 

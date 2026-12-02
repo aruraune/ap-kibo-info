@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500752.png" width="256" alt="Kaea">
 
-JP カエア · id `500752` · element Water Attribute · tier 5 · race Unique, Beast · role Support
+JP カエア · id `500752` · element Water · tier 5 · race Unique, Beast · role Support
 
 > Kaea was born on a farm outside Fleece. While still little, Kaea was taken in by the former director of Carnon Sanatorium, who placed the young Kibo in Anais's care. Over time, Kaea grew into a dependable Star Link companion, helping Anais treat patients and ease their families' worries. Anais made the medical bag Kaea carries, and whenever Anais needs help, Kaea is the first to rush to her side. Sometimes Anais feels that Kaea protects her just as much as she protects Kaea.
 
@@ -41,7 +41,7 @@ Home talents: [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
 
 <img src="../img/skill/tex_icon_petskill_500752_01_6.png" width="48" alt="">
 
-id `50075201` · JP 虹の雨 · internal 彩虹之雨 · element Water Attribute
+id `50075201` · JP 虹の雨 · internal 彩虹之雨 · element Water
 
 Summons a field that increases DEF and Healing Received for allies inside.
 
@@ -198,7 +198,7 @@ Summons a field that increases DEF and Healing Received for allies inside.
 
 <img src="../img/skill/tex_icon_petskill_502010_6.png" width="48" alt="">
 
-id `502013` · JP 水弾発射 · internal 弹射水弹 · element Water Attribute
+id `502013` · JP 水弾発射 · internal 弹射水弹 · element Water
 
 Fires a large bouncing Water Orb at enemies. It splashes and rebounds on hitting the ground, dealing Water DMG.
 
@@ -274,11 +274,11 @@ Fires a large bouncing Water Orb at enemies. It splashes and rebounds on hitting
 
   </details>
 
-### Healing Bubble — Skill
+### Healing Bubbles — Skill
 
 <img src="../img/skill/tex_icon_petskill_502019_6.png" width="48" alt="">
 
-id `502112` · JP 治癒バブル · internal 治愈泡泡 · element Water Attribute
+id `502112` · JP 治癒バブル · internal 治愈泡泡 · element Water
 
 Fires healing bubbles at allies, restoring their HP.
 
@@ -331,7 +331,7 @@ Fires healing bubbles at allies, restoring their HP.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50075203` · JP カエアの突進 · internal 盖娅冲撞 · element Water Attribute
+id `50075203` · JP カエアの突進 · internal 盖娅冲撞 · element Water
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -390,7 +390,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50075204_6.png" width="48" alt="">
 
-id `50075205` · JP 潮雨の祝福 · internal 盖娅-坐骑技能 · element Water Attribute
+id `50075205` · JP 潮雨の祝福 · internal 盖娅-坐骑技能 · element Water
 
 Dismounts on activation and flies up into the sky to rain down a blessing. Increases DEF by {0} and Healing Received by {1} for allies in the area. Adds {2} to the bonuses for every 1000 base Max HP this Kibo has, up to {3}, for 10s.
 
@@ -510,7 +510,7 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Incre
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water
 
 Water Element Puzzle Skill
 

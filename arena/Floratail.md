@@ -1,8 +1,8 @@
-# Kronek — Kibo Arena
+# Floratail — Kibo Arena
 
-JP クローネック · id `500260` · element Wood Attribute · tier 5 · race Unique, Beast · role Support
+JP フラテール · id `500259` · element Wood · tier 5 · race Unique, Beast · role Support
 
-[← Kronek](../kibo/Kronek.md) · [arena index](README.md)
+[← Floratail](../kibo/Floratail.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 
@@ -10,7 +10,7 @@ JP クローネック · id `500260` · element Wood Attribute · tier 5 · race
 
 <img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
-id `5050013` · JP 飛刃 · internal 飞叶 · element Wood Attribute
+id `5050013` · JP 飛刃 · internal 飞叶 · element Wood
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
@@ -43,7 +43,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
+id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood
 
 Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
@@ -85,26 +85,26 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 </details>
 
-## Breath of the Deep Green — Arena Special Skill
+## Breath of Young Leaves — Arena Special Skill
 
 <img src="../img/skill/tex_icon_petskill_500260_01_4.png" width="48" alt="">
 
-id `50026056` · JP 万緑の息吹 · internal 萝冠之息 · element Wood Attribute
+id `50025905` · JP 若葉の息吹 · internal 蓬尾之息 · element Wood
 
-Creates a beam of Wood energy at the target location, dealing Wood DMG to nearby enemies. Each of the first 4 times a Kibo Special Skill is used, increases this skill's DMG, area, and number of hits.
+Creates a beam of Wood energy at the target location, dealing Wood DMG to nearby enemies. Each of the first 2 times a Kibo Special Skill is used, increases this skill's DMG, area, and number of hits.
 
-> Creates a beam of Wood energy at the target location, dealing Wood DMG equal to 290% of ATK to nearby enemies. After each of the first 4 uses of a Kibo Special Skill, this skill deals 25% more DMG, covers a wider area, and hits more times.
+> Creates a beam of Wood energy at the target location, dealing Wood DMG equal to 260% of ATK to nearby enemies. After each of the first 2 uses of a Kibo Special Skill, this skill deals 25% more DMG, covers a wider area, and hits more times.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
 - **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
-  *Developer note (machine-translated): Special skill damage increased by 67.5%*
+  *Developer note (machine-translated): Skill damage increased by 30%*
 
   duration: -1 (as stored) · amount: 2500
 
   <details><summary>raw data</summary>
 
-  element `500260022` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 4, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+  element `500259016` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 3, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -113,28 +113,28 @@ Creates a beam of Wood energy at the target location, dealing Wood DMG to nearby
   </details>
 
 - **Switch Skill Index** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Exclusive skill switches to lv2 — Permanent*
+  *Developer note (machine-translated): Exclusive skill switched to lv3 — Permanent*
 
   duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `500260018` (ConfigTSwitchSkillIndexElementParams) · combineType Cover, elementType SwitchSkillIndexElement
+  element `500259017` (ConfigTSwitchSkillIndexElementParams) · combineType Cover, elementType SwitchSkillIndexElement
 
   </details>
 
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): [Final] Flattail - Exclusive 1 - Flower Word Falling Star — 391% - Wood attribute - Magic*
 
-  duration: none · damage: 290% of current ATK[0] of self
+  duration: none · damage: 260% of current ATK[0] of self
 
   <details><summary>raw data</summary>
 
-  element `500260015` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+  element `500259012` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
 
   damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
 
-  Lv1: valueParam `1#29000\|2#0\|7#10000`
+  Lv1: valueParam `1#26000\|2#0\|7#10000`
 
   </details>
 
@@ -145,9 +145,22 @@ Creates a beam of Wood energy at the target location, dealing Wood DMG to nearby
 
   <details><summary>raw data</summary>
 
-  element `500260032` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+  element `500259022` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
 
   duration: formula 5 `A` (ms)
+
+  </details>
+
+- **SHOOT_DMGUP flat +** · re-apply: stack (叠加)
+  *Developer note (machine-translated): Special skill damage increased by 40%*
+
+  duration: -1 (as stored) · amount: 4000
+
+  <details><summary>raw data</summary>
+
+  element `500260023` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 6, attributeID SHOOT_DMGUP, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
 
   </details>
 
@@ -169,24 +182,13 @@ Creates a beam of Wood energy at the target location, dealing Wood DMG to nearby
 
   <details><summary>raw data</summary>
 
-  element `500260020` (ConfigTSwitchSkillIndexElementParams) · combineType Cover, elementType SwitchSkillIndexElement
-
-  </details>
-
-- **Switch Skill Index** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Exclusive skill switches to lv5 — Permanent*
-
-  duration: -1 (as stored)
-
-  <details><summary>raw data</summary>
-
-  element `500260021` (ConfigTSwitchSkillIndexElementParams) · combineType Cover, elementType SwitchSkillIndexElement
+  element `500259018` (ConfigTSwitchSkillIndexElementParams) · combineType Cover, elementType SwitchSkillIndexElement
 
   </details>
 
 <details><summary>visual-only effects (4)</summary>
 
-`500260007` Fx, `500260006` FreezeFrame, `500260008` Fx, `500260009` Fx
+`500259013` Fx, `500259011` FreezeFrame, `500260007` Fx, `500260008` Fx
 
 </details>
 

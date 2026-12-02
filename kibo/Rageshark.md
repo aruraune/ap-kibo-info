@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500294.png" width="256" alt="Rageshark">
 
-JP レイジャーク · id `500294` · element Water Attribute, Fire Attribute · tier 5 · race Unique, Scale · role Attack
+JP レイジャーク · id `500294` · element Water, Fire · tier 5 · race Unique, Scale · role Attack
 
 > Powerful and imposing, Rageshark have sharp sharklike arms, sturdy hind legs, and tremendous swimming speed. They love tearing through the water, but get so carried away that they often ram boats and punch holes right through the hull with their hard heads. They're no longer doing it for fun as they did when young, but they still cause enormous trouble for anyone traveling by water.
 
@@ -56,7 +56,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500295_01_6.png" width="48" alt="">
 
-id `50029401` · JP レイジャークの潜行 · internal 潜行烈鲨 · element Water Attribute
+id `50029401` · JP レイジャークの潜行 · internal 潜行烈鲨 · element Water
 
 Attacks enemies, dealing Water DMG and granting all allies 1 Water Mark. While "High Heat" is active, deals Fire DMG instead. "Charged Burn": Own CRIT Rate increases some time after the start of battle. It rises further after gaining "High Heat".
 
@@ -255,7 +255,7 @@ Attacks enemies, dealing Water DMG and granting all allies 1 Water Mark. While "
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502012` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
+id `502012` · JP 水爆弾 · internal 水爆弹 · element Water
 
 Fires a large water ball at enemies, dealing Water DMG.
 
@@ -306,7 +306,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_502007_6.png" width="48" alt="">
 
-id `502102` · JP バブル爆雷 · internal 泡泡雷 · element Water Attribute
+id `502102` · JP バブル爆雷 · internal 泡泡雷 · element Water
 
 Creates a bubble near the enemy. It explodes on hit, dealing Water DMG and reducing the enemy's ATK.
 
@@ -372,7 +372,7 @@ Creates a bubble near the enemy. It explodes on hit, dealing Water DMG and reduc
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50029404` · JP レイジャークの激流 · internal 烈鲨激流 · element Water Attribute
+id `50029404` · JP レイジャークの激流 · internal 烈鲨激流 · element Water
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -425,7 +425,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water
 
 Water Element Puzzle Skill
 
@@ -488,7 +488,7 @@ id `700302`
 
 ### 火-解密技能 — slot 507
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

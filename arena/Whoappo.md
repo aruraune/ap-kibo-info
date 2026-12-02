@@ -1,6 +1,6 @@
 # Whoappo — Kibo Arena
 
-JP ホワッポ · id `500358` · element Wind, Wood Attribute · tier 4 · race Fantasy, Spirit · role Healing
+JP ホワッポ · id `500358` · element Wind, Wood · tier 4 · race Fantasy, Spirit · role Healing
 
 [← Whoappo](../kibo/Whoappo.md) · [arena index](README.md)
 
@@ -37,7 +37,7 @@ Fires 3 Breeze Shots, dealing Wind DMG to enemies.
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
+id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood
 
 Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 

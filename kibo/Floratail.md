@@ -1,16 +1,16 @@
-# Flattail
+# Floratail
 
-<img src="../img/kibo/500259.png" width="256" alt="Flattail">
+<img src="../img/kibo/500259.png" width="256" alt="Floratail">
 
-JP フラテール · id `500259` · element Wood Attribute · tier 5 · race Unique, Beast · role Support
+JP フラテール · id `500259` · element Wood · tier 5 · race Unique, Beast · role Support
 
-> Flattail jump high and have even fluffier coats. Small, leaflike wings grow on their backs. They can't spread them fully, but they can use them to glide after a jump and land with remarkable grace.
+> Floratail jump high and have even fluffier coats. Small, leaflike wings grow on their backs. They can't spread them fully, but they can use them to glide after a jump and land with remarkable grace.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Flattail.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Floratail.md)
 
 ## Evolution
 
-| <img src="../img/kibo/500258.png" width="96" alt=""><br>[Leafox](../kibo/Leafox.md) | → Lv40 | <img src="../img/kibo/500259.png" width="96" alt=""><br>**Flattail** | → Lv60 | <img src="../img/kibo/500260.png" width="96" alt=""><br>[Kronek](../kibo/Kronek.md) |
+| <img src="../img/kibo/500258.png" width="96" alt=""><br>[Leafox](../kibo/Leafox.md) | → Lv40 | <img src="../img/kibo/500259.png" width="96" alt=""><br>**Floratail** | → Lv60 | <img src="../img/kibo/500260.png" width="96" alt=""><br>[Corovulpe](../kibo/Corovulpe.md) |
 |---|---|---|---|---|
 
 ## Farm jobs
@@ -42,7 +42,7 @@ Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
 
 <img src="../img/skill/tex_icon_petskill_500260_01_4.png" width="48" alt="">
 
-id `50025901` · JP 若葉の息吹 · internal 蓬尾之息 · element Wood Attribute
+id `50025901` · JP 若葉の息吹 · internal 蓬尾之息 · element Wood
 
 Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants all allies 1 Wood Mark.
 
@@ -209,7 +209,7 @@ Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants
 
 <img src="../img/skill/tex_icon_PetSkillPool_505132_4.png" width="48" alt="">
 
-id `505132` · JP 陽光レーザー · internal 阳光射线 · element Wood Attribute
+id `505132` · JP 陽光レーザー · internal 阳光射线 · element Wood
 
 Fires a beam forward, dealing Wood DMG to enemies.
 
@@ -279,7 +279,7 @@ Fires a beam forward, dealing Wood DMG to enemies.
 
 <img src="../img/skill/tex_icon_petskill_505004_4.png" width="48" alt="">
 
-id `505031` · JP 種バースト · internal 种子连射 · element Wood Attribute
+id `505031` · JP 種バースト · internal 种子连射 · element Wood
 
 Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
@@ -334,11 +334,11 @@ Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
 ## Co-op Attack
 
-### Flattail's Tail Sweep — Co-op Attack
+### Floratail's Tail Sweep — Co-op Attack
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50025904` · JP フラテールの尻尾なぎ払い · internal 蓬狐扫尾 · element Wood Attribute
+id `50025904` · JP フラテールの尻尾なぎ払い · internal 蓬狐扫尾 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -389,7 +389,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

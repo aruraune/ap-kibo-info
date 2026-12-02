@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500138.png" width="256" alt="Rubitz">
 
-JP ルビッツ · id `500138` · element Fire Attribute, Earth · tier 4 · race Unique, Molt · role Support
+JP ルビッツ · id `500138` · element Fire, Earth · tier 4 · race Unique, Molt · role Support
 
 > A very shy Kibo. Slow to react, Rubitz rarely attack. When they sense danger, they curl up inside their hard shell. Their habit of eating gemstones has long been a headache for miners.
 
@@ -61,7 +61,7 @@ Home talents: [Mining Pioneer](../home-talents/Mining_Pioneer.md) I–III, [Inna
 
 <img src="../img/skill/tex_icon_petskill_500140_01_1.png" width="48" alt="">
 
-id `50013801` · JP 宝石弾 · internal 宝石飞射 · element Fire Attribute
+id `50013801` · JP 宝石弾 · internal 宝石飞射 · element Fire
 
 Attacks enemies for Fire DMG and increases Fire allies' EX Power.
 
@@ -210,7 +210,7 @@ Attacks enemies for Fire DMG and increases Fire allies' EX Power.
 
 <img src="../img/skill/tex_icon_petskill_500766_02_1.png" width="48" alt="">
 
-id `501041` · JP 火炎掃射 · internal 火焰扫射 · element Fire Attribute
+id `501041` · JP 火炎掃射 · internal 火焰扫射 · element Fire
 
 Sweeps flames back and forth across a rectangular area ahead, dealing Fire DMG.
 
@@ -339,7 +339,7 @@ Summons falling rocks above the target location, dealing Earth DMG to enemies.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50013804` · JP ルビッツの体当たり · internal 红宝撞击 · element Fire Attribute
+id `50013804` · JP ルビッツの体当たり · internal 红宝撞击 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -390,7 +390,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

@@ -1,6 +1,6 @@
 # Searock — Kibo Arena
 
-JP シーロック · id `500098` · element Water Attribute · tier 5 · race Fantasy, Elemental · role Support
+JP シーロック · id `500098` · element Water · tier 5 · race Fantasy, Elemental · role Support
 
 [← Searock](../kibo/Searock.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP シーロック · id `500098` · element Water Attribute · tier 5 · race F
 
 <img src="../img/skill/tex_icon_petskill_502015_6.png" width="48" alt="">
 
-id `5020012` · JP 水弾 · internal 水弹 · element Water Attribute
+id `5020012` · JP 水弾 · internal 水弹 · element Water
 
 Fires a Water Orb at enemies, dealing Water DMG.
 
@@ -37,7 +37,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
+id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water
 
 Fires a large water ball at enemies, dealing Water DMG.
 
@@ -64,7 +64,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_500098_01_6.png" width="48" alt="">
 
-id `50009805` · JP ストリームアタック · internal 水波奔涌 · element Water Attribute
+id `50009805` · JP ストリームアタック · internal 水波奔涌 · element Water
 
 Attacks enemies for Water DMG and inflicts Taunt.
 

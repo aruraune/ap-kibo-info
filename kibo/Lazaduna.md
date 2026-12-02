@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500111.png" width="256" alt="Lazaduna">
 
-JP ラザドゥーナ · id `500111` · element Water Attribute, Wood Attribute · tier 6 · race Special Lifeforms · role Burst
+JP ラザドゥーナ · id `500111` · element Water, Wood · tier 6 · race Special Lifeforms · role Burst
 
 > Lazaduna is full of curiosity about the world beyond and hungers for adventure. It gets better at flying and defending itself, and gradually takes on a dragon's imposing presence, inspiring instinctive fear in other Kibo.
 
@@ -43,7 +43,7 @@ Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III, [Wa
 
 <img src="../img/skill/tex_icon_petskill_500026_02_6.png" width="48" alt="">
 
-id `50011101` · JP 紺碧の奔流 · internal 碧蓝奔流 · element Water Attribute
+id `50011101` · JP 紺碧の奔流 · internal 碧蓝奔流 · element Water
 
 Attacks enemies, dealing Water DMG. Increases Break Efficiency while this Kibo's HP is high.
 
@@ -217,7 +217,7 @@ Attacks enemies, dealing Water DMG. Increases Break Efficiency while this Kibo's
 
 <img src="../img/skill/tex_icon_PetSkillPool_502073_6.png" width="48" alt="">
 
-id `502073` · JP 水柱推進 · internal 推进水柱 · element Water Attribute
+id `502073` · JP 水柱推進 · internal 推进水柱 · element Water
 
 Raises successive Water Pillars ahead, dealing Water DMG.
 
@@ -268,7 +268,7 @@ Raises successive Water Pillars ahead, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_PetSkillPool_502032_6.png" width="48" alt="">
 
-id `502032` · JP 水弾速射 · internal 水弹速射 · element Water Attribute
+id `502032` · JP 水弾速射 · internal 水弹速射 · element Water
 
 Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 
@@ -327,7 +327,7 @@ Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50011104` · JP ラザドゥーナの尻尾なぎ払い · internal 幼龙扫尾 · element Water Attribute
+id `50011104` · JP ラザドゥーナの尻尾なぎ払い · internal 幼龙扫尾 · element Water
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -386,7 +386,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water
 
 Water Element Puzzle Skill
 
@@ -449,7 +449,7 @@ id `700302`
 
 ### 木-解密技能 — slot 507
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

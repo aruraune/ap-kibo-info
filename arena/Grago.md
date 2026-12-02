@@ -1,6 +1,6 @@
 # Grago — Kibo Arena
 
-JP グラゴ · id `500083` · element Fire Attribute, Earth · tier 4 · race Unique, Beast · role Support
+JP グラゴ · id `500083` · element Fire, Earth · tier 4 · race Unique, Beast · role Support
 
 [← Grago](../kibo/Grago.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP グラゴ · id `500083` · element Fire Attribute, Earth · tier 4 · race U
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -119,7 +119,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 <img src="../img/skill/tex_icon_petskill_500083_02_1.png" width="48" alt="">
 
-id `50008305` · JP 炎の躍撃 · internal 火热跃击 · element Fire Attribute
+id `50008305` · JP 炎の躍撃 · internal 火热跃击 · element Fire
 
 Pounces on enemies for Fire DMG and Taunts enemies in range.
 

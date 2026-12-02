@@ -36,7 +36,7 @@ JP 精製の天性 · group `300502` · job [Element](../farm/README.md#element)
 - [Jadeion](../kibo/Jadeion.md#farm-jobs) — I–III
 - [Larappo](../kibo/Larappo.md#farm-jobs) — I–III
 - [Larati](../kibo/Larati.md#farm-jobs) — I–III
-- [Nebulion](../kibo/Nebulion.md#farm-jobs) — I–III
+- [Nebula Eon](../kibo/Nebula_Eon.md#farm-jobs) — I–III
 - [Nightmit](../kibo/Nightmit.md#farm-jobs) — I–III
 - [Pamora](../kibo/Pamora.md#farm-jobs) — I–III
 - [Radiva](../kibo/Radiva.md#farm-jobs) — I–III

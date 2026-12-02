@@ -1,6 +1,6 @@
 # Garlicbird — Kibo Arena
 
-JP 蒜鳥 · id `500897` · element Wood Attribute · tier 3 · race Unique, Feather · role Burst
+JP 蒜鳥 · id `500897` · element Wood · tier 3 · race Unique, Feather · role Burst
 
 [← Garlicbird](../kibo/Garlicbird.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP 蒜鳥 · id `500897` · element Wood Attribute · tier 3 · race Unique, Fea
 
 <img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
-id `5050013` · JP 飛刃 · internal 飞叶 · element Wood Attribute
+id `5050013` · JP 飛刃 · internal 飞叶 · element Wood
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
@@ -43,7 +43,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
+id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood
 
 Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
@@ -89,7 +89,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 <img src="../img/skill/tex_icon_petskill_500897_01_4.png" width="48" alt="">
 
-id `50089710` · JP 味しみしみ · internal 【擂台】蒜鸟-宠物大招 · element Wood Attribute
+id `50089710` · JP 味しみしみ · internal 【擂台】蒜鸟-宠物大招 · element Wood
 
 Leaps and slams the ground 3 times in succession. Each hit deals Wood DMG and leaves acrid smoke. Enemies that touch the smoke take more Wood DMG.
 

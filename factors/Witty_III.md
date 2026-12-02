@@ -37,8 +37,8 @@ Increases this Kibo's Wind DMG by 20%.
 
 - [Batty](../kibo/Batty.md) — recommended
 - [Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) — recommended
+- [Froglee](../kibo/Froglee.md) — recommended
 - [Frogremi](../kibo/Frogremi.md) — recommended
-- [Frogure](../kibo/Frogure.md) — recommended
 - [Fulief](../kibo/Fulief.md) — recommended
 - [Fumo](../kibo/Fumo.md) — recommended
 - [Furnefi](../kibo/Furnefi.md) — recommended

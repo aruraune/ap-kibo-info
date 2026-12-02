@@ -1,4 +1,4 @@
-# Ice Element Expert
+# Ice Element Master
 
 [← home talents](README.md) · [farm jobs](../farm/README.md)
 

@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500024.png" width="256" alt="Cabbird">
 
-JP キャバード · id `500024` · element Wood Attribute · tier 3 · race Unique, Feather · role Attack
+JP キャバード · id `500024` · element Wood · tier 3 · race Unique, Feather · role Attack
 
 Variant name: Variant Cabbird
 
@@ -71,7 +71,7 @@ Home talents: [Hunting Pioneer](../home-talents/Hunting_Pioneer.md) I–III, [Ha
 
 <img src="../img/skill/tex_icon_petskill_500024_01_4.png" width="48" alt="">
 
-id `50002404` · JP 葉ばたき乱舞 · internal 鸡飞叶跳 · element Wood Attribute
+id `50002404` · JP 葉ばたき乱舞 · internal 鸡飞叶跳 · element Wood
 
 Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 
@@ -204,7 +204,7 @@ Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 
 <img src="../img/skill/tex_icon_petskill_505004_4.png" width="48" alt="">
 
-id `505031` · JP 種バースト · internal 种子连射 · element Wood Attribute
+id `505031` · JP 種バースト · internal 种子连射 · element Wood
 
 Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
@@ -261,7 +261,7 @@ Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `505131` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
+id `505131` · JP エネルギー弾 · internal 能量弹 · element Wood
 
 Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
 
@@ -320,7 +320,7 @@ Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50002415` · JP キャバードの突撃 · internal 菜菜冲击 · element Wood Attribute
+id `50002415` · JP キャバードの突撃 · internal 菜菜冲击 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -373,7 +373,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50002406_4.png" width="48" alt="">
 
-id `50002408` · JP ヘリバード · internal 紧急爬升 · element Wood Attribute
+id `50002408` · JP ヘリバード · internal 紧急爬升 · element Wood
 
 Beats its wings hard to rise straight up.
 

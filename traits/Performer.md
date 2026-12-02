@@ -46,6 +46,6 @@ After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (ma
 - `510131303`: no config asset
 ## Kibo with this trait
 
+- [Froglee](../kibo/Froglee.md) — fixed trait
 - [Frogremi](../kibo/Frogremi.md) — fixed trait
-- [Frogure](../kibo/Frogure.md) — fixed trait
 - [Notepole](../kibo/Notepole.md) — fixed trait

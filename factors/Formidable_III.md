@@ -65,8 +65,8 @@ Increases this Kibo's ATK by 14.3%.
 - [Electrocutter](../kibo/Electrocutter.md) — recommended
 - [Fearclaw](../kibo/Fearclaw.md) — recommended
 - [Fifi](../kibo/Fifi.md) — recommended
+- [Firebull](../kibo/Firebull.md) — recommended
 - [Firel](../kibo/Firel.md) — recommended
-- [Flaimo](../kibo/Flaimo.md) — recommended
 - [Flamme](../kibo/Flamme.md) — recommended
 - [Flammy](../kibo/Flammy.md) — recommended
 - [Flamoo](../kibo/Flamoo.md) — recommended
@@ -123,7 +123,7 @@ Increases this Kibo's ATK by 14.3%.
 - [Melppo](../kibo/Melppo.md) — recommended
 - [Mimic](../kibo/Mimic.md) — recommended
 - [Monya](../kibo/Monya.md) — recommended
-- [Nebulion](../kibo/Nebulion.md) — recommended
+- [Nebula Eon](../kibo/Nebula_Eon.md) — recommended
 - [Nightmit](../kibo/Nightmit.md) — recommended
 - [Niybat](../kibo/Niybat.md) — recommended
 - [Nyahoo](../kibo/Nyahoo.md) — recommended
@@ -136,7 +136,6 @@ Increases this Kibo's ATK by 14.3%.
 - [Radiva](../kibo/Radiva.md) — recommended
 - [Rafau](../kibo/Rafau.md) — recommended
 - [Rageshark](../kibo/Rageshark.md) — recommended
-- [Raikaumo](../kibo/Raikaumo.md) — recommended
 - [Raithump](../kibo/Raithump.md) — recommended
 - [Reemo](../kibo/Reemo.md) — recommended
 - [Reidos](../kibo/Reidos.md) — recommended
@@ -155,7 +154,8 @@ Increases this Kibo's ATK by 14.3%.
 - [Snowpup](../kibo/Snowpup.md) — recommended
 - [Staray](../kibo/Staray.md) — recommended
 - [Starmy](../kibo/Starmy.md) — recommended
-- [Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md) — recommended
+- [Starmy of the Falling Light](../kibo/Starmy_of_the_Falling_Light.md) — recommended
+- [Striyak](../kibo/Striyak.md) — recommended
 - [Sweega](../kibo/Sweega.md) — recommended
 - [Tana](../kibo/Tana.md) — recommended
 - [Tangtang](../kibo/Tangtang.md) — recommended

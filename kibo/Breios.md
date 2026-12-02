@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500039.png" width="256" alt="Breios">
 
-JP ブレイオス · id `500039` · element Fire Attribute · tier 4 · race Unique, Beast · role Attack
+JP ブレイオス · id `500039` · element Fire · tier 4 · race Unique, Beast · role Attack
 
 Variant name: Variant Breios
 
@@ -45,7 +45,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500039_01_1.png" width="48" alt="">
 
-id `50003901` · JP 爆炎の踏破 · internal 爆炎踏击 · element Fire Attribute
+id `50003901` · JP 爆炎の踏破 · internal 爆炎踏击 · element Fire
 
 Attacks enemies and triggers an explosion, dealing Fire DMG. Consumes 1 Fire Mark to deal EX DMG and increase this Kibo's EX Power.
 
@@ -295,7 +295,7 @@ Attacks enemies and triggers an explosion, dealing Fire DMG. Consumes 1 Fire Mar
 
 <img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
-id `501005` · JP 飛散する火球 · internal 飞溅火球 · element Fire Attribute
+id `501005` · JP 飛散する火球 · internal 飞溅火球 · element Fire
 
 Fires 1 large Fireball from above at the target location. On impact, it scatters 3 small Fireballs backward, dealing Fire DMG.
 
@@ -468,7 +468,7 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
 <img src="../img/skill/tex_icon_petskill_501010_1.png" width="48" alt="">
 
-id `501010` · JP 火炎の突撃 · internal 火焰冲撞 · element Fire Attribute
+id `501010` · JP 火炎の突撃 · internal 火焰冲撞 · element Fire
 
 Rams forward, dealing Fire DMG to enemies in the area.
 
@@ -527,7 +527,7 @@ Rams forward, dealing Fire DMG to enemies in the area.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50003904` · JP ブレイオスの突進 · internal 炎羊冲撞 · element Fire Attribute
+id `50003904` · JP ブレイオスの突進 · internal 炎羊冲撞 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -580,7 +580,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50003907_1.png" width="48" alt="">
 
-id `50003907` · JP 大跳躍 · internal 坐骑技能 · element Fire Attribute
+id `50003907` · JP 大跳躍 · internal 坐骑技能 · element Fire
 
 Pushes off lightly and leaps far forward.
 
@@ -616,7 +616,7 @@ Pushes off lightly and leaps far forward.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

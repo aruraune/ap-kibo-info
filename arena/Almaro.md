@@ -1,6 +1,6 @@
 # Almaro — Kibo Arena
 
-JP アルマロ · id `500084` · element Fire Attribute, Earth · tier 4 · race Unique, Beast · role Support
+JP アルマロ · id `500084` · element Fire, Earth · tier 4 · race Unique, Beast · role Support
 
 [← Almaro](../kibo/Almaro.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP アルマロ · id `500084` · element Fire Attribute, Earth · tier 4 · rac
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -119,7 +119,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 <img src="../img/skill/tex_icon_petskill_500083_02_1.png" width="48" alt="">
 
-id `50008405` · JP 烈火の躍撃 · internal 炎火跃击 · element Fire Attribute
+id `50008405` · JP 烈火の躍撃 · internal 炎火跃击 · element Fire
 
 Pounces on enemies for Fire DMG and Taunts enemies in range.
 

@@ -1,6 +1,6 @@
 # Graintarg — Kibo Arena
 
-JP グレイターグ · id `500421` · element Wood Attribute, Earth · tier 5 · race Unique, Scale · role Healing
+JP グレイターグ · id `500421` · element Wood, Earth · tier 5 · race Unique, Scale · role Healing
 
 [← Graintarg](../kibo/Graintarg.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP グレイターグ · id `500421` · element Wood Attribute, Earth · tier 5 
 
 <img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
-id `5050013` · JP 飛刃 · internal 飞叶 · element Wood Attribute
+id `5050013` · JP 飛刃 · internal 飞叶 · element Wood
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
@@ -70,7 +70,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 <img src="../img/skill/tex_icon_petskill_500421_01_4.png" width="48" alt="">
 
-id `50042104` · JP 種まきの季節 · internal 播种季节 · element Wood Attribute
+id `50042104` · JP 種まきの季節 · internal 播种季节 · element Wood
 
 Fires wheat seeds, restoring Energy and HP to nearby allied Kibo. Also grants on-field allied Kibo an effect that restores their this Kibo's Energy every 1s while waiting to deploy. Can stack.
 

@@ -1,6 +1,6 @@
 # Amalteia — Kibo Arena
 
-JP アマルテイア · id `500364` · element Water Attribute, Light · tier 8 · race Unique, Beast · role Support
+JP アマルテイア · id `500364` · element Water, Light · tier 8 · race Unique, Beast · role Support
 
 [← Amalteia](../kibo/Amalteia.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP アマルテイア · id `500364` · element Water Attribute, Light · tier 8
 
 <img src="../img/skill/tex_icon_petskill_502015_6.png" width="48" alt="">
 
-id `5020012` · JP 水弾 · internal 水弹 · element Water Attribute
+id `5020012` · JP 水弾 · internal 水弹 · element Water
 
 Fires a Water Orb at enemies, dealing Water DMG.
 
@@ -37,7 +37,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
+id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water
 
 Fires a large water ball at enemies, dealing Water DMG.
 
@@ -64,7 +64,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_500364_01_6.png" width="48" alt="">
 
-id `50036405` · JP 輝光の甘露 · internal 辉光甘泉 · element Water Attribute
+id `50036405` · JP 輝光の甘露 · internal 辉光甘泉 · element Water
 
 Restores Energy to allied Kibo and increases the Water and Light DMG of allied Kibo on the field.
 

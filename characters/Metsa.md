@@ -2,7 +2,7 @@
 
 <img src="../img/char/107002.png" width="256" alt="Metsa">
 
-JP メーツァ · id `107002` · element Wood Attribute · rarity 4 · role Debuff, Healer
+JP メーツァ · id `107002` · element Wood · rarity 4 · role Debuff, Healer
 
 > The veins of the leaves foretold that you and I would meet. I'm Metsa, guardian of a little patch of land. It'll be a long journey, but I hope we can walk together all the way to its end, where the flowers bloom in profusion.
 

@@ -23,7 +23,7 @@ JP ウィンデル · id `500127` · element Wind · tier 1 · race Fantasy, Ele
 |---|---|
 | [Element](../farm/README.md#element) | 25–40 |
 
-Home talents: [Wind Element Expert](../home-talents/Wind_Element_Expert.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III
+Home talents: [Wind Element Master](../home-talents/Wind_Element_Master.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III
 
 ### Ranch materials
 

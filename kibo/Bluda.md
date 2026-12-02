@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500186.png" width="256" alt="Bluda">
 
-JP ブルーダ · id `500186` · element Water Attribute · tier 5 · race Unique, Feather · role Burst
+JP ブルーダ · id `500186` · element Water · tier 5 · race Unique, Feather · role Burst
 
 Variant name: Variant Bluda
 
@@ -63,7 +63,7 @@ Home talents: [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
 
 <img src="../img/skill/tex_icon_petskill_500186_02_6.png" width="48" alt="">
 
-id `50018602` · JP 激浪の旋撃 · internal 激浪旋冲 · element Water Attribute
+id `50018602` · JP 激浪の旋撃 · internal 激浪旋冲 · element Water
 
 Increases this Kibo's Break Efficiency and attacks the enemy, dealing Water DMG.
 
@@ -241,7 +241,7 @@ Increases this Kibo's Break Efficiency and attacks the enemy, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_502007_6.png" width="48" alt="">
 
-id `502102` · JP バブル爆雷 · internal 泡泡雷 · element Water Attribute
+id `502102` · JP バブル爆雷 · internal 泡泡雷 · element Water
 
 Creates a bubble near the enemy. It explodes on hit, dealing Water DMG and reducing the enemy's ATK.
 
@@ -305,7 +305,7 @@ Creates a bubble near the enemy. It explodes on hit, dealing Water DMG and reduc
 
 <img src="../img/skill/tex_icon_PetSkillPool_502052_6.png" width="48" alt="">
 
-id `502051` · JP 水流激射 · internal 激射水流 · element Water Attribute
+id `502051` · JP 水流激射 · internal 激射水流 · element Water
 
 Fires a powerful jet of water ahead, dealing Water DMG.
 
@@ -358,7 +358,7 @@ Fires a powerful jet of water ahead, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50018604` · JP ブルーダの粉砕 · internal 布鲁达击碎 · element Water Attribute
+id `50018604` · JP ブルーダの粉砕 · internal 布鲁达击碎 · element Water
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -411,7 +411,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water
 
 Water Element Puzzle Skill
 

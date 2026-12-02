@@ -1,6 +1,6 @@
 # Rainel — Kibo Arena
 
-JP レインエル · id `500003` · element Water Attribute · tier 1 · race Fantasy, Elemental · role Healing
+JP レインエル · id `500003` · element Water · tier 1 · race Fantasy, Elemental · role Healing
 
 [← Rainel](../kibo/Rainel.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP レインエル · id `500003` · element Water Attribute · tier 1 · race F
 
 <img src="../img/skill/tex_icon_petskill_502015_6.png" width="48" alt="">
 
-id `5020012` · JP 水弾 · internal 水弹 · element Water Attribute
+id `5020012` · JP 水弾 · internal 水弹 · element Water
 
 Fires a Water Orb at enemies, dealing Water DMG.
 
@@ -37,7 +37,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
+id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water
 
 Fires a large water ball at enemies, dealing Water DMG.
 
@@ -64,7 +64,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_500004_02_6.png" width="48" alt="">
 
-id `50000305` · JP 水霊の波紋 · internal 灵偶涟漪 · element Water Attribute
+id `50000305` · JP 水霊の波紋 · internal 灵偶涟漪 · element Water
 
 Restores HP to allied Kibo on the field, then changes the weather to "Rain". "Rain": Increases Water DMG dealt by all Water Kibo on the field and continuously applies "Soaked" to all Kibo. "Soaked": A common Water effect. Some Kibo can use it to trigger other powerful effects.
 

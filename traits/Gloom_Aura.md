@@ -48,4 +48,4 @@ After using a Kibo Special Skill, increases this Kibo's and partner Dark DMG Dea
 - [Big Chalky & Inky](../kibo/Big_Chalky__Inky.md) — fixed trait
 - [Gururu](../kibo/Gururu.md) — fixed trait
 - [Lan Xiangzi](../kibo/Lan_Xiangzi.md) — fixed trait
-- [Nebulion](../kibo/Nebulion.md) — fixed trait
+- [Nebula Eon](../kibo/Nebula_Eon.md) — fixed trait

@@ -70,13 +70,13 @@ When this Kibo uses its Kibo Special Skill, increases its ATK by 15% for 8s.
 - [Pepperling](../kibo/Pepperling.md) — innate factor pool
 - [Puffershark](../kibo/Puffershark.md) — innate factor pool
 - [Rageshark](../kibo/Rageshark.md) — innate factor pool
-- [Raikaumo](../kibo/Raikaumo.md) — innate factor pool
 - [Raithump](../kibo/Raithump.md) — innate factor pool
 - [Scareclaw](../kibo/Scareclaw.md) — innate factor pool
 - [Schnelf](../kibo/Schnelf.md) — innate factor pool
 - [Shwoof](../kibo/Shwoof.md) — innate factor pool
 - [Staray](../kibo/Staray.md) — innate factor pool
-- [Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md) — innate factor pool
+- [Starmy of the Falling Light](../kibo/Starmy_of_the_Falling_Light.md) — innate factor pool
+- [Striyak](../kibo/Striyak.md) — innate factor pool
 - [Sweega](../kibo/Sweega.md) — innate factor pool
 - [Tangtang](../kibo/Tangtang.md) — innate factor pool
 - [Teaga](../kibo/Teaga.md) — innate factor pool

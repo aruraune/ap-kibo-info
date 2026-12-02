@@ -19,7 +19,7 @@ Home talents for this job: [Innate Refiner](../home-talents/Innate_Refiner.md), 
 | <img src="../img/kibo/500611.png" width="64" alt=""> | [Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) | 10–70 |
 | <img src="../img/kibo/500609.png" width="64" alt=""> | [Jadefox](../kibo/Jadefox.md) | 10–70 |
 | <img src="../img/kibo/500610.png" width="64" alt=""> | [Silkbloom Spiritfox](../kibo/Silkbloom_Spiritfox.md) | 10–70 |
-| <img src="../img/kibo/500245.png" width="64" alt=""> | [Flaimo](../kibo/Flaimo.md) | 40–60 |
+| <img src="../img/kibo/500245.png" width="64" alt=""> | [Firebull](../kibo/Firebull.md) | 40–60 |
 | <img src="../img/kibo/500244.png" width="64" alt=""> | [Flamoo](../kibo/Flamoo.md) | 40–60 |
 | <img src="../img/kibo/500295.png" width="64" alt=""> | [Maelshark](../kibo/Maelshark.md) | 40–60 |
 | <img src="../img/kibo/500293.png" width="64" alt=""> | [Puffershark](../kibo/Puffershark.md) | 40–60 |
@@ -56,7 +56,7 @@ Home talents for this job: [Logging Intuition](../home-talents/Logging_Intuition
 |---|---|---|
 | <img src="../img/kibo/500069.png" width="64" alt=""> | [Electrily](../kibo/Electrily.md) | 10–70 |
 | <img src="../img/kibo/500070.png" width="64" alt=""> | [Electrocutter](../kibo/Electrocutter.md) | 10–70 |
-| <img src="../img/kibo/500082.png" width="64" alt=""> | [Raikaumo](../kibo/Raikaumo.md) | 45–65 |
+| <img src="../img/kibo/500082.png" width="64" alt=""> | [Striyak](../kibo/Striyak.md) | 45–65 |
 | <img src="../img/kibo/500137.png" width="64" alt=""> | [Bromol](../kibo/Bromol.md) | 40–60 |
 | <img src="../img/kibo/500135.png" width="64" alt=""> | [Bron](../kibo/Bron.md) | 40–60 |
 | <img src="../img/kibo/500022.png" width="64" alt=""> | [Luporime](../kibo/Luporime.md) | 40–60 |
@@ -72,7 +72,7 @@ Home talents for this job: [Logging Intuition](../home-talents/Logging_Intuition
 
 ## Element
 
-Home talents for this job: [Dark Element Master](../home-talents/Dark_Element_Master.md), [Earth Element Master](../home-talents/Earth_Element_Master.md), [Elemental Pioneer](../home-talents/Elemental_Pioneer.md), [Fire Element Expert](../home-talents/Fire_Element_Expert.md), [Ice Element Expert](../home-talents/Ice_Element_Expert.md), [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md), [Light Element Master](../home-talents/Light_Element_Master.md), [Lightning Element Master](../home-talents/Lightning_Element_Master.md), [Water Element Expert](../home-talents/Water_Element_Expert.md), [Wind Element Expert](../home-talents/Wind_Element_Expert.md), [Wood Element Master](../home-talents/Wood_Element_Master.md)
+Home talents for this job: [Dark Element Master](../home-talents/Dark_Element_Master.md), [Earth Element Master](../home-talents/Earth_Element_Master.md), [Elemental Pioneer](../home-talents/Elemental_Pioneer.md), [Fire Element Master](../home-talents/Fire_Element_Master.md), [Ice Element Master](../home-talents/Ice_Element_Master.md), [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md), [Light Element Master](../home-talents/Light_Element_Master.md), [Lightning Element Master](../home-talents/Lightning_Element_Master.md), [Water Element Master](../home-talents/Water_Element_Master.md), [Wind Element Master](../home-talents/Wind_Element_Master.md), [Wood Element Master](../home-talents/Wood_Element_Master.md)
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|
@@ -105,13 +105,13 @@ Home talents for this job: [Farming Pioneer](../home-talents/Farming_Pioneer.md)
 | <img src="../img/kibo/500517.png" width="64" alt=""> | [Lindy](../kibo/Lindy.md) | 45–65 |
 | <img src="../img/kibo/500516.png" width="64" alt=""> | [Udda](../kibo/Udda.md) | 45–65 |
 | <img src="../img/kibo/500364.png" width="64" alt=""> | [Amalteia](../kibo/Amalteia.md) | 40–60 |
-| <img src="../img/kibo/500259.png" width="64" alt=""> | [Flattail](../kibo/Flattail.md) | 40–60 |
+| <img src="../img/kibo/500260.png" width="64" alt=""> | [Corovulpe](../kibo/Corovulpe.md) | 40–60 |
+| <img src="../img/kibo/500259.png" width="64" alt=""> | [Floratail](../kibo/Floratail.md) | 40–60 |
 | <img src="../img/kibo/500421.png" width="64" alt=""> | [Graintarg](../kibo/Graintarg.md) | 40–60 |
 | <img src="../img/kibo/500419.png" width="64" alt=""> | [Grainy](../kibo/Grainy.md) | 40–60 |
 | <img src="../img/kibo/500420.png" width="64" alt=""> | [Grenard](../kibo/Grenard.md) | 40–60 |
 | <img src="../img/kibo/500468.png" width="64" alt=""> | [Heavylo](../kibo/Heavylo.md) | 40–60 |
 | <img src="../img/kibo/500537.png" width="64" alt=""> | [Krisha](../kibo/Krisha.md) | 40–60 |
-| <img src="../img/kibo/500260.png" width="64" alt=""> | [Kronek](../kibo/Kronek.md) | 40–60 |
 | <img src="../img/kibo/500258.png" width="64" alt=""> | [Leafox](../kibo/Leafox.md) | 40–60 |
 
 ## Watering
@@ -127,14 +127,14 @@ Home talents for this job: [Watering Pioneer](../home-talents/Watering_Pioneer.m
 | <img src="../img/kibo/500111.png" width="64" alt=""> | [Lazaduna](../kibo/Lazaduna.md) | 10–70 |
 | <img src="../img/kibo/500110.png" width="64" alt=""> | [Lazulin](../kibo/Lazulin.md) | 10–70 |
 | <img src="../img/kibo/500364.png" width="64" alt=""> | [Amalteia](../kibo/Amalteia.md) | 40–60 |
+| <img src="../img/kibo/500262.png" width="64" alt=""> | [Beaflow](../kibo/Beaflow.md) | 40–60 |
 | <img src="../img/kibo/500261.png" width="64" alt=""> | [Beaver](../kibo/Beaver.md) | 40–60 |
 | <img src="../img/kibo/500186.png" width="64" alt=""> | [Bluda](../kibo/Bluda.md) | 40–60 |
 | <img src="../img/kibo/500187.png" width="64" alt=""> | [Blue Signa](../kibo/Blue_Signa.md) | 40–60 |
 | <img src="../img/kibo/500295.png" width="64" alt=""> | [Maelshark](../kibo/Maelshark.md) | 40–60 |
-| <img src="../img/kibo/500263.png" width="64" alt=""> | [Mustiva](../kibo/Mustiva.md) | 40–60 |
+| <img src="../img/kibo/500263.png" width="64" alt=""> | [Master Beaver](../kibo/Master_Beaver.md) | 40–60 |
 | <img src="../img/kibo/500293.png" width="64" alt=""> | [Puffershark](../kibo/Puffershark.md) | 40–60 |
 | <img src="../img/kibo/500294.png" width="64" alt=""> | [Rageshark](../kibo/Rageshark.md) | 40–60 |
-| <img src="../img/kibo/500262.png" width="64" alt=""> | [Waver](../kibo/Waver.md) | 40–60 |
 
 ## Mining
 
@@ -148,15 +148,15 @@ Home talents for this job: [Mining Intuition](../home-talents/Mining_Intuition.m
 | <img src="../img/kibo/500168.png" width="64" alt=""> | [Radiva](../kibo/Radiva.md) | 10–70 |
 | <img src="../img/kibo/500167.png" width="64" alt=""> | [Rafau](../kibo/Rafau.md) | 10–70 |
 | <img src="../img/kibo/500715.png" width="64" alt=""> | [Cobaltag](../kibo/Cobaltag.md) | 45–65 |
-| <img src="../img/kibo/500082.png" width="64" alt=""> | [Raikaumo](../kibo/Raikaumo.md) | 45–65 |
 | <img src="../img/kibo/500713.png" width="64" alt=""> | [Sapitz](../kibo/Sapitz.md) | 45–65 |
 | <img src="../img/kibo/500714.png" width="64" alt=""> | [Sapphiras](../kibo/Sapphiras.md) | 45–65 |
+| <img src="../img/kibo/500082.png" width="64" alt=""> | [Striyak](../kibo/Striyak.md) | 45–65 |
 | <img src="../img/kibo/500576.png" width="64" alt=""> | [Raithump](../kibo/Raithump.md) | 40–60 |
 | <img src="../img/kibo/500053.png" width="64" alt=""> | [Granzalos](../kibo/Granzalos.md) | 35–50 |
 | <img src="../img/kibo/500051.png" width="64" alt=""> | [Roccolo](../kibo/Roccolo.md) | 35–50 |
 | <img src="../img/kibo/500052.png" width="64" alt=""> | [Senzaro](../kibo/Senzaro.md) | 35–50 |
 | <img src="../img/kibo/500140.png" width="64" alt=""> | [Crimzol](../kibo/Crimzol.md) | 30–45 |
-| <img src="../img/kibo/500220.png" width="64" alt=""> | [Nebulion](../kibo/Nebulion.md) | 20–45 |
+| <img src="../img/kibo/500220.png" width="64" alt=""> | [Nebula Eon](../kibo/Nebula_Eon.md) | 20–45 |
 
 ## Tending
 

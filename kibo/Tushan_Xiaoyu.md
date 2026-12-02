@@ -14,7 +14,7 @@ JP 塗山小玉 · id `500640` · element Wind, Light · tier 0 · race Unique, 
 
 <img src="../img/skill/tex_icon_petskill_500611_01_1.png" width="48" alt="">
 
-id `50061001` · JP 綺芳縁火 · internal 绮芳缘火 · element Fire Attribute
+id `50061001` · JP 綺芳縁火 · internal 绮芳缘火 · element Fire
 
 Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 Fire Mark. "Bond": Increases Fire DMG dealt. "Interwoven Bonds": Gained when "Bond" reaches 9 stacks. Further increases Fire DMG dealt.
 
@@ -355,7 +355,7 @@ Gathers flames and attacks enemies for Fire DMG. Grants all allies "Bond" and 1 
 
 <img src="../img/skill/tex_icon_petskill_501003_1.png" width="48" alt="">
 
-id `501003` · JP 烈火弾 · internal 烈焰弹 · element Fire Attribute
+id `501003` · JP 烈火弾 · internal 烈焰弹 · element Fire
 
 Launches a blazing Fireball at enemies, dealing Fire DMG.
 
@@ -471,7 +471,7 @@ Fires a series of wind blades at the target, dealing Wind DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50061004` · JP 綺華の霊狐の打撃 · internal 灵狐击打 · element Fire Attribute
+id `50061004` · JP 綺華の霊狐の打撃 · internal 灵狐击打 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 

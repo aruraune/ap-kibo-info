@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500306.png" width="256" alt="Kukulk">
 
-JP クックルク · id `500306` · element Wind, Water Attribute · tier 6 · race Unique, Feather · role Attack
+JP クックルク · id `500306` · element Wind, Water · tier 6 · race Unique, Feather · role Attack
 
 Variant name: Variant Kukulk
 
@@ -322,7 +322,7 @@ Summons 4 orbiting tornadoes that merge into a large tornado at the end, dealing
 
 <img src="../img/skill/tex_icon_petskill_502015_6.png" width="48" alt="">
 
-id `502011` · JP 連射水弾 · internal 连射水弹 · element Water Attribute
+id `502011` · JP 連射水弾 · internal 连射水弹 · element Water
 
 Fires a Water Orb at enemies, dealing Water DMG.
 
@@ -560,7 +560,7 @@ id `700303`
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water
 
 Water Element Puzzle Skill
 

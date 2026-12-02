@@ -2,7 +2,7 @@
 
 <img src="../img/char/109002.png" width="256" alt="Shalle">
 
-JP シャル · id `109002` · element Water Attribute · rarity 4 · role Assassin, Charged Attack
+JP シャル · id `109002` · element Water · rarity 4 · role Assassin, Charged Attack
 
 > I made it in time...! My name is Shalle. Please let me accompany you from now on. I promise I'll be of use to you.
 
@@ -407,7 +407,7 @@ id `10900212` · JP 旋光 · internal 夏儿 - 技能
 
 </details>
 
-### Spear of Eternity — upgradable skill
+### Eternal Spear — upgradable skill
 
 <img src="../img/skill/tex_icon_skill_109002_01_6.png" width="48" alt="">
 

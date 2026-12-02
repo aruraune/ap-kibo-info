@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500764.png" width="256" alt="Draphy">
 
-JP ドラフィ · id `500764` · element Fire Attribute · tier 6 · race Unique, Scale · role Attack
+JP ドラフィ · id `500764` · element Fire · tier 6 · race Unique, Scale · role Attack
 
 > Draphy is born from flame, and its dragon eggs often appear in places almost impossible to reach, such as the middle of lava pools or sheer volcanic cliffs. Born with a strong affinity for Fire, it can sense the flow of that element the moment it hatches and instinctively learns to control flame. Draphy loves collecting glowing ores, heated minerals, and treasures. It piles them in its little nest and guards them jealously.
 
@@ -43,7 +43,7 @@ Home talents: [Mining Pioneer](../home-talents/Mining_Pioneer.md) I–III, [Mini
 
 <img src="../img/skill/tex_icon_petskill_500766_01_1.png" width="48" alt="">
 
-id `50076401` · JP 烈焔掃射 · internal 烈焰扫射 · element Fire Attribute
+id `50076401` · JP 烈焔掃射 · internal 烈焰扫射 · element Fire
 
 Repeatedly attacks enemies, dealing Fire DMG.
 
@@ -248,7 +248,7 @@ Repeatedly attacks enemies, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_PetSkillPool_501051_1.png" width="48" alt="">
 
-id `501051` · JP 火球浮遊 · internal 浮游火球 · element Fire Attribute
+id `501051` · JP 火球浮遊 · internal 浮游火球 · element Fire
 
 Launches 2 small Fireballs into the air and sends them toward enemies, dealing Fire DMG.
 
@@ -305,7 +305,7 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
 
 <img src="../img/skill/tex_icon_petskill_501015_1.png" width="48" alt="">
 
-id `501065` · JP メテオスマッシュ · internal 陨石坠落 · element Fire Attribute
+id `501065` · JP メテオスマッシュ · internal 陨石坠落 · element Fire
 
 Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
@@ -364,7 +364,7 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50076404` · JP ドラフィの堅翼 · internal 炽龙坚翼 · element Fire Attribute
+id `50076404` · JP ドラフィの堅翼 · internal 炽龙坚翼 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -421,7 +421,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

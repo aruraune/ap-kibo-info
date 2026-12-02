@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500209.png" width="256" alt="Foundy">
 
-JP ファウンディ · id `500209` · element Wood Attribute · tier 4 · race Unique, Beast · role Support
+JP ファウンディ · id `500209` · element Wood · tier 4 · race Unique, Beast · role Support
 
 > Foundy have beautiful blue-green coats and move through the forest with light, graceful steps. Most are said to understand the language of Elves and will stand shoulder to shoulder with them against an enemy if need be.
 
@@ -62,7 +62,7 @@ Home talents: [Logging Pioneer](../home-talents/Logging_Pioneer.md) I–III, [Re
 
 <img src="../img/skill/tex_icon_petskill_500209_01_4.png" width="48" alt="">
 
-id `50020901` · JP 森の守護者の拘束 · internal 森境束缚 · element Wood Attribute
+id `50020901` · JP 森の守護者の拘束 · internal 森境束缚 · element Wood
 
 Attacks enemies for Wood DMG and inflicts "Bind". Also increases Wood allies' ATK and grants all allies 1 Wood Mark. "Bind": The target cannot move.
 
@@ -231,7 +231,7 @@ Attacks enemies for Wood DMG and inflicts "Bind". Also increases Wood allies' AT
 
 <img src="../img/skill/tex_icon_PetSkillPool_505083_4.png" width="48" alt="">
 
-id `505083` · JP 茨の包囲 · internal 荆棘围猎 · element Wood Attribute
+id `505083` · JP 茨の包囲 · internal 荆棘围猎 · element Wood
 
 Fires 3 homing thorns that explode on hit and raise spikes from the ground, dealing Wood DMG and inflicting "Laceration". "Laceration": Deals continuous Non-elemental DMG to the target.
 
@@ -302,7 +302,7 @@ Fires 3 homing thorns that explode on hit and raise spikes from the ground, deal
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `505131` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
+id `505131` · JP エネルギー弾 · internal 能量弹 · element Wood
 
 Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
 
@@ -361,7 +361,7 @@ Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50020904` · JP ファウンディの角突き · internal 森境顶角 · element Wood Attribute
+id `50020904` · JP ファウンディの角突き · internal 森境顶角 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -414,7 +414,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50020905_4.png" width="48" alt="">
 
-id `50020905` · JP 森の地鳴らし · internal 宠物合击技能 · element Wood Attribute
+id `50020905` · JP 森の地鳴らし · internal 宠物合击技能 · element Wood
 
 Stomps the ground, dealing up to {0} of ATK as Wood DMG to nearby enemies and 1200 DMG to trees.
 
@@ -458,7 +458,7 @@ Stomps the ground, dealing up to {0} of ATK as Wood DMG to nearby enemies and 12
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

@@ -27,10 +27,10 @@ JP 伐採の直感 · group `200102` · job [Logging](../farm/README.md#logging)
 - [Kikugi](../kibo/Kikugi.md#farm-jobs) — I–III
 - [Kinoka](../kibo/Kinoka.md#farm-jobs) — I–III
 - [Luporime](../kibo/Luporime.md#farm-jobs) — I–III
-- [Raikaumo](../kibo/Raikaumo.md#farm-jobs) — I–III
 - [Raithump](../kibo/Raithump.md#farm-jobs) — I–III
 - [Schnelf](../kibo/Schnelf.md#farm-jobs) — I–III
 - [Snowpup](../kibo/Snowpup.md#farm-jobs) — I–III
+- [Striyak](../kibo/Striyak.md#farm-jobs) — I–III
 - [Sweega](../kibo/Sweega.md#farm-jobs) — I–III
 - [Trimanda](../kibo/Trimanda.md#farm-jobs) — I–III
 - [Ur](../kibo/Ur.md#farm-jobs) — I–III

@@ -1,6 +1,6 @@
 # Fireraga — Kibo Arena
 
-JP フィアラーガ · id `500813` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role Burst
+JP フィアラーガ · id `500813` · element Fire, Earth · tier 5 · race Unique, Beast · role Burst
 
 [← Fireraga](../kibo/Fireraga.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP フィアラーガ · id `500813` · element Fire Attribute, Earth · tier 5 
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -119,7 +119,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 <img src="../img/skill/tex_icon_petskill_500814_01_1.png" width="48" alt="">
 
-id `50081305` · JP 烈火の猛進撃 · internal 烈火奔袭 · element Fire Attribute, Earth
+id `50081305` · JP 烈火の猛進撃 · internal 烈火奔袭 · element Fire, Earth
 
 Rolls into enemies, dealing Fire DMG and inflicting "Burn". "Burn": Deals Fire DMG to the target every 1s.
 

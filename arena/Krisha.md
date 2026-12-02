@@ -1,6 +1,6 @@
 # Krisha — Kibo Arena
 
-JP セレーシャ · id `500537` · element Wood Attribute, Light · tier 8 · race Fantasy, Spirit · role Healing
+JP セレーシャ · id `500537` · element Wood, Light · tier 8 · race Fantasy, Spirit · role Healing
 
 [← Krisha](../kibo/Krisha.md) · [arena index](README.md)
 
@@ -37,7 +37,7 @@ Launches 3 radiant projectiles at the target, dealing Light DMG.
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
+id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood
 
 Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 

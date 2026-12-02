@@ -219,7 +219,7 @@ Deals Earth DMG to nearby enemies.
 
 ## Skills
 
-### Multi Rock Pillar — Skill
+### Multiple Rock Pillars — Skill
 
 <img src="../img/skill/tex_icon_petskill_506012_3.png" width="48" alt="">
 

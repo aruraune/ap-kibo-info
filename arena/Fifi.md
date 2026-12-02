@@ -1,6 +1,6 @@
 # Fifi — Kibo Arena
 
-JP フィフィ · id `500005` · element Fire Attribute · tier 1 · race Fantasy, Elemental · role Support
+JP フィフィ · id `500005` · element Fire · tier 1 · race Fantasy, Elemental · role Support
 
 [← Fifi](../kibo/Fifi.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP フィフィ · id `500005` · element Fire Attribute · tier 1 · race Fanta
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -92,7 +92,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
-id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
+id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire
 
 Fires a large Fireball at enemies, dealing Fire DMG.
 
@@ -138,7 +138,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_500007_01_1.png" width="48" alt="">
 
-id `50000505` · JP 火精の炎環 · internal 火环 · element Fire Attribute
+id `50000505` · JP 火精の炎環 · internal 火环 · element Fire
 
 Creates a ring of fire around self to deal Fire DMG to enemies, then changes the weather to "Scorching Sun". "Scorching Sun": All on-field Fire Kibo deal more Fire DMG. Kibo of other elements take continuous Fire DMG.
 

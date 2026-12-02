@@ -22,8 +22,9 @@ JP 畑仕事パイオニア · group `100103` · job [Farming](../farm/README.md
 - [Cabbird](../kibo/Cabbird.md#farm-jobs) — I–III
 - [Cabbird](../kibo/Cabbird_500298.md#farm-jobs) — I–III
 - [Chonoko](../kibo/Chonoko.md#farm-jobs) — I–III
+- [Corovulpe](../kibo/Corovulpe.md#farm-jobs) — I–III
 - [Fiar](../kibo/Fiar.md#farm-jobs) — I–III
-- [Flattail](../kibo/Flattail.md#farm-jobs) — I–III
+- [Floratail](../kibo/Floratail.md#farm-jobs) — I–III
 - [Foley](../kibo/Foley.md#farm-jobs) — I–III
 - [Garlicbird](../kibo/Garlicbird.md#farm-jobs) — I–III
 - [Garlicfluff](../kibo/Garlicfluff.md#farm-jobs) — I–III
@@ -34,7 +35,6 @@ JP 畑仕事パイオニア · group `100103` · job [Farming](../farm/README.md
 - [Homiro](../kibo/Homiro.md#farm-jobs) — I–III
 - [King Raga](../kibo/King_Raga.md#farm-jobs) — I–III
 - [Krisha](../kibo/Krisha.md#farm-jobs) — I–III
-- [Kronek](../kibo/Kronek.md#farm-jobs) — I–III
 - [Lazaduna](../kibo/Lazaduna.md#farm-jobs) — I–III
 - [Lazulin](../kibo/Lazulin.md#farm-jobs) — I–III
 - [Leafox](../kibo/Leafox.md#farm-jobs) — I–III

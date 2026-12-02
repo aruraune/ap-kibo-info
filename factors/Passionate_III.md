@@ -46,10 +46,10 @@ Increases this Kibo's Fire DMG by 20%.
 - [Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) — recommended
 - [Fidro](../kibo/Fidro.md) — recommended
 - [Fifi](../kibo/Fifi.md) — recommended
+- [Firebull](../kibo/Firebull.md) — recommended
 - [Firel](../kibo/Firel.md) — recommended
 - [Fireraga](../kibo/Fireraga.md) — recommended
 - [Firock](../kibo/Firock.md) — recommended
-- [Flaimo](../kibo/Flaimo.md) — recommended
 - [Flame Raga](../kibo/Flame_Raga.md) — recommended
 - [Flamme](../kibo/Flamme.md) — recommended
 - [Flammy](../kibo/Flammy.md) — recommended
@@ -76,7 +76,7 @@ Increases this Kibo's Fire DMG by 20%.
 - [Salamand](../kibo/Salamand.md) — recommended
 - [Scarleck](../kibo/Scarleck.md) — recommended
 - [Silkbloom Spiritfox](../kibo/Silkbloom_Spiritfox.md) — recommended
-- [Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md) — recommended
+- [Starmy of the Falling Light](../kibo/Starmy_of_the_Falling_Light.md) — recommended
 - [Tangtang](../kibo/Tangtang.md) — recommended
 - [Taurick](../kibo/Taurick.md) — recommended
 - [Wrathmask](../kibo/Wrathmask.md) — recommended

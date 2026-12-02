@@ -48,13 +48,13 @@ Increases this Kibo's Dark DMG by 10%.
 - [Inkchalk Haunt](../kibo/Inkchalk_Haunt.md) — recommended
 - [Inky & Chalky](../kibo/Inky__Chalky.md) — recommended
 - [Mimic](../kibo/Mimic.md) — recommended
-- [Nebulion](../kibo/Nebulion.md) — recommended
+- [Nebula Eon](../kibo/Nebula_Eon.md) — recommended
 - [Nightmit](../kibo/Nightmit.md) — recommended
 - [Niybat](../kibo/Niybat.md) — recommended
 - [Nyahoo](../kibo/Nyahoo.md) — recommended
 - [Owlnighter](../kibo/Owlnighter.md) — recommended
 - [Shadiva](../kibo/Shadiva.md) — recommended
-- [Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md) — recommended
+- [Starmy of the Falling Light](../kibo/Starmy_of_the_Falling_Light.md) — recommended
 - [Titterbat](../kibo/Titterbat.md) — recommended
 - [Vespervamp](../kibo/Vespervamp.md) — recommended
 - [Wrathmask](../kibo/Wrathmask.md) — recommended

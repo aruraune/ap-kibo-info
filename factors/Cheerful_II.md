@@ -43,23 +43,23 @@ Increases this Kibo's Lightning DMG by 15%.
 - [Electrocutter](../kibo/Electrocutter.md) — recommended
 - [Flufous](../kibo/Flufous.md) — recommended
 - [Frau](../kibo/Frau.md) — recommended
+- [Froglee](../kibo/Froglee.md) — recommended
 - [Frogremi](../kibo/Frogremi.md) — recommended
-- [Frogure](../kibo/Frogure.md) — recommended
 - [Gurumonk](../kibo/Gurumonk.md) — recommended
 - [Homey](../kibo/Homey.md) — recommended
 - [King Raga](../kibo/King_Raga.md) — recommended
 - [Larappo](../kibo/Larappo.md) — recommended
 - [Larati](../kibo/Larati.md) — recommended
-- [Nebulion](../kibo/Nebulion.md) — recommended
+- [Nebula Eon](../kibo/Nebula_Eon.md) — recommended
 - [Notepole](../kibo/Notepole.md) — recommended
 - [Pamora](../kibo/Pamora.md) — recommended
 - [Radiva](../kibo/Radiva.md) — recommended
 - [Rafau](../kibo/Rafau.md) — recommended
-- [Raikaumo](../kibo/Raikaumo.md) — recommended
 - [Raithump](../kibo/Raithump.md) — recommended
 - [Reemo](../kibo/Reemo.md) — recommended
 - [Rulief](../kibo/Rulief.md) — recommended
 - [Rulnefi](../kibo/Rulnefi.md) — recommended
+- [Striyak](../kibo/Striyak.md) — recommended
 - [Thundel](../kibo/Thundel.md) — recommended
 - [Thundy](../kibo/Thundy.md) — recommended
 - [Voltest](../kibo/Voltest.md) — recommended

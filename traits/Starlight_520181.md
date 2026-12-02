@@ -206,4 +206,4 @@ Gains 1 stack of "Starlight" every 20s (max 2 stacks). Each 1 stack of "Starligh
 
 ## Kibo with this trait
 
-- [Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md) — fixed trait
+- [Starmy of the Falling Light](../kibo/Starmy_of_the_Falling_Light.md) — fixed trait

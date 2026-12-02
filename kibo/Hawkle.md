@@ -380,7 +380,7 @@ Launches 3 successive wind blades forward, dealing Wind DMG to enemies.
 
 ## Co-op Attack
 
-### Hawkle's Assault — Co-op Attack
+### Hawkle's Charge — Co-op Attack
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_2.png" width="48" alt="">
 

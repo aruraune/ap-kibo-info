@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500516.png" width="256" alt="Udda">
 
-JP ウッダ · id `500516` · element Wood Attribute · tier 5 · race Fantasy, Spirit · role Attack
+JP ウッダ · id `500516` · element Wood · tier 5 · race Fantasy, Spirit · role Attack
 
 > Lively Udda loves playing in the forest, but always returns to its chosen guardian sapling when it's time to rest. Nothing matters more to Udda than that sapling's growth. It carefully dusts the leaves with its own bushy tail. Udda has a special bond with the forest it calls home. Perhaps that's why anyone who mistreats one is said to meet with bad luck in the woods.
 
@@ -56,7 +56,7 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 
 <img src="../img/skill/tex_icon_petskill_500518_01_4.png" width="48" alt="">
 
-id `50051601` · JP 種の飛射 · internal 种子飞射 · element Wood Attribute
+id `50051601` · JP 種の飛射 · internal 种子飞射 · element Wood
 
 Consumes 1 Wood Mark to gain "CRIT DMG Up (S)", increasing CRIT DMG. Also releases a large number of seeds that deal Wood DMG to enemies in the area.
 
@@ -216,7 +216,7 @@ Consumes 1 Wood Mark to gain "CRIT DMG Up (S)", increasing CRIT DMG. Also releas
 
 <img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
-id `505061` · JP 3連葉刃 · internal 多重飞叶 · element Wood Attribute
+id `505061` · JP 3連葉刃 · internal 多重飞叶 · element Wood
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
@@ -273,7 +273,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 <img src="../img/skill/tex_icon_petskill_505010_4.png" width="48" alt="">
 
-id `505033` · JP 種ブラスト · internal 爆破种子 · element Wood Attribute
+id `505033` · JP 種ブラスト · internal 爆破种子 · element Wood
 
 Fires 1 seed that splits and explodes on hitting an enemy, dealing Wood DMG.
 
@@ -357,11 +357,11 @@ Fires 1 seed that splits and explodes on hitting an enemy, dealing Wood DMG.
 
 ## Co-op Attack
 
-### Udda's Heavy Blow — Co-op Attack
+### Udda's Heavy Strike — Co-op Attack
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50051604` · JP ウッダの重撃 · internal 兜兜重击 · element Wood Attribute
+id `50051604` · JP ウッダの重撃 · internal 兜兜重击 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -412,7 +412,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

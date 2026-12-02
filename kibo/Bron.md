@@ -246,7 +246,7 @@ Increases this Kibo's Break Efficiency and attacks enemies, dealing Earth DMG.
 
 ## Skills
 
-### Lock Roll — Skill
+### Rock Roll — Skill
 
 <img src="../img/skill/tex_icon_petskill_506004_3.png" width="48" alt="">
 

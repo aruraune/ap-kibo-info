@@ -10,7 +10,7 @@ JP 狂化キャバード · id `500538` · element Dark · tier 0 · race Unique
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `505001` · JP 霊木弾 · internal 灵木弹 · element Wood Attribute
+id `505001` · JP 霊木弾 · internal 灵木弹 · element Wood
 
 Fires a Spiritwood Shot at the target, dealing Wood DMG.
 
@@ -67,7 +67,7 @@ Fires a Spiritwood Shot at the target, dealing Wood DMG.
 
 <img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
-id `505002` · JP 舞い散る葉 · internal 飘叶散射 · element Wood Attribute
+id `505002` · JP 舞い散る葉 · internal 飘叶散射 · element Wood
 
 Continuously fires leaves into a rectangular area ahead, dealing Wood DMG.
 
@@ -150,7 +150,7 @@ Continuously fires leaves into a rectangular area ahead, dealing Wood DMG.
 
 <img src="../img/skill/tex_icon_petskill_500024_01_4.png" width="48" alt="">
 
-id `50002404` · JP 葉ばたき乱舞 · internal 鸡飞叶跳 · element Wood Attribute
+id `50002404` · JP 葉ばたき乱舞 · internal 鸡飞叶跳 · element Wood
 
 Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 

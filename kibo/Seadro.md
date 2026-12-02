@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500097.png" width="256" alt="Seadro">
 
-JP シードロ · id `500097` · element Water Attribute · tier 5 · race Fantasy, Elemental · role Support
+JP シードロ · id `500097` · element Water · tier 5 · race Fantasy, Elemental · role Support
 
 > It isn't particularly aggressive, but it's contrary by nature and prefers cool, dim places. It won't go out of its way to attack other creatures, but if you make the first move, you might get soaked.
 
@@ -24,7 +24,7 @@ JP シードロ · id `500097` · element Water Attribute · tier 5 · race Fant
 | [Element](../farm/README.md#element) | 50–70 |
 | [Watering](../farm/README.md#watering) | 50–70 |
 
-Home talents: [Water Element Expert](../home-talents/Water_Element_Expert.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
+Home talents: [Water Element Master](../home-talents/Water_Element_Master.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
 
 ### Ranch materials
 
@@ -56,7 +56,7 @@ Home talents: [Water Element Expert](../home-talents/Water_Element_Expert.md) I�
 
 <img src="../img/skill/tex_icon_petskill_500098_01_6.png" width="48" alt="">
 
-id `50009701` · JP ウェーブアタック · internal 水波冲击 · element Water Attribute
+id `50009701` · JP ウェーブアタック · internal 水波冲击 · element Water
 
 Attacks enemies, dealing Water DMG and Taunting them. Also grants all allies 1 Water Mark.
 
@@ -231,7 +231,7 @@ Attacks enemies, dealing Water DMG and Taunting them. Also grants all allies 1 W
 
 <img src="../img/skill/tex_icon_PetSkillPool_502052_6.png" width="48" alt="">
 
-id `502051` · JP 水流激射 · internal 激射水流 · element Water Attribute
+id `502051` · JP 水流激射 · internal 激射水流 · element Water
 
 Fires a powerful jet of water ahead, dealing Water DMG.
 
@@ -282,7 +282,7 @@ Fires a powerful jet of water ahead, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502012` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
+id `502012` · JP 水爆弾 · internal 水爆弹 · element Water
 
 Fires a large water ball at enemies, dealing Water DMG.
 
@@ -335,7 +335,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50009704` · JP シードロの鉄拳 · internal 岩灵冲拳 · element Water Attribute
+id `50009704` · JP シードロの鉄拳 · internal 岩灵冲拳 · element Water
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -394,7 +394,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water
 
 Water Element Puzzle Skill
 

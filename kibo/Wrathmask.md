@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500320.png" width="256" alt="Wrathmask">
 
-JP 憤怨坊 · id `500320` · element Dark, Fire Attribute · tier 5 · race Fantasy, Spirit · role Attack
+JP 憤怨坊 · id `500320` · element Dark, Fire · tier 5 · race Fantasy, Spirit · role Attack
 
 > Will-o'-the-Wisps are always drifting around Wrathmask. It does as it pleases on a whim and loudly berates anyone who crosses it. Its voice is a din, as though many sounds were clamoring at once. Just hearing it is enough to know it's there, even from far away.
 
@@ -24,7 +24,7 @@ JP 憤怨坊 · id `500320` · element Dark, Fire Attribute · tier 5 · race Fa
 | [Smithing](../farm/README.md#smithing) | 10–70 |
 | [Element](../farm/README.md#element) | 10–70 |
 
-Home talents: [Reliable Light Eater](../home-talents/Reliable_Light_Eater_800803.md) I–III, [Forging Pioneer](../home-talents/Forging_Pioneer.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Dark Element Master](../home-talents/Dark_Element_Master.md) I–III, [Fire Element Expert](../home-talents/Fire_Element_Expert.md) I–III
+Home talents: [Reliable Light Eater](../home-talents/Reliable_Light_Eater_800803.md) I–III, [Forging Pioneer](../home-talents/Forging_Pioneer.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Dark Element Master](../home-talents/Dark_Element_Master.md) I–III, [Fire Element Master](../home-talents/Fire_Element_Master.md) I–III
 
 ### Ranch materials
 
@@ -426,7 +426,7 @@ Fires 3 Dark Stars at enemies, dealing Dark DMG. Every 4 uses of this skill, fir
 
 </details>
 
-### Darkness Laser — Skill
+### Dark Laser — Skill
 
 <img src="../img/skill/tex_icon_PetSkillPool_509028_9.png" width="48" alt="">
 
@@ -586,7 +586,7 @@ id `700309`
 
 ### 火-解密技能 — slot 507
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

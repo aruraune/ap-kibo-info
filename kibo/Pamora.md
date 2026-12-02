@@ -18,7 +18,7 @@ JP パモーラ · id `500296` · element Lightning, Wind · tier 4 · race Uniq
 |---|---|
 | [Element](../farm/README.md#element) | 40–40 |
 
-Home talents: [Lightning Element Master](../home-talents/Lightning_Element_Master.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Wind Element Expert](../home-talents/Wind_Element_Expert.md) I–III
+Home talents: [Lightning Element Master](../home-talents/Lightning_Element_Master.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Wind Element Master](../home-talents/Wind_Element_Master.md) I–III
 
 ### Ranch materials
 

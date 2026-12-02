@@ -1,6 +1,6 @@
 # Ignest — Kibo Arena
 
-JP イグネスト · id `500007` · element Fire Attribute · tier 1 · race Fantasy, Elemental · role Support
+JP イグネスト · id `500007` · element Fire · tier 1 · race Fantasy, Elemental · role Support
 
 [← Ignest](../kibo/Ignest.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP イグネスト · id `500007` · element Fire Attribute · tier 1 · race Fa
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -92,7 +92,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
-id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
+id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire
 
 Fires a large Fireball at enemies, dealing Fire DMG.
 
@@ -138,7 +138,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_500007_01_1.png" width="48" alt="">
 
-id `50000730` · JP 灼熱の炎環 · internal 灼焰火环 · element Fire Attribute
+id `50000730` · JP 灼熱の炎環 · internal 灼焰火环 · element Fire
 
 Creates a ring of fire around self to deal Fire DMG to enemies, then changes the weather to "Scorching Sun". "Scorching Sun": All on-field Fire Kibo deal more Fire DMG. Kibo of other elements take continuous Fire DMG.
 

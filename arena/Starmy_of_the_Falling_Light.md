@@ -1,8 +1,8 @@
-# Starmy of the Perishing Light — Kibo Arena
+# Starmy of the Falling Light — Kibo Arena
 
-JP 滅びゆく光のスターミィ · id `500753` · element Dark, Fire Attribute · tier 4 · race Unique, Beast · role Support
+JP 滅びゆく光のスターミィ · id `500753` · element Dark, Fire · tier 4 · race Unique, Beast · role Support
 
-[← Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md) · [arena index](README.md)
+[← Starmy of the Falling Light](../kibo/Starmy_of_the_Falling_Light.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 
@@ -37,7 +37,7 @@ Fires 3 dark stars at enemies, dealing Dark DMG.
 
 <img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
-id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
+id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire
 
 Fires a large Fireball at enemies, dealing Fire DMG.
 

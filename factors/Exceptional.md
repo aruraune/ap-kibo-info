@@ -31,6 +31,7 @@ Increases this Kibo's HP by 3%, CRIT Rate by 8%, and EX Power by 300.
 - [Azudran](../kibo/Azudran.md) — shiny factor pool
 - [Ballmou](../kibo/Ballmou.md) — shiny factor pool
 - [Batty](../kibo/Batty.md) — shiny factor pool
+- [Beaflow](../kibo/Beaflow.md) — shiny factor pool
 - [Beaver](../kibo/Beaver.md) — shiny factor pool
 - [Big Chalky & Inky](../kibo/Big_Chalky__Inky.md) — shiny factor pool
 - [Birdling](../kibo/Birdling.md) — shiny factor pool
@@ -53,6 +54,7 @@ Increases this Kibo's HP by 3%, CRIT Rate by 8%, and EX Power by 300.
 - [Chonoko](../kibo/Chonoko.md) — shiny factor pool
 - [Clodime](../kibo/Clodime.md) — shiny factor pool
 - [Cobaltag](../kibo/Cobaltag.md) — shiny factor pool
+- [Corovulpe](../kibo/Corovulpe.md) — shiny factor pool
 - [Crimzol](../kibo/Crimzol.md) — shiny factor pool
 - [Didi](../kibo/Didi.md) — shiny factor pool
 - [Downybrinny](../kibo/Downybrinny.md) — shiny factor pool
@@ -68,23 +70,23 @@ Increases this Kibo's HP by 3%, CRIT Rate by 8%, and EX Power by 300.
 - [Fiar](../kibo/Fiar.md) — shiny factor pool
 - [Fidro](../kibo/Fidro.md) — shiny factor pool
 - [Fifi](../kibo/Fifi.md) — shiny factor pool
+- [Firebull](../kibo/Firebull.md) — shiny factor pool
 - [Firel](../kibo/Firel.md) — shiny factor pool
 - [Fireraga](../kibo/Fireraga.md) — shiny factor pool
 - [Firock](../kibo/Firock.md) — shiny factor pool
-- [Flaimo](../kibo/Flaimo.md) — shiny factor pool
 - [Flame Raga](../kibo/Flame_Raga.md) — shiny factor pool
 - [Flamme](../kibo/Flamme.md) — shiny factor pool
 - [Flammy](../kibo/Flammy.md) — shiny factor pool
 - [Flamoo](../kibo/Flamoo.md) — shiny factor pool
-- [Flattail](../kibo/Flattail.md) — shiny factor pool
+- [Floratail](../kibo/Floratail.md) — shiny factor pool
 - [Flufous](../kibo/Flufous.md) — shiny factor pool
 - [Flyly](../kibo/Flyly.md) — shiny factor pool
 - [Foley](../kibo/Foley.md) — shiny factor pool
 - [Folrog](../kibo/Folrog.md) — shiny factor pool
 - [Foundy](../kibo/Foundy.md) — shiny factor pool
 - [Frau](../kibo/Frau.md) — shiny factor pool
+- [Froglee](../kibo/Froglee.md) — shiny factor pool
 - [Frogremi](../kibo/Frogremi.md) — shiny factor pool
-- [Frogure](../kibo/Frogure.md) — shiny factor pool
 - [Frozest](../kibo/Frozest.md) — shiny factor pool
 - [Fulief](../kibo/Fulief.md) — shiny factor pool
 - [Fumo](../kibo/Fumo.md) — shiny factor pool
@@ -130,7 +132,6 @@ Increases this Kibo's HP by 3%, CRIT Rate by 8%, and EX Power by 300.
 - [Kinoka](../kibo/Kinoka.md) — shiny factor pool
 - [Kirami](../kibo/Kirami.md) — shiny factor pool
 - [Krisha](../kibo/Krisha.md) — shiny factor pool
-- [Kronek](../kibo/Kronek.md) — shiny factor pool
 - [Kuku](../kibo/Kuku.md) — shiny factor pool
 - [Kukul](../kibo/Kukul.md) — shiny factor pool
 - [Kukulk](../kibo/Kukulk.md) — shiny factor pool
@@ -147,14 +148,14 @@ Increases this Kibo's HP by 3%, CRIT Rate by 8%, and EX Power by 300.
 - [Maelshark](../kibo/Maelshark.md) — shiny factor pool
 - [Maewolf](../kibo/Maewolf.md) — shiny factor pool
 - [Magmalos](../kibo/Magmalos.md) — shiny factor pool
+- [Master Beaver](../kibo/Master_Beaver.md) — shiny factor pool
 - [Melareed](../kibo/Melareed.md) — shiny factor pool
 - [Melomey](../kibo/Melomey.md) — shiny factor pool
 - [Melppo](../kibo/Melppo.md) — shiny factor pool
 - [Mimic](../kibo/Mimic.md) — shiny factor pool
 - [Mokoon](../kibo/Mokoon.md) — shiny factor pool
 - [Monya](../kibo/Monya.md) — shiny factor pool
-- [Mustiva](../kibo/Mustiva.md) — shiny factor pool
-- [Nebulion](../kibo/Nebulion.md) — shiny factor pool
+- [Nebula Eon](../kibo/Nebula_Eon.md) — shiny factor pool
 - [Nightmit](../kibo/Nightmit.md) — shiny factor pool
 - [Niybat](../kibo/Niybat.md) — shiny factor pool
 - [Notepole](../kibo/Notepole.md) — shiny factor pool
@@ -172,7 +173,6 @@ Increases this Kibo's HP by 3%, CRIT Rate by 8%, and EX Power by 300.
 - [Radiva](../kibo/Radiva.md) — shiny factor pool
 - [Rafau](../kibo/Rafau.md) — shiny factor pool
 - [Rageshark](../kibo/Rageshark.md) — shiny factor pool
-- [Raikaumo](../kibo/Raikaumo.md) — shiny factor pool
 - [Rainel](../kibo/Rainel.md) — shiny factor pool
 - [Rainy](../kibo/Rainy.md) — shiny factor pool
 - [Raithump](../kibo/Raithump.md) — shiny factor pool
@@ -204,7 +204,8 @@ Increases this Kibo's HP by 3%, CRIT Rate by 8%, and EX Power by 300.
 - [Speekle](../kibo/Speekle.md) — shiny factor pool
 - [Staray](../kibo/Staray.md) — shiny factor pool
 - [Starmy](../kibo/Starmy.md) — shiny factor pool
-- [Starmy of the Perishing Light](../kibo/Starmy_of_the_Perishing_Light.md) — shiny factor pool
+- [Starmy of the Falling Light](../kibo/Starmy_of_the_Falling_Light.md) — shiny factor pool
+- [Striyak](../kibo/Striyak.md) — shiny factor pool
 - [Sweega](../kibo/Sweega.md) — shiny factor pool
 - [Tana](../kibo/Tana.md) — shiny factor pool
 - [Tangtang](../kibo/Tangtang.md) — shiny factor pool
@@ -229,7 +230,6 @@ Increases this Kibo's HP by 3%, CRIT Rate by 8%, and EX Power by 300.
 - [Vindest](../kibo/Vindest.md) — shiny factor pool
 - [Voltest](../kibo/Voltest.md) — shiny factor pool
 - [Waokey](../kibo/Waokey.md) — shiny factor pool
-- [Waver](../kibo/Waver.md) — shiny factor pool
 - [Whoappo](../kibo/Whoappo.md) — shiny factor pool
 - [Windel](../kibo/Windel.md) — shiny factor pool
 - [Windy](../kibo/Windy.md) — shiny factor pool

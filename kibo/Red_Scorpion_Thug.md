@@ -14,7 +14,7 @@ JP 赤蠍螯の暴徒 · id `500487` · element Non-elemental · tier 0 · race 
 
 <img src="../img/skill/tex_icon_petskill_500026_02_6.png" width="48" alt="">
 
-id `50026401` · element Water Attribute
+id `50026401` · element Water
 
 *No in-game name or description: the game has no player text for this skill.*
 
@@ -256,7 +256,7 @@ id `50026401` · element Water Attribute
 
 <img src="../img/skill/tex_icon_petskill_502007_6.png" width="48" alt="">
 
-id `502007` · JP バブルアタック · internal 泡泡攻击 · element Water Attribute
+id `502007` · JP バブルアタック · internal 泡泡攻击 · element Water
 
 Fires a bubble at the target, dealing Water DMG.
 
@@ -297,7 +297,7 @@ Fires a bubble at the target, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502003` · JP 水弾ブラスト · internal 爆裂水球 · element Water Attribute
+id `502003` · JP 水弾ブラスト · internal 爆裂水球 · element Water
 
 Fires a homing water orb at the target. It explodes on hit, dealing Water DMG to enemies in range.
 
@@ -363,7 +363,7 @@ Fires a homing water orb at the target. It explodes on hit, dealing Water DMG to
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50026403` · element Water Attribute
+id `50026403` · element Water
 
 *No in-game name or description: the game has no player text for this skill.*
 

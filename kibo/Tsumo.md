@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500046.png" width="256" alt="Tsumo">
 
-JP ツーモ · id `500046` · element Wood Attribute · tier 2 · race Fantasy, Spirit · role Healing
+JP ツーモ · id `500046` · element Wood · tier 2 · race Fantasy, Spirit · role Healing
 
 Variant name: Variant Tsumo
 
@@ -65,7 +65,7 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 
 <img src="../img/skill/tex_icon_petskill_500048_02_4.png" width="48" alt="">
 
-id `50004604` · JP ツーモの芽吹き · internal 木苞生长 · element Wood Attribute
+id `50004604` · JP ツーモの芽吹き · internal 木苞生长 · element Wood
 
 Creates a field of Wood energy that continuously restores HP to allies in range.
 
@@ -172,7 +172,7 @@ Creates a field of Wood energy that continuously restores HP to allies in range.
 
 <img src="../img/skill/tex_icon_PetSkillPool_505121_4.png" width="48" alt="">
 
-id `505121` · JP 開花の魔弾 · internal 绽放飞弹 · element Wood Attribute
+id `505121` · JP 開花の魔弾 · internal 绽放飞弹 · element Wood
 
 Summons 1 Flower Cannon nearby. It fires missiles at enemies in several volleys, dealing Wood DMG.
 
@@ -223,7 +223,7 @@ Summons 1 Flower Cannon nearby. It fires missiles at enemies in several volleys,
 
 <img src="../img/skill/tex_icon_petskill_505013_4.png" width="48" alt="">
 
-id `505111` · JP 浮遊ミサイル · internal 浮游飞弹 · element Wood Attribute
+id `505111` · JP 浮遊ミサイル · internal 浮游飞弹 · element Wood
 
 Fires 3 energy missiles, dealing Wood DMG to enemies.
 
@@ -282,7 +282,7 @@ Fires 3 energy missiles, dealing Wood DMG to enemies.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50004602` · JP ツーモの突撃 · internal 木苞冲击 · element Wood Attribute
+id `50004602` · JP ツーモの突撃 · internal 木苞冲击 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -333,7 +333,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 
@@ -412,7 +412,7 @@ id `500102`
 
 ### 宠物大招瞬移 — helper (blink)
 
-id `50004605` · element Wood Attribute
+id `50004605` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

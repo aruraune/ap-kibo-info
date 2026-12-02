@@ -1,8 +1,8 @@
-# Raikaumo — Kibo Arena
+# Striyak — Kibo Arena
 
 JP ライカウモ · id `500082` · element Lightning, Earth · tier 5 · race Unique, Beast · role Attack
 
-[← Raikaumo](../kibo/Raikaumo.md) · [arena index](README.md)
+[← Striyak](../kibo/Striyak.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 

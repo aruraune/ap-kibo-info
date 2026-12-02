@@ -1,6 +1,6 @@
 # Rubitz — Kibo Arena
 
-JP ルビッツ · id `500138` · element Fire Attribute, Earth · tier 4 · race Unique, Molt · role Support
+JP ルビッツ · id `500138` · element Fire, Earth · tier 4 · race Unique, Molt · role Support
 
 [← Rubitz](../kibo/Rubitz.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP ルビッツ · id `500138` · element Fire Attribute, Earth · tier 4 · rac
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -119,7 +119,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 <img src="../img/skill/tex_icon_petskill_500140_01_1.png" width="48" alt="">
 
-id `50013805` · JP 宝石弾 · internal 宝石飞射 · element Fire Attribute
+id `50013805` · JP 宝石弾 · internal 宝石飞射 · element Fire
 
 Fires gemstone shards ahead, dealing Fire DMG.
 

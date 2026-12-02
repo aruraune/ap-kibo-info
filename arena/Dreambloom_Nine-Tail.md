@@ -1,6 +1,6 @@
 # Dreambloom Nine-Tail — Kibo Arena
 
-JP 夢華の九尾 · id `500611` · element Fire Attribute, Wind · tier 6 · race Unique, Beast · role Support
+JP 夢華の九尾 · id `500611` · element Fire, Wind · tier 6 · race Unique, Beast · role Support
 
 [← Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP 夢華の九尾 · id `500611` · element Fire Attribute, Wind · tier 6 · r
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -119,7 +119,7 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 
 <img src="../img/skill/tex_icon_petskill_500611_01_1.png" width="48" alt="">
 
-id `50061105` · JP 緋霞熾炎 · internal 绯霞炽炎 · element Fire Attribute
+id `50061105` · JP 緋霞熾炎 · internal 绯霞炽炎 · element Fire
 
 Gathers flames and deals Fire DMG to enemies. While "Interwoven Bonds" is active, also fires spiritfox flames for Fire DMG. "Interwoven Bonds": Further increases Fire DMG dealt.
 

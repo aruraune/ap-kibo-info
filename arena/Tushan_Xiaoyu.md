@@ -103,7 +103,7 @@ id `5080051` · element Light
 
 <img src="../img/skill/tex_icon_petskill_500260_01_4.png" width="48" alt="">
 
-id `50025901` · JP 若葉の息吹 · internal 蓬尾之息 · element Wood Attribute
+id `50025901` · JP 若葉の息吹 · internal 蓬尾之息 · element Wood
 
 Deals Wood DMG to enemies ahead and increases all allies' CRIT Rate. Also grants all allies 1 Wood Mark.
 

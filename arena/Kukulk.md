@@ -1,6 +1,6 @@
 # Kukulk — Kibo Arena
 
-JP クックルク · id `500306` · element Wind, Water Attribute · tier 6 · race Unique, Feather · role Attack
+JP クックルク · id `500306` · element Wind, Water · tier 6 · race Unique, Feather · role Attack
 
 [← Kukulk](../kibo/Kukulk.md) · [arena index](README.md)
 

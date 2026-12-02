@@ -1,6 +1,6 @@
 # Camereus — Kibo Arena
 
-JP カメレウス · id `500035` · element Wood Attribute · tier 2 · race Common · role Support
+JP カメレウス · id `500035` · element Wood · tier 2 · race Common · role Support
 
 [← Camereus](../kibo/Camereus.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP カメレウス · id `500035` · element Wood Attribute · tier 2 · race Co
 
 <img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
-id `5050013` · JP 飛刃 · internal 飞叶 · element Wood Attribute
+id `5050013` · JP 飛刃 · internal 飞叶 · element Wood
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
@@ -43,7 +43,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
+id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood
 
 Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
@@ -89,7 +89,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 <img src="../img/skill/tex_icon_petskill_500035_01_4.png" width="48" alt="">
 
-id `500035105` · JP 厚い守護 · internal 厚实守护 · element Wood Attribute
+id `500035105` · JP 厚い守護 · internal 厚实守护 · element Wood
 
 Taunts nearby enemies and increases DEF of allied Kibo on the field. Also grants those Kibo a buff that restores their this Kibo's Energy every second while off-field.
 

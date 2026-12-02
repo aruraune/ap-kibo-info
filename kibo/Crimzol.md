@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500140.png" width="256" alt="Crimzol">
 
-JP クリムゾル · id `500140` · element Fire Attribute, Earth · tier 4 · race Unique, Molt · role Support
+JP クリムゾル · id `500140` · element Fire, Earth · tier 4 · race Unique, Molt · role Support
 
 > This Kibo is most active underground and in dark places. It has lost nearly all its sight, but its ears have grown remarkably sensitive. It can pick out distant sounds from tiny vibrations traveling through nearby objects.
 
@@ -61,7 +61,7 @@ Home talents: [Mining Pioneer](../home-talents/Mining_Pioneer.md) I–III, [Inna
 
 <img src="../img/skill/tex_icon_petskill_500140_01_1.png" width="48" alt="">
 
-id `50014001` · JP 焔晶爆撃 · internal 炎晶爆袭 · element Fire Attribute
+id `50014001` · JP 焔晶爆撃 · internal 炎晶爆袭 · element Fire
 
 Attacks enemies, dealing Fire DMG and increasing Fire allies' EX Power. Also grants all allies 1 Fire Mark.
 
@@ -265,7 +265,7 @@ Attacks enemies, dealing Fire DMG and increasing Fire allies' EX Power. Also gra
 
 <img src="../img/skill/tex_icon_petskill_501011_1.png" width="48" alt="">
 
-id `501042` · JP 集束レーザー · internal 集束射线 · element Fire Attribute
+id `501042` · JP 集束レーザー · internal 集束射线 · element Fire
 
 Fires a continuous beam forward, dealing Fire DMG.
 
@@ -381,7 +381,7 @@ Summons 3 falling rocks above the target location, dealing Earth DMG to enemies.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50014004` · JP クリムゾルの突襲 · internal 炎晶突袭 · element Fire Attribute
+id `50014004` · JP クリムゾルの突襲 · internal 炎晶突袭 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -432,7 +432,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

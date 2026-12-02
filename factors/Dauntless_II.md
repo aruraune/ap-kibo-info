@@ -52,12 +52,13 @@ Increases this Kibo's Kibo Special Skill CRIT Rate by 8% and CRIT DMG by 17%.
 
 - [Azaley](../kibo/Azaley.md) — innate factor pool
 - [Ballmou](../kibo/Ballmou.md) — innate factor pool
+- [Beaflow](../kibo/Beaflow.md) — innate factor pool
 - [Beaver](../kibo/Beaver.md) — innate factor pool
 - [Birdling](../kibo/Birdling.md) — innate factor pool
 - [Birdling](../kibo/Birdling_500297.md) — innate factor pool
 - [Cabbird](../kibo/Cabbird.md) — innate factor pool
 - [Cabbird](../kibo/Cabbird_500298.md) — innate factor pool
-- [Flaimo](../kibo/Flaimo.md) — innate factor pool
+- [Firebull](../kibo/Firebull.md) — innate factor pool
 - [Flamoo](../kibo/Flamoo.md) — innate factor pool
 - [Flufous](../kibo/Flufous.md) — innate factor pool
 - [Foley](../kibo/Foley.md) — innate factor pool
@@ -71,10 +72,10 @@ Increases this Kibo's Kibo Special Skill CRIT Rate by 8% and CRIT DMG by 17%.
 - [Leoburn](../kibo/Leoburn.md) — innate factor pool
 - [Lindy](../kibo/Lindy.md) — innate factor pool
 - [Luporime](../kibo/Luporime.md) — innate factor pool
+- [Master Beaver](../kibo/Master_Beaver.md) — innate factor pool
 - [Melareed](../kibo/Melareed.md) — innate factor pool
 - [Melppo](../kibo/Melppo.md) — innate factor pool
 - [Monya](../kibo/Monya.md) — innate factor pool
-- [Mustiva](../kibo/Mustiva.md) — innate factor pool
 - [Peachy](../kibo/Peachy.md) — innate factor pool
 - [Royle](../kibo/Royle.md) — innate factor pool
 - [Salamand](../kibo/Salamand.md) — innate factor pool
@@ -87,7 +88,6 @@ Increases this Kibo's Kibo Special Skill CRIT Rate by 8% and CRIT DMG by 17%.
 - [Ur](../kibo/Ur.md) — innate factor pool
 - [Ur](../kibo/Ur_501017.md) — innate factor pool
 - [Waokey](../kibo/Waokey.md) — innate factor pool
-- [Waver](../kibo/Waver.md) — innate factor pool
 - [Windel](../kibo/Windel.md) — innate factor pool
 - [Windy](../kibo/Windy.md) — innate factor pool
 - [Wrathmask](../kibo/Wrathmask.md) — innate factor pool

@@ -1,6 +1,6 @@
 # Lazulin — Kibo Arena
 
-JP ラズリン · id `500110` · element Water Attribute, Wood Attribute · tier 6 · race Special Lifeforms · role Burst
+JP ラズリン · id `500110` · element Water, Wood · tier 6 · race Special Lifeforms · role Burst
 
 [← Lazulin](../kibo/Lazulin.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP ラズリン · id `500110` · element Water Attribute, Wood Attribute · tie
 
 <img src="../img/skill/tex_icon_petskill_502015_6.png" width="48" alt="">
 
-id `5020012` · JP 水弾 · internal 水弹 · element Water Attribute
+id `5020012` · JP 水弾 · internal 水弹 · element Water
 
 Fires a Water Orb at enemies, dealing Water DMG.
 
@@ -37,7 +37,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
+id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood
 
 Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
@@ -83,7 +83,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 <img src="../img/skill/tex_icon_petskill_500026_02_6.png" width="48" alt="">
 
-id `50011005` · JP 霊竜の渦巻き · internal 灵龙漩水 · element Water Attribute
+id `50011005` · JP 霊竜の渦巻き · internal 灵龙漩水 · element Water
 
 Attacks enemies for Water DMG and increases their Water DMG Taken. This Kibo Special Skill deals more DMG while this Kibo's HP is high.
 

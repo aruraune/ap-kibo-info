@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500212.png" width="256" alt="Firock">
 
-JP フィーロック · id `500212` · element Fire Attribute · tier 5 · race Fantasy, Elemental · role Support
+JP フィーロック · id `500212` · element Fire · tier 5 · race Fantasy, Elemental · role Support
 
 > Firock retain the calm disposition they had as Fidro and rarely start a fight. Anger one, though, and it quickly turns dangerous, hurling countless rocks wreathed in searing flames at its enemy.
 
@@ -24,7 +24,7 @@ JP フィーロック · id `500212` · element Fire Attribute · tier 5 · race
 | [Kindling](../farm/README.md#kindling) | 35–55 |
 | [Element](../farm/README.md#element) | 35–55 |
 
-Home talents: [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Fire Element Expert](../home-talents/Fire_Element_Expert.md) I–III, [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater_300303.md) I–III, [Refining Pioneer](../home-talents/Refining_Pioneer.md) I–III
+Home talents: [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Fire Element Master](../home-talents/Fire_Element_Master.md) I–III, [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater_300303.md) I–III, [Refining Pioneer](../home-talents/Refining_Pioneer.md) I–III
 
 ### Ranch materials
 
@@ -57,7 +57,7 @@ Home talents: [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md
 
 <img src="../img/skill/tex_icon_petskill_500212_01_1.png" width="48" alt="">
 
-id `50021201` · JP 爆岩の守護 · internal 爆岩护盾 · element Fire Attribute
+id `50021201` · JP 爆岩の守護 · internal 爆岩护盾 · element Fire
 
 Slams the ground, dealing Fire DMG to enemies and creating a shield that counterattacks. Also grants all allies 1 Fire Mark.
 
@@ -190,7 +190,7 @@ Slams the ground, dealing Fire DMG to enemies and creating a shield that counter
 
 <img src="../img/skill/tex_icon_PetSkillPool_501023_1.png" width="48" alt="">
 
-id `501023` · JP 火柱崩壊 · internal 裂解火柱 · element Fire Attribute
+id `501023` · JP 火柱崩壊 · internal 裂解火柱 · element Fire
 
 Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars outward, dealing Fire DMG.
 
@@ -305,7 +305,7 @@ Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars ou
 
 <img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
-id `501005` · JP 飛散する火球 · internal 飞溅火球 · element Fire Attribute
+id `501005` · JP 飛散する火球 · internal 飞溅火球 · element Fire
 
 Fires 1 large Fireball from above at the target location. On impact, it scatters 3 small Fireballs backward, dealing Fire DMG.
 
@@ -480,7 +480,7 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50021204` · JP フィーロックの重撃 · internal 火卫重击 · element Fire Attribute
+id `50021204` · JP フィーロックの重撃 · internal 火卫重击 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -539,7 +539,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50021205_1.png" width="48" alt="">
 
-id `50021206` · JP 灼焔の突進 · internal 火岩卫-坐骑技能 · element Fire Attribute
+id `50021206` · JP 灼焔の突進 · internal 火岩卫-坐骑技能 · element Fire
 
 Dismounts on activation. Charges forward and rams enemies, dealing up to {0} of ATK as Fire DMG.
 
@@ -626,7 +626,7 @@ Dismounts on activation. Charges forward and rams enemies, dealing up to {0} of 
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

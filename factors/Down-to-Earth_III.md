@@ -25,8 +25,8 @@ Increases this Kibo's HP by 1000.
 - [Clodime](../kibo/Clodime.md) — recommended
 - [Crimzol](../kibo/Crimzol.md) — recommended
 - [Fiar](../kibo/Fiar.md) — recommended
+- [Froglee](../kibo/Froglee.md) — recommended
 - [Frogremi](../kibo/Frogremi.md) — recommended
-- [Frogure](../kibo/Frogure.md) — recommended
 - [Granzalos](../kibo/Granzalos.md) — recommended
 - [Homiro](../kibo/Homiro.md) — recommended
 - [Krisha](../kibo/Krisha.md) — recommended

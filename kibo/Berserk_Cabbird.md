@@ -14,7 +14,7 @@ JP 狂化キャバード · id `500538` · element Dark · tier 0 · race Unique
 
 <img src="../img/skill/tex_icon_petskill_500024_01_4.png" width="48" alt="">
 
-id `50002404` · JP 葉ばたき乱舞 · internal 鸡飞叶跳 · element Wood Attribute
+id `50002404` · JP 葉ばたき乱舞 · internal 鸡飞叶跳 · element Wood
 
 Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 
@@ -147,7 +147,7 @@ Attacks enemies for Wood DMG and grants all allies 1 Wood Mark.
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `505001` · JP 霊木弾 · internal 灵木弹 · element Wood Attribute
+id `505001` · JP 霊木弾 · internal 灵木弹 · element Wood
 
 Fires a Spiritwood Shot at the target, dealing Wood DMG.
 
@@ -204,7 +204,7 @@ Fires a Spiritwood Shot at the target, dealing Wood DMG.
 
 <img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
-id `505002` · JP 舞い散る葉 · internal 飘叶散射 · element Wood Attribute
+id `505002` · JP 舞い散る葉 · internal 飘叶散射 · element Wood
 
 Continuously fires leaves into a rectangular area ahead, dealing Wood DMG.
 
@@ -287,7 +287,7 @@ Continuously fires leaves into a rectangular area ahead, dealing Wood DMG.
 
 <img src="../img/skill/tex_icon_petskill_505003_4.png" width="48" alt="">
 
-id `505003` · JP 絡みつく地棘 · internal 缠绕地刺 · element Wood Attribute
+id `505003` · JP 絡みつく地棘 · internal 缠绕地刺 · element Wood
 
 Extends thorny vines forward, dealing Wood DMG to enemies at the target location.
 
@@ -316,7 +316,7 @@ Extends thorny vines forward, dealing Wood DMG to enemies at the target location
 
 <img src="../img/skill/tex_icon_petskill_505004_4.png" width="48" alt="">
 
-id `505004` · JP 霊木の連株 · internal 株连灵木 · element Wood Attribute
+id `505004` · JP 霊木の連株 · internal 株连灵木 · element Wood
 
 Fires multiple Spiritwood Shots in a cone ahead, dealing Wood DMG.
 
@@ -373,7 +373,7 @@ Fires multiple Spiritwood Shots in a cone ahead, dealing Wood DMG.
 
 <img src="../img/skill/tex_icon_petskill_505005_4.png" width="48" alt="">
 
-id `505005` · JP 緑の波濤 · internal 林涛蔓涌 · element Wood Attribute
+id `505005` · JP 緑の波濤 · internal 林涛蔓涌 · element Wood
 
 Rams forward, dealing Wood DMG to enemies in range.
 
@@ -430,7 +430,7 @@ Rams forward, dealing Wood DMG to enemies in range.
 
 <img src="../img/skill/tex_icon_petskill_505006_4.png" width="48" alt="">
 
-id `505006` · JP 霊木の星屑 · internal 灵木繁星 · element Wood Attribute
+id `505006` · JP 霊木の星屑 · internal 灵木繁星 · element Wood
 
 Fires multiple Spiritwood Shots at the target, dealing Wood DMG.
 
@@ -529,7 +529,7 @@ Fires multiple Spiritwood Shots at the target, dealing Wood DMG.
 
 <img src="../img/skill/tex_icon_petskill_505007_4.png" width="48" alt="">
 
-id `505007` · JP 枯れ落つ枝葉 · internal 枯落枝叶 · element Wood Attribute
+id `505007` · JP 枯れ落つ枝葉 · internal 枯落枝叶 · element Wood
 
 Uses "Withering Branches" on the target enemy, reducing Physical DEF and Magic DEF.
 
@@ -615,7 +615,7 @@ Uses "Withering Branches" on the target enemy, reducing Physical DEF and Magic D
 
 <img src="../img/skill/tex_icon_petskill_505008_4.png" width="48" alt="">
 
-id `505008` · JP 祝福の花粉 · internal 祝福花粉 · element Wood Attribute
+id `505008` · JP 祝福の花粉 · internal 祝福花粉 · element Wood
 
 Scatters pollen on allies on the field, increasing their ATK. Wood allies gain an additional increase. Can stack.
 
@@ -695,7 +695,7 @@ Scatters pollen on allies on the field, increasing their ATK. Wood allies gain a
 
 <img src="../img/skill/tex_icon_petskill_505009_4.png" width="48" alt="">
 
-id `505009` · JP 木の蓄積 · internal 木之蕴蓄 · element Wood Attribute
+id `505009` · JP 木の蓄積 · internal 木之蕴蓄 · element Wood
 
 Deals Wood DMG to the target enemy.
 
@@ -738,7 +738,7 @@ Deals Wood DMG to the target enemy.
 
 <img src="../img/skill/tex_icon_petskill_505010_4.png" width="48" alt="">
 
-id `505010` · JP 創生の霊株 · internal 造生巧株 · element Wood Attribute
+id `505010` · JP 創生の霊株 · internal 造生巧株 · element Wood
 
 Uses "Life-Giving Stump" on the target enemy, dealing continuous Wood DMG. Also restores HP to all allies on the field.
 
@@ -762,7 +762,7 @@ Uses "Life-Giving Stump" on the target enemy, dealing continuous Wood DMG. Also 
 
 <img src="../img/skill/tex_icon_petskill_505021_4.png" width="48" alt="">
 
-id `505011` · JP 森の守護 · internal 森之守护 · element Wood Attribute
+id `505011` · JP 森の守護 · internal 森之守护 · element Wood
 
 Protects allies on the field by reducing their DMG Taken.
 
@@ -1296,7 +1296,7 @@ Slashes ahead, dealing Light DMG to enemies in range.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50002415` · JP キャバードの突撃 · internal 菜菜冲击 · element Wood Attribute
+id `50002415` · JP キャバードの突撃 · internal 菜菜冲击 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 

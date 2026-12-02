@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500067.png" width="256" alt="Flyly">
 
-JP フライリー · id `500067` · element Water Attribute · tier 4 · race Unique, Scale · role Attack
+JP フライリー · id `500067` · element Water · tier 4 · race Unique, Scale · role Attack
 
 Variant name: Variant Flyly
 
@@ -68,7 +68,7 @@ Home talents: [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
 
 <img src="../img/skill/tex_icon_petskill_500068_01_6.png" width="48" alt="">
 
-id `50006701` · JP ブレイクフロー · internal 分裂水流 · element Water Attribute
+id `50006701` · JP ブレイクフロー · internal 分裂水流 · element Water
 
 Attacks in a cone, dealing Water DMG to enemies. Consumes 1 Water Mark to deal EX DMG 1 time.
 
@@ -252,7 +252,7 @@ Attacks in a cone, dealing Water DMG to enemies. Consumes 1 Water Mark to deal E
 
 <img src="../img/skill/tex_icon_PetSkillPool_502052_6.png" width="48" alt="">
 
-id `502051` · JP 水流激射 · internal 激射水流 · element Water Attribute
+id `502051` · JP 水流激射 · internal 激射水流 · element Water
 
 Fires a powerful jet of water ahead, dealing Water DMG.
 
@@ -303,7 +303,7 @@ Fires a powerful jet of water ahead, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_502007_6.png" width="48" alt="">
 
-id `502102` · JP バブル爆雷 · internal 泡泡雷 · element Water Attribute
+id `502102` · JP バブル爆雷 · internal 泡泡雷 · element Water
 
 Creates a bubble near the enemy. It explodes on hit, dealing Water DMG and reducing the enemy's ATK.
 
@@ -369,7 +369,7 @@ Creates a bubble near the enemy. It explodes on hit, dealing Water DMG and reduc
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50006704` · JP スタンテール · internal 痹尾击 · element Water Attribute
+id `50006704` · JP スタンテール · internal 痹尾击 · element Water
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -428,7 +428,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water
 
 Water Element Puzzle Skill
 

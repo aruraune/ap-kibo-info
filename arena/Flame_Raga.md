@@ -1,6 +1,6 @@
 # Flame Raga — Kibo Arena
 
-JP フレイムラーガ · id `500814` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role Burst
+JP フレイムラーガ · id `500814` · element Fire, Earth · tier 5 · race Unique, Beast · role Burst
 
 [← Flame Raga](../kibo/Flame_Raga.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP フレイムラーガ · id `500814` · element Fire Attribute, Earth · tier
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -119,7 +119,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 <img src="../img/skill/tex_icon_petskill_500814_01_1.png" width="48" alt="">
 
-id `50081404` · JP 烈焔滾々 · internal 烈焰滚滚 · element Fire Attribute, Earth
+id `50081404` · JP 烈焔滾々 · internal 烈焰滚滚 · element Fire, Earth
 
 Rolls into enemies, dealing Fire DMG and inflicting "Burn". "Burn": Deals Fire DMG to the target every 1s.
 

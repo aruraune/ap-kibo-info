@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500005.png" width="256" alt="Fifi">
 
-JP フィフィ · id `500005` · element Fire Attribute · tier 1 · race Fantasy, Elemental · role Support
+JP フィフィ · id `500005` · element Fire · tier 1 · race Fantasy, Elemental · role Support
 
 > Active and curious, Fifi enjoy lively surroundings. They look angry, but their temper is milder than it appears.
 
@@ -24,7 +24,7 @@ JP フィフィ · id `500005` · element Fire Attribute · tier 1 · race Fanta
 | [Element](../farm/README.md#element) | 30–45 |
 | [Kindling](../farm/README.md#kindling) | 30–45 |
 
-Home talents: [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Fire Element Expert](../home-talents/Fire_Element_Expert.md) I–III, [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater_300303.md) I–III, [Refining Pioneer](../home-talents/Refining_Pioneer.md) I–III
+Home talents: [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Fire Element Master](../home-talents/Fire_Element_Master.md) I–III, [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater_300303.md) I–III, [Refining Pioneer](../home-talents/Refining_Pioneer.md) I–III
 
 ### Ranch materials
 
@@ -56,7 +56,7 @@ Home talents: [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md
 
 <img src="../img/skill/tex_icon_petskill_500007_01_1.png" width="48" alt="">
 
-id `50000502` · JP 火精の炎環 · internal 火环 · element Fire Attribute
+id `50000502` · JP 火精の炎環 · internal 火环 · element Fire
 
 Creates a ring of flame around itself, dealing Fire DMG to enemies.
 
@@ -163,7 +163,7 @@ Creates a ring of flame around itself, dealing Fire DMG to enemies.
 
 <img src="../img/skill/tex_icon_PetSkillPool_501051_1.png" width="48" alt="">
 
-id `501051` · JP 火球浮遊 · internal 浮游火球 · element Fire Attribute
+id `501051` · JP 火球浮遊 · internal 浮游火球 · element Fire
 
 Launches 2 small Fireballs into the air and sends them toward enemies, dealing Fire DMG.
 
@@ -222,7 +222,7 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50000504` · JP フィフィの火球 · internal 灵仔火球 · element Fire Attribute
+id `50000504` · JP フィフィの火球 · internal 灵仔火球 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -279,7 +279,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

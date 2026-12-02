@@ -1,8 +1,8 @@
-# Deegarm — Kibo Arena
+# DeeGarm — Kibo Arena
 
 JP ディーガルム · id `500062` · element Dark · tier 0 · race Common · role 
 
-[← Deegarm](../kibo/Deegarm.md) · [arena index](README.md)
+[← DeeGarm](../kibo/DeeGarm.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 

@@ -1,6 +1,6 @@
 # Birdling — Kibo Arena
 
-JP キャベッコ · id `500023` · element Wood Attribute · tier 3 · race Unique, Feather · role Attack
+JP キャベッコ · id `500023` · element Wood · tier 3 · race Unique, Feather · role Attack
 
 [← Birdling](../kibo/Birdling.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP キャベッコ · id `500023` · element Wood Attribute · tier 3 · race Un
 
 <img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
-id `5050013` · JP 飛刃 · internal 飞叶 · element Wood Attribute
+id `5050013` · JP 飛刃 · internal 飞叶 · element Wood
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
@@ -43,7 +43,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
+id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood
 
 Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
@@ -89,7 +89,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 <img src="../img/skill/tex_icon_petskill_500024_01_4.png" width="48" alt="">
 
-id `50002310` · JP 種爆弾 · internal 种子爆弹 · element Wood Attribute
+id `50002310` · JP 種爆弾 · internal 种子爆弹 · element Wood
 
 Fires seeds, dealing Wood DMG to enemies.
 

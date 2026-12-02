@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500006.png" width="256" alt="Firel">
 
-JP ファイエル · id `500006` · element Fire Attribute · tier 1 · race Fantasy, Elemental · role Support
+JP ファイエル · id `500006` · element Fire · tier 1 · race Fantasy, Elemental · role Support
 
 > Firel can release flames and control both its own temperature and that of its surroundings. It still hasn't quite mastered this, so temperatures can fluctuate unpredictably.
 
@@ -24,7 +24,7 @@ JP ファイエル · id `500006` · element Fire Attribute · tier 1 · race Fa
 | [Element](../farm/README.md#element) | 30–45 |
 | [Kindling](../farm/README.md#kindling) | 30–45 |
 
-Home talents: [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Fire Element Expert](../home-talents/Fire_Element_Expert.md) I–III, [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater_300303.md) I–III, [Refining Pioneer](../home-talents/Refining_Pioneer.md) I–III
+Home talents: [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Fire Element Master](../home-talents/Fire_Element_Master.md) I–III, [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reliable Light Eater](../home-talents/Reliable_Light_Eater_300303.md) I–III, [Refining Pioneer](../home-talents/Refining_Pioneer.md) I–III
 
 ### Ranch materials
 
@@ -60,7 +60,7 @@ Home talents: [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md
 
 <img src="../img/skill/tex_icon_petskill_500007_01_1.png" width="48" alt="">
 
-id `50000602` · JP 火霊の炎環 · internal 灵偶火环 · element Fire Attribute
+id `50000602` · JP 火霊の炎環 · internal 灵偶火环 · element Fire
 
 Creates a ring of fire around self, dealing Fire DMG to enemies. Also increases Fire DMG dealt by all allies.
 
@@ -207,7 +207,7 @@ Creates a ring of fire around self, dealing Fire DMG to enemies. Also increases 
 
 <img src="../img/skill/tex_icon_PetSkillPool_501051_1.png" width="48" alt="">
 
-id `501051` · JP 火球浮遊 · internal 浮游火球 · element Fire Attribute
+id `501051` · JP 火球浮遊 · internal 浮游火球 · element Fire
 
 Launches 2 small Fireballs into the air and sends them toward enemies, dealing Fire DMG.
 
@@ -264,7 +264,7 @@ Launches 2 small Fireballs into the air and sends them toward enemies, dealing F
 
 <img src="../img/skill/tex_icon_petskill_501015_1.png" width="48" alt="">
 
-id `501065` · JP メテオスマッシュ · internal 陨石坠落 · element Fire Attribute
+id `501065` · JP メテオスマッシュ · internal 陨石坠落 · element Fire
 
 Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
@@ -323,7 +323,7 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50000604` · JP ファイエルの火球 · internal 灵偶火球 · element Fire Attribute
+id `50000604` · JP ファイエルの火球 · internal 灵偶火球 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -380,7 +380,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

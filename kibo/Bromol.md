@@ -498,7 +498,7 @@ Raises rocks from the ground, dealing Earth DMG to enemies in a rectangular area
 
   </details>
 
-### Lock Roll — Skill
+### Rock Roll — Skill
 
 <img src="../img/skill/tex_icon_petskill_506004_3.png" width="48" alt="">
 

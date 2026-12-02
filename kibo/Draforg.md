@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500765.png" width="256" alt="Draforg">
 
-JP ドラフォルグ · id `500765` · element Fire Attribute · tier 6 · race Unique, Scale · role Attack
+JP ドラフォルグ · id `500765` · element Fire · tier 6 · race Unique, Scale · role Attack
 
 > As Draforg matures, its ambition grows along with its size and strength. By this stage it already has an established territory, with heaps of treasures gathered from far and wide in the depths of its cave: ores, gems, broken weapons, and objects made by sapient peoples whose purpose it doesn't understand but which "look impressive somehow." Unlike its reckless younger self, Draforg is beginning to learn strategy and leadership.
 
@@ -43,7 +43,7 @@ Home talents: [Mining Pioneer](../home-talents/Mining_Pioneer.md) I–III, [Mini
 
 <img src="../img/skill/tex_icon_petskill_500766_01_1.png" width="48" alt="">
 
-id `50076501` · JP ドラフォルグの烈火 · internal 炽焰煌煌 · element Fire Attribute
+id `50076501` · JP ドラフォルグの烈火 · internal 炽焰煌煌 · element Fire
 
 Repeatedly attacks enemies, dealing Fire DMG.
 
@@ -266,7 +266,7 @@ Repeatedly attacks enemies, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire Attribute
+id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -388,7 +388,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_501015_1.png" width="48" alt="">
 
-id `501014` · JP メテオフォール · internal 陨石坠落 · element Fire Attribute
+id `501014` · JP メテオフォール · internal 陨石坠落 · element Fire
 
 Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
@@ -476,7 +476,7 @@ Summons 1 meteor overhead and drops it on the enemy, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50076504` · JP ドラフォルグの堅翼 · internal 炽煌坚翼 · element Fire Attribute
+id `50076504` · JP ドラフォルグの堅翼 · internal 炽煌坚翼 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -533,7 +533,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

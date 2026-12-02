@@ -42,7 +42,7 @@ Increases this Kibo's ATK by 10% and EX Power by 170.
 - [Electrocutter](../kibo/Electrocutter.md) — shiny factor pool
 - [Fearclaw](../kibo/Fearclaw.md) — shiny factor pool
 - [Fiar](../kibo/Fiar.md) — shiny factor pool
-- [Flaimo](../kibo/Flaimo.md) — shiny factor pool
+- [Firebull](../kibo/Firebull.md) — shiny factor pool
 - [Flamme](../kibo/Flamme.md) — shiny factor pool
 - [Flammy](../kibo/Flammy.md) — shiny factor pool
 - [Flamoo](../kibo/Flamoo.md) — shiny factor pool
@@ -94,7 +94,6 @@ Increases this Kibo's ATK by 10% and EX Power by 170.
 - [Popoty](../kibo/Popoty.md) — shiny factor pool
 - [Puffershark](../kibo/Puffershark.md) — shiny factor pool
 - [Rageshark](../kibo/Rageshark.md) — shiny factor pool
-- [Raikaumo](../kibo/Raikaumo.md) — shiny factor pool
 - [Rainel](../kibo/Rainel.md) — shiny factor pool
 - [Rainy](../kibo/Rainy.md) — shiny factor pool
 - [Raithump](../kibo/Raithump.md) — shiny factor pool
@@ -109,6 +108,7 @@ Increases this Kibo's ATK by 10% and EX Power by 170.
 - [Speekle](../kibo/Speekle.md) — shiny factor pool
 - [Staray](../kibo/Staray.md) — shiny factor pool
 - [Starmy](../kibo/Starmy.md) — shiny factor pool
+- [Striyak](../kibo/Striyak.md) — shiny factor pool
 - [Sweega](../kibo/Sweega.md) — shiny factor pool
 - [Tana](../kibo/Tana.md) — shiny factor pool
 - [Tangtang](../kibo/Tangtang.md) — shiny factor pool

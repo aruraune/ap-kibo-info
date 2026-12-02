@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500156.png" width="256" alt="Peachy">
 
-JP ピーチィ · id `500156` · element Fire Attribute · tier 3 · race Unique, Feather · role Attack
+JP ピーチィ · id `500156` · element Fire · tier 3 · race Unique, Feather · role Attack
 
 Variant name: Variant Peachy
 
@@ -60,7 +60,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500158_02_1.png" width="48" alt="">
 
-id `50015602` · JP 火花の旋風 · internal 火花旋风 · element Fire Attribute
+id `50015602` · JP 火花の旋風 · internal 火花旋风 · element Fire
 
 Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
 
@@ -193,7 +193,7 @@ Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire Attribute
+id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -317,7 +317,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50015604` · JP ピーチィの射撃 · internal 火花射击 · element Fire Attribute
+id `50015604` · JP ピーチィの射撃 · internal 火花射击 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -374,7 +374,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

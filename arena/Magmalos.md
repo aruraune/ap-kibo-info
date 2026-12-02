@@ -1,6 +1,6 @@
 # Magmalos — Kibo Arena
 
-JP マグマロス · id `500085` · element Fire Attribute, Earth · tier 4 · race Unique, Beast · role Support
+JP マグマロス · id `500085` · element Fire, Earth · tier 4 · race Unique, Beast · role Support
 
 [← Magmalos](../kibo/Magmalos.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP マグマロス · id `500085` · element Fire Attribute, Earth · tier 4 · 
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -119,7 +119,7 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 <img src="../img/skill/tex_icon_petskill_500083_02_1.png" width="48" alt="">
 
-id `50008510` · JP 灼熱の隕星 · internal 炽火陨星 · element Fire Attribute
+id `50008510` · JP 灼熱の隕星 · internal 炽火陨星 · element Fire
 
 Slams enemies and sets the area alight, dealing Fire DMG and Taunting enemies in range.
 

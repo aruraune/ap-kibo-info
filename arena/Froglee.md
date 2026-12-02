@@ -1,8 +1,8 @@
-# Frogure — Kibo Arena
+# Froglee — Kibo Arena
 
 JP フログーレ · id `500369` · element Wind, Lightning · tier 4 · race Unique, Molt · role Support
 
-[← Frogure](../kibo/Frogure.md) · [arena index](README.md)
+[← Froglee](../kibo/Froglee.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 

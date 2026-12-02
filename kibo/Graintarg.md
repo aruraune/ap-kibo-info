@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500421.png" width="256" alt="Graintarg">
 
-JP グレイターグ · id `500421` · element Wood Attribute, Earth · tier 5 · race Unique, Scale · role Healing
+JP グレイターグ · id `500421` · element Wood, Earth · tier 5 · race Unique, Scale · role Healing
 
 > Once quick and lively, Graintarg is now much more laid-back. It's often seen lounging beside its pile of grain, calmly waiting for Grainy and Grenard to bring tribute. Its chest scales are covered with carefully selected plump grains. Grainy and Grenard often marvel at the collection, and every time, Graintarg puffs out its chest, looking terribly pleased with itself.
 
@@ -55,7 +55,7 @@ Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
 
 <img src="../img/skill/tex_icon_petskill_500421_01_4.png" width="48" alt="">
 
-id `50042101` · JP 種まきの季節 · internal 播种季节 · element Wood Attribute
+id `50042101` · JP 種まきの季節 · internal 播种季节 · element Wood
 
 Releases 5 unripe wheat seeds. When an ally picks one up, it restores Energy and HP to that ally. The seeds ripen after 5s, restoring more when picked up.
 
@@ -243,7 +243,7 @@ Releases 5 unripe wheat seeds. When an ally picks one up, it restores Energy and
 
 <img src="../img/skill/tex_icon_PetSkillPool_505032_4.png" width="48" alt="">
 
-id `505032` · JP 種の弾雨 · internal 种子倾泻 · element Wood Attribute
+id `505032` · JP 種の弾雨 · internal 种子倾泻 · element Wood
 
 Rapidly fires seeds in a cone ahead, dealing Wood DMG to enemies.
 
@@ -359,7 +359,7 @@ Summons 3 falling rocks above the target location, dealing Earth DMG to enemies.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50042103` · JP グレイターグの重撃 · internal 大王重击 · element Wood Attribute
+id `50042103` · JP グレイターグの重撃 · internal 大王重击 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -410,7 +410,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

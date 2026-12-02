@@ -1,8 +1,8 @@
-# Nebulion — Kibo Arena
+# Nebula Eon — Kibo Arena
 
 JP ネビュリオン · id `500220` · element Dark, Lightning · tier 9 · race Unique, Beast · role Support
 
-[← Nebulion](../kibo/Nebulion.md) · [arena index](README.md)
+[← Nebula Eon](../kibo/Nebula_Eon.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 

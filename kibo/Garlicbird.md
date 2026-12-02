@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500897.png" width="256" alt="Garlicbird">
 
-JP 蒜鳥 · id `500897` · element Wood Attribute · tier 3 · race Unique, Feather · role Burst
+JP 蒜鳥 · id `500897` · element Wood · tier 3 · race Unique, Feather · role Burst
 
 > Garlicbird's body is springy, and its feathers are soft and fluffy. Even a light touch makes it shed plenty of pungent feather dust, so it's good at driving enemies away. Garlicbird is quite short-tempered and bounces around in anger at the smallest slight. It's forgetful, though, and soon has no idea what upset it. Then something else catches its interest.
 
@@ -59,7 +59,7 @@ Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
 
 <img src="../img/skill/tex_icon_petskill_500897_01_4.png" width="48" alt="">
 
-id `50089701` · JP 味しみしみ · internal 蒜鸟-宠物大招 · element Wood Attribute
+id `50089701` · JP 味しみしみ · internal 蒜鸟-宠物大招 · element Wood
 
 Leaps in anger 3 times. Each landing deals Wood DMG to enemies in the area and leaves acrid smoke. Enemies that touch the smoke take more DMG, and allies gain Break Efficiency.
 
@@ -252,7 +252,7 @@ Leaps in anger 3 times. Each landing deals Wood DMG to enemies in the area and l
 
 <img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
-id `505061` · JP 3連葉刃 · internal 多重飞叶 · element Wood Attribute
+id `505061` · JP 3連葉刃 · internal 多重飞叶 · element Wood
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
@@ -311,7 +311,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50089702` · JP 大蒜、大蒜 · internal 蒜鸟-合击技能 · element Wood Attribute
+id `50089702` · JP 大蒜、大蒜 · internal 蒜鸟-合击技能 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -370,7 +370,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50002406_4.png" width="48" alt="">
 
-id `50002408` · JP ヘリバード · internal 紧急爬升 · element Wood Attribute
+id `50002408` · JP ヘリバード · internal 紧急爬升 · element Wood
 
 Beats its wings hard to rise straight up.
 
@@ -395,7 +395,7 @@ Beats its wings hard to rise straight up.
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

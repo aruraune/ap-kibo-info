@@ -8,12 +8,12 @@
 | [Earth Element Master](Earth_Element_Master.md) | Element | 2 |
 | [Elemental Pioneer](Elemental_Pioneer.md) | Element | 54 |
 | [Farming Pioneer](Farming_Pioneer.md) | Farming | 51 |
-| [Fire Element Expert](Fire_Element_Expert.md) | Element | 8 |
+| [Fire Element Master](Fire_Element_Master.md) | Element | 8 |
 | [Forging Pioneer](Forging_Pioneer.md) | Smithing | 25 |
 | [Hatching Boost](Hatching_Boost.md) | Tending | 23 |
 | [Hunting Intuition](Hunting_Intuition.md) | Tending | 23 |
 | [Hunting Pioneer](Hunting_Pioneer.md) | Tending | 23 |
-| [Ice Element Expert](Ice_Element_Expert.md) | Element | 10 |
+| [Ice Element Master](Ice_Element_Master.md) | Element | 10 |
 | [Innate Element Crafter](Innate_Element_Crafter.md) | Element | 54 |
 | [Innate Miller](Innate_Miller.md) | Handiwork | 43 |
 | [Innate Refiner](Innate_Refiner.md) | Kindling | 38 |
@@ -34,7 +34,7 @@
 | [Reliable Light Eater](Reliable_Light_Eater_800803.md) | Smithing | 25 |
 | [Spinning Pioneer](Spinning_Pioneer.md) | Handiwork | 45 |
 | [Tanning Pioneer](Tanning_Pioneer.md) | Handiwork | 45 |
-| [Water Element Expert](Water_Element_Expert.md) | Element | 5 |
+| [Water Element Master](Water_Element_Master.md) | Element | 5 |
 | [Watering Pioneer](Watering_Pioneer.md) | Watering | 27 |
-| [Wind Element Expert](Wind_Element_Expert.md) | Element | 4 |
+| [Wind Element Master](Wind_Element_Master.md) | Element | 4 |
 | [Wood Element Master](Wood_Element_Master.md) | Element | 3 |

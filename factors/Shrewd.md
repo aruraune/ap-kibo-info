@@ -42,6 +42,7 @@ Increases this Kibo's DEF Penetration by 21%.
 - [Azudran](../kibo/Azudran.md) — shiny factor pool
 - [Ballmou](../kibo/Ballmou.md) — shiny factor pool
 - [Batty](../kibo/Batty.md) — shiny factor pool
+- [Beaflow](../kibo/Beaflow.md) — shiny factor pool
 - [Beaver](../kibo/Beaver.md) — shiny factor pool
 - [Birdling](../kibo/Birdling.md) — shiny factor pool
 - [Birdling](../kibo/Birdling_500297.md) — shiny factor pool
@@ -62,8 +63,8 @@ Increases this Kibo's DEF Penetration by 21%.
 - [Electrily](../kibo/Electrily.md) — shiny factor pool
 - [Electrocutter](../kibo/Electrocutter.md) — shiny factor pool
 - [Fearclaw](../kibo/Fearclaw.md) — shiny factor pool
+- [Firebull](../kibo/Firebull.md) — shiny factor pool
 - [Fireraga](../kibo/Fireraga.md) — shiny factor pool
-- [Flaimo](../kibo/Flaimo.md) — shiny factor pool
 - [Flame Raga](../kibo/Flame_Raga.md) — shiny factor pool
 - [Flamme](../kibo/Flamme.md) — shiny factor pool
 - [Flammy](../kibo/Flammy.md) — shiny factor pool
@@ -107,10 +108,10 @@ Increases this Kibo's DEF Penetration by 21%.
 - [Maefon](../kibo/Maefon.md) — shiny factor pool
 - [Maelshark](../kibo/Maelshark.md) — shiny factor pool
 - [Maewolf](../kibo/Maewolf.md) — shiny factor pool
+- [Master Beaver](../kibo/Master_Beaver.md) — shiny factor pool
 - [Melareed](../kibo/Melareed.md) — shiny factor pool
 - [Melppo](../kibo/Melppo.md) — shiny factor pool
 - [Monya](../kibo/Monya.md) — shiny factor pool
-- [Mustiva](../kibo/Mustiva.md) — shiny factor pool
 - [Nightmit](../kibo/Nightmit.md) — shiny factor pool
 - [Niybat](../kibo/Niybat.md) — shiny factor pool
 - [Nyahoo](../kibo/Nyahoo.md) — shiny factor pool
@@ -121,7 +122,6 @@ Increases this Kibo's DEF Penetration by 21%.
 - [Ponylo](../kibo/Ponylo.md) — shiny factor pool
 - [Puffershark](../kibo/Puffershark.md) — shiny factor pool
 - [Rageshark](../kibo/Rageshark.md) — shiny factor pool
-- [Raikaumo](../kibo/Raikaumo.md) — shiny factor pool
 - [Raithump](../kibo/Raithump.md) — shiny factor pool
 - [Royle](../kibo/Royle.md) — shiny factor pool
 - [Salamand](../kibo/Salamand.md) — shiny factor pool
@@ -137,6 +137,7 @@ Increases this Kibo's DEF Penetration by 21%.
 - [Snowpup](../kibo/Snowpup.md) — shiny factor pool
 - [Staray](../kibo/Staray.md) — shiny factor pool
 - [Starmy](../kibo/Starmy.md) — shiny factor pool
+- [Striyak](../kibo/Striyak.md) — shiny factor pool
 - [Sweega](../kibo/Sweega.md) — shiny factor pool
 - [Tana](../kibo/Tana.md) — shiny factor pool
 - [Tangtang](../kibo/Tangtang.md) — shiny factor pool
@@ -153,7 +154,6 @@ Increases this Kibo's DEF Penetration by 21%.
 - [Vindest](../kibo/Vindest.md) — shiny factor pool
 - [Voltest](../kibo/Voltest.md) — shiny factor pool
 - [Waokey](../kibo/Waokey.md) — shiny factor pool
-- [Waver](../kibo/Waver.md) — shiny factor pool
 - [Wingriff](../kibo/Wingriff.md) — shiny factor pool
 - [Woodel](../kibo/Woodel.md) — shiny factor pool
 - [Woody](../kibo/Woody.md) — shiny factor pool

@@ -1,6 +1,6 @@
 # Kaea — Kibo Arena
 
-JP カエア · id `500752` · element Water Attribute · tier 5 · race Unique, Beast · role Support
+JP カエア · id `500752` · element Water · tier 5 · race Unique, Beast · role Support
 
 [← Kaea](../kibo/Kaea.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP カエア · id `500752` · element Water Attribute · tier 5 · race Unique,
 
 <img src="../img/skill/tex_icon_petskill_502015_6.png" width="48" alt="">
 
-id `5020012` · JP 水弾 · internal 水弹 · element Water Attribute
+id `5020012` · JP 水弾 · internal 水弹 · element Water
 
 Fires a Water Orb at enemies, dealing Water DMG.
 
@@ -37,7 +37,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
+id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water
 
 Fires a large water ball at enemies, dealing Water DMG.
 
@@ -64,7 +64,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_500752_01_6.png" width="48" alt="">
 
-id `50075204` · JP 虹の雨 · internal 彩虹之雨 · element Water Attribute
+id `50075204` · JP 虹の雨 · internal 彩虹之雨 · element Water
 
 Summons a field that increases DEF and Healing Received for allied Kibo inside. Also deals Water DMG to enemies in the field.
 

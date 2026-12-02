@@ -2,7 +2,7 @@
 
 <img src="../img/char/108001.png" width="256" alt="Terara">
 
-JP テララ · id `108001` · element Fire Attribute · rarity 3 · role Attacker, Mark EX, Charged Attack
+JP テララ · id `108001` · element Fire · rarity 3 · role Attacker, Mark EX, Charged Attack
 
 > Hey there! Terara here! I hear you're in trouble, huh? Heh heh, relax. I'm here now, so everything's gonna be fine!
 

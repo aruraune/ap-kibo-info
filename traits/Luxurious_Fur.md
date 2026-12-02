@@ -75,7 +75,7 @@ Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all a
 
 ## Kibo with this trait
 
-- [Flattail](../kibo/Flattail.md) — fixed trait
-- [Kronek](../kibo/Kronek.md) — fixed trait
+- [Corovulpe](../kibo/Corovulpe.md) — fixed trait
+- [Floratail](../kibo/Floratail.md) — fixed trait
 - [Leafox](../kibo/Leafox.md) — fixed trait
 - [Reidos](../kibo/Reidos.md) — fixed trait

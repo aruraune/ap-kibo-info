@@ -2,7 +2,7 @@
 
 <img src="../img/char/101003.png" width="256" alt="Han Youyou">
 
-JP 寒悠悠 · id `101003` · element Fire Attribute · rarity 3 · role Debuff, Buff, Apply Mark
+JP 寒悠悠 · id `101003` · element Fire · rarity 3 · role Debuff, Buff, Apply Mark
 
 > Hey, hey! I am none other than Han Youyou... Wait, wait! I shouldn't be talking so loud! Could you check behind me? Somebody might be following me!
 

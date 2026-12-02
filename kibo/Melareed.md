@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500215.png" width="256" alt="Melareed">
 
-JP メラリード · id `500215` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
+JP メラリード · id `500215` · element Fire · tier 5 · race Unique, Beast · role Attack
 
 > Melareed are quick off the mark and adept at cornering prey. Flames burn on their brows and at the tips of their tails, letting them hurt enemies in a fight. Their biting and scratching have also grown more practiced. They're more cautious than they were as cubs, but still just as curious about the unknown. They show their playful side only when they know they're safe.
 
@@ -55,7 +55,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500216_01_1.png" width="48" alt="">
 
-id `50021501` · JP 爆燃の爪 · internal 爆燃爪 · element Fire Attribute
+id `50021501` · JP 爆燃の爪 · internal 爆燃爪 · element Fire
 
 Attacks enemies for Fire DMG.
 
@@ -162,7 +162,7 @@ Attacks enemies for Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
-id `501005` · JP 飛散する火球 · internal 飞溅火球 · element Fire Attribute
+id `501005` · JP 飛散する火球 · internal 飞溅火球 · element Fire
 
 Fires 1 large Fireball from above at the target location. On impact, it scatters 3 small Fireballs backward, dealing Fire DMG.
 
@@ -335,7 +335,7 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
 <img src="../img/skill/tex_icon_PetSkillPool_501012_1.png" width="48" alt="">
 
-id `501012` · JP 烈火爆発 · internal 烈焰爆发 · element Fire Attribute
+id `501012` · JP 烈火爆発 · internal 烈焰爆发 · element Fire
 
 Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
@@ -449,7 +449,7 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50021504` · JP メラリードの猛撃 · internal 炎豹猛击 · element Fire Attribute
+id `50021504` · JP メラリードの猛撃 · internal 炎豹猛击 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -506,7 +506,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

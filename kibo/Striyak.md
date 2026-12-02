@@ -1,16 +1,16 @@
-# Raikaumo
+# Striyak
 
-<img src="../img/kibo/500082.png" width="256" alt="Raikaumo">
+<img src="../img/kibo/500082.png" width="256" alt="Striyak">
 
 JP ライカウモ · id `500082` · element Lightning, Earth · tier 5 · race Unique, Beast · role Attack
 
-> Thick fur covers Raikaumo from head to toe. It looks lumbering, but it's swift and moves with considerable force. Normally it's calm and never picks a fight with other Kibo. Make it angry, though, and it turns into a runaway war chariot.
+> Thick fur covers Striyak from head to toe. It looks lumbering, but it's swift and moves with considerable force. Normally it's calm and never picks a fight with other Kibo. Make it angry, though, and it turns into a runaway war chariot.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Raikaumo.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Striyak.md)
 
 ## Evolution
 
-| <img src="../img/kibo/500576.png" width="96" alt=""><br>[Raithump](../kibo/Raithump.md) | → Lv70, Thunderheart Wood ×1 | <img src="../img/kibo/500082.png" width="96" alt=""><br>**Raikaumo** |
+| <img src="../img/kibo/500576.png" width="96" alt=""><br>[Raithump](../kibo/Raithump.md) | → Lv70, Thunderheart Wood ×1 | <img src="../img/kibo/500082.png" width="96" alt=""><br>**Striyak** |
 |---|---|---|
 
 ## Farm jobs

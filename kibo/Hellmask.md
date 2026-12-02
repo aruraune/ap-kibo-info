@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500321.png" width="256" alt="Hellmask">
 
-JP 獄鬼面 · id `500321` · element Dark, Fire Attribute · tier 5 · race Fantasy, Spirit · role Burst
+JP 獄鬼面 · id `500321` · element Dark, Fire · tier 5 · race Fantasy, Spirit · role Burst
 
 > Hellmask is cantankerous and hates being approached. It attacks intruders in its territory without hesitation. Its huge, eerie frame is imposing and full of explosive power. Some of its Will-o'-the-Wisps have turned into arms, and the chains entwined around it seem to bind a part of its raging emotions.
 
@@ -24,7 +24,7 @@ JP 獄鬼面 · id `500321` · element Dark, Fire Attribute · tier 5 · race Fa
 | [Smithing](../farm/README.md#smithing) | 10–70 |
 | [Element](../farm/README.md#element) | 10–70 |
 
-Home talents: [Reliable Light Eater](../home-talents/Reliable_Light_Eater_800803.md) I–III, [Forging Pioneer](../home-talents/Forging_Pioneer.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Dark Element Master](../home-talents/Dark_Element_Master.md) I–III, [Fire Element Expert](../home-talents/Fire_Element_Expert.md) I–III
+Home talents: [Reliable Light Eater](../home-talents/Reliable_Light_Eater_800803.md) I–III, [Forging Pioneer](../home-talents/Forging_Pioneer.md) I–III, [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III, [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md) I–III, [Dark Element Master](../home-talents/Dark_Element_Master.md) I–III, [Fire Element Master](../home-talents/Fire_Element_Master.md) I–III
 
 ### Ranch materials
 
@@ -623,7 +623,7 @@ id `700309`
 
 ### 火-解密技能 — slot 507
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

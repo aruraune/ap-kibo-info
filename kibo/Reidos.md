@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500751.png" width="256" alt="Reidos">
 
-JP レイドス · id `500751` · element Wood Attribute · tier 4 · race Unique, Beast · role Support
+JP レイドス · id `500751` · element Wood · tier 4 · race Unique, Beast · role Support
 
 > "Reidos" is exceptionally rare among the deer. Plants sprout and flowers bloom wherever it steps. The deer often follow in its tracks, as if it were the guardian spirit of the forest. Reidos was the first visitor to Metsa's Garden of Evergreen. Curious about the Forest Elf who had come to the woods, it brought her branches in its mouth while she wondered how to care for the plants scattered across the land... Metsa never set out to tame Reidos. Even so, it always chooses to walk beside her, more like a guardian bestowed by the land and its wilds than an ordinary companion.
 
@@ -41,7 +41,7 @@ Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
 
 <img src="../img/skill/tex_icon_petskill_500751_01_4.png" width="48" alt="">
 
-id `50075101` · JP 森の守護者の祝福 · internal 森境祝福 · element Wood Attribute
+id `50075101` · JP 森の守護者の祝福 · internal 森境祝福 · element Wood
 
 Immediately removes damage-over-time effects from all allies and increases their Wood DMG. Also grants all allies 1 Wood Mark.
 
@@ -243,7 +243,7 @@ Immediately removes damage-over-time effects from all allies and increases their
 
 <img src="../img/skill/tex_icon_PetSkillPool_505083_4.png" width="48" alt="">
 
-id `505083` · JP 茨の包囲 · internal 荆棘围猎 · element Wood Attribute
+id `505083` · JP 茨の包囲 · internal 荆棘围猎 · element Wood
 
 Fires 3 homing thorns that explode on hit and raise spikes from the ground, dealing Wood DMG and inflicting "Laceration". "Laceration": Deals continuous Non-elemental DMG to the target.
 
@@ -314,7 +314,7 @@ Fires 3 homing thorns that explode on hit and raise spikes from the ground, deal
 
 <img src="../img/skill/tex_icon_PetSkillPool_505135_4.png" width="48" alt="">
 
-id `505135` · JP 連射エネルギー弾 · internal 连射能量弹 · element Wood Attribute
+id `505135` · JP 連射エネルギー弾 · internal 连射能量弹 · element Wood
 
 Fires 6 enhanced Energy Shots in succession. They slowly home in on enemies and deal Wood DMG.
 
@@ -373,7 +373,7 @@ Fires 6 enhanced Energy Shots in succession. They slowly home in on enemies and 
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50075104` · JP レイドスの一撃 · internal 莱朵斯之击 · element Wood Attribute
+id `50075104` · JP レイドスの一撃 · internal 莱朵斯之击 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -424,7 +424,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

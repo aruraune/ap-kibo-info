@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500207.png" width="256" alt="Kinoka">
 
-JP キノカ · id `500207` · element Wood Attribute · tier 4 · race Unique, Beast · role Support
+JP キノカ · id `500207` · element Wood · tier 4 · race Unique, Beast · role Support
 
 > For all their calm grace, Kinoka are remarkably lively. Strong and nimble, they race freely through the forest and are often found wandering along woodland streams.
 
@@ -60,7 +60,7 @@ Home talents: [Logging Pioneer](../home-talents/Logging_Pioneer.md) I–III, [Re
 
 <img src="../img/skill/tex_icon_petskill_500209_01_4.png" width="48" alt="">
 
-id `50020701` · JP 森林の力 · internal 林木之力 · element Wood Attribute
+id `50020701` · JP 森林の力 · internal 林木之力 · element Wood
 
 Attacks enemies for Wood DMG and increases Wood allies' ATK. Also grants all allies 1 Wood Mark.
 
@@ -216,7 +216,7 @@ Attacks enemies for Wood DMG and increases Wood allies' ATK. Also grants all all
 
 <img src="../img/skill/tex_icon_petskill_505003_4.png" width="48" alt="">
 
-id `505081` · JP 茨の地刺 · internal 荆棘地刺 · element Wood Attribute
+id `505081` · JP 茨の地刺 · internal 荆棘地刺 · element Wood
 
 Raises thorny vines from the ground, dealing Wood DMG to enemies and inflicting "Laceration". "Laceration": Deals continuous Non-elemental DMG to the target.
 
@@ -287,7 +287,7 @@ Raises thorny vines from the ground, dealing Wood DMG to enemies and inflicting 
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `505131` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
+id `505131` · JP エネルギー弾 · internal 能量弹 · element Wood
 
 Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
 
@@ -346,7 +346,7 @@ Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50020704` · JP キノカの角突き · internal 棕木顶角 · element Wood Attribute
+id `50020704` · JP キノカの角突き · internal 棕木顶角 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -397,7 +397,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

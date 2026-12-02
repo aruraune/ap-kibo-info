@@ -46,4 +46,4 @@ After using a Kibo Special Skill, increases this Kibo's Energy recovery rate by 
 
 ## Kibo that list it
 
-- [Nebulion](../kibo/Nebulion.md) — innate factor pool
+- [Nebula Eon](../kibo/Nebula_Eon.md) — innate factor pool

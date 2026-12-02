@@ -364,7 +364,7 @@ Fires 3 Spiral Wind Shots, dealing Wind DMG to enemies. After every 4 uses of th
 
 ## Co-op Attack
 
-### Furnefi's Assault — Co-op Attack
+### Furnefi's Charge — Co-op Attack
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_2.png" width="48" alt="">
 

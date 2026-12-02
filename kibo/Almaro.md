@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500084.png" width="256" alt="Almaro">
 
-JP アルマロ · id `500084` · element Fire Attribute, Earth · tier 4 · race Unique, Beast · role Support
+JP アルマロ · id `500084` · element Fire, Earth · tier 4 · race Unique, Beast · role Support
 
 > Almaro's defenses keep most predators away, leaving it plenty of time to itself. To other Kibo, digging holes or lounging around might not seem like much of a life. But just as its bony plates turn aside attacks, Almaro is sure enough of itself to shrug off whatever anyone says.
 
@@ -56,7 +56,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500083_02_1.png" width="48" alt="">
 
-id `50008403` · JP 烈火の躍撃 · internal 炎火跃击 · element Fire Attribute
+id `50008403` · JP 烈火の躍撃 · internal 炎火跃击 · element Fire
 
 Attacks enemies for Fire DMG and increases all allies' DEF.
 
@@ -186,7 +186,7 @@ Attacks enemies for Fire DMG and increases all allies' DEF.
 
 <img src="../img/skill/tex_icon_PetSkillPool_501023_1.png" width="48" alt="">
 
-id `501026` · JP 火柱拡散 · internal 扩散火柱 · element Fire Attribute
+id `501026` · JP 火柱拡散 · internal 扩散火柱 · element Fire
 
 Raises 1 Flame Pillar at the target location, then spreads a few Flame Pillars around it, dealing Fire DMG.
 
@@ -360,7 +360,7 @@ Uses Rock Pillar Thrust, dealing Earth DMG to enemies in range.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50008404` · JP アルマロの体当たり · internal 覆甲撞击 · element Fire Attribute
+id `50008404` · JP アルマロの体当たり · internal 覆甲撞击 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -411,7 +411,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500420.png" width="256" alt="Grenard">
 
-JP グレナード · id `500420` · element Wood Attribute, Earth · tier 5 · race Unique, Scale · role Healing
+JP グレナード · id `500420` · element Wood, Earth · tier 5 · race Unique, Scale · role Healing
 
 > Grenard is slender and nimble. It can hold its own in a fight and no longer needs to hide all the time. Its tail secretes a sticky fluid that helps it collect and carry wheat. In a pinch, it can detach the tail and leave the wheat behind to escape. It can stand and fight, retreat and disguise itself as an ear of wheat, or flee swiftly when outmatched.
 
@@ -55,7 +55,7 @@ Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
 
 <img src="../img/skill/tex_icon_petskill_500421_01_4.png" width="48" alt="">
 
-id `50042001` · JP 厳選された麦の種 · internal 精选麦种 · element Wood Attribute
+id `50042001` · JP 厳選された麦の種 · internal 精选麦种 · element Wood
 
 Fires 3 wheat seeds. Allies who pick them up recover Energy and HP.
 
@@ -185,7 +185,7 @@ Fires 3 wheat seeds. Allies who pick them up recover Energy and HP.
 
 <img src="../img/skill/tex_icon_petskill_505004_4.png" width="48" alt="">
 
-id `505031` · JP 種バースト · internal 种子连射 · element Wood Attribute
+id `505031` · JP 種バースト · internal 种子连射 · element Wood
 
 Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
@@ -297,11 +297,11 @@ Summons 3 falling rocks above the target location, dealing Earth DMG to enemies.
 
 ## Co-op Attack
 
-### Grenard's Heavy Blow — Co-op Attack
+### Grenard's Heavy Strike — Co-op Attack
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50042003` · JP グレナードの重撃 · internal 粒粒重击 · element Wood Attribute
+id `50042003` · JP グレナードの重撃 · internal 粒粒重击 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -352,7 +352,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

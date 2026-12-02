@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500149.png" width="256" alt="Vindest">
 
-JP バインデスト · id `500149` · element Wood Attribute · tier 1 · race Fantasy, Elemental · role Attack
+JP バインデスト · id `500149` · element Wood · tier 1 · race Fantasy, Elemental · role Attack
 
 > Vindest is a messenger of nature and the most approachable of all elemental spirits. He always enjoys walking in the forest and spending time among plants.
 
@@ -56,7 +56,7 @@ Home talents: [Wood Element Master](../home-talents/Wood_Element_Master.md) I–
 
 <img src="../img/skill/tex_icon_petskill_500149_01_4.png" width="48" alt="">
 
-id `50014901` · JP 繁茂する蔓 · internal 繁生枝蔓 · element Wood Attribute
+id `50014901` · JP 繁茂する蔓 · internal 繁生枝蔓 · element Wood
 
 Attacks enemies, dealing Wood DMG. Consumes 1 Wood Mark to inflict "Bind" on enemies. "Bind": The target cannot move.
 
@@ -187,7 +187,7 @@ Attacks enemies, dealing Wood DMG. Consumes 1 Wood Mark to inflict "Bind" on ene
 
 <img src="../img/skill/tex_icon_PetSkillPool_505122_4.png" width="48" alt="">
 
-id `505122` · JP 開花の三連弾 · internal 绽放打击 · element Wood Attribute
+id `505122` · JP 開花の三連弾 · internal 绽放打击 · element Wood
 
 Summons 3 Flower Cannons nearby. They fire missiles at enemies in several volleys, dealing Wood DMG.
 
@@ -238,7 +238,7 @@ Summons 3 Flower Cannons nearby. They fire missiles at enemies in several volley
 
 <img src="../img/skill/tex_icon_petskill_505009_4.png" width="48" alt="">
 
-id `505112` · JP 浮遊連弾 · internal 浮游连弹 · element Wood Attribute
+id `505112` · JP 浮遊連弾 · internal 浮游连弹 · element Wood
 
 Fires multiple energy missiles in succession, dealing Wood DMG to enemies. On the 5th attack, fires 1 additional giant energy missile.
 
@@ -326,7 +326,7 @@ Fires multiple energy missiles in succession, dealing Wood DMG to enemies. On th
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50014904` · JP バインデストの木球 · internal 蔓灵木球 · element Wood Attribute
+id `50014904` · JP バインデストの木球 · internal 蔓灵木球 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -377,7 +377,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 
@@ -458,7 +458,7 @@ id `500102`
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50014903` · element Wood Attribute
+id `50014903` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

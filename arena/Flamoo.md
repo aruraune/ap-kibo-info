@@ -1,6 +1,6 @@
 # Flamoo — Kibo Arena
 
-JP モーモ · id `500244` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
+JP モーモ · id `500244` · element Fire · tier 5 · race Unique, Beast · role Attack
 
 [← Flamoo](../kibo/Flamoo.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP モーモ · id `500244` · element Fire Attribute · tier 5 · race Unique, 
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -92,7 +92,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
-id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
+id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire
 
 Fires a large Fireball at enemies, dealing Fire DMG.
 
@@ -138,7 +138,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_500246_01_1.png" width="48" alt="">
 
-id `50024405` · JP モーモの突撃 · internal 焰哞冲击 · element Fire Attribute
+id `50024405` · JP モーモの突撃 · internal 焰哞冲击 · element Fire
 
 Sweeps ahead, dealing Fire DMG to enemies and inflicting "Ignite". "Ignite": Each time the target takes Fire DMG, deals additional Fire DMG 1 time.
 

@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500208.png" width="256" alt="Browdy">
 
-JP ブラウディ · id `500208` · element Wood Attribute · tier 4 · race Unique, Beast · role Support
+JP ブラウディ · id `500208` · element Wood · tier 4 · race Unique, Beast · role Support
 
 > Browdy have a pair of enormous, beautiful horns, both sharp and sturdy. Their bodies are made up of layers of plant tissue with brightly colored patterns. Those layers form a protective shield as the Kibo moves.
 
@@ -73,7 +73,7 @@ Home talents: [Logging Pioneer](../home-talents/Logging_Pioneer.md) I–III, [Re
 
 <img src="../img/skill/tex_icon_petskill_500209_01_4.png" width="48" alt="">
 
-id `50020801` · JP 森の檻 · internal 森野囚笼 · element Wood Attribute
+id `50020801` · JP 森の檻 · internal 森野囚笼 · element Wood
 
 Attacks enemies for Wood DMG and inflicts "Bind". Also increases Wood allies' ATK and grants all allies 1 Wood Mark. "Bind": The target cannot move.
 
@@ -242,7 +242,7 @@ Attacks enemies for Wood DMG and inflicts "Bind". Also increases Wood allies' AT
 
 <img src="../img/skill/tex_icon_PetSkillPool_505082_4.png" width="48" alt="">
 
-id `505082` · JP 荊の追跡 · internal 荆棘追踪 · element Wood Attribute
+id `505082` · JP 荊の追跡 · internal 荆棘追踪 · element Wood
 
 Fires 1 homing thorn that explodes on hit and raises spikes from the ground, dealing Wood DMG and inflicting "Laceration". "Laceration": Deals continuous Non-elemental DMG to the target.
 
@@ -313,7 +313,7 @@ Fires 1 homing thorn that explodes on hit and raises spikes from the ground, dea
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `505131` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
+id `505131` · JP エネルギー弾 · internal 能量弹 · element Wood
 
 Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
 
@@ -372,7 +372,7 @@ Fires 3 Energy Shots that slowly home in on enemies and deal Wood DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50020804` · JP ブラウディの角突き · internal 松野顶角 · element Wood Attribute
+id `50020804` · JP ブラウディの角突き · internal 松野顶角 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -423,7 +423,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

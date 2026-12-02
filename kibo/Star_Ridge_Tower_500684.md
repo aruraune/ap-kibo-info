@@ -8,7 +8,7 @@ JP 星稜の塔 · id `500684` · element Non-elemental · tier 0 · race Specia
 
 ### 友方守护之印 — Skill
 
-id `50062601` · element Water Attribute
+id `50062601` · element Water
 
 *No in-game name or description: the game has no player text for this skill.*
 

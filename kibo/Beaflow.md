@@ -1,16 +1,16 @@
-# Waver
+# Beaflow
 
-<img src="../img/kibo/500262.png" width="256" alt="Waver">
+<img src="../img/kibo/500262.png" width="256" alt="Beaflow">
 
-JP ウェイバー · id `500262` · element Water Attribute · tier 5 · race Unique, Beast · role Burst
+JP ウェイバー · id `500262` · element Water · tier 5 · race Unique, Beast · role Burst
 
-> Waver travels the world in search of materials worthy of its masterpiece. It has firm ideas about architecture and builds different burrows and dams to suit its surroundings. As its skill grows, so do its confidence and pride, and it no longer gives ground easily.
+> Beaflow travels the world in search of materials worthy of its masterpiece. It has firm ideas about architecture and builds different burrows and dams to suit its surroundings. As its skill grows, so do its confidence and pride, and it no longer gives ground easily.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Waver.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Beaflow.md)
 
 ## Evolution
 
-| <img src="../img/kibo/500261.png" width="96" alt=""><br>[Beaver](../kibo/Beaver.md) | → Lv40 | <img src="../img/kibo/500262.png" width="96" alt=""><br>**Waver** | → Lv60 | <img src="../img/kibo/500263.png" width="96" alt=""><br>[Mustiva](../kibo/Mustiva.md) |
+| <img src="../img/kibo/500261.png" width="96" alt=""><br>[Beaver](../kibo/Beaver.md) | → Lv40 | <img src="../img/kibo/500262.png" width="96" alt=""><br>**Beaflow** | → Lv60 | <img src="../img/kibo/500263.png" width="96" alt=""><br>[Master Beaver](../kibo/Master_Beaver.md) |
 |---|---|---|---|---|
 
 ## Farm jobs
@@ -42,7 +42,7 @@ Home talents: [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
 
 <img src="../img/skill/tex_icon_petskill_500263_02_6.png" width="48" alt="">
 
-id `50026202` · JP 波の一撃 · internal 波波狸击 · element Water Attribute
+id `50026202` · JP 波の一撃 · internal 波波狸击 · element Water
 
 Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple times.
 
@@ -243,7 +243,7 @@ Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple t
 
 <img src="../img/skill/tex_icon_PetSkillPool_502032_6.png" width="48" alt="">
 
-id `502032` · JP 水弾速射 · internal 水弹速射 · element Water Attribute
+id `502032` · JP 水弾速射 · internal 水弹速射 · element Water
 
 Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 
@@ -300,7 +300,7 @@ Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_502007_6.png" width="48" alt="">
 
-id `502102` · JP バブル爆雷 · internal 泡泡雷 · element Water Attribute
+id `502102` · JP バブル爆雷 · internal 泡泡雷 · element Water
 
 Creates a bubble near the enemy. It explodes on hit, dealing Water DMG and reducing the enemy's ATK.
 
@@ -362,11 +362,11 @@ Creates a bubble near the enemy. It explodes on hit, dealing Water DMG and reduc
 
 ## Co-op Attack
 
-### Waver's Water Jet — Co-op Attack
+### Beaflow's Water Jet — Co-op Attack
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50026204` · JP ウェイバーの水流 · internal 波狸水流 · element Water Attribute
+id `50026204` · JP ウェイバーの水流 · internal 波狸水流 · element Water
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -419,7 +419,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water
 
 Water Element Puzzle Skill
 

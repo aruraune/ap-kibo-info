@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500358.png" width="256" alt="Whoappo">
 
-JP ホワッポ · id `500358` · element Wind, Wood Attribute · tier 4 · race Fantasy, Spirit · role Healing
+JP ホワッポ · id `500358` · element Wind, Wood · tier 4 · race Fantasy, Spirit · role Healing
 
 > A Kibo covered from head to toe in soft down. Whoappo can drift with the wind like Popoty, but it can also float on its own and steer itself through the air.
 
@@ -243,7 +243,7 @@ Conjures successive cyclones, then summons 1 Wind Pillar to deal Wind DMG to ene
 
 <img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
-id `505061` · JP 3連葉刃 · internal 多重飞叶 · element Wood Attribute
+id `505061` · JP 3連葉刃 · internal 多重飞叶 · element Wood
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
@@ -467,7 +467,7 @@ id `700303`
 
 ### 木-解密技能 — slot 507
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

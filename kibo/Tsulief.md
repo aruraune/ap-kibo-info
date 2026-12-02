@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500047.png" width="256" alt="Tsulief">
 
-JP ツリィフ · id `500047` · element Wood Attribute · tier 2 · race Fantasy, Spirit · role Healing
+JP ツリィフ · id `500047` · element Wood · tier 2 · race Fantasy, Spirit · role Healing
 
 Variant name: Variant Tsulief
 
@@ -71,7 +71,7 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 
 <img src="../img/skill/tex_icon_petskill_500048_02_4.png" width="48" alt="">
 
-id `50004705` · JP ツリィフの開花 · internal 灵朵绽放 · element Wood Attribute
+id `50004705` · JP ツリィフの開花 · internal 灵朵绽放 · element Wood
 
 Creates a field of Wood energy that continuously restores HP to allies in range.
 
@@ -178,7 +178,7 @@ Creates a field of Wood energy that continuously restores HP to allies in range.
 
 <img src="../img/skill/tex_icon_PetSkillPool_505121_4.png" width="48" alt="">
 
-id `505121` · JP 開花の魔弾 · internal 绽放飞弹 · element Wood Attribute
+id `505121` · JP 開花の魔弾 · internal 绽放飞弹 · element Wood
 
 Summons 1 Flower Cannon nearby. It fires missiles at enemies in several volleys, dealing Wood DMG.
 
@@ -229,7 +229,7 @@ Summons 1 Flower Cannon nearby. It fires missiles at enemies in several volleys,
 
 <img src="../img/skill/tex_icon_petskill_505009_4.png" width="48" alt="">
 
-id `505112` · JP 浮遊連弾 · internal 浮游连弹 · element Wood Attribute
+id `505112` · JP 浮遊連弾 · internal 浮游连弹 · element Wood
 
 Fires multiple energy missiles in succession, dealing Wood DMG to enemies. On the 5th attack, fires 1 additional giant energy missile.
 
@@ -317,7 +317,7 @@ Fires multiple energy missiles in succession, dealing Wood DMG to enemies. On th
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50004703` · JP ツリィフの突撃 · internal 木灵冲击 · element Wood Attribute
+id `50004703` · JP ツリィフの突撃 · internal 木灵冲击 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -368,7 +368,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 
@@ -447,7 +447,7 @@ id `500102`
 
 ### 宠物大招瞬移 — helper (blink)
 
-id `50004704` · element Wood Attribute
+id `50004704` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

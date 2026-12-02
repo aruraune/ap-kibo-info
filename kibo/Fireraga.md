@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500813.png" width="256" alt="Fireraga">
 
-JP フィアラーガ · id `500813` · element Fire Attribute, Earth · tier 5 · race Unique, Beast · role Burst
+JP フィアラーガ · id `500813` · element Fire, Earth · tier 5 · race Unique, Beast · role Burst
 
 > Fireraga excels at charging, and its blazing mane can inflict severe burns. Wherever it charges, a trail of fire lingers for a short time. Out of combat, Fireraga often gather near rocks, letting their fading body heat mingle with warmth from the ground. It's a tranquil sight you'd hardly imagine after seeing them rampage in battle.
 
@@ -55,7 +55,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500814_01_1.png" width="48" alt="">
 
-id `50081301` · JP 烈火の猛進撃 · internal 烈火奔袭 · element Fire Attribute, Earth
+id `50081301` · JP 烈火の猛進撃 · internal 烈火奔袭 · element Fire, Earth
 
 Charges at enemies for Fire DMG and increases their Break Efficiency Taken.
 
@@ -215,7 +215,7 @@ Charges at enemies for Fire DMG and increases their Break Efficiency Taken.
 
 <img src="../img/skill/tex_icon_PetSkillPool_501023_1.png" width="48" alt="">
 
-id `501023` · JP 火柱崩壊 · internal 裂解火柱 · element Fire Attribute
+id `501023` · JP 火柱崩壊 · internal 裂解火柱 · element Fire
 
 Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars outward, dealing Fire DMG.
 
@@ -389,7 +389,7 @@ Uses Rock Pillar Thrust, dealing Earth DMG to enemies in range.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50081304` · JP フィアラーガの突進 · internal 灼加冲撞 · element Fire Attribute, Earth
+id `50081304` · JP フィアラーガの突進 · internal 灼加冲撞 · element Fire, Earth
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -440,7 +440,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

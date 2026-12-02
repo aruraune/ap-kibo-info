@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500068.png" width="256" alt="Staray">
 
-JP メテオール · id `500068` · element Water Attribute · tier 4 · race Unique, Scale · role Attack
+JP メテオール · id `500068` · element Water · tier 4 · race Unique, Scale · role Attack
 
 Variant name: Variant Staray
 
@@ -63,7 +63,7 @@ Home talents: [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
 
 <img src="../img/skill/tex_icon_petskill_500068_01_6.png" width="48" alt="">
 
-id `50006801` · JP バーストフロー · internal 水流激涌 · element Water Attribute
+id `50006801` · JP バーストフロー · internal 水流激涌 · element Water
 
 Attacks in a cone, dealing Water DMG to enemies. Consumes 1 Water Mark to deal EX DMG 1 time.
 
@@ -276,7 +276,7 @@ Attacks in a cone, dealing Water DMG to enemies. Consumes 1 Water Mark to deal E
 
 <img src="../img/skill/tex_icon_petskill_502008_6.png" width="48" alt="">
 
-id `502063` · JP 淵流の洗礼 · internal 渊流洗礼 · element Water Attribute
+id `502063` · JP 淵流の洗礼 · internal 渊流洗礼 · element Water
 
 Continuously fires a powerful jet of water forward, dealing Water DMG and increasing the Water DMG enemies take.
 
@@ -340,7 +340,7 @@ Continuously fires a powerful jet of water forward, dealing Water DMG and increa
 
 <img src="../img/skill/tex_icon_petskill_502017_6.png" width="48" alt="">
 
-id `502091` · JP バブル · internal 水泡 · element Water Attribute
+id `502091` · JP バブル · internal 水泡 · element Water
 
 Fires small bubbles at enemies, dealing Water DMG and reducing enemy ATK.
 
@@ -406,7 +406,7 @@ Fires small bubbles at enemies, dealing Water DMG and reducing enemy ATK.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50006804` · JP スターテール · internal 星尾击 · element Water Attribute
+id `50006804` · JP スターテール · internal 星尾击 · element Water
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -465,7 +465,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50006805_6.png" width="48" alt="">
 
-id `50006806` · JP 連潮の激流 · internal 坐骑技能 · element Water Attribute
+id `50006806` · JP 連潮の激流 · internal 坐骑技能 · element Water
 
 Fires Water Pillars ahead in succession, dealing {0} of ATK as Water DMG per 1 pillar.
 
@@ -517,7 +517,7 @@ Fires Water Pillars ahead in succession, dealing {0} of ATK as Water DMG per 1 p
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water
 
 Water Element Puzzle Skill
 

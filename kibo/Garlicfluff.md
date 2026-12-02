@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500896.png" width="256" alt="Garlicfluff">
 
-JP 蒜絨 · id `500896` · element Wood Attribute · tier 3 · race Unique, Feather · role Burst
+JP 蒜絨 · id `500896` · element Wood · tier 3 · race Unique, Feather · role Burst
 
 > The dust Garlicfluff sheds from its feathers gives off a pungent odor. A collision sends a cloud of dust into the air, making the smell even stronger. Garlicfluff uses this to drive off its enemies. Carefree by nature, it spends most of its time buried in the soil asleep. When it runs up against a problem it can't easily solve, it gives up at once. There's a saying in the Chen Dynasty comparing people who would rather avoid trouble to Garlicfluff.
 
@@ -59,7 +59,7 @@ Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
 
 <img src="../img/skill/tex_icon_petskill_500897_01_4.png" width="48" alt="">
 
-id `50089601` · JP 大蒜の香り満開 · internal 蒜绒-宠物大招 · element Wood Attribute
+id `50089601` · JP 大蒜の香り満開 · internal 蒜绒-宠物大招 · element Wood
 
 Charges up in the air and rushes forward, dealing Wood DMG to enemies in its path. On hit, leaves acrid smoke at the point of impact. Enemies that touch it take more DMG, and allies who touch it gain Break Efficiency.
 
@@ -212,7 +212,7 @@ Charges up in the air and rushes forward, dealing Wood DMG to enemies in its pat
 
 <img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
-id `505061` · JP 3連葉刃 · internal 多重飞叶 · element Wood Attribute
+id `505061` · JP 3連葉刃 · internal 多重飞叶 · element Wood
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
@@ -271,7 +271,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
-id `50089602` · JP 大蒜の香り漂う · internal 蒜绒-合击技能 · element Wood Attribute
+id `50089602` · JP 大蒜の香り漂う · internal 蒜绒-合击技能 · element Wood
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -330,7 +330,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50029805_4.png" width="48" alt="">
 
-id `50002307` · JP 小型ヘリバード · internal 坐骑技能 · element Wood Attribute
+id `50002307` · JP 小型ヘリバード · internal 坐骑技能 · element Wood
 
 Flaps hard to rise a short distance straight up.
 
@@ -355,7 +355,7 @@ Flaps hard to rise a short distance straight up.
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

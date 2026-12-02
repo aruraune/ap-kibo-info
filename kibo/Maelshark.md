@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500295.png" width="256" alt="Maelshark">
 
-JP メイルジャーク · id `500295` · element Water Attribute, Fire Attribute · tier 5 · race Unique, Scale · role Attack
+JP メイルジャーク · id `500295` · element Water, Fire · tier 5 · race Unique, Scale · role Attack
 
 > Maelsharks, renowned for their aggressive habits, swim at speeds beyond their massive size and possess top-tier swimming abilities among underwater warts. As a fierce hunter, his instincts are sharp, and his incredible sense of smell accurately distinguishes the direction and distance of the source. Once he locks on the target and attacks, fierce flames erupt in his powerful arms, unleashing an instant blow to take down the enemy!
 
@@ -56,7 +56,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500295_01_6.png" width="48" alt="">
 
-id `50029501` · JP メイルジャークの潜行 · internal 潜行狂鲨 · element Water Attribute
+id `50029501` · JP メイルジャークの潜行 · internal 潜行狂鲨 · element Water
 
 Attacks enemies, dealing Water DMG and granting all allies 1 Water Mark. While "High Heat" is active, deals Fire DMG instead. "Charged Burn": Own CRIT Rate increases some time after the start of battle. It rises further after gaining "High Heat".
 
@@ -255,7 +255,7 @@ Attacks enemies, dealing Water DMG and granting all allies 1 Water Mark. While "
 
 <img src="../img/skill/tex_icon_petskill_502010_6.png" width="48" alt="">
 
-id `502013` · JP 水弾発射 · internal 弹射水弹 · element Water Attribute
+id `502013` · JP 水弾発射 · internal 弹射水弹 · element Water
 
 Fires a large bouncing Water Orb at enemies. It splashes and rebounds on hitting the ground, dealing Water DMG.
 
@@ -335,7 +335,7 @@ Fires a large bouncing Water Orb at enemies. It splashes and rebounds on hitting
 
 <img src="../img/skill/tex_icon_petskill_502007_6.png" width="48" alt="">
 
-id `502102` · JP バブル爆雷 · internal 泡泡雷 · element Water Attribute
+id `502102` · JP バブル爆雷 · internal 泡泡雷 · element Water
 
 Creates a bubble near the enemy. It explodes on hit, dealing Water DMG and reducing the enemy's ATK.
 
@@ -401,7 +401,7 @@ Creates a bubble near the enemy. It explodes on hit, dealing Water DMG and reduc
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50029504` · JP メイルジャークの激流 · internal 狂鲨激流 · element Water Attribute
+id `50029504` · JP メイルジャークの激流 · internal 狂鲨激流 · element Water
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -454,7 +454,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50029505_1.png" width="48" alt="">
 
-id `50029505` · JP 灼熱の突進 · internal 爆燃加速 · element Fire Attribute
+id `50029505` · JP 灼熱の突進 · internal 爆燃加速 · element Fire
 
 Glows red-hot, dealing {0} of ATK as Fire DMG to enemies hit. Increases this Kibo's underwater Movement Speed by 20% for 20s.
 
@@ -541,7 +541,7 @@ Glows red-hot, dealing {0} of ATK as Fire DMG to enemies hit. Increases this Kib
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water
 
 Water Element Puzzle Skill
 
@@ -604,7 +604,7 @@ id `700302`
 
 ### 火-解密技能 — slot 507
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

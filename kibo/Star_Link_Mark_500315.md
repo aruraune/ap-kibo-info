@@ -10,7 +10,7 @@ JP スターリンクの印 · id `500315` · element Non-elemental · tier 0 ·
 
 ### 敌方星结之印攻击 — Skill
 
-id `50031501` · element Fire Attribute
+id `50031501` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

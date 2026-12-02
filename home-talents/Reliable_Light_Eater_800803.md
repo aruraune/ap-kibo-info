@@ -27,7 +27,7 @@ JP 小食の頼れる味方 · group `800803` · job [Smithing](../farm/README.m
 - [Kuku](../kibo/Kuku.md#farm-jobs) — I–III
 - [Kukul](../kibo/Kukul.md#farm-jobs) — I–III
 - [Kukulk](../kibo/Kukulk.md#farm-jobs) — I–III
-- [Nebulion](../kibo/Nebulion.md#farm-jobs) — I–III
+- [Nebula Eon](../kibo/Nebula_Eon.md#farm-jobs) — I–III
 - [Nightmit](../kibo/Nightmit.md#farm-jobs) — I–III
 - [Niybat](../kibo/Niybat.md#farm-jobs) — I–III
 - [Phantomfly](../kibo/Phantomfly.md#farm-jobs) — I–III

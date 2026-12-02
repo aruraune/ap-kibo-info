@@ -2,7 +2,7 @@
 
 <img src="../img/char/108002.png" width="256" alt="Luruka">
 
-JP ルルカ · id `108002` · element Water Attribute · rarity 4 · role Debuff, Buff, Healer
+JP ルルカ · id `108002` · element Water · rarity 4 · role Debuff, Buff, Healer
 
 > Um... nice to meet you. I'm Luruka, from Charlulu Village. If there's anything I can do to help, please don't hesitate to ask!
 

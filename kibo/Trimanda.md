@@ -217,7 +217,7 @@ Fires several rock spikes in a cone ahead, dealing Earth DMG.
 
 </details>
 
-### Lock Roll — Skill
+### Rock Roll — Skill
 
 <img src="../img/skill/tex_icon_petskill_506004_3.png" width="48" alt="">
 

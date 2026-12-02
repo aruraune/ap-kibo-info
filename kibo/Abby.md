@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500264.png" width="256" alt="Abby">
 
-JP アビィ · id `500264` · element Water Attribute, Wood Attribute · tier 0 · race Special Lifeforms · role 
+JP アビィ · id `500264` · element Water, Wood · tier 0 · race Special Lifeforms · role 
 
 > A Kibo shrouded in mystery. No information is available yet.
 
@@ -14,7 +14,7 @@ JP アビィ · id `500264` · element Water Attribute, Wood Attribute · tier 0
 
 <img src="../img/skill/tex_icon_petskill_500026_02_6.png" width="48" alt="">
 
-id `50026401` · element Water Attribute
+id `50026401` · element Water
 
 *No in-game name or description: the game has no player text for this skill.*
 
@@ -256,7 +256,7 @@ id `50026401` · element Water Attribute
 
 <img src="../img/skill/tex_icon_PetSkillPool_502074_6.png" width="48" alt="">
 
-id `502074` · JP 水柱連環 · internal 连环水柱 · element Water Attribute
+id `502074` · JP 水柱連環 · internal 连环水柱 · element Water
 
 Repeatedly raises Water Pillars near enemies for a short time, dealing Water DMG.
 
@@ -307,7 +307,7 @@ Repeatedly raises Water Pillars near enemies for a short time, dealing Water DMG
 
 <img src="../img/skill/tex_icon_PetSkillPool_502032_6.png" width="48" alt="">
 
-id `502032` · JP 水弾速射 · internal 水弹速射 · element Water Attribute
+id `502032` · JP 水弾速射 · internal 水弹速射 · element Water
 
 Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 
@@ -366,7 +366,7 @@ Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50026403` · element Water Attribute
+id `50026403` · element Water
 
 *No in-game name or description: the game has no player text for this skill.*
 
@@ -427,7 +427,7 @@ id `50026403` · element Water Attribute
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water
 
 Water Element Puzzle Skill
 
@@ -490,7 +490,7 @@ id `700302`
 
 ### 木-解密技能 — slot 507
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

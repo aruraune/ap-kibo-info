@@ -1,6 +1,6 @@
 # Foley — Kibo Arena
 
-JP フォーリー · id `500518` · element Wood Attribute · tier 5 · race Fantasy, Spirit · role Attack
+JP フォーリー · id `500518` · element Wood · tier 5 · race Fantasy, Spirit · role Attack
 
 [← Foley](../kibo/Foley.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP フォーリー · id `500518` · element Wood Attribute · tier 5 · race Fa
 
 <img src="../img/skill/tex_icon_petskill_505002_4.png" width="48" alt="">
 
-id `5050013` · JP 飛刃 · internal 飞叶 · element Wood Attribute
+id `5050013` · JP 飛刃 · internal 飞叶 · element Wood
 
 Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
@@ -43,7 +43,7 @@ Fires 3 flying blades at enemies, dealing Wood DMG on hit.
 
 <img src="../img/skill/tex_icon_petskill_505001_4.png" width="48" alt="">
 
-id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood Attribute
+id `5050014` · JP エネルギー弾 · internal 能量弹 · element Wood
 
 Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
@@ -89,7 +89,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 <img src="../img/skill/tex_icon_petskill_500518_01_4.png" width="48" alt="">
 
-id `50051808` · JP 荊棘の領域 · internal 荆棘领域 · element Wood Attribute
+id `50051808` · JP 荊棘の領域 · internal 荆棘领域 · element Wood
 
 For a short time, attacks continuously fire seeds at enemies, dealing Wood DMG on hit.
 
@@ -152,7 +152,7 @@ For a short time, attacks continuously fire seeds at enemies, dealing Wood DMG o
 
 <img src="../img/skill/tex_icon_petskill_500518_01_4.png" width="48" alt="">
 
-id `50051805` · JP 荊棘の領域 · internal 荆棘领域 · element Wood Attribute
+id `50051805` · JP 荊棘の領域 · internal 荆棘领域 · element Wood
 
 For a short time, attacks continuously fire seeds at enemies. On hit, deals Wood DMG and inflicts "Armor Break". Stacks. "Armor Break": The target takes more DMG.
 

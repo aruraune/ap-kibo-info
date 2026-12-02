@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500085.png" width="256" alt="Magmalos">
 
-JP マグマロス · id `500085` · element Fire Attribute, Earth · tier 4 · race Unique, Beast · role Support
+JP マグマロス · id `500085` · element Fire, Earth · tier 4 · race Unique, Beast · role Support
 
 > Magmalos can't see very well, so it often bumps its head on rocks. It's always the rock that cracks. If a person or a Kibo throws a stone to tease it, the stone will bounce off the shell and hit them in the face. That's how hard the shell is.
 
@@ -56,7 +56,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500083_02_1.png" width="48" alt="">
 
-id `50008503` · JP 灼熱の隕星 · internal 炽火陨星 · element Fire Attribute
+id `50008503` · JP 灼熱の隕星 · internal 炽火陨星 · element Fire
 
 Attacks enemies and sets the area ablaze, dealing Fire DMG. Also increases all allies' DEF.
 
@@ -210,7 +210,7 @@ Attacks enemies and sets the area ablaze, dealing Fire DMG. Also increases all a
 
 <img src="../img/skill/tex_icon_PetSkillPool_501023_1.png" width="48" alt="">
 
-id `501023` · JP 火柱崩壊 · internal 裂解火柱 · element Fire Attribute
+id `501023` · JP 火柱崩壊 · internal 裂解火柱 · element Fire
 
 Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars outward, dealing Fire DMG.
 
@@ -321,7 +321,7 @@ Raises 1 Flame Pillar at the target location, then spreads more Flame Pillars ou
 
 </details>
 
-### Multi Rock Pillar — Skill
+### Multiple Rock Pillars — Skill
 
 <img src="../img/skill/tex_icon_petskill_506012_3.png" width="48" alt="">
 
@@ -437,7 +437,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50008505_1.png" width="48" alt="">
 
-id `50008505` · JP 炎輪の回転 · internal 坐骑功能 · element Fire Attribute
+id `50008505` · JP 炎輪の回転 · internal 坐骑功能 · element Fire
 
 Dismounts when used. Charges up and rolls forward, dealing up to {0} of ATK as Fire DMG to enemies.
 
@@ -481,7 +481,7 @@ Dismounts when used. Charges up and rolls forward, dealing up to {0} of ATK as F
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

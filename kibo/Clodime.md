@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500399.png" width="256" alt="Clodime">
 
-JP クロディーメ · id `500399` · element Water Attribute · tier 5 · race Unique, Beast · role Healing
+JP クロディーメ · id `500399` · element Water · tier 5 · race Unique, Beast · role Healing
 
 > Clodime are docile, easy to read, and usually quite relaxed. If they're in danger or something is worrying them, their change in mood is plain to see.
 
@@ -51,7 +51,7 @@ Home talents: [Hunting Pioneer](../home-talents/Hunting_Pioneer.md) I–III, [Ha
 
 <img src="../img/skill/tex_icon_petskill_500399_01_6.png" width="48" alt="">
 
-id `50039901` · JP 命育む綿花 · internal 绽源之云 · element Water Attribute
+id `50039901` · JP 命育む綿花 · internal 绽源之云 · element Water
 
 Summons a healing field that continuously restores allies' HP and grants all allies 1 Water Mark.
 
@@ -178,7 +178,7 @@ Summons a healing field that continuously restores allies' HP and grants all all
 
 <img src="../img/skill/tex_icon_petskill_502010_6.png" width="48" alt="">
 
-id `502013` · JP 水弾発射 · internal 弹射水弹 · element Water Attribute
+id `502013` · JP 水弾発射 · internal 弹射水弹 · element Water
 
 Fires a large bouncing Water Orb at enemies. It splashes and rebounds on hitting the ground, dealing Water DMG.
 
@@ -254,11 +254,11 @@ Fires a large bouncing Water Orb at enemies. It splashes and rebounds on hitting
 
   </details>
 
-### Healing Bubble — Skill
+### Healing Bubbles — Skill
 
 <img src="../img/skill/tex_icon_petskill_502019_6.png" width="48" alt="">
 
-id `502112` · JP 治癒バブル · internal 治愈泡泡 · element Water Attribute
+id `502112` · JP 治癒バブル · internal 治愈泡泡 · element Water
 
 Fires healing bubbles at allies, restoring their HP.
 
@@ -311,7 +311,7 @@ Fires healing bubbles at allies, restoring their HP.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50039903` · JP クロディーメの体当たり · internal 浮云撞击 · element Water Attribute
+id `50039903` · JP クロディーメの体当たり · internal 浮云撞击 · element Water
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -364,7 +364,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50039904_6.png" width="48" alt="">
 
-id `50039905` · JP 甘露の雲 · internal 浮云-宠物坐骑技能 · element Water Attribute
+id `50039905` · JP 甘露の雲 · internal 浮云-宠物坐骑技能 · element Water
 
 Dismounts on activation and flies up into the sky to rain down a blessing. Every 2s for 10s, restores HP to allies in the area equal to {0} of this Kibo's Max HP.
 
@@ -447,7 +447,7 @@ Dismounts on activation and flies up into the sky to rain down a blessing. Every
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water
 
 Water Element Puzzle Skill
 

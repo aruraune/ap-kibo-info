@@ -1,6 +1,6 @@
 # Silkbloom Spiritfox — Kibo Arena
 
-JP 綺華の霊狐 · id `500610` · element Fire Attribute, Wind · tier 6 · race Unique, Beast · role Support
+JP 綺華の霊狐 · id `500610` · element Fire, Wind · tier 6 · race Unique, Beast · role Support
 
 [← Silkbloom Spiritfox](../kibo/Silkbloom_Spiritfox.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP 綺華の霊狐 · id `500610` · element Fire Attribute, Wind · tier 6 · r
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -119,7 +119,7 @@ Fires 1 Wind Blade forward, dealing Wind DMG to enemies.
 
 <img src="../img/skill/tex_icon_petskill_500611_01_1.png" width="48" alt="">
 
-id `50061005` · JP 綺芳縁火 · internal 绮芳缘火 · element Fire Attribute
+id `50061005` · JP 綺芳縁火 · internal 绮芳缘火 · element Fire
 
 Gathers flames and deals Fire DMG to enemies. While "Interwoven Bonds" is active, also fires spiritfox flames for Fire DMG. "Interwoven Bonds": Further increases Fire DMG dealt.
 

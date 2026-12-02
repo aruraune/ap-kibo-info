@@ -1,16 +1,16 @@
-# Mustiva
+# Master Beaver
 
-<img src="../img/kibo/500263.png" width="256" alt="Mustiva">
+<img src="../img/kibo/500263.png" width="256" alt="Master Beaver">
 
-JP マスティーバ · id `500263` · element Water Attribute · tier 5 · race Unique, Beast · role Burst
+JP マスティーバ · id `500263` · element Water · tier 5 · race Unique, Beast · role Burst
 
-> Mustiva don't claim their title themselves. It's an honor "bestowed" by the local Kibo after winning them over with their creations. They have grown more stately and composed, but remain gentle and humble. When a Mustiva finds a Kibo without a suitable burrow, it builds a beautiful, intricately crafted home to suit it.
+> Master Beaver don't claim their title themselves. It's an honor "bestowed" by the local Kibo after winning them over with their creations. They have grown more stately and composed, but remain gentle and humble. When a Master Beaver finds a Kibo without a suitable burrow, it builds a beautiful, intricately crafted home to suit it.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Mustiva.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Master_Beaver.md)
 
 ## Evolution
 
-| <img src="../img/kibo/500261.png" width="96" alt=""><br>[Beaver](../kibo/Beaver.md) | → Lv40 | <img src="../img/kibo/500262.png" width="96" alt=""><br>[Waver](../kibo/Waver.md) | → Lv60 | <img src="../img/kibo/500263.png" width="96" alt=""><br>**Mustiva** |
+| <img src="../img/kibo/500261.png" width="96" alt=""><br>[Beaver](../kibo/Beaver.md) | → Lv40 | <img src="../img/kibo/500262.png" width="96" alt=""><br>[Beaflow](../kibo/Beaflow.md) | → Lv60 | <img src="../img/kibo/500263.png" width="96" alt=""><br>**Master Beaver** |
 |---|---|---|---|---|
 
 ## Farm jobs
@@ -42,7 +42,7 @@ Home talents: [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
 
 <img src="../img/skill/tex_icon_petskill_500263_02_6.png" width="48" alt="">
 
-id `50026302` · JP 怒濤の一撃 · internal 大师狸击 · element Water Attribute
+id `50026302` · JP 怒濤の一撃 · internal 大师狸击 · element Water
 
 Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple times.
 
@@ -220,7 +220,7 @@ Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple t
 
 <img src="../img/skill/tex_icon_PetSkillPool_502033_6.png" width="48" alt="">
 
-id `502033` · JP 水弾の奔流 · internal 水弹倾泻 · element Water Attribute
+id `502033` · JP 水弾の奔流 · internal 水弹倾泻 · element Water
 
 Fires a rapid barrage of small water balls at enemies, followed by a large water ball, dealing Water DMG.
 
@@ -306,7 +306,7 @@ Fires a rapid barrage of small water balls at enemies, followed by a large water
 
 <img src="../img/skill/tex_icon_PetSkillPool_502103_6.png" width="48" alt="">
 
-id `502103` · JP バブル雷陣 · internal 泡泡雷阵 · element Water Attribute
+id `502103` · JP バブル雷陣 · internal 泡泡雷阵 · element Water
 
 Spawns several bubbles near enemies for a short time. They explode on hit, dealing Water DMG and reducing ATK.
 
@@ -368,11 +368,11 @@ Spawns several bubbles near enemies for a short time. They explode on hit, deali
 
 ## Co-op Attack
 
-### Mustiva's Water Jet — Co-op Attack
+### Master Beaver's Water Jet — Co-op Attack
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
-id `50026304` · JP マスティーバの水流 · internal 大师水流 · element Water Attribute
+id `50026304` · JP マスティーバの水流 · internal 大师水流 · element Water
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -431,7 +431,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50026305_6.png" width="48" alt="">
 
-id `50026306` · JP 碧波の潤い · internal 碧波润泽 · element Water Attribute
+id `50026306` · JP 碧波の潤い · internal 碧波润泽 · element Water
 
 Harnesses the flow of water, increasing this Kibo's Movement Speed by 10% and underwater Movement Speed by an additional 10% for 15s.
 
@@ -524,7 +524,7 @@ Harnesses the flow of water, increasing this Kibo's Movement Speed by 10% and un
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water Attribute
+id `502101` · JP 水 - 謎解きスキル · internal 水-解密技能 · element Water
 
 Water Element Puzzle Skill
 

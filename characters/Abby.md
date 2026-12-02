@@ -2,7 +2,7 @@
 
 <img src="../img/char/107003.png" width="256" alt="Abby">
 
-JP アビィ · id `107003` · element Water Attribute · rarity 4 · role Assassin, Break, Charged Attack
+JP アビィ · id `107003` · element Water · rarity 4 · role Assassin, Break, Charged Attack
 
 > Abby's hungry. Something smells good over here...
 
@@ -130,7 +130,7 @@ id `10700301` · JP アビィラッシュ · internal 阿比_普通攻击
 
 </details>
 
-### Avi Dash — upgradable skill
+### Abby Dash — upgradable skill
 
 <img src="../img/skill/tex_icon_skill_107003_03_6.png" width="48" alt="">
 

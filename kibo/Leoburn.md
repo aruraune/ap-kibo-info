@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500216.png" width="256" alt="Leoburn">
 
-JP レオバーンド · id `500216` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
+JP レオバーンド · id `500216` · element Fire · tier 5 · race Unique, Beast · role Attack
 
 > Leoburn are agile and exceptionally fast runners. They hide their presence and ambush prey, sometimes bringing it down with a single strike of their sharp claws and fangs. Fiercely independent, they are wary of every Kibo that comes near and treat their roaming grounds as their territory.
 
@@ -61,7 +61,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500216_01_1.png" width="48" alt="">
 
-id `50021601` · JP 爆破の爪 · internal 爆破爪 · element Fire Attribute
+id `50021601` · JP 爆破の爪 · internal 爆破爪 · element Fire
 
 Attacks enemies for Fire DMG.
 
@@ -197,7 +197,7 @@ Attacks enemies for Fire DMG.
 
 <img src="../img/skill/tex_icon_PetSkillPool_501006_1.png" width="48" alt="">
 
-id `501006` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
+id `501006` · JP 爆裂火球 · internal 爆裂火球 · element Fire
 
 Fires 1 large Fireball from above at the target location. It splits into embers that scatter around the area. They explode after a delay or when an enemy approaches, dealing Fire DMG.
 
@@ -370,7 +370,7 @@ Fires 1 large Fireball from above at the target location. It splits into embers 
 
 <img src="../img/skill/tex_icon_PetSkillPool_501012_1.png" width="48" alt="">
 
-id `501012` · JP 烈火爆発 · internal 烈焰爆发 · element Fire Attribute
+id `501012` · JP 烈火爆発 · internal 烈焰爆发 · element Fire
 
 Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
@@ -484,7 +484,7 @@ Releases 2 rapidly expanding flame shockwaves around itself, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50021604` · JP レオバーンドの猛撃 · internal 烈豹猛击 · element Fire Attribute
+id `50021604` · JP レオバーンドの猛撃 · internal 烈豹猛击 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -543,7 +543,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50021605_1.png" width="48" alt="">
 
-id `50021606` · JP 爆発突進 · internal 爆发奔袭 · element Fire Attribute
+id `50021606` · JP 爆発突進 · internal 爆发奔袭 · element Fire
 
 Rushes forward, increasing this Kibo's Movement Speed by 15% for 5s.
 
@@ -619,7 +619,7 @@ Rushes forward, increasing this Kibo's Movement Speed by 15% for 5s.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500766.png" width="256" alt="Drablaze">
 
-JP ドラグブレイズ · id `500766` · element Fire Attribute · tier 6 · race Unique, Scale · role Attack
+JP ドラグブレイズ · id `500766` · element Fire · tier 6 · race Unique, Scale · role Attack
 
 > Drablaze rules over volcanoes and magma. Its sturdy shell can withstand any heat, and its fiery breath melts solid rock. Noble and never cruel, Drablaze guards its fiery domain and preserves the balance there. Unless provoked, it won't leave its territory of its own accord. Legend has it that anyone who earns Drablaze's approval may ride on its back, crossing blazing magma and seas of fire as if riding a moving volcano.
 
@@ -43,7 +43,7 @@ Home talents: [Mining Pioneer](../home-talents/Mining_Pioneer.md) I–III, [Mini
 
 <img src="../img/skill/tex_icon_petskill_500766_01_1.png" width="48" alt="">
 
-id `50076601` · JP 竜炎降臨 · internal 龙炎降世 · element Fire Attribute
+id `50076601` · JP 竜炎降臨 · internal 龙炎降世 · element Fire
 
 Increases CRIT Rate and CRIT DMG for this Kibo and Fire partner. Then repeatedly attacks enemies, dealing Fire DMG.
 
@@ -451,7 +451,7 @@ Increases CRIT Rate and CRIT DMG for this Kibo and Fire partner. Then repeatedly
 
 <img src="../img/skill/tex_icon_petskill_501010_1.png" width="48" alt="">
 
-id `501015` · JP メテオシャワー · internal 陨石雨 · element Fire Attribute
+id `501015` · JP メテオシャワー · internal 陨石雨 · element Fire
 
 Rains multiple meteors near the target location, dealing Fire DMG.
 
@@ -537,7 +537,7 @@ Rains multiple meteors near the target location, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_PetSkillPool_501023_1.png" width="48" alt="">
 
-id `501026` · JP 火柱拡散 · internal 扩散火柱 · element Fire Attribute
+id `501026` · JP 火柱拡散 · internal 扩散火柱 · element Fire
 
 Raises 1 Flame Pillar at the target location, then spreads a few Flame Pillars around it, dealing Fire DMG.
 
@@ -654,7 +654,7 @@ Raises 1 Flame Pillar at the target location, then spreads a few Flame Pillars a
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50076604` · JP ドラグブレイズの堅翼 · internal 燎焰坚翼 · element Fire Attribute
+id `50076604` · JP ドラグブレイズの堅翼 · internal 燎焰坚翼 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -713,7 +713,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50076607_1.png" width="48" alt="">
 
-id `50076607` · JP 熾炎ストーム · internal 炽炎风暴 · element Fire Attribute
+id `50076607` · JP 熾炎ストーム · internal 炽炎风暴 · element Fire
 
 Breathes fire forward, dealing up to {0} of ATK as Fire DMG to enemies.
 
@@ -789,7 +789,7 @@ Breathes fire forward, dealing up to {0} of ATK as Fire DMG to enemies.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

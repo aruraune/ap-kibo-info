@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500609.png" width="256" alt="Jadefox">
 
-JP 青華の幼狐 · id `500609` · element Fire Attribute, Wind · tier 6 · race Unique, Beast · role Support
+JP 青華の幼狐 · id `500609` · element Fire, Wind · tier 6 · race Unique, Beast · role Support
 
 > Jadefox is small and soft-furred, with a flame-shaped tuft of pink fur at the tip of its tail. This is the liveliest, most mischievous stage of its life. Playful and greedy, it fixes an eager eye on everything from drifting peach petals to steaming buns in a bamboo steamer. Unless Silkbloom Spiritfox and Dreambloom Nine-Tail keep watch, the little kits will cause one uproar after another in no time.
 
@@ -42,7 +42,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 <img src="../img/skill/tex_icon_petskill_500611_01_1.png" width="48" alt="">
 
-id `50060901` · JP 桃華の霊焔 · internal 桃华灵焰 · element Fire Attribute
+id `50060901` · JP 桃華の霊焔 · internal 桃华灵焰 · element Fire
 
 Gathers flames and attacks enemies for Fire DMG. Grants "Bond" to all allies. "Bond": Increases Fire DMG dealt. "Interwoven Bonds": Gained when "Bond" reaches 9 stacks. Further increases Fire DMG dealt.
 
@@ -315,7 +315,7 @@ Gathers flames and attacks enemies for Fire DMG. Grants "Bond" to all allies. "B
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire Attribute
+id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -496,7 +496,7 @@ Sends 1 spiral of wind ahead, dealing Wind DMG to each enemy in its path.
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50060904` · JP 青華の幼狐の打撃 · internal 幼狐击打 · element Fire Attribute
+id `50060904` · JP 青華の幼狐の打撃 · internal 幼狐击打 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -553,7 +553,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500158.png" width="256" alt="Scarleck">
 
-JP スカーレック · id `500158` · element Fire Attribute · tier 3 · race Unique, Feather · role Attack
+JP スカーレック · id `500158` · element Fire · tier 3 · race Unique, Feather · role Attack
 
 Variant name: Variant Scarleck
 
@@ -62,11 +62,11 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 ## Special Skill
 
-### Tornado of Crimson Blaze — Special Skill
+### Crimson Tornado — Special Skill
 
 <img src="../img/skill/tex_icon_petskill_500158_02_1.png" width="48" alt="">
 
-id `50015802` · JP 紅蓮の竜巻 · internal 烈火龙卷 · element Fire Attribute
+id `50015802` · JP 紅蓮の竜巻 · internal 烈火龙卷 · element Fire
 
 Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
 
@@ -241,7 +241,7 @@ Attacks enemies for Fire DMG and grants all allies 1 Fire Mark.
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire Attribute
+id `501004` · JP 追尾する火球 · internal 追踪火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -363,7 +363,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
-id `501005` · JP 飛散する火球 · internal 飞溅火球 · element Fire Attribute
+id `501005` · JP 飛散する火球 · internal 飞溅火球 · element Fire
 
 Fires 1 large Fireball from above at the target location. On impact, it scatters 3 small Fireballs backward, dealing Fire DMG.
 
@@ -538,7 +538,7 @@ Fires 1 large Fireball from above at the target location. On impact, it scatters
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_1.png" width="48" alt="">
 
-id `50015804` · JP スカーレックの激射 · internal 火烈激射 · element Fire Attribute
+id `50015804` · JP スカーレックの激射 · internal 火烈激射 · element Fire
 
 Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
@@ -591,7 +591,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 <img src="../img/skill/tex_icon_MountSkill_50015805_1.png" width="48" alt="">
 
-id `50015805` · JP 烈焔の奔流 · internal 宠物坐骑技能 · element Fire Attribute
+id `50015805` · JP 烈焔の奔流 · internal 宠物坐骑技能 · element Fire
 
 Cloaks itself in flames, increasing this Kibo's Movement Speed by 5% for 12s. While active, deals {0} of ATK as Fire DMG to enemies on hit.
 
@@ -691,7 +691,7 @@ Cloaks itself in flames, increasing this Kibo's Movement Speed by 5% for 12s. Wh
 
 ### 火-解密技能 — world skill: Attack
 
-id `501101` · element Fire Attribute
+id `501101` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

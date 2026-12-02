@@ -1,6 +1,6 @@
 # Beaver — Kibo Arena
 
-JP ビリバー · id `500261` · element Water Attribute · tier 5 · race Unique, Beast · role Burst
+JP ビリバー · id `500261` · element Water · tier 5 · race Unique, Beast · role Burst
 
 [← Beaver](../kibo/Beaver.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP ビリバー · id `500261` · element Water Attribute · tier 5 · race Uniq
 
 <img src="../img/skill/tex_icon_petskill_502015_6.png" width="48" alt="">
 
-id `5020012` · JP 水弾 · internal 水弹 · element Water Attribute
+id `5020012` · JP 水弾 · internal 水弹 · element Water
 
 Fires a Water Orb at enemies, dealing Water DMG.
 
@@ -37,7 +37,7 @@ Fires a Water Orb at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_502003_6.png" width="48" alt="">
 
-id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water Attribute
+id `5020013` · JP 水爆弾 · internal 水爆弹 · element Water
 
 Fires a large water ball at enemies, dealing Water DMG.
 
@@ -64,7 +64,7 @@ Fires a large water ball at enemies, dealing Water DMG.
 
 <img src="../img/skill/tex_icon_petskill_500263_02_6.png" width="48" alt="">
 
-id `50026105` · JP 水の一撃 · internal 狸仔击 · element Water Attribute
+id `50026105` · JP 水の一撃 · internal 狸仔击 · element Water
 
 Deals Water DMG to enemies multiple times.
 

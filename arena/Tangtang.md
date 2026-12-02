@@ -1,6 +1,6 @@
 # Tangtang — Kibo Arena
 
-JP 糖啾 · id `500748` · element Fire Attribute · tier 2 · race Unique, Feather · role Attack
+JP 糖啾 · id `500748` · element Fire · tier 2 · race Unique, Feather · role Attack
 
 [← Tangtang](../kibo/Tangtang.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP 糖啾 · id `500748` · element Fire Attribute · tier 2 · race Unique, Fea
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -92,7 +92,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
-id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
+id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire
 
 Fires a large Fireball at enemies, dealing Fire DMG.
 
@@ -138,7 +138,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_501014_1.png" width="48" alt="">
 
-id `50074812` · JP ハチミツ連射 · internal 蜜糖连射 · element Fire Attribute
+id `50074812` · JP ハチミツ連射 · internal 蜜糖连射 · element Fire
 
 Attacks enemies for Fire DMG.
 

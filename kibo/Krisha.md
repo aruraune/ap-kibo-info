@@ -2,7 +2,7 @@
 
 <img src="../img/kibo/500537.png" width="256" alt="Krisha">
 
-JP セレーシャ · id `500537` · element Wood Attribute, Light · tier 8 · race Fantasy, Spirit · role Healing
+JP セレーシャ · id `500537` · element Wood, Light · tier 8 · race Fantasy, Spirit · role Healing
 
 > A mysterious Kibo that symbolizes "gold" and "abundance." Some say it embodies the will of the elements and nature itself. Krisha governs the Star Vessel energy of "maturation" and "transmutation," turning intangible wishes into full ears of wheat or gleaming gold. It's said to appear only in the "Golden Land of Plenty" and never set foot outside it. The truth is the other way around: wherever Krisha goes becomes a Golden Land of Plenty.
 
@@ -294,7 +294,7 @@ Fires a series of homing light orbs at the target, dealing Light DMG.
 
 <img src="../img/skill/tex_icon_petskill_505006_4.png" width="48" alt="">
 
-id `505063` · JP 葉刃速射 · internal 飞叶速射 · element Wood Attribute
+id `505063` · JP 葉刃速射 · internal 飞叶速射 · element Wood
 
 Fires multiple blades to either side. They fly toward enemies, dealing Wood DMG and increasing the Wood DMG those enemies take.
 
@@ -411,7 +411,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 木-解密技能 — world skill: Attack
 
-id `505101` · element Wood Attribute
+id `505101` · element Wood
 
 *No in-game name or description: the game has no player text for this skill.*
 

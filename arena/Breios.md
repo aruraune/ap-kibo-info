@@ -1,6 +1,6 @@
 # Breios — Kibo Arena
 
-JP ブレイオス · id `500039` · element Fire Attribute · tier 4 · race Unique, Beast · role Attack
+JP ブレイオス · id `500039` · element Fire · tier 4 · race Unique, Beast · role Attack
 
 [← Breios](../kibo/Breios.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP ブレイオス · id `500039` · element Fire Attribute · tier 4 · race Un
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -92,7 +92,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
-id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
+id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire
 
 Fires a large Fireball at enemies, dealing Fire DMG.
 
@@ -138,7 +138,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_500039_01_1.png" width="48" alt="">
 
-id `50003910` · JP 爆炎の踏破 · internal 爆炎踏击 · element Fire Attribute
+id `50003910` · JP 爆炎の踏破 · internal 爆炎踏击 · element Fire
 
 Attacks enemies and triggers an explosion, dealing Fire DMG.
 

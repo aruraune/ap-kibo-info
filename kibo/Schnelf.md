@@ -375,7 +375,7 @@ Attacks the enemy, dealing heavy damage to its Posture Gauge.
 
 ### 侧步-后撤 — slot 401
 
-id `620001` · element Fire Attribute
+id `620001` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 
@@ -383,7 +383,7 @@ id `620001` · element Fire Attribute
 
 ### 侧步-左移 — slot 402
 
-id `620002` · element Fire Attribute
+id `620002` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 
@@ -391,7 +391,7 @@ id `620002` · element Fire Attribute
 
 ### 侧步-右移 — slot 403
 
-id `620003` · element Fire Attribute
+id `620003` · element Fire
 
 *No in-game name or description: the game has no player text for this skill.*
 

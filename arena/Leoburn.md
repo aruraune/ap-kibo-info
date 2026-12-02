@@ -1,6 +1,6 @@
 # Leoburn — Kibo Arena
 
-JP レオバーンド · id `500216` · element Fire Attribute · tier 5 · race Unique, Beast · role Attack
+JP レオバーンド · id `500216` · element Fire · tier 5 · race Unique, Beast · role Attack
 
 [← Leoburn](../kibo/Leoburn.md) · [arena index](README.md)
 
@@ -10,7 +10,7 @@ JP レオバーンド · id `500216` · element Fire Attribute · tier 5 · race
 
 <img src="../img/skill/tex_icon_petskill_501001_1.png" width="48" alt="">
 
-id `5010012` · JP ファイアボール · internal 火球 · element Fire Attribute
+id `5010012` · JP ファイアボール · internal 火球 · element Fire
 
 Launches a small homing Fireball that deals Fire DMG.
 
@@ -92,7 +92,7 @@ Launches a small homing Fireball that deals Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_501016_1.png" width="48" alt="">
 
-id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire Attribute
+id `5010013` · JP 爆裂火球 · internal 爆裂火球 · element Fire
 
 Fires a large Fireball at enemies, dealing Fire DMG.
 
@@ -138,7 +138,7 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 <img src="../img/skill/tex_icon_petskill_500216_01_1.png" width="48" alt="">
 
-id `50021605` · JP 爆破の爪 · internal 爆破爪 · element Fire Attribute
+id `50021605` · JP 爆破の爪 · internal 爆破爪 · element Fire
 
 Attacks enemies for Fire DMG.
 
