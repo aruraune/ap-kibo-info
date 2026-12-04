@@ -68,7 +68,7 @@ id `50025604` · JP 氷牙のなぎ払い · internal 冰牙横扫 · element Ic
 
 Increases this Kibo's CRIT DMG and repeatedly attacks enemies, dealing Ice DMG.
 
-> Increases own CRIT DMG dealt by 40% for 16s. Also repeatedly attacks enemies, dealing up to 660% of ATK as Ice DMG.
+> Increases this Kibo's CRIT DMG dealt by 40% for 16s. Also repeatedly attacks enemies, dealing up to 660% of ATK as Ice DMG.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

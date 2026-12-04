@@ -44,15 +44,15 @@ Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley** — 9 points (only after a step of *The Promised Wishing Star*: 2)
+- **Sprout Valley** — 9 points (quest spawn: 2, only after a step of *The Promised Wishing Star*: 2)
 
   <img src="../img/spawn/500057_100.jpg" width="480" alt="Sprout Valley">
 
 - **Sprout Valley - Medium** — 3 points
 - **Sprout Valley - Low** — 2 points
-- **Charlulu Village** — 1 point
+- **Charlulu Village** — 1 point (quest spawn: 1)
 
   <img src="../img/spawn/500057_200.jpg" width="480" alt="Charlulu Village">
 

@@ -45,15 +45,15 @@ Home talents: [Water Element Master](../home-talents/Water_Element_Master.md) I�
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley** — 12 points
+- **Sprout Valley** — 12 points (quest spawn: 3, gone after *Trial of the Stars 1*: 1)
 
   <img src="../img/spawn/500003_100.jpg" width="480" alt="Sprout Valley">
 
 - **Sprout Valley - Medium** — 8 points
 - **Sprout Valley - Low** — 6 points
-- **Fleece City** — 4 points
+- **Fleece City** — 4 points (quest spawn: 4)
 
   <img src="../img/spawn/500003_101.jpg" width="480" alt="Fleece City">
 

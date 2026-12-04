@@ -42,9 +42,9 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Fleece City** — 2 points
+- **Fleece City** — 2 points (quest spawn: 1)
 
   <img src="../img/spawn/500131_101.jpg" width="480" alt="Fleece City">
 
@@ -309,7 +309,7 @@ id `507043` · JP サンダーストーム · internal 雷电风暴 · element L
 
 Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enemies in the area per 1 strike.
 
-> Calls down a total of 10 lightning bolts in 2 waves around self. Each 1 bolt deals up to {0} of ATK as Lightning DMG to enemies in range.
+> Calls down a total of 10 lightning bolts in 2 waves around itself. Each 1 bolt deals up to {0} of ATK as Lightning DMG to enemies in range.
 
 | Lv | {0} |
 |---|---|

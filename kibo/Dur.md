@@ -39,19 +39,19 @@ Home talents: [Hunting Pioneer](../home-talents/Hunting_Pioneer.md) I–III, [Ha
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley** — 15 points (only after a step of *The Promised Wishing Star*: 5)
+- **Sprout Valley** — 15 points (quest spawn: 4, only after a step of *The Promised Wishing Star*: 5)
 
   <img src="../img/spawn/500132_100.jpg" width="480" alt="Sprout Valley">
 
-- **Sprout Valley - Low** — 5 points
+- **Sprout Valley - Low** — 5 points (gone after *Trial of the Stars 1*: 4)
 - **Sprout Valley - Medium** — 5 points
-- **Fleece City** — 1 point
+- **Fleece City** — 1 point (quest spawn: 1)
 
   <img src="../img/spawn/500132_101.jpg" width="480" alt="Fleece City">
 
-- **Charlulu Village** — 1 point
+- **Charlulu Village** — 1 point (quest spawn: 1)
 
   <img src="../img/spawn/500132_200.jpg" width="480" alt="Charlulu Village">
 

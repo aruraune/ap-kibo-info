@@ -20,7 +20,7 @@ Exclusive Kibo: [Velvet](../kibo/Velvet.md)
 
 id `19900801` · JP キラミィのステップ · internal 枫糖_普通攻击
 
-[Normal Attack] Performs a combo of up to 4 hits, dealing up to {0} of ATK as Light DMG to enemies.  [Charged Attack] Deals up to {1} of ATK as Light DMG to enemies. Using a Charged Attack grants "Meow Rush" for 10s. While active, each hit on an enemy deals 1 additional instance of Fixed DMG equal to 2% of ATK.  [Dash Attack] Deals {2} of ATK as Light DMG.  [Jump Attack] Deals {3} of ATK as Light DMG.
+[Normal Attack] Performs a combo of up to 4 hits, dealing up to {0} of ATK as Light DMG to enemies.  [Charged Attack] Deals up to {1} of ATK as Light DMG to enemies. Using a Charged Attack grants "Meow Rush" for 10s. While active, each hit on an enemy deals 1 additional instance of True DMG equal to 2% of ATK.  [Dash Attack] Deals {2} of ATK as Light DMG.  [Jump Attack] Deals {3} of ATK as Light DMG.
 
 *The cute steps Kirami taught us! It's the special skill every Kibo Duel guide knows, meow!*
 

@@ -166,9 +166,9 @@ Dashes forward and calls down lightning, dealing Lightning DMG.
 
 id `5102168` · JP 特性 · internal 霆羽
 
-On first deployment, increases own CRIT Rate and CRIT DMG.
+On first deployment, increases this Kibo's CRIT Rate and CRIT DMG.
 
-> On first deployment, increases own CRIT Rate by 10% and CRIT DMG by 20% for 15s.
+> On first deployment, increases this Kibo's CRIT Rate by 10% and CRIT DMG by 20% for 15s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

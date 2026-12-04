@@ -68,7 +68,7 @@ id `50005604` · JP 疾風の聖羽 · internal 疾风圣羽 · element Wind
 
 Fires a barrage of feathers ahead and detonates them, dealing Wind DMG repeatedly and restoring this Kibo's Energy.
 
-> Fires 9 feathers forward, dealing Wind DMG equal to 78% of ATK per 1 feather. Also detonates the remaining feathers, dealing Wind DMG equal to 62.4% of ATK. Restores 100 Energy to self.
+> Fires 9 feathers forward, dealing Wind DMG equal to 78% of ATK per 1 feather. Also detonates the remaining feathers, dealing Wind DMG equal to 62.4% of ATK. Restores 100 Energy to this Kibo.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

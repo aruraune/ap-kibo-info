@@ -97,7 +97,7 @@ id `50005205` · JP 貫甲の突撃 · internal 穿甲突击 · element Earth
 
 Rams forward, dealing Earth DMG to enemies and shielding allied Kibo on the field.
 
-> Rams forward with its armored head, dealing up to 383% of own ATK as Earth DMG to enemies ahead. Also grants on-field allied Kibo a shield equal to 8% of this Kibo's Max HP for 10s.
+> Rams forward with its armored head, dealing up to 383% of this Kibo's ATK as Earth DMG to enemies ahead. Also grants on-field allied Kibo a shield equal to 8% of this Kibo's Max HP for 10s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
@@ -189,7 +189,7 @@ id `51020053` · JP 特性 · internal 坚甲
 
 Increases this Kibo's DEF and shield effectiveness.
 
-> Increases own DEF by 15% and shield effectiveness by 25%.
+> Increases this Kibo's DEF by 15% and shield effectiveness by 25%.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

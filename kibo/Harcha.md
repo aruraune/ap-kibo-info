@@ -39,9 +39,9 @@ Home talents: [Mining Pioneer](../home-talents/Mining_Pioneer.md) I–III, [Reli
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley - Low** — 13 points
+- **Sprout Valley - Low** — 13 points (gone after *Trial of the Stars 1*: 9)
 - **Sprout Valley** — 7 points (only after a step of *The Promised Wishing Star*: 1)
 
   <img src="../img/spawn/500120_100.jpg" width="480" alt="Sprout Valley">

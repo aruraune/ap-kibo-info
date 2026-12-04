@@ -42,13 +42,13 @@ Home talents: [Elemental Pioneer](../home-talents/Elemental_Pioneer.md) I–III,
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley** — 8 points
+- **Sprout Valley** — 8 points (quest spawn: 1)
 
   <img src="../img/spawn/500095_100.jpg" width="480" alt="Sprout Valley">
 
-- **Fleece City** — 2 points
+- **Fleece City** — 2 points (quest spawn: 2)
 
   <img src="../img/spawn/500095_101.jpg" width="480" alt="Fleece City">
 

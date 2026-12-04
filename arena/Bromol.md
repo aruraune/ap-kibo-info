@@ -310,7 +310,7 @@ id `51020137` · JP 特性 · internal 威慑
 
 After using a Kibo Special Skill, reduces this Kibo's DMG Taken.
 
-> After using a Kibo Special Skill, reduces own DMG Taken by 40% for 5s.
+> After using a Kibo Special Skill, reduces this Kibo's DMG Taken by 40% for 5s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

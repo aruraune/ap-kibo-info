@@ -47,7 +47,7 @@ id `50032101` · JP 獄炎一閃 · internal 狱火一闪 · element Dark
 
 Attacks nearby enemies, dealing Dark DMG and increasing Dark Break Efficiency against them.
 
-> Releases a burst of energy around self and slashes enemies for up to {0} of ATK as Dark DMG. Then detonates nearby flames for up to {1} of ATK as Dark DMG. Inflicts "Dark Break Efficiency Up (M)" on enemies hit, increasing Dark Break Efficiency Taken by {2} for 16s.
+> Releases a burst of energy around itself and slashes enemies for up to {0} of ATK as Dark DMG. Then detonates nearby flames for up to {1} of ATK as Dark DMG. Inflicts "Dark Break Efficiency Up (M)" on enemies hit, increasing Dark Break Efficiency Taken by {2} for 16s.
 
 | Lv | {0} | {1} | {2} |
 |---|---|---|---|

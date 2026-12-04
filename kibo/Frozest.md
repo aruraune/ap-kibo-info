@@ -42,10 +42,14 @@ Home talents: [Ice Element Master](../home-talents/Ice_Element_Master.md) I–II
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
 - **Sprout Valley - Medium** — 6 points
-- **Sprout Valley - Low** — 1 point
+- **Sprout Valley** — 4 points (only after *Trial of the Stars 1*: 4)
+
+  <img src="../img/spawn/500116_100.jpg" width="480" alt="Sprout Valley">
+
+- **Sprout Valley - Low** — 3 points (only after *Trial of the Stars 1*: 2)
 
 ## Special Skill
 

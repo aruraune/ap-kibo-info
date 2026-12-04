@@ -43,7 +43,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
 - **Fleece City** — 2 points
 
@@ -58,7 +58,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 id `50029501` · JP メイルジャークの潜行 · internal 潜行狂鲨 · element Water
 
-Attacks enemies, dealing Water DMG and granting all allies 1 Water Mark. While "High Heat" is active, deals Fire DMG instead. "Charged Burn": Own CRIT Rate increases some time after the start of battle. It rises further after gaining "High Heat".
+Attacks enemies, dealing Water DMG and granting all allies 1 Water Mark. While "High Heat" is active, deals Fire DMG instead. "Charged Burn": This Kibo's CRIT Rate increases some time after the start of battle. It rises further after gaining "High Heat".
 
 > Swims toward enemies and leaps to attack, dealing up to {0} of ATK as Water DMG. Dives underground, then bursts out and rams enemies for up to {1} of ATK as Water DMG. Grants all allies 1 Water Mark. While "High Heat" is active, the ram instead deals up to {2} of ATK as Fire DMG. "Charged Burn": 20s after combat starts, gains "Low Heat", increasing CRIT Rate by {3}. At 40s, gains "High Heat", increasing CRIT Rate by {4}.
 

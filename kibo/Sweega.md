@@ -42,7 +42,7 @@ Home talents: [Logging Pioneer](../home-talents/Logging_Pioneer.md) I–III, [Re
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
 - **Sprout Valley** — 4 points (only after a step of *The Promised Wishing Star*: 1)
 

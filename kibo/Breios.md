@@ -39,6 +39,19 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 | <img src="../img/material/302012.png" width="48" alt=""> | [Soft Down](../materials/Soft_Down.md) | 1 | 12 min | 5 |
 | <img src="../img/material/308010.png" width="48" alt=""> | [Rich Milk](../materials/Rich_Milk.md) | 3 | 30 min | 6 |
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
+## Where it spawns
+
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
+
+- **Sprout Valley** — 8 points (only after *Trial of the Stars 1*: 6, only after a step of *The Promised Wishing Star*; only after *Trial of the Stars 1*: 2)
+
+  <img src="../img/spawn/500039_100.jpg" width="480" alt="Sprout Valley">
+
+
 ## Special Skill
 
 ### Explosive Stomp — Special Skill
@@ -49,7 +62,7 @@ id `50003901` · JP 爆炎の踏破 · internal 爆炎踏击 · element Fire
 
 Attacks enemies and triggers an explosion, dealing Fire DMG. Consumes 1 Fire Mark to deal EX DMG and increase this Kibo's EX Power.
 
-> Stomps the enemy, triggering an explosion that deals up to {0} of ATK as Fire DMG. Spending 1 Fire Mark deals EX DMG 1 time. Also gains "EX Power Up (S)", increasing own EX Power by {1} for 16s.
+> Stomps the enemy, triggering an explosion that deals up to {0} of ATK as Fire DMG. Spending 1 Fire Mark deals EX DMG 1 time. Also gains "EX Power Up (S)", increasing this Kibo's EX Power by {1} for 16s.
 
 | Lv | {0} | {1} |
 |---|---|---|

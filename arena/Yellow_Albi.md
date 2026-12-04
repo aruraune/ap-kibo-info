@@ -131,7 +131,7 @@ id `51020933` · JP 特性 · internal 黄羽阿尔比特性
 
 Increases this Kibo's Light DMG. Takes more Dark DMG and less DMG from other elements.
 
-> Increases own Light DMG by 20%, reduces non-Dark DMG taken by 10%, and increases Dark DMG taken by 10%.
+> Increases this Kibo's Light DMG by 20%, reduces non-Dark DMG taken by 10%, and increases Dark DMG taken by 10%.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

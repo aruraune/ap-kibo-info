@@ -155,9 +155,9 @@ Plays a tune that continuously restores HP and Energy to allied Kibo on the fiel
 
 id `51020370` · JP 特性 · internal 演奏
 
-Increases Wind and Lightning DMG of allied Kibo on the field. Continuously restores own Energy while off-field.
+Increases Wind and Lightning DMG of allied Kibo on the field. Continuously restores this Kibo's Energy while off-field.
 
-> Increases the Wind and Lightning DMG of allied Kibo on the field by 20% each. While off-field, restores 25 Energy to self every second.
+> Increases the Wind and Lightning DMG of allied Kibo on the field by 20% each. While off-field, restores 25 Energy to this Kibo every second.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

@@ -43,13 +43,13 @@ Home talents: [Logging Pioneer](../home-talents/Logging_Pioneer.md) I–III, [Lo
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley** — 3 points
+- **Sprout Valley** — 3 points (quest spawn: 3)
 
   <img src="../img/spawn/500082_100.jpg" width="480" alt="Sprout Valley">
 
-- **Fleece City** — 2 points (only after a step of *The Eve of the Storm*: 1)
+- **Fleece City** — 2 points (only after a step of *The Eve of the Storm*: 1, quest spawn: 1)
 
   <img src="../img/spawn/500082_101.jpg" width="480" alt="Fleece City">
 
@@ -230,7 +230,7 @@ id `507043` · JP サンダーストーム · internal 雷电风暴 · element L
 
 Calls down 2 consecutive lightning strikes nearby, dealing Lightning DMG to enemies in the area per 1 strike.
 
-> Calls down a total of 10 lightning bolts in 2 waves around self. Each 1 bolt deals up to {0} of ATK as Lightning DMG to enemies in range.
+> Calls down a total of 10 lightning bolts in 2 waves around itself. Each 1 bolt deals up to {0} of ATK as Lightning DMG to enemies in range.
 
 | Lv | {0} |
 |---|---|

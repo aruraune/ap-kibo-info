@@ -44,13 +44,13 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley** — 18 points (only after a step of *First Steps in Sprout Valley*; gone after a step of *First Steps in Sprout Valley*: 1, only after a step of *The Promised Wishing Star*: 1)
+- **Sprout Valley** — 18 points (only after a step of *First Steps in Sprout Valley*; gone after a step of *First Steps in Sprout Valley*: 1, quest spawn: 3, only after a step of *The Promised Wishing Star*: 1)
 
   <img src="../img/spawn/500156_100.jpg" width="480" alt="Sprout Valley">
 
-- **Sprout Valley - Low** — 8 points
+- **Sprout Valley - Low** — 8 points (gone after *Trial of the Stars 1*: 5)
 - **Sprout Valley - Medium** — 4 points
 - **Lampblack Mine: Upper** — 1 point
 

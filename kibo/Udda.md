@@ -43,7 +43,7 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
 - **Fleece City** — 25 points
 
@@ -60,7 +60,7 @@ id `50051601` · JP 種の飛射 · internal 种子飞射 · element Wood
 
 Consumes 1 Wood Mark to gain "CRIT DMG Up (S)", increasing CRIT DMG. Also releases a large number of seeds that deal Wood DMG to enemies in the area.
 
-> Consumes 1 Wood Mark to gain "CRIT DMG Up (S)", increasing own CRIT DMG by {0} for 16s. Then flies up and fires 8 seeds at the enemy's location. Each time a seed pierces an enemy, it deals {1} of ATK as Wood DMG.
+> Consumes 1 Wood Mark to gain "CRIT DMG Up (S)", increasing this Kibo's CRIT DMG by {0} for 16s. Then flies up and fires 8 seeds at the enemy's location. Each time a seed pierces an enemy, it deals {1} of ATK as Wood DMG.
 
 | Lv | {0} | {1} |
 |---|---|---|

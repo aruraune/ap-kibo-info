@@ -155,7 +155,7 @@ id `510200750` · JP 特性 · internal 恶灵转换
 
 While on-field, grants a shield when an allied Kibo at full HP receives healing. While off-field, continuously restores this Kibo's Energy.
 
-> While on-field, when an allied Kibo at full HP receives healing, grants a shield equal to 7% of that Kibo's Max HP. The shield lasts 10s. Can trigger up to 1 time every 5s. While off-field, restores 25 own Energy per second.
+> While on-field, when an allied Kibo at full HP receives healing, grants a shield equal to 7% of that Kibo's Max HP. The shield lasts 10s. Can trigger up to 1 time every 5s. While off-field, restores 25 Energy to this Kibo per second.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

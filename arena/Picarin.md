@@ -112,7 +112,7 @@ id `51020367` · JP 特性 · internal 愈合
 
 After an allied Kibo uses a Special Skill, restores HP to that Kibo. Continuously restores this Kibo's Energy while off-field.
 
-> After an allied Kibo uses a Special Skill, restores HP to that Kibo equal to 15% of this Kibo's ATK. While waiting to be deployed, restores 25 Energy to self every second.
+> After an allied Kibo uses a Special Skill, restores HP to that Kibo equal to 15% of this Kibo's ATK. While waiting to be deployed, restores 25 Energy to this Kibo every second.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

@@ -45,13 +45,13 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley** — 16 points (only after a step of *The Promised Wishing Star*: 3)
+- **Sprout Valley** — 16 points (quest spawn: 3, gone after *Trial of the Stars 1*: 2, only after a step of *The Promised Wishing Star*: 1, only after a step of *The Promised Wishing Star*; gone after *Trial of the Stars 1*: 2)
 
   <img src="../img/spawn/500038_100.jpg" width="480" alt="Sprout Valley">
 
-- **Fleece City** — 4 points
+- **Fleece City** — 4 points (quest spawn: 4)
 
   <img src="../img/spawn/500038_101.jpg" width="480" alt="Fleece City">
 
@@ -70,7 +70,7 @@ id `50003801` · JP 火焔の踏破 · internal 火焰踏击 · element Fire
 
 Attacks enemies and triggers an explosion, dealing Fire DMG. Consumes 1 Fire Mark to deal EX DMG and increase this Kibo's EX Power.
 
-> Stomps the enemy, triggering an explosion that deals up to {0} of ATK as Fire DMG. Spending 1 Fire Mark deals EX DMG 1 time. Also gains "EX Power Up (S)", increasing own EX Power by {1} for 16s.
+> Stomps the enemy, triggering an explosion that deals up to {0} of ATK as Fire DMG. Spending 1 Fire Mark deals EX DMG 1 time. Also gains "EX Power Up (S)", increasing this Kibo's EX Power by {1} for 16s.
 
 | Lv | {0} | {1} |
 |---|---|---|

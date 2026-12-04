@@ -43,12 +43,13 @@ Home talents: [Water Element Master](../home-talents/Water_Element_Master.md) I�
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Fleece City** — 3 points
+- **Fleece City** — 3 points (quest spawn: 1)
 
   <img src="../img/spawn/500098_101.jpg" width="480" alt="Fleece City">
 
+- **Sprout Valley - Low** — 2 points (only after *Trial of the Stars 1*: 2)
 - **Rapids Guardian Lv. 5** — 1 point
 - **TBD 2 Lv. 5** — 1 point
 
@@ -573,9 +574,9 @@ id `50009803`
 
 id `5101107` · JP 岩甲 · internal 岩甲
 
-Increases own DEF by 28%.
+Increases this Kibo's DEF by 28%.
 
-> Increases own DEF by 28%.
+> Increases this Kibo's DEF by 28%.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

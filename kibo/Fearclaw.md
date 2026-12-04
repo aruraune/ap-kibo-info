@@ -44,7 +44,7 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
 - **Fleece City** — 11 points (only after a step of *Beneath the Dark Tempest*: 2)
 
@@ -61,7 +61,7 @@ id `50081501` · JP 暗影の刃 · internal 暗影刀刃 · element Dark, Earth
 
 Attacks repeatedly, dealing Dark DMG to enemies. The final hit deals additional DMG based on the enemy's missing HP. Can spend 1 Dark Mark to deal EX DMG 1 time.
 
-> Hits enemies repeatedly for up to {0} of ATK as Dark DMG. Follows up with the scythe, dealing {1} of ATK as Dark DMG 1 time and {2} of the enemy's missing HP as Dark DMG 1 time. Total DMG cannot exceed {3} of own ATK. Can consume 1 Dark Mark to deal EX DMG 1 time.
+> Hits enemies repeatedly for up to {0} of ATK as Dark DMG. Follows up with the scythe, dealing {1} of ATK as Dark DMG 1 time and {2} of the enemy's missing HP as Dark DMG 1 time. Total DMG cannot exceed {3} of this Kibo's ATK. Can consume 1 Dark Mark to deal EX DMG 1 time.
 
 | Lv | {0} | {1} | {2} | {3} |
 |---|---|---|---|---|

@@ -68,7 +68,7 @@ id `50004306` · JP ハルウの燐粉 · internal 蝶磷粉 · element Wind
 
 Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearby Kibo. Based on the number of stacks removed, deals Wind DMG to enemy Kibo and heals allied Kibo. "Corrosion": Deals Non-elemental DMG and True DMG to the bearer every second. Stacks.
 
-> Releases pollen to deal Wind DMG equal to 130% of ATK and removes "Corrosion" stacks from nearby Kibo. Per 1 stack of "Corrosion" removed, deals Wind DMG equal to 20% of ATK to enemy Kibo and heals allied Kibo for 8% of ATK. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s).
+> Releases pollen to deal Wind DMG equal to 130% of ATK and removes "Corrosion" stacks from nearby Kibo. Per 1 stack of "Corrosion" removed, deals Wind DMG equal to 20% of ATK to enemy Kibo and heals allied Kibo for 8% of ATK. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s).
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
@@ -201,9 +201,9 @@ Releases pollen, dealing Wind DMG and removing all "Corrosion" stacks from nearb
 
 id `51020185` · JP 特性 · internal 蝶舞
 
-Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field, continuously restores own Energy. "Corrosion": Deals Non-elemental DMG and guaranteed DMG to the target every second.
+Each time "Corrosion" is removed, increases this Kibo's ATK. Can stack. While off-field, continuously restores this Kibo's Energy. "Corrosion": Deals Non-elemental DMG and True DMG to the target every second.
 
-> Each 1 time "Corrosion" is removed, increases own ATK by 2% (max 20 stacks). While off-field, restores 25 own Energy per second. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s).
+> Each 1 time "Corrosion" is removed, increases this Kibo's ATK by 2% (max 20 stacks). While off-field, restores 25 Energy to this Kibo per second. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s).
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

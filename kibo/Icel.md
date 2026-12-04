@@ -42,15 +42,15 @@ Home talents: [Ice Element Master](../home-talents/Ice_Element_Master.md) I–II
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
 - **Sprout Valley - Medium** — 8 points
-- **Sprout Valley** — 7 points
+- **Sprout Valley** — 7 points (quest spawn: 2)
 
   <img src="../img/spawn/500115_100.jpg" width="480" alt="Sprout Valley">
 
 - **Sprout Valley - Low** — 3 points
-- **Fleece City** — 1 point
+- **Fleece City** — 1 point (quest spawn: 1)
 
   <img src="../img/spawn/500115_101.jpg" width="480" alt="Fleece City">
 

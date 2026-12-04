@@ -47,9 +47,9 @@ Home talents: [Logging Pioneer](../home-talents/Logging_Pioneer.md) I–III, [Lo
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley** — 14 points (only after a step of *The Promised Wishing Star*: 2)
+- **Sprout Valley** — 14 points (quest spawn: 3, only after a step of *The Promised Wishing Star*: 2)
 
   <img src="../img/spawn/500134_100.jpg" width="480" alt="Sprout Valley">
 
@@ -310,7 +310,7 @@ id `506062` · JP 多重地揺らし · internal 多重地震 · element Earth
 
 Generates waves to build up power, then releases a series of shockwaves that hit enemies in the area 6 times for Earth DMG.
 
-> Creates a wave of stored energy at the target location. After a brief warning, releases shockwaves centered on self. Each shockwave is larger than the last and deals {0} of ATK as Earth DMG to enemies in range per 1 shockwave. Total Earth DMG is capped at {1} of ATK.
+> Creates a wave of stored energy at the target location. After a brief warning, releases shockwaves centered on this Kibo. Each shockwave is larger than the last and deals {0} of ATK as Earth DMG to enemies in range per 1 shockwave. Total Earth DMG is capped at {1} of ATK.
 
 | Lv | {0} | {1} | {2} |
 |---|---|---|---|

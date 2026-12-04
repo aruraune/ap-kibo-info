@@ -162,7 +162,7 @@ id `51020231` · JP 特性 · internal 静电表皮
 
 Increases this Kibo's CRIT Rate. The first time HP drops below 50%, gains a shield, increases this Kibo's CRIT Rate further, and reduces DMG taken. Continuously restores this Kibo's Energy while off-field.
 
-> Increases own CRIT Rate by 5%. The first time own HP drops below 50%, gains a shield equal to 10% of Max HP for 10s. Also gains another 5% CRIT Rate and takes 5% less DMG. While off-field, restores 25 own Energy per second.
+> Increases this Kibo's CRIT Rate by 5%. The first time this Kibo's HP drops below 50%, gains a shield equal to 10% of Max HP for 10s. Also gains another 5% CRIT Rate and takes 5% less DMG. While off-field, restores 25 Energy to this Kibo per second.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

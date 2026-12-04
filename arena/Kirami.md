@@ -66,7 +66,7 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 
 id `50011704` · JP 星灯りの奔流 · internal 星光迸发 · element Light
 
-Fires a barrage of starlight shots, dealing Light DMG to enemies. Deals additional DMG based on the target's "Corrosion" stacks. "Corrosion": Deals Non-elemental DMG and Fixed DMG to the target every 1s.
+Fires a barrage of starlight shots, dealing Light DMG to enemies. Deals additional DMG based on the target's "Corrosion" stacks. "Corrosion": Deals Non-elemental DMG and True DMG to the target every 1s.
 
 > Releases all stored starlight and fires starlight projectiles at enemies, dealing up to 287% of ATK as Light DMG. When it hits an enemy afflicted with "Corrosion", deals additional Light DMG equal to 20% of ATK per 1 stack of "Corrosion". "Corrosion": Each second, deals Non-elemental DMG equal to 0.4% of the bearer's Max HP, 20% of which is True DMG. Lasts 10s, max 20 stacks.
 
@@ -140,9 +140,9 @@ Fires a barrage of starlight shots, dealing Light DMG to enemies. Deals addition
 
 id `51020753` · JP 特性 · internal 星落
 
-Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restores own Energy while off-field. "Corrosion": Deals Non-elemental DMG and True DMG to the target every second.
+Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restores this Kibo's Energy while off-field. "Corrosion": Deals Non-elemental DMG and True DMG to the target every second.
 
-> Dealing DMG to an enemy has a 30% chance to inflict "Corrosion". While off-field, restores 25 Energy to self every second. "Corrosion": Each second, deals Non-elemental DMG equal to 0.4% of the target's Max HP, 20% of which is True DMG. Lasts 10s, max 20 stacks.
+> Dealing DMG to an enemy has a 30% chance to inflict "Corrosion". While off-field, restores 25 Energy to this Kibo every second. "Corrosion": Each second, deals Non-elemental DMG equal to 0.4% of the target's Max HP, 20% of which is True DMG. Lasts 10s, max 20 stacks.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

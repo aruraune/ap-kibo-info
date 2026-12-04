@@ -228,7 +228,7 @@ id `51020518` · JP 特性 · internal 森浮浮特性
 
 Increases this Kibo's ATK based on its distance to the nearest enemy.
 
-> Increases own ATK based on distance to the nearest enemy. The farther away the enemy, the greater the increase, up to 30%.
+> Increases this Kibo's ATK based on distance to the nearest enemy. The farther away the enemy, the greater the increase, up to 30%.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

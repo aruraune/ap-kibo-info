@@ -220,7 +220,7 @@ id `51020048` · JP 特性 · internal 木花苞
 
 Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received. While off-field, continuously restores this Kibo's Energy.
 
-> Increases nearby allied Kibo's ATK by 10%. Allied Wood Kibo also gain 15% Healing Received. While waiting to deploy, restores 25 own Energy per second.
+> Increases nearby allied Kibo's ATK by 10%. Allied Wood Kibo also gain 15% Healing Received. While waiting to deploy, restores 25 Energy to this Kibo per second.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

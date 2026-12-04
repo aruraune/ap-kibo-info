@@ -42,9 +42,9 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley** — 7 points
+- **Sprout Valley** — 7 points (gone after *Trial of the Stars 1*: 1)
 
   <img src="../img/spawn/500084_100.jpg" width="480" alt="Sprout Valley">
 

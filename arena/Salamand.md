@@ -140,9 +140,9 @@ Fires a large Fireball at enemies, dealing Fire DMG.
 
 id `500058004` · JP 焔羽の鋭矢 · internal 焰翎利箭 · element Fire
 
-Increases own Fire DMG dealt. Then fires a spread of flame feathers, dealing Fire DMG to enemies. After using the Special Skill, increases own Energy recovery rate. Can stack.
+Increases this Kibo's Fire DMG dealt. Then fires a spread of flame feathers, dealing Fire DMG to enemies. After using the Special Skill, increases this Kibo's Energy recovery rate. Can stack.
 
-> Increases own Fire DMG by 20% for 8s. Then fires 7 flame feathers in a spread, dealing Fire DMG equal to 70% of ATK per 1 feather to enemies. After using a Kibo Special Skill, increases own Energy Recovery Efficiency by 20%. Max 3 stacks.
+> Increases this Kibo's Fire DMG by 20% for 8s. Then fires 7 flame feathers in a spread, dealing Fire DMG equal to 70% of ATK per 1 feather to enemies. After using a Kibo Special Skill, increases this Kibo's Energy Recovery Efficiency by 20%. Max 3 stacks.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
@@ -242,7 +242,7 @@ id `51020058` · JP 特性 · internal 焰翎
 
 Reduces this Kibo's DEF and increases DMG dealt by its Kibo Special Skill.
 
-> Reduces own DEF by 10% and increases DMG dealt by own Kibo Special Skill by 20%.
+> Reduces this Kibo's DEF by 10% and increases DMG dealt by this Kibo's Kibo Special Skill by 20%.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

@@ -182,7 +182,7 @@ id `51020212` · JP 特性 · internal 援护
 
 When using a Special Skill, increases DEF of allied Kibo on the field. While off-field, continuously restores this Kibo's Energy.
 
-> When using a Special Skill, increases DEF of allied Kibo on the field by 20% for 5s. While waiting to deploy, restores 25 own Energy per second.
+> When using a Special Skill, increases DEF of allied Kibo on the field by 20% for 5s. While waiting to deploy, restores 25 Energy to this Kibo per second.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

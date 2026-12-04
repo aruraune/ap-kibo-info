@@ -186,7 +186,7 @@ id `51020470` · JP 特性 · internal 锋利镰刀
 
 Reduces this Kibo's Max HP and increases this Kibo's ATK and CRIT Rate.
 
-> Reduces own Max HP by 10% and increases own ATK by 10% and CRIT Rate by 10%.
+> Reduces this Kibo's Max HP by 10% and increases this Kibo's ATK by 10% and CRIT Rate by 10%.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

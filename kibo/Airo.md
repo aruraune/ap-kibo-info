@@ -45,13 +45,13 @@ Home talents: [Logging Pioneer](../home-talents/Logging_Pioneer.md) I–III, [Lo
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley** — 9 points
+- **Sprout Valley** — 9 points (quest spawn: 1)
 
   <img src="../img/spawn/500040_100.jpg" width="480" alt="Sprout Valley">
 
-- **Fleece City** — 2 points
+- **Fleece City** — 2 points (quest spawn: 2)
 
   <img src="../img/spawn/500040_101.jpg" width="480" alt="Fleece City">
 

@@ -45,7 +45,7 @@ id `50035601` · JP 氷柱ストーム · internal 冰锥风暴 · element Ice
 
 Fires several Ice Pillars at the target enemy, dealing Ice DMG and inflicting "Freeze". Also increases Ice DMG dealt by this Kibo and partner.
 
-> Grants self and partner "Ice DMG Up (S)", increasing Ice DMG by {0}. Then summons a storm of Ice Pillars in 3 waves, each hitting 9 times and dealing {1} of ATK as Ice DMG per hit. Fires a large Ice Pillar afterward, dealing {2} of ATK as Ice DMG and freezing enemies for 5s. When the Ice Pillar shatters, it deals {3} of ATK as Ice DMG.
+> Grants this Kibo and its partner "Ice DMG Up (S)", increasing Ice DMG by {0}. Then summons a storm of Ice Pillars in 3 waves, each hitting 9 times and dealing {1} of ATK as Ice DMG per hit. Fires a large Ice Pillar afterward, dealing {2} of ATK as Ice DMG and freezing enemies for 5s. When the Ice Pillar shatters, it deals {3} of ATK as Ice DMG.
 
 | Lv | {0} | {1} | {2} | {3} |
 |---|---|---|---|---|

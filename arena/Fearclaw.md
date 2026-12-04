@@ -131,7 +131,7 @@ id `51020816` · JP 特性 · internal 锐利镰刀
 
 Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuously restores this Kibo's Energy while off-field.
 
-> Increases own ATK by 10% and CRIT Rate by 10%, and reduces own Max HP by 10%. While off-field, restores 25 Energy to self every second.
+> Increases this Kibo's ATK by 10% and CRIT Rate by 10%, and reduces this Kibo's Max HP by 10%. While off-field, restores 25 Energy to this Kibo every second.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

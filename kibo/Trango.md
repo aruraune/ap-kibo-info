@@ -39,13 +39,13 @@ Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
 - **Sprout Valley** — 5 points (only after a step of *The Promised Wishing Star*: 2)
 
   <img src="../img/spawn/500206_100.jpg" width="480" alt="Sprout Valley">
 
-- **Fleece City** — 4 points
+- **Fleece City** — 4 points (quest spawn: 2)
 
   <img src="../img/spawn/500206_101.jpg" width="480" alt="Fleece City">
 

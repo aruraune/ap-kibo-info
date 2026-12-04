@@ -46,15 +46,19 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
+- **Sprout Valley** — 10 points (only after *Trial of the Stars 1*: 9, only after a step of *The Promised Wishing Star*; only after *Trial of the Stars 1*: 1)
+
+  <img src="../img/spawn/500048_100.jpg" width="480" alt="Sprout Valley">
+
+- **Sprout Valley - Low** — 7 points (only after *Trial of the Stars 1*: 6)
 - **Evergreen Ward Lv. 2** — 1 point
 - **Blazing Blessing Lv. 1** — 1 point
 - **Blazing Blessing Lv. 2** — 1 point
 - **Blazing Blessing Lv. 3** — 1 point
 - **TBD 2 Lv. 2** — 1 point
 - **TBD 2 Lv. 3** — 1 point
-- **Sprout Valley - Low** — 1 point
 
 ## Special Skill
 

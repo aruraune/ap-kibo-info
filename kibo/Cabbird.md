@@ -46,9 +46,9 @@ Home talents: [Hunting Pioneer](../home-talents/Hunting_Pioneer.md) I–III, [Ha
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley** — 17 points
+- **Sprout Valley** — 17 points (quest spawn: 1)
 
   <img src="../img/spawn/500024_100.jpg" width="480" alt="Sprout Valley">
 
@@ -57,7 +57,7 @@ Home talents: [Hunting Pioneer](../home-talents/Hunting_Pioneer.md) I–III, [Ha
   <img src="../img/spawn/500024_101.jpg" width="480" alt="Fleece City">
 
 - **Sprout Valley - Medium** — 8 points
-- **Sprout Valley - Low** — 7 points
+- **Sprout Valley - Low** — 7 points (gone after *Trial of the Stars 1*: 2)
 - **Xiaoyu Event Quest** — 1 point
 - **Uncharted Woodland** — 1 point (only after a step of *Trail of the First Star*: 1)
 

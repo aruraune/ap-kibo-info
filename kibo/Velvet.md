@@ -46,7 +46,7 @@ id `50075503` · JP もふもふ光線 · internal 绒心光线 · element Light
 
 Attacks enemies, dealing Light DMG. Increases this Kibo's ATK based on the number of hits.
 
-> Spins and fires pillars of light on both sides, dealing up to {0} of ATK as Light DMG to enemies hit. Each hit increases own ATK by {1} (max 20 stacks). Lasts until the skill ends.
+> Spins and fires pillars of light on both sides, dealing up to {0} of ATK as Light DMG to enemies hit. Each hit increases this Kibo's ATK by {1} (max 20 stacks). Lasts until the skill ends.
 
 | Lv | {0} | {1} |
 |---|---|---|

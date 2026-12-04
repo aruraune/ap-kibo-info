@@ -42,13 +42,13 @@ Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
 - **Fleece City** — 11 points
 
   <img src="../img/spawn/500367_101.jpg" width="480" alt="Fleece City">
 
-- **Sprout Valley** — 2 points
+- **Sprout Valley** — 9 points (only after *Trial of the Stars 1*: 7)
 
   <img src="../img/spawn/500367_100.jpg" width="480" alt="Sprout Valley">
 

@@ -12,7 +12,7 @@ id `533803` · JP 元気いっぱい · internal 元气满满
 
 Every 8s, this Kibo and its partner each restore 4% of their own Max HP.
 
-> Every 8s, restores 15.5% of Max HP to self and partner, based on their respective Max HP.
+> Every 8s, restores 15.5% of Max HP to this Kibo and its partner, based on their respective Max HP.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

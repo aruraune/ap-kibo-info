@@ -97,7 +97,7 @@ id `50046806` · JP 地揺れの重撃 · internal 震袭连踏 · element Earth
 
 Fires a shockwave at enemies, repeatedly dealing Earth DMG and increasing this Kibo's DEF. Can stack.
 
-> Stomps the ground and sends 1 homing shockwave at the target, dealing up to 504% of ATK as Earth DMG. The shockwave can explode up to 3 times. Each 1 enemy hit by a blast increases own DEF by 6% (lasts 20s, max 5 stacks).
+> Stomps the ground and sends 1 homing shockwave at the target, dealing up to 504% of ATK as Earth DMG. The shockwave can explode up to 3 times. Each 1 enemy hit by a blast increases this Kibo's DEF by 6% (lasts 20s, max 5 stacks).
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

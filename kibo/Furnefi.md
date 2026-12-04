@@ -44,9 +44,13 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Fleece City** — 1 point
+- **Sprout Valley** — 3 points (only after a step of *The Promised Wishing Star*; only after *Trial of the Stars 1*: 3)
+
+  <img src="../img/spawn/500125_100.jpg" width="480" alt="Sprout Valley">
+
+- **Fleece City** — 1 point (quest spawn: 1)
 
   <img src="../img/spawn/500125_101.jpg" width="480" alt="Fleece City">
 

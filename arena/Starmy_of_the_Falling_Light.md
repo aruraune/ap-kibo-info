@@ -87,7 +87,7 @@ id `50075304` · JP 滅びゆく光 · internal 流光烬灭 · element Dark
 
 Fires a barrage of starlight projectiles, dealing Dark DMG to enemies. Deals additional DMG based on the number of "Corrosion" stacks on the target. "Corrosion": Deals Non-elemental DMG and True DMG to the target every second.
 
-> Releases all stored starlight energy and fires starlight shots at enemies, dealing up to 542% of ATK as Dark DMG. If an enemy hit has "Corrosion", deals additional Dark DMG equal to 24% of ATK per 1 stack of "Corrosion". "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s).
+> Releases all stored starlight energy and fires starlight shots at enemies, dealing up to 542% of ATK as Dark DMG. If an enemy hit has "Corrosion", deals additional Dark DMG equal to 24% of ATK per 1 stack of "Corrosion". "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s).
 
 **Cooldown in the Kibo Arena:** 8.833 s
 
@@ -165,9 +165,9 @@ Fires a barrage of starlight projectiles, dealing Dark DMG to enemies. Deals add
 
 id `51020753` · JP 特性 · internal 星落
 
-Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restores own Energy while off-field. "Corrosion": Deals Non-elemental DMG and True DMG to the target every second.
+Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restores this Kibo's Energy while off-field. "Corrosion": Deals Non-elemental DMG and True DMG to the target every second.
 
-> Dealing DMG to an enemy has a 30% chance to inflict "Corrosion". While off-field, restores 25 Energy to self every second. "Corrosion": Each second, deals Non-elemental DMG equal to 0.4% of the target's Max HP, 20% of which is True DMG. Lasts 10s, max 20 stacks.
+> Dealing DMG to an enemy has a 30% chance to inflict "Corrosion". While off-field, restores 25 Energy to this Kibo every second. "Corrosion": Each second, deals Non-elemental DMG equal to 0.4% of the target's Max HP, 20% of which is True DMG. Lasts 10s, max 20 stacks.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

@@ -145,7 +145,7 @@ id `51020166` · JP 特性 · internal 电蕊
 
 While off-field, continuously restores this Kibo's Energy.
 
-> While off-field, restores 25 own Energy per second.
+> While off-field, restores 25 Energy to this Kibo per second.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

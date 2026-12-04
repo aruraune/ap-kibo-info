@@ -42,7 +42,7 @@ Home talents: [Ice Element Master](../home-talents/Ice_Element_Master.md) I–II
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
 - **Fleece City** — 6 points
 
@@ -59,7 +59,7 @@ id `50025401` · JP 氷牙の連撃 · internal 冰牙连刺 · element Ice
 
 Increases this Kibo's CRIT Rate and repeatedly attacks enemies, dealing Ice DMG.
 
-> Gains "CRIT Rate Up (S)", increasing own CRIT Rate by {0} for 16s. Also deals up to {1} of ATK as Ice DMG to enemies.
+> Gains "CRIT Rate Up (S)", increasing this Kibo's CRIT Rate by {0} for 16s. Also deals up to {1} of ATK as Ice DMG to enemies.
 
 | Lv | {0} | {1} |
 |---|---|---|

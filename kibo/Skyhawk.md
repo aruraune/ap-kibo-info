@@ -43,9 +43,9 @@ Home talents: [Hunting Pioneer](../home-talents/Hunting_Pioneer.md) I–III, [Ha
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley** — 7 points (only after a step of *The Promised Wishing Star*: 1)
+- **Sprout Valley** — 7 points (quest spawn: 2, only after a step of *The Promised Wishing Star*: 1)
 
   <img src="../img/spawn/500065_100.jpg" width="480" alt="Sprout Valley">
 
@@ -65,7 +65,7 @@ id `50006501` · JP 烈風の翼刃 · internal 风锐翼展 · element Wind
 
 Increases this Kibo's Break Efficiency and grants all allies 1 Wind Mark. Then charges forward, dealing Wind DMG to enemies.
 
-> Charges up and gains "Break Efficiency Up (S)", increasing Break Efficiency by {0} for 16s. Grants all allies 1 Wind Mark. Then rushes forward and deals {1} of own ATK as Wind DMG.
+> Charges up and gains "Break Efficiency Up (S)", increasing Break Efficiency by {0} for 16s. Grants all allies 1 Wind Mark. Then rushes forward and deals {1} of this Kibo's ATK as Wind DMG.
 
 | Lv | {0} | {1} |
 |---|---|---|

@@ -216,7 +216,7 @@ id `51020306` · JP 特性 · internal 柔软躯体
 
 Reduces Max HP and increases Kibo Special Skill DMG. Continuously restores this Kibo's Energy while waiting to be deployed.
 
-> Reduces own Max HP by 10% and increases Kibo Special Skill DMG by 10%. While off-field, restores 25 Energy to self every second.
+> Reduces this Kibo's Max HP by 10% and increases Kibo Special Skill DMG by 10%. While off-field, restores 25 Energy to this Kibo every second.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

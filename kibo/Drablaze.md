@@ -47,7 +47,7 @@ id `50076601` · JP 竜炎降臨 · internal 龙炎降世 · element Fire
 
 Increases CRIT Rate and CRIT DMG for this Kibo and Fire partner. Then repeatedly attacks enemies, dealing Fire DMG.
 
-> Grants self and Fire partner "Wildfire", increasing CRIT Rate by {0} and CRIT DMG by {1} for 16s. A fire dragon descends from the sky and slams into the target area, dealing up to {2} of ATK as Fire DMG to enemies. It then breathes scorching fire, dealing up to {3} of ATK as Fire DMG to enemies. Its breath leaves embers that explode after the 2nd sweep, dealing up to {4} of ATK as additional Fire DMG to enemies in the area.
+> Grants this Kibo and its Fire partner "Wildfire", increasing CRIT Rate by {0} and CRIT DMG by {1} for 16s. A fire dragon descends from the sky and slams into the target area, dealing up to {2} of ATK as Fire DMG to enemies. It then breathes scorching fire, dealing up to {3} of ATK as Fire DMG to enemies. Its breath leaves embers that explode after the 2nd sweep, dealing up to {4} of ATK as additional Fire DMG to enemies in the area.
 
 | Lv | {0} | {1} | {2} | {3} | {4} |
 |---|---|---|---|---|---|

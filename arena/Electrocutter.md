@@ -68,7 +68,7 @@ id `50007004` · JP 雷嵐の旋風 · internal 雷暴旋风 · element Lightnin
 
 Increases this Kibo's CRIT Rate, then slashes ahead repeatedly, dealing Lightning DMG to enemies.
 
-> Increases own CRIT Rate by 20% for 4s. Then slashes repeatedly ahead, ignoring 25% of enemy DEF and dealing up to 582% of ATK as Lightning DMG.
+> Increases this Kibo's CRIT Rate by 20% for 4s. Then slashes repeatedly ahead, ignoring 25% of enemy DEF and dealing up to 582% of ATK as Lightning DMG.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
@@ -146,7 +146,7 @@ id `51020070` · JP 特性 · internal 电能护盾
 
 This Kibo gains a shield when it lands a critical hit.
 
-> Scoring a critical hit grants self a shield equal to 8% of Max HP for 10s.
+> Scoring a critical hit grants this Kibo a shield equal to 8% of Max HP for 10s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

@@ -201,7 +201,7 @@ id `51020216` · JP 特性 · internal 烈焰爪
 
 Increases this Kibo's ATK and reduces this Kibo's DEF. While off-field, continuously restores this Kibo's Energy. At the start of combat, gains additional continuous Energy recovery.
 
-> Increases own ATK by 20% and reduces own DEF by 10%. While off-field, restores 25 Energy to self every second. At the start of battle, restores an additional 20 Energy to self every second for 10s.
+> Increases this Kibo's ATK by 20% and reduces this Kibo's DEF by 10%. While off-field, restores 25 Energy to this Kibo every second. At the start of battle, restores an additional 20 Energy to this Kibo every second for 10s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

@@ -68,7 +68,7 @@ id `50006904` · JP 無邪気な回旋 · internal 稚气回旋 · element Light
 
 Increases this Kibo's CRIT Rate, then slashes ahead repeatedly, dealing Lightning DMG to enemies.
 
-> Increases own CRIT Rate by 20% for 4s. Then slashes ahead repeatedly, dealing up to 438% of ATK as Lightning DMG. This DMG ignores 25% of enemy DEF.
+> Increases this Kibo's CRIT Rate by 20% for 4s. Then slashes ahead repeatedly, dealing up to 438% of ATK as Lightning DMG. This DMG ignores 25% of enemy DEF.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
@@ -146,7 +146,7 @@ id `51020070` · JP 特性 · internal 电能护盾
 
 This Kibo gains a shield when it lands a critical hit.
 
-> Scoring a critical hit grants self a shield equal to 8% of Max HP for 10s.
+> Scoring a critical hit grants this Kibo a shield equal to 8% of Max HP for 10s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

@@ -97,7 +97,7 @@ id `50075410` · JP キクギの守護 · internal 【擂台】木钉专属 · e
 
 Grants a shield to allied Kibo in range. If no other allied Kibo are in range, grants an additional shield to this Kibo.
 
-> Shields allied Kibo in the area for 10% of this Kibo's Max HP for 10s. If there are no other allied Kibo in the area, grants self an additional shield equal to 16% of Max HP for 10s.
+> Shields allied Kibo in the area for 10% of this Kibo's Max HP for 10s. If there are no other allied Kibo in the area, grants this Kibo an additional shield equal to 16% of Max HP for 10s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
@@ -205,7 +205,7 @@ id `51020134` · JP 特性 · internal 再生护甲
 
 Increases the effectiveness of shields this Kibo receives.
 
-> Increases the strength of shields granted to self by 40%.
+> Increases the strength of shields granted to this Kibo by 40%.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

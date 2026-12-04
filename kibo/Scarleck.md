@@ -44,9 +44,10 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley** — 5 points (only after a step of *The Promised Wishing Star*: 1)
+- **Sprout Valley - Low** — 6 points (only after *Trial of the Stars 1*: 5)
+- **Sprout Valley** — 5 points (quest spawn: 2, only after a step of *The Promised Wishing Star*: 1)
 
   <img src="../img/spawn/500158_100.jpg" width="480" alt="Sprout Valley">
 
@@ -58,7 +59,6 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 - **TBD 1 Lv. 2** — 1 point
 - **TBD 1 Lv. 3** — 1 point
 - **Tutorial - Katalua SR** — 1 point
-- **Sprout Valley - Low** — 1 point
 
 ## Special Skill
 

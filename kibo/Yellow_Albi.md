@@ -45,7 +45,7 @@ Home talents: [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
 - **Sprout Valley** — 4 points
 
@@ -60,9 +60,9 @@ Home talents: [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md
 
 id `50093301` · JP 叡智の鉄拳 · internal 睿智勾拳 · element Light
 
-Hits enemies repeatedly for Light DMG and launches them into the air. Then drops to the ground with a crash, dealing additional Light DMG. Gains "Endless Inspiration", increasing own and partner Light DMG and CRIT DMG for 16s.
+Hits enemies repeatedly for Light DMG and launches them into the air. Then drops to the ground with a crash, dealing additional Light DMG. Gains "Endless Inspiration", increasing this Kibo's and its partner's Light DMG and CRIT DMG for 16s.
 
-> Launches the enemy with an uppercut, then drops and slams the ground, dealing up to {0} of ATK as Light DMG and leaving a Light Sigil on the ground. After a short delay, the Sigil explodes, dealing {1} of ATK as Light DMG. Also gains "Spiritlight Flurry", increasing Light DMG and CRIT DMG for self and partner by 15% for 16s.
+> Launches the enemy with an uppercut, then drops and slams the ground, dealing up to {0} of ATK as Light DMG and leaving a Light Sigil on the ground. After a short delay, the Sigil explodes, dealing {1} of ATK as Light DMG. Also gains "Spiritlight Flurry", increasing Light DMG and CRIT DMG for this Kibo and its partner by 15% for 16s.
 
 | Lv | {0} | {1} |
 |---|---|---|

@@ -180,7 +180,7 @@ id `51020007` · JP 特性 · internal 爆炎
 
 While on-field, increases allied Fire Kibo's Energy Recovery Efficiency. When near death, restores Energy to allied Fire Kibo. Continuously restores this Kibo's Energy while off-field. At the start of battle, gains additional continuous Energy recovery.
 
-> While on-field, increases Energy Recovery Efficiency of allied Fire Kibo on the field by 20%. When near defeat, restores 300 Energy to allied Fire Kibo. While off-field, restores 25 own Energy per second. At the start of combat, also restores 20 own Energy per second for 10s.
+> While on-field, increases Energy Recovery Efficiency of allied Fire Kibo on the field by 20%. When near defeat, restores 300 Energy to allied Fire Kibo. While off-field, restores 25 Energy to this Kibo per second. At the start of combat, also restores 20 Energy to this Kibo per second for 10s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

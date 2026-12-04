@@ -121,9 +121,9 @@ Throws floating rocks, dealing Earth DMG to enemies hit.
 
 id `50014005` · JP 焔晶爆撃 · internal 炎晶爆袭 · element Fire
 
-Fires red crystal shards ahead. They explode on landing, dealing Fire DMG. Also reduces own DMG Taken for a short time.
+Fires red crystal shards ahead. They explode on landing, dealing Fire DMG. Also reduces this Kibo's DMG Taken for a short time.
 
-> Scatters 12 flame crystal shards around self, dealing Fire DMG equal to 34% of ATK per 1 shard. Reduces own DMG Taken by 20% for 16s.
+> Scatters 12 flame crystal shards around itself, dealing Fire DMG equal to 34% of ATK per 1 shard. Reduces this Kibo's DMG Taken by 20% for 16s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

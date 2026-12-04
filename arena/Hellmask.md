@@ -87,7 +87,7 @@ id `50032104` · JP 獄炎一閃 · internal 【擂台】狱火一闪 · element
 
 Releases a burst of energy around itself, then dashes forward and slashes enemies, dealing Dark DMG and increasing the Dark DMG they take. Deals heavy additional Dark DMG to enemies with at least 10 stacks of "Corrosion". "Corrosion": Deals Non-elemental DMG and True DMG to the target every second. Stacks.
 
-> Detonates energy around self, dashes forward, and slashes enemies for up to 341% of ATK as Dark DMG. Finishes by detonating nearby flames for up to 121% of ATK as Dark DMG and increasing enemy Dark DMG Taken by 20% for 16s. On hit, if the enemy has at least 10 stacks of "Corrosion", removes all "Corrosion" stacks and deals DMG equal to 25% of the target's Max HP. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s).
+> Detonates energy around itself, dashes forward, and slashes enemies for up to 341% of ATK as Dark DMG. Finishes by detonating nearby flames for up to 121% of ATK as Dark DMG and increasing enemy Dark DMG Taken by 20% for 16s. On hit, if the enemy has at least 10 stacks of "Corrosion", removes all "Corrosion" stacks and deals DMG equal to 25% of the target's Max HP. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s).
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
@@ -312,9 +312,9 @@ Releases a burst of energy around itself, then dashes forward and slashes enemie
 
 id `510200639` · JP 特性 · internal 薄金鬼特性
 
-When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously restores own Energy while off-field. "Corrosion": Deals Non-elemental DMG and True DMG to the target every second. Stacks.
+When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously restores this Kibo's Energy while off-field. "Corrosion": Deals Non-elemental DMG and True DMG to the target every second. Stacks.
 
-> On hit, has a 30% chance to inflict 1 stack of "Corrosion" on enemies. While off-field, restores 25 own Energy per second. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (lasts 10s, max 20 stacks).
+> On hit, has a 30% chance to inflict 1 stack of "Corrosion" on enemies. While off-field, restores 25 Energy to this Kibo per second. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (lasts 10s, max 20 stacks).
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

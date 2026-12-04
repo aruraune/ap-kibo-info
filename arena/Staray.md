@@ -413,7 +413,7 @@ id `51020068` · JP 特性 · internal 星鳍
 
 Increases this Kibo's ATK each time it deals DMG to an enemy. Can stack.
 
-> Each time it deals DMG to an enemy, increases own ATK by 5%. Each stack lasts 3s. Max 8 stacks.
+> Each time it deals DMG to an enemy, increases this Kibo's ATK by 5%. Each stack lasts 3s. Max 8 stacks.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

@@ -87,7 +87,7 @@ id `50011005` · JP 霊竜の渦巻き · internal 灵龙漩水 · element Water
 
 Attacks enemies for Water DMG and increases their Water DMG Taken. This Kibo Special Skill deals more DMG while this Kibo's HP is high.
 
-> Fires 1 jet of water, dealing up to 376% of ATK as Water DMG and increasing enemy Water DMG Taken by 10% for 6s. While own HP is above 80%, this Kibo Special Skill deals 20% more DMG.
+> Fires 1 jet of water, dealing up to 376% of ATK as Water DMG and increasing enemy Water DMG Taken by 10% for 6s. While this Kibo's HP is above 80%, this Kibo Special Skill deals 20% more DMG.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

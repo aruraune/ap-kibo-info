@@ -136,7 +136,7 @@ id `51020364` · JP 特性 · internal 灵息
 
 Using a Kibo Special Skill increases the ATK of allied Kibo on the field. Continuously restores this Kibo's Energy while off-field. At the start of battle, gains additional continuous Energy recovery.
 
-> Using a Kibo Special Skill increases the ATK of allied Kibo on the field by 10% for 10s. While waiting to be deployed, restores 25 Energy to self every second. At the start of battle, restores an additional 20 Energy to self every second for 10s.
+> Using a Kibo Special Skill increases the ATK of allied Kibo on the field by 10% for 10s. While waiting to be deployed, restores 25 Energy to this Kibo every second. At the start of battle, restores an additional 20 Energy to this Kibo every second for 10s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

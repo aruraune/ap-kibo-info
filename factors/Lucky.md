@@ -12,7 +12,7 @@ id `533824` · JP 幸運 · internal 幸运
 
 Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo's EX Power by 30% and CRIT DMG by 30% for 10s.
 
-> When using a Kibo Special Skill or Kibo Skill, has a 30% chance to increase own EX Power by 55% and CRIT DMG by 55% for 10s.
+> When using a Kibo Special Skill or Kibo Skill, has a 30% chance to increase this Kibo's EX Power by 55% and CRIT DMG by 55% for 10s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

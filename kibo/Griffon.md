@@ -47,7 +47,7 @@ id `50005504` · JP 暴風の羽 · internal 暴风翎羽 · element Wind
 
 Attacks enemies, dealing Wind DMG and increasing CRIT Rate for this Kibo and partner.
 
-> Fires 6 feathers forward, dealing {0} of ATK as Wind DMG per 1 feather. Also grants "CRIT Rate Up (S)" to self and partner, increasing CRIT Rate by {1} for 16s.
+> Fires 6 feathers forward, dealing {0} of ATK as Wind DMG per 1 feather. Also grants "CRIT Rate Up (S)" to this Kibo and its partner, increasing CRIT Rate by {1} for 16s.
 
 | Lv | {0} | {1} | {2} |
 |---|---|---|---|

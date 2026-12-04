@@ -43,17 +43,17 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Fleece City** — 3 points
+- **Fleece City** — 3 points (quest spawn: 1)
 
   <img src="../img/spawn/500181_101.jpg" width="480" alt="Fleece City">
 
-- **Sprout Valley** — 2 points
+- **Sprout Valley** — 2 points (quest spawn: 2)
 
   <img src="../img/spawn/500181_100.jpg" width="480" alt="Sprout Valley">
 
-- **Charlulu Village** — 1 point
+- **Charlulu Village** — 1 point (quest spawn: 1)
 
   <img src="../img/spawn/500181_200.jpg" width="480" alt="Charlulu Village">
 

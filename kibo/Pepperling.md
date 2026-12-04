@@ -44,7 +44,7 @@ Home talents: [Innate Refiner](../home-talents/Innate_Refiner.md) I–III, [Reli
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
 - **Fleece City** — 15 points
 
@@ -61,7 +61,7 @@ id `50081701` · JP 熱くなってきた · internal 太燃了 · element Fire
 
 Deals Fire DMG to enemies and increases their Fire DMG Taken.
 
-> Flies up and dives toward enemies, crashing into the ground. Deals {0} of ATK as Fire DMG on hit and increases enemy Fire DMG Taken by {1} for 16s. The increase rises by {2} per 100 of own base EX Power, up to {3}. Then skims along the ground and breathes fire, dealing up to {4} of ATK as Fire DMG to nearby enemies.
+> Flies up and dives toward enemies, crashing into the ground. Deals {0} of ATK as Fire DMG on hit and increases enemy Fire DMG Taken by {1} for 16s. The increase rises by {2} per 100 of this Kibo's base EX Power, up to {3}. Then skims along the ground and breathes fire, dealing up to {4} of ATK as Fire DMG to nearby enemies.
 
 | Lv | {0} | {1} | {2} | {3} | {4} |
 |---|---|---|---|---|---|

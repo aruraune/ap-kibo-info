@@ -66,9 +66,9 @@ Fires 1 shadow orb at the enemy, dealing Dark DMG.
 
 id `50057404` · JP 暗夜襲撃 · internal 暗夜袭 · element Dark
 
-Deals Dark DMG to nearby enemies. Restores this Kibo's HP based on the "Corrosion" stacks on itself and its target. "Corrosion": Deals Non-elemental DMG and Fixed DMG to the target every 1s. Stacks.
+Deals Dark DMG to nearby enemies. Restores this Kibo's HP based on the "Corrosion" stacks on itself and its target. "Corrosion": Deals Non-elemental DMG and True DMG to the target every 1s. Stacks.
 
-> Builds up energy and detonates it, dealing Dark DMG equal to 267% of ATK to nearby enemies. Each time this Kibo Special Skill hits, restores HP equal to 3% of this Kibo's ATK per 1 stack of "Corrosion" on itself and the target. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s).
+> Builds up energy and detonates it, dealing Dark DMG equal to 267% of ATK to nearby enemies. Each time this Kibo Special Skill hits, restores HP equal to 3% of this Kibo's ATK per 1 stack of "Corrosion" on itself and the target. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s).
 
 **Cooldown in the Kibo Arena:** 5 s
 
@@ -170,9 +170,9 @@ Deals Dark DMG to nearby enemies. Restores this Kibo's HP based on the "Corrosio
 
 id `51020361` · JP 特性 · internal 暗影血翼
 
-The lower its HP, the more its ATK increases. While off-field, continuously restores own Energy. When dealing Dark DMG to an enemy, applies 1 stack of "Corrosion" each to self and the enemy. "Corrosion": Deals Non-elemental DMG and guaranteed DMG to the target every second. Can stack.
+The lower its HP, the more its ATK increases. While off-field, continuously restores this Kibo's Energy. When dealing Dark DMG to an enemy, applies 1 stack of "Corrosion" each to this Kibo and the enemy. "Corrosion": Deals Non-elemental DMG and True DMG to the target every second. Can stack.
 
-> Increases own ATK by 0.3% for every 1% HP lost. While off-field, restores 25 Energy to self every second. When dealing Dark DMG to an enemy, inflicts 1 stack of "Corrosion" on self and enemy. "Corrosion": Each second, deals Non-elemental DMG equal to 0.4% of the target's Max HP, 20% of which is True DMG. Lasts 10s, max 20 stacks.
+> Increases this Kibo's ATK by 0.3% for every 1% HP lost. While off-field, restores 25 Energy to this Kibo every second. When dealing Dark DMG to an enemy, inflicts 1 stack of "Corrosion" on this Kibo and the enemy. "Corrosion": Each second, deals Non-elemental DMG equal to 0.4% of the target's Max HP, 20% of which is True DMG. Lasts 10s, max 20 stacks.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

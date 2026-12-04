@@ -95,7 +95,7 @@ id `51020093` · JP 特性 · internal 温暖皮毛
 
 Reduces this Kibo's Max HP and increases this Kibo's Healing Bonus. Continuously restores this Kibo's Energy while off-field.
 
-> Reduces own Max HP by 10% and increases Healing Bonus by 30%. While off-field, restores 25 own Energy per second.
+> Reduces this Kibo's Max HP by 10% and increases Healing Bonus by 30%. While off-field, restores 25 Energy to this Kibo per second.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

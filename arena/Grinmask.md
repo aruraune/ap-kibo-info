@@ -87,7 +87,7 @@ id `50031904` · JP 鬼火の息 · internal 【擂台】专属1 · element Dark
 
 Releases a burst of power that deals Dark DMG to nearby enemies and increases the Dark DMG they take.
 
-> Detonates energy around self and breathes flames ahead, dealing up to 257% of ATK as Dark DMG. Enemies hit take 20% more Dark DMG for 16s.
+> Detonates energy around itself and breathes flames ahead, dealing up to 257% of ATK as Dark DMG. Enemies hit take 20% more Dark DMG for 16s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
@@ -148,9 +148,9 @@ Releases a burst of power that deals Dark DMG to nearby enemies and increases th
 
 id `510200639` · JP 特性 · internal 薄金鬼特性
 
-When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously restores own Energy while off-field. "Corrosion": Deals Non-elemental DMG and True DMG to the target every second. Stacks.
+When an attack hits an enemy, has a chance to inflict "Corrosion". Continuously restores this Kibo's Energy while off-field. "Corrosion": Deals Non-elemental DMG and True DMG to the target every second. Stacks.
 
-> On hit, has a 30% chance to inflict 1 stack of "Corrosion" on enemies. While off-field, restores 25 own Energy per second. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (lasts 10s, max 20 stacks).
+> On hit, has a 30% chance to inflict 1 stack of "Corrosion" on enemies. While off-field, restores 25 Energy to this Kibo per second. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (lasts 10s, max 20 stacks).
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

@@ -44,12 +44,13 @@ Home talents: [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley** — 3 points
+- **Sprout Valley** — 4 points (quest spawn: 1, only after *Trial of the Stars 1*: 1)
 
   <img src="../img/spawn/500068_100.jpg" width="480" alt="Sprout Valley">
 
+- **Sprout Valley - Low** — 2 points (only after *Trial of the Stars 1*: 2)
 - **Rockwall Shield Lv. 2** — 1 point
 - **Rockwall Shield Lv. 3** — 1 point
 - **Rapids Guardian Lv. 2** — 1 point

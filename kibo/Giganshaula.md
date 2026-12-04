@@ -45,9 +45,9 @@ Home talents: [Logging Pioneer](../home-talents/Logging_Pioneer.md) I–III, [Lo
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley** — 2 points
+- **Sprout Valley** — 2 points (quest spawn: 1)
 
   <img src="../img/spawn/500042_100.jpg" width="480" alt="Sprout Valley">
 
@@ -62,7 +62,7 @@ id `50004202` · JP ギガンドスマッシュ · internal 角斗重锤 · elem
 
 Increases this Kibo's ATK and that of its Earth partner, then slams the target area for Earth DMG to nearby enemies.
 
-> Increases own ATK and that of its Earth partner by {0} for 16s. The bonus increases by {1} per 100 of this Kibo's base ATK, up to {2}. Then slams the area around the enemy, dealing up to {3} of ATK as Earth DMG to nearby enemies.
+> Increases this Kibo's ATK and that of its Earth partner by {0} for 16s. The bonus increases by {1} per 100 of this Kibo's base ATK, up to {2}. Then slams the area around the enemy, dealing up to {3} of ATK as Earth DMG to nearby enemies.
 
 | Lv | {0} | {1} | {2} | {3} |
 |---|---|---|---|---|

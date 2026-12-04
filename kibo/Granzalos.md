@@ -42,13 +42,13 @@ Home talents: [Mining Pioneer](../home-talents/Mining_Pioneer.md) I–III, [Reli
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley** — 3 points (only after a step of *The Promised Wishing Star*: 1)
+- **Sprout Valley** — 3 points (quest spawn: 1, only after a step of *The Promised Wishing Star*: 1)
 
   <img src="../img/spawn/500053_100.jpg" width="480" alt="Sprout Valley">
 
-- **Fleece City** — 3 points
+- **Fleece City** — 3 points (quest spawn: 1)
 
   <img src="../img/spawn/500053_101.jpg" width="480" alt="Fleece City">
 

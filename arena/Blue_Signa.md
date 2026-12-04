@@ -157,7 +157,7 @@ id `51020187` · JP 特性 · internal 水羽
 
 Increases this Kibo's Water DMG and reduces Fire DMG taken.
 
-> Increases own Water DMG by 20% and reduces Fire DMG taken by 10%.
+> Increases this Kibo's Water DMG by 20% and reduces Fire DMG taken by 10%.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

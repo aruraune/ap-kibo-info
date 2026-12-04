@@ -44,9 +44,9 @@ Home talents: [Mining Pioneer](../home-talents/Mining_Pioneer.md) I–III, [Inna
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley** — 15 points
+- **Sprout Valley** — 15 points (quest spawn: 5)
 
   <img src="../img/spawn/500138_100.jpg" width="480" alt="Sprout Valley">
 

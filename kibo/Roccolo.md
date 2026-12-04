@@ -42,13 +42,13 @@ Home talents: [Mining Pioneer](../home-talents/Mining_Pioneer.md) I–III, [Reli
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley** — 13 points
+- **Sprout Valley** — 13 points (quest spawn: 1)
 
   <img src="../img/spawn/500051_100.jpg" width="480" alt="Sprout Valley">
 
-- **Fleece City** — 8 points
+- **Fleece City** — 8 points (quest spawn: 1)
 
   <img src="../img/spawn/500051_101.jpg" width="480" alt="Fleece City">
 

@@ -40,7 +40,7 @@ Home talents: [Logging Pioneer](../home-talents/Logging_Pioneer.md) I–III, [Re
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
 - **Sprout Valley** — 17 points (only after a step of *The Promised Wishing Star*: 11)
 
@@ -59,7 +59,7 @@ id `50003503` · JP 癒しの守り · internal 治愈守护 · element Wood
 
 Taunts nearby enemies. Restores this Kibo's HP each time it takes DMG.
 
-> Taunts nearby enemies for 10s. While active, each time it takes DMG, restores HP equal to {0} of own Max HP (cooldown: 0.5s).
+> Taunts nearby enemies for 10s. While active, each time it takes DMG, restores HP equal to {0} of this Kibo's Max HP (cooldown: 0.5s).
 
 | Lv | {0} |
 |---|---|

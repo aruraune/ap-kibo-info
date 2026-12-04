@@ -146,7 +146,7 @@ id `51020004` · JP 特性 · internal 治愈水体
 
 While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the field. When near defeat, restores Energy to allied Water Kibo. While off-field, continuously restores this Kibo's Energy. At the start of combat, gains additional continuous Energy recovery.
 
-> While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the field by 20%. When near defeat, restores 300 Energy to allied Water Kibo. While off-field, restores 25 own Energy per second. At the start of combat, also restores 20 own Energy per second for 10s.
+> While on-field, increases Energy Recovery Efficiency of allied Water Kibo on the field by 20%. When near defeat, restores 300 Energy to allied Water Kibo. While off-field, restores 25 Energy to this Kibo per second. At the start of combat, also restores 20 Energy to this Kibo per second for 10s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

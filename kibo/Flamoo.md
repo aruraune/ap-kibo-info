@@ -46,7 +46,7 @@ id `50024401` · JP モーモの突撃 · internal 焰哞冲击 · element Fire
 
 Punches ahead for Fire DMG and increases this Kibo's and partner ATK.
 
-> Charges up and punches forward, dealing up to {0} of ATK as Fire DMG to enemies. Also increases own and partner ATK by {1}. The bonus increases by {2} per 100 of this Kibo's base ATK, up to {3}, for 16s.
+> Charges up and punches forward, dealing up to {0} of ATK as Fire DMG to enemies. Also increases this Kibo's and its partner's ATK by {1}. The bonus increases by {2} per 100 of this Kibo's base ATK, up to {3}, for 16s.
 
 | Lv | {0} | {1} | {2} | {3} |
 |---|---|---|---|---|

@@ -142,9 +142,9 @@ Deals Light DMG to nearby enemies and shields allied Kibo on the field. Allied K
 
 id `51020206` · JP 特性 · internal 光肤
 
-Reduces own ATK and increases allied Kibo's DEF and Light DMG.
+Reduces this Kibo's ATK and increases allied Kibo's DEF and Light DMG.
 
-> Reduces own ATK by 10%, increases allied Kibo DEF by 20%, and increases their Light DMG dealt by 10%.
+> Reduces this Kibo's ATK by 10%, increases allied Kibo DEF by 20%, and increases their Light DMG dealt by 10%.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

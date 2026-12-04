@@ -68,7 +68,7 @@ id `50025504` · JP 氷牙の爆襲 · internal 冰牙爆袭 · element Ice
 
 Increases this Kibo's CRIT DMG and repeatedly attacks enemies, dealing Ice DMG.
 
-> Increases own CRIT DMG by 40% for 16s. Also attacks enemies repeatedly, dealing up to 475% of ATK as Ice DMG.
+> Increases this Kibo's CRIT DMG by 40% for 16s. Also attacks enemies repeatedly, dealing up to 475% of ATK as Ice DMG.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

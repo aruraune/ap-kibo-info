@@ -44,7 +44,7 @@ Home talents: [Reliable Light Eater](../home-talents/Reliable_Light_Eater_800803
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
 - **Sprout Valley** — 1 point
 
@@ -61,7 +61,7 @@ id `50057501` · JP 暗影襲撃 · internal 暗影袭 · element Dark
 
 Deals Dark DMG to nearby enemies, restores this Kibo's HP, and inflicts "Laceration". "Laceration": Deals Non-elemental DMG to the target every 1s.
 
-> Charges up and explodes, dealing up to {0} of ATK as Dark DMG to nearby enemies. Restores own HP equal to {1} of ATK and inflicts "Laceration". "Laceration": Deals Non-elemental DMG equal to {2} of the inflicting Kibo's ATK every 1s (max 3 stacks, lasts 30s).
+> Charges up and explodes, dealing up to {0} of ATK as Dark DMG to nearby enemies. Restores this Kibo's HP equal to {1} of ATK and inflicts "Laceration". "Laceration": Deals Non-elemental DMG equal to {2} of the inflicting Kibo's ATK every 1s (max 3 stacks, lasts 30s).
 
 | Lv | {0} | {1} | {2} |
 |---|---|---|---|

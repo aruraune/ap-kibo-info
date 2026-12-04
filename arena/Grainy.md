@@ -74,7 +74,7 @@ id `50041904` · JP おいしい麦の種 · internal 美味麦种 · element Wo
 
 Fires wheat seeds, restoring Energy and HP to nearby allied Kibo. Also grants on-field allied Kibo an effect that restores their this Kibo's Energy every 1s while waiting to deploy. Can stack.
 
-> Fires wheat seeds 3 times, each restoring HP to nearby allied Kibo equal to 1.8% of this Kibo's Max HP and 18 Energy. Also grants allied Kibo on the field 1 stack of a buff. While off-field, restores 10 Energy to self every second. Max 3 stacks.
+> Fires wheat seeds 3 times, each restoring HP to nearby allied Kibo equal to 1.8% of this Kibo's Max HP and 18 Energy. Also grants allied Kibo on the field 1 stack of a buff that restores 10 Energy to them every second while off-field. Max 3 stacks.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

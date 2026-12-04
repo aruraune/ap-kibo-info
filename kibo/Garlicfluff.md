@@ -42,7 +42,7 @@ Home talents: [Farming Pioneer](../home-talents/Farming_Pioneer.md) I–III
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
 - **Sprout Valley** — 6 points
 
@@ -63,7 +63,7 @@ id `50089601` · JP 大蒜の香り満開 · internal 蒜绒-宠物大招 · ele
 
 Charges up in the air and rushes forward, dealing Wood DMG to enemies in its path. On hit, leaves acrid smoke at the point of impact. Enemies that touch it take more DMG, and allies who touch it gain Break Efficiency.
 
-> Charges up in the air and rushes forward, dealing {0} of ATK as Wood DMG to enemies in its path. On hit, leaves acrid smoke at the point of impact for 5s. Enemies in the smoke take {1} more DMG, and allies gain {2} Break Efficiency. Own Break Efficiency also increases by {3} per 100 of this Kibo's base Break Value, up to {4}.
+> Charges up in the air and rushes forward, dealing {0} of ATK as Wood DMG to enemies in its path. On hit, leaves acrid smoke at the point of impact for 5s. Enemies in the smoke take {1} more DMG, and allies gain {2} Break Efficiency. This Kibo's Break Efficiency also increases by {3} per 100 of this Kibo's base Break Value, up to {4}.
 
 | Lv | {0} | {1} | {2} | {3} | {4} |
 |---|---|---|---|---|---|

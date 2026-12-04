@@ -43,7 +43,7 @@ Home talents: [Hunting Pioneer](../home-talents/Hunting_Pioneer.md) I–III, [Ha
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
 - **Sprout Valley** — 7 points (only after a step of *The Promised Wishing Star*: 2)
 
@@ -60,7 +60,7 @@ id `50035301` · JP 旋風突撃 · internal 旋风突击 · element Wind
 
 Increases this Kibo's Break Efficiency and charges forward, dealing Wind DMG to enemies.
 
-> Charges up to gain "Break Efficiency Up (S)", increasing own Break Efficiency by {0} for 16s. Then rushes forward, dealing {1} of ATK as Wind DMG.
+> Charges up to gain "Break Efficiency Up (S)", increasing this Kibo's Break Efficiency by {0} for 16s. Then rushes forward, dealing {1} of ATK as Wind DMG.
 
 | Lv | {0} | {1} |
 |---|---|---|

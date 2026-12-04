@@ -68,7 +68,7 @@ id `50057604` · JP ライドンの霹靂 · internal 霹雳咚咚 · element Li
 
 Slams the ground, dealing Lightning DMG to enemies and granting this Kibo a shield. Also summons several orbiting Lightning Orbs, dealing Lightning DMG to enemies hit.
 
-> Slams the ground, dealing up to 218% of ATK as Lightning DMG to enemies and granting self a shield equal to 10% of Max HP for 10s. Also summons multiple orbiting Lightning Orbs for 5s. They deal Lightning DMG equal to 60% of ATK to enemies hit.
+> Slams the ground, dealing up to 218% of ATK as Lightning DMG to enemies and granting this Kibo a shield equal to 10% of Max HP for 10s. Also summons multiple orbiting Lightning Orbs for 5s. They deal Lightning DMG equal to 60% of ATK to enemies hit.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
@@ -133,7 +133,7 @@ id `51020082` · JP 特性 · internal 雷冠
 
 Increases this Kibo's Max HP. Increases this Kibo's CRIT Rate each time it takes DMG. Can stack.
 
-> Increases own Max HP by 10%. Taking DMG increases own CRIT Rate by 2% for 10s. Max 10 stacks.
+> Increases this Kibo's Max HP by 10%. Taking DMG increases this Kibo's CRIT Rate by 2% for 10s. Max 10 stacks.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

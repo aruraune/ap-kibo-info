@@ -45,7 +45,7 @@ Home talents: [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
 - **Sprout Valley** — 6 points
 
@@ -60,9 +60,9 @@ Home talents: [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md
 
 id `50093201` · JP イエローダのダッシュ · internal 耶罗冲刺 · element Light
 
-Leaps into the air, charges up, and rushes forward, dealing Light DMG to enemies in its path. Also gains "Spiritlight Flurry", increasing own and partner Light DMG and CRIT DMG for 16s.
+Leaps into the air, charges up, and rushes forward, dealing Light DMG to enemies in its path. Also gains "Spiritlight Flurry", increasing this Kibo's and its partner's Light DMG and CRIT DMG for 16s.
 
-> Leaps into the air, charges up, and rushes forward, dealing {0} of ATK as Light DMG to enemies in its path. Also gains "Spiritlight Flurry", increasing own and partner Light DMG and CRIT DMG by 15% for 16s.
+> Leaps into the air, charges up, and rushes forward, dealing {0} of ATK as Light DMG to enemies in its path. Also gains "Spiritlight Flurry", increasing this Kibo's and its partner's Light DMG and CRIT DMG by 15% for 16s.
 
 | Lv | {0} |
 |---|---|

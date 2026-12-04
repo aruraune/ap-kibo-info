@@ -68,7 +68,7 @@ id `50021305` · JP グルルルル · internal 菇噜噜噜 · element Dark
 
 Deals Dark DMG to nearby enemies and Taunts them, then increases this Kibo's DEF. The effect can stack.
 
-> Releases gas around self, dealing Dark DMG equal to 162% of ATK and Taunting enemies hit for 6s. Also increases own DEF by 10% (lasts 16s, max 3 stacks).
+> Releases gas around itself, dealing Dark DMG equal to 162% of ATK and Taunting enemies hit for 6s. Also increases this Kibo's DEF by 10% (lasts 16s, max 3 stacks).
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
@@ -121,9 +121,9 @@ Deals Dark DMG to nearby enemies and Taunts them, then increases this Kibo's DEF
 
 id `510200213` · JP 特性 · internal 菇噜菇噜
 
-When taking DMG, has a chance to inflict "Corrosion" on nearby enemies. "Corrosion": Deals Non-elemental DMG and guaranteed DMG to the target every second. Can stack.
+When taking DMG, has a chance to inflict "Corrosion" on nearby enemies. "Corrosion": Deals Non-elemental DMG and True DMG to the target every second. Can stack.
 
-> When taking DMG, has a 30% chance to inflict 1 stack of "Corrosion" on nearby enemies. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (lasts 10s, max 20 stacks).
+> When taking DMG, has a 30% chance to inflict 1 stack of "Corrosion" on nearby enemies. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (lasts 10s, max 20 stacks).
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

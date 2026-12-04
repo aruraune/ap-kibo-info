@@ -68,7 +68,7 @@ id `50005404` · JP 羽翼の突撃 · internal 羽翼攻击 · element Wind
 
 Fires feathers ahead, dealing Wind DMG and restoring this Kibo's Energy.
 
-> Fires 6 feathers forward, dealing Wind DMG equal to 48% of ATK per 1 feather to enemies. Restores 100 Energy to self.
+> Fires 6 feathers forward, dealing Wind DMG equal to 48% of ATK per 1 feather to enemies. Restores 100 Energy to this Kibo.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

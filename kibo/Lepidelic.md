@@ -46,9 +46,9 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley** — 7 points
+- **Sprout Valley** — 7 points (quest spawn: 2)
 
   <img src="../img/spawn/500045_100.jpg" width="480" alt="Sprout Valley">
 
@@ -67,7 +67,7 @@ id `50004501` · JP ハルシヨンの燐粉 · internal 幻蝶磷粉 · element
 
 Increases its Wind partner's EX Power and deals Wind DMG to enemies.
 
-> Increases the Wind partner's EX Power by {0} for 16s. The bonus rises by {1} per 100 of own base EX Power, up to {2}. Also launches a whirlwind at enemies, dealing up to {3} of ATK as Wind DMG.
+> Increases the Wind partner's EX Power by {0} for 16s. The bonus rises by {1} per 100 of this Kibo's base EX Power, up to {2}. Also launches a whirlwind at enemies, dealing up to {3} of ATK as Wind DMG.
 
 | Lv | {0} | {1} | {2} | {3} |
 |---|---|---|---|---|

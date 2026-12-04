@@ -66,9 +66,9 @@ Fires a homing light orb at the enemy, dealing Light DMG.
 
 id `50011804` · JP 星灯りの煌めき · internal 星光璀璨 · element Light
 
-Fires a barrage of starlight shots, dealing Light DMG to enemies. Deals additional DMG based on the target's "Corrosion" stacks. "Corrosion": Deals Non-elemental DMG and Fixed DMG to the target every 1s.
+Fires a barrage of starlight shots, dealing Light DMG to enemies. Deals additional DMG based on the target's "Corrosion" stacks. "Corrosion": Deals Non-elemental DMG and True DMG to the target every 1s.
 
-> Releases all stored starlight energy and fires starlight shots at enemies, dealing up to 542% of ATK as Light DMG. If an enemy hit has "Corrosion", deals additional Light DMG equal to 24% of ATK per 1 stack of "Corrosion". "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s).
+> Releases all stored starlight energy and fires starlight shots at enemies, dealing up to 542% of ATK as Light DMG. If an enemy hit has "Corrosion", deals additional Light DMG equal to 24% of ATK per 1 stack of "Corrosion". "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s).
 
 **Cooldown in the Kibo Arena:** 8.833 s
 
@@ -140,9 +140,9 @@ Fires a barrage of starlight shots, dealing Light DMG to enemies. Deals addition
 
 id `51020753` · JP 特性 · internal 星落
 
-Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restores own Energy while off-field. "Corrosion": Deals Non-elemental DMG and True DMG to the target every second.
+Dealing DMG to an enemy has a chance to inflict "Corrosion". Continuously restores this Kibo's Energy while off-field. "Corrosion": Deals Non-elemental DMG and True DMG to the target every second.
 
-> Dealing DMG to an enemy has a 30% chance to inflict "Corrosion". While off-field, restores 25 Energy to self every second. "Corrosion": Each second, deals Non-elemental DMG equal to 0.4% of the target's Max HP, 20% of which is True DMG. Lasts 10s, max 20 stacks.
+> Dealing DMG to an enemy has a 30% chance to inflict "Corrosion". While off-field, restores 25 Energy to this Kibo every second. "Corrosion": Each second, deals Non-elemental DMG equal to 0.4% of the target's Max HP, 20% of which is True DMG. Lasts 10s, max 20 stacks.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

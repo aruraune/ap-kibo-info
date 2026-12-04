@@ -43,7 +43,7 @@ Home talents: [Innate Element Crafter](../home-talents/Innate_Element_Crafter.md
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
 - **Sprout Valley** — 4 points (only after a step of *The Promised Wishing Star*: 4)
 
@@ -517,9 +517,9 @@ id `50021103`
 
 id `5101107` · JP 岩甲 · internal 岩甲
 
-Increases own DEF by 28%.
+Increases this Kibo's DEF by 28%.
 
-> Increases own DEF by 28%.
+> Increases this Kibo's DEF by 28%.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

@@ -8,9 +8,9 @@
 
 id `5101107` · JP 岩甲 · internal 岩甲
 
-Increases own DEF by 28%.
+Increases this Kibo's DEF by 28%.
 
-> Increases own DEF by 28%.
+> Increases this Kibo's DEF by 28%.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

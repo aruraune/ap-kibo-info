@@ -135,7 +135,7 @@ id `51020209` · JP 特性 · internal 鹿茸生长
 
 Using a Special Skill shields and heals allied Kibo on the field and grants them a buff that restores their Energy every second while off-field. The buff stacks. Continuously restores this Kibo's Energy while off-field.
 
-> Using a Kibo Special Skill shields allied Kibo on the field for 5% of this Kibo's Max HP and restores 0.5% of each target's Max HP every second for 10s. Also grants those allies 1 stack of a buff that restores 10 Energy to them every second while off-field. Max 3 stacks. While off-field, restores 25 Energy to self every second.
+> Using a Kibo Special Skill shields allied Kibo on the field for 5% of this Kibo's Max HP and restores 0.5% of each target's Max HP every second for 10s. Also grants those allies 1 stack of a buff that restores 10 Energy to them every second while off-field. Max 3 stacks. While off-field, restores 25 Energy to this Kibo every second.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

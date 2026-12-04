@@ -184,7 +184,7 @@ id `51020818` · JP 特性 · internal 燃起来
 
 After using a Kibo Special Skill, restores Deployment Cost. While off-field, continuously restores this Kibo's Energy. At the start of combat, gains additional continuous Energy recovery.
 
-> After using a Kibo Special Skill, restores 1 Deployment Cost, up to 5 per 1 battle. While waiting to be deployed, restores 25 Energy to self every second. At the start of battle, restores an additional 20 Energy to self every second for 10s.
+> After using a Kibo Special Skill, restores 1 Deployment Cost, up to 5 per 1 battle. While waiting to be deployed, restores 25 Energy to this Kibo every second. At the start of battle, restores an additional 20 Energy to this Kibo every second for 10s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

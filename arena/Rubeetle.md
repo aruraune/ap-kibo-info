@@ -123,7 +123,7 @@ id `50013905` · JP 赤晶弾 · internal 赤晶飞射 · element Fire
 
 Fires red crystal shards ahead, dealing Fire DMG. Also reduces this Kibo's DMG Taken for a short time.
 
-> Fires 6 red crystal shards forward, dealing Fire DMG equal to 34% of ATK per 1 shard. Reduces own DMG Taken by 20% for 16s.
+> Fires 6 red crystal shards forward, dealing Fire DMG equal to 34% of ATK per 1 shard. Reduces this Kibo's DMG Taken by 20% for 16s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

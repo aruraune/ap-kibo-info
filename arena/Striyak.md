@@ -187,7 +187,7 @@ id `51020082` · JP 特性 · internal 雷冠
 
 Increases this Kibo's Max HP. Increases this Kibo's CRIT Rate each time it takes DMG. Can stack.
 
-> Increases own Max HP by 10%. Taking DMG increases own CRIT Rate by 2% for 10s. Max 10 stacks.
+> Increases this Kibo's Max HP by 10%. Taking DMG increases this Kibo's CRIT Rate by 2% for 10s. Max 10 stacks.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

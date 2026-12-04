@@ -171,7 +171,7 @@ id `51020125` · JP 特性 · internal 援助之风
 
 While on-field, continuously restores Energy to the nearest allied Kibo. While off-field, continuously restores this Kibo's Energy.
 
-> While on-field, restores 100 Energy to the nearest allied Kibo every 10s. While off-field, restores 25 Energy to self every second.
+> While on-field, restores 100 Energy to the nearest allied Kibo every 10s. While off-field, restores 25 Energy to this Kibo every second.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

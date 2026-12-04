@@ -142,7 +142,7 @@ id `50000730` · JP 灼熱の炎環 · internal 灼焰火环 · element Fire
 
 Creates a ring of fire around self to deal Fire DMG to enemies, then changes the weather to "Scorching Sun". "Scorching Sun": All on-field Fire Kibo deal more Fire DMG. Kibo of other elements take continuous Fire DMG.
 
-> Creates a ring of fire around self, dealing Fire DMG equal to 120% of ATK to nearby enemies. Then resonates with the Star Vessel to change the weather to "Scorching Sun" for 30s. "Scorching Sun": Increases Fire DMG dealt by all on-field Fire Kibo by 30%. On-field Kibo of other elements take Fire DMG equal to 1% of their Max HP every second.
+> Creates a ring of fire around itself, dealing Fire DMG equal to 120% of ATK to nearby enemies. Then resonates with the Star Vessel to change the weather to "Scorching Sun" for 30s. "Scorching Sun": Increases Fire DMG dealt by all on-field Fire Kibo by 30%. On-field Kibo of other elements take Fire DMG equal to 1% of their Max HP every second.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
@@ -202,7 +202,7 @@ id `51020007` · JP 特性 · internal 爆炎
 
 While on-field, increases allied Fire Kibo's Energy Recovery Efficiency. When near death, restores Energy to allied Fire Kibo. Continuously restores this Kibo's Energy while off-field. At the start of battle, gains additional continuous Energy recovery.
 
-> While on-field, increases Energy Recovery Efficiency of allied Fire Kibo on the field by 20%. When near defeat, restores 300 Energy to allied Fire Kibo. While off-field, restores 25 own Energy per second. At the start of combat, also restores 20 own Energy per second for 10s.
+> While on-field, increases Energy Recovery Efficiency of allied Fire Kibo on the field by 20%. When near defeat, restores 300 Energy to allied Fire Kibo. While off-field, restores 25 Energy to this Kibo per second. At the start of combat, also restores 20 Energy to this Kibo per second for 10s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

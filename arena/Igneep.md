@@ -203,7 +203,7 @@ id `51020039` · JP 特性 · internal 燃角
 
 Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP. Continuously restores this Kibo's Energy while off-field. At the start of battle, gains additional continuous Energy recovery.
 
-> Increases own ATK by 10% and CRIT Rate by 5%, and reduces own Max HP by 10%. While waiting to be deployed, restores 25 Energy to self every second. At the start of battle, restores an additional 20 Energy to self every second for 10s.
+> Increases this Kibo's ATK by 10% and CRIT Rate by 5%, and reduces this Kibo's Max HP by 10%. While waiting to be deployed, restores 25 Energy to this Kibo every second. At the start of battle, restores an additional 20 Energy to this Kibo every second for 10s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

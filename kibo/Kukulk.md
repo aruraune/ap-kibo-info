@@ -44,7 +44,7 @@ Home talents: [Reliable Light Eater](../home-talents/Reliable_Light_Eater_800803
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
 - **Sprout Valley** — 2 points (only after a step of *The Promised Wishing Star*: 2)
 

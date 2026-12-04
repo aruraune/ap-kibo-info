@@ -46,7 +46,7 @@ id `50026102` · JP 水の一撃 · internal 狸仔击 · element Water
 
 Increases this Kibo's Break Efficiency and deals Water DMG to enemies multiple times.
 
-> Gains "Break Efficiency Up (S)", increasing own Break Efficiency by {0} for 16s. Then repeatedly attacks enemies ahead, dealing up to {1} of ATK as Water DMG.
+> Gains "Break Efficiency Up (S)", increasing this Kibo's Break Efficiency by {0} for 16s. Then repeatedly attacks enemies ahead, dealing up to {1} of ATK as Water DMG.
 
 | Lv | {0} | {1} |
 |---|---|---|

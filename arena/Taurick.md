@@ -223,7 +223,7 @@ id `51020246` · JP 特性 · internal 焰拳
 
 Increases its Kibo Special Skill DMG, but takes DMG each time a Kibo Special Skill is used. While off-field, continuously restores this Kibo's Energy. At the start of combat, gains additional continuous Energy recovery.
 
-> Increases own Kibo Special Skill DMG by 30%. Each use of a Kibo Special Skill deals damage to this Kibo equal to 10% of its Max HP. While waiting to be deployed, restores 25 Energy to self every second. At the start of battle, restores an additional 20 Energy to self every second for 10s.
+> Increases this Kibo's Kibo Special Skill DMG by 30%. Each use of a Kibo Special Skill deals damage to this Kibo equal to 10% of its Max HP. While waiting to be deployed, restores 25 Energy to this Kibo every second. At the start of battle, restores an additional 20 Energy to this Kibo every second for 10s.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

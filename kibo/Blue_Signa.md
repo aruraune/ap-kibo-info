@@ -45,9 +45,9 @@ Home talents: [Watering Pioneer](../home-talents/Watering_Pioneer.md) I–III
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Fleece City** — 28 points
+- **Fleece City** — 28 points (quest spawn: 1)
 
   <img src="../img/spawn/500187_101.jpg" width="480" alt="Fleece City">
 
@@ -69,7 +69,7 @@ id `50018702` · JP 羽舞の旋撃 · internal 羽舞旋击 · element Water
 
 Increases this Kibo's Break Efficiency and attacks the enemy, dealing Water DMG.
 
-> Dances in leaps and gains "Break Efficiency Up (L)", increasing own Break Efficiency by {0} for 16s. Then repeatedly attacks enemies ahead, dealing up to {1} of ATK as Water DMG.
+> Dances in leaps and gains "Break Efficiency Up (L)", increasing this Kibo's Break Efficiency by {0} for 16s. Then repeatedly attacks enemies ahead, dealing up to {1} of ATK as Water DMG.
 
 | Lv | {0} | {1} |
 |---|---|---|

@@ -46,18 +46,18 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 
 ## Where it spawns
 
-*Wild encounter points in the map data, per map (some appear only during story steps or events).*
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
 
-- **Sprout Valley** — 12 points
+- **Sprout Valley** — 12 points (quest spawn: 1, gone after *Trial of the Stars 1*: 4)
 
   <img src="../img/spawn/500046_100.jpg" width="480" alt="Sprout Valley">
 
 - **Sprout Valley - Medium** — 7 points
+- **Sprout Valley - Low** — 4 points (only after *Trial of the Stars 1*: 2)
 - **Uncharted Woodland** — 2 points (only after a step of *Trail of the First Star*: 2)
 
   <img src="../img/spawn/500046_102.jpg" width="480" alt="Uncharted Woodland">
 
-- **Sprout Valley - Low** — 2 points
 
 ## Special Skill
 

@@ -257,9 +257,9 @@ Creates a tornado ahead. When it hits a Kibo, it explodes, dealing Wind DMG and 
 
 id `51020185` · JP 特性 · internal 蝶舞
 
-Each time "Corrosion" is removed, increases own ATK. Can stack. While off-field, continuously restores own Energy. "Corrosion": Deals Non-elemental DMG and guaranteed DMG to the target every second.
+Each time "Corrosion" is removed, increases this Kibo's ATK. Can stack. While off-field, continuously restores this Kibo's Energy. "Corrosion": Deals Non-elemental DMG and True DMG to the target every second.
 
-> Each 1 time "Corrosion" is removed, increases own ATK by 2% (max 20 stacks). While off-field, restores 25 own Energy per second. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s).
+> Each 1 time "Corrosion" is removed, increases this Kibo's ATK by 2% (max 20 stacks). While off-field, restores 25 Energy to this Kibo per second. "Corrosion": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s).
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

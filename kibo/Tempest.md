@@ -36,6 +36,19 @@ Home talents: [Wind Element Master](../home-talents/Wind_Element_Master.md) I–
 | <img src="../img/material/302023.png" width="48" alt=""> | [Elemental Sand](../materials/Elemental_Sand.md) | 1 | 12 min | 5 |
 | <img src="../img/material/302026.png" width="48" alt=""> | [Elemental Lump](../materials/Elemental_Lump.md) | 1 | 12 min | 5 |
 
+## How to obtain
+
+- Wild: see [Where it spawns](#where-it-spawns)
+
+## Where it spawns
+
+*Wild encounter points in the map data, per map. "Quest spawn" = only there while its quest runs it.*
+
+- **Sprout Valley** — 4 points (only after *Trial of the Stars 1*: 3, only after a step of *The Promised Wishing Star*; only after *Trial of the Stars 1*: 1)
+
+  <img src="../img/spawn/500128_100.jpg" width="480" alt="Sprout Valley">
+
+
 ## Special Skill
 
 ### Tempest Gale — Special Skill
