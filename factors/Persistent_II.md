@@ -48,7 +48,7 @@ Increases all allies' Healing Received by 2.5%.
 
 ## Kibo that list it
 
-- [Camereus](../kibo/Camereus.md) — innate factor pool
+- [Folimelus](../kibo/Folimelus.md) — innate factor pool
 - [Graintarg](../kibo/Graintarg.md) — innate factor pool
 - [Grainy](../kibo/Grainy.md) — innate factor pool
 - [Grenard](../kibo/Grenard.md) — innate factor pool
@@ -57,10 +57,10 @@ Increases all allies' Healing Received by 2.5%.
 - [Rainel](../kibo/Rainel.md) — innate factor pool
 - [Rainy](../kibo/Rainy.md) — innate factor pool
 - [Tidalest](../kibo/Tidalest.md) — innate factor pool
-- [Tsulief](../kibo/Tsulief.md) — innate factor pool
 - [Tsumo](../kibo/Tsumo.md) — innate factor pool
 - [Tsurnefi](../kibo/Tsurnefi.md) — innate factor pool
 - [Tweech](../kibo/Tweech.md) — innate factor pool
 - [Vindest](../kibo/Vindest.md) — innate factor pool
+- [Wood Petals](../kibo/Wood_Petals.md) — innate factor pool
 - [Woodel](../kibo/Woodel.md) — innate factor pool
 - [Woody](../kibo/Woody.md) — innate factor pool

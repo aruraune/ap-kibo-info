@@ -29,6 +29,7 @@ Increases this Kibo's ATK by 10% and EX Power by 170.
 - [Batty](../kibo/Batty.md) — shiny factor pool
 - [Birdling](../kibo/Birdling.md) — shiny factor pool
 - [Birdling](../kibo/Birdling_500297.md) — shiny factor pool
+- [Boltantis](../kibo/Boltantis.md) — shiny factor pool
 - [Breios](../kibo/Breios.md) — shiny factor pool
 - [Cabbird](../kibo/Cabbird.md) — shiny factor pool
 - [Cabbird](../kibo/Cabbird_500298.md) — shiny factor pool
@@ -39,7 +40,6 @@ Increases this Kibo's ATK by 10% and EX Power by 170.
 - [Draphy](../kibo/Draphy.md) — shiny factor pool
 - [Dur](../kibo/Dur.md) — shiny factor pool
 - [Electrily](../kibo/Electrily.md) — shiny factor pool
-- [Electrocutter](../kibo/Electrocutter.md) — shiny factor pool
 - [Fearclaw](../kibo/Fearclaw.md) — shiny factor pool
 - [Fiar](../kibo/Fiar.md) — shiny factor pool
 - [Firebull](../kibo/Firebull.md) — shiny factor pool
@@ -118,7 +118,6 @@ Increases this Kibo's ATK by 10% and EX Power by 170.
 - [Thundy](../kibo/Thundy.md) — shiny factor pool
 - [Tidalest](../kibo/Tidalest.md) — shiny factor pool
 - [Trimanda](../kibo/Trimanda.md) — shiny factor pool
-- [Tsulief](../kibo/Tsulief.md) — shiny factor pool
 - [Tsumo](../kibo/Tsumo.md) — shiny factor pool
 - [Tsurnefi](../kibo/Tsurnefi.md) — shiny factor pool
 - [Tweech](../kibo/Tweech.md) — shiny factor pool
@@ -132,6 +131,7 @@ Increases this Kibo's ATK by 10% and EX Power by 170.
 - [Waokey](../kibo/Waokey.md) — shiny factor pool
 - [Whoappo](../kibo/Whoappo.md) — shiny factor pool
 - [Wingriff](../kibo/Wingriff.md) — shiny factor pool
+- [Wood Petals](../kibo/Wood_Petals.md) — shiny factor pool
 - [Woodel](../kibo/Woodel.md) — shiny factor pool
 - [Woody](../kibo/Woody.md) — shiny factor pool
 - [Wrathmask](../kibo/Wrathmask.md) — shiny factor pool

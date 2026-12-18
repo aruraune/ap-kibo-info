@@ -10,7 +10,7 @@ JP ラザドゥーナ · id `500111` · element Water, Wood · tier 6 · race Sp
 
 ## Evolution
 
-| <img src="../img/kibo/500110.png" width="96" alt=""><br>[Lazulin](../kibo/Lazulin.md) | → Lv50 | <img src="../img/kibo/500111.png" width="96" alt=""><br>**Lazaduna** | → Lv70 | <img src="../img/kibo/500026.png" width="96" alt=""><br>[Azudran](../kibo/Azudran.md) |
+| <img src="../img/kibo/500110.png" width="96" alt=""><br>[Lazulin](../kibo/Lazulin.md) | → Lv50 | <img src="../img/kibo/500111.png" width="96" alt=""><br>**Lazaduna** | → Lv70 | <img src="../img/kibo/500026.png" width="96" alt=""><br>[Drazure](../kibo/Drazure.md) |
 |---|---|---|---|---|
 
 ## Farm jobs
@@ -594,9 +594,9 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 - Recommended: [Formidable I](../factors/Formidable_I.md) (`533034`)
 - Recommended: [Formidable II](../factors/Formidable_II.md) (`533035`)
 - Recommended: [Formidable III](../factors/Formidable_III.md) (`533036`)
-- Recommended: [Gentle I](../factors/Gentle_I_533082.md) (`533082`)
-- Recommended: [Gentle II](../factors/Gentle_II_533083.md) (`533083`)
-- Recommended: [Gentle III](../factors/Gentle_III_533084.md) (`533084`)
+- Recommended: [Good-natured I](../factors/Good-natured_I.md) (`533082`)
+- Recommended: [Good-natured II](../factors/Good-natured_II.md) (`533083`)
+- Recommended: [Good-natured III](../factors/Good-natured_III.md) (`533084`)
 - Recommended: [Vigorous I](../factors/Vigorous_I.md) (`533085`)
 - Recommended: [Vigorous II](../factors/Vigorous_II.md) (`533086`)
 - Recommended: [Vigorous III](../factors/Vigorous_III.md) (`533087`)

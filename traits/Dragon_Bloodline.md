@@ -61,10 +61,10 @@ Increases this Kibo's ATK and DEF by 4.7%, and HP by 4.7%.
 
 ## Kibo with this trait
 
-- [Azudran](../kibo/Azudran.md) — fixed trait
 - [Drablaze](../kibo/Drablaze.md) — fixed trait
 - [Draforg](../kibo/Draforg.md) — fixed trait
 - [Draphy](../kibo/Draphy.md) — fixed trait
+- [Drazure](../kibo/Drazure.md) — fixed trait
 - [Jadeion](../kibo/Jadeion.md) — fixed trait
 - [Lazaduna](../kibo/Lazaduna.md) — fixed trait
 - [Lazulin](../kibo/Lazulin.md) — fixed trait

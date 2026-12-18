@@ -59,13 +59,13 @@
 | [Cooperative I](Cooperative_I.md) | 協調・普通 | `532074` | 3 | Damage Boost |
 | [Cooperative II](Cooperative_II.md) | 協調・優良 | `532075` | 4 | Damage Boost |
 | [Cooperative III](Cooperative_III.md) | 協調・卓越 | `532076` | 5 | Damage Boost |
+| [Courage I](Courage_I.md) | 胆力・普通 | `532047` | 3 | Damage Boost |
+| [Courage II](Courage_II.md) | 胆力・優良 | `532048` | 4 | Damage Boost |
+| [Courage III](Courage_III.md) | 胆力・卓越 | `532049` | 5 | Damage Boost |
 | [Crafty and Cute](Crafty_and_Cute.md) | あざとかわいい | `536005` | 5 | Damage Boost |
-| [Dauntless I](Dauntless_I.md) | 剛胆・普通 | `532047` | 3 | Damage Boost |
-| [Dauntless I](Dauntless_I_533004.md) | 剛胆・普通 | `533004` | 3 | Damage Boost |
-| [Dauntless II](Dauntless_II.md) | 剛胆・優良 | `532048` | 4 | Damage Boost |
-| [Dauntless II](Dauntless_II_533005.md) | 剛胆・優良 | `533005` | 4 | Damage Boost |
-| [Dauntless III](Dauntless_III.md) | 剛胆・卓越 | `532049` | 5 | Damage Boost |
-| [Dauntless III](Dauntless_III_533006.md) | 剛胆・卓越 | `533006` | 5 | Damage Boost |
+| [Dauntless I](Dauntless_I.md) | 剛胆・普通 | `533004` | 3 | Damage Boost |
+| [Dauntless II](Dauntless_II.md) | 剛胆・優良 | `533005` | 4 | Damage Boost |
+| [Dauntless III](Dauntless_III.md) | 剛胆・卓越 | `533006` | 5 | Damage Boost |
 | [Dexterous I](Dexterous_I.md) | 器用・普通 | `533040` | 3 | Special Effects |
 | [Dexterous II](Dexterous_II.md) | 器用・優良 | `533041` | 4 | Special Effects |
 | [Dexterous III](Dexterous_III.md) | 器用・卓越 | `533042` | 5 | Special Effects |
@@ -114,12 +114,12 @@
 | [Full of Energy](Full_of_Energy.md) | 元気いっぱい | `533803` | 6 | Survivability |
 | [Gale Incarnate](Gale_Incarnate.md) | 暴風の化身 | `536007` | 5 | Damage Boost |
 | [Gentle I](Gentle_I.md) | 柔和・普通 | `533046` | 3 | Damage Boost |
-| [Gentle I](Gentle_I_533082.md) | 温厚・普通 | `533082` | 3 | Special Effects |
 | [Gentle II](Gentle_II.md) | 柔和・優良 | `533047` | 4 | Damage Boost |
-| [Gentle II](Gentle_II_533083.md) | 温厚・優良 | `533083` | 4 | Special Effects |
 | [Gentle III](Gentle_III.md) | 柔和・卓越 | `533048` | 5 | Damage Boost |
-| [Gentle III](Gentle_III_533084.md) | 温厚・卓越 | `533084` | 5 | Special Effects |
 | [Giant Slayer](Giant_Slayer.md) | 大物食い | `533811` | 6 | Damage Boost |
+| [Good-natured I](Good-natured_I.md) | 温厚・普通 | `533082` | 3 | Special Effects |
+| [Good-natured II](Good-natured_II.md) | 温厚・優良 | `533083` | 4 | Special Effects |
+| [Good-natured III](Good-natured_III.md) | 温厚・卓越 | `533084` | 5 | Special Effects |
 | [Great Fortune](Great_Fortune.md) | 強運 | `536006` | 5 | Damage Boost |
 | [Guided by Heaven](Guided_by_Heaven.md) | 天の導き | `536009` | 5 | Damage Boost |
 | [Hardy I](Hardy_I.md) | 頑強・普通 | `533064` | 3 | Survivability |
@@ -131,12 +131,9 @@
 | [Herald of Thunder](Herald_of_Thunder.md) | 雷鳴の遣い | `536016` | 5 | Damage Boost |
 | [Impulsive](Impulsive.md) | 衝動的 | `531054` | 2 | Self-Debuffs |
 | [Impulsive](Impulsive_531160.md) | 衝動的 | `531160` | 2 | Self-Debuffs |
-| [Indomitable I](Indomitable_I.md) | 不屈・普通 | `532095` | 3 | Survivability |
-| [Indomitable I](Indomitable_I_533055.md) | 不屈・普通 | `533055` | 3 | Damage Boost |
-| [Indomitable II](Indomitable_II.md) | 不屈・優良 | `532096` | 4 | Survivability |
-| [Indomitable II](Indomitable_II_533056.md) | 不屈・優良 | `533056` | 4 | Damage Boost |
-| [Indomitable III](Indomitable_III.md) | 不屈・卓越 | `532097` | 5 | Survivability |
-| [Indomitable III](Indomitable_III_533057.md) | 不屈・卓越 | `533057` | 5 | Damage Boost |
+| [Indomitable I](Indomitable_I.md) | 不屈・普通 | `533055` | 3 | Damage Boost |
+| [Indomitable II](Indomitable_II.md) | 不屈・優良 | `533056` | 4 | Damage Boost |
+| [Indomitable III](Indomitable_III.md) | 不屈・卓越 | `533057` | 5 | Damage Boost |
 | [Influence](Influence.md) | 影響力 | `533805` | 6 | Damage Boost |
 | [Insightful I](Insightful_I.md) | 洞察・普通 | `533097` | 3 | Damage Boost |
 | [Insightful II](Insightful_II.md) | 洞察・優良 | `533098` | 4 | Damage Boost |
@@ -214,6 +211,9 @@
 | [Superconductor](Superconductor.md) | 超伝導体 | `536031` | 5 | Survivability |
 | [Thrill-Seeker](Thrill-Seeker.md) | 享楽主義 | `536002` | 5 | Damage Boost |
 | [Trickster](Trickster.md) | 曲者 | `536003` | 5 | Target Debuffs |
+| [Unbending I](Unbending_I.md) | 不撓・普通 | `532095` | 3 | Survivability |
+| [Unbending II](Unbending_II.md) | 不撓・優良 | `532096` | 4 | Survivability |
+| [Unbending III](Unbending_III.md) | 不撓・卓越 | `532097` | 5 | Survivability |
 | [Undaunted Advance](Undaunted_Advance.md) | 勇往邁進 | `536004` | 5 | Damage Boost |
 | [Unhurried I](Unhurried_I.md) | 悠然・普通 | `532077` | 3 | Special Effects |
 | [Unhurried II](Unhurried_II.md) | 悠然・優良 | `532078` | 4 | Special Effects |

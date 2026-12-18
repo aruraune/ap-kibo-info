@@ -12,7 +12,7 @@ Variant name: Variant Tsumo
 
 ## Evolution
 
-| <img src="../img/kibo/500046.png" width="96" alt=""><br>**Tsumo** | → Lv30 | <img src="../img/kibo/500047.png" width="96" alt=""><br>[Tsulief](../kibo/Tsulief.md) | → Lv60 | <img src="../img/kibo/500048.png" width="96" alt=""><br>[Tsurnefi](../kibo/Tsurnefi.md) |
+| <img src="../img/kibo/500046.png" width="96" alt=""><br>**Tsumo** | → Lv30 | <img src="../img/kibo/500047.png" width="96" alt=""><br>[Wood Petals](../kibo/Wood_Petals.md) | → Lv60 | <img src="../img/kibo/500048.png" width="96" alt=""><br>[Tsurnefi](../kibo/Tsurnefi.md) |
 |---|---|---|---|---|
 
 ## Farm jobs
@@ -488,9 +488,9 @@ Increases this Kibo's ATK and DEF by 0.6% every 1s, up to 24%. This bonus ends w
 - Innate factor pool: [Persistent I](../factors/Persistent_I.md) (`532092`)
 - Innate factor pool: [Persistent II](../factors/Persistent_II.md) (`532093`)
 - Innate factor pool: [Persistent III](../factors/Persistent_III.md) (`532094`)
-- Innate factor pool: [Indomitable I](../factors/Indomitable_I.md) (`532095`)
-- Innate factor pool: [Indomitable II](../factors/Indomitable_II.md) (`532096`)
-- Innate factor pool: [Indomitable III](../factors/Indomitable_III.md) (`532097`)
+- Innate factor pool: [Unbending I](../factors/Unbending_I.md) (`532095`)
+- Innate factor pool: [Unbending II](../factors/Unbending_II.md) (`532096`)
+- Innate factor pool: [Unbending III](../factors/Unbending_III.md) (`532097`)
 - Recommended: [Healthy I](../factors/Healthy_I.md) (`533058`)
 - Recommended: [Healthy II](../factors/Healthy_II.md) (`533059`)
 - Recommended: [Healthy III](../factors/Healthy_III.md) (`533060`)

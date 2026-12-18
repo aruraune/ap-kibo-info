@@ -38,9 +38,9 @@ Increases this Kibo's Lightning DMG by 15%.
 - [Azaley](../kibo/Azaley.md) — recommended
 - [Ballmou](../kibo/Ballmou.md) — recommended
 - [Boaraga](../kibo/Boaraga.md) — recommended
+- [Boltantis](../kibo/Boltantis.md) — recommended
 - [Chonoko](../kibo/Chonoko.md) — recommended
 - [Electrily](../kibo/Electrily.md) — recommended
-- [Electrocutter](../kibo/Electrocutter.md) — recommended
 - [Flufous](../kibo/Flufous.md) — recommended
 - [Frau](../kibo/Frau.md) — recommended
 - [Froglee](../kibo/Froglee.md) — recommended

@@ -14,7 +14,6 @@ JP 畑仕事パイオニア · group `100103` · job [Farming](../farm/README.md
 
 - [Amalteia](../kibo/Amalteia.md#farm-jobs) — I–III
 - [Autamit](../kibo/Autamit.md#farm-jobs) — I–III
-- [Azudran](../kibo/Azudran.md#farm-jobs) — I–III
 - [Birdling](../kibo/Birdling.md#farm-jobs) — I–III
 - [Birdling](../kibo/Birdling_500297.md#farm-jobs) — I–III
 - [Boaraga](../kibo/Boaraga.md#farm-jobs) — I–III
@@ -23,6 +22,7 @@ JP 畑仕事パイオニア · group `100103` · job [Farming](../farm/README.md
 - [Cabbird](../kibo/Cabbird_500298.md#farm-jobs) — I–III
 - [Chonoko](../kibo/Chonoko.md#farm-jobs) — I–III
 - [Corovulpe](../kibo/Corovulpe.md#farm-jobs) — I–III
+- [Drazure](../kibo/Drazure.md#farm-jobs) — I–III
 - [Fiar](../kibo/Fiar.md#farm-jobs) — I–III
 - [Floratail](../kibo/Floratail.md#farm-jobs) — I–III
 - [Foley](../kibo/Foley.md#farm-jobs) — I–III
@@ -53,13 +53,13 @@ JP 畑仕事パイオニア · group `100103` · job [Farming](../farm/README.md
 - [Scareclaw](../kibo/Scareclaw.md#farm-jobs) — I–III
 - [Shwoof](../kibo/Shwoof.md#farm-jobs) — I–III
 - [Speekle](../kibo/Speekle.md#farm-jobs) — I–III
-- [Trango](../kibo/Trango.md#farm-jobs) — I–III
-- [Tsulief](../kibo/Tsulief.md#farm-jobs) — I–III
+- [Towtow](../kibo/Towtow.md#farm-jobs) — I–III
 - [Tsumo](../kibo/Tsumo.md#farm-jobs) — I–III
 - [Tsurnefi](../kibo/Tsurnefi.md#farm-jobs) — I–III
 - [Tweech](../kibo/Tweech.md#farm-jobs) — I–III
 - [Udda](../kibo/Udda.md#farm-jobs) — I–III
 - [Vindest](../kibo/Vindest.md#farm-jobs) — I–III
 - [Whoappo](../kibo/Whoappo.md#farm-jobs) — I–III
+- [Wood Petals](../kibo/Wood_Petals.md#farm-jobs) — I–III
 - [Woodel](../kibo/Woodel.md#farm-jobs) — I–III
 - [Woody](../kibo/Woody.md#farm-jobs) — I–III

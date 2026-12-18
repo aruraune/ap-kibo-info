@@ -16,6 +16,7 @@ JP 闇元素の達人 · group `200501` · job [Element](../farm/README.md#eleme
 - [Drogeco](../kibo/Drogeco.md#farm-jobs) — I–III
 - [Fearclaw](../kibo/Fearclaw.md#farm-jobs) — I–III
 - [Folrog](../kibo/Folrog.md#farm-jobs) — I–III
+- [Goldleaf Oni](../kibo/Goldleaf_Oni.md#farm-jobs) — I–III
 - [Grinmask](../kibo/Grinmask.md#farm-jobs) — I–III
 - [Hellmask](../kibo/Hellmask.md#farm-jobs) — I–III
 - [Inkchalk Haunt](../kibo/Inkchalk_Haunt.md#farm-jobs) — I–III

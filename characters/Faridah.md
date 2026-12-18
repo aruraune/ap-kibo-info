@@ -138,7 +138,7 @@ id `11100101` · JP 疾風の羽槍 · internal 法兰塔_普通攻击
   </details>
 
 - **Buff** · re-apply: stack (叠加)
-  *Developer note (machine-translated): Increase crit damage by 8%*
+  *Developer note (machine-translated): Falanta passive: Crit DMG already increased (no actual effect; element for trigger checks and buff icon display)*
 
   duration: 24 s (all levels)
 
@@ -155,7 +155,7 @@ id `11100101` · JP 疾風の羽槍 · internal 法兰塔_普通攻击
 
   <details><summary>raw data</summary>
 
-  element `111001059` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 6, frequency -1, attributeID CRI_DMG, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `111001059` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 6, frequency -1, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
 
@@ -1135,7 +1135,7 @@ id `11100113` · JP 再臨する嵐 · internal 法兰塔_星决技
 
 id `11100121` · JP 追猟の翼 · internal 法兰塔_入场技
 
-[Starflash Switch] Triggers when entering the field. Follows up with an attack that deals {0} of ATK as Wind DMG to enemies. On hit, press Attack with the right timing to follow up, up to 3 times in a row.  [Counter Attack] Deals {1} of ATK as Wind DMG.  [Perfect Parry] When the counter hits, deals {2} of ATK as Wind DMG to that enemy. Press Attack with the right timing to follow up, up to 3 times in a row.
+[Starflash Switch] Triggers when entering the field. Deals {0} of ATK as Wind DMG to enemies. Press Attack with the right timing to follow up, up to 3 times in a row.  [Counter Attack] Deals {1} of ATK as Wind DMG.  [Perfect Parry] When the counter hits, deals {2} of ATK as Wind DMG to that enemy. Press Attack with the right timing to follow up, up to 3 times in a row.
 
 *The hunter's wings still cast a shadow over the prey. The hunt goes on.*
 
@@ -1428,21 +1428,60 @@ When using a follow-up attack, increases the active character's CRIT DMG by 8% (
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Trigger** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Faranta passive effect (trigger)*
-  - condition 5 with param 11100105
-  - then applies element `111001054`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Increase crit damage by 8%*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Falanta passive trigger collection*
 
   duration: -1 (as stored)
 
   <details><summary>raw data</summary>
 
-  element `111001589` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+  element `111001590` (ConfigTBuffElementParams) · time -1, combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Falanta passive effect (Trigger 1)*
+  - condition 5 with param 11100105
+  - chance roll: formula 102200 `IF(self.ELEMENT_LAYERS[M]<I,T,F)` → `IF(self.ELEMENT_LAYERS[111001054]<1,1,0)`
+  - chance roll: formula 102211 `IF(self.ELEMENT_LAYERS[N]<J,T,F)` → `IF(self.ELEMENT_LAYERS[111001610]<1,1,0)`
+  - then applies element `111001603`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Increase Crit DMG by 8% (inherited by main controller)*
+  - then applies element `111001054`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Falanta passive: Crit DMG already increased (no actual effect; element for trigger checks and buff icon display)*
+  - then applies element `111001610`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Marker element for triggered follow-up skill*
+
+  duration: -1 (as stored)
+
+  <details><summary>raw data</summary>
+
+  element `111001591` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Increase Crit DMG by 8% (inherited by main controller)*
+
+  duration: 24 s
+
+  <details><summary>raw data</summary>
+
+  element `111001603` (ConfigTBuffElementParams) · time 24000, combineType Cover, combineNumber 1, elementType BuffElement
+
+  </details>
+
+- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Increase crit damage by 8%*
+
+  duration: -1 (as stored) · amount: 800
+
+  <details><summary>raw data</summary>
+
+  element `111001597` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, frequency -1, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
 
   </details>
 
 - **Buff** · re-apply: stack (叠加)
-  *Developer note (machine-translated): Increase crit damage by 8%*
+  *Developer note (machine-translated): Falanta passive: Crit DMG already increased (no actual effect; element for trigger checks and buff icon display)*
 
   duration: 24 s
 
@@ -1452,16 +1491,237 @@ When using a follow-up attack, increases the active character's CRIT DMG by 8% (
 
   </details>
 
-- **CRI_DMG flat +** · re-apply: stack (叠加)
-  *Developer note (machine-translated): Increase crit damage by 8%*
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Marker element for triggered follow-up skill*
 
-  duration: -1 (as stored) · amount: 800
+  duration: 0.05 s
 
   <details><summary>raw data</summary>
 
-  element `111001059` (ConfigTChangePropertyElementParams) · time -1, combineType Overlying, combineNumber 6, frequency -1, attributeID CRI_DMG, calculateType Extra, exitBattleClear True, elementType ChangePropertyElement
+  element `111001610` (ConfigTBuffElementParams) · time 50, combineType Cover, elementType BuffElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Falanta passive effect (Trigger 2)*
+  - condition 5 with param 11100105
+  - condition 7 with param 111001603
+  - chance roll: formula 102211 `IF(self.ELEMENT_LAYERS[N]<J,T,F)` → `IF(self.ELEMENT_LAYERS[111001610]<1,1,0)`
+  - then applies element `111001609`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Clear existing Crit DMG element*
+  - then applies element `111001604`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Increase Crit DMG by 16% (inherited by main controller)*
+  - then applies element `111001054`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Falanta passive: Crit DMG already increased (no actual effect; element for trigger checks and buff icon display)*
+  - then applies element `111001610`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Marker element for triggered follow-up skill*
+
+  duration: -1 (as stored)
+
+  <details><summary>raw data</summary>
+
+  element `111001592` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Immune** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Clear existing Crit DMG element*
+
+  duration: 0.01 s
+
+  <details><summary>raw data</summary>
+
+  element `111001609` (ConfigTImmuneElementParams) · combineType Cover, elementType ImmuneElement
+
+  duration: formula 5 `A` (ms)
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Increase Crit DMG by 48% (inherited by main controller)*
+
+  duration: 24 s
+
+  <details><summary>raw data</summary>
+
+  element `111001608` (ConfigTBuffElementParams) · time 24000, combineType Cover, combineNumber 1, elementType BuffElement
+
+  </details>
+
+- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Increase Crit DMG by 48%*
+
+  duration: -1 (as stored) · amount: 4800
+
+  <details><summary>raw data</summary>
+
+  element `111001602` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, frequency -1, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
   amount: formula 5 `A`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Increase Crit DMG by 40% (inherited by main controller)*
+
+  duration: 24 s
+
+  <details><summary>raw data</summary>
+
+  element `111001607` (ConfigTBuffElementParams) · time 24000, combineType Cover, combineNumber 1, elementType BuffElement
+
+  </details>
+
+- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Increase Crit DMG by 40%*
+
+  duration: -1 (as stored) · amount: 4000
+
+  <details><summary>raw data</summary>
+
+  element `111001601` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, frequency -1, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Increase Crit DMG by 32% (inherited by main controller)*
+
+  duration: 24 s
+
+  <details><summary>raw data</summary>
+
+  element `111001606` (ConfigTBuffElementParams) · time 24000, combineType Cover, combineNumber 1, elementType BuffElement
+
+  </details>
+
+- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Increase crit damage by 32%*
+
+  duration: -1 (as stored) · amount: 3200
+
+  <details><summary>raw data</summary>
+
+  element `111001600` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, frequency -1, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Increase crit damage by 24% (inherited by main controller)*
+
+  duration: 24 s
+
+  <details><summary>raw data</summary>
+
+  element `111001605` (ConfigTBuffElementParams) · time 24000, combineType Cover, combineNumber 1, elementType BuffElement
+
+  </details>
+
+- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Increase crit damage by 24%*
+
+  duration: -1 (as stored) · amount: 2400
+
+  <details><summary>raw data</summary>
+
+  element `111001599` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, frequency -1, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Increase Crit DMG by 16% (inherited by main controller)*
+
+  duration: 24 s
+
+  <details><summary>raw data</summary>
+
+  element `111001604` (ConfigTBuffElementParams) · time 24000, combineType Cover, combineNumber 1, elementType BuffElement
+
+  </details>
+
+- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Increase crit damage by 16%*
+
+  duration: -1 (as stored) · amount: 1600
+
+  <details><summary>raw data</summary>
+
+  element `111001598` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber 1, frequency -1, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Falanta passive effect (trigger 3)*
+  - condition 5 with param 11100105
+  - condition 7 with param 111001604
+  - chance roll: formula 102211 `IF(self.ELEMENT_LAYERS[N]<J,T,F)` → `IF(self.ELEMENT_LAYERS[111001610]<1,1,0)`
+  - then applies element `111001609`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Clear existing Crit DMG element*
+  - then applies element `111001605`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Increase crit damage by 24% (inherited by main controller)*
+  - then applies element `111001054`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Falanta passive: Crit DMG already increased (no actual effect; element for trigger checks and buff icon display)*
+  - then applies element `111001610`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Marker element for triggered follow-up skill*
+
+  duration: -1 (as stored)
+
+  <details><summary>raw data</summary>
+
+  element `111001593` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Falanta passive effect (trigger 4)*
+  - condition 5 with param 11100105
+  - condition 7 with param 111001605
+  - chance roll: formula 102211 `IF(self.ELEMENT_LAYERS[N]<J,T,F)` → `IF(self.ELEMENT_LAYERS[111001610]<1,1,0)`
+  - then applies element `111001609`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Clear existing Crit DMG element*
+  - then applies element `111001606`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Increase Crit DMG by 32% (inherited by main controller)*
+  - then applies element `111001054`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Falanta passive: Crit DMG already increased (no actual effect; element for trigger checks and buff icon display)*
+  - then applies element `111001610`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Marker element for triggered follow-up skill*
+
+  duration: -1 (as stored)
+
+  <details><summary>raw data</summary>
+
+  element `111001594` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Falanta passive effect (trigger 5)*
+  - condition 5 with param 11100105
+  - condition 7 with param 111001606
+  - chance roll: formula 102211 `IF(self.ELEMENT_LAYERS[N]<J,T,F)` → `IF(self.ELEMENT_LAYERS[111001610]<1,1,0)`
+  - then applies element `111001609`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Clear existing Crit DMG element*
+  - then applies element `111001607`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Increase Crit DMG by 40% (inherited by main controller)*
+  - then applies element `111001054`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Falanta passive: Crit DMG already increased (no actual effect; element for trigger checks and buff icon display)*
+  - then applies element `111001610`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Marker element for triggered follow-up skill*
+
+  duration: -1 (as stored)
+
+  <details><summary>raw data</summary>
+
+  element `111001595` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Falanta passive effect (trigger 6)*
+  - condition 5 with param 11100105
+  - condition 7 with param 111001607
+  - chance roll: formula 102211 `IF(self.ELEMENT_LAYERS[N]<J,T,F)` → `IF(self.ELEMENT_LAYERS[111001610]<1,1,0)`
+  - then applies element `111001609`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Clear existing Crit DMG element*
+  - then applies element `111001608`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Increase Crit DMG by 48% (inherited by main controller)*
+  - then applies element `111001054`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Falanta passive: Crit DMG already increased (no actual effect; element for trigger checks and buff icon display)*
+  - then applies element `111001610`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Marker element for triggered follow-up skill*
+
+  duration: -1 (as stored)
+
+  <details><summary>raw data</summary>
+
+  element `111001596` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
 
   </details>
 
@@ -1522,6 +1782,24 @@ When using a follow-up attack, increases the active character's CRIT DMG by 8% (
   <details><summary>raw data</summary>
 
   element `111001557` (ConfigTConditionalSelectionElementParams) · combineType Cover, elementType ConditionalSelectionElement
+
+  </details>
+
+- **Trigger** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Falanta passive effect (trigger 7)*
+  - condition 5 with param 11100105
+  - condition 7 with param 111001608
+  - chance roll: formula 102211 `IF(self.ELEMENT_LAYERS[N]<J,T,F)` → `IF(self.ELEMENT_LAYERS[111001610]<1,1,0)`
+  - then applies element `111001609`: **Immune** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Clear existing Crit DMG element*
+  - then applies element `111001608`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Increase Crit DMG by 48% (inherited by main controller)*
+  - then applies element `111001054`: **Buff** · re-apply: stack (叠加) — *Developer note (machine-translated): Falanta passive: Crit DMG already increased (no actual effect; element for trigger checks and buff icon display)*
+  - then applies element `111001610`: **Buff** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Marker element for triggered follow-up skill*
+
+  duration: -1 (as stored)
+
+  <details><summary>raw data</summary>
+
+  element `111001611` (ConfigTTriggerElementParams) · combineType Cover, elementType TriggerElement
 
   </details>
 

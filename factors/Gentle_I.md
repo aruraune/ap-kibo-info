@@ -37,12 +37,12 @@ Increases this Kibo's Water DMG by 10%.
 
 - [Airay](../kibo/Airay.md) — recommended
 - [Amalteia](../kibo/Amalteia.md) — recommended
-- [Azudran](../kibo/Azudran.md) — recommended
 - [Beaflow](../kibo/Beaflow.md) — recommended
 - [Beaver](../kibo/Beaver.md) — recommended
 - [Bluda](../kibo/Bluda.md) — recommended
 - [Blue Signa](../kibo/Blue_Signa.md) — recommended
 - [Clodime](../kibo/Clodime.md) — recommended
+- [Drazure](../kibo/Drazure.md) — recommended
 - [Flyly](../kibo/Flyly.md) — recommended
 - [Kaea](../kibo/Kaea.md) — recommended
 - [Kuku](../kibo/Kuku.md) — recommended

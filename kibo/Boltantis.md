@@ -1,16 +1,16 @@
-# Electrocutter
+# Boltantis
 
-<img src="../img/kibo/500070.png" width="256" alt="Electrocutter">
+<img src="../img/kibo/500070.png" width="256" alt="Boltantis">
 
 JP エレキカッター · id `500070` · element Lightning, Light · tier 6 · race Unique, Molt · role Attack
 
-> Electrocutter is encased in rigid, cold exoskeletal armor. Its forelegs have evolved into plasma-wielding chainsaws, an intimidating sight at a glance. Someone once asked, "When Electrocutter catches a Bio Cicada, does it notice the Mecha Siskin stalking it from behind?" In fact, organic food holds little interest for Electrocutter. Aside from self-defense, its formidable electrified forelegs are mainly for cutting energy-rich minerals out of rock.
+> Boltantis is encased in rigid, cold exoskeletal armor. Its forelegs have evolved into plasma-wielding chainsaws, an intimidating sight at a glance. Someone once asked, "When Boltantis catches a Bio Cicada, does it notice the Mecha Siskin stalking it from behind?" In fact, organic food holds little interest for Boltantis. Aside from self-defense, its formidable electrified forelegs are mainly for cutting energy-rich minerals out of rock.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Electrocutter.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Boltantis.md)
 
 ## Evolution
 
-| <img src="../img/kibo/500069.png" width="96" alt=""><br>[Electrily](../kibo/Electrily.md) | → Lv60 | <img src="../img/kibo/500070.png" width="96" alt=""><br>**Electrocutter** |
+| <img src="../img/kibo/500069.png" width="96" alt=""><br>[Electrily](../kibo/Electrily.md) | → Lv60 | <img src="../img/kibo/500070.png" width="96" alt=""><br>**Boltantis** |
 |---|---|---|
 
 ## Farm jobs
@@ -582,7 +582,7 @@ Fires 1 large Thunder Ball that continuously releases small Thunder Balls in fli
 
 ## Co-op Attack
 
-### Electrocutter's Impact — Co-op Attack
+### Boltantis's Impact — Co-op Attack
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_7.png" width="48" alt="">
 
@@ -843,9 +843,9 @@ When gaining a Lightning Mark, increases this Kibo's CRIT Rate by 2.4% (max 3 st
 - Recommended: [Formidable I](../factors/Formidable_I.md) (`533034`)
 - Recommended: [Formidable II](../factors/Formidable_II.md) (`533035`)
 - Recommended: [Formidable III](../factors/Formidable_III.md) (`533036`)
-- Recommended: [Gentle I](../factors/Gentle_I_533082.md) (`533082`)
-- Recommended: [Gentle II](../factors/Gentle_II_533083.md) (`533083`)
-- Recommended: [Gentle III](../factors/Gentle_III_533084.md) (`533084`)
+- Recommended: [Good-natured I](../factors/Good-natured_I.md) (`533082`)
+- Recommended: [Good-natured II](../factors/Good-natured_II.md) (`533083`)
+- Recommended: [Good-natured III](../factors/Good-natured_III.md) (`533084`)
 - Recommended: [Vigorous I](../factors/Vigorous_I.md) (`533085`)
 - Recommended: [Vigorous II](../factors/Vigorous_II.md) (`533086`)
 - Recommended: [Vigorous III](../factors/Vigorous_III.md) (`533087`)

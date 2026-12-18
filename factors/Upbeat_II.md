@@ -78,6 +78,7 @@ Increases all allies' ATK by 2%, CRIT Rate by 1.5%, and CRIT DMG by 2%.
 - [Furnefi](../kibo/Furnefi.md) — innate factor pool
 - [Gadori](../kibo/Gadori.md) — innate factor pool
 - [Gayak](../kibo/Gayak.md) — innate factor pool
+- [Goldleaf Oni](../kibo/Goldleaf_Oni.md) — innate factor pool
 - [Heidi](../kibo/Heidi.md) — innate factor pool
 - [Kinoka](../kibo/Kinoka.md) — innate factor pool
 - [Larappo](../kibo/Larappo.md) — innate factor pool

@@ -1,8 +1,8 @@
-# Camereus — Kibo Arena
+# Folimelus — Kibo Arena
 
 JP カメレウス · id `500035` · element Wood · tier 2 · race Common · role Support
 
-[← Camereus](../kibo/Camereus.md) · [arena index](README.md)
+[← Folimelus](../kibo/Folimelus.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 

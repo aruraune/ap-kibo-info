@@ -16,8 +16,8 @@ JP 芳醇なミルク · item `308010`
 |---|---|---|---|---|
 | <img src="../img/kibo/500039.png" width="64" alt=""> | [Breios](../kibo/Breios.md#ranch-materials) | 3 | 30 min | 6 |
 | <img src="../img/kibo/500208.png" width="64" alt=""> | [Browdy](../kibo/Browdy.md#ranch-materials) | 3 | 30 min | 6 |
-| <img src="../img/kibo/500035.png" width="64" alt=""> | [Camereus](../kibo/Camereus.md#ranch-materials) | 3 | 30 min | 6 |
 | <img src="../img/kibo/500037.png" width="64" alt=""> | [Flamme](../kibo/Flamme.md#ranch-materials) | 3 | 30 min | 6 |
+| <img src="../img/kibo/500035.png" width="64" alt=""> | [Folimelus](../kibo/Folimelus.md#ranch-materials) | 3 | 30 min | 6 |
 | <img src="../img/kibo/500209.png" width="64" alt=""> | [Foundy](../kibo/Foundy.md#ranch-materials) | 3 | 30 min | 6 |
 | <img src="../img/kibo/500133.png" width="64" alt=""> | [Gadori](../kibo/Gadori.md#ranch-materials) | 3 | 30 min | 6 |
 | <img src="../img/kibo/500134.png" width="64" alt=""> | [Gayak](../kibo/Gayak.md#ranch-materials) | 3 | 30 min | 6 |

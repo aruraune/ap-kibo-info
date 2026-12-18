@@ -28,7 +28,6 @@ Increases this Kibo's HP by 3%, CRIT Rate by 8%, and EX Power by 300.
 - [Amalteia](../kibo/Amalteia.md) — shiny factor pool
 - [Autamit](../kibo/Autamit.md) — shiny factor pool
 - [Azaley](../kibo/Azaley.md) — shiny factor pool
-- [Azudran](../kibo/Azudran.md) — shiny factor pool
 - [Ballmou](../kibo/Ballmou.md) — shiny factor pool
 - [Batty](../kibo/Batty.md) — shiny factor pool
 - [Beaflow](../kibo/Beaflow.md) — shiny factor pool
@@ -39,6 +38,7 @@ Increases this Kibo's HP by 3%, CRIT Rate by 8%, and EX Power by 300.
 - [Bluda](../kibo/Bluda.md) — shiny factor pool
 - [Blue Signa](../kibo/Blue_Signa.md) — shiny factor pool
 - [Boaraga](../kibo/Boaraga.md) — shiny factor pool
+- [Boltantis](../kibo/Boltantis.md) — shiny factor pool
 - [Breios](../kibo/Breios.md) — shiny factor pool
 - [Bromol](../kibo/Bromol.md) — shiny factor pool
 - [Bron](../kibo/Bron.md) — shiny factor pool
@@ -46,7 +46,6 @@ Increases this Kibo's HP by 3%, CRIT Rate by 8%, and EX Power by 300.
 - [Bunbun](../kibo/Bunbun.md) — shiny factor pool
 - [Cabbird](../kibo/Cabbird.md) — shiny factor pool
 - [Cabbird](../kibo/Cabbird_500298.md) — shiny factor pool
-- [Camereus](../kibo/Camereus.md) — shiny factor pool
 - [Cheeky](../kibo/Cheeky.md) — shiny factor pool
 - [Cheshabat](../kibo/Cheshabat.md) — shiny factor pool
 - [Chiko](../kibo/Chiko.md) — shiny factor pool
@@ -61,11 +60,11 @@ Increases this Kibo's HP by 3%, CRIT Rate by 8%, and EX Power by 300.
 - [Drablaze](../kibo/Drablaze.md) — shiny factor pool
 - [Draforg](../kibo/Draforg.md) — shiny factor pool
 - [Draphy](../kibo/Draphy.md) — shiny factor pool
+- [Drazure](../kibo/Drazure.md) — shiny factor pool
 - [Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) — shiny factor pool
 - [Drogeco](../kibo/Drogeco.md) — shiny factor pool
 - [Dur](../kibo/Dur.md) — shiny factor pool
 - [Electrily](../kibo/Electrily.md) — shiny factor pool
-- [Electrocutter](../kibo/Electrocutter.md) — shiny factor pool
 - [Fearclaw](../kibo/Fearclaw.md) — shiny factor pool
 - [Fiar](../kibo/Fiar.md) — shiny factor pool
 - [Fidro](../kibo/Fidro.md) — shiny factor pool
@@ -82,6 +81,7 @@ Increases this Kibo's HP by 3%, CRIT Rate by 8%, and EX Power by 300.
 - [Flufous](../kibo/Flufous.md) — shiny factor pool
 - [Flyly](../kibo/Flyly.md) — shiny factor pool
 - [Foley](../kibo/Foley.md) — shiny factor pool
+- [Folimelus](../kibo/Folimelus.md) — shiny factor pool
 - [Folrog](../kibo/Folrog.md) — shiny factor pool
 - [Foundy](../kibo/Foundy.md) — shiny factor pool
 - [Frau](../kibo/Frau.md) — shiny factor pool
@@ -97,6 +97,7 @@ Increases this Kibo's HP by 3%, CRIT Rate by 8%, and EX Power by 300.
 - [Garlicfluff](../kibo/Garlicfluff.md) — shiny factor pool
 - [Gayak](../kibo/Gayak.md) — shiny factor pool
 - [Giganshaula](../kibo/Giganshaula.md) — shiny factor pool
+- [Goldleaf Oni](../kibo/Goldleaf_Oni.md) — shiny factor pool
 - [Grago](../kibo/Grago.md) — shiny factor pool
 - [Graintarg](../kibo/Graintarg.md) — shiny factor pool
 - [Grainy](../kibo/Grainy.md) — shiny factor pool
@@ -216,9 +217,8 @@ Increases this Kibo's HP by 3%, CRIT Rate by 8%, and EX Power by 300.
 - [Thundy](../kibo/Thundy.md) — shiny factor pool
 - [Tidalest](../kibo/Tidalest.md) — shiny factor pool
 - [Titterbat](../kibo/Titterbat.md) — shiny factor pool
-- [Trango](../kibo/Trango.md) — shiny factor pool
+- [Towtow](../kibo/Towtow.md) — shiny factor pool
 - [Trimanda](../kibo/Trimanda.md) — shiny factor pool
-- [Tsulief](../kibo/Tsulief.md) — shiny factor pool
 - [Tsumo](../kibo/Tsumo.md) — shiny factor pool
 - [Tsurnefi](../kibo/Tsurnefi.md) — shiny factor pool
 - [Tweech](../kibo/Tweech.md) — shiny factor pool
@@ -234,6 +234,7 @@ Increases this Kibo's HP by 3%, CRIT Rate by 8%, and EX Power by 300.
 - [Windel](../kibo/Windel.md) — shiny factor pool
 - [Windy](../kibo/Windy.md) — shiny factor pool
 - [Wingriff](../kibo/Wingriff.md) — shiny factor pool
+- [Wood Petals](../kibo/Wood_Petals.md) — shiny factor pool
 - [Woodel](../kibo/Woodel.md) — shiny factor pool
 - [Woody](../kibo/Woody.md) — shiny factor pool
 - [Wrathmask](../kibo/Wrathmask.md) — shiny factor pool

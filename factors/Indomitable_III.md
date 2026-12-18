@@ -2,62 +2,61 @@
 
 [← factors](README.md)
 
-JP 不屈・卓越 · id `532097` · rarity 5 · type Survivability
+JP 不屈・卓越 · id `533057` · rarity 5 · type Damage Boost
 
-In general factor pools (`pet_dnapool`): pool 1000: weight 100 of 20000 (0.50%), pool 1001: weight 100 of 19200 (0.52%), pool 1002: weight 100 of 19900 (0.50%)
+In general factor pools (`pet_dnapool`): pool 1001: weight 100 of 19200 (0.52%), pool 1002: weight 100 of 19900 (0.50%)
 
 ## Indomitable III
 
-id `532097` · JP 不屈・卓越 · internal 不屈不挠·卓越
+id `533057` · JP 不屈・卓越 · internal 坚毅·卓越
 
-While this Kibo is below 50% HP, increases its Healing Bonus by 40%.
+Increases this Kibo's ATK by 8% and HP by 2%.
 
-> While this Kibo is below 50% HP, increases its Healing Bonus by 40%.
+> Increases this Kibo's ATK by 8% and HP by 2%.
+
+**Stat bonus**
+
+- **PER_ATK +8%** (攻击_百分比) — `skillsub_attrup` `1001#800`
+- **PER_MAXHP +2%** (生命上限_百分比) — `skillsub_attrup` `1005#200`
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 
-- **Trigger** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Heal - Critical Healing III — When own HP is below 50%, healing effect increases by 30%*
-  - chance roll: formula 211 `IF(self.CURRENT_HEALTH/self.MAXHP[0]<Z/10000,1,0)` → `IF(self.CURRENT_HEALTH/self.MAXHP[0]<5000/10000,1,0)`
-  - then applies element `532097002`: **SHOOT_HEALUP flat +** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): When own HP is below 50%, healing effect increases by 30%*
+- **WDM_TAG_HEAVYATTACK set to** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Break III — Toughness Break +15%*
 
-  duration: -1 (as stored)
+  duration: -1 (as stored) · amount: 1500
 
   <details><summary>raw data</summary>
 
-  element `532097001` (ConfigTTriggerElementParams) · maxCount -1, combineType Cover, combineNumber 1, elementType TriggerElement
-
-  </details>
-
-- **SHOOT_HEALUP flat +** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): When own HP is below 50%, healing effect increases by 30%*
-
-  duration: 1.2 s · amount: 4000
-
-  <details><summary>raw data</summary>
-
-  element `532097002` (ConfigTChangePropertyElementParams) · maxCount 99999999, time 1200, combineType Cover, combineNumber 1, attributeID SHOOT_HEALUP, calculateType Extra, elementType ChangePropertyElement
+  element `533057001` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, attributeID WDM_TAG_HEAVYATTACK, elementType ChangePropertyElement
 
   amount: formula 5 `A`
-
-  Lv1: valueParam `1#4000\|2#0`
 
   </details>
 
 ## Kibo that list it
 
-- [Camereus](../kibo/Camereus.md) — innate factor pool
-- [Graintarg](../kibo/Graintarg.md) — innate factor pool
-- [Grainy](../kibo/Grainy.md) — innate factor pool
-- [Grenard](../kibo/Grenard.md) — innate factor pool
-- [Homiro](../kibo/Homiro.md) — innate factor pool
-- [Rainel](../kibo/Rainel.md) — innate factor pool
-- [Rainy](../kibo/Rainy.md) — innate factor pool
-- [Tidalest](../kibo/Tidalest.md) — innate factor pool
-- [Tsulief](../kibo/Tsulief.md) — innate factor pool
-- [Tsumo](../kibo/Tsumo.md) — innate factor pool
-- [Tsurnefi](../kibo/Tsurnefi.md) — innate factor pool
-- [Tweech](../kibo/Tweech.md) — innate factor pool
-- [Vindest](../kibo/Vindest.md) — innate factor pool
-- [Woodel](../kibo/Woodel.md) — innate factor pool
-- [Woody](../kibo/Woody.md) — innate factor pool
+- [Beaflow](../kibo/Beaflow.md) — recommended
+- [Beaver](../kibo/Beaver.md) — recommended
+- [Bluda](../kibo/Bluda.md) — recommended
+- [Blue Signa](../kibo/Blue_Signa.md) — recommended
+- [Bromol](../kibo/Bromol.md) — recommended
+- [Bron](../kibo/Bron.md) — recommended
+- [Chofuko](../kibo/Chofuko.md) — recommended
+- [Fireraga](../kibo/Fireraga.md) — recommended
+- [Flame Raga](../kibo/Flame_Raga.md) — recommended
+- [Grinmask](../kibo/Grinmask.md) — recommended
+- [Gusthawk](../kibo/Gusthawk.md) — recommended
+- [Hawkle](../kibo/Hawkle.md) — recommended
+- [Heavylo](../kibo/Heavylo.md) — recommended
+- [Hellmask](../kibo/Hellmask.md) — recommended
+- [Master Beaver](../kibo/Master_Beaver.md) — recommended
+- [Pamora](../kibo/Pamora.md) — recommended
+- [Ponylo](../kibo/Ponylo.md) — recommended
+- [Sharbit](../kibo/Sharbit.md) — recommended
+- [Skyhawk](../kibo/Skyhawk.md) — recommended
+- [Snowbow](../kibo/Snowbow.md) — recommended
+- [Snowmy](../kibo/Snowmy.md) — recommended
+- [Wrathmask](../kibo/Wrathmask.md) — recommended
+- [Yellow Albi](../kibo/Yellow_Albi.md) — recommended
+- [Yellowda](../kibo/Yellowda.md) — recommended

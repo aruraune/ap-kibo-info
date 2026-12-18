@@ -12,8 +12,8 @@ JP 光元素の達人 · group `200509` · job [Element](../farm/README.md#eleme
 
 ## Kibo with this talent
 
+- [Boltantis](../kibo/Boltantis.md#farm-jobs) — I–III
 - [Electrily](../kibo/Electrily.md#farm-jobs) — I–III
-- [Electrocutter](../kibo/Electrocutter.md#farm-jobs) — I–III
 - [Royle](../kibo/Royle.md#farm-jobs) — I–III
 - [Yellow Albi](../kibo/Yellow_Albi.md#farm-jobs) — I–III
 - [Yellowda](../kibo/Yellowda.md#farm-jobs) — I–III

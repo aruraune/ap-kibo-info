@@ -54,8 +54,8 @@ Home talents for this job: [Logging Intuition](../home-talents/Logging_Intuition
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|
+| <img src="../img/kibo/500070.png" width="64" alt=""> | [Boltantis](../kibo/Boltantis.md) | 10–70 |
 | <img src="../img/kibo/500069.png" width="64" alt=""> | [Electrily](../kibo/Electrily.md) | 10–70 |
-| <img src="../img/kibo/500070.png" width="64" alt=""> | [Electrocutter](../kibo/Electrocutter.md) | 10–70 |
 | <img src="../img/kibo/500082.png" width="64" alt=""> | [Striyak](../kibo/Striyak.md) | 45–65 |
 | <img src="../img/kibo/500137.png" width="64" alt=""> | [Bromol](../kibo/Bromol.md) | 40–60 |
 | <img src="../img/kibo/500135.png" width="64" alt=""> | [Bron](../kibo/Bron.md) | 40–60 |
@@ -78,8 +78,8 @@ Home talents for this job: [Dark Element Master](../home-talents/Dark_Element_Ma
 |---|---|---|
 | <img src="../img/kibo/500097.png" width="64" alt=""> | [Seadro](../kibo/Seadro.md) | 50–70 |
 | <img src="../img/kibo/500098.png" width="64" alt=""> | [Searock](../kibo/Searock.md) | 50–70 |
+| <img src="../img/kibo/500070.png" width="64" alt=""> | [Boltantis](../kibo/Boltantis.md) | 10–70 |
 | <img src="../img/kibo/500069.png" width="64" alt=""> | [Electrily](../kibo/Electrily.md) | 10–70 |
-| <img src="../img/kibo/500070.png" width="64" alt=""> | [Electrocutter](../kibo/Electrocutter.md) | 10–70 |
 | <img src="../img/kibo/500319.png" width="64" alt=""> | [Grinmask](../kibo/Grinmask.md) | 10–70 |
 | <img src="../img/kibo/500321.png" width="64" alt=""> | [Hellmask](../kibo/Hellmask.md) | 10–70 |
 | <img src="../img/kibo/500871.png" width="64" alt=""> | [Jadeion](../kibo/Jadeion.md) | 10–70 |
@@ -98,7 +98,7 @@ Home talents for this job: [Farming Pioneer](../home-talents/Farming_Pioneer.md)
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | starting score |
 |---|---|---|
-| <img src="../img/kibo/500026.png" width="64" alt=""> | [Azudran](../kibo/Azudran.md) | 10–70 |
+| <img src="../img/kibo/500026.png" width="64" alt=""> | [Drazure](../kibo/Drazure.md) | 10–70 |
 | <img src="../img/kibo/500111.png" width="64" alt=""> | [Lazaduna](../kibo/Lazaduna.md) | 10–70 |
 | <img src="../img/kibo/500110.png" width="64" alt=""> | [Lazulin](../kibo/Lazulin.md) | 10–70 |
 | <img src="../img/kibo/500518.png" width="64" alt=""> | [Foley](../kibo/Foley.md) | 45–65 |
@@ -122,7 +122,7 @@ Home talents for this job: [Watering Pioneer](../home-talents/Watering_Pioneer.m
 |---|---|---|
 | <img src="../img/kibo/500097.png" width="64" alt=""> | [Seadro](../kibo/Seadro.md) | 50–70 |
 | <img src="../img/kibo/500098.png" width="64" alt=""> | [Searock](../kibo/Searock.md) | 50–70 |
-| <img src="../img/kibo/500026.png" width="64" alt=""> | [Azudran](../kibo/Azudran.md) | 10–70 |
+| <img src="../img/kibo/500026.png" width="64" alt=""> | [Drazure](../kibo/Drazure.md) | 10–70 |
 | <img src="../img/kibo/500871.png" width="64" alt=""> | [Jadeion](../kibo/Jadeion.md) | 10–70 |
 | <img src="../img/kibo/500111.png" width="64" alt=""> | [Lazaduna](../kibo/Lazaduna.md) | 10–70 |
 | <img src="../img/kibo/500110.png" width="64" alt=""> | [Lazulin](../kibo/Lazulin.md) | 10–70 |

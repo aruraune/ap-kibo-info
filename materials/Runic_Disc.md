@@ -19,6 +19,7 @@ JP 秘文の円盤 · item `302025`
 | <img src="../img/kibo/500518.png" width="64" alt=""> | [Foley](../kibo/Foley.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500124.png" width="64" alt=""> | [Fulief](../kibo/Fulief.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500125.png" width="64" alt=""> | [Furnefi](../kibo/Furnefi.md#ranch-materials) | 1 | 12 min | 5 |
+| <img src="../img/kibo/500639.png" width="64" alt=""> | [Goldleaf Oni](../kibo/Goldleaf_Oni.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500044.png" width="64" alt=""> | [Halcy](../kibo/Halcy.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500321.png" width="64" alt=""> | [Hellmask](../kibo/Hellmask.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500558.png" width="64" alt=""> | [Inkchalk Haunt](../kibo/Inkchalk_Haunt.md#ranch-materials) | 1 | 12 min | 5 |
@@ -35,10 +36,10 @@ JP 秘文の円盤 · item `302025`
 | <img src="../img/kibo/500080.png" width="64" alt=""> | [Snowmy](../kibo/Snowmy.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500367.png" width="64" alt=""> | [Speekle](../kibo/Speekle.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500180.png" width="64" alt=""> | [Titterbat](../kibo/Titterbat.md#ranch-materials) | 1 | 12 min | 5 |
-| <img src="../img/kibo/500047.png" width="64" alt=""> | [Tsulief](../kibo/Tsulief.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500048.png" width="64" alt=""> | [Tsurnefi](../kibo/Tsurnefi.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500360.png" width="64" alt=""> | [Vespervamp](../kibo/Vespervamp.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500358.png" width="64" alt=""> | [Whoappo](../kibo/Whoappo.md#ranch-materials) | 1 | 12 min | 5 |
+| <img src="../img/kibo/500047.png" width="64" alt=""> | [Wood Petals](../kibo/Wood_Petals.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500320.png" width="64" alt=""> | [Wrathmask](../kibo/Wrathmask.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500573.png" width="64" alt=""> | [Batty](../kibo/Batty.md#ranch-materials) | 1 | 18 min | 3.33 |
 | <img src="../img/kibo/500750.png" width="64" alt=""> | [Big Chalky & Inky](../kibo/Big_Chalky__Inky.md#ranch-materials) | 1 | 18 min | 3.33 |

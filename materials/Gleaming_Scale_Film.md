@@ -26,7 +26,7 @@ JP 鱗光の薄膜 · item `302021` · rarity 2
 | <img src="../img/kibo/500294.png" width="64" alt=""> | [Rageshark](../kibo/Rageshark.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500052.png" width="64" alt=""> | [Senzaro](../kibo/Senzaro.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500068.png" width="64" alt=""> | [Staray](../kibo/Staray.md#ranch-materials) | 1 | 12 min | 5 |
-| <img src="../img/kibo/500206.png" width="64" alt=""> | [Trango](../kibo/Trango.md#ranch-materials) | 1 | 12 min | 5 |
+| <img src="../img/kibo/500206.png" width="64" alt=""> | [Towtow](../kibo/Towtow.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500041.png" width="64" alt=""> | [Trimanda](../kibo/Trimanda.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500066.png" width="64" alt=""> | [Airay](../kibo/Airay.md#ranch-materials) | 1 | 18 min | 3.33 |
 | <img src="../img/kibo/500040.png" width="64" alt=""> | [Airo](../kibo/Airo.md#ranch-materials) | 1 | 18 min | 3.33 |

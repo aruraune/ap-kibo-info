@@ -54,6 +54,7 @@ Increases this Kibo's Fire DMG by 20%.
 - [Flamme](../kibo/Flamme.md) — recommended
 - [Flammy](../kibo/Flammy.md) — recommended
 - [Flamoo](../kibo/Flamoo.md) — recommended
+- [Goldleaf Oni](../kibo/Goldleaf_Oni.md) — recommended
 - [Grago](../kibo/Grago.md) — recommended
 - [Grinmask](../kibo/Grinmask.md) — recommended
 - [Hellmask](../kibo/Hellmask.md) — recommended

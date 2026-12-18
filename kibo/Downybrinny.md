@@ -398,7 +398,7 @@ Summons spears of light above the enemy and turns them into a whirlwind of light
   |---|---|---|
   | 1 | none | 6% of current ATK[0] of self |
   | 2 | none | 7.2% of current ATK[0] of self |
-  | 3 | none | 8.9% of current ATK[0] of self |
+  | 3 | none | 9% of current ATK[0] of self |
   | 4 | none | 10.7% of current ATK[0] of self |
   | 5 | none | 11.9% of current ATK[0] of self |
 
@@ -412,7 +412,7 @@ Summons spears of light above the enemy and turns them into a whirlwind of light
 
   Lv2: valueParam `1#720\|2#0\|3#0\|7#10000`
 
-  Lv3: valueParam `1#890\|2#0\|3#0\|7#10000`
+  Lv3: valueParam `1#900\|2#0\|3#0\|7#10000`
 
   Lv4: valueParam `1#1070\|2#0\|3#0\|7#10000`
 
@@ -722,9 +722,9 @@ Deals 14% more DMG to Dark enemies.
 - Recommended: [Formidable I](../factors/Formidable_I.md) (`533034`)
 - Recommended: [Formidable II](../factors/Formidable_II.md) (`533035`)
 - Recommended: [Formidable III](../factors/Formidable_III.md) (`533036`)
-- Recommended: [Gentle I](../factors/Gentle_I_533082.md) (`533082`)
-- Recommended: [Gentle II](../factors/Gentle_II_533083.md) (`533083`)
-- Recommended: [Gentle III](../factors/Gentle_III_533084.md) (`533084`)
+- Recommended: [Good-natured I](../factors/Good-natured_I.md) (`533082`)
+- Recommended: [Good-natured II](../factors/Good-natured_II.md) (`533083`)
+- Recommended: [Good-natured III](../factors/Good-natured_III.md) (`533084`)
 - Recommended: [Vigorous I](../factors/Vigorous_I.md) (`533085`)
 - Recommended: [Vigorous II](../factors/Vigorous_II.md) (`533086`)
 - Recommended: [Vigorous III](../factors/Vigorous_III.md) (`533087`)

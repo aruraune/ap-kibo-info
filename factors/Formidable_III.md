@@ -39,13 +39,13 @@ Increases this Kibo's ATK by 14.3%.
 - [Airo](../kibo/Airo.md) — recommended
 - [Autamit](../kibo/Autamit.md) — recommended
 - [Azaley](../kibo/Azaley.md) — recommended
-- [Azudran](../kibo/Azudran.md) — recommended
 - [Ballmou](../kibo/Ballmou.md) — recommended
 - [Batty](../kibo/Batty.md) — recommended
 - [Big Chalky & Inky](../kibo/Big_Chalky__Inky.md) — recommended
 - [Birdling](../kibo/Birdling.md) — recommended
 - [Birdling](../kibo/Birdling_500297.md) — recommended
 - [Boaraga](../kibo/Boaraga.md) — recommended
+- [Boltantis](../kibo/Boltantis.md) — recommended
 - [Breios](../kibo/Breios.md) — recommended
 - [Browdy](../kibo/Browdy.md) — recommended
 - [Cabbird](../kibo/Cabbird.md) — recommended
@@ -59,10 +59,10 @@ Increases this Kibo's ATK by 14.3%.
 - [Drablaze](../kibo/Drablaze.md) — recommended
 - [Draforg](../kibo/Draforg.md) — recommended
 - [Draphy](../kibo/Draphy.md) — recommended
+- [Drazure](../kibo/Drazure.md) — recommended
 - [Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) — recommended
 - [Drogeco](../kibo/Drogeco.md) — recommended
 - [Dur](../kibo/Dur.md) — recommended
-- [Electrocutter](../kibo/Electrocutter.md) — recommended
 - [Fearclaw](../kibo/Fearclaw.md) — recommended
 - [Fifi](../kibo/Fifi.md) — recommended
 - [Firebull](../kibo/Firebull.md) — recommended
@@ -81,6 +81,7 @@ Increases this Kibo's ATK by 14.3%.
 - [Garlicbird](../kibo/Garlicbird.md) — recommended
 - [Garlicfluff](../kibo/Garlicfluff.md) — recommended
 - [Giganshaula](../kibo/Giganshaula.md) — recommended
+- [Goldleaf Oni](../kibo/Goldleaf_Oni.md) — recommended
 - [Graintarg](../kibo/Graintarg.md) — recommended
 - [Grainy](../kibo/Grainy.md) — recommended
 - [Great Wolf Ur](../kibo/Great_Wolf_Ur.md) — recommended

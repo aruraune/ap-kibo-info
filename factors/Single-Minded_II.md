@@ -38,13 +38,13 @@ Increases this Kibo's EX Power by 200.
 - [Airay](../kibo/Airay.md) — recommended
 - [Ballmou](../kibo/Ballmou.md) — recommended
 - [Boaraga](../kibo/Boaraga.md) — recommended
+- [Boltantis](../kibo/Boltantis.md) — recommended
 - [Breios](../kibo/Breios.md) — recommended
 - [Chonoko](../kibo/Chonoko.md) — recommended
 - [Drablaze](../kibo/Drablaze.md) — recommended
 - [Draforg](../kibo/Draforg.md) — recommended
 - [Draphy](../kibo/Draphy.md) — recommended
 - [Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) — recommended
-- [Electrocutter](../kibo/Electrocutter.md) — recommended
 - [Fearclaw](../kibo/Fearclaw.md) — recommended
 - [Fifi](../kibo/Fifi.md) — recommended
 - [Firel](../kibo/Firel.md) — recommended

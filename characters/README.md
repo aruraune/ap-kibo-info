@@ -15,6 +15,7 @@
 | <img src="../img/char/108002.png" width="64" alt=""> | [Luruka](Luruka.md) | ルルカ | Water | 4 |
 | <img src="../img/char/199008.png" width="64" alt=""> | [Maple](Maple.md) | メイプル | Light | 3 |
 | <img src="../img/char/107002.png" width="64" alt=""> | [Metsa](Metsa.md) | メーツァ | Wood | 4 |
+| <img src="../img/char/104001.png" width="64" alt=""> | [Minamoto Chiyo](Minamoto_Chiyo.md) | 源千代 | Dark | 4 |
 | <img src="../img/char/108003.png" width="64" alt=""> | [Mitty](Mitty.md) | ミィティ | Lightning | 3 |
 | <img src="../img/char/109001.png" width="64" alt=""> | [Morwyn](Morwyn.md) | モーレン | Lightning | 4 |
 | <img src="../img/char/101008.png" width="64" alt=""> | [Peipei](Peipei.md) | ペイペイ | Earth | 4 |

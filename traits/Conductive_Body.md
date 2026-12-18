@@ -31,5 +31,5 @@ Increases Lightning DMG dealt by Lightning allies by 14%.
 
 ## Kibo with this trait
 
+- [Boltantis](../kibo/Boltantis.md) — fixed trait
 - [Electrily](../kibo/Electrily.md) — fixed trait
-- [Electrocutter](../kibo/Electrocutter.md) — fixed trait

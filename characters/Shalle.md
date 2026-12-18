@@ -20,7 +20,7 @@ Exclusive Kibo: [Royle](../kibo/Royle.md)
 
 id `10900201` · JP 流水穿 · internal 夏儿 - 普通攻击
 
-[Normal Attack] Performs a combo of up to 6 hits, dealing up to {0} of ATK as Water DMG to enemies. The 6th hit grants "Valor" for 8s. On hit, gains 1 Water Mark. While "Valor" is active, increases own Stagger RES.  [Charged Attack] Builds up power and lunges, dealing {1} of ATK as Light DMG to enemies. When the lunge ends, deals additional {2} of ATK as Light DMG. Charging to full while "Valor" is active changes the attack to Charged Attack Form 2, throwing the spear to deal {3} of ATK as Light DMG and removing "Valor". With 2 Water Mark or 2 Light Mark within 8s of using a Star Echo Skill or Star Apex Ultimate, spear throw DMG increases by {4}. Using a Normal Attack afterward starts from the 5th hit. Switching the active character does not interrupt this skill.  [Dash Attack] Deals {5} of ATK as Water DMG.  [Jump Attack] Deals {6} of ATK as Light DMG.
+[Normal Attack] Performs a combo of up to 6 hits, dealing up to {0} of ATK as Water DMG to enemies. The 6th hit grants "Valor" for 8s. On hit, gains 1 Water Mark. While "Valor" is active, increases own Stagger RES.  [Charged Attack] Builds up power and lunges, dealing {1} of ATK as Light DMG to enemies. When the lunge ends, deals additional {2} of ATK as Light DMG. Charging to full while "Valor" is active changes the attack to Charged Attack Form 2, throwing the spear to deal {3} of ATK as Light DMG and removing "Valor". With 2 Water Marks or 2 Light Marks, spear throw DMG increases by {4}. This bonus becomes {5} within 8s of using a Star Echo Skill or Star Apex Ultimate. Press Attack shortly after throwing the spear to chain into the 5th Normal Attack hit. Switching the active character does not interrupt this skill.  [Dash Attack] Deals {6} of ATK as Water DMG.  [Jump Attack] Deals {7} of ATK as Light DMG.
 
 *A strong will can pierce even stone.*
 
@@ -279,6 +279,30 @@ id `10900212` · JP 旋光 · internal 夏儿 - 技能
 
   </details>
 
+- **Buff** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Passive 1: minor skill hits increase ATK by 15% — Passive effect 1: buff marker*
+
+  duration: 16 s (all levels)
+
+  <details><summary>raw data</summary>
+
+  element `109002181` (ConfigTBuffElementParams) · time 16000, combineType Cover, combineNumber -1, elementType BuffElement
+
+  </details>
+
+- **ATK +%** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Increase physical ATK by 20% — Attribute change base*
+
+  duration: -1 (as stored) · amount: 20% (all levels)
+
+  <details><summary>raw data</summary>
+
+  element `109002182` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
+
+  amount: formula 3 `A/10000`
+
+  </details>
+
 - **Damage** · re-apply: coexist (共存)
   *Developer note (machine-translated): Skill hit8~11 — Attack 1st hit*
 
@@ -326,30 +350,6 @@ id `10900212` · JP 旋光 · internal 夏儿 - 技能
   Lv11: valueParam `1#8000\|7#10000`
 
   Lv12: valueParam `1#8400\|7#10000`
-
-  </details>
-
-- **Buff** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Passive 1: minor skill hits increase ATK by 15% — Passive effect 1: buff marker*
-
-  duration: 16 s (all levels)
-
-  <details><summary>raw data</summary>
-
-  element `109002181` (ConfigTBuffElementParams) · time 16000, combineType Cover, combineNumber -1, elementType BuffElement
-
-  </details>
-
-- **ATK +%** · re-apply: overwrite (覆盖)
-  *Developer note (machine-translated): Increase physical ATK by 20% — Attribute change base*
-
-  duration: -1 (as stored) · amount: 20% (all levels)
-
-  <details><summary>raw data</summary>
-
-  element `109002182` (ConfigTChangePropertyElementParams) · time -1, combineType Cover, combineNumber -1, attributeID ATK, calculateType Percentage, elementType ChangePropertyElement
-
-  amount: formula 3 `A/10000`
 
   </details>
 

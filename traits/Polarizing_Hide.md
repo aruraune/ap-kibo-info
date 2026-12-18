@@ -31,4 +31,4 @@ Increases all allies' Light EX DMG by 22%.
 
 ## Kibo with this trait
 
-- [Trango](../kibo/Trango.md) — fixed trait
+- [Towtow](../kibo/Towtow.md) — fixed trait

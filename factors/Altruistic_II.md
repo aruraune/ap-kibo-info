@@ -53,5 +53,5 @@ When this Kibo uses its Kibo Special Skill, restores 1.5% of all allies' respect
 - [Picarin](../kibo/Picarin.md) — innate factor pool
 - [Popoty](../kibo/Popoty.md) — innate factor pool
 - [Speekle](../kibo/Speekle.md) — innate factor pool
-- [Trango](../kibo/Trango.md) — innate factor pool
+- [Towtow](../kibo/Towtow.md) — innate factor pool
 - [Whoappo](../kibo/Whoappo.md) — innate factor pool

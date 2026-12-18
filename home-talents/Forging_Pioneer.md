@@ -21,6 +21,7 @@ JP 鍛造パイオニア · group `800801` · job [Smithing](../farm/README.md#s
 - [Draforg](../kibo/Draforg.md#farm-jobs) — I–III
 - [Draphy](../kibo/Draphy.md#farm-jobs) — I–III
 - [Fearclaw](../kibo/Fearclaw.md#farm-jobs) — I–III
+- [Goldleaf Oni](../kibo/Goldleaf_Oni.md#farm-jobs) — I–III
 - [Grinmask](../kibo/Grinmask.md#farm-jobs) — I–III
 - [Gururu](../kibo/Gururu.md#farm-jobs) — I–III
 - [Hellmask](../kibo/Hellmask.md#farm-jobs) — I–III

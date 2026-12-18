@@ -14,8 +14,8 @@ JP 在りし日の抜け殻 · item `302022` · rarity 2
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | per drop | every | per hour |
 |---|---|---|---|---|
+| <img src="../img/kibo/500070.png" width="64" alt=""> | [Boltantis](../kibo/Boltantis.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500140.png" width="64" alt=""> | [Crimzol](../kibo/Crimzol.md#ranch-materials) | 1 | 12 min | 5 |
-| <img src="../img/kibo/500070.png" width="64" alt=""> | [Electrocutter](../kibo/Electrocutter.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500096.png" width="64" alt=""> | [Folrog](../kibo/Folrog.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500369.png" width="64" alt=""> | [Froglee](../kibo/Froglee.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500370.png" width="64" alt=""> | [Frogremi](../kibo/Frogremi.md#ranch-materials) | 1 | 12 min | 5 |

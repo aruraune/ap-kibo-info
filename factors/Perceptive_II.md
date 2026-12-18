@@ -39,7 +39,6 @@ Increases this Kibo's CRIT Rate by 4.5% and CRIT DMG by 12.5%.
 - [Airo](../kibo/Airo.md) — recommended
 - [Autamit](../kibo/Autamit.md) — recommended
 - [Azaley](../kibo/Azaley.md) — recommended
-- [Azudran](../kibo/Azudran.md) — recommended
 - [Batty](../kibo/Batty.md) — recommended
 - [Birdling](../kibo/Birdling.md) — recommended
 - [Birdling](../kibo/Birdling_500297.md) — recommended
@@ -48,6 +47,7 @@ Increases this Kibo's CRIT Rate by 4.5% and CRIT DMG by 12.5%.
 - [Chiko](../kibo/Chiko.md) — recommended
 - [Corovulpe](../kibo/Corovulpe.md) — recommended
 - [Downybrinny](../kibo/Downybrinny.md) — recommended
+- [Drazure](../kibo/Drazure.md) — recommended
 - [Dur](../kibo/Dur.md) — recommended
 - [Flammy](../kibo/Flammy.md) — recommended
 - [Floratail](../kibo/Floratail.md) — recommended

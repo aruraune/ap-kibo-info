@@ -139,7 +139,7 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 
 ## Kibo with this trait
 
-- [Camereus](../kibo/Camereus.md) — fixed trait
+- [Folimelus](../kibo/Folimelus.md) — fixed trait
 - [Gadori](../kibo/Gadori.md) — fixed trait
 - [Gayak](../kibo/Gayak.md) — fixed trait
 - [Kikugi](../kibo/Kikugi.md) — fixed trait

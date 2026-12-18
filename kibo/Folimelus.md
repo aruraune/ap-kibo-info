@@ -1,14 +1,14 @@
-# Camereus
+# Folimelus
 
-<img src="../img/kibo/500035.png" width="256" alt="Camereus">
+<img src="../img/kibo/500035.png" width="256" alt="Folimelus">
 
 JP カメレウス · id `500035` · element Wood · tier 2 · race Common · role Support
 
-Variant name: Variant Camereus
+Variant name: Variant Folimelus
 
 > A large herbivorous Kibo found in many habitats. It moves slowly, dislikes conflict, and gets along with other Kibo. It's so gentle that most creatures pay it no more mind than the scenery.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Camereus.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Folimelus.md)
 
 ## Farm jobs
 
@@ -351,7 +351,7 @@ Fires a barrage of seeds into the area ahead, dealing Wood DMG to enemies.
 
 ## Co-op Attack
 
-### Camereus's Crushing Strike — Co-op Attack
+### Folimelus's Crushing Strike — Co-op Attack
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
@@ -709,9 +709,9 @@ This Kibo takes 6% more Fire and Lightning DMG and 20% less DMG from other eleme
 - Innate factor pool: [Persistent I](../factors/Persistent_I.md) (`532092`)
 - Innate factor pool: [Persistent II](../factors/Persistent_II.md) (`532093`)
 - Innate factor pool: [Persistent III](../factors/Persistent_III.md) (`532094`)
-- Innate factor pool: [Indomitable I](../factors/Indomitable_I.md) (`532095`)
-- Innate factor pool: [Indomitable II](../factors/Indomitable_II.md) (`532096`)
-- Innate factor pool: [Indomitable III](../factors/Indomitable_III.md) (`532097`)
+- Innate factor pool: [Unbending I](../factors/Unbending_I.md) (`532095`)
+- Innate factor pool: [Unbending II](../factors/Unbending_II.md) (`532096`)
+- Innate factor pool: [Unbending III](../factors/Unbending_III.md) (`532097`)
 - Recommended: [Healthy I](../factors/Healthy_I.md) (`533058`)
 - Recommended: [Healthy II](../factors/Healthy_II.md) (`533059`)
 - Recommended: [Healthy III](../factors/Healthy_III.md) (`533060`)

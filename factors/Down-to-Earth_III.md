@@ -21,10 +21,10 @@ Increases this Kibo's HP by 1000.
 ## Kibo that list it
 
 - [Amalteia](../kibo/Amalteia.md) — recommended
-- [Camereus](../kibo/Camereus.md) — recommended
 - [Clodime](../kibo/Clodime.md) — recommended
 - [Crimzol](../kibo/Crimzol.md) — recommended
 - [Fiar](../kibo/Fiar.md) — recommended
+- [Folimelus](../kibo/Folimelus.md) — recommended
 - [Froglee](../kibo/Froglee.md) — recommended
 - [Frogremi](../kibo/Frogremi.md) — recommended
 - [Granzalos](../kibo/Granzalos.md) — recommended
@@ -42,9 +42,9 @@ Increases this Kibo's HP by 1000.
 - [Senzaro](../kibo/Senzaro.md) — recommended
 - [Speekle](../kibo/Speekle.md) — recommended
 - [Tidalest](../kibo/Tidalest.md) — recommended
-- [Trango](../kibo/Trango.md) — recommended
-- [Tsulief](../kibo/Tsulief.md) — recommended
+- [Towtow](../kibo/Towtow.md) — recommended
 - [Tsumo](../kibo/Tsumo.md) — recommended
 - [Tsurnefi](../kibo/Tsurnefi.md) — recommended
 - [Tweech](../kibo/Tweech.md) — recommended
 - [Whoappo](../kibo/Whoappo.md) — recommended
+- [Wood Petals](../kibo/Wood_Petals.md) — recommended

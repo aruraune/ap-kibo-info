@@ -21,9 +21,9 @@ Traits are fixed per Kibo (no Kibo has a random trait list in this build).
 | [Charge-Storing Core](Charge-Storing_Core.md) | `5101516` | Larappo, Larati |
 | [Charged Burn](Charged_Burn.md) | `520168` | Maelshark, Puffershark, Rageshark |
 | [Clever and Cute](Clever_and_Cute.md) | `5101514` | Foley, Lindy, Phantomfly, Sharbit, Snowbow, Snowmy, Tangtang, Udda |
-| [Conductive Body](Conductive_Body.md) | `5101303` | Electrily, Electrocutter |
+| [Conductive Body](Conductive_Body.md) | `5101303` | Boltantis, Electrily |
 | [Darkflame Erosion](Darkflame_Erosion.md) | `5101609` | Grinmask, Hellmask, Wrathmask |
-| [Dragon Bloodline](Dragon_Bloodline.md) | `5101201` | Azudran, Drablaze, Draforg, Draphy, Jadeion, Lazaduna, Lazulin |
+| [Dragon Bloodline](Dragon_Bloodline.md) | `5101201` | Drablaze, Draforg, Draphy, Drazure, Jadeion, Lazaduna, Lazulin |
 | [Dragonfire](Dragonfire.md) | `520169` | Drablaze, Draforg, Draphy, Seaclid |
 | [Elemental Affinity](Elemental_Affinity.md) | `5101103` | Radiva, Rafau, Sharbit |
 | [Elemental Horns](Elemental_Horns.md) | `5101221` | Boaraga, Breios, Bunbun, Chonoko, Firebull, Flamme, Flamoo, Igneep, King Raga, Raithump, Striyak, Taurick |
@@ -55,16 +55,16 @@ Traits are fixed per Kibo (no Kibo has a random trait list in this build).
 | [Lord of the Skies](Lord_of_the_Skies.md) | `5101617` | Griffa, Griffon, Wingriff |
 | [Luxurious Fur](Luxurious_Fur.md) | `5101111` | Corovulpe, Floratail, Leafox, Reidos |
 | [Might of the Frost King](Might_of_the_Frost_King.md) | `5101643` | Jadeion |
-| [Mind's Eye](Minds_Eye.md) | `5101316` | Autamit, Azudran, Scareclaw |
+| [Mind's Eye](Minds_Eye.md) | `5101316` | Autamit, Drazure, Goldleaf Oni, Scareclaw |
 | [Overflowing Edge](Overflowing_Edge.md) | `5101208` | Fearclaw, Nightmit |
 | [Passive Skill - Energy Recovery](Passive_Skill_-_Energy_Recovery.md) | `10900260` | Vivian's Griffon |
 | [Performer](Performer.md) | `5101313` | Froglee, Frogremi, Notepole |
-| [Photosynthetic Leaves](Photosynthetic_Leaves.md) | `5101401` | Krisha, Tsulief, Tsumo, Tsurnefi |
+| [Photosynthetic Leaves](Photosynthetic_Leaves.md) | `5101401` | Krisha, Tsumo, Tsurnefi, Wood Petals |
 | [Plant Toxin](Plant_Toxin.md) | `5101515` | Garlicbird, Garlicfluff |
-| [Polarizing Hide](Polarizing_Hide.md) | `5101311` | Trango |
+| [Polarizing Hide](Polarizing_Hide.md) | `5101311` | Towtow |
 | [Popping Sweetness](Popping_Sweetness.md) | `520201` | Downybrinny |
 | [Pure of Heart](Pure_of_Heart.md) | `536018` | Abby |
-| [Quick Charge](Quick_Charge.md) | `5101620` | Electrocutter |
+| [Quick Charge](Quick_Charge.md) | `5101620` | Boltantis |
 | [Rending Claws](Rending_Claws.md) | `5101204` | Azaley, Maefon, Maewolf, Nyahoo, Owlnighter, Shwoof |
 | [Reverse Conversion](Reverse_Conversion.md) | `5101314` | Mimic |
 | [Rise of the Great Wolf](Rise_of_the_Great_Wolf.md) | `5101639` | Great Wolf Ur |
@@ -76,7 +76,7 @@ Traits are fixed per Kibo (no Kibo has a random trait list in this build).
 | [Starlight](Starlight_520173.md) | `520173` | Starmy |
 | [Starlight](Starlight_520181.md) | `520181` | Starmy of the Falling Light |
 | [Steel Tail](Steel_Tail.md) | `5101206` | Gurumonk, Homey, Kukulk, Waokey |
-| [Thick Fur](Thick_Fur.md) | `5101105` | Camereus, Gadori, Gayak, Kikugi |
+| [Thick Fur](Thick_Fur.md) | `5101105` | Folimelus, Gadori, Gayak, Kikugi |
 | [Thick-Leaf Plant](Thick-Leaf_Plant.md) | `5101219` | Birdling, Cabbird |
 | [Trait](Trait.md) | `51020068` | Airay, Flyly, Staray |
 | [Trait](Trait_51020042.md) | `51020042` | Airo, Giganshaula, Trimanda |
@@ -84,7 +84,6 @@ Traits are fixed per Kibo (no Kibo has a random trait list in this build).
 | [Trait](Trait_51020364.md) | `51020364` | Amalteia |
 | [Trait](Trait_51020470.md) | `51020470` | Autamit, Scareclaw |
 | [Trait](Trait_5102168.md) | `5102168` | Azaley, Radiva, Rafau |
-| [Trait](Trait_51020026.md) | `51020026` | Azudran, Lazaduna, Lazulin |
 | [Trait](Trait_5102249.md) | `5102249` | Ballmou, Flufous, Frau |
 | [Trait](Trait_51020361.md) | `51020361` | Batty, Niybat, Shadiva, Vespervamp |
 | [Trait](Trait_51020263.md) | `51020263` | Beaflow, Beaver, Master Beaver |
@@ -92,10 +91,10 @@ Traits are fixed per Kibo (no Kibo has a random trait list in this build).
 | [Trait](Trait_51020024.md) | `51020024` | Birdling, Cabbird |
 | [Trait](Trait_51020187.md) | `51020187` | Bluda, Blue Signa |
 | [Trait](Trait_51020231.md) | `51020231` | Boaraga, Broken-Fang King-Raga, Bunbun, Chonoko, King Raga |
+| [Trait](Trait_51020070.md) | `51020070` | Boltantis, Electrily |
 | [Trait](Trait_51020039.md) | `51020039` | Breios, Flamme, Igneep |
 | [Trait](Trait_51020137.md) | `51020137` | Bromol, Bron |
 | [Trait](Trait_51020209.md) | `51020209` | Browdy, Foundy, Kinoka |
-| [Trait](Trait_51020035.md) | `51020035` | Camereus |
 | [Trait](Trait_51020181.md) | `51020181` | Cheeky, Cheshabat, Titterbat |
 | [Trait](Trait_5102256.md) | `5102256` | Chiko, Galtigar, Teaga |
 | [Trait](Trait_5102814.md) | `5102814` | Chofuko, Fireraga, Flame Raga |
@@ -107,10 +106,10 @@ Traits are fixed per Kibo (no Kibo has a random trait list in this build).
 | [Trait](Trait_51020766.md) | `51020766` | Drablaze |
 | [Trait](Trait_51020765.md) | `51020765` | Draforg |
 | [Trait](Trait_51020764.md) | `51020764` | Draphy |
+| [Trait](Trait_51020026.md) | `51020026` | Drazure, Lazaduna, Lazulin |
 | [Trait](Trait_51020611.md) | `51020611` | Dreambloom Nine-Tail |
 | [Trait](Trait_51020096.md) | `51020096` | Drogeco, Folrog |
 | [Trait](Trait_51020132.md) | `51020132` | Dur |
-| [Trait](Trait_51020070.md) | `51020070` | Electrily, Electrocutter |
 | [Trait](Trait_51020816.md) | `51020816` | Fearclaw, Nightmit |
 | [Trait](Trait_51020367.md) | `51020367` | Fiar, Picarin, Speekle |
 | [Trait](Trait_51020212.md) | `51020212` | Fidro, Firock |
@@ -118,16 +117,17 @@ Traits are fixed per Kibo (no Kibo has a random trait list in this build).
 | [Trait](Trait_51020246.md) | `51020246` | Firebull, Flamoo, Taurick |
 | [Trait](Trait_51020158.md) | `51020158` | Flammy, Melppo, Peachy, Scarleck |
 | [Trait](Trait_51020518.md) | `51020518` | Foley, Lindy, Udda |
+| [Trait](Trait_51020035.md) | `51020035` | Folimelus |
 | [Trait](Trait_51020370.md) | `51020370` | Froglee, Frogremi, Notepole |
 | [Trait](Trait_51020116.md) | `51020116` | Frozest, Icel, Icy |
 | [Trait](Trait_51020125.md) | `51020125` | Fulief, Fumo, Furnefi |
 | [Trait](Trait_51020134.md) | `51020134` | Gadori, Gayak, Kikugi |
 | [Trait](Trait_51020897.md) | `51020897` | Garlicbird, Garlicfluff |
+| [Trait](Trait_510200639.md) | `510200639` | Goldleaf Oni, Grinmask, Hellmask, Wrathmask |
 | [Trait](Trait_51020421.md) | `51020421` | Graintarg, Grainy, Grenard |
 | [Trait](Trait_51020053.md) | `51020053` | Granzalos, Roccolo, Senzaro |
 | [Trait](Trait_51020356.md) | `51020356` | Great Wolf Ur |
 | [Trait](Trait_51020056.md) | `51020056` | Griffa, Griffon, Heidi, Wingriff |
-| [Trait](Trait_510200639.md) | `510200639` | Grinmask, Hellmask, Wrathmask |
 | [Trait](Trait_5102131.md) | `5102131` | Gurumonk, Homey, Waokey |
 | [Trait](Trait_510200213.md) | `510200213` | Gururu |
 | [Trait](Trait_51020065.md) | `51020065` | Gusthawk, Hawkle, Skyhawk |
@@ -167,8 +167,8 @@ Traits are fixed per Kibo (no Kibo has a random trait list in this build).
 | [Trait](Trait_5102748.md) | `5102748` | Tangtang |
 | [Trait](Trait_51020128.md) | `51020128` | Tempest, Windel, Windy |
 | [Trait](Trait_51020175.md) | `51020175` | Thundel, Thundy, Voltest |
-| [Trait](Trait_51020206.md) | `51020206` | Trango |
-| [Trait](Trait_51020048.md) | `51020048` | Tsulief, Tsumo, Tsurnefi |
+| [Trait](Trait_51020206.md) | `51020206` | Towtow |
+| [Trait](Trait_51020048.md) | `51020048` | Tsumo, Tsurnefi, Wood Petals |
 | [Trait](Trait_51020259.md) | `51020259` | Tushan Xiaoyu |
 | [Trait](Trait_51020072.md) | `51020072` | Ur |
 | [Trait](Trait_51020149.md) | `51020149` | Vindest, Woodel, Woody |

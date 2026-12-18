@@ -1,8 +1,8 @@
-# Electrocutter — Kibo Arena
+# Boltantis — Kibo Arena
 
 JP エレキカッター · id `500070` · element Lightning, Light · tier 6 · race Unique, Molt · role Attack
 
-[← Electrocutter](../kibo/Electrocutter.md) · [arena index](README.md)
+[← Boltantis](../kibo/Boltantis.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 

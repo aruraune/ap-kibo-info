@@ -39,7 +39,6 @@ Increases this Kibo's DEF Penetration by 21%.
 - [Airo](../kibo/Airo.md) — shiny factor pool
 - [Autamit](../kibo/Autamit.md) — shiny factor pool
 - [Azaley](../kibo/Azaley.md) — shiny factor pool
-- [Azudran](../kibo/Azudran.md) — shiny factor pool
 - [Ballmou](../kibo/Ballmou.md) — shiny factor pool
 - [Batty](../kibo/Batty.md) — shiny factor pool
 - [Beaflow](../kibo/Beaflow.md) — shiny factor pool
@@ -48,6 +47,7 @@ Increases this Kibo's DEF Penetration by 21%.
 - [Birdling](../kibo/Birdling_500297.md) — shiny factor pool
 - [Bluda](../kibo/Bluda.md) — shiny factor pool
 - [Blue Signa](../kibo/Blue_Signa.md) — shiny factor pool
+- [Boltantis](../kibo/Boltantis.md) — shiny factor pool
 - [Breios](../kibo/Breios.md) — shiny factor pool
 - [Bromol](../kibo/Bromol.md) — shiny factor pool
 - [Bron](../kibo/Bron.md) — shiny factor pool
@@ -59,9 +59,9 @@ Increases this Kibo's DEF Penetration by 21%.
 - [Drablaze](../kibo/Drablaze.md) — shiny factor pool
 - [Draforg](../kibo/Draforg.md) — shiny factor pool
 - [Draphy](../kibo/Draphy.md) — shiny factor pool
+- [Drazure](../kibo/Drazure.md) — shiny factor pool
 - [Dur](../kibo/Dur.md) — shiny factor pool
 - [Electrily](../kibo/Electrily.md) — shiny factor pool
-- [Electrocutter](../kibo/Electrocutter.md) — shiny factor pool
 - [Fearclaw](../kibo/Fearclaw.md) — shiny factor pool
 - [Firebull](../kibo/Firebull.md) — shiny factor pool
 - [Fireraga](../kibo/Fireraga.md) — shiny factor pool

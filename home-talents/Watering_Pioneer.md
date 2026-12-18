@@ -14,12 +14,12 @@ JP 水やりパイオニア · group `100203` · job [Watering](../farm/README.m
 
 - [Airay](../kibo/Airay.md#farm-jobs) — I–III
 - [Amalteia](../kibo/Amalteia.md#farm-jobs) — I–III
-- [Azudran](../kibo/Azudran.md#farm-jobs) — I–III
 - [Beaflow](../kibo/Beaflow.md#farm-jobs) — I–III
 - [Beaver](../kibo/Beaver.md#farm-jobs) — I–III
 - [Bluda](../kibo/Bluda.md#farm-jobs) — I–III
 - [Blue Signa](../kibo/Blue_Signa.md#farm-jobs) — I–III
 - [Clodime](../kibo/Clodime.md#farm-jobs) — I–III
+- [Drazure](../kibo/Drazure.md#farm-jobs) — I–III
 - [Flyly](../kibo/Flyly.md#farm-jobs) — I–III
 - [Jadeion](../kibo/Jadeion.md#farm-jobs) — I–III
 - [Kaea](../kibo/Kaea.md#farm-jobs) — I–III

@@ -1221,7 +1221,7 @@ id `10101013` · JP 俗世の縁 · internal 涂山小玉_Skill1 必杀技
 
 id `10101021` · JP 仙風御さん · internal 入场
 
-[Starflash Switch] Triggers when entering the field. Deals {0} of ATK as Wind DMG to enemies. On hit, can spend 1 Wind Mark to deal EX DMG 1 time.  [Counter Attack] Deals {1} of ATK as Wind DMG. Gains 4 "Fate Binding Points" for every 1 hit.  [Perfect Parry] Guard against an attack and counter, dealing {2} of ATK as Wind DMG. On hit, gains up to 40 "Fate Binding Points" and can chain into the 3rd hit of a Normal Attack.
+[Starflash Switch] Triggers when entering the field. Deals {0} of ATK as Wind DMG to enemies. On hit, can spend 1 Wind Mark to deal EX DMG 1 time.  [Counter Attack] Deals {1} of ATK as Wind DMG. Gains 4 "Fate Binding Points" for every 1 hit. Hold Attack to chain into a Special Charged Attack, or an Enhanced Special Charged Attack if "Fate Binding" is active.  [Perfect Parry] Guard against an attack and counter, dealing {2} of ATK as Wind DMG. On hit, gains up to 40 "Fate Binding Points" and can chain into the 3rd hit of a Normal Attack.
 
 *The one who leaves stirs no dust, and who will return when the peach blossoms fall?*
 

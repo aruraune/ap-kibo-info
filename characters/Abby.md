@@ -436,67 +436,6 @@ id `10700313` · JP 餓竜のブレス · internal 阿比_庇护箭矢
 
   </details>
 
-- **Consume Pack** · re-apply: coexist (共存)
-  *Developer note (machine-translated): Ultimate Resonance Echo consumption — Resonance Echo group consumption*
-
-  duration: none (all levels)
-
-  <details><summary>raw data</summary>
-
-  element `107003167` (ConfigTConsumePackElementParams) · combineType Coexist, combineNumber -1, elementType ConsumePackElement
-
-  </details>
-
-- **Damage** · re-apply: coexist (共存)
-  *Developer note (machine-translated): S1 \| hit 6~9 — Mid hit*
-
-  | Lv | duration | damage |
-  |---|---|---|
-  | 1 | none | 400% of current ATK[0] of self |
-  | 2 | none | 440% of current ATK[0] of self |
-  | 3 | none | 480% of current ATK[0] of self |
-  | 4 | none | 520% of current ATK[0] of self |
-  | 5 | none | 560% of current ATK[0] of self |
-  | 6 | none | 600% of current ATK[0] of self |
-  | 7 | none | 640% of current ATK[0] of self |
-  | 8 | none | 680% of current ATK[0] of self |
-  | 9 | none | 720% of current ATK[0] of self |
-  | 10 | none | 760% of current ATK[0] of self |
-  | 11 | none | 800% of current ATK[0] of self |
-  | 12 | none | 840% of current ATK[0] of self |
-
-  <details><summary>raw data</summary>
-
-  element `107003150` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
-
-  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
-
-  Lv1: valueParam `1#40000\|7#10000`
-
-  Lv2: valueParam `1#44000\|7#10000`
-
-  Lv3: valueParam `1#48000\|7#10000`
-
-  Lv4: valueParam `1#52000\|7#10000`
-
-  Lv5: valueParam `1#56000\|7#10000`
-
-  Lv6: valueParam `1#60000\|7#10000`
-
-  Lv7: valueParam `1#64000\|7#10000`
-
-  Lv8: valueParam `1#68000\|7#10000`
-
-  Lv9: valueParam `1#72000\|7#10000`
-
-  Lv10: valueParam `1#76000\|7#10000`
-
-  Lv11: valueParam `1#80000\|7#10000`
-
-  Lv12: valueParam `1#84000\|7#10000`
-
-  </details>
-
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ultimate Debuff*
 
@@ -555,6 +494,67 @@ id `10700313` · JP 餓竜のブレス · internal 阿比_庇护箭矢
   Lv11: valueParam `1#-3000\|7#10000`
 
   Lv12: valueParam `1#-3150\|7#10000`
+
+  </details>
+
+- **Consume Pack** · re-apply: coexist (共存)
+  *Developer note (machine-translated): Ultimate Resonance Echo consumption — Resonance Echo group consumption*
+
+  duration: none (all levels)
+
+  <details><summary>raw data</summary>
+
+  element `107003167` (ConfigTConsumePackElementParams) · combineType Coexist, combineNumber -1, elementType ConsumePackElement
+
+  </details>
+
+- **Damage** · re-apply: coexist (共存)
+  *Developer note (machine-translated): S1 \| hit 6~9 — Mid hit*
+
+  | Lv | duration | damage |
+  |---|---|---|
+  | 1 | none | 400% of current ATK[0] of self |
+  | 2 | none | 440% of current ATK[0] of self |
+  | 3 | none | 480% of current ATK[0] of self |
+  | 4 | none | 520% of current ATK[0] of self |
+  | 5 | none | 560% of current ATK[0] of self |
+  | 6 | none | 600% of current ATK[0] of self |
+  | 7 | none | 640% of current ATK[0] of self |
+  | 8 | none | 680% of current ATK[0] of self |
+  | 9 | none | 720% of current ATK[0] of self |
+  | 10 | none | 760% of current ATK[0] of self |
+  | 11 | none | 800% of current ATK[0] of self |
+  | 12 | none | 840% of current ATK[0] of self |
+
+  <details><summary>raw data</summary>
+
+  element `107003150` (ConfigTDamageElementParams) · combineType Coexist, combineNumber -1, elementType DamageElement
+
+  damage: formula 2 `(self.ATK[0]*(A*(10000+IF(source.HERO_GRADE>=1,Q,0)+IF(source.HERO_GRADE>=2,R,0)+IF(source.HERO_GRADE>=4,S,0)+IF(source.HERO_GRADE>=6,U,0))/10000))/10000`
+
+  Lv1: valueParam `1#40000\|7#10000`
+
+  Lv2: valueParam `1#44000\|7#10000`
+
+  Lv3: valueParam `1#48000\|7#10000`
+
+  Lv4: valueParam `1#52000\|7#10000`
+
+  Lv5: valueParam `1#56000\|7#10000`
+
+  Lv6: valueParam `1#60000\|7#10000`
+
+  Lv7: valueParam `1#64000\|7#10000`
+
+  Lv8: valueParam `1#68000\|7#10000`
+
+  Lv9: valueParam `1#72000\|7#10000`
+
+  Lv10: valueParam `1#76000\|7#10000`
+
+  Lv11: valueParam `1#80000\|7#10000`
+
+  Lv12: valueParam `1#84000\|7#10000`
 
   </details>
 

@@ -60,8 +60,8 @@ Every 8s, this Kibo and its partner each restore 4% of their own Max HP.
 - [Rainy](../kibo/Rainy.md) — shiny factor pool
 - [Speekle](../kibo/Speekle.md) — shiny factor pool
 - [Tidalest](../kibo/Tidalest.md) — shiny factor pool
-- [Tsulief](../kibo/Tsulief.md) — shiny factor pool
 - [Tsumo](../kibo/Tsumo.md) — shiny factor pool
 - [Tsurnefi](../kibo/Tsurnefi.md) — shiny factor pool
 - [Tweech](../kibo/Tweech.md) — shiny factor pool
 - [Whoappo](../kibo/Whoappo.md) — shiny factor pool
+- [Wood Petals](../kibo/Wood_Petals.md) — shiny factor pool

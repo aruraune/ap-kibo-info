@@ -35,16 +35,16 @@ Increases this Kibo's Wood DMG by 15%.
 
 ## Kibo that list it
 
-- [Azudran](../kibo/Azudran.md) — recommended
 - [Birdling](../kibo/Birdling.md) — recommended
 - [Birdling](../kibo/Birdling_500297.md) — recommended
 - [Browdy](../kibo/Browdy.md) — recommended
 - [Cabbird](../kibo/Cabbird.md) — recommended
 - [Cabbird](../kibo/Cabbird_500298.md) — recommended
-- [Camereus](../kibo/Camereus.md) — recommended
 - [Corovulpe](../kibo/Corovulpe.md) — recommended
+- [Drazure](../kibo/Drazure.md) — recommended
 - [Floratail](../kibo/Floratail.md) — recommended
 - [Foley](../kibo/Foley.md) — recommended
+- [Folimelus](../kibo/Folimelus.md) — recommended
 - [Foundy](../kibo/Foundy.md) — recommended
 - [Garlicbird](../kibo/Garlicbird.md) — recommended
 - [Garlicfluff](../kibo/Garlicfluff.md) — recommended
@@ -59,11 +59,11 @@ Increases this Kibo's Wood DMG by 15%.
 - [Lindy](../kibo/Lindy.md) — recommended
 - [Popoty](../kibo/Popoty.md) — recommended
 - [Reidos](../kibo/Reidos.md) — recommended
-- [Tsulief](../kibo/Tsulief.md) — recommended
 - [Tsumo](../kibo/Tsumo.md) — recommended
 - [Tsurnefi](../kibo/Tsurnefi.md) — recommended
 - [Udda](../kibo/Udda.md) — recommended
 - [Vindest](../kibo/Vindest.md) — recommended
 - [Whoappo](../kibo/Whoappo.md) — recommended
+- [Wood Petals](../kibo/Wood_Petals.md) — recommended
 - [Woodel](../kibo/Woodel.md) — recommended
 - [Woody](../kibo/Woody.md) — recommended

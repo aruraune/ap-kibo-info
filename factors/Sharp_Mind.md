@@ -176,7 +176,6 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 
 - [Almaro](../kibo/Almaro.md) — shiny factor pool
 - [Amalteia](../kibo/Amalteia.md) — shiny factor pool
-- [Azudran](../kibo/Azudran.md) — shiny factor pool
 - [Beaflow](../kibo/Beaflow.md) — shiny factor pool
 - [Beaver](../kibo/Beaver.md) — shiny factor pool
 - [Big Chalky & Inky](../kibo/Big_Chalky__Inky.md) — shiny factor pool
@@ -187,7 +186,6 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - [Bron](../kibo/Bron.md) — shiny factor pool
 - [Browdy](../kibo/Browdy.md) — shiny factor pool
 - [Bunbun](../kibo/Bunbun.md) — shiny factor pool
-- [Camereus](../kibo/Camereus.md) — shiny factor pool
 - [Cheeky](../kibo/Cheeky.md) — shiny factor pool
 - [Cheshabat](../kibo/Cheshabat.md) — shiny factor pool
 - [Chofuko](../kibo/Chofuko.md) — shiny factor pool
@@ -197,6 +195,7 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - [Crimzol](../kibo/Crimzol.md) — shiny factor pool
 - [Didi](../kibo/Didi.md) — shiny factor pool
 - [Downybrinny](../kibo/Downybrinny.md) — shiny factor pool
+- [Drazure](../kibo/Drazure.md) — shiny factor pool
 - [Dreambloom Nine-Tail](../kibo/Dreambloom_Nine-Tail.md) — shiny factor pool
 - [Drogeco](../kibo/Drogeco.md) — shiny factor pool
 - [Fidro](../kibo/Fidro.md) — shiny factor pool
@@ -206,6 +205,7 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - [Firock](../kibo/Firock.md) — shiny factor pool
 - [Flame Raga](../kibo/Flame_Raga.md) — shiny factor pool
 - [Floratail](../kibo/Floratail.md) — shiny factor pool
+- [Folimelus](../kibo/Folimelus.md) — shiny factor pool
 - [Folrog](../kibo/Folrog.md) — shiny factor pool
 - [Foundy](../kibo/Foundy.md) — shiny factor pool
 - [Froglee](../kibo/Froglee.md) — shiny factor pool
@@ -217,6 +217,7 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - [Garlicbird](../kibo/Garlicbird.md) — shiny factor pool
 - [Garlicfluff](../kibo/Garlicfluff.md) — shiny factor pool
 - [Gayak](../kibo/Gayak.md) — shiny factor pool
+- [Goldleaf Oni](../kibo/Goldleaf_Oni.md) — shiny factor pool
 - [Grago](../kibo/Grago.md) — shiny factor pool
 - [Granzalos](../kibo/Granzalos.md) — shiny factor pool
 - [Gururu](../kibo/Gururu.md) — shiny factor pool
@@ -272,7 +273,7 @@ When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy
 - [Starmy of the Falling Light](../kibo/Starmy_of_the_Falling_Light.md) — shiny factor pool
 - [Tempest](../kibo/Tempest.md) — shiny factor pool
 - [Titterbat](../kibo/Titterbat.md) — shiny factor pool
-- [Trango](../kibo/Trango.md) — shiny factor pool
+- [Towtow](../kibo/Towtow.md) — shiny factor pool
 - [Windel](../kibo/Windel.md) — shiny factor pool
 - [Windy](../kibo/Windy.md) — shiny factor pool
 - [Yellow Albi](../kibo/Yellow_Albi.md) — shiny factor pool

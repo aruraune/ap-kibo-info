@@ -24,6 +24,7 @@ Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% c
   *Developer note (machine-translated): After casting a special skill, 3% chance to immediately reset the Kibo skill cooldown*
   - condition 11 with param 14 (14 = the `skillTag` of Special Skills in skillsub_logic)
   - chance roll: formula 200001 `IF(RANDOM>Z,1,0)` → `IF(RANDOM>0,1,0)` = **99.99%** chance
+  - then applies element `533810003`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Factor effect - character ultimate - remaining cooldown % - X — Flash*
   - then applies element `533810002`: **Sp** · re-apply: overwrite (覆盖) — *Developer note (machine-translated): Factor effect - character ultimate - remaining cooldown % - X — Flash*
 
   duration: -1 (as stored)
@@ -31,6 +32,19 @@ Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% c
   <details><summary>raw data</summary>
 
   element `533810001` (ConfigTTriggerElementParams) · combineType Coexist, combineNumber -1, elementType TriggerElement
+
+  </details>
+
+- **Sp** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Factor effect - character ultimate - remaining cooldown % - X — Flash*
+
+  duration: none · cooldown change (SetCoolDown): -100%
+
+  <details><summary>raw data</summary>
+
+  element `533810003` (ConfigTSpElementParams) · maxCount -1, combineType Cover, elementType SpElement
+
+  cooldown change (SetCoolDown): formula 3 `A/10000`
 
   </details>
 
@@ -59,6 +73,7 @@ Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% c
 - [Batty](../kibo/Batty.md) — shiny factor pool
 - [Birdling](../kibo/Birdling.md) — shiny factor pool
 - [Birdling](../kibo/Birdling_500297.md) — shiny factor pool
+- [Boltantis](../kibo/Boltantis.md) — shiny factor pool
 - [Breios](../kibo/Breios.md) — shiny factor pool
 - [Cabbird](../kibo/Cabbird.md) — shiny factor pool
 - [Cabbird](../kibo/Cabbird_500298.md) — shiny factor pool
@@ -69,7 +84,6 @@ Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% c
 - [Draphy](../kibo/Draphy.md) — shiny factor pool
 - [Dur](../kibo/Dur.md) — shiny factor pool
 - [Electrily](../kibo/Electrily.md) — shiny factor pool
-- [Electrocutter](../kibo/Electrocutter.md) — shiny factor pool
 - [Fearclaw](../kibo/Fearclaw.md) — shiny factor pool
 - [Fiar](../kibo/Fiar.md) — shiny factor pool
 - [Firebull](../kibo/Firebull.md) — shiny factor pool
@@ -148,7 +162,6 @@ Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% c
 - [Thundy](../kibo/Thundy.md) — shiny factor pool
 - [Tidalest](../kibo/Tidalest.md) — shiny factor pool
 - [Trimanda](../kibo/Trimanda.md) — shiny factor pool
-- [Tsulief](../kibo/Tsulief.md) — shiny factor pool
 - [Tsumo](../kibo/Tsumo.md) — shiny factor pool
 - [Tsurnefi](../kibo/Tsurnefi.md) — shiny factor pool
 - [Tweech](../kibo/Tweech.md) — shiny factor pool
@@ -162,6 +175,7 @@ Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% c
 - [Waokey](../kibo/Waokey.md) — shiny factor pool
 - [Whoappo](../kibo/Whoappo.md) — shiny factor pool
 - [Wingriff](../kibo/Wingriff.md) — shiny factor pool
+- [Wood Petals](../kibo/Wood_Petals.md) — shiny factor pool
 - [Woodel](../kibo/Woodel.md) — shiny factor pool
 - [Woody](../kibo/Woody.md) — shiny factor pool
 - [Wrathmask](../kibo/Wrathmask.md) — shiny factor pool

@@ -1,18 +1,18 @@
-# Tsulief
+# Wood Petals
 
-<img src="../img/kibo/500047.png" width="256" alt="Tsulief">
+<img src="../img/kibo/500047.png" width="256" alt="Wood Petals">
 
 JP ツリィフ · id `500047` · element Wood · tier 2 · race Fantasy, Spirit · role Healing
 
-Variant name: Variant Tsulief
+Variant name: Variant Wood Petals
 
-> Graceful and gifted, Tsulief wear pale yellow flowers on their heads and always carry harps made from vines. They're cheerful and friendly, and enjoy playing beautiful music to interact with nearby creatures. On a fine day, there's nothing they like more than strolling through the forest and playing a soothing tune.
+> Graceful and gifted, Wood Petals wear pale yellow flowers on their heads and always carry harps made from vines. They're cheerful and friendly, and enjoy playing beautiful music to interact with nearby creatures. On a fine day, there's nothing they like more than strolling through the forest and playing a soothing tune.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Tsulief.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Wood_Petals.md)
 
 ## Evolution
 
-| <img src="../img/kibo/500046.png" width="96" alt=""><br>[Tsumo](../kibo/Tsumo.md) | → Lv30 | <img src="../img/kibo/500047.png" width="96" alt=""><br>**Tsulief** | → Lv60 | <img src="../img/kibo/500048.png" width="96" alt=""><br>[Tsurnefi](../kibo/Tsurnefi.md) |
+| <img src="../img/kibo/500046.png" width="96" alt=""><br>[Tsumo](../kibo/Tsumo.md) | → Lv30 | <img src="../img/kibo/500047.png" width="96" alt=""><br>**Wood Petals** | → Lv60 | <img src="../img/kibo/500048.png" width="96" alt=""><br>[Tsurnefi](../kibo/Tsurnefi.md) |
 |---|---|---|---|---|
 
 ## Farm jobs
@@ -67,7 +67,7 @@ Home talents: [Innate Spinner](../home-talents/Innate_Spinner.md) I–III, [Inna
 
 ## Special Skill
 
-### Tsulief's Bloom — Special Skill
+### Wood Petals's Bloom — Special Skill
 
 <img src="../img/skill/tex_icon_petskill_500048_02_4.png" width="48" alt="">
 
@@ -313,7 +313,7 @@ Fires multiple energy missiles in succession, dealing Wood DMG to enemies. On th
 
 ## Co-op Attack
 
-### Tsulief's Charge — Co-op Attack
+### Wood Petals's Charge — Co-op Attack
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_4.png" width="48" alt="">
 
@@ -523,9 +523,9 @@ Increases this Kibo's ATK and DEF by 0.6% every 1s, up to 24%. This bonus ends w
 - Innate factor pool: [Persistent I](../factors/Persistent_I.md) (`532092`)
 - Innate factor pool: [Persistent II](../factors/Persistent_II.md) (`532093`)
 - Innate factor pool: [Persistent III](../factors/Persistent_III.md) (`532094`)
-- Innate factor pool: [Indomitable I](../factors/Indomitable_I.md) (`532095`)
-- Innate factor pool: [Indomitable II](../factors/Indomitable_II.md) (`532096`)
-- Innate factor pool: [Indomitable III](../factors/Indomitable_III.md) (`532097`)
+- Innate factor pool: [Unbending I](../factors/Unbending_I.md) (`532095`)
+- Innate factor pool: [Unbending II](../factors/Unbending_II.md) (`532096`)
+- Innate factor pool: [Unbending III](../factors/Unbending_III.md) (`532097`)
 - Recommended: [Healthy I](../factors/Healthy_I.md) (`533058`)
 - Recommended: [Healthy II](../factors/Healthy_II.md) (`533059`)
 - Recommended: [Healthy III](../factors/Healthy_III.md) (`533060`)

@@ -13,12 +13,12 @@ JP 小食の頼れる味方 · group `200104` · job [Logging](../farm/README.md
 ## Kibo with this talent
 
 - [Airo](../kibo/Airo.md#farm-jobs) — I–III
+- [Boltantis](../kibo/Boltantis.md#farm-jobs) — I–III
 - [Bromol](../kibo/Bromol.md#farm-jobs) — I–III
 - [Bron](../kibo/Bron.md#farm-jobs) — I–III
 - [Browdy](../kibo/Browdy.md#farm-jobs) — I–III
-- [Camereus](../kibo/Camereus.md#farm-jobs) — I–III
 - [Electrily](../kibo/Electrily.md#farm-jobs) — I–III
-- [Electrocutter](../kibo/Electrocutter.md#farm-jobs) — I–III
+- [Folimelus](../kibo/Folimelus.md#farm-jobs) — I–III
 - [Foundy](../kibo/Foundy.md#farm-jobs) — I–III
 - [Gadori](../kibo/Gadori.md#farm-jobs) — I–III
 - [Gayak](../kibo/Gayak.md#farm-jobs) — I–III

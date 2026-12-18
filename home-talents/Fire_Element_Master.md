@@ -16,6 +16,7 @@ JP 火元素の達人 · group `200504` · job [Element](../farm/README.md#eleme
 - [Fifi](../kibo/Fifi.md#farm-jobs) — I–III
 - [Firel](../kibo/Firel.md#farm-jobs) — I–III
 - [Firock](../kibo/Firock.md#farm-jobs) — I–III
+- [Goldleaf Oni](../kibo/Goldleaf_Oni.md#farm-jobs) — I–III
 - [Grinmask](../kibo/Grinmask.md#farm-jobs) — I–III
 - [Hellmask](../kibo/Hellmask.md#farm-jobs) — I–III
 - [Ignest](../kibo/Ignest.md#farm-jobs) — I–III

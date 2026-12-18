@@ -10,9 +10,9 @@ In general factor pools (`pet_dnapool`): pool 1000: weight 100 of 20000 (0.50%),
 
 id `533042` · JP 器用・卓越 · internal 灵巧·卓越
 
-Increases this Kibo's Kibo Skill Cooldown Efficiency by 16.8%.
+Increases own Kibo Skill and Kibo Special Skill Cooldown Efficiency by 16.8%.
 
-> Increases this Kibo's Kibo Skill Cooldown Efficiency by 16.8%.
+> Increases own Kibo Skill and Kibo Special Skill Cooldown Efficiency by 16.8%.
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
 

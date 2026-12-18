@@ -1,16 +1,16 @@
-# Azudran
+# Drazure
 
-<img src="../img/kibo/500026.png" width="256" alt="Azudran">
+<img src="../img/kibo/500026.png" width="256" alt="Drazure">
 
 JP アズドラーン · id `500026` · element Water, Wood · tier 6 · race Special Lifeforms · role Burst
 
-> Azudran is an ethereal, graceful dragon with close ties to the Forest Elf people. Its dragon blood inspires instinctive awe in Kibo and even in some of the sapient peoples who encounter it.
+> Drazure is an ethereal, graceful dragon with close ties to the Forest Elf people. Its dragon blood inspires instinctive awe in Kibo and even in some of the sapient peoples who encounter it.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Azudran.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Drazure.md)
 
 ## Evolution
 
-| <img src="../img/kibo/500110.png" width="96" alt=""><br>[Lazulin](../kibo/Lazulin.md) | → Lv50 | <img src="../img/kibo/500111.png" width="96" alt=""><br>[Lazaduna](../kibo/Lazaduna.md) | → Lv70 | <img src="../img/kibo/500026.png" width="96" alt=""><br>**Azudran** |
+| <img src="../img/kibo/500110.png" width="96" alt=""><br>[Lazulin](../kibo/Lazulin.md) | → Lv50 | <img src="../img/kibo/500111.png" width="96" alt=""><br>[Lazaduna](../kibo/Lazaduna.md) | → Lv70 | <img src="../img/kibo/500026.png" width="96" alt=""><br>**Drazure** |
 |---|---|---|---|---|
 
 ## Farm jobs
@@ -374,7 +374,7 @@ Fires a rapid barrage of small water balls at enemies, dealing Water DMG.
 
 ## Co-op Attack
 
-### Azudran's Tail Sweep — Co-op Attack
+### Drazure's Tail Sweep — Co-op Attack
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_6.png" width="48" alt="">
 
@@ -743,9 +743,9 @@ Increases this Kibo's CRIT DMG by 22%.
 - Recommended: [Formidable I](../factors/Formidable_I.md) (`533034`)
 - Recommended: [Formidable II](../factors/Formidable_II.md) (`533035`)
 - Recommended: [Formidable III](../factors/Formidable_III.md) (`533036`)
-- Recommended: [Gentle I](../factors/Gentle_I_533082.md) (`533082`)
-- Recommended: [Gentle II](../factors/Gentle_II_533083.md) (`533083`)
-- Recommended: [Gentle III](../factors/Gentle_III_533084.md) (`533084`)
+- Recommended: [Good-natured I](../factors/Good-natured_I.md) (`533082`)
+- Recommended: [Good-natured II](../factors/Good-natured_II.md) (`533083`)
+- Recommended: [Good-natured III](../factors/Good-natured_III.md) (`533084`)
 - Recommended: [Vigorous I](../factors/Vigorous_I.md) (`533085`)
 - Recommended: [Vigorous II](../factors/Vigorous_II.md) (`533086`)
 - Recommended: [Vigorous III](../factors/Vigorous_III.md) (`533087`)

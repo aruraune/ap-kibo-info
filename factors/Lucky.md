@@ -74,12 +74,12 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
 - [Birdling](../kibo/Birdling.md) — shiny factor pool
 - [Birdling](../kibo/Birdling_500297.md) — shiny factor pool
 - [Boaraga](../kibo/Boaraga.md) — shiny factor pool
+- [Boltantis](../kibo/Boltantis.md) — shiny factor pool
 - [Breios](../kibo/Breios.md) — shiny factor pool
 - [Browdy](../kibo/Browdy.md) — shiny factor pool
 - [Bunbun](../kibo/Bunbun.md) — shiny factor pool
 - [Cabbird](../kibo/Cabbird.md) — shiny factor pool
 - [Cabbird](../kibo/Cabbird_500298.md) — shiny factor pool
-- [Camereus](../kibo/Camereus.md) — shiny factor pool
 - [Cheeky](../kibo/Cheeky.md) — shiny factor pool
 - [Cheshabat](../kibo/Cheshabat.md) — shiny factor pool
 - [Chiko](../kibo/Chiko.md) — shiny factor pool
@@ -95,7 +95,6 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
 - [Drogeco](../kibo/Drogeco.md) — shiny factor pool
 - [Dur](../kibo/Dur.md) — shiny factor pool
 - [Electrily](../kibo/Electrily.md) — shiny factor pool
-- [Electrocutter](../kibo/Electrocutter.md) — shiny factor pool
 - [Fearclaw](../kibo/Fearclaw.md) — shiny factor pool
 - [Fidro](../kibo/Fidro.md) — shiny factor pool
 - [Fifi](../kibo/Fifi.md) — shiny factor pool
@@ -109,6 +108,7 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
 - [Flufous](../kibo/Flufous.md) — shiny factor pool
 - [Flyly](../kibo/Flyly.md) — shiny factor pool
 - [Foley](../kibo/Foley.md) — shiny factor pool
+- [Folimelus](../kibo/Folimelus.md) — shiny factor pool
 - [Folrog](../kibo/Folrog.md) — shiny factor pool
 - [Foundy](../kibo/Foundy.md) — shiny factor pool
 - [Frau](../kibo/Frau.md) — shiny factor pool
@@ -122,6 +122,7 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
 - [Galtigar](../kibo/Galtigar.md) — shiny factor pool
 - [Gayak](../kibo/Gayak.md) — shiny factor pool
 - [Giganshaula](../kibo/Giganshaula.md) — shiny factor pool
+- [Goldleaf Oni](../kibo/Goldleaf_Oni.md) — shiny factor pool
 - [Grago](../kibo/Grago.md) — shiny factor pool
 - [Granzalos](../kibo/Granzalos.md) — shiny factor pool
 - [Great Wolf Ur](../kibo/Great_Wolf_Ur.md) — shiny factor pool
@@ -214,7 +215,7 @@ Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo'
 - [Thundel](../kibo/Thundel.md) — shiny factor pool
 - [Thundy](../kibo/Thundy.md) — shiny factor pool
 - [Titterbat](../kibo/Titterbat.md) — shiny factor pool
-- [Trango](../kibo/Trango.md) — shiny factor pool
+- [Towtow](../kibo/Towtow.md) — shiny factor pool
 - [Trimanda](../kibo/Trimanda.md) — shiny factor pool
 - [Udda](../kibo/Udda.md) — shiny factor pool
 - [Ur](../kibo/Ur.md) — shiny factor pool

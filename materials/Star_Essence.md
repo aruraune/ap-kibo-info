@@ -14,9 +14,9 @@ JP 星の霊液 · item `302011`
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kibo | per drop | every | per hour |
 |---|---|---|---|---|
-| <img src="../img/kibo/500026.png" width="64" alt=""> | [Azudran](../kibo/Azudran.md#ranch-materials) | 1 | 12 min | 5 |
-| <img src="../img/kibo/500035.png" width="64" alt=""> | [Camereus](../kibo/Camereus.md#ranch-materials) | 1 | 12 min | 5 |
+| <img src="../img/kibo/500026.png" width="64" alt=""> | [Drazure](../kibo/Drazure.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500132.png" width="64" alt=""> | [Dur](../kibo/Dur.md#ranch-materials) | 1 | 12 min | 5 |
+| <img src="../img/kibo/500035.png" width="64" alt=""> | [Folimelus](../kibo/Folimelus.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500120.png" width="64" alt=""> | [Harcha](../kibo/Harcha.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500111.png" width="64" alt=""> | [Lazaduna](../kibo/Lazaduna.md#ranch-materials) | 1 | 12 min | 5 |
 | <img src="../img/kibo/500093.png" width="64" alt=""> | [Melomey](../kibo/Melomey.md#ranch-materials) | 1 | 12 min | 5 |

@@ -42,6 +42,7 @@ Increases this Kibo's Dark DMG by 10%.
 - [Drogeco](../kibo/Drogeco.md) — recommended
 - [Fearclaw](../kibo/Fearclaw.md) — recommended
 - [Folrog](../kibo/Folrog.md) — recommended
+- [Goldleaf Oni](../kibo/Goldleaf_Oni.md) — recommended
 - [Grinmask](../kibo/Grinmask.md) — recommended
 - [Gururu](../kibo/Gururu.md) — recommended
 - [Hellmask](../kibo/Hellmask.md) — recommended

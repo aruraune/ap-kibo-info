@@ -36,9 +36,9 @@ Increases this Kibo's Light DMG by 15%.
 ## Kibo that list it
 
 - [Amalteia](../kibo/Amalteia.md) — recommended
+- [Boltantis](../kibo/Boltantis.md) — recommended
 - [Downybrinny](../kibo/Downybrinny.md) — recommended
 - [Electrily](../kibo/Electrily.md) — recommended
-- [Electrocutter](../kibo/Electrocutter.md) — recommended
 - [Fiar](../kibo/Fiar.md) — recommended
 - [Griffa](../kibo/Griffa.md) — recommended
 - [Griffon](../kibo/Griffon.md) — recommended
@@ -53,5 +53,5 @@ Increases this Kibo's Light DMG by 15%.
 - [Royle](../kibo/Royle.md) — recommended
 - [Speekle](../kibo/Speekle.md) — recommended
 - [Starmy](../kibo/Starmy.md) — recommended
-- [Trango](../kibo/Trango.md) — recommended
+- [Towtow](../kibo/Towtow.md) — recommended
 - [Wingriff](../kibo/Wingriff.md) — recommended

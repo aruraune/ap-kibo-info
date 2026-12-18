@@ -402,7 +402,7 @@ Summons spears of light above the enemy and turns them into a whirlwind of light
   |---|---|---|
   | 1 | none | 6% of current ATK[0] of self |
   | 2 | none | 7.2% of current ATK[0] of self |
-  | 3 | none | 8.9% of current ATK[0] of self |
+  | 3 | none | 9% of current ATK[0] of self |
   | 4 | none | 10.7% of current ATK[0] of self |
   | 5 | none | 11.9% of current ATK[0] of self |
 
@@ -416,7 +416,7 @@ Summons spears of light above the enemy and turns them into a whirlwind of light
 
   Lv2: valueParam `1#720\|2#0\|3#0\|7#10000`
 
-  Lv3: valueParam `1#890\|2#0\|3#0\|7#10000`
+  Lv3: valueParam `1#900\|2#0\|3#0\|7#10000`
 
   Lv4: valueParam `1#1070\|2#0\|3#0\|7#10000`
 

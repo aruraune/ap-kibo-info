@@ -142,7 +142,7 @@ Continuously restores HP to all allies and restores Energy to Wind allies. Also 
   | Lv | duration | cooldown change (SetCoolDown) |
   |---|---|---|
   | 1 | none | 80% |
-  | 2 | none | 10% |
+  | 2 | none | 100% |
   | 3 | none | 120% |
   | 4 | none | 140% |
   | 5 | none | 160% |
@@ -155,7 +155,7 @@ Continuously restores HP to all allies and restores Energy to Wind allies. Also 
 
   Lv1: valueParam `1#8000\|2#0\|7#10000`
 
-  Lv2: valueParam `1#1000\|2#0\|7#10000`
+  Lv2: valueParam `1#10000\|2#0\|7#10000`
 
   Lv3: valueParam `1#12000\|2#0\|7#10000`
 

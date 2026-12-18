@@ -47,7 +47,6 @@ Each skill lists its **effects** as the game's battle config defines them.
 | <img src="img/kibo/500470.png" width="96" alt=""> | [Autamit](kibo/Autamit.md) | オータミット | `500470` | Earth | 4 | Attack | [arena](arena/Autamit.md) |
 | | [Autamit](kibo/Autamit_500562.md) | オータミット | `500562` | Earth | 0 | Attack | [arena](arena/Autamit_500562.md) |
 | <img src="img/kibo/500490.png" width="96" alt=""> | [Azaley](kibo/Azaley.md) | アザレイ | `500490` | Lightning | 5 | Attack | [arena](arena/Azaley.md) |
-| <img src="img/kibo/500026.png" width="96" alt=""> | [Azudran](kibo/Azudran.md) | アズドラーン | `500026` | Water, Wood | 6 | Burst | [arena](arena/Azudran.md) |
 | <img src="img/kibo/500248.png" width="96" alt=""> | [Ballmou](kibo/Ballmou.md) | ボールモウ | `500248` | Lightning | 4 | Attack | [arena](arena/Ballmou.md) |
 | <img src="img/kibo/500573.png" width="96" alt=""> | [Batty](kibo/Batty.md) | バッティ | `500573` | Dark, Wind | 5 | Attack | [arena](arena/Batty.md) |
 | <img src="img/kibo/500262.png" width="96" alt=""> | [Beaflow](kibo/Beaflow.md) | ウェイバー | `500262` | Water | 5 | Burst | [arena](arena/Beaflow.md) |
@@ -59,6 +58,7 @@ Each skill lists its **effects** as the game's battle config defines them.
 | <img src="img/kibo/500186.png" width="96" alt=""> | [Bluda](kibo/Bluda.md) | ブルーダ | `500186` | Water | 5 | Burst | [arena](arena/Bluda.md) |
 | <img src="img/kibo/500187.png" width="96" alt=""> | [Blue Signa](kibo/Blue_Signa.md) | ブルーシィグナ | `500187` | Water | 5 | Burst | [arena](arena/Blue_Signa.md) |
 | <img src="img/kibo/500025.png" width="96" alt=""> | [Boaraga](kibo/Boaraga.md) | ボアラーガ | `500025` | Lightning, Earth | 5 | Support | [arena](arena/Boaraga.md) |
+| <img src="img/kibo/500070.png" width="96" alt=""> | [Boltantis](kibo/Boltantis.md) | エレキカッター | `500070` | Lightning, Light | 6 | Attack | [arena](arena/Boltantis.md) |
 | <img src="img/kibo/500039.png" width="96" alt=""> | [Breios](kibo/Breios.md) | ブレイオス | `500039` | Fire | 4 | Attack | [arena](arena/Breios.md) |
 | | [Broken-Fang King-Raga](kibo/Broken-Fang_King-Raga.md) | 断牙キングラーガ | `500613` | Lightning, Earth | 0 |  | [arena](arena/Broken-Fang_King-Raga.md) |
 | <img src="img/kibo/500137.png" width="96" alt=""> | [Bromol](kibo/Bromol.md) | ブローモル | `500137` | Earth | 4 | Burst | [arena](arena/Bromol.md) |
@@ -68,7 +68,6 @@ Each skill lists its **effects** as the game's battle config defines them.
 | <img src="img/kibo/500091.png" width="96" alt=""> | [Bunbun](kibo/Bunbun.md) | ブルル | `500091` | Lightning, Earth | 5 | Support | [arena](arena/Bunbun.md) |
 | <img src="img/kibo/500024.png" width="96" alt=""> | [Cabbird](kibo/Cabbird.md) | キャバード | `500024` | Wood | 3 | Attack | [arena](arena/Cabbird.md) |
 | <img src="img/kibo/500298.png" width="96" alt=""> | [Cabbird](kibo/Cabbird_500298.md) | キャバード | `500298` | Wood | 3 | Attack | [arena](arena/Cabbird_500298.md) |
-| <img src="img/kibo/500035.png" width="96" alt=""> | [Camereus](kibo/Camereus.md) | カメレウス | `500035` | Wood | 2 | Support | [arena](arena/Camereus.md) |
 | <img src="img/kibo/500179.png" width="96" alt=""> | [Cheeky](kibo/Cheeky.md) | チーキィ | `500179` | Dark | 4 | Support | [arena](arena/Cheeky.md) |
 | <img src="img/kibo/500181.png" width="96" alt=""> | [Cheshabat](kibo/Cheshabat.md) | チェシャバット | `500181` | Dark | 4 | Support | [arena](arena/Cheshabat.md) |
 | <img src="img/kibo/500254.png" width="96" alt=""> | [Chiko](kibo/Chiko.md) | チーコ | `500254` | Ice | 5 | Attack | [arena](arena/Chiko.md) |
@@ -87,11 +86,11 @@ Each skill lists its **effects** as the game's battle config defines them.
 | <img src="img/kibo/500766.png" width="96" alt=""> | [Drablaze](kibo/Drablaze.md) | ドラグブレイズ | `500766` | Fire | 6 | Attack | [arena](arena/Drablaze.md) |
 | <img src="img/kibo/500765.png" width="96" alt=""> | [Draforg](kibo/Draforg.md) | ドラフォルグ | `500765` | Fire | 6 | Attack | [arena](arena/Draforg.md) |
 | <img src="img/kibo/500764.png" width="96" alt=""> | [Draphy](kibo/Draphy.md) | ドラフィ | `500764` | Fire | 6 | Attack | [arena](arena/Draphy.md) |
+| <img src="img/kibo/500026.png" width="96" alt=""> | [Drazure](kibo/Drazure.md) | アズドラーン | `500026` | Water, Wood | 6 | Burst | [arena](arena/Drazure.md) |
 | <img src="img/kibo/500611.png" width="96" alt=""> | [Dreambloom Nine-Tail](kibo/Dreambloom_Nine-Tail.md) | 夢華の九尾 | `500611` | Fire, Wind | 6 | Support | [arena](arena/Dreambloom_Nine-Tail.md) |
 | <img src="img/kibo/500095.png" width="96" alt=""> | [Drogeco](kibo/Drogeco.md) | ドロゲコ | `500095` | Dark | 3 | Support | [arena](arena/Drogeco.md) |
 | <img src="img/kibo/500132.png" width="96" alt=""> | [Dur](kibo/Dur.md) | ドゥル | `500132` | Earth | 1 | Attack | [arena](arena/Dur.md) |
 | <img src="img/kibo/500069.png" width="96" alt=""> | [Electrily](kibo/Electrily.md) | エレキリー | `500069` | Lightning, Light | 6 | Attack | [arena](arena/Electrily.md) |
-| <img src="img/kibo/500070.png" width="96" alt=""> | [Electrocutter](kibo/Electrocutter.md) | エレキカッター | `500070` | Lightning, Light | 6 | Attack | [arena](arena/Electrocutter.md) |
 | <img src="img/kibo/500552.png" width="96" alt=""> | [Evil Eye](kibo/Evil_Eye.md) | イビルアイ | `500552` | Dark | 0 |  | [arena](arena/Evil_Eye.md) |
 | <img src="img/kibo/500554.png" width="96" alt=""> | [Evolutionary Order Defender](kibo/Evolutionary_Order_Defender.md) | 進化教団護教家 | `500554` | Dark | 0 |  | [arena](arena/Evolutionary_Order_Defender.md) |
 | <img src="img/kibo/500555.png" width="96" alt=""> | [Evolutionary Order Missionary](kibo/Evolutionary_Order_Missionary.md) | 進化教団宣教師 | `500555` | Dark | 0 |  | [arena](arena/Evolutionary_Order_Missionary.md) |
@@ -113,6 +112,7 @@ Each skill lists its **effects** as the game's battle config defines them.
 | <img src="img/kibo/500249.png" width="96" alt=""> | [Flufous](kibo/Flufous.md) | フルーフォウス | `500249` | Lightning | 4 | Attack | [arena](arena/Flufous.md) |
 | <img src="img/kibo/500067.png" width="96" alt=""> | [Flyly](kibo/Flyly.md) | フライリー | `500067` | Water | 4 | Attack | [arena](arena/Flyly.md) |
 | <img src="img/kibo/500518.png" width="96" alt=""> | [Foley](kibo/Foley.md) | フォーリー | `500518` | Wood | 5 | Attack | [arena](arena/Foley.md) |
+| <img src="img/kibo/500035.png" width="96" alt=""> | [Folimelus](kibo/Folimelus.md) | カメレウス | `500035` | Wood | 2 | Support | [arena](arena/Folimelus.md) |
 | <img src="img/kibo/500096.png" width="96" alt=""> | [Folrog](kibo/Folrog.md) | フォローグ | `500096` | Dark | 3 | Support | [arena](arena/Folrog.md) |
 | <img src="img/kibo/500209.png" width="96" alt=""> | [Foundy](kibo/Foundy.md) | ファウンディ | `500209` | Wood | 4 | Support | [arena](arena/Foundy.md) |
 | <img src="img/kibo/500247.png" width="96" alt=""> | [Frau](kibo/Frau.md) | フラウ | `500247` | Lightning | 4 | Attack | [arena](arena/Frau.md) |
@@ -128,6 +128,7 @@ Each skill lists its **effects** as the game's battle config defines them.
 | <img src="img/kibo/500896.png" width="96" alt=""> | [Garlicfluff](kibo/Garlicfluff.md) | 蒜絨 | `500896` | Wood | 3 | Burst | [arena](arena/Garlicfluff.md) |
 | <img src="img/kibo/500134.png" width="96" alt=""> | [Gayak](kibo/Gayak.md) | ガヤック | `500134` | Earth | 3 | Support | [arena](arena/Gayak.md) |
 | <img src="img/kibo/500042.png" width="96" alt=""> | [Giganshaula](kibo/Giganshaula.md) | ギガンシャウラ | `500042` | Earth | 6 | Attack | [arena](arena/Giganshaula.md) |
+| <img src="img/kibo/500639.png" width="96" alt=""> | [Goldleaf Oni](kibo/Goldleaf_Oni.md) | 薄金鬼 | `500639` | Dark, Fire | 5 | Support | [arena](arena/Goldleaf_Oni.md) |
 | <img src="img/kibo/500083.png" width="96" alt=""> | [Grago](kibo/Grago.md) | グラゴ | `500083` | Fire, Earth | 4 | Support | [arena](arena/Grago.md) |
 | <img src="img/kibo/500421.png" width="96" alt=""> | [Graintarg](kibo/Graintarg.md) | グレイターグ | `500421` | Wood, Earth | 5 | Healing | [arena](arena/Graintarg.md) |
 | <img src="img/kibo/500419.png" width="96" alt=""> | [Grainy](kibo/Grainy.md) | グレイニー | `500419` | Wood, Earth | 5 | Healing | [arena](arena/Grainy.md) |
@@ -271,9 +272,8 @@ Each skill lists its **effects** as the game's battle config defines them.
 | <img src="img/kibo/500173.png" width="96" alt=""> | [Thundy](kibo/Thundy.md) | サンディ | `500173` | Lightning | 1 | Attack | [arena](arena/Thundy.md) |
 | <img src="img/kibo/500004.png" width="96" alt=""> | [Tidalest](kibo/Tidalest.md) | タイダレスト | `500004` | Water | 1 | Healing | [arena](arena/Tidalest.md) |
 | <img src="img/kibo/500180.png" width="96" alt=""> | [Titterbat](kibo/Titterbat.md) | ニャバット | `500180` | Dark | 4 | Support | [arena](arena/Titterbat.md) |
-| <img src="img/kibo/500206.png" width="96" alt=""> | [Trango](kibo/Trango.md) | トランゴ | `500206` | Light | 3 | Support | [arena](arena/Trango.md) |
+| <img src="img/kibo/500206.png" width="96" alt=""> | [Towtow](kibo/Towtow.md) | トランゴ | `500206` | Light | 3 | Support | [arena](arena/Towtow.md) |
 | <img src="img/kibo/500041.png" width="96" alt=""> | [Trimanda](kibo/Trimanda.md) | トリマンダ | `500041` | Earth | 5 | Attack | [arena](arena/Trimanda.md) |
-| <img src="img/kibo/500047.png" width="96" alt=""> | [Tsulief](kibo/Tsulief.md) | ツリィフ | `500047` | Wood | 2 | Healing | [arena](arena/Tsulief.md) |
 | <img src="img/kibo/500046.png" width="96" alt=""> | [Tsumo](kibo/Tsumo.md) | ツーモ | `500046` | Wood | 2 | Healing | [arena](arena/Tsumo.md) |
 | <img src="img/kibo/500048.png" width="96" alt=""> | [Tsurnefi](kibo/Tsurnefi.md) | ツルネフィ | `500048` | Wood | 2 | Healing | [arena](arena/Tsurnefi.md) |
 | <img src="img/kibo/500640.png" width="96" alt=""> | [Tushan Xiaoyu](kibo/Tushan_Xiaoyu.md) | 塗山小玉 | `500640` | Wind, Light | 0 | Support | [arena](arena/Tushan_Xiaoyu.md) |
@@ -291,6 +291,7 @@ Each skill lists its **effects** as the game's battle config defines them.
 | <img src="img/kibo/500127.png" width="96" alt=""> | [Windel](kibo/Windel.md) | ウィンデル | `500127` | Wind | 1 | Support | [arena](arena/Windel.md) |
 | <img src="img/kibo/500126.png" width="96" alt=""> | [Windy](kibo/Windy.md) | ウィンディ | `500126` | Wind | 1 | Support | [arena](arena/Windy.md) |
 | <img src="img/kibo/500056.png" width="96" alt=""> | [Wingriff](kibo/Wingriff.md) | ウィングリフ | `500056` | Wind, Light | 6 | Attack | [arena](arena/Wingriff.md) |
+| <img src="img/kibo/500047.png" width="96" alt=""> | [Wood Petals](kibo/Wood_Petals.md) | ツリィフ | `500047` | Wood | 2 | Healing | [arena](arena/Wood_Petals.md) |
 | <img src="img/kibo/500148.png" width="96" alt=""> | [Woodel](kibo/Woodel.md) | ウッデル | `500148` | Wood | 1 | Attack | [arena](arena/Woodel.md) |
 | <img src="img/kibo/500147.png" width="96" alt=""> | [Woody](kibo/Woody.md) | ウッディ | `500147` | Wood | 1 | Attack | [arena](arena/Woody.md) |
 | <img src="img/kibo/500320.png" width="96" alt=""> | [Wrathmask](kibo/Wrathmask.md) | 憤怨坊 | `500320` | Dark, Fire | 5 | Attack | [arena](arena/Wrathmask.md) |

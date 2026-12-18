@@ -428,7 +428,7 @@ Rains down beams of light, dealing Light DMG.
 | 1 | 52.4% | 0% | 0% |
 | 2 | 62.9% | 0% | 0% |
 | 3 | 78.7% | 0% | 0% |
-| 4 | 94.04% | 0% | 0% |
+| 4 | 94.4% | 0% | 0% |
 | 5 | 104.9% | 0% | 0% |
 
 **Cooldown in battle:** 10 s
@@ -1043,9 +1043,9 @@ Gains 1 stack of "Starlight" every 20s, up to 2 stacks. Each 1 stack of "Starlig
 - Recommended: [Formidable I](../factors/Formidable_I.md) (`533034`)
 - Recommended: [Formidable II](../factors/Formidable_II.md) (`533035`)
 - Recommended: [Formidable III](../factors/Formidable_III.md) (`533036`)
-- Recommended: [Gentle I](../factors/Gentle_I_533082.md) (`533082`)
-- Recommended: [Gentle II](../factors/Gentle_II_533083.md) (`533083`)
-- Recommended: [Gentle III](../factors/Gentle_III_533084.md) (`533084`)
+- Recommended: [Good-natured I](../factors/Good-natured_I.md) (`533082`)
+- Recommended: [Good-natured II](../factors/Good-natured_II.md) (`533083`)
+- Recommended: [Good-natured III](../factors/Good-natured_III.md) (`533084`)
 - Recommended: [Vigorous I](../factors/Vigorous_I.md) (`533085`)
 - Recommended: [Vigorous II](../factors/Vigorous_II.md) (`533086`)
 - Recommended: [Vigorous III](../factors/Vigorous_III.md) (`533087`)

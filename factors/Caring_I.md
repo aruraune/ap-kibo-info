@@ -52,5 +52,5 @@ Increases this Kibo's Healing Bonus by 10% when healing with a Kibo Special Skil
 - [Picarin](../kibo/Picarin.md) — innate factor pool
 - [Popoty](../kibo/Popoty.md) — innate factor pool
 - [Speekle](../kibo/Speekle.md) — innate factor pool
-- [Trango](../kibo/Trango.md) — innate factor pool
+- [Towtow](../kibo/Towtow.md) — innate factor pool
 - [Whoappo](../kibo/Whoappo.md) — innate factor pool

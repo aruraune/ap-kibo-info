@@ -1,8 +1,8 @@
-# Trango — Kibo Arena
+# Towtow — Kibo Arena
 
 JP トランゴ · id `500206` · element Light · tier 3 · race Unique, Scale · role Support
 
-[← Trango](../kibo/Trango.md) · [arena index](README.md)
+[← Towtow](../kibo/Towtow.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 

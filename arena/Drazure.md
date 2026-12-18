@@ -1,8 +1,8 @@
-# Azudran — Kibo Arena
+# Drazure — Kibo Arena
 
 JP アズドラーン · id `500026` · element Water, Wood · tier 6 · race Special Lifeforms · role Burst
 
-[← Azudran](../kibo/Azudran.md) · [arena index](README.md)
+[← Drazure](../kibo/Drazure.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 

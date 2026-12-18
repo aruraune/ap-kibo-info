@@ -14,10 +14,10 @@ JP 精製の天性 · group `300502` · job [Element](../farm/README.md#element)
 
 - [Azaley](../kibo/Azaley.md#farm-jobs) — I–III
 - [Big Chalky & Inky](../kibo/Big_Chalky__Inky.md#farm-jobs) — I–III
+- [Boltantis](../kibo/Boltantis.md#farm-jobs) — I–III
 - [Chiko](../kibo/Chiko.md#farm-jobs) — I–III
 - [Drogeco](../kibo/Drogeco.md#farm-jobs) — I–III
 - [Electrily](../kibo/Electrily.md#farm-jobs) — I–III
-- [Electrocutter](../kibo/Electrocutter.md#farm-jobs) — I–III
 - [Fearclaw](../kibo/Fearclaw.md#farm-jobs) — I–III
 - [Fidro](../kibo/Fidro.md#farm-jobs) — I–III
 - [Fifi](../kibo/Fifi.md#farm-jobs) — I–III
@@ -26,6 +26,7 @@ JP 精製の天性 · group `300502` · job [Element](../farm/README.md#element)
 - [Folrog](../kibo/Folrog.md#farm-jobs) — I–III
 - [Frozest](../kibo/Frozest.md#farm-jobs) — I–III
 - [Galtigar](../kibo/Galtigar.md#farm-jobs) — I–III
+- [Goldleaf Oni](../kibo/Goldleaf_Oni.md#farm-jobs) — I–III
 - [Grinmask](../kibo/Grinmask.md#farm-jobs) — I–III
 - [Hellmask](../kibo/Hellmask.md#farm-jobs) — I–III
 - [Icel](../kibo/Icel.md#farm-jobs) — I–III

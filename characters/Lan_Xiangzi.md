@@ -88,7 +88,7 @@ id `10101401` · JP 湮魂 · internal 兰香子_普通攻击
 
 id `10101412` · JP 幽寒柩 · internal 兰香子_Skill3技能
 
-[Star Echo Skill] Summons a Wooden Coffin in Base Form, dealing {0} of ATK as Ice DMG to enemies. Gains 1 Ice Mark on activation. The coffin lasts 18s and attacks nearby enemies every 3s. Using the 4th Normal Attack hit, a Starflash Switch, or a Star Echo Skill upgrades the coffin by 1 stage. Using a Star Apex Ultimate upgrades it by 2 stages. Wooden Coffin: Base Form. Every 3s, summons 3 shadows of the soul and deals {1} of ATK as Dark DMG to nearby enemies. Wooden Coffin: Form 2. Every 3s, summons 6 shadows of the soul and deals {2} of ATK as Dark DMG to nearby enemies. Wooden Coffin: Form 3. Every 3s, summons 3 shadows of the spirit and deals {3} of ATK as Dark DMG. Also releases a shockwave that deals {4} of ATK as Ice DMG to enemies, gaining 1 Ice Mark after every 2 shockwaves. Switching the active character does not interrupt this skill.  [Star Link Attack] Deals {5} of ATK as Ice DMG.
+[Star Echo Skill] Summons a Wooden Coffin in Base Form, dealing {0} of ATK as Ice DMG to enemies. Gains 1 Ice Mark on activation. The coffin lasts 18s and attacks nearby enemies every 3s. Using the 4th Normal Attack hit, a Starflash Switch, or a Star Echo Skill upgrades the coffin by 1 stage. Using a Star Apex Ultimate upgrades it by 2 stages. The coffin cannot be upgraded beyond Form 3. Wooden Coffin: Base Form. Every 3s, summons 3 shadows of the soul and deals {1} of ATK as Dark DMG to nearby enemies. Wooden Coffin: Form 2. Every 3s, summons 6 shadows of the soul and deals {2} of ATK as Dark DMG to nearby enemies. Wooden Coffin: Form 3. Every 3s, summons 3 shadows of the spirit and deals {3} of ATK as Dark DMG. Also releases a shockwave that deals {4} of ATK as Ice DMG to enemies, gaining 1 Ice Mark after every 2 shockwaves. Switching the active character does not interrupt this skill.  [Star Link Attack] Deals {5} of ATK as Ice DMG.
 
 *You call it "Dragon Plays with Pearl", but it doesn't work without both the dragon and the "pearl", does it?*
 
@@ -263,7 +263,7 @@ id `10101412` · JP 幽寒柩 · internal 兰香子_Skill3技能
 
 id `10101413` · JP 深窟の幽蘭 · internal 兰香子_Skill1 必杀技
 
-[Star Apex Ultimate] Deals {0} of ATK as Dark DMG to enemies. After using a Star Apex Ultimate, upgrades the Wooden Coffin by 2 stages and deals {1} of ATK as Ice DMG. If a Wooden Coffin already exists, upgrades it by 2 stages. After using a Star Apex Ultimate, gains 2 Dark Marks and increases party DMG Dealt by {2} for 24s.
+[Star Apex Ultimate] Deals {0} of ATK as Dark DMG to enemies. If no Wooden Coffin is on the field when the Star Apex Ultimate is used, summons one in Form 2 and deals {1} of ATK as Ice DMG. If a Wooden Coffin already exists, upgrades it to Form 3. After using a Star Apex Ultimate, gains 2 Dark Marks and increases party DMG Dealt by {2} for 24s.
 
 *Every meal is a chance to train. There's a secret to master in every recipe and every kung fu stance.*
 
@@ -673,6 +673,17 @@ id `10101422` · JP 護影の札 · internal 兰香子_Skill4留场
 **Cooldown in battle:** 24 s
 
 **Effects** ([how to read](../README.md#how-to-read-the-effects))
+
+- **Conditional Selection** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Lanxiangzi: reapply max-level wooden coffin passive on leaving the field*
+
+  duration: 0.001 s (all levels)
+
+  <details><summary>raw data</summary>
+
+  element `101014155` (ConfigTConditionalSelectionElementParams) · combineType Cover, elementType ConditionalSelectionElement
+
+  </details>
 
 - **Buff** · re-apply: stack (叠加)
   *Developer note (machine-translated): Coffin enhancement buff 1 stack*

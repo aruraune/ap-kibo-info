@@ -47,11 +47,11 @@ JP 製粉の天性 · group `300601` · job [Handiwork](../farm/README.md#handiw
 - [Sharbit](../kibo/Sharbit.md#farm-jobs) — I–III
 - [Snowmy](../kibo/Snowmy.md#farm-jobs) — I–III
 - [Titterbat](../kibo/Titterbat.md#farm-jobs) — I–III
-- [Tsulief](../kibo/Tsulief.md#farm-jobs) — I–III
 - [Tsumo](../kibo/Tsumo.md#farm-jobs) — I–III
 - [Tsurnefi](../kibo/Tsurnefi.md#farm-jobs) — I–III
 - [Udda](../kibo/Udda.md#farm-jobs) — I–III
 - [Velvet](../kibo/Velvet.md#farm-jobs) — I–III
 - [Waokey](../kibo/Waokey.md#farm-jobs) — I–III
+- [Wood Petals](../kibo/Wood_Petals.md#farm-jobs) — I–III
 - [Yellow Albi](../kibo/Yellow_Albi.md#farm-jobs) — I–III
 - [Yellowda](../kibo/Yellowda.md#farm-jobs) — I–III

@@ -20,6 +20,6 @@ Increases this Kibo's Water DMG by 20%.
 
 ## Kibo that list it
 
-- [Azudran](../kibo/Azudran.md) — innate factor pool
+- [Drazure](../kibo/Drazure.md) — innate factor pool
 - [Lazaduna](../kibo/Lazaduna.md) — innate factor pool
 - [Lazulin](../kibo/Lazulin.md) — innate factor pool

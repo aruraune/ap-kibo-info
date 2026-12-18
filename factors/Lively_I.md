@@ -62,6 +62,7 @@ At the start of battle, increases all allies' CRIT Rate by 3% for 10s.
 - [Gadori](../kibo/Gadori.md) — innate factor pool
 - [Galtigar](../kibo/Galtigar.md) — innate factor pool
 - [Gayak](../kibo/Gayak.md) — innate factor pool
+- [Goldleaf Oni](../kibo/Goldleaf_Oni.md) — innate factor pool
 - [Kinoka](../kibo/Kinoka.md) — innate factor pool
 - [Larappo](../kibo/Larappo.md) — innate factor pool
 - [Larati](../kibo/Larati.md) — innate factor pool

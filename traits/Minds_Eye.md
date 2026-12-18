@@ -32,5 +32,6 @@ Increases this Kibo's CRIT DMG by 22%.
 ## Kibo with this trait
 
 - [Autamit](../kibo/Autamit.md) — fixed trait
-- [Azudran](../kibo/Azudran.md) — fixed trait
+- [Drazure](../kibo/Drazure.md) — fixed trait
+- [Goldleaf Oni](../kibo/Goldleaf_Oni.md) — fixed trait
 - [Scareclaw](../kibo/Scareclaw.md) — fixed trait

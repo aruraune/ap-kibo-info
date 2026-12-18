@@ -1,8 +1,8 @@
-# Tsulief — Kibo Arena
+# Wood Petals — Kibo Arena
 
 JP ツリィフ · id `500047` · element Wood · tier 2 · race Fantasy, Spirit · role Healing
 
-[← Tsulief](../kibo/Tsulief.md) · [arena index](README.md)
+[← Wood Petals](../kibo/Wood_Petals.md) · [arena index](README.md)
 
 *Skills and cooldowns used in Kibo Arena battles (`kiboSkillList`, `kiboBPropertyskillList`, `kiBoVersusCoolDown`).*
 
@@ -85,7 +85,7 @@ Fires 1 Energy Shot that homes in on enemies and deals Wood DMG.
 
 </details>
 
-## Tsulief's Bloom — Arena Special Skill
+## Wood Petals's Bloom — Arena Special Skill
 
 <img src="../img/skill/tex_icon_petskill_500048_02_4.png" width="48" alt="">
 

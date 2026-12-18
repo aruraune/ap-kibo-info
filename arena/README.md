@@ -14,7 +14,6 @@ Arena skill sets and Arena cooldowns.
 | [Autamit](Autamit.md) | Earth |
 | [Autamit](Autamit_500562.md) | Earth |
 | [Azaley](Azaley.md) | Lightning |
-| [Azudran](Azudran.md) | Water, Wood |
 | [Ballmou](Ballmou.md) | Lightning |
 | [Batty](Batty.md) | Dark, Wind |
 | [Beaflow](Beaflow.md) | Water |
@@ -26,6 +25,7 @@ Arena skill sets and Arena cooldowns.
 | [Bluda](Bluda.md) | Water |
 | [Blue Signa](Blue_Signa.md) | Water |
 | [Boaraga](Boaraga.md) | Lightning, Earth |
+| [Boltantis](Boltantis.md) | Lightning, Light |
 | [Breios](Breios.md) | Fire |
 | [Broken-Fang King-Raga](Broken-Fang_King-Raga.md) | Lightning, Earth |
 | [Bromol](Bromol.md) | Earth |
@@ -35,7 +35,6 @@ Arena skill sets and Arena cooldowns.
 | [Bunbun](Bunbun.md) | Lightning, Earth |
 | [Cabbird](Cabbird.md) | Wood |
 | [Cabbird](Cabbird_500298.md) | Wood |
-| [Camereus](Camereus.md) | Wood |
 | [Cheeky](Cheeky.md) | Dark |
 | [Cheshabat](Cheshabat.md) | Dark |
 | [Chiko](Chiko.md) | Ice |
@@ -52,11 +51,11 @@ Arena skill sets and Arena cooldowns.
 | [Drablaze](Drablaze.md) | Fire |
 | [Draforg](Draforg.md) | Fire |
 | [Draphy](Draphy.md) | Fire |
+| [Drazure](Drazure.md) | Water, Wood |
 | [Dreambloom Nine-Tail](Dreambloom_Nine-Tail.md) | Fire, Wind |
 | [Drogeco](Drogeco.md) | Dark |
 | [Dur](Dur.md) | Earth |
 | [Electrily](Electrily.md) | Lightning, Light |
-| [Electrocutter](Electrocutter.md) | Lightning, Light |
 | [Evil Eye](Evil_Eye.md) | Dark |
 | [Evolutionary Order Defender](Evolutionary_Order_Defender.md) | Dark |
 | [Evolutionary Order Missionary](Evolutionary_Order_Missionary.md) | Dark |
@@ -78,6 +77,7 @@ Arena skill sets and Arena cooldowns.
 | [Flufous](Flufous.md) | Lightning |
 | [Flyly](Flyly.md) | Water |
 | [Foley](Foley.md) | Wood |
+| [Folimelus](Folimelus.md) | Wood |
 | [Folrog](Folrog.md) | Dark |
 | [Foundy](Foundy.md) | Wood |
 | [Frau](Frau.md) | Lightning |
@@ -93,6 +93,7 @@ Arena skill sets and Arena cooldowns.
 | [Garlicfluff](Garlicfluff.md) | Wood |
 | [Gayak](Gayak.md) | Earth |
 | [Giganshaula](Giganshaula.md) | Earth |
+| [Goldleaf Oni](Goldleaf_Oni.md) | Dark, Fire |
 | [Grago](Grago.md) | Fire, Earth |
 | [Graintarg](Graintarg.md) | Wood, Earth |
 | [Grainy](Grainy.md) | Wood, Earth |
@@ -229,9 +230,8 @@ Arena skill sets and Arena cooldowns.
 | [Thundy](Thundy.md) | Lightning |
 | [Tidalest](Tidalest.md) | Water |
 | [Titterbat](Titterbat.md) | Dark |
-| [Trango](Trango.md) | Light |
+| [Towtow](Towtow.md) | Light |
 | [Trimanda](Trimanda.md) | Earth |
-| [Tsulief](Tsulief.md) | Wood |
 | [Tsumo](Tsumo.md) | Wood |
 | [Tsurnefi](Tsurnefi.md) | Wood |
 | [Tushan Xiaoyu](Tushan_Xiaoyu.md) | Wind, Light |
@@ -248,6 +248,7 @@ Arena skill sets and Arena cooldowns.
 | [Windel](Windel.md) | Wind |
 | [Windy](Windy.md) | Wind |
 | [Wingriff](Wingriff.md) | Wind, Light |
+| [Wood Petals](Wood_Petals.md) | Wood |
 | [Woodel](Woodel.md) | Wood |
 | [Woody](Woody.md) | Wood |
 | [Wrathmask](Wrathmask.md) | Dark, Fire |

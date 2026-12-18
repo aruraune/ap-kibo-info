@@ -152,22 +152,22 @@ Deals Dark DMG to nearby enemies multiple times and increases all allies' CRIT D
 
   </details>
 
-- **CRI_DMG +%** · re-apply: overwrite (覆盖)
+- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): [Final] Inkchalk Haunt - Crit damage increase — Value based on own crit rate, lasts 16s*
 
   | Lv | duration | amount |
   |---|---|---|
-  | 1 | 16 s | min(7.5, 1.5 + 0.000857 × base Crit Rate[4] of source)% |
-  | 2 | 16 s | min(9, 1.5 + 0.001071 × base Crit Rate[4] of source)% |
-  | 3 | 16 s | min(11.3, 1.5 + 0.0014 × base Crit Rate[4] of source)% |
-  | 4 | 16 s | min(13.5, 1.5 + 0.001714 × base Crit Rate[4] of source)% |
-  | 5 | 16 s | min(15, 1.5 + 0.001929 × base Crit Rate[4] of source)% |
+  | 1 | 16 s | min(750, 150 + 8.57% of base Crit Rate[4] of source) |
+  | 2 | 16 s | min(900, 150 + 10.71% of base Crit Rate[4] of source) |
+  | 3 | 16 s | min(1130, 150 + 14% of base Crit Rate[4] of source) |
+  | 4 | 16 s | min(1350, 150 + 17.14% of base Crit Rate[4] of source) |
+  | 5 | 16 s | min(1500, 150 + 19.29% of base Crit Rate[4] of source) |
 
   <details><summary>raw data</summary>
 
-  element `500558019` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, combineNumber 1, frequency 1, attributeID CRI_DMG, calculateType Percentage, elementType ChangePropertyElement
+  element `500558019` (ConfigTChangePropertyElementParams) · time 16000, combineType Cover, combineNumber 1, frequency 1, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
 
-  amount: formula 2074 `F_MIN(B,(source.CRI[4]*A)/10000+H)/10000`
+  amount: formula 2064 `F_MIN(B,(source.CRI[4]*A)/10000+H)`
 
   Lv1: valueParam `1#857\|2#750\|7#10000\|8#150`
 

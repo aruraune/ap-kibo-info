@@ -46,5 +46,5 @@ When gaining a Lightning Mark, increases this Kibo's ATK by 13.5% for 16s.
 
 ## Kibo that list it
 
+- [Boltantis](../kibo/Boltantis.md) — innate factor pool
 - [Electrily](../kibo/Electrily.md) — innate factor pool
-- [Electrocutter](../kibo/Electrocutter.md) — innate factor pool

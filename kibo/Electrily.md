@@ -10,7 +10,7 @@ JP エレキリー · id `500069` · element Lightning, Light · tier 6 · race 
 
 ## Evolution
 
-| <img src="../img/kibo/500069.png" width="96" alt=""><br>**Electrily** | → Lv60 | <img src="../img/kibo/500070.png" width="96" alt=""><br>[Electrocutter](../kibo/Electrocutter.md) |
+| <img src="../img/kibo/500069.png" width="96" alt=""><br>**Electrily** | → Lv60 | <img src="../img/kibo/500070.png" width="96" alt=""><br>[Boltantis](../kibo/Boltantis.md) |
 |---|---|---|
 
 ## Farm jobs

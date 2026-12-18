@@ -441,7 +441,7 @@ id `10900112` · JP 躍動せし雷轟 · internal 末音 - 技能
 
 id `10900113` · JP 華麗なる剣舞楽章 · internal 末音 - 大招
 
-[Star Apex Ultimate] Deals {0} of ATK as Lightning DMG to enemies over multiple hits. Can consume up to 2 Lightning Mark and up to 2 Wind Mark. Consumes all Marks of 1 element per 1 activation and deals EX DMG of that element. Can trigger up to 2 times. Using a Star Apex Ultimate immediately resets Star Echo Skill cooldown.
+[Star Apex Ultimate] Deals {0} of ATK as Lightning DMG to enemies over multiple hits. Can consume up to 2 Lightning Mark and up to 2 Wind Mark. Consumes all Marks of 1 element per 1 activation and deals EX DMG of that element. Can trigger up to 2 times. Using a Star Apex Ultimate immediately resets Star Echo Skill and Starflash Switch cooldowns.
 
 *A graceful dance and dazzling swordplay carry a crisp chill.*
 
@@ -749,7 +749,7 @@ id `10900113` · JP 華麗なる剣舞楽章 · internal 末音 - 大招
 
 id `10900121` · JP 烈風旋 · internal 入场技能
 
-[Starflash Switch] Triggers on entering the field. Deals {0} of ATK as Lightning DMG. After using a Starflash Switch, using a Normal Attack triggers a follow-up, dealing {1} of ATK as Lightning DMG and granting "Glimmer" for 8s. On hit, can consume 1 Lightning Mark to deal EX DMG 1 time. After the follow-up, can transition into the 4th Normal Attack hit.  [Counter Attack] Deals {2} of ATK as Lightning DMG and grants "Glimmer" for 8s.  [Perfect Parry] Can guard against this attack and counter, dealing {3} of ATK as Lightning DMG. While "Glimmer" is active, can consume 1 Lightning Mark on hit to deal EX DMG 1 time.
+[Starflash Switch] Triggers on entering the field. Deals {0} of ATK as Lightning DMG. Press Attack after using a Starflash Switch to chain into the Star Echo Skill follow-up. After the follow-up, can transition into the 4th Normal Attack hit.  [Counter Attack] Deals {1} of ATK as Lightning DMG and grants "Glimmer" for 8s.  [Perfect Parry] Can guard against this attack and counter, dealing {2} of ATK as Lightning DMG. While "Glimmer" is active, can consume 1 Lightning Mark on hit to deal EX DMG 1 time.
 
 *Rise like a storm.*
 

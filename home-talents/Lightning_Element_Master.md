@@ -13,8 +13,8 @@ JP 雷元素の達人 · group `200507` · job [Element](../farm/README.md#eleme
 ## Kibo with this talent
 
 - [Azaley](../kibo/Azaley.md#farm-jobs) — I–III
+- [Boltantis](../kibo/Boltantis.md#farm-jobs) — I–III
 - [Electrily](../kibo/Electrily.md#farm-jobs) — I–III
-- [Electrocutter](../kibo/Electrocutter.md#farm-jobs) — I–III
 - [Larappo](../kibo/Larappo.md#farm-jobs) — I–III
 - [Larati](../kibo/Larati.md#farm-jobs) — I–III
 - [Nebula Eon](../kibo/Nebula_Eon.md#farm-jobs) — I–III

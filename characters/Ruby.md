@@ -1210,6 +1210,17 @@ id `10300213` · JP 封印解除！ · internal 红宝石（小红帽） - 大�
 
   </details>
 
+- **Conditional Selection** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): When there is no Enhanced Normal 7, switch to Enhanced Normal 1 based on ammo — Only check own segment-switch element 103002218; skip if Enhanced Normal 7 already exists, to avoid returning to segment 1 after consuming tuning. When there is no Enhanced Normal 7, use the original ammo check; the 4s for dodge-attack still starts from frame 303.*
+
+  duration: 0.001 s (all levels)
+
+  <details><summary>raw data</summary>
+
+  element `103002462` (ConfigTConditionalSelectionElementParams) · combineType Cover, combineNumber 1, elementType ConditionalSelectionElement
+
+  </details>
+
 - **Buff** · re-apply: overwrite (覆盖)
   *Developer note (machine-translated): Ruby ultimate infinite bullets, when 1 stack of buff is detected — 5s infinite*
 
@@ -2129,6 +2140,19 @@ id `10300221` · JP 刹那の灼熱 · internal 入场技能
   <details><summary>raw data</summary>
 
   element `103002283` (ConfigTBuffElementParams) · time 4000, combineType Cover, elementType BuffElement
+
+  </details>
+
+- **CRI_DMG flat +** · re-apply: overwrite (覆盖)
+  *Developer note (machine-translated): Tuning 1: On skill/ultimate cast, CRIT DMG increases by 20% for 15s*
+
+  duration: 15 s · amount: 2000 (all levels)
+
+  <details><summary>raw data</summary>
+
+  element `103002419` (ConfigTChangePropertyElementParams) · time 15000, combineType Cover, attributeID CRI_DMG, calculateType Extra, elementType ChangePropertyElement
+
+  amount: formula 5 `A`
 
   </details>
 

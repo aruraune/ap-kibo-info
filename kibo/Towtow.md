@@ -1,14 +1,14 @@
-# Trango
+# Towtow
 
-<img src="../img/kibo/500206.png" width="256" alt="Trango">
+<img src="../img/kibo/500206.png" width="256" alt="Towtow">
 
 JP トランゴ · id `500206` · element Light · tier 3 · race Unique, Scale · role Support
 
-Variant name: Variant Trango
+Variant name: Variant Towtow
 
-> A very gentle Kibo found all over the world. Trango are good at carrying loads and like to pile food or anything interesting on their backs. The trouble is, it always falls off along the way.
+> A very gentle Kibo found all over the world. Towtow are good at carrying loads and like to pile food or anything interesting on their backs. The trouble is, it always falls off along the way.
 
-[← index](../README.md) · [Kibo Arena version](../arena/Trango.md)
+[← index](../README.md) · [Kibo Arena version](../arena/Towtow.md)
 
 ## Farm jobs
 
@@ -389,7 +389,7 @@ Fires a Piercing Laser at enemies, dealing Light DMG.
 
 ## Co-op Attack
 
-### Trango's Crushing Pressure — Co-op Attack
+### Towtow's Crushing Pressure — Co-op Attack
 
 <img src="../img/skill/tex_icon_skill_petbreakatk_8.png" width="48" alt="">
 

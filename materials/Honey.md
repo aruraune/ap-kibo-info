@@ -23,6 +23,6 @@ JP ハチミツ · item `360005`
 | <img src="../img/kibo/500164.png" width="64" alt=""> | [Reemo](../kibo/Reemo.md#ranch-materials) | 3 | 30 min | 6 |
 | <img src="../img/kibo/500165.png" width="64" alt=""> | [Rulief](../kibo/Rulief.md#ranch-materials) | 3 | 30 min | 6 |
 | <img src="../img/kibo/500166.png" width="64" alt=""> | [Rulnefi](../kibo/Rulnefi.md#ranch-materials) | 3 | 30 min | 6 |
-| <img src="../img/kibo/500047.png" width="64" alt=""> | [Tsulief](../kibo/Tsulief.md#ranch-materials) | 3 | 30 min | 6 |
 | <img src="../img/kibo/500046.png" width="64" alt=""> | [Tsumo](../kibo/Tsumo.md#ranch-materials) | 3 | 30 min | 6 |
 | <img src="../img/kibo/500048.png" width="64" alt=""> | [Tsurnefi](../kibo/Tsurnefi.md#ranch-materials) | 3 | 30 min | 6 |
+| <img src="../img/kibo/500047.png" width="64" alt=""> | [Wood Petals](../kibo/Wood_Petals.md#ranch-materials) | 3 | 30 min | 6 |

@@ -43,4 +43,4 @@ When gaining a Lightning Mark, increases this Kibo's CRIT Rate by 2.4% (max 3 st
 - `510162001`: no config asset
 ## Kibo with this trait
 
-- [Electrocutter](../kibo/Electrocutter.md) — fixed trait
+- [Boltantis](../kibo/Boltantis.md) — fixed trait
