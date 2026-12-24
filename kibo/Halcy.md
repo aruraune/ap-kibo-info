@@ -6,7 +6,7 @@ JP ハルシィ · id `500044` · element Wind, Light · tier 5 · race Fantasy,
 
 Variant name: Variant Halcy
 
-> Halcy, as Halu has grown, has richer wisdom and understanding of those around her than when she was Halu. She has developed a territorial awareness necessary for survival and even makes minor attacks. There's no significant danger, but she tries to prank anyone who enters her territory by playing pranks.
+> As Halu grows into Halcy, it gains wisdom and a better understanding of its surroundings. It also develops the territorial instincts it needs to survive and starts to show a little aggression. It poses little danger, but it plays tricks on intruders to drive them out of its territory.
 
 [← index](../README.md) · [Kibo Arena version](../arena/Halcy.md)
 

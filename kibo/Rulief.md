@@ -4,7 +4,7 @@
 
 JP ルリィフ · id `500165` · element Lightning · tier 2 · race Fantasy, Spirit · role Support
 
-> Rulief is solitary and proud, and his seven-stringed koto tone is clear and passionate. With a tone reminiscent of 'Hebimetal,' he can stir the atmosphere around him.
+> Proud and solitary, Rulief plays its seven-string zither with a clear, passionate sound. Its music has a "heavy metal" edge that can make the very air around it vibrate.
 
 [← index](../README.md) · [Kibo Arena version](../arena/Rulief.md)
 

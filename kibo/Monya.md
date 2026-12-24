@@ -4,7 +4,7 @@
 
 JP モーニャ · id `500214` · element Fire · tier 5 · race Unique, Beast · role Attack
 
-> Monya has a somewhat mischievous personality and prefers to play when he's free. He's cautious and low-aggressive, but his movements are very light and can detect and avoid most dangers using his sensitive ears. While he excels at hiding and fleeing, his fighting power isn't particularly high. The small flame above his head only serves as a light or spark, but his lethality is low, and in combat, he mainly relies on fangs and claws.
+> Monya has a mischievous streak and loves to play whenever it has a moment to spare. It's neither particularly wary nor aggressive, but its keen ears and nimble feet help it spot and dodge most dangers. It's good at hiding and running away, though it's no great fighter. The little flame on its head can light the way or start a fire, but it does little harm. In a fight, Monya relies mostly on its fangs and claws.
 
 [← index](../README.md) · [Kibo Arena version](../arena/Monya.md)
 

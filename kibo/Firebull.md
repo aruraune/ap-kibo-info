@@ -4,7 +4,7 @@
 
 JP フレイモ · id `500245` · element Fire · tier 5 · race Unique, Beast · role Attack
 
-> Firebull, now more powerful, has gained the courage to be helped. He takes joy in being needed and happily lends his strength even with a little praise. But when he learns he's been deceived, he shows anger and mercilessly pushes away the person he's deceived with sharp horns.
+> Now that Firebull is stronger, it can help more Kibo. It loves feeling needed, and a little praise is all it takes to win its help. But if it finds out it's been tricked, it flies into a rage and sends the culprit flying with its sharp horns.
 
 [← index](../README.md) · [Kibo Arena version](../arena/Firebull.md)
 

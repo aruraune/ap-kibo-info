@@ -4,7 +4,7 @@
 
 JP サピッツ · id `500713` · element Ice, Earth · tier 4 · race Unique, Beast · role Support
 
-> Sapitz is petite, active, and mischievous, and prefers ores. He always digs up the ground with his small claws, searching for fragments. His mining skills are still immature and covered in mud, but even finding tiny mineral grains can excite him greatly. Sometimes he even digs small holes around the ore to sleep, trying to blend into the environment like an ore.
+> Small, lively, and mischievous, Sapitz loves ore. It's always digging up the ground with its tiny claws in search of fragments. It's still learning to mine and gets covered in mud, but even the tiniest grain of mineral sends it into a frenzy of excitement. Sometimes it even digs a little hollow beside a chunk of ore and curls up there to sleep, trying to blend in like a piece of ore itself.
 
 [← index](../README.md) · [Kibo Arena version](../arena/Sapitz.md)
 

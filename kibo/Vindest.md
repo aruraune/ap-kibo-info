@@ -4,7 +4,7 @@
 
 JP バインデスト · id `500149` · element Wood · tier 1 · race Fantasy, Elemental · role Attack
 
-> Vindest is a messenger of nature and the most approachable of all elemental spirits. He always enjoys walking in the forest and spending time among plants.
+> Vindest is a messenger of nature and the friendliest of all the elemental spirits. It spends its days strolling through the forest and loves nothing more than blending in with the greenery.
 
 [← index](../README.md) · [Kibo Arena version](../arena/Vindest.md)
 

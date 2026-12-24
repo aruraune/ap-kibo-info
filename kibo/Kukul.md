@@ -6,7 +6,7 @@ JP クックル · id `500305` · element Wind, Water · tier 6 · race Unique, 
 
 Variant name: Variant Kukul
 
-> Bright, active, and free-spirited, Kukul ran around like the wind. She had excessive energy beyond her capacity and was driven by curiosity, acting strangely in various ways.
+> Cheerful, lively, and free-spirited, Kukul races about like the wind. It has more energy than it knows what to do with, and its curiosity leads it to do all sorts of odd things.
 
 [← index](../README.md) · [Kibo Arena version](../arena/Kukul.md)
 

@@ -4,7 +4,7 @@
 
 JP サンディ · id `500173` · element Lightning · tier 1 · race Fantasy, Elemental · role Attack
 
-> Thundy's head has two small beads floating on it. These are the main organs for discharging and move in sync with the movement.
+> Two small orbs float above Thundy's head, bobbing with its every move. These are the main organs it uses to discharge electricity.
 
 [← index](../README.md) · [Kibo Arena version](../arena/Thundy.md)
 

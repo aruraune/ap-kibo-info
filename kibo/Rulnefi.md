@@ -4,7 +4,7 @@
 
 JP ルルネフィ · id `500166` · element Lightning · tier 2 · race Fantasy, Spirit · role Support
 
-> Rulnefi has a high-spirited personality and a strong sense of justice. The harp grows into a bag-like shape, filled with Star Vessel energy from lightning attributes. When he sees the weak being bullied, he summons thunder to uphold justice, no matter who the opponent is, and imposes punishment.
+> Rulnefi is proud and has a strong sense of justice. Its harp has grown into a bag-like shape, filled with Lightning Star Vessel energy. When it sees the weak being bullied, it summons lightning to "punish" the bully, whoever they may be, to see justice done.
 
 [← index](../README.md) · [Kibo Arena version](../arena/Rulnefi.md)
 

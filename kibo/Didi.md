@@ -2,7 +2,7 @@
 
 JP ディディ · id `500182` · element Earth · tier 0 · race Fantasy, Elemental · role Burst
 
-> Didi always maintain a contemplative attitude, thinking about the changes in soil particles and nature's cycles. Though he's not always thinking; sometimes he just doesn't want to move.
+> Didi always strikes a thoughtful pose, pondering how grains of soil change and how nature moves in cycles. Of course, it isn't always deep in thought. Sometimes it just doesn't feel like moving.
 
 [← index](../README.md)
 

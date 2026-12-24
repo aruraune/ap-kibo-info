@@ -6,7 +6,7 @@ JP ハルウ · id `500043` · element Wind, Light · tier 5 · race Fantasy, Sp
 
 Variant name: Variant Halu
 
-> Halu loves to sleep and spends most of her day sleeping. She has a pure curiosity about everything in the forest and is usually very quiet and quiet. However, when her sleeping position is disturbed, she becomes very upset and reveals her aggression.
+> Halu loves to sleep and spends most of the day dozing. It's curious about everything in the forest and is usually quiet and gentle. Disturb its sleep, though, and it gets very cranky and lashes out.
 
 [← index](../README.md) · [Kibo Arena version](../arena/Halu.md)
 
